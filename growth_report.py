@@ -86,10 +86,13 @@ def build_report(state: dict) -> str:
         ])
     comments = state.get("comment_manager", {}).get("last_run", {})
     if comments:
+        rechecked = comments.get("rechecked", 0)
+        reviewed = comments.get("reviewed", 0)
         lines.extend(["", "## Comment review",
-                      f"- Discovered: {comments['discovered']} | Reviewed by AI: {comments['reviewed']}",
+                      f"- Discovered: {comments['discovered']} | New or edited comments reviewed: {reviewed - rechecked} | Rechecked: {rechecked}",
                       f"- Kept without reply: {comments['reviewed_no_reply']} | Replied: {comments['replied']} | Removed: {comments['deleted']}",
-                      f"- Errors: {comments['errors']} | In queue: {comments['remaining']} | Threads awaiting a reply scan: {comments['reply_threads_remaining']}",
+                      f"- In queue: {comments['remaining']} | Recheck items queued: {comments.get('recheck_remaining', 0)} | Replies queued: {comments.get('replies_remaining', 0)} | Threads awaiting a reply scan: {comments['reply_threads_remaining']}",
+                      f"- Errors: {comments['errors']} | Retried: {comments.get('retries', 0)} | Deferred: {', '.join(comments.get('deferred', [])) or 'none'}",
                       f"- Archive pages processed: {comments['archive_pages']} | Read quota: {comments['read_units']} | Write quota: {comments['write_units']}"])
     policy = state.get("learning", {})
     decisions = state.get("last_run", {}).get("learning", {})

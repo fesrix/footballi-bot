@@ -22,6 +22,10 @@ on:
         description: "Create eligible playlists and organize public videos only"
         type: boolean
         default: false
+      comment_audit:
+        description: "Compare published YouTube comments with saved review state"
+        type: boolean
+        default: false
 
 concurrency:
   group: ${{ github.event_name == 'pull_request' && github.ref || 'footballi-bot-runner' }}
@@ -47,8 +51,28 @@ jobs:
           if [ -d tests ]; then python -m unittest discover -s tests; fi
           python growth_report.py
 
+  audit-comments:
+    if: github.event_name == 'workflow_dispatch' && inputs.comment_audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install --quiet --disable-pip-version-check -r requirements.txt
+      - name: Compare live comments with saved state
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          set -o pipefail
+          timeout --kill-after=5s 140s python -u comment_manager.py --audit | tee -a "$GITHUB_STEP_SUMMARY"
+
   run-bot:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && !inputs.comment_audit
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:

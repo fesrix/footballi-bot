@@ -1,16 +1,19 @@
+import json
 import time
 import unittest
 from datetime import datetime, timezone
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from googleapiclient.errors import HttpError
+
 import comment_manager as cm
 
 
-def comment(cid, author="viewer", text="Test comment"):
+def comment(cid, author="viewer", text="Test comment", published_at=None):
     return {"id": cid, "snippet": {"authorChannelId": {"value": author},
                                    "textDisplay": text,
-                                   "publishedAt": datetime.now(timezone.utc).isoformat()}}
+                                   "publishedAt": published_at or datetime.now(timezone.utc).isoformat()}}
 
 
 class YouTube:
@@ -19,6 +22,8 @@ class YouTube:
         self.replies = []
         self.insert_calls = 0
         self.lose_response = False
+        self.missing_raises = False
+        self.lookup_calls = []
 
     def commentThreads(self):
         def list_threads(pageToken=None, maxResults=100, **kwargs):
@@ -35,10 +40,19 @@ class YouTube:
 
     def comments(self):
         def list_comments(id=None, parentId=None, **kwargs):
-            by_id = {**self.top, **{r["id"]: r for r in self.replies}}
-            items = self.replies if parentId is not None else [
-                by_id[cid] for cid in id.split(",") if cid in by_id]
-            return SimpleNamespace(execute=lambda: {"items": items})
+            def execute():
+                if parentId is not None:
+                    return {"items": self.replies}
+                by_id = {**self.top, **{r["id"]: r for r in self.replies}}
+                ids = id.split(",")
+                self.lookup_calls.append(ids)
+                if self.missing_raises and any(cid not in by_id for cid in ids):
+                    raise HttpError(
+                        SimpleNamespace(status=404, reason="Not found"),
+                        b'{"error":{"errors":[{"reason":"commentNotFound"}]}}',
+                    )
+                return {"items": [by_id[cid] for cid in ids if cid in by_id]}
+            return SimpleNamespace(execute=execute)
 
         def insert(**kwargs):
             def execute():
@@ -47,12 +61,16 @@ class YouTube:
                                             kwargs["body"]["snippet"]["textOriginal"]))
                 if self.lose_response:
                     raise TimeoutError("Response dropped after commit")
+                return {"id": "from-channel"}
             return SimpleNamespace(execute=execute)
 
         return SimpleNamespace(list=list_comments, insert=insert)
 
     def videos(self):
         return SimpleNamespace(list=lambda **kw: SimpleNamespace(execute=lambda: {"items": []}))
+
+    def channels(self):
+        return SimpleNamespace(list=lambda **kw: SimpleNamespace(execute=lambda: {"items": [{"id": "owner"}]}))
 
 
 class CommentReviewTests(unittest.TestCase):
@@ -120,6 +138,106 @@ class CommentReviewTests(unittest.TestCase):
         worker.apply_decisions()
         self.assertEqual(youtube.insert_calls, 1)
         self.assertEqual(worker.records["0"]["status"], "replied")
+        self.assertEqual(worker.records["0"]["reply_id"], "from-channel")
+
+    def test_missing_comment_cannot_block_the_batch(self):
+        youtube = YouTube(4)
+        youtube.missing_raises = True
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        del youtube.top["1"]
+        with patch.object(cm, "ai_evaluate_comments", return_value={
+            "0": {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""},
+            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "درست می‌گی"},
+            "2": {"action": "IGNORE", "reason": "BANTER_KEEP", "reply": ""},
+        }) as evaluator:
+            worker.review_pending()
+        self.assertEqual(youtube.lookup_calls, [["0", "1", "2", "3"], ["0", "1"], ["0"], ["1"], ["2", "3"]])
+        self.assertEqual([item["comment_id"] for item in evaluator.call_args.args[0]], ["0", "2", "3"])
+        self.assertEqual(worker.records["1"]["reason"], "no_longer_available")
+        self.assertEqual(worker.queue["2"]["action"], "REPLY")
+        self.assertEqual(worker.stats["reviewed"], 3)
+
+    def test_provider_fallback_only_receives_unresolved_indices(self):
+        valid = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}
+        reply = {"action": "REPLY", "reason": "ENGAGE", "reply": "درست می‌گی"}
+        batch = [{"video_title": "Footballi", "author": "Viewer", "text": "Test"}] * 4
+        gemini = {"candidates": [{"content": {"parts": [{"text": json.dumps({
+            "0": valid, "1": {"action": "REPLY", "reason": "ENGAGE", "reply": None}, "9": valid,
+        })}]}}]}
+        fallback = {"choices": [{"message": {"content": json.dumps({"0": reply, "2": reply})}}]}
+        last = {"choices": [{"message": {"content": json.dumps({"1": valid})}}]}
+        responses = [SimpleNamespace(status_code=200, json=lambda body=body: body)
+                     for body in (gemini, fallback, last, {"choices": [{"message": {"content": "{}"}}]})]
+        with patch.dict(cm.os.environ, {"GEMINI_API_KEY": "test", "ARVAN_API_KEY": "test"}):
+            with patch.object(cm.requests, "post", side_effect=responses) as post:
+                actual = cm.ai_evaluate_comments(batch, time.monotonic() + 210)
+        self.assertEqual(actual, {"0": valid, "1": valid, "2": reply})
+        inputs = [json.loads(call.kwargs["json"]["messages"][1]["content"]) for call in post.call_args_list[1:]]
+        self.assertEqual([[item["index"] for item in payload] for payload in inputs], [[1, 2, 3], [1, 3], [3]])
+
+    def test_rollout_rechecks_recent_skips_once_without_retroactive_deletion(self):
+        youtube = YouTube(5)
+        worker = self.review(youtube)
+        started = int(time.time())
+        cutoff = started - cm.RECHECK_WINDOW_SECONDS
+        for cid, date in zip(youtube.top, (cutoff - 1, cutoff, cutoff + 1, started - 1, started - 1)):
+            youtube.top[cid]["snippet"]["publishedAt"] = datetime.fromtimestamp(date, timezone.utc).isoformat()
+        worker.scan(None, 1)
+        for cid in ("0", "1", "2", "3"):
+            worker.terminal(cid, "replied" if cid == "3" else "reviewed_no_reply", "ENGAGE")
+        worker.queue.pop("4")
+        worker.data["archive_token"] = "100"
+        with patch.object(cm.time, "time", return_value=started):
+            worker.start_reply_recheck()
+        self.assertNotIn("archive_token", worker.data)
+        worker.scan("archive_token", 1)
+        self.assertEqual(list(worker.queue), ["1", "2", "4"])
+        self.assertTrue(worker.queue["1"]["reply_only"])
+        self.assertFalse(worker.queue["4"].get("reply_only"))
+
+        with patch.object(cm, "ai_evaluate_comments", return_value={
+            "0": {"action": "DELETE", "reason": "SPAM_SCAM", "reply": ""},
+            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "چه نکته خوبی گفتی"},
+            "2": {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""},
+        }):
+            worker.review_pending()
+        self.assertEqual(worker.stats["rechecked"], 2)
+        self.assertEqual(worker.records["1"]["reason"], "ENGAGE")
+        worker.apply_decisions()
+        self.assertEqual(youtube.insert_calls, 1)
+        self.assertEqual(worker.records["2"]["policy_version"], cm.REPLY_POLICY_VERSION)
+        worker = self.review(youtube)
+        worker.data["archive_token"] = "10"
+        worker.start_reply_recheck()
+        self.assertEqual(worker.data["reply_recheck_started_at"], started)
+        self.assertEqual(worker.data["archive_token"], "10")
+        worker.scan(None, 1)
+        self.assertFalse(worker.queue)
+
+    def test_ready_reply_runs_before_discovery(self):
+        youtube = YouTube(1)
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        worker.queue["0"].update(action="REPLY", reason="ENGAGE", reply="درست می‌گی")
+        with patch.object(worker, "scan", side_effect=lambda *_: self.assertEqual(youtube.insert_calls, 1)):
+            worker.run()
+        self.assertEqual(worker.records["0"]["status"], "replied")
+
+    def test_audit_counts_youtube_coverage_without_writing_state_or_comments(self):
+        youtube = YouTube(2)
+        youtube.replies = [comment("from-channel", "owner"), comment("viewer-reply")]
+        worker = self.review(youtube)
+        worker.records["0"] = {"reply_id": "from-channel", "video": "video"}
+        self.state["analytics"] = {"videos": {"video": {"published_at": "2009-01-01T00:00:00Z"}}}
+        before = json.dumps(self.state, sort_keys=True)
+        with patch("builtins.print") as log:
+            cm.audit_comments(self.state, youtube)
+        result = json.loads(log.call_args_list[1].args[1])
+        self.assertEqual(result, {"age": "older", "videos": 1, "viewer_comments": 3,
+                                  "known_to_bot": 1, "confirmed_replies": 1, "incomplete": 0})
+        self.assertEqual(json.dumps(self.state, sort_keys=True), before)
+        self.assertEqual(youtube.insert_calls, 0)
 
     def test_partial_ai_reply_is_preserved_even_at_write_cap(self):
         youtube = YouTube(2)
