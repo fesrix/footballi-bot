@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 8
+- New web candidates: 10
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -26,7 +26,7 @@
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 7, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 29, 'missing_audio': 3}
+- Waiting by reason: {'telegram_rejected': 8, 'editorial_approval_missing': 4, 'quality_or_format_rejected': 29, 'missing_audio': 3}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -39,7 +39,7 @@
 - Discovered: 0 | Reviewed by AI: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - Errors: 0 | In queue: 0 | Threads awaiting a reply scan: 0
-- Archive pages processed: 3 | Read quota: 110 | Write quota: 150
+- Archive pages processed: 3 | Read quota: 116 | Write quota: 150
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-25 | Revision: da83426ab03bc961
