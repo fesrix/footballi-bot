@@ -3,7 +3,7 @@
 - Analytics window: 2026-08-28 → 2026-11-25
 - Tracked videos: 144
 - Queue size: 0
-- Uploads today: 5
+- Uploads today: 6
 
 ## Performance by category
 
@@ -18,17 +18,17 @@
 
 ## Last run
 
-- New web candidates: 4
-- New Instagram candidates: 0
+- New web candidates: 5
+- New Instagram candidates: 3
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 1 main, 4 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 1
-- Waiting by reason: {'telegram_rejected': 8, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 30, 'missing_audio': 3}
+- Telegram cards sent: 3
+- Waiting by reason: {'telegram_rejected': 8, 'editorial_approval_missing': 7, 'quality_or_format_rejected': 30, 'missing_audio': 3}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 1
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -39,7 +39,7 @@
 - Discovered: 0 | Reviewed by AI: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - Errors: 0 | In queue: 0 | Threads awaiting a reply scan: 0
-- Archive pages processed: 3 | Read quota: 128 | Write quota: 150
+- Archive pages processed: 3 | Read quota: 134 | Write quota: 150
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-25 | Revision: da83426ab03bc961
@@ -47,3 +47,4 @@
 - Candidates with an Analytics adjustment: 0
 - main: 20 mature samples, preferred Tehran times: default
 - short: 19 mature samples, preferred Tehran times: default
+- Published at 20:01 Tehran | Title style: direct | Queue factor: 1
