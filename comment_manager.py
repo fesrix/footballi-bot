@@ -22,6 +22,7 @@ WRITE_BUDGET = 2000
 RUN_SECONDS = 210
 REPLY_POLICY_VERSION = 2
 RECHECK_WINDOW_SECONDS = 30 * 24 * 60 * 60
+AUDIT_RECENT_SECONDS = 14 * 24 * 60 * 60
 REPLYABLE_REASONS = {"ENGAGE", "BANTER_KEEP", "CRITICISM_KEEP"}
 
 COMMENT_PROMPT = r"""
@@ -738,12 +739,12 @@ def audit_comments(state, youtube):
     known = set(records) | set(data.get("queue", {})) | set(state.get("deleted_comments", []))
     recorded_replies = {record["reply_id"] for record in records.values() if record.get("reply_id")}
     videos_with_replies = {record.get("video") for record in records.values() if record.get("reply_id")}
-    cutoff = time.time() - RECHECK_WINDOW_SECONDS
+    cutoff = time.time() - AUDIT_RECENT_SECONDS
     samples = {"recent": [], "older": []}
     for vid, video in state.get("analytics", {}).get("videos", {}).items():
         published = published_timestamp({"publishedAt": video.get("published_at")})
         count = video.get("metrics", {}).get("comments", 0)
-        if published is not None and (count or vid in videos_with_replies):
+        if published is not None:
             samples["recent" if published >= cutoff else "older"].append((vid in videos_with_replies, count, vid))
     owner = youtube.channels().list(part="id", mine=True).execute()["items"][0]["id"]
     for age, candidates in samples.items():
