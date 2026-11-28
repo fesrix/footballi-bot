@@ -727,7 +727,47 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1078228,
+      "published_at": null,
+      "discovered_at": 1795885290.016478,
+      "url": "https://footballi.net/video/1078228/%D8%AC%D8%B4%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C",
+      "title": "جشن هواداران و بازیکنان سپاهان بعد از پیروزی مقابل نساجی",
+      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | سپاهان,نساجی,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/28/tus-b4e1f78d-43e6-45a8-b2ae-61d7949bfdd8.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/GXKNRZrbI8qtWQ3nF1bqZuRz5fZ9AxRbFwbYdP6h.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1078228/%D8%AC%D8%B4%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1795885289.7499301,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1795885290.0165164,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هواداران",
+      "fixture_id": "eb6793c87b28548d",
+      "fixture_relation": "home_team",
+      "priority_until": "2026-11-29T03:00:00+03:30",
+      "home_team": "سپاهان",
+      "away_team": "نساجی مازندران",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-11-28T21:00:00+03:30"
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -1943,7 +1983,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1078228,
+  "max_seen_video_id": 1078236,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -24134,14 +24174,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-28T20:32:10.325197+03:30",
-    "new_web_candidates": 7,
+    "finished_at": "2026-11-28T17:31:18.897674+00:00",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -24154,31 +24194,7 @@
     },
     "learning": {
       "revision": "da83426ab03bc961",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "20:31"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 10,
-        "editorial_approval_missing": 5,
-        "quality_or_format_rejected": 31,
-        "missing_audio": 3
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 1,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1795885299.908767,
@@ -26880,6 +26896,10 @@
   },
   "last_successful_run_slot": 997714,
   "footballi_recent_publications": {
+    "1078236": 1795887076.3533165,
+    "1078234": 1795887076.3533165,
+    "1078232": 1795887076.3533165,
+    "1078231": 1795887076.3533165,
     "1078228": 1795885289.7499301,
     "1078227": 1795885289.7499301,
     "1078226": 1795885289.7499301,
@@ -26975,11 +26995,7 @@
     "1078053": 1795843886.466215,
     "1078046": 1795822293.118126,
     "1078045": 1795822293.118126,
-    "1078041": 1795820489.0712306,
-    "1078039": 1795818666.7274332,
-    "1078036": 1795816882.539104,
-    "1078035": 1795816882.539104,
-    "1078030": 1795816882.539104
+    "1078041": 1795820489.0712306
   },
   "live_fixtures": {
     "fixtures": [
@@ -26991,7 +27007,7 @@
         "kickoff_at": "2026-11-28T18:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-28T20:31:01.877164+03:30",
+        "fetched_at": "2026-11-28T21:00:48.196961+03:30",
         "parser_version": 1
       },
       {
@@ -27002,7 +27018,7 @@
         "kickoff_at": "2026-11-28T20:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-28T20:31:01.877164+03:30",
+        "fetched_at": "2026-11-28T21:00:48.196961+03:30",
         "parser_version": 1
       },
       {
@@ -27013,42 +27029,16 @@
         "kickoff_at": "2026-11-28T21:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-28T20:31:01.877164+03:30",
+        "fetched_at": "2026-11-28T21:00:48.196961+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-11-28T20:31:01.877164+03:30",
+    "fetched_at": "2026-11-28T21:00:48.196961+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1078228,
-      "published_at": null,
-      "discovered_at": 1795885290.016478,
-      "url": "https://footballi.net/video/1078228/%D8%AC%D8%B4%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C",
-      "title": "جشن هواداران و بازیکنان سپاهان بعد از پیروزی مقابل نساجی",
-      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | سپاهان,نساجی,لیگ برتر ایران",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/28/tus-b4e1f78d-43e6-45a8-b2ae-61d7949bfdd8.mp4",
-      "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/GXKNRZrbI8qtWQ3nF1bqZuRz5fZ9AxRbFwbYdP6h.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1078228/%D8%AC%D8%B4%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C",
-      "source_published_at": null,
-      "source_first_seen_at": 1795885289.7499301,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1795885290.0165164,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 1078225,
       "published_at": null,
@@ -28925,7 +28915,7 @@
         "result": "رد شد."
       },
       "footballi:1078228": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "7fec6ea3dec568acd68605c86a5a5596",
         "generation": 1,
@@ -28941,17 +28931,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1795887045.292354,
     "keyboard_codes": [
       "7FEC6EA3DEC5"
     ],
-    "receipts": {
-      "129": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
@@ -29579,7 +29567,11 @@
     "footballi:1078226": "excluded_content",
     "footballi:1078224": "excluded_content",
     "footballi:1078223": "excluded_content",
-    "footballi:1078221": "excluded_content"
+    "footballi:1078221": "excluded_content",
+    "footballi:1078236": "excluded_content",
+    "footballi:1078234": "excluded_content",
+    "footballi:1078232": "excluded_content",
+    "footballi:1078231": "excluded_content"
   },
   "editorial_review_migration": 1
 }
