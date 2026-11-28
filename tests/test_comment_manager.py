@@ -229,7 +229,8 @@ class CommentReviewTests(unittest.TestCase):
         youtube.replies = [comment("from-channel", "owner"), comment("viewer-reply")]
         worker = self.review(youtube)
         worker.records["0"] = {"reply_id": "from-channel", "video": "video"}
-        self.state["analytics"] = {"videos": {"video": {"published_at": "2009-01-01T00:00:00Z"}}}
+        fifteen_days_ago = datetime.fromtimestamp(time.time() - 15 * 24 * 60 * 60, timezone.utc)
+        self.state["analytics"] = {"videos": {"video": {"published_at": fifteen_days_ago.isoformat()}}}
         before = json.dumps(self.state, sort_keys=True)
         with patch("builtins.print") as log:
             cm.audit_comments(self.state, youtube)
