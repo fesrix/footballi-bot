@@ -23981,7 +23981,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-28T13:01:39.084610+00:00",
+    "finished_at": "2026-11-28T16:32:16.247369+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -24002,6 +24002,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 7,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 24,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1795836705.013806,
@@ -26655,32 +26673,46 @@
         "hash": "5025d6ac8dc595560244144a873d89ba7d330ff44845936316b97938b08fedb3",
         "reviewed_at": 1795869086,
         "has_replied": true
+      },
+      "Ugzvwd0rMsspTXipiQt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5a70a0e12280cbfc0f925ff8d7c7e510fc0de8a2ede606f3b3f4a0706bcd7f5a",
+        "reviewed_at": 1795870943,
+        "has_replied": false
+      },
+      "UgxEayebmv8ei-0_zrN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a609a94689c3b65fba92422500ef3cdf9a5d38877554db273fd4dbd107bf64fe",
+        "reviewed_at": 1795870943,
+        "has_replied": false
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-28",
-      "read": 78,
+      "read": 86,
       "write": 150
     },
     "last_run": {
       "discovered": 2,
       "reviewed": 2,
-      "reviewed_no_reply": 1,
-      "replied": 1,
+      "reviewed_no_reply": 2,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "archive_pages": 3,
       "remaining": 0,
       "reply_threads_remaining": 0,
-      "read_units": 78,
+      "read_units": 86,
       "write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "archive_token": null
   },
-  "last_successful_run_slot": 997705,
+  "last_successful_run_slot": 997706,
   "footballi_recent_publications": {
     "1078130": 1795870895.3349726,
     "1078127": 1795870895.3349726,
@@ -26908,7 +26940,8 @@
       "discovery_timestamp": 1795870898.3098555,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1078111,
@@ -28386,14 +28419,17 @@
         "generation": 1,
         "sha256": "84e2f0857e63b1b95e6eaa341089904789b804d615f445621aee554469da014b",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nگفت و گو با سه بانوی استقلالی: پرسپولیسی‌ها با پلی استیشن در آسیا بازی کنند\nhttps://footballi.net/video/1078127/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B3%D9%87-%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D9%87%D8%A7-%D8%A8%D8%A7-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86-%D8%AF%D8%B1-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D9%86%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 237 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت و گو با سه بانوی استقلالی: پرسپولیسی‌ها با پلی استیشن در آسیا بازی کنند\nhttps://footballi.net/video/1078127/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B3%D9%87-%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D9%87%D8%A7-%D8%A8%D8%A7-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86-%D8%AF%D8%B1-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D9%86%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 237 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 103
       }
     },
     "updated_at": 1795836645.1468337,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "3A0185A94F18"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
