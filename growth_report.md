@@ -10,7 +10,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 33 | 101121 | 21477.0 | 188 |
-| VIDEO | 84 | 93490 | 181131.0 | 243 |
+| VIDEO | 84 | 93491 | 181131.0 | 243 |
 | SUMMARY | 19 | 42752 | 154530.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 4 | 759 | 2287.0 | 5 |
@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 3
+- New web candidates: 2
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 95
-- Kept without reply: 89 | Replied: 6 | Removed: 1
-- In queue: 174 | Recheck items queued: 174 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Discovered: 1 | New or edited comments reviewed: 0 | Rechecked: 96
+- Kept without reply: 92 | Replied: 4 | Removed: 0
+- In queue: 79 | Recheck items queued: 78 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 260 | Write quota: 650
+- Archive pages processed: 3 | Read quota: 304 | Write quota: 850
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-25 | Revision: da83426ab03bc961
