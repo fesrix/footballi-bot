@@ -3,7 +3,7 @@
 - Analytics window: 2026-08-29 → 2026-11-26
 - Tracked videos: 153
 - Queue size: 0
-- Uploads today: 6
+- Uploads today: 7
 
 ## Performance by category
 
@@ -18,17 +18,17 @@
 
 ## Last run
 
-- New web candidates: 6
-- New Instagram candidates: 1
+- New web candidates: 3
+- New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 3 main, 3 Shorts, 0 priority highlights
+- Published this run: 0 main, 1 Shorts, 0 priority highlights
+- Published today by format: 3 main, 4 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 1
-- Waiting by reason: {'telegram_rejected': 14, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 34, 'missing_audio': 3}
+- Telegram cards sent: 0
+- Waiting by reason: {'telegram_rejected': 14, 'editorial_approval_missing': 4, 'quality_or_format_rejected': 34, 'missing_audio': 3}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 1
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 2 | New or edited comments reviewed: 2 | Rechecked: 0
-- Kept without reply: 2 | Replied: 0 | Removed: 0
+- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 1
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 161 | Write quota: 500
+- Archive pages processed: 1 | Read quota: 168 | Write quota: 550
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-26 | Revision: da83426ab03bc961
@@ -48,3 +48,4 @@
 - Candidates with an Analytics adjustment: 0
 - main: 20 mature samples, preferred Tehran times: default
 - short: 19 mature samples, preferred Tehran times: default
+- Published at 21:31 Tehran | Title style: direct | Queue factor: 1
