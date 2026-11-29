@@ -26276,7 +26276,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-29T09:31:11.696038+00:00",
+    "finished_at": "2026-11-29T13:01:39.601267+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -26297,6 +26297,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 12,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 34,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1795935698.963052,
@@ -29699,12 +29717,20 @@
         "reviewed_at": 1795942891,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxGr_0gUaH1AaVu1Dx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "14e6d51de8c46f33de6b7f291e54862045a071b4989fbc736e5a07ab5428b690",
+        "reviewed_at": 1795944704,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-29",
-      "read": 26,
+      "read": 34,
       "write": 50
     },
     "last_run": {
@@ -29722,15 +29748,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 26,
+      "read_units": 34,
       "write_units": 50
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997746,
+  "last_successful_run_slot": 997747,
   "footballi_recent_publications": {
     "1078361": 1795942885.39174,
     "1078360": 1795941076.3465414,
@@ -32070,14 +32096,17 @@
         "generation": 1,
         "sha256": "bcc1495894f11eb01f17202a3b773177fc9a9431de884d58c26f009157b2c2bf",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nHAVAL H9\nhttps://www.instagram.com/p/DgURnnhg9E7/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1795936920.0\nشورت | 22 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nHAVAL H9\nhttps://www.instagram.com/p/DgURnnhg9E7/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1795936920.0\nشورت | 22 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 160
       }
     },
     "updated_at": 1795935653.094371,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "F71F8CAB18C3"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
