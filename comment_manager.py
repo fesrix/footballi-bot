@@ -9,7 +9,7 @@ import requests
 from datetime import datetime
 from googleapiclient.errors import HttpError
 
-from config import PROTO
+from config import ARVAN_BASE_URL, PROTO
 from footballi_uploader import (get_authenticated_service, load_history, save_history,
                                 get_quota_reset_key)
 
@@ -23,6 +23,8 @@ RUN_SECONDS = 210
 REPLY_POLICY_VERSION = 2
 RECHECK_WINDOW_SECONDS = 30 * 24 * 60 * 60
 AUDIT_RECENT_SECONDS = 14 * 24 * 60 * 60
+ARVAN_ECONOMY_MODELS = ("Gemini-2.5-Flash-lite", "GPT-4o-mini", "GPT-4.1-Nano")
+UNAVAILABLE_PROVIDER_STATUSES = {401, 403, 404, 429}
 REPLYABLE_REASONS = {"ENGAGE", "BANTER_KEEP", "CRITICISM_KEEP"}
 
 COMMENT_PROMPT = r"""
@@ -210,7 +212,7 @@ def _parse_ai_json(text: str) -> dict:
     return {}
 
 
-def ai_evaluate_comments(comments_batch: list, deadline: float) -> dict:
+def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set[str] | None = None) -> dict:
     if not comments_batch:
         return {}
 
@@ -227,6 +229,9 @@ def ai_evaluate_comments(comments_batch: list, deadline: float) -> dict:
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     arvan_key = os.environ.get("ARVAN_API_KEY", "").strip()
+    arvan_base = (os.environ.get("ARVAN_BASE_URL", "").strip() or ARVAN_BASE_URL).rstrip("/")
+    if unavailable is None:
+        unavailable = set()
     pending = {str(item["index"]): item for item in payload_items}
     decisions = {}
 
@@ -245,9 +250,9 @@ def ai_evaluate_comments(comments_batch: list, deadline: float) -> dict:
             return None
         return requests.post(url, timeout=min(12, remaining / 2), **kwargs)
 
-    if gemini_key:
+    if gemini_key and "Gemini" not in unavailable:
         try:
-            g_url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key={gemini_key}"
+            g_url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent"
             body = {
                 "systemInstruction": {"parts": [{"text": COMMENT_PROMPT}]},
                 "contents": [{"role": "user", "parts": [{"text": json.dumps(payload_items, ensure_ascii=False)}]}],
@@ -257,19 +262,28 @@ def ai_evaluate_comments(comments_batch: list, deadline: float) -> dict:
                     "responseMimeType": "application/json",
                 },
             }
-            resp = post(g_url, json=body)
+            resp = post(g_url, headers={"x-goog-api-key": gemini_key}, json=body)
             if resp is not None:
                 if resp.status_code == 200:
                     collect(resp.json()["candidates"][0]["content"]["parts"][0]["text"], "Gemini")
                 else:
                     print(f"[COMMENT-WARN] Gemini: HTTP {resp.status_code}")
+                    if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
+                        unavailable.add("Gemini")
         except Exception as exc:
             print(f"[COMMENT-WARN] Gemini: {type(exc).__name__}")
 
-    if arvan_key:
-        for model_name in ["Gemini-2.5-Flash-lite", "GPT-4o-mini", "GPT-4.1-Nano"]:
+    if arvan_key and "Arvan" not in unavailable and pending:
+        if not arvan_base.startswith(PROTO):
+            print("[COMMENT-WARN] ARVAN_BASE_URL must use HTTPS.")
+            unavailable.add("Arvan")
+            return decisions
+        for model_name in ARVAN_ECONOMY_MODELS:
             if not pending:
                 break
+            model_label = f"Arvan {model_name}"
+            if model_label in unavailable:
+                continue
             try:
                 body = {
                     "model": model_name,
@@ -281,18 +295,24 @@ def ai_evaluate_comments(comments_batch: list, deadline: float) -> dict:
                     "max_completion_tokens": max(1024, 256 * len(pending)),
                 }
                 resp = post(
-                    f"{PROTO}ai.najafivip.ir/v1/chat/completions",
+                    f"{arvan_base}/chat/completions",
                     headers={"Authorization": f"Bearer {arvan_key}", "Content-Type": "application/json"},
+                    allow_redirects=False,
                     json=body,
                 )
                 if resp is None:
                     break
                 if resp.status_code == 200:
-                    collect(resp.json()["choices"][0]["message"]["content"], model_name)
+                    collect(resp.json()["choices"][0]["message"]["content"], model_label)
                 else:
-                    print(f"[COMMENT-WARN] {model_name}: HTTP {resp.status_code}")
+                    print(f"[COMMENT-WARN] {model_label}: HTTP {resp.status_code}")
+                    if resp.status_code == 401:
+                        unavailable.add("Arvan")
+                        break
+                    if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
+                        unavailable.add(model_label)
             except Exception as exc:
-                print(f"[COMMENT-WARN] {model_name}: {type(exc).__name__}")
+                print(f"[COMMENT-WARN] {model_label}: {type(exc).__name__}")
 
     return decisions
 
@@ -347,6 +367,7 @@ class CommentReview:
         self.stats = dict.fromkeys(("discovered", "reviewed", "rechecked", "reviewed_no_reply",
                                     "replied", "deleted", "errors", "retries", "archive_pages"), 0)
         self.deferred = set()
+        self.unavailable_ai = set()
         self.reset = get_quota_reset_key()
         self.quota = self.data.get("quota")
         if not self.quota or self.quota.get("date") != self.reset:
@@ -572,7 +593,7 @@ class CommentReview:
             title_map = {item["id"]: item["snippet"].get("title") for item in titles.get("items", [])}
             for comment in batch:
                 comment["video_title"] = title_map.get(comment["video"]) or "ویدیوی فوتبال ایران"
-            decisions = ai_evaluate_comments(batch, self.deadline)
+            decisions = ai_evaluate_comments(batch, self.deadline, self.unavailable_ai)
             valid_count = 0
             for index, comment in enumerate(batch):
                 cid = comment["comment_id"]

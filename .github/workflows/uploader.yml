@@ -163,6 +163,7 @@ jobs:
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_BASE_URL: ${{ vars.ARVAN_BASE_URL || 'https://ai.najafivip.ir/v1' }}
           ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
         run: timeout --kill-after=5s 235s python -u comment_manager.py
 
