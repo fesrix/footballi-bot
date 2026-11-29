@@ -26276,7 +26276,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-29T17:31:36.507389+00:00",
+    "finished_at": "2026-11-29T21:02:23.647167+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -26297,6 +26297,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 14,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 34,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1795935698.963052,
@@ -29939,38 +29957,54 @@
         "policy_version": 2,
         "reply_id": "UgyADGAseqTj9SuEOcJ4AaABAg.AdnoSdj7796AdnpGfT_O78",
         "video": "h9Pkue6CZrE"
+      },
+      "UgyLaUsLkU2N5wF_oXF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3785740d109dd0f91f34cdaf31b62283da391e6a2267396afa5c783b73e9ca9d",
+        "reviewed_at": 1795973548,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgySS5MeA1O3vCbCOUl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "5fbfce657630fa9257157ec021111364e6f8967d402b7cbaded896974d6584aa",
+        "reviewed_at": 1795973548,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-29",
-      "read": 153,
+      "read": 161,
       "write": 500
     },
     "last_run": {
       "discovered": 2,
       "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
-      "replied": 1,
+      "reviewed_no_reply": 2,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 153,
+      "read_units": 161,
       "write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWsxNlozZE5lbWN4VFVSSk5VMTZSWE5OVkdNMVRrUk5lazlFUVhwUFJGVjNUV3ByZWsxVGQybFdWMlEwWVZSR2NHUldhSEpQU0dOMFZGZFdjRkpFWkZsaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2NFMVhiREZYUjNNMFpIa3hUbHBYYkVWT01XaHpUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997762,
+  "last_successful_run_slot": 997763,
   "footballi_recent_publications": {
     "1078479": 1795973492.3989775,
     "1078478": 1795973492.3989775,
@@ -32394,14 +32428,17 @@
         "generation": 1,
         "sha256": "8ecc9eb79b3b116f6eac4a991215ceabb4e58e8da6589607a236cf9c28f7e307",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدست به کمر و ایستاده؛\nhttps://www.instagram.com/p/DgUjTUGAW9I/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1795945994.0\nشورت | 42 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدست به کمر و ایستاده؛\nhttps://www.instagram.com/p/DgUjTUGAW9I/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1795945994.0\nشورت | 42 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 170
       }
     },
     "updated_at": 1795964458.8397446,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "BC6EEFC316C9"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
