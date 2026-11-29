@@ -176,6 +176,29 @@ class CommentReviewTests(unittest.TestCase):
         inputs = [json.loads(call.kwargs["json"]["messages"][1]["content"]) for call in post.call_args_list[1:]]
         self.assertEqual([[item["index"] for item in payload] for payload in inputs], [[1, 2, 3], [1, 3], [3]])
 
+    def test_unavailable_providers_use_arvan_economy_models_at_the_configured_url(self):
+        batch = [{"video_title": "Footballi", "author": "Viewer", "text": "Test"}]
+        valid = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}
+        arvan_result = {"choices": [{"message": {"content": json.dumps({"0": valid})}}]}
+        success = SimpleNamespace(status_code=200, json=lambda: arvan_result)
+        responses = [SimpleNamespace(status_code=404), SimpleNamespace(status_code=429), success, success]
+        unavailable = set()
+        with patch.dict(cm.os.environ, {
+            "GEMINI_API_KEY": "fake-gemini", "ARVAN_API_KEY": "fake-arvan", "ARVAN_BASE_URL": "https://arvan.example/v1/",
+        }):
+            with patch.object(cm.requests, "post", side_effect=responses) as post:
+                for _ in range(2):
+                    self.assertEqual(
+                        cm.ai_evaluate_comments(batch, time.monotonic() + 210, unavailable), {"0": valid},
+                    )
+        direct, *fallbacks = post.call_args_list
+        self.assertEqual(direct.kwargs["headers"], {"x-goog-api-key": "fake-gemini"})
+        self.assertNotIn("fake-gemini", direct.args[0])
+        self.assertEqual([call.args[0] for call in fallbacks], ["https://arvan.example/v1/chat/completions"] * 3)
+        self.assertEqual([call.kwargs["json"]["model"] for call in fallbacks],
+                         ["Gemini-2.5-Flash-lite", "GPT-4o-mini", "GPT-4o-mini"])
+        self.assertTrue(all(call.kwargs["headers"]["Authorization"] == "Bearer fake-arvan" for call in fallbacks))
+
     def test_rollout_rechecks_recent_skips_once_without_retroactive_deletion(self):
         youtube = YouTube(5)
         worker = self.review(youtube)
