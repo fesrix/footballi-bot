@@ -3,7 +3,7 @@
 - Analytics window: 2026-08-28 → 2026-11-25
 - Tracked videos: 147
 - Queue size: 0
-- Uploads today: 0
+- Uploads today: 1
 
 ## Performance by category
 
@@ -21,15 +21,21 @@
 - New web candidates: 0
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 0 main, 0 Shorts, 0 priority highlights
+- Published this run: 1 main, 0 Shorts, 0 priority highlights
+- Published today by format: 1 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 10, 'editorial_approval_missing': 12, 'quality_or_format_rejected': 33, 'missing_audio': 3}
+- Waiting by reason: {'telegram_rejected': 10, 'editorial_approval_missing': 11, 'quality_or_format_rejected': 33, 'missing_audio': 3}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 1
 - Direct-link uploads: 0
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open vYkdhCcuYK8 in Studio](https://studio.youtube.com/video/vYkdhCcuYK8/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -40,7 +46,7 @@
 - Kept without reply: 1 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 438 | Write quota: 1450
+- Archive pages processed: 3 | Read quota: 446 | Write quota: 1450
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-25 | Revision: da83426ab03bc961
@@ -48,3 +54,4 @@
 - Candidates with an Analytics adjustment: 0
 - main: 20 mature samples, preferred Tehran times: default
 - short: 19 mature samples, preferred Tehran times: default
+- Published at 08:01 Tehran | Title style: direct | Queue factor: 1
