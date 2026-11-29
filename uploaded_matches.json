@@ -24183,7 +24183,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-29T01:01:32.778142+00:00",
+    "finished_at": "2026-11-29T04:33:16.198573+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 6,
     "rejected_by_reason": {},
@@ -24204,6 +24204,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 8,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 10,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 32,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1795885299.908767,
@@ -27342,21 +27360,45 @@
         "policy_version": 2,
         "reply_id": "Ugz8zTI3VpKpR3f00xh4AaABAg.AdlWucIIvZZAdm2xuAR0Qe",
         "video": "6x1xTAsYM3o"
+      },
+      "UgybLiu58D9EoeNog1B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "47bd7e98770c2b7c569f81b4994bf895905dc3106d29a315641c2d46fcf49fdf",
+        "reviewed_at": 1795914201,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy8QBDIBDLHmjnFRV14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "499a57ba2495c85a95ad34b2066f1ac4fd8aa119ea79181b7dbc759deb7de134",
+        "reviewed_at": 1795914201,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx1JKsda3FR4qhRKFB4AaABAg": {
+        "status": "deleted",
+        "reason": "POLITICAL_SLOGAN",
+        "hash": "25fc1115de9e3147e058341de38b25f6697e6f5e7c83ab24a73acdf3ee76ade2",
+        "reviewed_at": 1795914202,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-28",
-      "read": 376,
-      "write": 1200
+      "read": 385,
+      "write": 1250
     },
     "last_run": {
       "discovered": 3,
       "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 3,
-      "deleted": 0,
+      "reviewed_no_reply": 2,
+      "replied": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "archive_pages": 3,
@@ -27365,15 +27407,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 376,
-      "write_units": 1200
+      "read_units": 385,
+      "write_units": 1250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997729,
+  "last_successful_run_slot": 997730,
   "footballi_recent_publications": {
     "1078348": 1795914089.834405,
     "1078346": 1795914089.834405,
@@ -29731,14 +29773,24 @@
         "generation": 1,
         "sha256": "c2dc1035941d895b02c705c67f07bc2f269368f5bf1983bcc475f488a00fbef5",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nچیا فوادی: دستمزد فعلی داوران ایرانی لیگ برتر در شان آنها نیست!\nhttps://www.instagram.com/p/DgTTu8pgE83/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1795904282.0\nشورت | 175 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nچیا فوادی: دستمزد فعلی داوران ایرانی لیگ برتر در شان آنها نیست!\nhttps://www.instagram.com/p/DgTTu8pgE83/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1795904282.0\nشورت | 175 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 139
       }
     },
     "updated_at": 1795887045.292354,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "AEFC9466F858",
+      "EF24D03141F6",
+      "744BFD4A96E5",
+      "6E813B4332D8",
+      "4C5A58329282",
+      "0F97FE48A694",
+      "1EC3FD09F669",
+      "90A161FF8759"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 8
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
