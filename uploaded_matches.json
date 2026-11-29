@@ -1999,7 +1999,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1078487,
+  "max_seen_video_id": 1078490,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -26326,14 +26326,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-29T21:31:44.181734+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-11-29T21:46:35.178149+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -26346,13 +26346,7 @@
     },
     "learning": {
       "revision": "da83426ab03bc961",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "21:31"
-    },
-    "publication_routes": {
-      "telegram_review": 1
+      "changes": []
     },
     "telegram_proposals": {
       "sent": 0,
@@ -30042,34 +30036,35 @@
     "threads": {},
     "quota": {
       "date": "2026-11-29",
-      "read": 168,
+      "read": 174,
       "write": 550
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 168,
+      "read_units": 174,
       "write_units": 550
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWsxNlRURk9hbGt6VGtSak1FMUVUWE5OVkdNMVRrUk5lazE2VlRKT2FtTXdUbnBSZDAxNWQybFdWMlEwVDBkWk1GVnNUbHBsVjFwSFZUSXhTVmxVWkVsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pObk5GcHFVbE5WTVd3MVdtdGFWR0pWYUdoT01HY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 997764,
   "footballi_recent_publications": {
+    "1078490": 1795976192.9208958,
     "1078487": 1795975276.5853357,
     "1078486": 1795975276.5853357,
     "1078484": 1795975276.5853357,
@@ -30168,12 +30163,11 @@
     "1078282": 1795894267.5455492,
     "1078275": 1795892484.4852703,
     "1078274": 1795892484.4852703,
-    "1078273": 1795892484.4852703,
-    "1078267": 1795890675.9537325
+    "1078273": 1795892484.4852703
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-11-29T21:30:55.498849+03:30",
+    "fetched_at": "2026-11-29T21:46:11.056387+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -32474,13 +32468,13 @@
     },
     "updated_at": 1795976168.0029025,
     "keyboard_codes": [],
-    "receipts": {
-      "175": "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."
-    },
+    "receipts": {},
     "link_requests": {
       "footballi:1078434": {
         "url": "https://footballi.net/video/1078434",
-        "message_id": 175
+        "message_id": 175,
+        "last_reason": "صفحه یا فایل منبع فعلاً در دسترس نیست. دوباره تلاش می‌شود.",
+        "retry_at": 1795977694.1636367
       }
     },
     "keyboard_waiting": 0
@@ -33228,7 +33222,8 @@
     "footballi:1078472": "excluded_content",
     "footballi:1078487": "excluded_content",
     "footballi:1078486": "excluded_content",
-    "footballi:1078484": "excluded_content"
+    "footballi:1078484": "excluded_content",
+    "footballi:1078490": "excluded_content"
   },
   "editorial_review_migration": 1
 }
