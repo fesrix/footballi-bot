@@ -53,7 +53,7 @@ def build_report(state: dict) -> str:
     for label, key in (("Published this run", "uploads"), ("Published today by format", "daily_uploads")):
         counts = run.get(key)
         if counts:
-            lines.append(f"- {label}: {counts['main']} main, {counts['short']} Shorts, "
+            lines.append(f"- {label}: {counts.get('main', 0)} main, {counts.get('short', 0)} Shorts, "
                          f"{counts['priority_summaries']} priority highlights")
     if run.get("media_retries"):
         lines.append(f"- Retained media failures: {run['media_retries']}")
