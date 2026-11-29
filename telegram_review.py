@@ -147,11 +147,15 @@ class TelegramReview:
         previous = review["items"].get(key)
         if previous and not previous["preview"] and previous["status"] not in {"waiting", "file_changed", "rejected"}:
             return previous.get("result") or "این ویدیو قبلاً بررسی شده است."
-        requests = review.setdefault("link_requests", {})
-        if key in requests:
-            return "این لینک از قبل در صف بررسی است."
         url = urlsplit(link)._replace(query="", fragment="").geturl()
+        requests = review.setdefault("link_requests", {})
+        pending = requests.get(key)
+        if pending and pending["url"] == url and not pending.get("last_reason"):
+            return "این لینک از قبل در صف بررسی است."
         requests[key] = {"url": url, "message_id": message_id}
+        if pending:
+            review.get("receipts", {}).pop(str(pending["message_id"]), None)
+            return "لینک صف به‌روزرسانی شد. پس از بررسی فایل، نتیجه را همین‌جا می‌فرستم."
         return "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."
 
     def decide(self, review, callback):

@@ -304,6 +304,48 @@ class TelegramReviewTests(unittest.TestCase):
         self.reviewer.register_link(self.state, "https://footballi.net.evil.test/video/1234", 143)
         self.assertFalse(telegram.review_state(self.state).get("link_requests"))
 
+    def test_corrected_telegram_link_replaces_failed_request_and_resumes_preparation(self):
+        review = telegram.review_state(self.state)
+        wrong_url = "https://footballi.net/video/1234"
+        self.reviewer.register_link(self.state, wrong_url, 150)
+        with patch.object(uploader, "extract_video_page_details", return_value=None):
+            self.assertEqual(uploader.prepare_telegram_link_requests(
+                self.reviewer, self.state, str(self.path.parent), time.monotonic() + 300,
+            ), [])
+        self.assertGreater(review["link_requests"][self.key]["retry_at"], time.time())
+        self.assertIn("150", review["receipts"])
+
+        corrected_url = self.source["url"]
+        update = {"update_id": 84, "message": {"from": {"id": 8},
+                  "chat": {"id": 8, "type": "private"}, "message_id": 151, "text": corrected_url}}
+        with patch.object(self.reviewer, "call", return_value=[update]):
+            self.reviewer.poll(self.state, Mock())
+        self.assertEqual(review["link_requests"], {self.key: {"url": corrected_url, "message_id": 151}})
+        self.assertNotIn("150", review["receipts"])
+        self.assertIn("به‌روزرسانی شد", review["receipts"]["151"])
+
+        self.path.with_name("telegram-request.mp4").write_bytes(self.path.read_bytes())
+        with patch.object(uploader, "extract_video_page_details", return_value=self.source) as fetch, \
+             patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1280, 720, 240)):
+            prepared = uploader.prepare_telegram_link_requests(
+                self.reviewer, self.state, str(self.path.parent), time.monotonic() + 300,
+            )
+        fetch.assert_called_once_with(corrected_url, allow_existing=True)
+        self.assertEqual(len(prepared), 1)
+        self.assertEqual(review["link_requests"], {})
+        self.assertEqual(review["items"][self.key]["request_message_id"], 151)
+
+    def test_same_link_is_a_duplicate_until_its_first_failure(self):
+        review = telegram.review_state(self.state)
+        url = self.source["url"]
+        self.reviewer.register_link(self.state, url, 152)
+        self.assertIn("از قبل", self.reviewer.register_link(self.state, url + "?tracking=1", 153))
+        self.assertEqual(review["link_requests"][self.key]["message_id"], 152)
+        review["link_requests"][self.key].update(last_reason="unavailable", retry_at=time.time() + 600)
+        self.assertIn("به‌روزرسانی شد", self.reviewer.register_link(self.state, url, 154))
+        self.assertEqual(review["link_requests"][self.key], {"url": url, "message_id": 154})
+
     def test_only_direct_link_allows_blocked_content_and_can_replace_rejection(self):
         self.reviewer.decide(telegram.review_state(self.state), self.callback("r"))
         self.reviewer.register_link(self.state, self.source["url"], 144)
