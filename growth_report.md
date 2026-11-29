@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-08-28 → 2026-11-25
+- Analytics window: 2026-08-29 → 2026-11-26
 - Tracked videos: 153
 - Queue size: 0
 - Uploads today: 6
@@ -9,16 +9,16 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 36 | 101121 | 21477.0 | 188 |
-| VIDEO | 87 | 93491 | 181131.0 | 243 |
-| SUMMARY | 19 | 42752 | 154530.0 | 81 |
+| SHORTS | 36 | 113637 | 29155.0 | 221 |
+| VIDEO | 87 | 93584 | 181267.0 | 243 |
+| SUMMARY | 19 | 42852 | 154662.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 4 | 759 | 2287.0 | 5 |
-| POSHTE_KHAT | 4 | 590 | 948.0 | 2 |
+| VIDEOCAST | 4 | 1918 | 5605.0 | 9 |
+| POSHTE_KHAT | 4 | 603 | 1094.0 | 3 |
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -26,7 +26,7 @@
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 12, 'editorial_approval_missing': 4, 'quality_or_format_rejected': 33, 'missing_audio': 3}
+- Waiting by reason: {'telegram_rejected': 12, 'editorial_approval_missing': 4, 'quality_or_format_rejected': 34, 'missing_audio': 3}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,14 +36,14 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 3 | New or edited comments reviewed: 3 | Rechecked: 0
-- Kept without reply: 1 | Replied: 2 | Removed: 0
+- Discovered: 5 | New or edited comments reviewed: 5 | Rechecked: 0
+- Kept without reply: 4 | Replied: 1 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 499 | Write quota: 1600
+- Archive pages processed: 3 | Read quota: 10 | Write quota: 50
 
 ## Publishing decisions from Analytics
-- Data through: 2026-11-25 | Revision: da83426ab03bc961
+- Data through: 2026-11-26 | Revision: da83426ab03bc961
 - Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 20 mature samples, preferred Tehran times: default
