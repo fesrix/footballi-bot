@@ -14,6 +14,8 @@ from programme_hold import blocked_programme, _text_values
 
 APPROVALS = Path(__file__).with_name("approved_originals.json")
 ARCHIVED_REASONS = {"excluded_content", "excluded_programme"}
+EDITORIAL_REVIEW_MIGRATION = 2
+FOOTBALLI_DEFAULT_KEYWORDS = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
 EDITORIAL_TOPICS = (
     ("fan", r"هوادار(?:ان|ی)?|تماشاگر(?:ان)?|روی سکوها|جو ورزشگاه|روی سکو"),
     ("matchday", r"حواشی|حاشیه های (?:قبل|بعد|بازی|مسابقه)|پیش بازی|(?:قبل|بعد|پیش|پس) از (?:بازی|مسابقه|دیدار)"),
@@ -87,12 +89,33 @@ def load_approvals():
     return approvals
 
 
+def review_source_tags(candidate):
+    """Drop the shared site keywords while retaining video-specific tags."""
+    from scrapers import normalize_persian
+
+    tags = candidate.get("source_tags")
+    key = source_key(candidate.get("source_url") or candidate.get("url"))
+    if not key.startswith("footballi:"):
+        return tags
+    default = normalize_persian(FOOTBALLI_DEFAULT_KEYWORDS).replace(" ", "")
+
+    def is_default(value):
+        return (isinstance(value, str)
+                and normalize_persian(value).replace("،", ",").replace(" ", "") == default)
+
+    if isinstance(tags, list):
+        return [tag for tag in tags if not is_default(tag)]
+    return "" if is_default(tags) else tags
+
+
 def prohibited(candidate, *extra):
     from scrapers import is_match_broadcast_footage, normalize_persian
 
     fields = {k: v for k, v in candidate.items() if k not in {
         "category", "priority_reason", "programme_hold", "originals_decision"
     }}
+    if "source_tags" in fields:
+        fields["source_tags"] = review_source_tags(candidate)
     editorial = editorial_review_topic(candidate)
     if candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"} or (
             candidate.get("category") == "SUMMARY" and not editorial):
@@ -133,6 +156,8 @@ def audit_with_ai(candidate, final, evidence, *, screening=False):
     key = os.getenv("GEMINI_API_KEY", "").strip()
     fallback_key = os.getenv("ARVAN_API_KEY", "").strip()
     payload = {k: candidate[k] for k in ("title", "description", "source_tags", "source_metadata") if k in candidate}
+    if "source_tags" in payload:
+        payload["source_tags"] = review_source_tags(candidate)
     payload.update(final=final, production_evidence=evidence)
     task = (
         "Screen for evidence that this is likely a Footballi production worth sending for human review. "
@@ -249,10 +274,10 @@ def repartition_queue(state, candidates=(), *, approvals=None, rejected=()):
 
 
 def reconsider_recent_exclusions(state, now):
-    """Revisit one bounded set of recent URLs classified before editorial context was recognized."""
-    if state.get("editorial_review_migration"):
+    """Revisit a bounded set of recent URLs after an editorial rule change."""
+    if state.get("editorial_review_migration", 0) >= EDITORIAL_REVIEW_MIGRATION:
         return 0
-    state["editorial_review_migration"] = 1
+    state["editorial_review_migration"] = EDITORIAL_REVIEW_MIGRATION
     recent = state.get("footballi_recent_publications", {})
     exclusions = state.get("originals_exclusions", {})
     keys = [f"footballi:{identifier}" for identifier, seen_at in recent.items()
