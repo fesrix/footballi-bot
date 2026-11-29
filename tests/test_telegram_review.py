@@ -409,9 +409,11 @@ class TelegramReviewTests(unittest.TestCase):
         for programme, name in (("VIDEOCAST", "ویدیوکست"), ("POSHTE_KHAT", "پشت خط")):
             for short in (False, True):
                 self.state["telegram_review"]["items"].clear()
-                self.source.update(title=f"گفتگو | {name}", source_published_at=time.time() - 60)
+                self.source.update(title=f"{name} / گفتگوی این قسمت", source_published_at=time.time() - 60)
                 self.state["originals_waiting"] = [
-                    {**self.source, "originals_decision": "editorial_approval_missing"}
+                    {**self.source, "originals_decision": "editorial_approval_missing"},
+                    {**self.source, "url": "https://footballi.net/video/5678/report",
+                     "title": "گزارش اختصاصی از تمرین", "originals_decision": "editorial_approval_missing"},
                 ]
                 dimensions = (1080, 1920, 90) if short else (1920, 1080, 240)
                 with patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]), \
@@ -421,7 +423,7 @@ class TelegramReviewTests(unittest.TestCase):
                      patch.object(policy, "file_sha256", return_value=self.card["sha256"]), \
                      patch.object(telegram, "checkpoint"), patch.object(self.reviewer, "send_card") as send:
                     self.assertEqual(uploader.propose_telegram_reviews(
-                        self.reviewer, self.state, str(self.path.parent), time.monotonic() + 180), 1)
+                        self.reviewer, self.state, str(self.path.parent), time.monotonic() + 180, trusted_only=True), 1)
                 audit.assert_not_called()
                 send.assert_not_called()
                 record = self.state["telegram_review"]["items"][self.key]
