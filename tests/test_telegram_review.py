@@ -429,6 +429,14 @@ class TelegramReviewTests(unittest.TestCase):
                 record = self.state["telegram_review"]["items"][self.key]
                 self.assertEqual(record["programme"], programme)
                 youtube = Mock()
+                self.state["pending_queue"] = [self.source]
+                previous_titles = {uploader.normalize_persian(self.source["title"]).lower()}
+                with patch.object(uploader, "download_candidate", return_value="") as download, \
+                     patch.object(uploader, "retain_media_retry"):
+                    uploader.process_queue(youtube, self.state, {}, "today", previous_titles, set(), set(),
+                                           str(self.path.parent), time.monotonic() + 120,
+                                           priority_only=True, trusted_only=True)
+                download.assert_called_once()
                 youtube.videos.return_value.insert.return_value.next_chunk.return_value = None, {"id": "show"}
                 self.assertTrue(self.publish(youtube, short=short, audit="ai_unavailable"))
                 self.assertEqual(self.state["last_run"]["publication_routes"]["trusted_show"], 1)

@@ -1118,7 +1118,9 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         priority_context = priority_item_context(top, state, datetime.now(ZoneInfo("Asia/Tehran")))
         priority_item = bool(priority_context)
         review_item = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
-        if (((not priority_item or route == "manual_link") and is_duplicate_title(top["title"], known_norm_titles))
+        duplicate_title = (route != "trusted_show" and (not priority_item or route == "manual_link")
+                           and is_duplicate_title(top["title"], known_norm_titles))
+        if (duplicate_title
                 or telegram.source_id(top) in uploaded_sources
                 or top["url"] in uploaded_urls or top["mp4_url"] in seen_mp4s):
             print(f"♻️ [SKIP-DUPLICATE] Already uploaded to channel: {top['title']}")
