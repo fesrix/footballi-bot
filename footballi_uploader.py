@@ -453,7 +453,7 @@ def trusted_episode(item, now):
     tags = item.get("source_tags") or metadata.get("hashtags") or []
     if isinstance(tags, str):
         tags = re.split("[,،]", tags)
-    titles = re.split(r"[|:：–—]", item.get("title") or "")
+    titles = re.split(r"[|:：–—/／]", item.get("title") or "")
     for field in [*titles, *tags]:
         label = normalize_persian(str(field)).strip(" #").casefold()
         label = re.sub(r"\s+(?:قسمت|اپیزود|شماره)\s+[^|]+$", "", label).strip()
@@ -1080,7 +1080,7 @@ def platform_upload_block(state, quota_key):
 
 
 def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls, seen_mp4s,
-                  media_directory, deadline, *, priority_only):
+                  media_directory, deadline, *, priority_only, trusted_only=False):
     if telegram.preview_only() or platform_upload_block(state, quota_key):
         return
     video_file = os.path.join(media_directory, "video.mp4")
@@ -1091,9 +1091,12 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
     strict = originals.originals_only()
     queue = [item for item in state["pending_queue"]
              if (priority_only if strict else is_priority_item(item, state, now) == priority_only)]
+    if trusted_only:
+        queue = [item for item in queue if telegram.approval_route(state, item) == "trusted_show"]
     if strict:
         review_items = state.get("telegram_review", {}).get("items", {})
         queue.sort(key=lambda item: (
+            telegram.approval_route(state, item) != "trusted_show",
             not review_items.get(telegram.source_id(item), {}).get("request_message_id"),
             not footballi_show(item),
         ))
@@ -1115,7 +1118,9 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         priority_context = priority_item_context(top, state, datetime.now(ZoneInfo("Asia/Tehran")))
         priority_item = bool(priority_context)
         review_item = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
-        if (((not priority_item or route == "manual_link") and is_duplicate_title(top["title"], known_norm_titles))
+        duplicate_title = (route != "trusted_show" and (not priority_item or route == "manual_link")
+                           and is_duplicate_title(top["title"], known_norm_titles))
+        if (duplicate_title
                 or telegram.source_id(top) in uploaded_sources
                 or top["url"] in uploaded_urls or top["mp4_url"] in seen_mp4s):
             print(f"♻️ [SKIP-DUPLICATE] Already uploaded to channel: {top['title']}")
@@ -1561,7 +1566,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     return prepared
 
 
-def propose_telegram_reviews(reviewer, state, media_directory, deadline):
+def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False):
     items = telegram.review_state(state)["items"]
     sent = 0
     trusted_staged = 0
@@ -1590,9 +1595,12 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline):
             if not isinstance(owner, str) or owner.casefold() != "footballiapp":
                 continue
         episode = "" if manual_revision or telegram.preview_only() else trusted_episode(candidate, datetime.now(timezone.utc))
+        if trusted_only and not episode:
+            continue
         if not episode and sent >= MAX_TELEGRAM_PROPOSALS_PER_RUN:
             continue
-        if record and record["preview"] == telegram.preview_only():
+        if (record and record["preview"] == telegram.preview_only()
+                and not (episode and record["status"] == "waiting")):
             if record["status"] == "waiting" and not record.get("message_id"):
                 sent += reviewer.send_card(record)
             if record["status"] != "file_changed":
@@ -1660,6 +1668,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline):
         telegram.checkpoint(state, save_state)
         if not episode:
             sent += reviewer.send_card(new_record)
+    if trusted_only:
+        return trusted_staged
     print(f"[TELEGRAM] {sent} review cards sent.")
     reasons = {}
     for item in waiting:
@@ -1803,6 +1813,13 @@ def main():
             normalize_queue_item(item)
             item["learning_factor"] = 1
     with tempfile.TemporaryDirectory(prefix="footballi-media-") as media_directory:
+        early_trusted = 0
+        if strict and reviewer and youtube and not platform_upload_block(state, quota_key):
+            early_trusted = propose_telegram_reviews(reviewer, state, media_directory, deadline, trusted_only=True)
+            if early_trusted:
+                merge_queue([])
+            process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
+                          seen_mp4s, media_directory, deadline, priority_only=True, trusted_only=True)
         if reviewer and youtube and not platform_upload_block(state, quota_key):
             requested = prepare_telegram_link_requests(reviewer, state, media_directory, deadline)
             if requested:
@@ -1828,6 +1845,8 @@ def main():
             originals.repartition_queue(state, approvals=telegram.approvals_for(state),
                                         rejected=telegram.rejected_sources(state))
             trusted_staged = propose_telegram_reviews(reviewer, state, media_directory, deadline)
+            if early_trusted:
+                state["last_run"]["telegram_proposals"]["trusted_staged"] += early_trusted
             if strict and trusted_staged:
                 merge_queue([])
                 if youtube and state["pending_queue"]:

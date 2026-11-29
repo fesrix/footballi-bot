@@ -90,6 +90,7 @@ class OriginalsPolicyTests(unittest.TestCase):
 
     def test_recent_exclusions_are_reconsidered_once(self):
         state = {
+            "editorial_review_migration": 1,
             "originals_exclusions": {"footballi:11": "excluded_content",
                                      "footballi:12": "excluded_programme",
                                      "footballi:13": "excluded_content"},
@@ -98,6 +99,27 @@ class OriginalsPolicyTests(unittest.TestCase):
         self.assertEqual(policy.reconsider_recent_exclusions(state, 200000), 1)
         self.assertEqual(set(state["originals_exclusions"]), {"footballi:12", "footballi:13"})
         self.assertEqual(policy.reconsider_recent_exclusions(state, 200000), 0)
+
+    def test_shared_footballi_keywords_do_not_archive_editorial_videos(self):
+        keywords = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+        for video_id, title, description in (
+            (1078424, "روایت متفاوت و جذاب استقلال - صنعت نفت",
+             "فضای مسابقه و صحبت‌های هواداران، بازیکنان و سرمربیان دو تیم در حاشیه این بازی روایت می‌شود."),
+            (1078434, "ویدیو کست/ از برد استقلال و سپاهان تا بحران در پرسپولیس و تراکتور!",
+             "با عضو تحریریه فوتبالی درباره عملکرد تیم‌ها در هفته 14 لیگ برتر صحبت کردیم."),
+        ):
+            with self.subTest(video_id=video_id):
+                item = {"url": f"https://footballi.net/video/{video_id}", "title": title,
+                        "description": description, "source_tags": [keywords, keywords]}
+                state = {"pending_queue": []}
+                policy.repartition_queue(state, [item], approvals={})
+                self.assertEqual(state["originals_exclusions"], {})
+                self.assertEqual(state["originals_waiting"], [item])
+                self.assertEqual(item["originals_decision"], "editorial_approval_missing")
+                self.assertEqual(policy.prohibited({**item, "title": "خلاصه بازی استقلال"}), "excluded_content")
+                self.assertEqual(policy.prohibited({**item, "description": "حاوی تصاویر مسابقه"}), "excluded_content")
+                self.assertEqual(policy.prohibited({**item, "source_tags": [keywords, "خلاصه بازی"]}),
+                                 "excluded_content")
 
     def test_source_description_uses_short_label_only_once(self):
         url = self.item["url"]

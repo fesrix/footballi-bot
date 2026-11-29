@@ -409,9 +409,11 @@ class TelegramReviewTests(unittest.TestCase):
         for programme, name in (("VIDEOCAST", "ویدیوکست"), ("POSHTE_KHAT", "پشت خط")):
             for short in (False, True):
                 self.state["telegram_review"]["items"].clear()
-                self.source.update(title=f"گفتگو | {name}", source_published_at=time.time() - 60)
+                self.source.update(title=f"{name} / گفتگوی این قسمت", source_published_at=time.time() - 60)
                 self.state["originals_waiting"] = [
-                    {**self.source, "originals_decision": "editorial_approval_missing"}
+                    {**self.source, "originals_decision": "editorial_approval_missing"},
+                    {**self.source, "url": "https://footballi.net/video/5678/report",
+                     "title": "گزارش اختصاصی از تمرین", "originals_decision": "editorial_approval_missing"},
                 ]
                 dimensions = (1080, 1920, 90) if short else (1920, 1080, 240)
                 with patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]), \
@@ -421,12 +423,20 @@ class TelegramReviewTests(unittest.TestCase):
                      patch.object(policy, "file_sha256", return_value=self.card["sha256"]), \
                      patch.object(telegram, "checkpoint"), patch.object(self.reviewer, "send_card") as send:
                     self.assertEqual(uploader.propose_telegram_reviews(
-                        self.reviewer, self.state, str(self.path.parent), time.monotonic() + 180), 1)
+                        self.reviewer, self.state, str(self.path.parent), time.monotonic() + 180, trusted_only=True), 1)
                 audit.assert_not_called()
                 send.assert_not_called()
                 record = self.state["telegram_review"]["items"][self.key]
                 self.assertEqual(record["programme"], programme)
                 youtube = Mock()
+                self.state["pending_queue"] = [self.source]
+                previous_titles = {uploader.normalize_persian(self.source["title"]).lower()}
+                with patch.object(uploader, "download_candidate", return_value="") as download, \
+                     patch.object(uploader, "retain_media_retry"):
+                    uploader.process_queue(youtube, self.state, {}, "today", previous_titles, set(), set(),
+                                           str(self.path.parent), time.monotonic() + 120,
+                                           priority_only=True, trusted_only=True)
+                download.assert_called_once()
                 youtube.videos.return_value.insert.return_value.next_chunk.return_value = None, {"id": "show"}
                 self.assertTrue(self.publish(youtube, short=short, audit="ai_unavailable"))
                 self.assertEqual(self.state["last_run"]["publication_routes"]["trusted_show"], 1)
