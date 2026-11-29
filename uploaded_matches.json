@@ -26276,7 +26276,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-29T13:31:25.647958+00:00",
+    "finished_at": "2026-11-29T17:01:32.730573+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -26297,6 +26297,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 13,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 34,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1795935698.963052,
@@ -29871,38 +29889,46 @@
         "policy_version": 2,
         "reply_id": "UgymtSKy_VJvK5wtRS14AaABAg.AdnME_By-H-AdnOo1rJbX5",
         "video": "h9Pkue6CZrE"
+      },
+      "Ugyk9EAGLznf0tZj_lV4AaABAg.Adn7SWGHrdMAdnQQTj0mhX": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d67978986c48a616bbed047728cf2ba8a178bdae3234c278c0ac4cfee2f89ecd",
+        "reviewed_at": 1795959098,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-29",
-      "read": 96,
+      "read": 104,
       "write": 350
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 1,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 96,
+      "read_units": 104,
       "write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWsxcVdUTk9WRkUxVFhwQk0wNUVhM05OVkdNMVRrUk5lVTVxWXpGT1JHdDZUVVJqTUU5VGQybFdWMlF6VkRKS01WTjZVWFJrVjJjMFdqRlNjMW93VW01YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VGbHVWa3hPUXpFeFlVUm9ibFpIZUc1U1IyUnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997754,
+  "last_successful_run_slot": 997755,
   "footballi_recent_publications": {
     "1078428": 1795959084.6490376,
     "1078425": 1795959084.6490376,
@@ -32280,14 +32306,17 @@
         "generation": 1,
         "sha256": "49af97ec039944771510541a441cccb954717487fa9e152a0e93e5b330aaaa91",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nقیچی برگردان ژائو گومز به ایپسویچ تاون از دید هواداران\nhttps://footballi.net/video/1078428/%D9%82%DB%8C%DA%86%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%DA%98%D8%A7%D8%A6%D9%88-%DA%AF%D9%88%D9%85%D8%B2-%D8%A8%D9%87-%D8%A7%DB%8C%D9%BE%D8%B3%D9%88%DB%8C%DA%86-%D8%AA%D8%A7%D9%88%D9%86-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 33 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nقیچی برگردان ژائو گومز به ایپسویچ تاون از دید هواداران\nhttps://footballi.net/video/1078428/%D9%82%DB%8C%DA%86%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%DA%98%D8%A7%D8%A6%D9%88-%DA%AF%D9%88%D9%85%D8%B2-%D8%A8%D9%87-%D8%A7%DB%8C%D9%BE%D8%B3%D9%88%DB%8C%DA%86-%D8%AA%D8%A7%D9%88%D9%86-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 33 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 165
       }
     },
     "updated_at": 1795948249.4303012,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "7B91C7B02F86"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
