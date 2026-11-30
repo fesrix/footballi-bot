@@ -28481,7 +28481,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T16:01:43.968442+00:00",
+    "finished_at": "2026-11-30T19:32:01.318699+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -28502,6 +28502,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 18,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 43,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796041888.746902,
@@ -32374,19 +32392,27 @@
         "policy_version": 2,
         "reply_id": "UgwmajkXFg24tsoY26R4AaABAg.AdpoqeZ2GWyAdprliRGCsa",
         "video": "6x1xTAsYM3o"
+      },
+      "UgxKEPBodxagiFqlpTd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "417dcc154edfffcfb300a885608f025768413b58e4c0d9db8a374dc68cb19094",
+        "reviewed_at": 1796054526,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-30",
-      "read": 96,
+      "read": 104,
       "write": 100
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -32397,15 +32423,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 96,
+      "read_units": 104,
       "write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997807,
+  "last_successful_run_slot": 997808,
   "footballi_recent_publications": {
     "1078663": 1796054500.3728685,
     "1078661": 1796054500.3728685,
@@ -35463,17 +35489,19 @@
         "generation": 1,
         "sha256": "8f58e34264a4ccb09f195e0317265d617e4c3718ac37685b071579b497acdb1f",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتوتونچی: برای جلوگیری از وقت‌کشی تیم‌ها هیچ راهکاری نداریم!\nhttps://footballi.net/video/1078663/%D8%AA%D9%88%D8%AA%D9%88%D9%86%DA%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D9%82%D8%AA-%DA%A9%D8%B4%DB%8C-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7-%D9%87%DB%8C%DA%86-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 225 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتوتونچی: برای جلوگیری از وقت‌کشی تیم‌ها هیچ راهکاری نداریم!\nhttps://footballi.net/video/1078663/%D8%AA%D9%88%D8%AA%D9%88%D9%86%DA%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D9%82%D8%AA-%DA%A9%D8%B4%DB%8C-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7-%D9%87%DB%8C%DA%86-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 225 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 213
       }
     },
     "updated_at": 1796052652.2371533,
     "keyboard_codes": [
+      "4A7ED4DEC90A",
       "2A86E64908A1",
       "1717825B7A00"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
