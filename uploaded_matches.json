@@ -28741,7 +28741,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T19:02:05.049687+00:00",
+    "finished_at": "2026-11-30T22:35:08.334991+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {
@@ -28773,7 +28773,25 @@
     },
     "end_screen_video_ids": [
       "HNG4wrj7vi8"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 19,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 44,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 4,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 2
+    }
   },
   "last_short_upload_timestamp": 1796041888.746902,
   "learning": {
@@ -32666,7 +32684,7 @@
     "threads": {},
     "quota": {
       "date": "2026-11-30",
-      "read": 136,
+      "read": 142,
       "write": 100
     },
     "last_run": {
@@ -32684,15 +32702,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 136,
+      "read_units": 142,
       "write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997813,
+  "last_successful_run_slot": 997814,
   "footballi_recent_publications": {
     "1078694": 1796065317.7944632,
     "1078690": 1796065317.7944632,
@@ -35925,16 +35943,18 @@
         "generation": 1,
         "sha256": "58e740e3b5e91876f467566ea471a96d474c4afbd34fa4959d7a70a2bcbe7fb6",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nAVATR 07\nhttps://www.instagram.com/p/DgXPUT1A1bd/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796036239.0\nویدیوی اصلی | 209 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nAVATR 07\nhttps://www.instagram.com/p/DgXPUT1A1bd/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796036239.0\nویدیوی اصلی | 209 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 242
       }
     },
     "updated_at": 1796065261.556095,
     "keyboard_codes": [
-      "A3CB2A4BBB41"
+      "DDFF851DC56A",
+      "D1AE7C571394"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
