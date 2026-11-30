@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-08-29 → 2026-11-26
+- Analytics window: 2026-08-30 → 2026-11-27
 - Tracked videos: 156
 - Queue size: 0
 - Uploads today: 0
@@ -9,16 +9,16 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 37 | 113637 | 29155.0 | 221 |
-| VIDEO | 88 | 93584 | 181267.0 | 243 |
-| SUMMARY | 19 | 42852 | 154662.0 | 81 |
+| SHORTS | 37 | 124986 | 37081.0 | 241 |
+| VIDEO | 88 | 94682 | 182865.0 | 244 |
+| SUMMARY | 19 | 42936 | 154835.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 1918 | 5605.0 | 9 |
-| POSHTE_KHAT | 4 | 603 | 1094.0 | 3 |
+| VIDEOCAST | 5 | 2310 | 6218.0 | 9 |
+| POSHTE_KHAT | 4 | 610 | 1097.0 | 3 |
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,14 +36,14 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
-- Kept without reply: 1 | Replied: 0 | Removed: 0
+- Discovered: 0 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 361 | Write quota: 900
+- Archive pages processed: 1 | Read quota: 4 | Write quota: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-11-26 | Revision: da83426ab03bc961
+- Data through: 2026-11-27 | Revision: da83426ab03bc961
 - Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 20 mature samples, preferred Tehran times: default
