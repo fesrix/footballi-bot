@@ -757,7 +757,38 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1078667,
+      "published_at": null,
+      "discovered_at": 1796056283.5575697,
+      "url": "https://footballi.net/video/1078667/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%D9%86%D8%AF-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7-%D9%86%D8%A7%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%87-%D8%A8%D9%88%D8%AF",
+      "title": "رحمتی: هند منجر به پنالتی کاملا ناخواسته بود!",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,فجر سپاسی,گل‌گهر سیرجان,سیدمهدی رحمتی,گل گهر,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-e1b1e5bc-122d-426f-a977-7cbdf0fa6f29.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-286e075a-61ff-441d-b197-6a7072d9e22b.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/iUlmPVptuTHssE6k081O4TcLXNHkSicq1bnfMTVZ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1078667/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%D9%86%D8%AF-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7-%D9%86%D8%A7%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%87-%D8%A8%D9%88%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796056282.872323,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796056283.5576074,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "excluded_content",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2047,7 +2078,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1078667,
+  "max_seen_video_id": 1078671,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -28579,17 +28610,19 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T20:03:10.662340+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-11-30T17:01:33.154550+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
-    "rejected_by_reason": {},
+    "rejected_by_reason": {
+      "excluded_content": 1
+    },
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 1
+      "priority_match_day": 0
     },
     "live_scores": {
       "status": "ok",
@@ -28599,35 +28632,7 @@
     },
     "learning": {
       "revision": "da83426ab03bc961",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "20:02"
-    },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "end_screen_video_ids": [
-      "Oy3KrX1j0N8",
-      "99Sxo6xxfdY"
-    ],
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 18,
-        "editorial_approval_missing": 5,
-        "quality_or_format_rejected": 43,
-        "missing_audio": 3
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 1
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1796041888.746902,
@@ -32549,6 +32554,8 @@
   },
   "last_successful_run_slot": 997809,
   "footballi_recent_publications": {
+    "1078671": 1796058090.8210287,
+    "1078669": 1796058090.8210287,
     "1078667": 1796056282.872323,
     "1078666": 1796056282.872323,
     "1078665": 1796056282.872323,
@@ -32646,9 +32653,7 @@
     "1078417": 1795955481.470166,
     "1078416": 1795955481.470166,
     "1078413": 1795953703.0941222,
-    "1078412": 1795953703.0941222,
-    "1078409": 1795953703.0941222,
-    "1078408": 1795951875.4455104
+    "1078412": 1795953703.0941222
   },
   "live_fixtures": {
     "fixtures": [
@@ -32660,7 +32665,7 @@
         "kickoff_at": "2026-11-30T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T20:00:54.227895+03:30",
+        "fetched_at": "2026-11-30T20:31:02.289548+03:30",
         "parser_version": 1
       },
       {
@@ -32671,7 +32676,7 @@
         "kickoff_at": "2026-11-30T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T20:00:54.227895+03:30",
+        "fetched_at": "2026-11-30T20:31:02.289548+03:30",
         "parser_version": 1
       },
       {
@@ -32682,7 +32687,7 @@
         "kickoff_at": "2026-11-30T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T20:00:54.227895+03:30",
+        "fetched_at": "2026-11-30T20:31:02.289548+03:30",
         "parser_version": 1
       },
       {
@@ -32693,7 +32698,7 @@
         "kickoff_at": "2026-11-30T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T20:00:54.227895+03:30",
+        "fetched_at": "2026-11-30T20:31:02.289548+03:30",
         "parser_version": 1
       },
       {
@@ -32704,38 +32709,64 @@
         "kickoff_at": "2026-11-30T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T20:00:54.227895+03:30",
+        "fetched_at": "2026-11-30T20:31:02.289548+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-11-30T20:00:54.227895+03:30",
+    "fetched_at": "2026-11-30T20:31:02.289548+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1078667,
+      "video_id": 1078671,
       "published_at": null,
-      "discovered_at": 1796056283.5575697,
-      "url": "https://footballi.net/video/1078667/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%D9%86%D8%AF-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7-%D9%86%D8%A7%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%87-%D8%A8%D9%88%D8%AF",
-      "title": "رحمتی: هند منجر به پنالتی کاملا ناخواسته بود!",
-      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,فجر سپاسی,گل‌گهر سیرجان,سیدمهدی رحمتی,گل گهر,لیگ برتر ایران",
+      "discovered_at": 1796058091.2081025,
+      "url": "https://footballi.net/video/1078671/%D8%AD%D8%B6%D9%88%D8%B1-%DA%86%D9%87%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AF%D8%B1-%DB%8C%D8%A7%D8%AF%D9%85%D8%A7%D9%86-%D8%AA%D8%AC%D9%84%DB%8C%D9%84-%D8%A7%D8%B2-%D9%85%D8%A7%D8%AF%D8%B1%D8%A7%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1-%D9%88-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+      "title": "حضور چهره‌های ورزشی در یادمان تجلیل از مادران ورزشکار و شهدای ورزشکار در اصفهان",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,هومن افاضلی,محمد ربیعی",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-e1b1e5bc-122d-426f-a977-7cbdf0fa6f29.mp4",
-      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-286e075a-61ff-441d-b197-6a7072d9e22b.mp4",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/iUlmPVptuTHssE6k081O4TcLXNHkSicq1bnfMTVZ.jpg",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-2ef72afb-7181-4797-a40e-6a5181d6cac7.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/29/tus-9f4cde59-fd63-43d9-8d80-713a5b5e55c1.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/DkhVFIEBN29X0bSZJ42Jua1zQBBIJAeP5GsZDeEf.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1078667/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%87%D9%86%D8%AF-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%DA%A9%D8%A7%D9%85%D9%84%D8%A7-%D9%86%D8%A7%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%87-%D8%A8%D9%88%D8%AF",
+      "source_url": "https://footballi.net/video/1078671/%D8%AD%D8%B6%D9%88%D8%B1-%DA%86%D9%87%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AF%D8%B1-%DB%8C%D8%A7%D8%AF%D9%85%D8%A7%D9%86-%D8%AA%D8%AC%D9%84%DB%8C%D9%84-%D8%A7%D8%B2-%D9%85%D8%A7%D8%AF%D8%B1%D8%A7%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1-%D9%88-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
       "source_published_at": null,
-      "source_first_seen_at": 1796056282.872323,
+      "source_first_seen_at": 1796058090.8210287,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796056283.5576074,
+      "discovery_timestamp": 1796058091.2081366,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1078669,
+      "published_at": null,
+      "discovered_at": 1796058092.0014546,
+      "url": "https://footballi.net/video/1078669/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A8%D9%86%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85%D8%B1%DB%8C",
+      "title": "حواشی و اتفاقات جنجالی بازی هوادار - شاهین بندر عامری",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,لیگ یک,هوادار,شاهین بندر عامری",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-8994649e-1711-46af-b52f-bc42885d5a6c.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/29/tus-9f4cde59-fd63-43d9-8d80-713a5b5e55c1.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/WBc8mxMSqIBidJdenlhqQ2DJNAerUVWQ0lS5gfuy.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1078669/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A8%D9%86%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85%D8%B1%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796058090.8210287,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796058092.0014975,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -35602,17 +35633,23 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content"
+      },
+      "footballi:1078669": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "8725a183111331149be3f5f8eaa751e0",
+        "generation": 1,
+        "sha256": "ffbadb86c684061a4a584068a512e3e2eceb094dcf459ee559ba8a62727a912e",
+        "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nحواشی و اتفاقات جنجالی بازی هوادار - شاهین بندر عامری\nhttps://footballi.net/video/1078669/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A8%D9%86%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 285 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796058059.0377436,
     "keyboard_codes": [
       "11F0690DA1DD"
     ],
-    "receipts": {
-      "223": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
