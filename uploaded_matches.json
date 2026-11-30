@@ -786,7 +786,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1796056283.5576074,
-      "attempt_count": 7,
+      "attempt_count": 8,
       "is_short": false,
       "originals_decision": "excluded_content",
       "ai_score": 6,
@@ -2095,7 +2095,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1078694,
+  "max_seen_video_id": 1078702,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -28756,15 +28756,15 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T22:35:08.334991+03:30",
+    "finished_at": "2026-11-30T23:01:52.083087+03:30",
     "new_web_candidates": 2,
-    "new_instagram_candidates": 1,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {
-      "excluded_content": 2
+      "excluded_content": 1
     },
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -28778,23 +28778,14 @@
     },
     "learning": {
       "revision": "da83426ab03bc961",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "22:33"
+      "changes": []
     },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "HNG4wrj7vi8"
-    ],
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 19,
-        "editorial_approval_missing": 6,
+        "telegram_rejected": 21,
+        "editorial_approval_missing": 4,
         "quality_or_format_rejected": 44,
         "missing_audio": 3
       }
@@ -32699,7 +32690,7 @@
     "threads": {},
     "quota": {
       "date": "2026-11-30",
-      "read": 142,
+      "read": 148,
       "write": 100
     },
     "last_run": {
@@ -32717,16 +32708,18 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 142,
+      "read_units": 148,
       "write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997814,
+  "last_successful_run_slot": 997815,
   "footballi_recent_publications": {
+    "1078702": 1796067081.9038494,
+    "1078701": 1796067081.9038494,
     "1078694": 1796065317.7944632,
     "1078690": 1796065317.7944632,
     "1078681": 1796063471.0810592,
@@ -32824,9 +32817,7 @@
     "1078430": 1795960881.9607644,
     "1078428": 1795959084.6490376,
     "1078425": 1795959084.6490376,
-    "1078423": 1795959084.6490376,
-    "1078421": 1795959084.6490376,
-    "1078419": 1795957291.301372
+    "1078423": 1795959084.6490376
   },
   "live_fixtures": {
     "fixtures": [
@@ -32838,7 +32829,7 @@
         "kickoff_at": "2026-11-30T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T22:31:06.175524+03:30",
+        "fetched_at": "2026-11-30T23:00:54.496897+03:30",
         "parser_version": 1
       },
       {
@@ -32849,7 +32840,7 @@
         "kickoff_at": "2026-11-30T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T22:31:06.175524+03:30",
+        "fetched_at": "2026-11-30T23:00:54.496897+03:30",
         "parser_version": 1
       },
       {
@@ -32860,7 +32851,7 @@
         "kickoff_at": "2026-11-30T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T22:31:06.175524+03:30",
+        "fetched_at": "2026-11-30T23:00:54.496897+03:30",
         "parser_version": 1
       },
       {
@@ -32871,7 +32862,7 @@
         "kickoff_at": "2026-11-30T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T22:31:06.175524+03:30",
+        "fetched_at": "2026-11-30T23:00:54.496897+03:30",
         "parser_version": 1
       },
       {
@@ -32882,11 +32873,11 @@
         "kickoff_at": "2026-11-30T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T22:31:06.175524+03:30",
+        "fetched_at": "2026-11-30T23:00:54.496897+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-11-30T22:31:06.175524+03:30",
+    "fetched_at": "2026-11-30T23:00:54.496897+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -32924,7 +32915,7 @@
       "discovery_timestamp": 1796065426.9893885,
       "attempt_count": 1,
       "is_short": true,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1078694,
@@ -32950,7 +32941,7 @@
       "discovery_timestamp": 1796065319.5356283,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1078652,
@@ -35951,8 +35942,7 @@
         "card": "پیشنهاد انتشار\nروی تاریک تعصب؛ وقتی هواداران زیاده‌روی می‌کنند!\nhttps://footballi.net/video/1078694/%D8%B1%D9%88%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%DA%A9-%D8%AA%D8%B9%D8%B5%D8%A8-%D9%88%D9%82%D8%AA%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B2%DB%8C%D8%A7%D8%AF%D9%87-%D8%B1%D9%88%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 674 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 241,
         "decided_at": "2026-11-30T19:30:49.340530+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "instagram:DgXPUT1A1bd": {
         "status": "rejected",
@@ -35964,21 +35954,14 @@
         "card": "پیشنهاد انتشار\nAVATR 07\nhttps://www.instagram.com/p/DgXPUT1A1bd/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796036239.0\nویدیوی اصلی | 209 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 242,
         "decided_at": "2026-11-30T19:30:49.340564+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796067049.3405704,
-    "keyboard_codes": [
-      "DDFF851DC56A",
-      "D1AE7C571394"
-    ],
-    "receipts": {
-      "244": "رد شد.",
-      "245": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -36760,7 +36743,9 @@
     "footballi:1078658": "excluded_content",
     "footballi:1078663": "excluded_content",
     "footballi:1078676": "excluded_content",
-    "footballi:1078690": "excluded_content"
+    "footballi:1078690": "excluded_content",
+    "footballi:1078702": "excluded_content",
+    "footballi:1078701": "excluded_content"
   },
   "editorial_review_migration": 2
 }
