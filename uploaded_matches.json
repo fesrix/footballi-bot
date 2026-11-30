@@ -28481,7 +28481,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T15:01:38.147514+00:00",
+    "finished_at": "2026-11-30T18:32:15.372314+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -28502,6 +28502,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 17,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 43,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796041888.746902,
@@ -32379,7 +32397,7 @@
     "threads": {},
     "quota": {
       "date": "2026-11-30",
-      "read": 84,
+      "read": 90,
       "write": 100
     },
     "last_run": {
@@ -32397,15 +32415,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 84,
+      "read_units": 90,
       "write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997805,
+  "last_successful_run_slot": 997806,
   "footballi_recent_publications": {
     "1078655": 1796050894.2872005,
     "1078653": 1796050894.2872005,
@@ -35353,14 +35371,17 @@
         "generation": 1,
         "sha256": "19e32564abfe0398c1ef3ace0b9f5b943191546785c7a4e630c8440838a4b8cd",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nآموزش استفاده از پلی‌استایل chip shot در بازی FC27\nhttps://footballi.net/video/1078650/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D9%84-chip-shot-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 15 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآموزش استفاده از پلی‌استایل chip shot در بازی FC27\nhttps://footballi.net/video/1078650/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D9%84-chip-shot-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 15 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 206
       }
     },
     "updated_at": 1796049050.9270382,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "22C5312941C6"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
