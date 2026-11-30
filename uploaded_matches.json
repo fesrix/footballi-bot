@@ -782,9 +782,39 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1796056283.5576074,
-      "attempt_count": 4,
+      "attempt_count": 5,
       "is_short": false,
       "originals_decision": "excluded_content",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false
+    },
+    {
+      "video_id": 1078680,
+      "published_at": null,
+      "discovered_at": 1796061688.7237008,
+      "url": "https://footballi.net/video/1078680/%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
+      "title": "ربیعی: بازی با استقلال بازی جذابی خواهد بود",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,استقلال,ذوب آهن,محمد ربیعی",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-94e3f175-fd5b-4fe9-9e5e-ca7e5d514ea7.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/mu6YKdftrv49MIR61zXfRgWZQgfNlPSXIHoKwcYM.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1078680/%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796061687.9904692,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796061688.7237146,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
@@ -2081,7 +2111,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1078680,
+  "max_seen_video_id": 1078681,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -28656,8 +28686,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T21:32:26.233199+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-11-30T18:31:11.296830+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {
       "excluded_content": 1
@@ -28679,24 +28709,6 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 18,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 44,
-        "missing_audio": 3
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 2,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1796041888.746902,
@@ -32618,6 +32630,7 @@
   },
   "last_successful_run_slot": 997812,
   "footballi_recent_publications": {
+    "1078681": 1796063471.0810592,
     "1078680": 1796061687.9904692,
     "1078676": 1796061687.9904692,
     "1078671": 1796058090.8210287,
@@ -32716,8 +32729,7 @@
     "1078421": 1795959084.6490376,
     "1078419": 1795957291.301372,
     "1078418": 1795955481.470166,
-    "1078417": 1795955481.470166,
-    "1078416": 1795955481.470166
+    "1078417": 1795955481.470166
   },
   "live_fixtures": {
     "fixtures": [
@@ -32729,7 +32741,7 @@
         "kickoff_at": "2026-11-30T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T21:31:00.679370+03:30",
+        "fetched_at": "2026-11-30T22:00:53.218649+03:30",
         "parser_version": 1
       },
       {
@@ -32740,7 +32752,7 @@
         "kickoff_at": "2026-11-30T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T21:31:00.679370+03:30",
+        "fetched_at": "2026-11-30T22:00:53.218649+03:30",
         "parser_version": 1
       },
       {
@@ -32751,7 +32763,7 @@
         "kickoff_at": "2026-11-30T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T21:31:00.679370+03:30",
+        "fetched_at": "2026-11-30T22:00:53.218649+03:30",
         "parser_version": 1
       },
       {
@@ -32762,7 +32774,7 @@
         "kickoff_at": "2026-11-30T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T21:31:00.679370+03:30",
+        "fetched_at": "2026-11-30T22:00:53.218649+03:30",
         "parser_version": 1
       },
       {
@@ -32773,38 +32785,38 @@
         "kickoff_at": "2026-11-30T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-11-30T21:31:00.679370+03:30",
+        "fetched_at": "2026-11-30T22:00:53.218649+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-11-30T21:31:00.679370+03:30",
+    "fetched_at": "2026-11-30T22:00:53.218649+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1078680,
+      "video_id": 1078681,
       "published_at": null,
-      "discovered_at": 1796061688.7237008,
-      "url": "https://footballi.net/video/1078680/%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
-      "title": "ربیعی: بازی با استقلال بازی جذابی خواهد بود",
-      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,استقلال,ذوب آهن,محمد ربیعی",
+      "discovered_at": 1796063471.296778,
+      "url": "https://footballi.net/video/1078681/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D8%B9%D9%84%D8%A7-%D8%B5%D8%AD%D8%A8%D8%AA%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%D9%85",
+      "title": "افاضلی: در مورد تیم ملی فعلا صحبتی ندارم!",
+      "description": "صحبت های هومن افاضلی مربی تیم ملی ایران در حاشیه یادمان تجلیل از مادران ورزشگاه و شهدای ورزشکار در اصفهان",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-94e3f175-fd5b-4fe9-9e5e-ca7e5d514ea7.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/11/30/tus-7d98e47b-c77b-4378-ae35-2d9b9d34aaec.mp4",
       "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/mu6YKdftrv49MIR61zXfRgWZQgfNlPSXIHoKwcYM.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Qu8VTpR31IsiJIyv2oICMDQatOCgjCYZwG4jWwaG.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1078680/%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
+      "source_url": "https://footballi.net/video/1078681/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D8%B9%D9%84%D8%A7-%D8%B5%D8%AD%D8%A8%D8%AA%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%D9%85",
       "source_published_at": null,
-      "source_first_seen_at": 1796061687.9904692,
+      "source_first_seen_at": 1796063471.0810592,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796061688.7237146,
+      "discovery_timestamp": 1796063471.2968051,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -32833,7 +32845,7 @@
       "discovery_timestamp": 1796061689.4523628,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1078671,
@@ -35747,7 +35759,7 @@
         "video_id": "FRiN0XZ3QL0"
       },
       "footballi:1078680": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "8a758a03cb0e88ba5c4ff732a1aa787b",
         "generation": 1,
@@ -35763,8 +35775,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1078652": {
         "status": "rejected",
@@ -35785,10 +35797,7 @@
       "6F97108E2CE0",
       "8A758A03CB0E"
     ],
-    "receipts": {
-      "233": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "234": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2
   },
