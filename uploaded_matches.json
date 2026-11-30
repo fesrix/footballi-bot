@@ -28656,7 +28656,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-11-30T18:01:30.280563+00:00",
+    "finished_at": "2026-11-30T21:32:26.233199+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {
@@ -28679,6 +28679,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 18,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 44,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 2,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1796041888.746902,
@@ -32572,7 +32590,7 @@
     "threads": {},
     "quota": {
       "date": "2026-11-30",
-      "read": 124,
+      "read": 130,
       "write": 100
     },
     "last_run": {
@@ -32590,15 +32608,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 124,
+      "read_units": 130,
       "write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997811,
+  "last_successful_run_slot": 997812,
   "footballi_recent_publications": {
     "1078680": 1796061687.9904692,
     "1078676": 1796061687.9904692,
@@ -35745,14 +35763,18 @@
         "generation": 1,
         "sha256": "de15542c921cf3d4c7e5d5bf9ef204c0aeb93a9456e5623dff4b2a6213405b3e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nآموزش شوت از راه دور در بازی FC27 از مبتدی تا حرفه‌ای\nhttps://footballi.net/video/1078652/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B4%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%AF%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27-%D8%A7%D8%B2-%D9%85%D8%A8%D8%AA%D8%AF%DB%8C-%D8%AA%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 11 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآموزش شوت از راه دور در بازی FC27 از مبتدی تا حرفه‌ای\nhttps://footballi.net/video/1078652/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B4%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%AF%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27-%D8%A7%D8%B2-%D9%85%D8%A8%D8%AA%D8%AF%DB%8C-%D8%AA%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 11 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 231
       }
     },
     "updated_at": 1796059852.2533002,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "6F97108E2CE0",
+      "8A758A03CB0E"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
