@@ -28756,7 +28756,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-01T03:01:34.036976+00:00",
+    "finished_at": "2026-12-01T06:32:58.228543+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {
@@ -28779,6 +28779,24 @@
     "learning": {
       "revision": "da83426ab03bc961",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 21,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 46,
+        "missing_audio": 3
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796041888.746902,
@@ -32683,20 +32701,40 @@
         "reviewed_at": 1796077908,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwxVLJug1z8DEgw3Bx4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "337fa01a0ee2a0f4df7bebea285b778de7daefa5d2aa671b3270a7fb26d7433d",
+        "reviewed_at": 1796094194,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwxVLJug1z8DEgw3Bx4AaABAg.AdrTSphsKrfAdrTupOssF9",
+        "video": "h9Pkue6CZrE"
+      },
+      "UgyxtBCC10XCDjtLZVp4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "0509fc5de7ba4601d062a5261fdd75a02a5be55b6594c6776c9480f67201a642",
+        "reviewed_at": 1796094195,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyxtBCC10XCDjtLZVp4AaABAg.AdrT8IorFiNAdrTuwyzdaG",
+        "video": "h9Pkue6CZrE"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-11-30",
-      "read": 236,
-      "write": 100
+      "read": 248,
+      "write": 200
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
+      "replied": 2,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -32706,15 +32744,15 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 236,
-      "write_units": 100
+      "read_units": 248,
+      "write_units": 200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": null
   },
-  "last_successful_run_slot": 997829,
+  "last_successful_run_slot": 997830,
   "footballi_recent_publications": {
     "1078776": 1796094091.6344125,
     "1078775": 1796094091.6344125,
@@ -33016,7 +33054,8 @@
       "discovery_timestamp": 1796094093.3796768,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1078719,
@@ -36145,14 +36184,19 @@
         "generation": 1,
         "sha256": "1dbd40273edaca1b70342ee6c15e7901d4bd4e11aed539a4356bb00d2137758d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحامد مومنی: تیم ساحلی از شانس های کسب مقام در جام جهانی است\nhttps://footballi.net/video/1078773/%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B4%D8%A7%D9%86%D8%B3-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B3%D8%A8-%D9%85%D9%82%D8%A7%D9%85-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 304 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحامد مومنی: تیم ساحلی از شانس های کسب مقام در جام جهانی است\nhttps://footballi.net/video/1078773/%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B4%D8%A7%D9%86%D8%B3-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B3%D8%A8-%D9%85%D9%82%D8%A7%D9%85-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 304 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 251
       }
     },
     "updated_at": 1796067049.3405704,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "0C9A6C7FBE54",
+      "3B11651AFE75",
+      "C2B2A17DA25E"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
