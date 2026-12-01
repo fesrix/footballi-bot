@@ -31136,7 +31136,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-01T18:01:41.651536+00:00",
+    "finished_at": "2026-12-01T21:32:25.343443+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -31157,6 +31157,24 @@
     "learning": {
       "revision": "3b8962bf7fdb50f4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 28,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 57,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 7,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796131944.719649,
@@ -35279,38 +35297,54 @@
         "reviewed_at": 1796146318,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw-5GSt-5CYzExLJd54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8bb8a2d368ebf1a0f21d45c6c28085c494315ed638afb9c3226d19162f281620",
+        "reviewed_at": 1796148150,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxU05a-YChJ88QHcg14AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "aecc1454a78020074ab8ac4e61382f4d99d82b03366f211e29b1b9dab7c2542e",
+        "reviewed_at": 1796148150,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-01",
-      "read": 149,
-      "write": 350
+      "read": 156,
+      "write": 400
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 149,
-      "write_units": 350
+      "read_units": 156,
+      "write_units": 400
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZVU1cVRURk9hbXQ0VFVSUk5FOVVSWE5OVkdNMVRrUkpNazE2VlRKUFZFVjNUa1JuTlUxVGQybFdWMlF6VWpCU2VWVXdkR3hOYlUweFdtdG9kbFY2YkZaV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1NGSklTbFJUTWxWNVdYcFdiVk5IT1ZSUFZsWlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997859,
+  "last_successful_run_slot": 997860,
   "footballi_recent_publications": {
     "1078890": 1796148100.672276,
     "1078877": 1796144488.4461486,
@@ -39478,14 +39512,17 @@
         "generation": 1,
         "sha256": "ce82b7e416f91240c647dd4fdf317bb25991007456ebb46f22f15a3266d40fb0",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nلحظات حساس و حواشی بازی آریو اسلامشهر و نیروی زمینی\nhttps://footballi.net/video/1078890/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D8%B1%DB%8C%D9%88-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D8%B4%D9%87%D8%B1-%D9%88-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 606 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nلحظات حساس و حواشی بازی آریو اسلامشهر و نیروی زمینی\nhttps://footballi.net/video/1078890/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D8%B1%DB%8C%D9%88-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D8%B4%D9%87%D8%B1-%D9%88-%D9%86%DB%8C%D8%B1%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 606 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 316
       }
     },
     "updated_at": 1796146250.9878428,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "7E55666CDD20"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
