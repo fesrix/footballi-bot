@@ -798,9 +798,9 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1796056283.5576074,
-      "attempt_count": 46,
+      "attempt_count": 47,
       "is_short": false,
-      "originals_decision": "excluded_content",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
@@ -30926,16 +30926,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-01T17:02:33.094882+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-01T14:01:32.412758+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
-    "rejected_by_reason": {
-      "excluded_content": 1
-    },
+    "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -30948,31 +30946,7 @@
     },
     "learning": {
       "revision": "3b8962bf7fdb50f4",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "17:02"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 23,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 55,
-        "missing_audio": 4
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 2,
-      "short": 4,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1796131944.719649,
@@ -35185,9 +35159,9 @@
         "away_team": "نیروی زمینی",
         "competition": "جام آزادگان",
         "kickoff_at": "2026-12-01T18:30:00+03:30",
-        "status": "scheduled",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-01T17:00:55.069934+03:30",
+        "fetched_at": "2026-12-01T17:31:09.100214+03:30",
         "parser_version": 1
       },
       {
@@ -35196,9 +35170,9 @@
         "away_team": "فرد البرز",
         "competition": "جام آزادگان",
         "kickoff_at": "2026-12-01T18:30:00+03:30",
-        "status": "scheduled",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-01T17:00:55.069934+03:30",
+        "fetched_at": "2026-12-01T17:31:09.100214+03:30",
         "parser_version": 1
       },
       {
@@ -35209,7 +35183,7 @@
         "kickoff_at": "2026-12-01T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-01T17:00:55.069934+03:30",
+        "fetched_at": "2026-12-01T17:31:09.100214+03:30",
         "parser_version": 1
       },
       {
@@ -35220,11 +35194,11 @@
         "kickoff_at": "2026-12-01T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-01T17:00:55.069934+03:30",
+        "fetched_at": "2026-12-01T17:31:09.100214+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-01T17:00:55.069934+03:30",
+    "fetched_at": "2026-12-01T17:31:09.100214+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -35254,7 +35228,7 @@
       "discovery_timestamp": 1796131882.3144386,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1078828,
@@ -38633,7 +38607,7 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1078667": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "11f0690da1dd584a96a189bfd8d289ce",
         "generation": 1,
@@ -38649,7 +38623,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content"
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1078669": {
         "status": "published",
@@ -38928,9 +38903,7 @@
     "keyboard_codes": [
       "09D1D3CB2FC2"
     ],
-    "receipts": {
-      "284": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
