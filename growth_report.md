@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 1
+- New web candidates: 0
 - New Instagram candidates: 0
 - Rejections: {'excluded_content': 1}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -40,11 +40,11 @@
 - Kept without reply: 1 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 8 | Write quota: 0
+- Archive pages processed: 3 | Read quota: 16 | Write quota: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-11-28 | Revision: 5956c11c20aa1455
-- Updated profiles: main, short
+- Data through: 2026-11-28 | Revision: 3b8962bf7fdb50f4
+- Updated profiles: short
 - Candidates with an Analytics adjustment: 0
 - main: 21 mature samples, preferred Tehran times: default
-- short: 23 mature samples, preferred Tehran times: default
+- short: 26 mature samples, preferred Tehran times: default
