@@ -31231,7 +31231,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-01T21:31:21.217128+00:00",
+    "finished_at": "2026-12-02T01:02:25.672249+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -31252,6 +31252,24 @@
     "learning": {
       "revision": "3b8962bf7fdb50f4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 30,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 59,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796131944.719649,
@@ -35438,12 +35456,28 @@
         "reviewed_at": 1796158894,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxRNyiyT1ZwHL7NM7F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3d443c381b620de94be7cc4db632b995f060236e53a6bedb2ec1632d8ce5fe93",
+        "reviewed_at": 1796160752,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy8JsB-Vmv23SJd4Kx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "110332c529201438f89330ef8c1d7bf8a5d9ac1238d974e87c782520eabeaf05",
+        "reviewed_at": 1796160752,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-01",
-      "read": 192,
+      "read": 200,
       "write": 400
     },
     "last_run": {
@@ -35455,21 +35489,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 192,
+      "read_units": 200,
       "write_units": 400
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUUxRVZUTk5WRUY0VG5wamVFMUVhM05OVkdNMVRrUlJkMDVVWTNoTlJFVXpUbnBGZDA5VGQybFdWMlExWlZocmQxVnVTWGxhVlZveVpVUlplbUV5YkhOa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc05XVlVRbE5qYWtwc1VtNWFORTVxVG5KaFYzZ3dUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997866,
+  "last_successful_run_slot": 997867,
   "footballi_recent_publications": {
     "1078919": 1796160680.2758873,
     "1078918": 1796160680.2758873,
@@ -39797,14 +39831,17 @@
         "generation": 1,
         "sha256": "17cf6c1ce86be24d5bd7945dc7973415dab3cbb023a7da1a84c4b1728e93aca9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپایان رقابت‌های گلف بانوان با قهرمانی تیم چهار‌محال‌‌و‌بختیاری\nhttps://footballi.net/video/1078918/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D9%81-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 1678 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپایان رقابت‌های گلف بانوان با قهرمانی تیم چهار‌محال‌‌و‌بختیاری\nhttps://footballi.net/video/1078918/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D9%81-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 1678 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 333
       }
     },
     "updated_at": 1796155255.4266312,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E93EBDA88BAE"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
