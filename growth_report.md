@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 4
+- New web candidates: 2
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -32,7 +32,7 @@
 - Direct-link uploads: 0
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
+- Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
@@ -40,7 +40,7 @@
 - Kept without reply: 2 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 186 | Write quota: 400
+- Archive pages processed: 1 | Read quota: 192 | Write quota: 400
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-28 | Revision: 3b8962bf7fdb50f4
