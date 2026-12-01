@@ -40,7 +40,7 @@
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 224 | Write quota: 100
+- Archive pages processed: 3 | Read quota: 230 | Write quota: 100
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-27 | Revision: da83426ab03bc961
