@@ -30945,7 +30945,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-01T14:31:26.999872+00:00",
+    "finished_at": "2026-12-01T18:02:41.539081+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -30966,6 +30966,24 @@
     "learning": {
       "revision": "3b8962bf7fdb50f4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 24,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 56,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796131944.719649,
@@ -35034,16 +35052,24 @@
         "reviewed_at": 1796133812,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy29TaaGYUAIT2DcK54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "80a234026507b93f2ab3becbacbc996d14e2b703533d0e2943d55a5b6de9f4fb",
+        "reviewed_at": 1796135568,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-01",
-      "read": 101,
+      "read": 109,
       "write": 200
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 1,
       "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 1,
@@ -35051,21 +35077,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 101,
+      "read_units": 109,
       "write_units": 200
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZDA1VVZUVlBWR3Q2VFhwVk1VOVVaM05OVkdNMVRrUkJNVTVVYXpWUFZFMTZUbFJWTlU5RGQybFdWMlEyVTJ4S2ExcFhlRTlhUlVvMVpGUkZlRkpyZURabFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1MxVnRVbXhpUlRWclVXNXNNVTFVUmtkVVNIQTBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997852,
+  "last_successful_run_slot": 997853,
   "footballi_recent_publications": {
     "1078843": 1796135485.6742656,
     "1078841": 1796135485.6742656,
@@ -39010,14 +39036,18 @@
         "generation": 1,
         "sha256": "b98d93435f4314d7670f69529ccbb0cad47f34effe671e278e5dec46316999b9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجیمز مدیسون بازیکن برتر هفته دوازدهم لیگ برتر انگلیس شد\nhttps://footballi.net/video/1078840/%D8%AC%DB%8C%D9%85%D8%B2-%D9%85%D8%AF%DB%8C%D8%B3%D9%88%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 28 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجیمز مدیسون بازیکن برتر هفته دوازدهم لیگ برتر انگلیس شد\nhttps://footballi.net/video/1078840/%D8%AC%DB%8C%D9%85%D8%B2-%D9%85%D8%AF%DB%8C%D8%B3%D9%88%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 28 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 288
       }
     },
     "updated_at": 1796133665.248655,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "ADDAB5313CC4",
+      "CB93E62905B1"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
