@@ -31231,7 +31231,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-01T19:31:21.611539+00:00",
+    "finished_at": "2026-12-01T23:02:30.204432+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -31252,6 +31252,24 @@
     "learning": {
       "revision": "3b8962bf7fdb50f4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 28,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 58,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 9,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796131944.719649,
@@ -35390,38 +35408,54 @@
         "reviewed_at": 1796148150,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugxqr1xUaKPcNLTwAxh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bd60e93fcb4389d3bda3cc362ae9bbc8a6f80cee9a4ce612fe8d3f3446771f4b",
+        "reviewed_at": 1796153556,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwKntE7-DA-40TNvaF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "05fa409ea5ec2ed3c164286f261ed108969bc985004cd50a03f5f50aaad9a44b",
+        "reviewed_at": 1796153556,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-01",
-      "read": 166,
+      "read": 174,
       "write": 400
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 166,
+      "read_units": 174,
       "write_units": 400
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWs1RVZYZFBSRWw2VFZSWk5FMVVRWE5OVkdNMVRrUk5NRTVVUVRSTmFrMTRUbXBuZUUxRGQybFdWMlEyVG01YWRXTXhVbmRTVkd4TVZGZDBkRlJYYUhoYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1tUnROWHBXU0VKR1QxVjBUbUV5TVU1aFNFWnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997862,
+  "last_successful_run_slot": 997863,
   "footballi_recent_publications": {
     "1078905": 1796153480.4809048,
     "1078903": 1796153480.4809048,
@@ -39692,14 +39726,18 @@
         "generation": 1,
         "sha256": "884b24e840fedf63639d4277e598df577cb3649fd8ab33916666e6401c839581",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nروی زیبای فوتبال؛ لحظاتی فراتر از مستطیل سبز!\nhttps://footballi.net/video/1078903/%D8%B1%D9%88%DB%8C-%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D8%B7%DB%8C%D9%84-%D8%B3%D8%A8%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 667 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nروی زیبای فوتبال؛ لحظاتی فراتر از مستطیل سبز!\nhttps://footballi.net/video/1078903/%D8%B1%D9%88%DB%8C-%D8%B2%DB%8C%D8%A8%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D8%B7%DB%8C%D9%84-%D8%B3%D8%A8%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 667 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 326
       }
     },
     "updated_at": 1796151655.644665,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "3718753109BB",
+      "630945CBDBB2"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
