@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-08-30 → 2026-11-27
+- Analytics window: 2026-08-31 → 2026-11-28
 - Tracked videos: 169
 - Queue size: 1
 - Uploads today: 5
@@ -9,12 +9,12 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 41 | 124981 | 37082.0 | 241 |
-| VIDEO | 96 | 94682 | 182865.0 | 244 |
-| SUMMARY | 19 | 42936 | 154835.0 | 81 |
+| SHORTS | 41 | 148266 | 48691.0 | 284 |
+| VIDEO | 96 | 95637 | 184035.0 | 244 |
+| SUMMARY | 19 | 43059 | 155063.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 2309 | 6218.0 | 9 |
-| POSHTE_KHAT | 5 | 610 | 1097.0 | 3 |
+| VIDEOCAST | 5 | 2434 | 6519.0 | 9 |
+| POSHTE_KHAT | 5 | 634 | 1178.0 | 4 |
 
 ## Last run
 
@@ -40,11 +40,11 @@
 - Kept without reply: 1 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 304 | Write quota: 200
+- Archive pages processed: 3 | Read quota: 8 | Write quota: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-11-27 | Revision: da83426ab03bc961
-- Updated profiles: none
+- Data through: 2026-11-28 | Revision: 5956c11c20aa1455
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 20 mature samples, preferred Tehran times: default
-- short: 19 mature samples, preferred Tehran times: default
+- main: 21 mature samples, preferred Tehran times: default
+- short: 23 mature samples, preferred Tehran times: default
