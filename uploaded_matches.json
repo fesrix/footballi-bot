@@ -789,7 +789,38 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1078918,
+      "published_at": null,
+      "discovered_at": 1796160680.7625413,
+      "url": "https://footballi.net/video/1078918/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D9%81-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C",
+      "title": "پایان رقابت‌های گلف بانوان با قهرمانی تیم چهار‌محال‌‌و‌بختیاری",
+      "description": "مسابقات گلف قهرمانی کشور بانوان بالای 18 سال به مدت دو روز برگزار و تیم چهارمحال و بختیاری موفق شد عنوان قهرمانی این رقابت‌ها را از آن خود کند.در بخش تیمی، تیم چهارمحال و بختیاری بر سکوی نخست ایستاد، تیم لرستان مقام دوم را کسب کرد و خوزستان نیز به مقام سوم دست یافت.در بخش انفرادی، نفرات برتر این رقابت‌ها معرفی شدند و در مراسم اختتامیه، به تیم‌های برتر تندیس و مدال اهدا شد.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/01/tus-4dd9d834-44df-460e-a148-6a3415281abd.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/o80ZdUbjL2XiAXKlMxerC9X4I54Uu5N4OClpbFaB.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1078918/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D9%81-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796160680.2758873,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796160680.7625704,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -31231,8 +31262,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T01:02:25.672249+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-01T21:35:53.753882+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -31252,24 +31283,6 @@
     "learning": {
       "revision": "3b8962bf7fdb50f4",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 30,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 59,
-        "missing_audio": 4
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796131944.719649,
@@ -35616,7 +35629,7 @@
         "kickoff_at": "2026-12-02T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-02T01:00:59.132895+03:30",
+        "fetched_at": "2026-12-02T01:05:25.055831+03:30",
         "parser_version": 1
       },
       {
@@ -35627,42 +35640,16 @@
         "kickoff_at": "2026-12-02T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-02T01:00:59.132895+03:30",
+        "fetched_at": "2026-12-02T01:05:25.055831+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-02T01:00:59.132895+03:30",
+    "fetched_at": "2026-12-02T01:05:25.055831+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1078918,
-      "published_at": null,
-      "discovered_at": 1796160680.7625413,
-      "url": "https://footballi.net/video/1078918/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D9%81-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C",
-      "title": "پایان رقابت‌های گلف بانوان با قهرمانی تیم چهار‌محال‌‌و‌بختیاری",
-      "description": "مسابقات گلف قهرمانی کشور بانوان بالای 18 سال به مدت دو روز برگزار و تیم چهارمحال و بختیاری موفق شد عنوان قهرمانی این رقابت‌ها را از آن خود کند.در بخش تیمی، تیم چهارمحال و بختیاری بر سکوی نخست ایستاد، تیم لرستان مقام دوم را کسب کرد و خوزستان نیز به مقام سوم دست یافت.در بخش انفرادی، نفرات برتر این رقابت‌ها معرفی شدند و در مراسم اختتامیه، به تیم‌های برتر تندیس و مدال اهدا شد.",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/01/tus-4dd9d834-44df-460e-a148-6a3415281abd.mp4",
-      "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/o80ZdUbjL2XiAXKlMxerC9X4I54Uu5N4OClpbFaB.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1078918/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%AF%D9%84%D9%81-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%D8%AD%D8%A7%D9%84-%D9%88-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C",
-      "source_published_at": null,
-      "source_first_seen_at": 1796160680.2758873,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796160680.7625704,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 0,
       "published_at": 1796133619.0,
@@ -39825,7 +39812,7 @@
         "result": "رد شد."
       },
       "footballi:1078918": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e93ebda88baeb59cbb89ad82b8aa31c7",
         "generation": 1,
@@ -39841,17 +39828,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796160921.486793,
     "keyboard_codes": [
       "E93EBDA88BAE"
     ],
-    "receipts": {
-      "335": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
