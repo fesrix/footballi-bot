@@ -33142,7 +33142,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T13:01:31.473357+00:00",
+    "finished_at": "2026-12-02T16:32:50.682067+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -33163,6 +33163,24 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 35,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 72,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -37524,7 +37542,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 60,
+      "read": 64,
       "write": 0
     },
     "last_run": {
@@ -37536,21 +37554,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 60,
+      "read_units": 64,
       "write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1VVFYZE9WRWwzVGtSbk1FMUVWWE5OVkdNMVRrUlJNVTFFUVRGTmFrRXdUMFJSZDA1VGQybFdWMlEyWVVSc1RHUlVUblZXVlRBelZWZDRTVk5GVGsxVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IwOVZkREZOTWpWV1ZGUmtVbUpGYUVsUk1IaFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997897,
+  "last_successful_run_slot": 997898,
   "footballi_recent_publications": {
     "1078995": 1796216489.8245614,
     "1078993": 1796214697.4833584,
@@ -42475,14 +42493,17 @@
         "generation": 1,
         "sha256": "04a91e6f3cd93d5a1c58d81bbe383f2214b4b53d172e0aa6e2da13d390c45926",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nسیدمهدی سیدصالحی: انتخاب افشین قطبی توسط ملوان اشتباه بود\nhttps://www.instagram.com/p/DgcW0Cfg3sx/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796207891.0\nشورت | 94 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nسیدمهدی سیدصالحی: انتخاب افشین قطبی توسط ملوان اشتباه بود\nhttps://www.instagram.com/p/DgcW0Cfg3sx/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796207891.0\nشورت | 94 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 363
       }
     },
     "updated_at": 1796214660.3823178,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "3906EB6C2250"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
