@@ -26,6 +26,10 @@ on:
         description: "Scan and report smart playlist proposals without modifying YouTube"
         type: boolean
         default: false
+      dynamic_playlists_apply:
+        description: "Apply smart playlist changes only"
+        type: boolean
+        default: false
       comment_audit:
         description: "Compare published YouTube comments with saved review state"
         type: boolean
@@ -96,7 +100,7 @@ jobs:
       - name: Check half-hour slot
         id: slot
         env:
-          AUTOMATIC: ${{ github.event_name == 'schedule' || inputs.scheduled }}
+          AUTOMATIC: ${{ (github.event_name == 'schedule' || inputs.scheduled) && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
           FORCE_INSTAGRAM: ${{ inputs.force_instagram }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
@@ -135,14 +139,14 @@ jobs:
 
       - name: Sync YouTube Analytics
         id: analytics
-        if: steps.slot.outputs.live == 'true' && !inputs.playlists_only && !inputs.dynamic_playlists_report
+        if: steps.slot.outputs.live == 'true' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
         run: timeout --kill-after=5s 90s python -u analytics.py
 
       - name: Process video queue
         id: uploader
-        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report }}
+        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -165,7 +169,7 @@ jobs:
 
       - name: Review YouTube comments
         id: comments
-        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report }}
+        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -174,7 +178,7 @@ jobs:
         run: timeout --kill-after=5s 235s python -u comment_manager.py
 
       - name: Curate public playlists
-        if: steps.slot.outputs.live == 'true' && inputs.playlists_only && !inputs.dynamic_playlists_report
+        if: steps.slot.outputs.live == 'true' && inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply
         timeout-minutes: 5
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
@@ -187,7 +191,7 @@ jobs:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
-          FOOTBALLI_DYNAMIC_PLAYLISTS: ${{ inputs.dynamic_playlists_report && 'report' || vars.FOOTBALLI_DYNAMIC_PLAYLISTS || 'report' }}
+          FOOTBALLI_DYNAMIC_PLAYLISTS: ${{ inputs.dynamic_playlists_report && 'report' || inputs.dynamic_playlists_apply && 'auto' || vars.FOOTBALLI_DYNAMIC_PLAYLISTS || 'report' }}
         run: timeout --kill-after=5s 110s python -u dynamic_playlists.py
 
       - name: Write run report

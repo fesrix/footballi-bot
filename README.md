@@ -169,11 +169,11 @@ Use **Scan and report smart playlist proposals without modifying YouTube**
 on a manual workflow run to run this stage without publishing, updating
 comments, or running the old playlist curator.
 
-Read the report after seven successful report dates and after the archive scan
-and classification are complete. Check proposed memberships and the evidence
-for creation. Set the repository variable `FOOTBALLI_DYNAMIC_PLAYLISTS=auto`
-after reviewing the proposals. The stage also enforces the seven report dates
-and completed initial review before allowing writes.
+Set the repository variable `FOOTBALLI_DYNAMIC_PLAYLISTS=auto` to apply
+confirmed memberships and create eligible playlists as the archive scan
+progresses. For a manual run that only applies smart playlist changes, select
+**Apply smart playlist changes only**. Requests with both smart playlist
+options selected use report mode.
 
 The smart stage attempts up to six additions per Tehran day and reserves at
 most one new playlist per Tehran week. It seeds a new playlist privately before

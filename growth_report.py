@@ -119,8 +119,7 @@ def build_report(state: dict) -> str:
                       f"Ambiguous: {summary.get('ambiguous', 0)} | "
                       f"Unverified format: {summary.get('unknown_format', 'unknown')} | "
                       f"Full inventory reviewed: {'yes' if summary.get('archive_complete') else 'pending'}",
-                      f"- Report days: {len(smart.get('report_days', []))}/7 | "
-                      f"Memberships still to check or add: {summary.get('queued', 'unknown')}",
+                      f"- Memberships still to check or add: {summary.get('queued', 'unknown')}",
                       f"- Additions today: {summary['added_today']} "
                       f"({summary['archive_added_today']} archive, {summary['new_added_today']} new)"])
         if weekly := summary.get("weekly"):
