@@ -7,6 +7,7 @@ import re
 import time
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
 from statistics import median
 from zoneinfo import ZoneInfo
 
@@ -21,6 +22,7 @@ from scrapers import normalize_persian
 CHANNEL_ID = "UCPGCQK4sFYpENqfP_ssCtoQ"
 TEHRAN = ZoneInfo("Asia/Tehran")
 CLASSIFIER_VERSION = 1
+ARCHIVE_REVIEW = Path(__file__).with_name("archive_playlist_review.json")
 TOPICS = {
     "highlights": ("خلاصه بازی", "خلاصه بازی‌ها", "SUMMARY"),
     "press": ("نشست خبری", "نشست‌های خبری فوتبال ایران", None),
@@ -34,16 +36,17 @@ TOPIC_EVIDENCE = {
     "tactical": ("تحلیل فنی", "تحلیل تاکتیکی", "آنالیز", "تاکتیک"),
 }
 ALIASES = {
-    "استقلال": ("استقلال تهران",),
-    "پرسپولیس": ("پرسپولیس تهران",),
+    "استقلال": ("استقلال تهران", "استقلالی"),
+    "پرسپولیس": ("پرسپولیس تهران", "پرسپولیسی ها"),
     "سپاهان": ("سپاهان اصفهان",),
     "تراکتور": ("تیراختور", "تراکتورسازی", "تراکتور تبریز"),
-    "فجر سپاسی": ("فجرسپاسی", "فجر شهید سپاسی", "فجر سپاسی شیراز"),
+    "فجر سپاسی": ("فجرسپاسی", "فجر شهید سپاسی", "فجر سپاسی شیراز", "فجر"),
     "آلومینیوم اراک": ("آلومینیوم",),
     "ذوب آهن": ("ذوب‌آهن", "ذوب آهن اصفهان"),
     "گل گهر": ("گل‌گهر", "گل گهر سیرجان"),
     "فولاد": ("فولاد خوزستان",),
     "ملوان": ("ملوان بندر انزلی", "ملوان انزلی"),
+    "صنعت نفت": ("صنعت نفت آبادان", "نفت آبادان"),
 }
 CLUB_KEYS = {"استقلال": "ESTEGHLAL", "پرسپولیس": "PERSEPOLIS", "تراکتور": "TRACTOR",
              "سپاهان": "SEPAHAN", "فجر سپاسی": "FAJR_SEPASI"}
@@ -63,7 +66,9 @@ def contains(text, phrase):
 
 
 def club_aliases():
-    clubs = {club: (club, *ALIASES.get(club, ())) for club in IRANIAN_DOMESTIC_CLUBS}
+    extra = ("فرد البرز", "نیروی زمینی", "چوکا تالش", "شاهین بندر عامری", "فولاد هرمزگان")
+    clubs = {club: (club, *ALIASES.get(club, ())) for club in (*IRANIAN_DOMESTIC_CLUBS, *extra)}
+    clubs["مس شهربابک"] += ("مس شهر بابک",)
     minor_names = {norm(alias) for club, aliases in ALIASES.items() for alias in aliases if norm(alias) != norm(club)}
     return {club: names for club, names in clubs.items()
             if club in ALIASES or norm(club) not in minor_names and not any(
@@ -96,6 +101,31 @@ def classify_payload(state, items):
         output.append({"id": video_id, "title": title, "fixture_teams": teams,
                        "allowed_clubs": sorted(clubs_in_text(f"{title} {teams}"))})
     return output
+
+
+def load_archive_review():
+    if not ARCHIVE_REVIEW.is_file():
+        return {}
+    return json.loads(ARCHIVE_REVIEW.read_text(encoding="utf-8"))
+
+
+def reviewed_decision(item, published_title, review):
+    if not isinstance(review, dict):
+        return None
+    title = item["title"]
+    fingerprint = hashlib.sha256(f"{title}\n{published_title}".encode()).hexdigest()
+    if review.get("title_sha256") != fingerprint:
+        return None
+    clubs = review.get("clubs")
+    evidence = f"{title} {published_title} {item['fixture_teams']}"
+    if (not isinstance(clubs, list) or not all(isinstance(club, str) for club in clubs)
+            or len(clubs) > 2 or len(set(clubs)) != len(clubs) or not set(clubs) <= clubs_in_text(evidence)):
+        return None
+    topic = review.get("topic")
+    if not isinstance(topic, str) or topic != "other" and (topic not in TOPIC_EVIDENCE
+                            or not any(contains(norm(evidence), signal) for signal in TOPIC_EVIDENCE[topic])):
+        return None
+    return {"clubs": clubs, "topic": topic, "source": "archive_review"}
 
 
 def request_classification(batch):
@@ -477,6 +507,7 @@ def refresh_archive(youtube, uploads, dynamic, today, save):
 def classify_videos(state, dynamic, today, save):
     videos = dynamic["videos"]
     inputs = classify_payload(state, videos)
+    review = load_archive_review()
     pending = []
     for item in inputs:
         video = videos[item["id"]]
@@ -486,6 +517,12 @@ def classify_videos(state, dynamic, today, save):
             video.pop("checked_day", None)
             video.pop("invalid_attempts", None)
             video["signature"] = signature
+        if decision := reviewed_decision(item, video["title"], review.get(item["id"])):
+            video["classification"] = decision
+            video.pop("invalid_attempts", None)
+            continue
+        if video.get("classification", {}).get("source") == "archive_review":
+            video.pop("classification")
         if "classification" not in video and video.get("checked_day") != today:
             pending.append(item)
     daily = dynamic["daily"]
@@ -652,6 +689,8 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
                            if video.get("classification", {}).get("ambiguous"))
         summary.update(scanned=len(videos), unclassified=missing,
                        ambiguous=len(ambiguous), ambiguous_examples=ambiguous[:5],
+                       archive_reviewed=sum(video.get("classification", {}).get("source") == "archive_review"
+                                            for video in videos.values()),
                        archive_complete=bool(dynamic["scan"].get("last_complete")), status=status)
         if time.monotonic() >= deadline:
             return

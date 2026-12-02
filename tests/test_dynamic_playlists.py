@@ -1,3 +1,4 @@
+import hashlib
 import os
 import time
 import unittest
@@ -25,6 +26,21 @@ def playlist(pid, title, *, privacy="public", description=""):
 
 
 class ClassificationTests(unittest.TestCase):
+    def test_archive_review_covers_an_already_throttled_video(self):
+        source = "باورنکردنی"
+        title = "جزئیات وام ۴ میلیون دلاری هلدینگ به باشگاه استقلال"
+        review = {"title_sha256": hashlib.sha256(f"{source}\n{title}".encode()).hexdigest(),
+                  "clubs": ["استقلال"], "topic": "other"}
+        state = {"published_metadata": {IDS[0]: {"source_title": source}}}
+        dynamic = {"videos": {IDS[0]: video(NOW, title)}, "started_at": NOW.isoformat(),
+                   "daily": {"classified_attempts": 96}}
+        with patch.object(smart, "load_archive_review", return_value={IDS[0]: review}), \
+             patch.object(smart, "request_classification") as model:
+            self.assertEqual(smart.classify_videos(state, dynamic, TODAY.isoformat(), Mock()), "ready")
+            model.assert_not_called()
+        self.assertEqual(dynamic["videos"][IDS[0]]["classification"]["clubs"], ["استقلال"])
+        self.assertIsNone(smart.reviewed_decision({"title": source, "fixture_teams": ""}, "عنوان تازه", review))
+
     def test_classifier_uses_arvan_if_gemini_returns_unavailable(self):
         unavailable = requests.Response()
         unavailable.status_code = 503
