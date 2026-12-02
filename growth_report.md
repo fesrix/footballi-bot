@@ -9,11 +9,11 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 42 | 148266 | 48691.0 | 284 |
-| VIDEO | 104 | 95637 | 184035.0 | 244 |
+| SHORTS | 42 | 148261 | 48690.0 | 284 |
+| VIDEO | 104 | 95637 | 184037.0 | 244 |
 | SUMMARY | 19 | 43059 | 155063.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 2434 | 6519.0 | 9 |
+| VIDEOCAST | 5 | 2433 | 6520.0 | 9 |
 | POSHTE_KHAT | 5 | 634 | 1178.0 | 4 |
 
 ## Last run
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
-- Kept without reply: 1 | Replied: 0 | Removed: 0
+- Discovered: 0 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 300 | Write quota: 650
+- Archive pages processed: 1 | Read quota: 304 | Write quota: 650
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-28 | Revision: 3b8962bf7fdb50f4
