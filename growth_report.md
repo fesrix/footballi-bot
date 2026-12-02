@@ -42,16 +42,24 @@
 - short: 30 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-02
-- Public uploads indexed: 143 | Awaiting classification: 130 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-02
+- Public uploads indexed: 143 | Awaiting classification: 116 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 2 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 3 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 1 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 4 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 1 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 4 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 5 related videos
+- باشگاه آلومینیوم اراک · 2 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=bZ8oYfGpcFE), [Video](https://www.youtube.com/watch?v=sFAa5pg9jSg)
+- باشگاه ملوان · 2 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ), [Video](https://www.youtube.com/watch?v=URucfHuv2YE)
+- باشگاه استقلال خوزستان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=vEf2fSJDli0)
+- باشگاه شمس آذر · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw)
 - باشگاه فولاد · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=kcXtfRp5vGw)
-- باشگاه ملوان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ)
+- باشگاه مس رفسنجان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=dA7kGzdurUU)
 - باشگاه نفت مسجدسلیمان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1zQhf6XSwHA)
+- باشگاه چادرملو · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=HkT-X8Koc1o)

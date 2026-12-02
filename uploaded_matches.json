@@ -43798,7 +43798,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 72
+      "classified_attempts": 96
     },
     "weekly": {
       "since": "2026-11-30",
@@ -43808,14 +43808,56 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-02",
-      "status": "ai_unavailable",
+      "status": "invalid_classifications",
       "scanned": 143,
-      "unclassified": 130,
+      "unclassified": 116,
       "ambiguous": 0,
       "ambiguous_examples": [],
       "archive_complete": true,
       "unknown_format": 56,
       "proposed": [
+        {
+          "title": "باشگاه آلومینیوم اراک",
+          "videos": 2,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 0,
+          "examples": [
+            "bZ8oYfGpcFE",
+            "sFAa5pg9jSg"
+          ]
+        },
+        {
+          "title": "باشگاه ملوان",
+          "videos": 2,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 0,
+          "examples": [
+            "MZA1NXvV1SQ",
+            "URucfHuv2YE"
+          ]
+        },
+        {
+          "title": "باشگاه استقلال خوزستان",
+          "videos": 1,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 0,
+          "examples": [
+            "vEf2fSJDli0"
+          ]
+        },
+        {
+          "title": "باشگاه شمس آذر",
+          "videos": 1,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 0,
+          "examples": [
+            "MW3dG4P4lqw"
+          ]
+        },
         {
           "title": "باشگاه فولاد",
           "videos": 1,
@@ -43827,13 +43869,13 @@
           ]
         },
         {
-          "title": "باشگاه ملوان",
+          "title": "باشگاه مس رفسنجان",
           "videos": 1,
           "required": 0,
           "reason": "needs_more_evidence",
           "demand_signals": 0,
           "examples": [
-            "MZA1NXvV1SQ"
+            "dA7kGzdurUU"
           ]
         },
         {
@@ -43845,6 +43887,16 @@
           "examples": [
             "1zQhf6XSwHA"
           ]
+        },
+        {
+          "title": "باشگاه چادرملو",
+          "videos": 1,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 0,
+          "examples": [
+            "HkT-X8Koc1o"
+          ]
         }
       ],
       "existing_targets": [
@@ -43854,24 +43906,39 @@
           "related": 2
         },
         {
+          "id": "PLQv9XAlsEx8o",
+          "title": "باشگاه تراکتور",
+          "related": 1
+        },
+        {
           "id": "PLR0tpppGNZKg",
           "title": "پُشتِ خَط (برنامه اختصاصی فوتبالی)",
           "related": 1
         },
         {
+          "id": "PLR2Lb5kN0V38",
+          "title": "روی سکوها | هواداران و ورزشگاه",
+          "related": 1
+        },
+        {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
+          "related": 4
+        },
+        {
+          "id": "PLTXsLYfXedMU",
+          "title": "باشگاه سپاهان",
           "related": 1
         },
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 1
+          "related": 4
         },
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 3
+          "related": 5
         }
       ],
       "queued": 0,
@@ -44725,166 +44792,280 @@
         "published_at": "2026-11-09T19:03:41Z",
         "generation": 1,
         "signature": "7badaed8d6c8604b95f3c693b4cb6159f3ff2bf74851c1b39058c0e897fe47e9",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "j4bjTRVQ0nY": {
         "title": "دابسمش طنز هوادار پرسپولیس و استقلال پس از گل جنجالی در لیگ برتر #shorts",
         "published_at": "2026-11-09T18:38:41Z",
         "generation": 1,
         "signature": "d0f3704443eac52c8f605b73b1bb2f4d8cd3b9a43b05eb796d4df5c5c5f2c92b",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "R2Uy8OtsuQM": {
         "title": "پیکان و نساجی | واکنش ساکت الهامی به گل تساوی: «تیم هزار میلیاردی!» #shorts",
         "published_at": "2026-11-09T10:20:38Z",
         "generation": 1,
         "signature": "dcfef5d6b872ac6f6d967b606d005040c691519aec0b66e179947d15b0777efa",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "kl96uXA3T3M": {
         "title": "پشت صحنه جذاب و دیدنی دیدار سپاهان و ملوان از زاویه دوربین باشگاه! 🔥⚽",
         "published_at": "2026-11-08T11:35:17Z",
         "generation": 1,
         "signature": "6c6e10556dd40e2528523df2a94ec62d98b91081a65ccd2c87002188dac907ac",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "FzpsXKUAbPY": {
         "title": "استقبال دیوانه‌وار هواداران اهوازی از آسانی 🔥⚽ #shorts",
         "published_at": "2026-11-08T09:50:21Z",
         "generation": 1,
         "signature": "9dbdc536ca5477c38700d567e92ec3bbf74ece8cf4b53012ca6427ebfabf5a78",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "vORLF0uEAQg": {
         "title": "فن کمر دیدنی سحرخیزان به صالح هادی 😆🔥 #shorts",
         "published_at": "2026-11-08T09:47:20Z",
         "generation": 1,
         "signature": "f8215bf23f6643c31738636a43c8d247c5b8eed08411451ba7792733c8e7f2b4",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "ha2o5jQy8Ko": {
         "title": "جنجال ساکت الهامی و افشاگری بعد از گل تساوی! 🚨 #shorts",
         "published_at": "2026-11-08T09:46:02Z",
         "generation": 1,
         "signature": "073e84cf1afcb0a22ec2d585cef436a7161a0e19e5f614940ef90f4b3f27ded8",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "vEf2fSJDli0": {
         "title": "خلاصه بازی استقلال خوزستان ۲-۲ استقلال | طوفان گل و جنجال در لیگ برتر ایران ⚽🔥",
         "published_at": "2026-11-08T09:11:50Z",
         "generation": 1,
         "signature": "5247d1aa726fddf40d4699032c3ebb07bdd3c7df225374ec65831e416c57011f",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "استقلال خوزستان",
+            "استقلال"
+          ],
+          "topic": "highlights"
+        }
       },
       "VWrhlwIbXqs": {
         "title": "روایت جالب پایان رافت از بازیکنان پرسپولیس #Shorts",
         "published_at": "2026-11-08T07:46:50Z",
         "generation": 1,
-        "signature": "7ae863b1bd17741f702622f4ec290e1fffb888dedd66191d4ffc65f99d37dca1"
+        "signature": "7ae863b1bd17741f702622f4ec290e1fffb888dedd66191d4ffc65f99d37dca1",
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       },
       "MT1__mZ5qGk": {
         "title": "روایت متفاوت و جنجالی از بازی پرسپولیس و فجر سپاسی",
         "published_at": "2026-11-07T09:33:08Z",
         "generation": 1,
         "signature": "93d67d6c31a197ee021cbde5b6363a816ff86f2176825107f5d6fd5d40461882",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "jKuTNGoRG8Y": {
         "title": "اعتراض هواداران پرسپولیس علیه مهدی تارتار #Shorts",
         "published_at": "2026-11-07T07:36:48Z",
         "generation": 1,
         "signature": "1ea38040f8661bad8bb4f966c13b1da57b91368dd437f63de427dc8f5e8dd540",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       },
       "OawsusTUJ_0": {
         "title": "مصاحبه پورعلی گنجی درباره علیرضا منصوریان #Shorts",
         "published_at": "2026-11-07T07:36:31Z",
         "generation": 1,
-        "signature": "f20cf4e65e1f89004e249413e7671f80b3c7c056ec6ebab9624b51b673461cb6"
+        "signature": "f20cf4e65e1f89004e249413e7671f80b3c7c056ec6ebab9624b51b673461cb6",
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "HwOKDxYAWtQ": {
         "title": "پنج اتفاق ویژه از تقابل‌های استقلال و استقلال خوزستان!",
         "published_at": "2026-11-07T05:17:37Z",
         "generation": 1,
         "signature": "771ef170fa028cc4738404983285a3d937a040bf492b3530b3226c24b361689b",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "48Pn7rcatgw": {
         "title": "نبردهای فراموش‌نشدنی استقلال در خانه استقلال خوزستان",
         "published_at": "2026-11-07T04:47:53Z",
         "generation": 1,
         "signature": "362e17fa695ed2a732e75d0ff7c97ad073125767538ac4940b2078e0dac57a3b",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "URucfHuv2YE": {
         "title": "خلاصه بازی سپاهان 4-0 ملوان",
         "published_at": "2026-11-06T14:47:27Z",
         "generation": 1,
         "signature": "6c48ad420d7a55901c42a2e7b96f06e8c3616ba4872c7d45399bf651d6d02f72",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "سپاهان",
+            "ملوان"
+          ],
+          "topic": "highlights"
+        }
       },
       "sFAa5pg9jSg": {
         "title": "خلاصه بازی آلومینیوم اراک 1-0 مس شهر بابک",
         "published_at": "2026-11-06T14:19:47Z",
         "generation": 1,
         "signature": "3941e938d1a3ceef6edb39661fd94e3dfe4bdf5393d17131c7726d292d983612",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "آلومینیوم اراک"
+          ],
+          "topic": "highlights"
+        }
       },
       "xM-qJnrnwzI": {
         "title": "سعید دقیقی: لیاقت بردن پرسپولیس را داشتیم اما نشد",
         "published_at": "2026-11-06T10:17:59Z",
         "generation": 1,
         "signature": "dc3728e6bd1241450958e7da657cca5a41978b034b8cedb35eb20f2c66908965",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "UExgMc5CCOc": {
         "title": "پرسپولیس و فجرسپاسی به روایت تهران",
         "published_at": "2026-11-06T08:17:35Z",
         "generation": 1,
         "signature": "ef9d90143a4ffc07d77dec526fccf84c710cff4db1a4fd669369384044700b14",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "Me1MWbh4B0c": {
         "title": "❌⚽️🇮🇷 🟢علی سامره: در تیم ملی باید جوان‌گرایی داشته باشیم💬علی سامره، مهاجم سابق استقلال و ت",
         "published_at": "2026-11-04T21:20:17Z",
         "generation": 1,
         "signature": "47e30692b4abb197194925a0c314c6f387d271fe64af68a3141b4d07828fbaeb",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "JJmdPL-P7A0": {
         "title": "2 گل تیم بانوان گل گهر به پرسپولیس در هفته ششم لیگ فوتبال بانوان",
         "published_at": "2026-11-03T21:33:06Z",
         "generation": 1,
         "signature": "a9b0bde6de7e908858d0ab5e90b45ae970b8423ade9c924f6fadc7ffb8c35b35",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "invalid_attempts": 1
       },
       "HkT-X8Koc1o": {
         "title": "خلاصه بازی استقلال 0-0 چادرملو اردکان (پنج شنبه، 18 اردیبهشت 1404)",
         "published_at": "2025-05-09T16:12:52Z",
         "generation": 1,
         "signature": "433972897959e9191ed7e16f5367741257f9accaa7da4ac8a24094d88ef808ef",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "استقلال",
+            "چادرملو"
+          ],
+          "topic": "highlights"
+        }
       },
       "bZ8oYfGpcFE": {
         "title": "خلاصه و حواشی بازی استقلال 5-1 آلومینیوم اراک",
         "published_at": "2025-05-06T08:39:55Z",
         "generation": 1,
         "signature": "e2cd7069290f4fa4800b679c1a7f17795edc45e21e878527186662fa4c294d6b",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "آلومینیوم اراک",
+            "استقلال"
+          ],
+          "topic": "highlights"
+        }
       },
       "dA7kGzdurUU": {
         "title": "خلاصه و حواشی بازی مس رفسنجان 0-3 پرسپولیس",
         "published_at": "2025-05-06T07:58:13Z",
         "generation": 1,
         "signature": "c47a472b3888d2ed570a21884a0d1a285ac487e5b2895318f2a70eae27d391b1",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "مس رفسنجان",
+            "پرسپولیس"
+          ],
+          "topic": "highlights"
+        }
       },
       "MW3dG4P4lqw": {
         "title": "خلاصه و حواشی بازی شمس آذر 0-4 تراکتور",
         "published_at": "2025-05-05T21:03:12Z",
         "generation": 1,
         "signature": "86c2e8413830bea83f461324840263195d680964d85f8e9d33587c78ec50bd65",
-        "format_checked": true
+        "format_checked": true,
+        "checked_day": "2026-12-02",
+        "classification": {
+          "clubs": [
+            "شمس آذر",
+            "تراکتور"
+          ],
+          "topic": "highlights"
+        }
       }
     },
     "scan": {
@@ -44905,16 +45086,33 @@
       "PLfu5X5snZYqc": {
         "xRmWpp-FcK8": true,
         "kwIauwo-fjI": true,
-        "FXfpPnmOdhI": true
+        "FXfpPnmOdhI": true,
+        "OawsusTUJ_0": true,
+        "VWrhlwIbXqs": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true
       },
       "PLSBYmn6QjpY0": {
-        "_kfhPpKTxp0": true
+        "_kfhPpKTxp0": true,
+        "dA7kGzdurUU": true,
+        "jKuTNGoRG8Y": true,
+        "VWrhlwIbXqs": true
       },
       "PLc1DV-r4ubgE": {
-        "MZA1NXvV1SQ": true
+        "MZA1NXvV1SQ": true,
+        "bZ8oYfGpcFE": true,
+        "HkT-X8Koc1o": true,
+        "vEf2fSJDli0": true
+      },
+      "PLQv9XAlsEx8o": {
+        "MW3dG4P4lqw": true
+      },
+      "PLTXsLYfXedMU": {
+        "URucfHuv2YE": true
+      },
+      "PLR2Lb5kN0V38": {
+        "jKuTNGoRG8Y": true
       }
     }
   }
