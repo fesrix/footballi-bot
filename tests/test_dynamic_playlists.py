@@ -45,6 +45,21 @@ class ClassificationTests(unittest.TestCase):
         self.assertIsNone(smart.validate_classification(item, relevant | {"topic": "interview"}))
         self.assertIsNone(smart.validate_classification(item, relevant | {"evidence": "استقلال و فولاد"}))
 
+    def test_inconclusive_rows_are_retried_then_held_out_of_memberships(self):
+        state = {}
+        dynamic = {"videos": {IDS[0]: video(NOW)}, "started_at": NOW.isoformat(),
+                   "daily": {"classified_attempts": 0}}
+        bad = {IDS[0]: {"clubs": ["پرسپولیس"], "topic": "other", "evidence": "ملوان"}}
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key"}), \
+             patch.object(smart, "request_classification", return_value=bad):
+            self.assertEqual(smart.classify_videos(state, dynamic, TODAY.isoformat(), Mock()),
+                             "invalid_classifications")
+            self.assertNotIn("classification", dynamic["videos"][IDS[0]])
+            next_day = (TODAY + timedelta(days=1)).isoformat()
+            self.assertEqual(smart.classify_videos(state, dynamic, next_day, Mock()), "ready")
+        self.assertTrue(dynamic["videos"][IDS[0]]["classification"]["ambiguous"])
+        self.assertEqual(smart.group_videos(state, dynamic["videos"]), {})
+
     def test_club_and_topic_mean_different_playlists_and_shorts_stay_separate(self):
         records = {vid: {"classification": {"clubs": ["ملوان"], "topic": "highlights"}}
                    for vid in IDS[:3]}
