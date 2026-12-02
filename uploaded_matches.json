@@ -33462,7 +33462,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T17:39:34.578547+00:00",
+    "finished_at": "2026-12-02T21:12:08.166564+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33493,7 +33493,25 @@
     "end_screen_video_ids": [
       "JxOmQv7P32M",
       "RxlQ6-bzyIg"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 40,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 86,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 6,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
+    }
   },
   "last_short_upload_timestamp": 1796200302.332653,
   "learning": {
@@ -37862,31 +37880,31 @@
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 125,
+      "read": 129,
       "write": 50
     },
     "last_run": {
       "discovered": 0,
-      "reviewed": 1,
+      "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 125,
+      "read_units": 129,
       "write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1NldUUlBSR04zVFZSWmVVNTZaM05OVkdNMVRrUlJNMDVxWnpST2VrRjRUbXBKTTA5RGQybFdWMlEyVWxobk5FMHpaRFpPZWxaNFZsWldSVnBzY0VsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JtVkVaM3BrTTI4elRsaEdWbFpWVW0xWGEyY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 997907,
   "footballi_recent_publications": {
@@ -38035,7 +38053,8 @@
       "discovery_timestamp": 1796233173.577974,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079042,
@@ -38087,7 +38106,8 @@
       "discovery_timestamp": 1796233173.984355,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079036,
@@ -43488,17 +43508,17 @@
         "generation": 1,
         "sha256": "7b00886551d30c7c70e3104adade4886945d1f44bb8197538c044e194ca13df5",
         "evidence": "هواداران و واکنش‌ها\n⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nزکی‌پور: به هواداران تراکتور قول می‌دهیم که برای قهرمانی می‌جنگیم\nhttps://footballi.net/video/1079042/%D8%B2%DA%A9%DB%8C-%D9%BE%D9%88%D8%B1-%D8%A8%D9%87-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%82%D9%88%D9%84-%D9%85%DB%8C-%D8%AF%D9%87%DB%8C%D9%85-%DA%A9%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%85%DB%8C-%D8%AC%D9%86%DA%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 232 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nزکی‌پور: به هواداران تراکتور قول می‌دهیم که برای قهرمانی می‌جنگیم\nhttps://footballi.net/video/1079042/%D8%B2%DA%A9%DB%8C-%D9%BE%D9%88%D8%B1-%D8%A8%D9%87-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%82%D9%88%D9%84-%D9%85%DB%8C-%D8%AF%D9%87%DB%8C%D9%85-%DA%A9%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%85%DB%8C-%D8%AC%D9%86%DA%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 232 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 404
       }
     },
     "updated_at": 1796233150.059812,
     "keyboard_codes": [
-      "357D3D836F3F",
-      "C916E831BA81"
+      "7F00ABCFB177"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -44383,8 +44403,8 @@
       "mode": "auto",
       "date": "2026-12-02",
       "status": "ready",
-      "scanned": 145,
-      "unclassified": 118,
+      "scanned": 147,
+      "unclassified": 120,
       "ambiguous": 0,
       "ambiguous_examples": [],
       "archive_complete": true,
@@ -45652,6 +45672,18 @@
         "published_at": "2026-12-02T17:32:04Z",
         "generation": 1,
         "signature": "32569169228583580d66de797eb3344b3cb402ef432bac6ed2d1901edaaed58c"
+      },
+      "RxlQ6-bzyIg": {
+        "title": "مظفری‌زاده: بازیکنان ما در پست‌های مختلف بالانس نیستند",
+        "published_at": "2026-12-02T17:41:39Z",
+        "generation": 1,
+        "signature": "a0fa9910e04ee48e857dc70b3b66b05e557f0d94292d8155d9f365797a5425b0"
+      },
+      "JxOmQv7P32M": {
+        "title": "هاشم‌نژاد: انگار در زمین ساحلی بازی می‌کردیم!",
+        "published_at": "2026-12-02T17:40:58Z",
+        "generation": 1,
+        "signature": "ea4e0c6a1b8416f3905e0151b73bb2396d52d33408cfe743cc435bf5ca03e083"
       }
     },
     "scan": {
