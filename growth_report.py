@@ -110,6 +110,40 @@ def build_report(state: dict) -> str:
                          f"{decisions.get('title_style') or 'default'} | Queue factor: {decisions.get('selected_factor')}")
         if decisions.get("timing_deferred"):
             lines.append(f"- Timing preference deferred a {decisions['timing_deferred']} candidate.")
+    smart = state.get("dynamic_playlists", {})
+    if summary := smart.get("summary"):
+        lines.extend(["", "## Smart playlists",
+                      f"- Mode: {summary['mode']} | Status: {summary['status']} | Tehran date: {summary['date']}",
+                      f"- Public uploads indexed: {summary.get('scanned', 'unknown')} | "
+                      f"Awaiting classification: {summary.get('unclassified', 'unknown')} | "
+                      f"Unverified format: {summary.get('unknown_format', 'unknown')} | "
+                      f"Full inventory reviewed: {'yes' if summary.get('archive_complete') else 'pending'}",
+                      f"- Report days: {len(smart.get('report_days', []))}/7 | "
+                      f"Memberships still to check or add: {summary.get('queued', 'unknown')}",
+                      f"- Additions today: {summary['added_today']} "
+                      f"({summary['archive_added_today']} archive, {summary['new_added_today']} new)"])
+        if weekly := summary.get("weekly"):
+            lines.append(f"- Additions this week: {weekly['archive_added']} archive, {weekly['new_added']} new")
+        if summary.get("archive_analytics"):
+            lines.append(f"- Archive demand check: {summary['archive_analytics']}")
+        for item in summary.get("existing_targets", []):
+            lines.append(f"- [Existing list](https://www.youtube.com/playlist?list={item['id']}) "
+                         f"{item['title']} · {item['related']} related videos")
+        for item in summary.get("proposed", []):
+            if item.get("required"):
+                decision = f"eligible ({item['reason']})"
+            else:
+                decision = item["reason"]
+            lines.append(f"- {item['title']} · {item['videos']} related, {item['demand_signals']} "
+                         f"publication dates with demand · {decision} · " +
+                         ", ".join(f"[Video](https://www.youtube.com/watch?v={vid})"
+                                   for vid in item.get("examples", [])))
+        for item in summary.get("missing_examples", []):
+            lines.append(f"- [Video](https://www.youtube.com/watch?v={item['video']}) → "
+                         f"[Existing playlist](https://www.youtube.com/playlist?list={item['playlist']})")
+        for playlist_id, item in list(smart.get("created", {}).items())[-8:]:
+            lines.append(f"- [New public playlist](https://www.youtube.com/playlist?list={playlist_id}) "
+                         f"{item['title']} · {item['first_public_day']}")
     return "\n".join(lines) + "\n"
 
 

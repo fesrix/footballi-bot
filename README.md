@@ -160,3 +160,27 @@ sample counts. If the result is inconclusive after eight weeks, the pilot ends
 with the existing prompt as the default. Queue ranking, alternate thumbnails,
 and Shorts opening edits are separate experiments.
 
+## Smart playlists
+
+The scheduled workflow defaults to `FOOTBALLI_DYNAMIC_PLAYLISTS=report`.
+It verifies public uploads, scans the complete channel archive in pages,
+classifies fresh and existing videos, and writes proposals to the growth report.
+Use **Scan and report smart playlist proposals without modifying YouTube**
+on a manual workflow run to run this stage without publishing, updating
+comments, or running the old playlist curator.
+
+Read the report after seven successful report dates and after the archive scan
+and classification are complete. Check proposed memberships and the evidence
+for creation. Set the repository variable `FOOTBALLI_DYNAMIC_PLAYLISTS=auto`
+after reviewing the proposals. The stage also enforces the seven report dates
+and completed initial review before allowing writes.
+
+The smart stage attempts up to six additions per Tehran day and reserves at
+most one new playlist per Tehran week. It seeds a new playlist privately before
+publishing it, and resumes incomplete work on a later run. Existing playlists
+are reused when equivalent. To pause smart writes, set the variable to
+`report`. Use `off` to skip this stage entirely.
+
+Compare playlist views and watch time in Studio after 28 days. The report
+lists the new public playlists and shows additions and outstanding work.
+
