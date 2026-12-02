@@ -33342,7 +33342,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T17:31:22.999982+00:00",
+    "finished_at": "2026-12-02T21:04:17.894678+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33372,7 +33372,25 @@
     },
     "end_screen_video_ids": [
       "NMN_2ofu41A"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 40,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 84,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
+    }
   },
   "last_short_upload_timestamp": 1796200302.332653,
   "learning": {
@@ -33548,17 +33566,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgyaVE64QSD00EtKmZR4AaABAg": {
-        "parent": "UgyaVE64QSD00EtKmZR4AaABAg",
-        "video": "7G5PjqFc_gA",
-        "hash": "cd92dc54e6216c3ecbad11735fef5360fe1e0254554f2ce997f6124a06d37b19",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796232842.6647441
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -37738,38 +37746,46 @@
         "reviewed_at": 1796200394,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyaVE64QSD00EtKmZR4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "cd92dc54e6216c3ecbad11735fef5360fe1e0254554f2ce997f6124a06d37b19",
+        "reviewed_at": 1796232865,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 116,
-      "write": 0
+      "read": 125,
+      "write": 50
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 0,
+      "discovered": 0,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 0,
-      "errors": 1,
-      "retries": 1,
-      "archive_pages": 1,
-      "remaining": 1,
+      "deleted": 1,
+      "errors": 0,
+      "retries": 0,
+      "archive_pages": 3,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 116,
-      "write_units": 0
+      "read_units": 125,
+      "write_units": 50
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1NldUUlBSR04zVFZSWmVVNTZaM05OVkdNMVRrUlJNMDVxWnpST2VrRjRUbXBKTTA5RGQybFdWMlEyVWxobk5FMHpaRFpPZWxaNFZsWldSVnBzY0VsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JtVkVaM3BrTTI4elRsaEdWbFpWVW0xWGEyY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997905,
+  "last_successful_run_slot": 997907,
   "footballi_recent_publications": {
     "1079040": 1796232680.8418996,
     "1079039": 1796232680.8418996,
@@ -43313,19 +43329,18 @@
         "generation": 1,
         "sha256": "c02ab971cf0b2141fb6c554515bd9982ac91b86be253d30424e226af487c6688",
         "evidence": "⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nمظفری‌زاده: بازیکنان ما در پست‌های مختلف بالانس نیستند\nhttps://footballi.net/video/1079038/%D9%85%D8%B8%D9%81%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%B3-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 244 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمظفری‌زاده: بازیکنان ما در پست‌های مختلف بالانس نیستند\nhttps://footballi.net/video/1079038/%D9%85%D8%B8%D9%81%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%B3-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 244 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 398
       }
     },
     "updated_at": 1796232648.3082852,
     "keyboard_codes": [
-      "1A52E9D098FA",
-      "2F9A7BDE85EE",
-      "E002BC77F13D",
-      "AEAD5ABE1398"
+      "357D3D836F3F",
+      "C916E831BA81"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -44210,8 +44225,8 @@
       "mode": "auto",
       "date": "2026-12-02",
       "status": "ready",
-      "scanned": 143,
-      "unclassified": 116,
+      "scanned": 145,
+      "unclassified": 118,
       "ambiguous": 0,
       "ambiguous_examples": [],
       "archive_complete": true,
@@ -45467,6 +45482,18 @@
           ],
           "topic": "highlights"
         }
+      },
+      "NMN_2ofu41A": {
+        "title": "محمد ربیعی: ساختار دفاعی استقلال خیلی منظم است",
+        "published_at": "2026-12-02T17:33:58Z",
+        "generation": 1,
+        "signature": "beb136a7c48b05dbc056f76c28938ce20bfe37f41edbcf5218e2f0304c87913d"
+      },
+      "2CgMepNGEWs": {
+        "title": "خروج رامین رضاییان از ورزشگاه بدون مصاحبه",
+        "published_at": "2026-12-02T17:32:04Z",
+        "generation": 1,
+        "signature": "32569169228583580d66de797eb3344b3cb402ef432bac6ed2d1901edaaed58c"
       }
     },
     "scan": {
