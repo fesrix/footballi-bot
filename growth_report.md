@@ -50,24 +50,28 @@
 - short: 30 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-02
-- Public uploads indexed: 153 | Awaiting classification: 126 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
-- Memberships still to check or add: 0
+- Mode: auto | Status: deferred (YouTube HTTP 404) | Tehran date: 2026-12-02
+- Public uploads indexed: 153 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
+- Memberships still to check or add: unknown
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
-- [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 2 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 4 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 1 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 4 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 5 related videos
-- باشگاه آلومینیوم اراک · 2 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=bZ8oYfGpcFE), [Video](https://www.youtube.com/watch?v=sFAa5pg9jSg)
-- باشگاه ملوان · 2 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ), [Video](https://www.youtube.com/watch?v=URucfHuv2YE)
-- باشگاه استقلال خوزستان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=vEf2fSJDli0)
-- باشگاه شمس آذر · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw)
-- باشگاه فولاد · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=kcXtfRp5vGw)
-- باشگاه مس رفسنجان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=dA7kGzdurUU)
-- باشگاه نفت مسجدسلیمان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1zQhf6XSwHA)
-- باشگاه چادرملو · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=HkT-X8Koc1o)
+- [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 4 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 9 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 5 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 3 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 19 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 4 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 6 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 23 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 8 related videos
+- باشگاه آلومینیوم اراک · 7 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=ETKnN_mUYA4), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=P5DEZ3G88hs)
+- باشگاه ملوان · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ), [Video](https://www.youtube.com/watch?v=URucfHuv2YE)
+- باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
+- باشگاه استقلال خوزستان · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
+- باشگاه صنعت نفت · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
+- باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
+- باشگاه شمس آذر · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8)
+- باشگاه چادرملو · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=HkT-X8Koc1o), [Video](https://www.youtube.com/watch?v=RXK1XYqjl-A), [Video](https://www.youtube.com/watch?v=UCKY8tUWbi0)
