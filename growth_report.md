@@ -42,8 +42,16 @@
 - short: 30 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: report | Status: ai_unavailable | Tehran date: 2026-12-02
-- Public uploads indexed: 50 | Awaiting classification: 50 | Unverified format: 0 | Full inventory reviewed: pending
+- Mode: report | Status: invalid_classifications | Tehran date: 2026-12-02
+- Public uploads indexed: 100 | Awaiting classification: 87 | Unverified format: 15 | Full inventory reviewed: pending
 - Report days: 0/7 | Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
+- [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 2 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 1 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 1 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 1 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 3 related videos
+- باشگاه فولاد · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=kcXtfRp5vGw)
+- باشگاه ملوان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ)
+- باشگاه نفت مسجدسلیمان · 1 related, 0 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1zQhf6XSwHA)
