@@ -116,6 +116,7 @@ def build_report(state: dict) -> str:
                       f"- Mode: {summary['mode']} | Status: {summary['status']} | Tehran date: {summary['date']}",
                       f"- Public uploads indexed: {summary.get('scanned', 'unknown')} | "
                       f"Awaiting classification: {summary.get('unclassified', 'unknown')} | "
+                      f"Reviewed against archive decisions: {summary.get('archive_reviewed', 0)} | "
                       f"Ambiguous: {summary.get('ambiguous', 0)} | "
                       f"Unverified format: {summary.get('unknown_format', 'unknown')} | "
                       f"Full inventory reviewed: {'yes' if summary.get('archive_complete') else 'pending'}",
