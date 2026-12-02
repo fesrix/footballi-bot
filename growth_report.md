@@ -42,9 +42,9 @@
 - short: 30 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: report | Status: invalid_classifications | Tehran date: 2026-12-02
-- Public uploads indexed: 100 | Awaiting classification: 87 | Unverified format: 15 | Full inventory reviewed: pending
-- Report days: 0/7 | Memberships still to check or add: 0
+- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-02
+- Public uploads indexed: 143 | Awaiting classification: 130 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
+- Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 2 related videos
