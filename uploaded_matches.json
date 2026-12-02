@@ -795,7 +795,53 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1079021,
+      "published_at": null,
+      "discovered_at": 1796225473.559496,
+      "url": "https://footballi.net/video/1079021/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2-%D9%85%D9%87%D8%B1%D8%AF%D8%A7%D8%AF-%D9%85%DB%8C%D9%86%D8%A7%D9%88%D9%86%D8%AF",
+      "title": "لحظات خاطره انگیز مهرداد میناوند",
+      "description": "مروری بر لحظات به‌یادماندنی، مصاحبه‌های جذاب و خاطرات شیرین مهرداد میناوند؛ ستاره ملی‌پوش و محبوب فوتبال ایران که در پی ابتلا به کرونا، خیلی زود و ناباورانه از میان ما رفت. به مناسبت ۹ آذر، سالروز تولد این چهره فراموش‌نشدنی فوتبال ایران، یاد و خاطره‌اش را گرامی می‌داریم. روحش شاد و یادش جاودان.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/02/tus-d04340df-e497-4e00-b74a-772930e35f39.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/VCWvVAMBIOYYQyXjCke2TjJLM4kw61SlWPHVPOW5.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079021/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2-%D9%85%D9%87%D8%B1%D8%AF%D8%A7%D8%AF-%D9%85%DB%8C%D9%86%D8%A7%D9%88%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796225472.6371734,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796225473.5595157,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 709.709,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 709.709,
+        "packaging_prompt_version": "extractive-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "treatment",
+        "packaging_outcome": "selected",
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -33191,8 +33237,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T19:02:02.102447+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-02T15:37:24.310427+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -33212,24 +33258,6 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 36,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 79,
-        "missing_audio": 4
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -37730,42 +37758,16 @@
         "kickoff_at": "2026-12-02T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-02T19:00:54.384659+03:30",
+        "fetched_at": "2026-12-02T19:06:56.363601+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-02T19:00:54.384659+03:30",
+    "fetched_at": "2026-12-02T19:06:56.363601+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1079021,
-      "published_at": null,
-      "discovered_at": 1796225473.559496,
-      "url": "https://footballi.net/video/1079021/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2-%D9%85%D9%87%D8%B1%D8%AF%D8%A7%D8%AF-%D9%85%DB%8C%D9%86%D8%A7%D9%88%D9%86%D8%AF",
-      "title": "لحظات خاطره انگیز مهرداد میناوند",
-      "description": "مروری بر لحظات به‌یادماندنی، مصاحبه‌های جذاب و خاطرات شیرین مهرداد میناوند؛ ستاره ملی‌پوش و محبوب فوتبال ایران که در پی ابتلا به کرونا، خیلی زود و ناباورانه از میان ما رفت. به مناسبت ۹ آذر، سالروز تولد این چهره فراموش‌نشدنی فوتبال ایران، یاد و خاطره‌اش را گرامی می‌داریم. روحش شاد و یادش جاودان.",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/02/tus-d04340df-e497-4e00-b74a-772930e35f39.mp4",
-      "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/VCWvVAMBIOYYQyXjCke2TjJLM4kw61SlWPHVPOW5.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1079021/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2-%D9%85%D9%87%D8%B1%D8%AF%D8%A7%D8%AF-%D9%85%DB%8C%D9%86%D8%A7%D9%88%D9%86%D8%AF",
-      "source_published_at": null,
-      "source_first_seen_at": 1796225472.6371734,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796225473.5595157,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 1079016,
       "published_at": null,
@@ -42772,7 +42774,7 @@
         "video_id": "zvPbpIIt7-Y"
       },
       "footballi:1079021": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "590012e38bb00d7ba384f1ffb2141edb",
         "generation": 1,
@@ -42788,17 +42790,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796225811.4956174,
     "keyboard_codes": [
       "590012E38BB0"
     ],
-    "receipts": {
-      "374": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
