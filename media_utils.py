@@ -133,7 +133,7 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
             os.remove(partial_path)
 
 
-def prepare_clean_thumbnail(video_path, thumb_url, output_thumb_path, duration=120.0):
+def prepare_clean_thumbnail(video_path, thumb_url, output_thumb_path, duration=120.0, *, measurement=None):
     """
     1. Downloads the official Footballi match poster.
     2. Upscales to 1280x720 HD using Lanczos, polishes colors and sharpens edges cleanly.
@@ -158,6 +158,8 @@ def prepare_clean_thumbnail(video_path, thumb_url, output_thumb_path, duration=1
         if os.path.exists(raw_thumb):
             os.remove(raw_thumb)
         if result.returncode == 0 and os.path.exists(output_thumb_path) and 8_000 < os.path.getsize(output_thumb_path) < 2_000_000:
+            if measurement is not None:
+                measurement["attempted_source"] = "official_poster"
             print("[THUMBNAIL] Official Footballi poster polished to 1280x720 HD.")
             return output_thumb_path
 
@@ -178,6 +180,8 @@ def prepare_clean_thumbnail(video_path, thumb_url, output_thumb_path, duration=1
         ]
         result = subprocess.run(cmd_frame, timeout=35)
         if result.returncode == 0 and os.path.exists(output_thumb_path) and 8_000 < os.path.getsize(output_thumb_path) < 2_000_000:
+            if measurement is not None:
+                measurement["attempted_source"] = "video_frame"
             print("[THUMBNAIL] Frame extracted from the uploaded video.")
             return output_thumb_path
 
