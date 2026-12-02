@@ -40,3 +40,10 @@
 - Candidates with an Analytics adjustment: 0
 - main: 25 mature samples, preferred Tehran times: default
 - short: 30 mature samples, preferred Tehran times: default
+
+## Smart playlists
+- Mode: report | Status: ai_unavailable | Tehran date: 2026-12-02
+- Public uploads indexed: 50 | Awaiting classification: 50 | Unverified format: 0 | Full inventory reviewed: pending
+- Report days: 0/7 | Memberships still to check or add: 0
+- Additions today: 0 (0 archive, 0 new)
+- Additions this week: 0 archive, 0 new
