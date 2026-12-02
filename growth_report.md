@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-01 → 2026-11-29
 - Tracked videos: 186
-- Queue size: 0
-- Uploads today: 9
+- Queue size: 1
+- Uploads today: 13
 
 ## Performance by category
 
@@ -18,17 +18,17 @@
 
 ## Last run
 
-- New web candidates: 0
-- New Instagram candidates: 5
-- Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 6 main, 1 Shorts, 0 priority highlights
+- New web candidates: 1
+- New Instagram candidates: 0
+- Rejections: {'excluded_programme': 1}
+- Published this run: 0 main, 4 Shorts, 0 priority highlights
+- Published today by format: 6 main, 5 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 5
-- Waiting by reason: {'telegram_rejected': 41, 'editorial_approval_missing': 10, 'quality_or_format_rejected': 87, 'missing_audio': 4}
+- Telegram cards sent: 0
+- Waiting by reason: {'telegram_rejected': 41, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 87, 'missing_audio': 4}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 4
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -40,7 +40,7 @@
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 1 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 1 | Read quota: 151 | Write quota: 50
+- Archive pages processed: 3 | Read quota: 157 | Write quota: 50
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-29 | Revision: fd54bb567fdcc6bd
@@ -48,10 +48,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 25 mature samples, preferred Tehran times: default
 - short: 30 mature samples, preferred Tehran times: default
+- Published at 22:09 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-02
-- Public uploads indexed: 148 | Awaiting classification: 121 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
+- Public uploads indexed: 152 | Awaiting classification: 125 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
