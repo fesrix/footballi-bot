@@ -186,6 +186,7 @@ jobs:
         env:
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
           FOOTBALLI_DYNAMIC_PLAYLISTS: ${{ inputs.dynamic_playlists_report && 'report' || vars.FOOTBALLI_DYNAMIC_PLAYLISTS || 'report' }}
         run: timeout --kill-after=5s 110s python -u dynamic_playlists.py
 

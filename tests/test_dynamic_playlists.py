@@ -4,6 +4,8 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from unittest.mock import Mock, patch
 
+import requests
+
 import dynamic_playlists as smart
 
 
@@ -23,6 +25,16 @@ def playlist(pid, title, *, privacy="public", description=""):
 
 
 class ClassificationTests(unittest.TestCase):
+    def test_classifier_uses_arvan_if_gemini_returns_unavailable(self):
+        unavailable = requests.Response()
+        unavailable.status_code = 503
+        secondary = Mock()
+        secondary.json.return_value = {"choices": [{"message": {"content": '```json\n{"video": {}}\n```'}}]}
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key", "ARVAN_API_KEY": "test-fallback"}), \
+             patch.object(smart.requests, "post", side_effect=[unavailable, secondary]) as send:
+            self.assertEqual(smart.request_classification([]), {"video": {}})
+        self.assertIn("ai.najafivip.ir", send.call_args.args[0])
+
     def test_complete_club_names_and_evidence(self):
         source = "خلاصه بازی استقلال خوزستان و فولاد خوزستان"
         item = {"title": source, "fixture_teams": "", "allowed_clubs": sorted(smart.clubs_in_text(source))}
