@@ -2148,7 +2148,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1078995,
+  "max_seen_video_id": 1079002,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -33142,9 +33142,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T16:32:50.682067+03:30",
-    "new_web_candidates": 1,
-    "new_instagram_candidates": 2,
+    "finished_at": "2026-12-02T13:31:28.968610+00:00",
+    "new_web_candidates": 2,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -33163,24 +33163,6 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 35,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 72,
-        "missing_audio": 4
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 1,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -37570,6 +37552,8 @@
   },
   "last_successful_run_slot": 997898,
   "footballi_recent_publications": {
+    "1079002": 1796218286.805018,
+    "1079000": 1796218286.805018,
     "1078995": 1796216489.8245614,
     "1078993": 1796214697.4833584,
     "1078988": 1796214697.4833584,
@@ -37667,9 +37651,7 @@
     "1078748": 1796077873.5050387,
     "1078746": 1796077873.5050387,
     "1078745": 1796077873.5050387,
-    "1078744": 1796077873.5050387,
-    "1078743": 1796077873.5050387,
-    "1078742": 1796077873.5050387
+    "1078744": 1796077873.5050387
   },
   "live_fixtures": {
     "fixtures": [
@@ -37681,27 +37663,79 @@
         "kickoff_at": "2026-12-02T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-02T16:31:02.327290+03:30",
+        "fetched_at": "2026-12-02T17:00:58.977586+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "c14ba642fc635e8a",
+        "fixture_id": "0110e09b989df8e4",
         "home_team": "فولاد خوزستان",
         "away_team": "تراکتور",
         "competition": "",
-        "kickoff_at": "2026-12-02T16:30:00+03:30",
+        "kickoff_at": "2026-12-02T23:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-02T16:31:02.327290+03:30",
+        "fetched_at": "2026-12-02T17:00:58.977586+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-02T16:31:02.327290+03:30",
+    "fetched_at": "2026-12-02T17:00:58.977586+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079002,
+      "published_at": null,
+      "discovered_at": 1796218287.5986373,
+      "url": "https://footballi.net/video/1079002/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "title": "حواشی و لحظات پیش از بازی فولاد و تراکتور از قاب فوتبالی",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | اختصاصی,فولاد خوزستان,تراکتور,حواشی,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/02/tus-50df622c-147e-4806-a82e-6eb15dfe443c.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/CFMiBuHYs6dxxXioKinL5En6SIogcawN1ItUXI4N.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079002/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796218286.805018,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796218287.5986607,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079000,
+      "published_at": null,
+      "discovered_at": 1796218287.8497875,
+      "url": "https://footballi.net/video/1079000/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%86%D9%87-%DA%86%D9%86%D8%AF%D8%A7%D9%86-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A2%D8%B1%D9%87-%D9%86%D8%A7",
+      "title": "وضعیت نه چندان مطلوب چمن ورزشگاه فولاد آره‌نا",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,فولاد خوزستان,تراکتور,فولاد آره نا,ورزشگاه فولاد آره‌نا",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/02/tus-e1e5f967-802d-4a66-a1c5-1ca079e7bb2c.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/NX9QzbeIh6cGGyoR4AxHDAZguJz0m3PQugsGaZ1Q.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079000/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%86%D9%87-%DA%86%D9%86%D8%AF%D8%A7%D9%86-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A2%D8%B1%D9%87-%D9%86%D8%A7",
+      "source_published_at": null,
+      "source_first_seen_at": 1796218286.805018,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796218287.849809,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 0,
       "published_at": 1796211587.0,
@@ -37769,7 +37803,7 @@
       "discovery_timestamp": 1796216528.0206017,
       "attempt_count": 1,
       "is_short": true,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1078995,
@@ -42496,17 +42530,23 @@
         "card": "پیشنهاد انتشار\nسیدمهدی سیدصالحی: انتخاب افشین قطبی توسط ملوان اشتباه بود\nhttps://www.instagram.com/p/DgcW0Cfg3sx/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796207891.0\nشورت | 94 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 363,
         "decided_at": "2026-12-02T13:30:55.595072+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1079002": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "fe373113016e2425e0d21e6bcd187c59",
+        "generation": 1,
+        "sha256": "6e5bbe3a0d7e5cce01138f6987f0bf96b4ac6a404b70cbffa12a29708f025c98",
+        "evidence": "حواشی قبل یا بعد بازی\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
+        "card": "پیشنهاد انتشار\nحواشی و لحظات پیش از بازی فولاد و تراکتور از قاب فوتبالی\nhttps://footballi.net/video/1079002/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 244 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796218255.595092,
     "keyboard_codes": [
       "3906EB6C2250"
     ],
-    "receipts": {
-      "365": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
