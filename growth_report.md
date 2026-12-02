@@ -50,11 +50,11 @@
 - short: 30 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: deferred (YouTube HTTP 404) | Tehran date: 2026-12-02
+- Mode: auto | Status: ready | Tehran date: 2026-12-02
 - Public uploads indexed: 153 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
-- Memberships still to check or add: unknown
-- Additions today: 0 (0 archive, 0 new)
-- Additions this week: 0 archive, 0 new
+- Memberships still to check or add: 118
+- Additions today: 6 (6 archive, 0 new)
+- Additions this week: 6 archive, 0 new
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 4 related videos
@@ -67,8 +67,8 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 23 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 8 related videos
-- باشگاه آلومینیوم اراک · 7 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=ETKnN_mUYA4), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=P5DEZ3G88hs)
 - باشگاه ملوان · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ), [Video](https://www.youtube.com/watch?v=URucfHuv2YE)
+- باشگاه آلومینیوم اراک · 7 related, 2 publication dates with demand · existing_private_or_ambiguous · [Video](https://www.youtube.com/watch?v=ETKnN_mUYA4), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=P5DEZ3G88hs)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه استقلال خوزستان · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
 - باشگاه صنعت نفت · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)

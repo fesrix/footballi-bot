@@ -45030,21 +45030,21 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-02",
-      "attempts": 0,
-      "added": 0,
+      "attempts": 6,
+      "added": 6,
       "new_added": 0,
-      "archive_added": 0,
+      "archive_added": 6,
       "classified_attempts": 96
     },
     "weekly": {
       "since": "2026-11-30",
       "new_added": 0,
-      "archive_added": 0
+      "archive_added": 6
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-02",
-      "status": "deferred (YouTube HTTP 404)",
+      "status": "ready",
       "scanned": 153,
       "unclassified": 0,
       "ambiguous": 0,
@@ -45053,18 +45053,6 @@
       "archive_complete": true,
       "unknown_format": 56,
       "proposed": [
-        {
-          "title": "باشگاه آلومینیوم اراک",
-          "videos": 7,
-          "required": 5,
-          "reason": "recent_demand",
-          "demand_signals": 2,
-          "examples": [
-            "ETKnN_mUYA4",
-            "EwjkpTf5-R4",
-            "P5DEZ3G88hs"
-          ]
-        },
         {
           "title": "باشگاه ملوان",
           "videos": 6,
@@ -45075,6 +45063,18 @@
             "DgUAHIJ9KOY",
             "MZA1NXvV1SQ",
             "URucfHuv2YE"
+          ]
+        },
+        {
+          "title": "باشگاه آلومینیوم اراک",
+          "videos": 7,
+          "required": 0,
+          "reason": "existing_private_or_ambiguous",
+          "demand_signals": 2,
+          "examples": [
+            "ETKnN_mUYA4",
+            "EwjkpTf5-R4",
+            "P5DEZ3G88hs"
           ]
         },
         {
@@ -45212,13 +45212,16 @@
           "related": 8
         }
       ],
-      "added_today": 0,
-      "archive_added_today": 0,
+      "queued": 118,
+      "verified_missing": 0,
+      "missing_examples": [],
+      "added_today": 6,
+      "archive_added_today": 6,
       "new_added_today": 0,
       "weekly": {
         "since": "2026-11-30",
         "new_added": 0,
-        "archive_added": 0
+        "archive_added": 6
       }
     },
     "videos": {
