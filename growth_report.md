@@ -75,3 +75,4 @@
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
 - باشگاه شمس آذر · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8)
 - باشگاه چادرملو · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=HkT-X8Koc1o), [Video](https://www.youtube.com/watch?v=RXK1XYqjl-A), [Video](https://www.youtube.com/watch?v=UCKY8tUWbi0)
+- [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
