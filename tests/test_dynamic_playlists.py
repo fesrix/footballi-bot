@@ -1,0 +1,190 @@
+import os
+import time
+import unittest
+from datetime import datetime, timedelta, timezone
+from unittest.mock import Mock, patch
+
+import dynamic_playlists as smart
+
+
+NOW = datetime(2026, 12, 2, 12, tzinfo=timezone.utc)
+TODAY = NOW.date()
+GROUP = ("ملوان", "", "")
+IDS = [f"Video{i:06}" for i in range(10)]
+
+
+def video(day, title="ملوان"):
+    return {"title": title, "published_at": day.isoformat()}
+
+
+def playlist(pid, title, *, privacy="public", description=""):
+    return {"id": pid, "snippet": {"title": title, "description": description},
+            "status": {"privacyStatus": privacy}}
+
+
+class ClassificationTests(unittest.TestCase):
+    def test_complete_club_names_and_evidence(self):
+        source = "خلاصه بازی استقلال خوزستان و فولاد خوزستان"
+        item = {"title": source, "fixture_teams": "", "allowed_clubs": sorted(smart.clubs_in_text(source))}
+        self.assertEqual(item["allowed_clubs"], ["استقلال خوزستان", "فولاد"])
+        relevant = {"clubs": ["استقلال خوزستان", "فولاد"], "topic": "highlights", "evidence": source}
+        self.assertIsNotNone(smart.validate_classification(item, relevant))
+        self.assertIsNone(smart.validate_classification(item, relevant | {"clubs": ["استقلال"]}))
+        self.assertIsNone(smart.validate_classification(item, relevant | {"topic": "interview"}))
+        self.assertIsNone(smart.validate_classification(item, relevant | {"evidence": "استقلال و فولاد"}))
+
+    def test_club_and_topic_mean_different_playlists_and_shorts_stay_separate(self):
+        records = {vid: {"classification": {"clubs": ["ملوان"], "topic": "highlights"}}
+                   for vid in IDS[:3]}
+        state = {"published_metadata": {IDS[0]: {"format": "main"}, IDS[1]: {"format": "short"}}}
+        groups = smart.group_videos(state, records)
+        self.assertEqual(groups[GROUP], IDS[:3])
+        self.assertEqual(groups[("ملوان", "highlights", "main")], [IDS[0]])
+        self.assertEqual(groups[("ملوان", "highlights", "short")], [IDS[1]])
+        self.assertNotEqual(smart.definition(("ملوان", "highlights", "main"))[0],
+                            smart.definition(("ملوان", "highlights", "short"))[0])
+
+    def test_recent_and_archive_have_independent_demand_gates(self):
+        recent = {vid: video(NOW - timedelta(days=i)) for i, vid in enumerate(IDS[:5])}
+        archived = {vid: video(NOW - timedelta(days=100 + i)) for i, vid in enumerate(IDS[:8])}
+        self.assertEqual(smart.qualification(GROUP, recent, recent, set(IDS[:2]), set(), TODAY)[:2],
+                         (5, "recent_demand"))
+        self.assertEqual(smart.qualification(GROUP, recent, recent, {IDS[0]}, set(), TODAY)[0], 0)
+        recent[IDS[1]] = video(NOW)
+        self.assertEqual(smart.qualification(GROUP, recent, recent, set(IDS[:2]), set(), TODAY)[0], 0)
+        self.assertEqual(smart.qualification(GROUP, archived, archived, set(), set(IDS[:2]), TODAY)[:2],
+                         (8, "archive_demand"))
+
+    def test_existing_team_list_needs_relevance_but_no_analytics(self):
+        records = {IDS[0]: {**video(NOW - timedelta(days=180)),
+                            "classification": {"clubs": ["ملوان"], "topic": "other"}}}
+        _, additions, candidates = smart.proposed_changes(
+            {}, {"videos": records}, [playlist("PLexample", "باشگاه فوتبال ملوان بندر انزلی")], TODAY, set(),
+        )
+        self.assertEqual(additions["PLexample"]["ids"], {IDS[0]})
+        self.assertEqual(candidates, [])
+
+
+class ArchiveAndPublicationTests(unittest.TestCase):
+    def setUp(self):
+        self.youtube = Mock()
+        self.youtube.channels.return_value.list.return_value.execute.return_value = {"items": [{
+            "id": smart.CHANNEL_ID, "contentDetails": {"relatedPlaylists": {"uploads": "UUtest"}},
+        }]}
+        self.youtube.playlists.return_value.list.return_value.execute.return_value = {"items": []}
+        self.uploads_page = self.youtube.playlistItems.return_value.list
+        self.public_query = self.youtube.videos.return_value.list
+
+    def test_archive_resume_and_public_check(self):
+        def ids_page(**kwargs):
+            token = kwargs["pageToken"]
+            return Mock(**{"execute.return_value": {
+                "items": [{"contentDetails": {"videoId": vid}} for vid in (IDS[:2] if not token else IDS[2:3])],
+                **({"nextPageToken": "archive-page"} if not token else {}),
+            }})
+
+        def verify(**kwargs):
+            return Mock(**{"execute.return_value": {"items": [{
+                "id": vid, "snippet": {"title": "ملوان", "publishedAt": NOW.isoformat()},
+                "status": {"privacyStatus": "private" if vid == IDS[1] else "public"},
+            } for vid in kwargs["id"].split(",")]}})
+
+        self.uploads_page.side_effect = ids_page
+        self.public_query.side_effect = verify
+        state = {}
+        smart.refresh_archive(self.youtube, "UUtest", state, TODAY, Mock())
+        self.assertEqual(state["scan"]["cursor"], "archive-page")
+        smart.refresh_archive(self.youtube, "UUtest", state, TODAY, Mock())
+        self.assertTrue(state["scan"]["complete"])
+        self.assertEqual(set(state["videos"]), {IDS[0], IDS[2]})
+
+    def test_report_and_early_auto_do_not_call_youtube_write_methods(self):
+        self.uploads_page.return_value.execute.return_value = {
+            "items": [{"contentDetails": {"videoId": IDS[0]}}]}
+        self.public_query.return_value.execute.return_value = {"items": [{
+            "id": IDS[0], "snippet": {"title": "ملوان", "publishedAt": NOW.isoformat()},
+            "status": {"privacyStatus": "public"},
+        }]}
+        self.youtube.playlists.return_value.list.return_value.execute.return_value = {
+            "items": [playlist("PLexample", "باشگاه ملوان")]}
+        state = {}
+        decision = {IDS[0]: {"clubs": ["ملوان"], "topic": "other", "evidence": "ملوان"}}
+        # Membership lookups share the API resource with uploads listing.
+        original_page = self.uploads_page.return_value
+        self.uploads_page.side_effect = lambda **kwargs: (
+            Mock(**{"execute.return_value": {"items": []}}) if "videoId" in kwargs else original_page)
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key"}), \
+             patch.object(smart, "request_classification", return_value=decision), \
+             patch.object(smart, "archived_watch_evidence", return_value=[]):
+            smart.run(self.youtube, state, "report", Mock(), now=NOW)
+            smart.run(self.youtube, state, "auto", Mock(), now=NOW)
+        dynamic = state["dynamic_playlists"]
+        self.assertEqual(dynamic["summary"]["mode"], "report")
+        self.assertEqual(dynamic["report_days"], [TODAY.isoformat()])
+        self.assertEqual(dynamic["summary"]["missing_examples"], [{"playlist": "PLexample", "video": IDS[0]}])
+        self.youtube.playlists.return_value.insert.assert_not_called()
+        self.youtube.playlists.return_value.update.assert_not_called()
+        self.youtube.playlistItems.return_value.insert.assert_not_called()
+
+    def test_seeds_private_list_and_reuses_it_after_interruption(self):
+        state = {"first_day": TODAY.isoformat(), "started_at": NOW.isoformat(),
+                 "videos": {vid: video(NOW - timedelta(days=1)) for vid in IDS},
+                 "daily": {"day": TODAY.isoformat(), "attempts": 0, "added": 0, "new_added": 0, "archive_added": 0},
+                 "weekly": {"new_added": 0, "archive_added": 0}}
+        draft = playlist("PLexample", "باشگاه ملوان", privacy="private", description=smart.marker(GROUP))
+        api = self.youtube.playlists.return_value
+        api.insert.return_value.execute.return_value = draft
+        save = Mock()
+        created = smart.ensure_pending(self.youtube, state, (GROUP, 5), [], TODAY, save)
+        self.assertEqual(api.insert.call_args.kwargs["body"]["status"], {"privacyStatus": "private"})
+        state["pending"].pop("id")  # Response was lost after YouTube created the list.
+        self.assertEqual(smart.ensure_pending(self.youtube, state, None, [draft], TODAY, save), created)
+        api.insert.assert_called_once()
+
+        members = set()
+        open_public = self.youtube.playlistItems.return_value.insert
+        open_public.side_effect = lambda **kwargs: Mock(**{"execute.side_effect": lambda: members.add(
+            kwargs["body"]["snippet"]["resourceId"]["videoId"])})
+        with patch.object(smart, "is_public", return_value=True), \
+             patch.object(smart, "membership", side_effect=lambda _, __, vid: vid in members):
+            smart.finish_pending(self.youtube, state, created, IDS[:4], save, time.monotonic() + 10)
+            api.update.assert_not_called()
+            smart.finish_pending(self.youtube, state, created, IDS, save, time.monotonic() + 10)
+        self.assertEqual(state["daily"]["archive_added"], 5)
+        self.assertEqual(api.update.call_args.kwargs["body"]["status"], {"privacyStatus": "public"})
+        self.assertNotIn("pending", state)
+        self.assertIsNone(smart.ensure_pending(self.youtube, state, (("پیکان", "", ""), 5), [], TODAY, save))
+        self.assertEqual(len(members), 5)
+
+    def test_completed_review_applies_existing_memberships_with_daily_limit(self):
+        state = {}
+        self.uploads_page.return_value.execute.return_value = {"items": [
+            {"contentDetails": {"videoId": vid}} for vid in IDS]}
+        self.youtube.playlists.return_value.list.return_value.execute.return_value = {
+            "items": [playlist("PLexample", "باشگاه ملوان")]}
+        first_page = self.uploads_page.return_value
+        members = {IDS[0]}
+        self.uploads_page.side_effect = lambda **kwargs: (
+            Mock(**{"execute.return_value": {"items": [{"id": "exists"}] if kwargs["videoId"] in members else []}})
+            if "videoId" in kwargs else first_page)
+        self.public_query.side_effect = lambda **kwargs: Mock(**{"execute.return_value": {"items": [{
+            "id": vid, "snippet": {"title": "ملوان", "publishedAt": (NOW - timedelta(days=30)).isoformat()},
+            "status": {"privacyStatus": "public"},
+        } for vid in kwargs["id"].split(",")]}})
+        insert = self.youtube.playlistItems.return_value.insert
+        insert.side_effect = lambda **kwargs: Mock(**{"execute.side_effect": lambda: members.add(
+            kwargs["body"]["snippet"]["resourceId"]["videoId"])})
+        decisions = {vid: {"clubs": ["ملوان"], "topic": "other", "evidence": "ملوان"} for vid in IDS}
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key"}), \
+             patch.object(smart, "request_classification", return_value=decisions), \
+             patch.object(smart, "archived_watch_evidence", return_value=[]):
+            smart.run(self.youtube, state, "report", Mock(), now=NOW)
+            dynamic = state["dynamic_playlists"]
+            dynamic["report_days"] = [(TODAY + timedelta(days=n)).isoformat() for n in range(7)]
+            smart.run(self.youtube, state, "auto", Mock(), now=NOW + timedelta(days=7))
+            smart.run(self.youtube, state, "auto", Mock(), now=NOW + timedelta(days=7))
+        self.assertEqual(dynamic["summary"]["mode"], "auto")
+        self.assertEqual(dynamic["summary"]["archive_added_today"], 6)
+        self.assertEqual(insert.call_count, 6)
+        self.assertEqual(len(members), 7)
+        self.youtube.playlists.return_value.insert.assert_not_called()
