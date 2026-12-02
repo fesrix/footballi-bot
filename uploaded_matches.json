@@ -33127,7 +33127,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T08:31:30.907673+00:00",
+    "finished_at": "2026-12-02T12:03:08.634284+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33157,6 +33157,24 @@
     },
     "publication_routes": {
       "telegram_review": 1
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 30,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 61,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -37508,12 +37526,20 @@
         "reviewed_at": 1796198531,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzX_2GqiHvWeQW2Hid4AaABAg.Adryr31szKZAdubk9XKcZk": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6fe13de04cbadd7a77c32df4c2af9b93305dc0d98f858c1272f5207fcb02b65b",
+        "reviewed_at": 1796200394,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 8,
+      "read": 14,
       "write": 0
     },
     "last_run": {
@@ -37525,21 +37551,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 8,
+      "read_units": 14,
       "write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1VVFYZE9WRWwzVGtSbk1FMUVWWE5OVkdNMVRrUlJNVTFFUVRGTmFrRXdUMFJSZDA1VGQybFdWMlEyWVVSc1RHUlVUblZXVlRBelZWZDRTVk5GVGsxVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IwOVZkREZOTWpWV1ZGUmtVbUpGYUVsUk1IaFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997888,
+  "last_successful_run_slot": 997889,
   "footballi_recent_publications": {
     "1078950": 1796200287.56179,
     "1078948": 1796200287.56179,
@@ -41997,16 +42023,18 @@
         "generation": 1,
         "sha256": "c371379ebfcb3b71db069d63ac97b5ff836c02da3a4e786ff17e91327c94d9ca",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nچرا تراکتور با فعلا با جواد نکونام نتیجه مناسبی نگرفته است؟\nhttps://footballi.net/video/1078946/%DA%86%D8%B1%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%D9%81%D8%B9%D9%84%D8%A7-%D8%A8%D8%A7-%D8%AC%D9%88%D8%A7%D8%AF-%D9%86%DA%A9%D9%88%D9%86%D8%A7%D9%85-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%DB%8C-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 228 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nچرا تراکتور با فعلا با جواد نکونام نتیجه مناسبی نگرفته است؟\nhttps://footballi.net/video/1078946/%DA%86%D8%B1%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A8%D8%A7-%D9%81%D8%B9%D9%84%D8%A7-%D8%A8%D8%A7-%D8%AC%D9%88%D8%A7%D8%AF-%D9%86%DA%A9%D9%88%D9%86%D8%A7%D9%85-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%DB%8C-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 228 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 343
       }
     },
     "updated_at": 1796200250.2297175,
     "keyboard_codes": [
-      "828C7AA6BB09"
+      "1A76B7CCF58D",
+      "86C728BE1AC1"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
