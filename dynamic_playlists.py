@@ -625,7 +625,6 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
     date_key = today.isoformat()
     dynamic = state.setdefault("dynamic_playlists", {})
     dynamic.setdefault("started_at", now.isoformat())
-    report_days = dynamic.setdefault("report_days", [])
     daily = dynamic.setdefault("daily", {})
     if daily.get("day") != date_key:
         daily.clear()
@@ -637,7 +636,8 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
     def save():
         persist(state)
 
-    summary = dynamic["summary"] = {"mode": "report", "date": date_key, "status": "checking"}
+    auto = mode == "auto"
+    summary = dynamic["summary"] = {"mode": mode, "date": date_key, "status": "checking"}
     try:
         channel = youtube.channels().list(part="id,contentDetails", mine=True).execute().get("items", [])
         if len(channel) != 1 or channel[0]["id"] != CHANNEL_ID:
@@ -667,24 +667,13 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
                 summary["archive_analytics"] = f"deferred ({type(exc).__name__})"
         archive_hits = set(archive_evidence.get("ids", [])) if archive_evidence.get("day") == date_key else set()
         groups, additions, candidates = proposed_changes(state, dynamic, playlists, today, archive_hits)
-        review_age = today - timestamp(dynamic["started_at"]).astimezone(TEHRAN).date()
-        auto = mode == "auto" and (
-            dynamic.get("review_completed") or
-            (status == "ready" and review_age >= timedelta(days=7) and len(report_days) >= 7
-             and dynamic["scan"].get("last_complete") and missing == 0)
-        )
-        if auto:
-            dynamic["review_completed"] = True
-        elif status == "ready" and date_key not in report_days and len(report_days) < 7:
-            report_days.append(date_key)
-        summary.update(mode="auto" if auto else "report", report_days=len(report_days),
-                       proposed=[{**{key: value for key, value in row.items() if key != "group"},
+        summary.update(proposed=[{**{key: value for key, value in row.items() if key != "group"},
                                   "examples": sorted(groups[row["group"]])[:3]}
                                  for row in candidates[:8]],
                        existing_targets=[{"id": playlist_id, "title": row["title"], "related": len(row["ids"])}
                                          for playlist_id, row in sorted(additions.items())[:12]])
         options = [row for row in candidates if row["required"]]
-        if auto and status == "ready" and time.monotonic() < deadline:
+        if auto and status in {"ready", "invalid_classifications"} and time.monotonic() < deadline:
             candidate = (options[0]["group"], options[0]["required"]) if options else None
             # If a human created an equivalent public list before our draft existed, keep that list.
             if (pending := dynamic.get("pending")) and not pending.get("id"):

@@ -125,7 +125,7 @@ class ArchiveAndPublicationTests(unittest.TestCase):
         self.assertTrue(state["scan"]["complete"])
         self.assertEqual(set(state["videos"]), {IDS[0], IDS[2]})
 
-    def test_report_and_early_auto_do_not_call_youtube_write_methods(self):
+    def test_report_does_not_call_youtube_write_methods(self):
         self.uploads_page.return_value.execute.return_value = {
             "items": [{"contentDetails": {"videoId": IDS[0]}}]}
         self.public_query.return_value.execute.return_value = {"items": [{
@@ -144,10 +144,8 @@ class ArchiveAndPublicationTests(unittest.TestCase):
              patch.object(smart, "request_classification", return_value=decision), \
              patch.object(smart, "archived_watch_evidence", return_value=[]):
             smart.run(self.youtube, state, "report", Mock(), now=NOW)
-            smart.run(self.youtube, state, "auto", Mock(), now=NOW)
         dynamic = state["dynamic_playlists"]
         self.assertEqual(dynamic["summary"]["mode"], "report")
-        self.assertEqual(dynamic["report_days"], [TODAY.isoformat()])
         self.assertEqual(dynamic["summary"]["missing_examples"], [{"playlist": "PLexample", "video": IDS[0]}])
         self.youtube.playlists.return_value.insert.assert_not_called()
         self.youtube.playlists.return_value.update.assert_not_called()
@@ -183,10 +181,10 @@ class ArchiveAndPublicationTests(unittest.TestCase):
         self.assertIsNone(smart.ensure_pending(self.youtube, state, (("پیکان", "", ""), 5), [], TODAY, save))
         self.assertEqual(len(members), 5)
 
-    def test_completed_review_applies_existing_memberships_with_daily_limit(self):
+    def test_auto_applies_verified_memberships_immediately_with_archive_pending(self):
         state = {}
         self.uploads_page.return_value.execute.return_value = {"items": [
-            {"contentDetails": {"videoId": vid}} for vid in IDS]}
+            {"contentDetails": {"videoId": vid}} for vid in IDS], "nextPageToken": "archive-next"}
         self.youtube.playlists.return_value.list.return_value.execute.return_value = {
             "items": [playlist("PLexample", "باشگاه ملوان")]}
         first_page = self.uploads_page.return_value
@@ -205,12 +203,11 @@ class ArchiveAndPublicationTests(unittest.TestCase):
         with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key"}), \
              patch.object(smart, "request_classification", return_value=decisions), \
              patch.object(smart, "archived_watch_evidence", return_value=[]):
-            smart.run(self.youtube, state, "report", Mock(), now=NOW)
+            smart.run(self.youtube, state, "auto", Mock(), now=NOW)
             dynamic = state["dynamic_playlists"]
-            dynamic["report_days"] = [(TODAY + timedelta(days=n)).isoformat() for n in range(7)]
-            smart.run(self.youtube, state, "auto", Mock(), now=NOW + timedelta(days=7))
-            smart.run(self.youtube, state, "auto", Mock(), now=NOW + timedelta(days=7))
+            smart.run(self.youtube, state, "auto", Mock(), now=NOW)
         self.assertEqual(dynamic["summary"]["mode"], "auto")
+        self.assertFalse(dynamic["summary"]["archive_complete"])
         self.assertEqual(dynamic["summary"]["archive_added_today"], 6)
         self.assertEqual(insert.call_count, 6)
         self.assertEqual(len(members), 7)
