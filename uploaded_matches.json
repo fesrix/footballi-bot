@@ -33553,7 +33553,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T18:31:19.952121+00:00",
+    "finished_at": "2026-12-02T22:01:31.413660+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33574,6 +33574,24 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 40,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 87,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 6,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -33750,7 +33768,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgzKzFE3Kn0xinOG_Ll4AaABAg": {
+        "parent": "UgzKzFE3Kn0xinOG_Ll4AaABAg",
+        "video": "StzD14OjQYo",
+        "hash": "33db9ee3faeba79b24e82bd0a284005e6859ac4a70a2b47c83733e0942ce4e4a",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796238131.8997452
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -37943,31 +37971,31 @@
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 139,
+      "read": 147,
       "write": 50
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 1,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 0,
-      "retries": 0,
-      "archive_pages": 1,
-      "remaining": 0,
+      "errors": 1,
+      "retries": 1,
+      "archive_pages": 3,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 139,
+      "read_units": 147,
       "write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1NldUUlBSR04zVFZSWmVVNTZaM05OVkdNMVRrUlJNMDVxWnpST2VrRjRUbXBKTTA5RGQybFdWMlEyVWxobk5FMHpaRFpPZWxaNFZsWldSVnBzY0VsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JtVkVaM3BrTTI4elRsaEdWbFpWVW0xWGEyY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 997908,
   "footballi_recent_publications": {
@@ -43618,14 +43646,17 @@
         "generation": 1,
         "sha256": "fc18d11700682afde41d76f8c1c0c2eeb37a1f46aa68449ed2082b62e0e025d1",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nرئال مادرید جایی در دو تیم اول ندارد\nhttps://footballi.net/video/1079001/%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AC%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D8%A7%D9%88%D9%84-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 21 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nرئال مادرید جایی در دو تیم اول ندارد\nhttps://footballi.net/video/1079001/%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AC%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D8%A7%D9%88%D9%84-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 21 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 409
       }
     },
     "updated_at": 1796233377.1295996,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "CBAD7BE42975"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
