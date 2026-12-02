@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-01 → 2026-11-29
-- Tracked videos: 185
+- Tracked videos: 186
 - Queue size: 0
 - Uploads today: 9
 
@@ -10,7 +10,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 44 | 177504 | 58562.0 | 324 |
-| VIDEO | 109 | 100248 | 195355.0 | 255 |
+| VIDEO | 110 | 100248 | 195355.0 | 255 |
 | SUMMARY | 19 | 43137 | 155124.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 2639 | 7041.0 | 9 |
@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 1
+- New web candidates: 3
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -28,14 +28,8 @@
 - Telegram cards sent: 0
 - Waiting by reason: {'telegram_rejected': 40, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 87, 'missing_audio': 4}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 1
+- Telegram-approved uploads: 0
 - Direct-link uploads: 0
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open kKRilEnQ3GE in Studio](https://studio.youtube.com/video/kKRilEnQ3GE/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
@@ -46,7 +40,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 135 | Write quota: 50
+- Archive pages processed: 1 | Read quota: 139 | Write quota: 50
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-29 | Revision: fd54bb567fdcc6bd
@@ -54,7 +48,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 25 mature samples, preferred Tehran times: default
 - short: 30 mature samples, preferred Tehran times: default
-- Published at 21:14 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-02
