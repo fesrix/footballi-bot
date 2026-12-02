@@ -116,6 +116,7 @@ def build_report(state: dict) -> str:
                       f"- Mode: {summary['mode']} | Status: {summary['status']} | Tehran date: {summary['date']}",
                       f"- Public uploads indexed: {summary.get('scanned', 'unknown')} | "
                       f"Awaiting classification: {summary.get('unclassified', 'unknown')} | "
+                      f"Ambiguous: {summary.get('ambiguous', 0)} | "
                       f"Unverified format: {summary.get('unknown_format', 'unknown')} | "
                       f"Full inventory reviewed: {'yes' if summary.get('archive_complete') else 'pending'}",
                       f"- Report days: {len(smart.get('report_days', []))}/7 | "
@@ -126,6 +127,9 @@ def build_report(state: dict) -> str:
             lines.append(f"- Additions this week: {weekly['archive_added']} archive, {weekly['new_added']} new")
         if summary.get("archive_analytics"):
             lines.append(f"- Archive demand check: {summary['archive_analytics']}")
+        if ambiguous := summary.get("ambiguous_examples"):
+            lines.append("- Examples held for ambiguous classification · " + ", ".join(
+                f"[Video](https://www.youtube.com/watch?v={video_id})" for video_id in ambiguous))
         for item in summary.get("existing_targets", []):
             lines.append(f"- [Existing list](https://www.youtube.com/playlist?list={item['id']}) "
                          f"{item['title']} · {item['related']} related videos")
