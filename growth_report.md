@@ -18,10 +18,18 @@
 
 ## Last run
 
-- New web candidates: 4
+- New web candidates: 3
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
+- Published today by format: 3 main, 1 Shorts, 0 priority highlights
+
+## Publication routes
+- Telegram cards sent: 2
+- Waiting by reason: {'telegram_rejected': 36, 'editorial_approval_missing': 7, 'quality_or_format_rejected': 83, 'missing_audio': 4}
+- Trusted programme uploads: 0
+- Telegram-approved uploads: 0
+- Direct-link uploads: 0
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
@@ -32,7 +40,7 @@
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 1 | Read quota: 104 | Write quota: 0
+- Archive pages processed: 3 | Read quota: 110 | Write quota: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-29 | Revision: fd54bb567fdcc6bd
@@ -42,7 +50,7 @@
 - short: 30 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-02
+- Mode: auto | Status: ready | Tehran date: 2026-12-02
 - Public uploads indexed: 143 | Awaiting classification: 116 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)

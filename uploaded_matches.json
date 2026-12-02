@@ -33251,7 +33251,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T16:31:24.366549+00:00",
+    "finished_at": "2026-12-02T20:01:49.845417+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33272,6 +33272,24 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 36,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 83,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -37633,7 +37651,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 104,
+      "read": 110,
       "write": 0
     },
     "last_run": {
@@ -37645,21 +37663,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 104,
+      "read_units": 110,
       "write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1VVFYZE9WRWwzVGtSbk1FMUVWWE5OVkdNMVRrUlJNVTFFUVRGTmFrRXdUMFJSZDA1VGQybFdWMlEyWVVSc1RHUlVUblZXVlRBelZWZDRTVk5GVGsxVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IwOVZkREZOTWpWV1ZGUmtVbUpGYUVsUk1IaFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997903,
+  "last_successful_run_slot": 997905,
   "footballi_recent_publications": {
     "1079028": 1796229082.5077834,
     "1079027": 1796229082.5077834,
@@ -42984,14 +43002,18 @@
         "generation": 1,
         "sha256": "f760f510b36c38b0ab74c95f06a913e2aa7d91f40e91319b55e1b689edb7ead0",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nرونالدو 2008 از زاویه چشمان خودش!\nhttps://footballi.net/video/1078991/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-2008-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%DA%86%D8%B4%D9%85%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 10 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nرونالدو 2008 از زاویه چشمان خودش!\nhttps://footballi.net/video/1078991/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-2008-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%DA%86%D8%B4%D9%85%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 10 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 378
       }
     },
     "updated_at": 1796225811.4956174,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "2989FC51355E",
+      "9AD64C53BF7C"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -43872,7 +43894,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-02",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 143,
       "unclassified": 116,
       "ambiguous": 0,
