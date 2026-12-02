@@ -33142,7 +33142,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-02T12:01:21.566220+00:00",
+    "finished_at": "2026-12-02T15:31:47.543494+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33163,6 +33163,24 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 34,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 68,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796200302.332653,
@@ -37524,7 +37542,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 50,
+      "read": 54,
       "write": 0
     },
     "last_run": {
@@ -37536,21 +37554,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 50,
+      "read_units": 54,
       "write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1VVFYZE9WRWwzVGtSbk1FMUVWWE5OVkdNMVRrUlJNVTFFUVRGTmFrRXdUMFJSZDA1VGQybFdWMlEyWVVSc1RHUlVUblZXVlRBelZWZDRTVk5GVGsxVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IwOVZkREZOTWpWV1ZGUmtVbUpGYUVsUk1IaFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997895,
+  "last_successful_run_slot": 997896,
   "footballi_recent_publications": {
     "1078985": 1796212878.8651552,
     "1078983": 1796212878.8651552,
@@ -42313,12 +42331,13 @@
         "generation": 1,
         "sha256": "a6551ed813487b4c44e8ec3561cb58a3493ce3da3a1d5bffd4820b1ec93b5b24",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدیوید بکام و ضیافت کباب و ریحون در رستورانی ایرانی در قطر\nhttps://footballi.net/video/1078982/%D8%AF%DB%8C%D9%88%DB%8C%D8%AF-%D8%A8%DA%A9%D8%A7%D9%85-%D9%88-%D8%B6%DB%8C%D8%A7%D9%81%D8%AA-%DA%A9%D8%A8%D8%A7%D8%A8-%D9%88-%D8%B1%DB%8C%D8%AD%D9%88%D9%86-%D8%AF%D8%B1-%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%82%D8%B7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 21 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدیوید بکام و ضیافت کباب و ریحون در رستورانی ایرانی در قطر\nhttps://footballi.net/video/1078982/%D8%AF%DB%8C%D9%88%DB%8C%D8%AF-%D8%A8%DA%A9%D8%A7%D9%85-%D9%88-%D8%B6%DB%8C%D8%A7%D9%81%D8%AA-%DA%A9%D8%A8%D8%A7%D8%A8-%D9%88-%D8%B1%DB%8C%D8%AD%D9%88%D9%86-%D8%AF%D8%B1-%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%82%D8%B7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 21 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 358
       }
     },
     "updated_at": 1796212856.8545923,
     "keyboard_codes": [
-      "F7245A3519AC"
+      "A24019702330"
     ],
     "receipts": {},
     "link_requests": {},

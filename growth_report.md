@@ -26,7 +26,7 @@
 
 ## Publication routes
 - Telegram cards sent: 1
-- Waiting by reason: {'telegram_rejected': 33, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 66, 'missing_audio': 4}
+- Waiting by reason: {'telegram_rejected': 34, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 68, 'missing_audio': 4}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -40,7 +40,7 @@
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 50 | Write quota: 0
+- Archive pages processed: 1 | Read quota: 54 | Write quota: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-29 | Revision: fd54bb567fdcc6bd
