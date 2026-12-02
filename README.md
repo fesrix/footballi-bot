@@ -126,3 +126,37 @@ Run `python footballi_uploader.py --audit-originals-queue` to review the
 queue without touching YouTube or writing state. The SHA-256 and AI checks
 run on the actual upload path after file retrieval.
 
+## Persian packaging pilot
+
+The pilot runs for up to eight weeks. To start it after the workflow dry run passes,
+set the repository variables `FOOTBALLI_PACKAGING_PILOT=true` and
+`FOOTBALLI_PACKAGING_START=YYYY-MM-DD` using the Tehran start date. Turning the
+flag off restores the existing packaging path for future uploads. Routine regular
+videos get a stable control or treatment assignment by source ID. Shorts,
+priority uploads, and direct-link requests follow their existing routes.
+
+Keep the first-24-hour Studio measurements on a private machine. In Studio,
+use Advanced Mode → First 24 hours video performance for the pilot uploads.
+Save the selected data as an English-language table or enter it in a UTF-8 CSV
+with `video_id,views,impressions,ctr` as the header. Use the actual 11-character
+YouTube ID, enter CTR in percentage points, and leave metrics blank when Studio
+doesn't show them. Include only completed first-24-hour windows.
+
+```powershell
+python packaging_report.py --start YYYY-MM-DD --studio-first-day "C:\private\footballi-first-day.csv"
+```
+
+Add `--sync-complete-days` with the existing authorized `YOUTUBE_TOKEN` in the
+local environment to add Analytics API results for the first 3 and 7 complete
+Pacific calendar days after the publication date. This is a private read-only
+report run. It prints aggregate results and does not edit the bot state. Keep
+the Studio export and pilot analytics outside this public repository.
+
+Review after at least four weeks and 20 completed first-day observations per arm.
+The first-day target is a 15% lift in median views. Also check seven-day watch
+minutes, retention within duration groups, category coverage, thumbnail outcomes,
+and results with the top two uploads removed. Missing metrics have their own
+sample counts. If the result is inconclusive after eight weeks, the pilot ends
+with the existing prompt as the default. Queue ranking, alternate thumbnails,
+and Shorts opening edits are separate experiments.
+

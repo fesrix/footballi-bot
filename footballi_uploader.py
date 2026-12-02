@@ -57,6 +57,7 @@ from scrapers import (
 )
 import ai_seo
 import media_utils
+import packaging_pilot
 import scrapers
 import originals_policy as originals
 import telegram_review as telegram
@@ -670,7 +671,7 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
         next_page = None
         while len(videos) < max_items:
             pl_res = youtube.playlistItems().list(
-                part="snippet",
+                part="snippet,contentDetails",
                 playlistId=uploads_pl,
                 maxResults=50,
                 pageToken=next_page,
@@ -681,7 +682,8 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
                 title = snip.get("title", "")
                 desc = snip.get("description", "")
                 if vid_id and title:
-                    videos.append({"video_id": vid_id, "title": title, "description": desc})
+                    videos.append({"video_id": vid_id, "title": title, "description": desc,
+                                   "published_at": it.get("contentDetails", {}).get("videoPublishedAt")})
             next_page = pl_res.get("nextPageToken")
             if not next_page:
                 break
@@ -926,7 +928,7 @@ def call_ai_copyright_audit(title: str, desc: str) -> bool:
     return True
 
 
-def call_prepare_thumbnail(video_path: str, poster_url: str, output_path: str) -> str:
+def call_prepare_thumbnail(video_path: str, poster_url: str, output_path: str, *, measurement=None) -> str:
     fn = getattr(media_utils, "prepare_clean_thumbnail", None)
     if not fn:
         return None
@@ -934,6 +936,8 @@ def call_prepare_thumbnail(video_path: str, poster_url: str, output_path: str) -
         sig = inspect.signature(fn)
         params = list(sig.parameters.keys())
         if len(params) >= 3:
+            if "measurement" in params:
+                return fn(video_path, poster_url, output_path, measurement=measurement)
             return fn(video_path, poster_url, output_path)
         elif len(params) == 2:
             return fn(poster_url, output_path)
@@ -1245,6 +1249,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             break
 
         save_state(state)
+        top["duration_seconds"] = round(dur, 3)
         published = publish_candidate(
             youtube, state, policy, quota_key, top, actual_category, is_short,
             priority_only and not strict, video_file, thumb_file, tehran_now, deadline
@@ -1268,6 +1273,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                       priority_summary, video_file, thumb_file, tehran_now, deadline):
     if telegram.preview_only():
         return False
+    tehran_now = tehran_now or datetime.now(ZoneInfo("Asia/Tehran"))
     source_id = telegram.source_id(candidate)
     review_item = telegram.review_state(state)["items"].get(source_id)
     if review_item and not review_item["preview"]:
@@ -1277,6 +1283,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                      and not review_item["preview"] else None)
     fmt = "short" if is_short else "main"
     priority_class = candidate.get("priority_class") or ("summary" if priority_summary else "")
+    route = telegram.approval_route(state, candidate)
+    arm = packaging_pilot.assignment(source_id, is_short=is_short, priority_class=priority_class,
+                                     route=route, today=tehran_now.date())
     if priority_summary or originals.originals_only():
         style, explore = "direct", False
     else:
@@ -1290,9 +1299,17 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "competition": candidate.get("competition"),
             "kickoff_at": candidate.get("kickoff_at"),
         }
-    seo = call_generate_seo(candidate["title"], candidate.get("description", ""), cat, is_short,
-                            learning_context=style, match_context=match_context)
     title_category = approval_card.get("programme", cat) if approval_card else cat
+    source_title, source_description = candidate["title"], candidate.get("description") or ""
+    fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
+    if not fallback:
+        arm = None
+    if arm == "treatment":
+        seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
+                                           packaging_arm=arm) or fallback
+    else:
+        seo = call_generate_seo(source_title, source_description, cat, is_short,
+                                learning_context=style, match_context=match_context)
     final_title = format_upload_title(seo.get("title", candidate["title"]), candidate, title_category)
     final_desc = seo.get("description", candidate.get("description", ""))
     final_tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
@@ -1322,7 +1339,6 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             save_state(state)
             return False
 
-    route = telegram.approval_route(state, candidate)
     programme = ("" if route == "manual_link" else
                  blocked_candidate_programme(candidate, video_file, final_title, final_desc, final_tags))
     if programme:
@@ -1332,6 +1348,22 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         print(f"[PROGRAMME-HOLD] {programme}: skipped before upload ({candidate.get('video_id', 'candidate')})")
         save_state(state)
         return False
+
+    source_published = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
+    thumb_measurement = {"source": "not_applicable" if is_short else "unknown",
+                         "outcome": "not_applicable" if is_short else "pending"}
+    measurement = {
+        "category": cat,
+        "format": fmt,
+        "source_published_at": source_published.isoformat() if source_published else None,
+        "duration_seconds": candidate.get("duration_seconds"),
+        "packaging_prompt_version": (packaging_pilot.TREATMENT_VERSION if arm == "treatment"
+                                     else packaging_pilot.CONTROL_VERSION),
+        "packaging_experiment": packaging_pilot.PILOT_VERSION if arm else None,
+        "packaging_arm": arm,
+        "packaging_outcome": seo.get("packaging_outcome"),
+        "thumbnail": thumb_measurement,
+    }
 
     print(f"[UPLOAD] Publishing {cat} ({'priority' if priority_summary else fmt} | Score: {candidate.get('ai_score', 6)}/10): {final_title}")
 
@@ -1350,6 +1382,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         }
         media = MediaFileUpload(video_file, chunksize=32 * 1024 * 1024, resumable=True, mimetype="video/mp4")
         if approval_card:
+            candidate["pending_publication_measurement"] = measurement
             approval_card["status"] = "upload_uncertain"
             telegram.set_notice(approval_card, "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.")
             telegram.checkpoint(state, save_state)
@@ -1374,9 +1407,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         state["uploaded_titles"].append(final_title)
         state["seen_raw_titles"].append(candidate["title"])
         state.setdefault("published_metadata", {})[vid_id] = {
+            **measurement,
             "title": final_title,
-            "category": cat,
-            "format": fmt,
             "priority_summary": priority_class == "summary",
             "priority_class": priority_class,
             "priority_reason": candidate.get("priority_reason"),
@@ -1393,7 +1425,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "rights_status": candidate.get("rights_status"),
             "originals_decision": candidate.get("originals_decision") if originals.originals_only() else None,
             "publication_route": route or None,
-            "published_at": datetime.now(timezone.utc).isoformat(),
+            "published_at": (response.get("snippet") or {}).get("publishedAt")
+                            or datetime.now(timezone.utc).isoformat(),
             "title_style": seo.get("title_style"),
             "title_experiment": explore and seo.get("title_style") == style,
             "learning_revision": policy["revision"],
@@ -1425,16 +1458,24 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         if not is_short and deadline - time.monotonic() >= 35:
             poster = (official_footballi_poster(candidate) if originals.originals_only()
                       else candidate.get("poster_url", ""))
-            thumb_to_use = call_prepare_thumbnail(video_file, poster, thumb_file)
+            thumb_to_use = call_prepare_thumbnail(video_file, poster, thumb_file, measurement=thumb_measurement)
+            thumb_measurement.update(source="youtube_default", outcome="preparation_failed")
+        elif not is_short:
+            thumb_measurement.update(source="youtube_default", outcome="deadline")
         if thumb_to_use and os.path.exists(thumb_to_use):
             try:
                 youtube.thumbnails().set(
                     videoId=vid_id,
                     media_body=MediaFileUpload(thumb_to_use, mimetype="image/jpeg"),
-                ).execute()
+                ).execute(num_retries=int(deadline - time.monotonic() >= 15))
+                thumb_measurement.update(source=thumb_measurement.get("attempted_source", "unknown"),
+                                         outcome="attached")
                 print("🖼️ [THUMBNAIL] Custom thumbnail attached to video.")
             except Exception as te:
+                thumb_measurement["outcome"] = "attachment_failed"
                 print(f"[THUMB-WARN] Could not attach custom thumbnail: {te}")
+        if not is_short:
+            save_state(state)
 
         matched_playlists = detect_all_matching_playlists(
             final_title, is_short=is_short, source_title=candidate["title"]
@@ -1501,6 +1542,8 @@ def reconcile_telegram_uploads(state, channel_videos):
                     "source_title": item["title"], "originals_decision": "approved",
                     "category": detect_primary_category(item["title"], is_short=item.get("is_short", False)),
                     "format": "short" if item.get("is_short") else "main",
+                    **item.get("pending_publication_measurement", {}),
+                    "published_at": row.get("published_at"),
                 })
                 break
         state["pending_queue"] = [item for item in state["pending_queue"] if telegram.source_id(item) != key]
