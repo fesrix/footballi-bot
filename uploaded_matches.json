@@ -2296,7 +2296,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079367,
+  "max_seen_video_id": 1079373,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -36556,8 +36556,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T00:32:06.606939+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-04T01:01:23.308875+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -36579,11 +36579,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 54,
-        "editorial_approval_missing": 6,
+        "telegram_rejected": 55,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 125,
         "missing_audio": 5
       }
@@ -36781,7 +36781,28 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgxOwirozXxh3zm2gwF4AaABAg": {
+        "parent": "UgxOwirozXxh3zm2gwF4AaABAg",
+        "video": "LHBdiwGtG74",
+        "hash": "6efb08db8426ad0fc2ab11f035f141715b7b9ecb2746558d96e00a5674c0c94d",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "REPLY",
+        "reason": "ENGAGE",
+        "reply": "سهراب همیشه دل هوادارا رو می‌بره!"
+      },
+      "Ugw6SwY2OxdoEdsZDbJ4AaABAg": {
+        "parent": "Ugw6SwY2OxdoEdsZDbJ4AaABAg",
+        "video": "Sp9e9xxXH58",
+        "hash": "0a896e3bf3a502d45dbd5dade955bd3dc3c74d32925e2e9126814195785bbf24",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "REPLY",
+        "reason": "ENGAGE",
+        "reply": "امیدواریم با برگشت آسانی تیم بهتر بشه."
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -41957,39 +41978,53 @@
         "policy_version": 2,
         "reply_id": "Ugzz0LVQb0UnPpqnUQl4AaABAg.AdyQI4mZ-CMAdyYzo3sL10",
         "video": "ouYGOs2G_Hk"
+      },
+      "UgwftUyxXAAJQ7CqDbx4AaABAg": {
+        "status": "replied",
+        "reason": "BANTER_KEEP",
+        "hash": "04fd7fc81999aba303df3d7cfaf52f8bb97fe3b61e88f23fdbf4e029b55bd040",
+        "reviewed_at": 1796333490,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwftUyxXAAJQ7CqDbx4AaABAg.AdyaG9YbQtnAdybKir0Cyg",
+        "video": "kIEhnmM3Y6Y"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 306,
-      "write": 1950
+      "read": 316,
+      "write": 2000
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 11,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 10,
+      "reviewed_no_reply": 0,
       "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
-      "remaining": 0,
+      "archive_pages": 3,
+      "remaining": 2,
       "recheck_remaining": 0,
-      "replies_remaining": 0,
-      "deferred": [],
+      "replies_remaining": 2,
+      "deferred": [
+        "daily_write_budget"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 306,
-      "write_units": 1950
+      "read_units": 316,
+      "write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVUxVVJYaE5la2wzVGtSSmVFMXFSWE5OVkdNMVRsUkplRTFVUlhwTmFrRXdUV3BGZVUxVGQybFdWMlExVW01Qk1XVlliRkJrYkZwWFRXdDRhVk5IT1hsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1IyTkVWalZsVlRreVZteFplVlJIU2tsaU0wa3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997962,
+  "last_successful_run_slot": 997963,
   "footballi_recent_publications": {
+    "1079373": 1796333480.1357539,
+    "1079372": 1796333480.1357539,
     "1079367": 1796331702.2560003,
     "1079366": 1796331702.2560003,
     "1079365": 1796331702.2560003,
@@ -42087,9 +42122,7 @@
     "1079137": 1796248890.3051503,
     "1079136": 1796248890.3051503,
     "1079135": 1796248890.3051503,
-    "1079134": 1796248890.3051503,
-    "1079132": 1796248890.3051503,
-    "1079131": 1796248890.3051503
+    "1079134": 1796248890.3051503
   },
   "live_fixtures": {
     "fixtures": [
@@ -42101,7 +42134,7 @@
         "kickoff_at": "2026-12-04T19:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42112,7 +42145,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42123,7 +42156,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42134,7 +42167,7 @@
         "kickoff_at": "2026-12-04T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42145,7 +42178,7 @@
         "kickoff_at": "2026-12-04T16:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42156,7 +42189,7 @@
         "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42167,7 +42200,7 @@
         "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       },
       {
@@ -42178,11 +42211,11 @@
         "kickoff_at": "2026-12-04T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+        "fetched_at": "2026-12-04T01:00:54.535114+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-04T00:31:10.012901+03:30",
+    "fetched_at": "2026-12-04T01:00:54.535114+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -42212,7 +42245,7 @@
       "discovery_timestamp": 1796331704.3936338,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079363,
@@ -49639,19 +49672,14 @@
         "card": "پیشنهاد انتشار\nچالش گلزنی از بسته‌ترین زاویه ممکن\nhttps://footballi.net/video/1079362/%DA%86%D8%A7%D9%84%D8%B4-%DA%AF%D9%84%D8%B2%D9%86%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D9%85%D9%85%DA%A9%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 63 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 542,
         "decided_at": "2026-12-03T21:30:51.132199+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796333451.1322155,
-    "keyboard_codes": [
-      "D660662D7F08"
-    ],
-    "receipts": {
-      "544": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -50613,7 +50641,9 @@
     "footballi:1079364": "excluded_content",
     "footballi:1079367": "excluded_content",
     "footballi:1079366": "excluded_content",
-    "footballi:1079365": "excluded_content"
+    "footballi:1079365": "excluded_content",
+    "footballi:1079373": "excluded_content",
+    "footballi:1079372": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
