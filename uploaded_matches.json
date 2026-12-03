@@ -825,7 +825,62 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1079250,
+      "published_at": null,
+      "discovered_at": 1796302900.4843986,
+      "url": "https://footballi.net/video/1079250/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86",
+      "title": "گفت و گو با هواداران استقلال قبل از بازی مقابل ذوب آهن",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | استقلال,ذوب آهن,ورزشگاه فولادشهر",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-bab780bb-8742-446b-bff2-cc03b6e8aa87.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/IOjqrxyJ2NcBRSbujdieAseBLJRIRdm0YVkvNpzD.jpg",
+      "site_views": 27,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079250/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796302899.66849,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796302900.4844215,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هواداران",
+      "fixture_id": "2701a389233294de",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-04T01:45:00+03:30",
+      "home_team": "ذوب آهن",
+      "away_team": "استقلال",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-03T19:45:00+03:30",
+      "duration_seconds": 327.22,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 327.22,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2254,7 +2309,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079254,
+  "max_seen_video_id": 1079261,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -36181,7 +36236,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T16:33:22.130622+03:30",
+    "finished_at": "2026-12-03T13:31:52.921623+00:00",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36202,24 +36257,6 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 43,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 108,
-        "missing_audio": 4
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 1,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -41197,6 +41234,10 @@
   },
   "last_successful_run_slot": 997946,
   "footballi_recent_publications": {
+    "1079261": 1796304710.6170049,
+    "1079260": 1796304710.6170049,
+    "1079258": 1796304710.6170049,
+    "1079257": 1796304710.6170049,
     "1079254": 1796302899.66849,
     "1079253": 1796302899.66849,
     "1079250": 1796302899.66849,
@@ -41292,11 +41333,7 @@
     "1079039": 1796232680.8418996,
     "1079038": 1796232680.8418996,
     "1079036": 1796230893.4394536,
-    "1079034": 1796230893.4394536,
-    "1079033": 1796230893.4394536,
-    "1079031": 1796230893.4394536,
-    "1079028": 1796229082.5077834,
-    "1079027": 1796229082.5077834
+    "1079034": 1796230893.4394536
   },
   "live_fixtures": {
     "fixtures": [
@@ -41308,16 +41345,68 @@
         "kickoff_at": "2026-12-03T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-03T16:31:05.410978+03:30",
+        "fetched_at": "2026-12-03T17:00:59.595985+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-03T16:31:05.410978+03:30",
+    "fetched_at": "2026-12-03T17:00:59.595985+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079258,
+      "published_at": null,
+      "discovered_at": 1796304711.5531206,
+      "url": "https://footballi.net/video/1079258/%D8%A7%D8%B9%D8%B2%D8%A7%D9%85-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%DB%8C-%D9%88%DB%8C%DA%98%D9%87-%D8%A8%D9%87-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%D8%AF%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D9%87-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2",
+      "title": "اعزام هواپیمای ویژه به اهواز برای بازگرداندن تراکتوری ها به تبریز",
+      "description": "با توجه به اینکه تا این لحظه، کاروان تراکتور موفق به خروج از اهواز نشده، هواپیمای مالک باشگاه تراکتور که مخصوص سفرهای خارجی است، در فرودگاه اهواز فرود آمده تا شاگردان نکونام را به تبریز برگرداند",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-9a49418d-3c16-4d1f-8a7c-c49daf305d52.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/vOsXGNUCeAuCU20pzwHi5SUw58aHp1darrVm1cGM.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079258/%D8%A7%D8%B9%D8%B2%D8%A7%D9%85-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%DB%8C-%D9%88%DB%8C%DA%98%D9%87-%D8%A8%D9%87-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B1%D8%AF%D8%A7%D9%86%D8%AF%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D9%87-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2",
+      "source_published_at": null,
+      "source_first_seen_at": 1796304710.6170049,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796304711.553147,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079257,
+      "published_at": null,
+      "discovered_at": 1796304711.751911,
+      "url": "https://footballi.net/video/1079257/%D8%A8%D8%A7%D8%B2%D8%A8%DB%8C%D9%86%DB%8C-%D8%B5%D8%AD%D9%86%D9%87-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%85%D8%A7%D8%B4%D8%A7%D8%B1%DB%8C%D9%BE%D9%88%D9%81-%D8%AA%D9%88%D8%B3%D8%B7-VAR-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA-%D8%B2%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86",
+      "title": "بازبینی صحنه خطای ماشاریپوف توسط VAR و کارت زرد برای این بازیکن",
+      "description": "در جریان این صحنه، خطای ماشاریپوف با استفاده از کمک‌داور ویدئویی (VAR) مورد بازبینی قرار گرفت تا جزئیات برخورد و شدت خطا دوباره بررسی شود. پس از بازبینی تصاویر، داور تصمیم خود را اعلام کرد و ماشاریپوف را با کارت زرد جریمه کرد. این صحنه یکی از لحظات مهم داوری مسابقه بود که توجه بازیکنان و کادر فنی را به خود جلب کرد.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-f7d01b89-ce03-468d-8faf-036d3f0dccb0.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/gfWqd4x7k8ayNVt4vEKLXVrkaOpJxc65ivboChvJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079257/%D8%A8%D8%A7%D8%B2%D8%A8%DB%8C%D9%86%DB%8C-%D8%B5%D8%AD%D9%86%D9%87-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%85%D8%A7%D8%B4%D8%A7%D8%B1%DB%8C%D9%BE%D9%88%D9%81-%D8%AA%D9%88%D8%B3%D8%B7-VAR-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA-%D8%B2%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796304710.6170049,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796304711.751933,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1079254,
       "published_at": null,
@@ -41371,32 +41460,6 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected"
-    },
-    {
-      "video_id": 1079250,
-      "published_at": null,
-      "discovered_at": 1796302900.4843986,
-      "url": "https://footballi.net/video/1079250/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86",
-      "title": "گفت و گو با هواداران استقلال قبل از بازی مقابل ذوب آهن",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | استقلال,ذوب آهن,ورزشگاه فولادشهر",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-bab780bb-8742-446b-bff2-cc03b6e8aa87.mp4",
-      "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/IOjqrxyJ2NcBRSbujdieAseBLJRIRdm0YVkvNpzD.jpg",
-      "site_views": 27,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1079250/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86",
-      "source_published_at": null,
-      "source_first_seen_at": 1796302899.66849,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796302900.4844215,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1079247,
@@ -47699,7 +47762,7 @@
         "video_id": "MS_Tao1N07g"
       },
       "footballi:1079250": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e60f76e7c2b9ff5b1465d3345b0e74d2",
         "generation": 1,
@@ -47715,17 +47778,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796304656.2822099,
     "keyboard_codes": [
       "E60F76E7C2B9"
     ],
-    "receipts": {
-      "457": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
@@ -48663,7 +48724,9 @@
     "footballi:1079149": "excluded_content",
     "footballi:1079229": "excluded_content",
     "footballi:1079235": "excluded_content",
-    "footballi:1079237": "excluded_content"
+    "footballi:1079237": "excluded_content",
+    "footballi:1079261": "excluded_content",
+    "footballi:1079260": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
