@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-02 → 2026-11-30
 - Tracked videos: 199
 - Queue size: 0
-- Uploads today: 7
+- Uploads today: 10
 
 ## Performance by category
 
@@ -18,17 +18,17 @@
 
 ## Last run
 
-- New web candidates: 3
-- New Instagram candidates: 6
+- New web candidates: 0
+- New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 2 main, 2 Shorts, 0 priority highlights
+- Published this run: 0 main, 3 Shorts, 0 priority highlights
+- Published today by format: 2 main, 5 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 6
-- Waiting by reason: {'telegram_rejected': 49, 'editorial_approval_missing': 11, 'quality_or_format_rejected': 125, 'missing_audio': 5}
+- Telegram cards sent: 0
+- Waiting by reason: {'telegram_rejected': 50, 'editorial_approval_missing': 7, 'quality_or_format_rejected': 125, 'missing_audio': 5}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 3
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 4 | New or edited comments reviewed: 0 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 0
+- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
+- Kept without reply: 1 | Replied: 0 | Removed: 0
 - In queue: 4 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 4 | Retried: 4 | Deferred: none
-- Archive pages processed: 3 | Read quota: 276 | Write quota: 1800
+- Errors: 0 | Retried: 0 | Deferred: none
+- Archive pages processed: 2 | Read quota: 283 | Write quota: 1800
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
@@ -48,10 +48,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 30 mature samples, preferred Tehran times: 16:00
 - short: 35 mature samples, preferred Tehran times: default
+- Published at 23:39 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-03
-- Public uploads indexed: 161 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 57 | Full inventory reviewed: yes
+- Public uploads indexed: 164 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 4 (4 archive, 0 new)
 - Additions this week: 10 archive, 0 new
