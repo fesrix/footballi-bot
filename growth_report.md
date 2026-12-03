@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-02 → 2026-11-30
 - Tracked videos: 193
 - Queue size: 0
-- Uploads today: 2
+- Uploads today: 3
 
 ## Performance by category
 
@@ -18,17 +18,17 @@
 
 ## Last run
 
-- New web candidates: 4
-- New Instagram candidates: 1
+- New web candidates: 8
+- New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 1 main, 1 Shorts, 0 priority highlights
+- Published this run: 0 main, 1 Shorts, 0 priority highlights
+- Published today by format: 1 main, 2 Shorts, 0 priority highlights
 
 ## Publication routes
 - Telegram cards sent: 1
-- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 94, 'missing_audio': 4}
+- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 100, 'missing_audio': 4}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 1
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 1
+- Discovered: 6 | New or edited comments reviewed: 6 | Rechecked: 0
+- Kept without reply: 1 | Replied: 3 | Removed: 2
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 62 | Write quota: 250
+- Archive pages processed: 1 | Read quota: 75 | Write quota: 500
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
@@ -48,13 +48,14 @@
 - Candidates with an Analytics adjustment: 0
 - main: 30 mature samples, preferred Tehran times: 16:00
 - short: 35 mature samples, preferred Tehran times: default
+- Published at 15:31 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: deferred (YouTube HTTP 404) | Tehran date: 2026-12-03
-- Public uploads indexed: 155 | Awaiting classification: 1 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
-- Memberships still to check or add: unknown
-- Additions today: 1 (1 archive, 0 new)
-- Additions this week: 7 archive, 0 new
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-03
+- Public uploads indexed: 156 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
+- Memberships still to check or add: 78
+- Additions today: 2 (2 archive, 0 new)
+- Additions this week: 8 archive, 0 new
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 4 related videos

@@ -36105,7 +36105,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T12:01:27.325609+00:00",
+    "finished_at": "2026-12-03T15:33:08.667395+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36132,6 +36132,24 @@
     },
     "publication_routes": {
       "telegram_review": 1
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 43,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 100,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -40942,38 +40960,92 @@
         "reviewed_at": 1796297571,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx6ZV4WSlDZG70TFYZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "7bdf023c9926a508349698faae5ade684f36d49021e1b0a510e05651ff2fe86e",
+        "reviewed_at": 1796299410,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzeLrdzm0buhNDTalt4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "030cc1c719302240d796f0281b345fa4a0f42f6009c3f5a5b6bdc97f6e3c7dee",
+        "reviewed_at": 1796299411,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyFNZYvcTFv3FXDjol4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "ff750d13b8d30105a0404614729db1864d3c0d4cf35a7653464a83c0cc15bda7",
+        "reviewed_at": 1796299411,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzIVO7zDyP9RL6ywCZ4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "a43aa9827be4b9fac695319274c4b2a60014827bcfe65c542813a313e23246a9",
+        "reviewed_at": 1796299412,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzIVO7zDyP9RL6ywCZ4AaABAg.AdxZOk4E9etAdxaKrgXGm8",
+        "video": "2CgMepNGEWs"
+      },
+      "UgyjcElQnTs7BjyoQJl4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "6169ef54cc8de63d02636847c4d2845096d30796b30083d1faf44e7a87c19bb9",
+        "reviewed_at": 1796299413,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyjcElQnTs7BjyoQJl4AaABAg.AdxYVPkV-afAdxaKxodUys",
+        "video": "Z_reeOe8O74"
+      },
+      "UgzI3sKa9zPx38MD0GN4AaABAg.AdwJdSRe6pDAdx_qIB7c94": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "eab693ffe215fc71c1fde19cf547b6368aef16249bc0962cd5910358c5b2be73",
+        "reviewed_at": 1796299414,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzI3sKa9zPx38MD0GN4AaABAg.AdwJdSRe6pDAdxaL2Liqqo",
+        "video": "2CgMepNGEWs"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 62,
-      "write": 250
+      "read": 75,
+      "write": 500
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
-      "deleted": 1,
+      "reviewed_no_reply": 1,
+      "replied": 3,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 62,
-      "write_units": 250
+      "read_units": 75,
+      "write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDA5RVJUSk9hbXN6VDFSUmVrOVVZM05OVkdNMVRsUkJORTFVV1RKUFZHTTFUa1JOTlU1NWQybFdWMlF6WlZaQ1ZXSXpUVEZQVld4TFdsYzVNbFpFWkV0alJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa05WVkdVblpqZWxVMVUxVndiR0l6V2xWT01IQjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997943,
+  "last_successful_run_slot": 997944,
   "footballi_recent_publications": {
     "1079233": 1796299282.693132,
     "1079232": 1796299282.693132,
@@ -41157,7 +41229,8 @@
       "discovery_timestamp": 1796299283.7025392,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079231,
@@ -41183,7 +41256,8 @@
       "discovery_timestamp": 1796299284.4180634,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079230,
@@ -41209,7 +41283,8 @@
       "discovery_timestamp": 1796299285.1558824,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079226,
@@ -41235,7 +41310,8 @@
       "discovery_timestamp": 1796299286.0510607,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079225,
@@ -41261,7 +41337,8 @@
       "discovery_timestamp": 1796299286.661,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079224,
@@ -41287,7 +41364,8 @@
       "discovery_timestamp": 1796299286.9077978,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079222,
@@ -47252,12 +47330,13 @@
         "generation": 1,
         "sha256": "ff004df4d56f4f8599d2705c80c445f0f9a9163f8e4e04cea1db3f163b0e504a",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nگفت و گو با بانوان هوادار استقلال قبل از دیدار مقابل ذوب آهن\nhttps://footballi.net/video/1079233/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 304 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت و گو با بانوان هوادار استقلال قبل از دیدار مقابل ذوب آهن\nhttps://footballi.net/video/1079233/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 304 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 450
       }
     },
     "updated_at": 1796299258.7175858,
     "keyboard_codes": [
-      "E958903442FB"
+      "808A2F25D7B9"
     ],
     "receipts": {},
     "link_requests": {},
@@ -48203,23 +48282,23 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-03",
-      "attempts": 1,
-      "added": 1,
+      "attempts": 2,
+      "added": 2,
       "new_added": 0,
-      "archive_added": 1,
-      "classified_attempts": 2
+      "archive_added": 2,
+      "classified_attempts": 3
     },
     "weekly": {
       "since": "2026-11-30",
       "new_added": 0,
-      "archive_added": 7
+      "archive_added": 8
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-03",
-      "status": "deferred (YouTube HTTP 404)",
-      "scanned": 155,
-      "unclassified": 1,
+      "status": "invalid_classifications",
+      "scanned": 156,
+      "unclassified": 2,
       "ambiguous": 0,
       "ambiguous_examples": [],
       "archive_reviewed": 153,
@@ -48384,13 +48463,16 @@
           "related": 23
         }
       ],
-      "added_today": 1,
-      "archive_added_today": 1,
+      "queued": 78,
+      "verified_missing": 1,
+      "missing_examples": [],
+      "added_today": 2,
+      "archive_added_today": 2,
       "new_added_today": 0,
       "weekly": {
         "since": "2026-11-30",
         "new_added": 0,
-        "archive_added": 7
+        "archive_added": 8
       }
     },
     "videos": {
@@ -50420,6 +50502,14 @@
         "signature": "d2fd0d7a2184803b4dd4a38b4483763747a56c587ad6d3be58142b05883c2fc2",
         "checked_day": "2026-12-03",
         "invalid_attempts": 1
+      },
+      "CfD4h3iDisU": {
+        "title": "کریم باقری: زیر دین پرسپولیس هستم",
+        "published_at": "2026-12-03T12:02:07Z",
+        "generation": 1,
+        "signature": "dd8823a06729097bcbc580e249051b9356abf9dd019f5a81c184566b74d81920",
+        "checked_day": "2026-12-03",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -50435,7 +50525,8 @@
     "known_members": {
       "PLB86U-RV2aMY": {
         "wbsXnJe0u74": true,
-        "5dWV-l6DvS0": true
+        "5dWV-l6DvS0": true,
+        "KeK7EsUVpx0": true
       },
       "PLfu5X5snZYqc": {
         "xRmWpp-FcK8": true,
@@ -50449,10 +50540,16 @@
         "tCSaDDVJSNQ": true,
         "b0TO-a0tAW8": true,
         "ouYGOs2G_Hk": true,
-        "NadlE7E4rCc": true
+        "NadlE7E4rCc": true,
+        "5ELPWaInU5E": true,
+        "3_4mnhwaJdg": true,
+        "gr6LNI6A7lw": true,
+        "RLL3zMJhIZg": true,
+        "9EgjWZp7TxQ": true
       },
       "PLR0tpppGNZKg": {
-        "_kfhPpKTxp0": true
+        "_kfhPpKTxp0": true,
+        "SBlVEUMTVj8": true
       },
       "PLSBYmn6QjpY0": {
         "_kfhPpKTxp0": true,
@@ -50463,7 +50560,9 @@
         "UExgMc5CCOc": true,
         "xM-qJnrnwzI": true,
         "MT1__mZ5qGk": true,
-        "j4bjTRVQ0nY": true
+        "j4bjTRVQ0nY": true,
+        "j2FxETm3Q-A": true,
+        "1DmUxNJzezE": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -50473,13 +50572,17 @@
         "48Pn7rcatgw": true,
         "HwOKDxYAWtQ": true,
         "j4bjTRVQ0nY": true,
-        "NMN_2ofu41A": true
+        "NMN_2ofu41A": true,
+        "vA4XphQjqt4": true,
+        "KBoFCIWbTDc": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
         "uTXIliANluE": true,
         "kKRilEnQ3GE": true,
-        "Z_reeOe8O74": true
+        "Z_reeOe8O74": true,
+        "iUMcGvrIaDo": true,
+        "ZBhclMGMwkA": true
       },
       "PLTXsLYfXedMU": {
         "URucfHuv2YE": true,
@@ -50495,7 +50598,25 @@
       },
       "PLUEj4mlXDI-o": {
         "UExgMc5CCOc": true,
-        "MT1__mZ5qGk": true
+        "MT1__mZ5qGk": true,
+        "hjyvyrIylHE": true,
+        "UCKY8tUWbi0": true
+      },
+      "PLG15F1nvU1DI": {
+        "3_4mnhwaJdg": true
+      },
+      "PLYpSSuFpmCkA": {
+        "SBlVEUMTVj8": true,
+        "hjyvyrIylHE": true
+      },
+      "PLMAF5r2SrEFU": {
+        "ZBhclMGMwkA": true
+      },
+      "PLc20gneNt7W0": {
+        "DgUAHIJ9KOY": true,
+        "UCKY8tUWbi0": true,
+        "Qf5fgvIgYI8": true,
+        "1DmUxNJzezE": true
       }
     },
     "creation_week": "2026-11-30",
