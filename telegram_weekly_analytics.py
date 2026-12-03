@@ -17,6 +17,7 @@ from requests import RequestException
 from analytics import AnalyticsUnavailable, _get_credentials
 from footballi_uploader import load_state, save_state
 from learning import PACIFIC, TEHRAN, timestamp
+from packaging_pilot import TITLE_PILOT_VERSION
 from telegram_review import TelegramReview, preview_only
 
 REPORT_TYPE = "channel_reach_combined_a1"
@@ -167,7 +168,8 @@ def reach_label(row, key, counts, covered):
     return f"{impressions:,} / {rate}"
 
 
-def format_report(rows, start, end, counts, covered):
+def format_report(rows, start, end, counts, covered, published=None):
+    published = published or {}
     current = [r for r in rows if r[2] >= start]
     previous = [r for r in rows if r[2] < start]
     lines = [f"Footballi weekly • long videos • {start} to {end} (Pacific)",
@@ -185,12 +187,24 @@ def format_report(rows, start, end, counts, covered):
         lines.append("YouTube Reach data is not available yet. Missing values are not zero.")
     if not current:
         lines.append("No confirmed long videos in the latest cohort.")
-    for row in reversed(current):
-        vid, title, _day, metrics = row
+    for row in reversed(rows):
+        vid, title, day, metrics = row
+        record = published.get(vid, {})
+        trial = record.get("packaging_experiment") == TITLE_PILOT_VERSION
+        if day < start and not trial:
+            continue
         views = metrics.get("views")
         label = f"{views:,} views" if isinstance(views, (int, float)) else "views n/a"
+        detail = ""
+        if trial:
+            watched = metrics.get("estimatedMinutesWatched")
+            watch_time = f"{watched:,} min watched" if isinstance(watched, (int, float)) else "watch time n/a"
+            stamp = timestamp(record.get("published_at"))
+            local_time = stamp.astimezone(PACIFIC).strftime("%H:%M") if stamp else "n/a"
+            detail = (f"\nTitle trial {record['packaging_arm']} • {record['packaging_variant']} "
+                      f"({record['packaging_outcome']}) • {day} {local_time} Pacific • {watch_time}")
         lines.append(f"{title[:55]} [{vid}]\n{label} • Browse {reach_label(row, 'browse', counts, covered)}"
-                     f" • Home {reach_label(row, 'home', counts, covered)}")
+                     f" • Home {reach_label(row, 'home', counts, covered)}{detail}")
     pages, page = [], ""
     for line in lines:
         if len((page + "\n" + line).encode("utf-16-le")) // 2 > 3500:
@@ -231,7 +245,7 @@ def run(state, persist, *, now=None, telegram=None, get_reach=read_reach):
     if not any(not reach_label(row, "browse", counts, covered).endswith("n/a") for row in current):
         print("[WEEKLY] Waiting for measured first-three-day impressions and CTR.")
         return False
-    pages = format_report(rows, start, end, counts, covered)
+    pages = format_report(rows, start, end, counts, covered, state.get("published_metadata"))
     saved.update(week=week, status="attempted", delivered_parts=0)
     persist(state)
     for page in pages:
