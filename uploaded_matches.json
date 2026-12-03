@@ -36378,7 +36378,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T19:01:34.089967+00:00",
+    "finished_at": "2026-12-03T22:33:36.081010+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36399,6 +36399,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 45,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 125,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -41563,38 +41581,56 @@
         "policy_version": 2,
         "reply_id": "UgwwTE98VpbHeTd0cTZ4AaABAg.AdyBQIv9mYiAdyHmpNokBK",
         "video": "P5DEZ3G88hs"
+      },
+      "UgxfK5_TyIZItGj2abN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a86a7331501bd2e27d4f74b4f52b2ab10341d41998ccb5761af6d38ab438f1b2",
+        "reviewed_at": 1796324622,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyHvfTQ31hE34ii1KZ4AaABAg": {
+        "status": "replied",
+        "reason": "BANTER_KEEP",
+        "hash": "61a7ce6755f722aa7373aefaf4775ab9659f3e4186d98932535e83b07f7a0619",
+        "reviewed_at": 1796324623,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyHvfTQ31hE34ii1KZ4AaABAg.AdyLK8P56duAdyLQMwUwvS",
+        "video": "QHdMO1lKVzk"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 246,
-      "write": 1600
+      "read": 256,
+      "write": 1650
     },
     "last_run": {
-      "discovered": 9,
-      "reviewed": 9,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 7,
-      "deleted": 1,
+      "replied": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 246,
-      "write_units": 1600
+      "read_units": 256,
+      "write_units": 1650
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5RVFURlBWRkUwVDBSbmVVOVVSWE5OVkdNMVRsUkZORTFFVlRWT1JHYzBUMFJKTlUxVGQybFdWMlExVGpCMFExbFhiREpqTW5SUldETk9kMVpGZDNsU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOck0xTXdTbWhoV0ZwNllURkNabU16UWxWVVJFcEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997957,
+  "last_successful_run_slot": 997958,
   "footballi_recent_publications": {
     "1079348": 1796324490.48036,
     "1079347": 1796324490.48036,
@@ -48792,14 +48828,19 @@
         "generation": 1,
         "sha256": "76f5b12992e2ff91e91da3f252b33e6851f981ea24b95eaa2f318f8af7736dd6",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nوقتی اعتراض فوتبالیست‌ها از حد می‌گذرد!\nhttps://footballi.net/video/1079345/%D9%88%D9%82%D8%AA%DB%8C-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AD%D8%AF-%D9%85%DB%8C-%DA%AF%D8%B0%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 636 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nوقتی اعتراض فوتبالیست‌ها از حد می‌گذرد!\nhttps://footballi.net/video/1079345/%D9%88%D9%82%D8%AA%DB%8C-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AD%D8%AF-%D9%85%DB%8C-%DA%AF%D8%B0%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 636 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 491
       }
     },
     "updated_at": 1796320859.88406,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "DB140358EEE7",
+      "4431D024C6D7",
+      "8AAA4E07B145"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
