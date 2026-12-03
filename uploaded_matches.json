@@ -2277,7 +2277,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079348,
+  "max_seen_video_id": 1079351,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -36378,8 +36378,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T22:33:36.081010+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-03T19:31:23.877828+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -36399,24 +36399,6 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 3,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 45,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 125,
-        "missing_audio": 4
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -41632,6 +41614,8 @@
   },
   "last_successful_run_slot": 997958,
   "footballi_recent_publications": {
+    "1079351": 1796326282.2302723,
+    "1079350": 1796326282.2302723,
     "1079348": 1796324490.48036,
     "1079347": 1796324490.48036,
     "1079346": 1796324490.48036,
@@ -41729,9 +41713,7 @@
     "1079115": 1796247082.6801755,
     "1079114": 1796247082.6801755,
     "1079113": 1796247082.6801755,
-    "1079107": 1796245293.7156222,
-    "1079106": 1796245293.7156222,
-    "1079102": 1796245293.7156222
+    "1079107": 1796245293.7156222
   },
   "live_fixtures": {
     "fixtures": [
@@ -41743,16 +41725,42 @@
         "kickoff_at": "2026-12-03T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-03T22:31:05.560777+03:30",
+        "fetched_at": "2026-12-03T23:00:53.452296+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-03T22:31:05.560777+03:30",
+    "fetched_at": "2026-12-03T23:00:53.452296+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079351,
+      "published_at": null,
+      "discovered_at": 1796326282.435108,
+      "url": "https://footballi.net/video/1079351/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C",
+      "title": "داستان یک بازی؛ آرسنال - منچسترسیتی",
+      "description": "در آیتم «داستان یک بازی» از برنامه فوتبال ۱۲۰، نگاهی ویژه به تقابل جذاب آرسنال و منچسترسیتی انداخته می‌شود. این گزارش با روایتی تحلیلی، اتفاقات مهم مسابقه، نبرد تاکتیکی دو تیم، لحظات سرنوشت‌ساز و حواشی این دیدار را مرور می‌کند و ابعاد مختلف یکی از مهم‌ترین رقابت‌های فوتبال انگلیس را به تصویر می‌کشد.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-79466a56-aaae-4f88-80c1-18443e170c17.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/OQxFD5kXxcj2oDxOnonZuiY7b2idz19g2UaRCLHt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079351/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796326282.2302723,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796326282.435147,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1079348,
       "published_at": null,
@@ -41777,7 +41785,7 @@
       "discovery_timestamp": 1796324490.72165,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079346,
@@ -41803,7 +41811,7 @@
       "discovery_timestamp": 1796324492.2344832,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079345,
@@ -41829,7 +41837,7 @@
       "discovery_timestamp": 1796324492.8679583,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079336,
@@ -48811,8 +48819,7 @@
         "card": "پیشنهاد انتشار\nتهامی برای بار هزارم: مثل من دیگر نمی‌آید!\nhttps://footballi.net/video/1079348/%D8%AA%D9%87%D8%A7%D9%85%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B1-%D9%87%D8%B2%D8%A7%D8%B1%D9%85-%D9%85%D8%AB%D9%84-%D9%85%D9%86-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%86%D9%85%DB%8C-%D8%A2%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 89 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 489,
         "decided_at": "2026-12-03T19:30:48.984336+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1079346": {
         "status": "rejected",
@@ -48824,8 +48831,7 @@
         "card": "پیشنهاد انتشار\nبارسا آماده نبرد با سلتاویگو؛ آخرین تمرینات شاگردان فلیک\nhttps://footballi.net/video/1079346/%D8%A8%D8%A7%D8%B1%D8%B3%D8%A7-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%86%D8%A8%D8%B1%D8%AF-%D8%A8%D8%A7-%D8%B3%D9%84%D8%AA%D8%A7%D9%88%DB%8C%DA%AF%D9%88-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%B4%D8%A7%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%81%D9%84%DB%8C%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 269 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 490,
         "decided_at": "2026-12-03T19:30:48.984290+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1079345": {
         "status": "rejected",
@@ -48837,8 +48843,16 @@
         "card": "پیشنهاد انتشار\nوقتی اعتراض فوتبالیست‌ها از حد می‌گذرد!\nhttps://footballi.net/video/1079345/%D9%88%D9%82%D8%AA%DB%8C-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AD%D8%AF-%D9%85%DB%8C-%DA%AF%D8%B0%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 636 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 491,
         "decided_at": "2026-12-03T19:30:48.984214+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1079351": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "711967fccc30ea50777f012bb5658247",
+        "generation": 1,
+        "sha256": "a21e94bd78082b0e40c4b66342c57015b3471587aba5c60ba6f9b522544c2a1a",
+        "evidence": "⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
+        "card": "پیشنهاد انتشار\nداستان یک بازی؛ آرسنال - منچسترسیتی\nhttps://footballi.net/video/1079351/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 581 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796326248.984347,
@@ -48847,11 +48861,7 @@
       "4431D024C6D7",
       "8AAA4E07B145"
     ],
-    "receipts": {
-      "493": "رد شد.",
-      "494": "رد شد.",
-      "495": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3
   },
@@ -49808,7 +49818,8 @@
     "footballi:1079334": "excluded_content",
     "footballi:1079342": "excluded_content",
     "footballi:1079319": "excluded_content",
-    "footballi:1079347": "excluded_content"
+    "footballi:1079347": "excluded_content",
+    "footballi:1079350": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
