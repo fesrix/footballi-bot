@@ -35890,7 +35890,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T08:01:36.848072+00:00",
+    "finished_at": "2026-12-03T11:31:46.747545+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -35914,6 +35914,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 41,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 90,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796238148.44894,
@@ -40547,38 +40565,78 @@
         "policy_version": 2,
         "reply_id": "Ugz8RqQ7Tt8YgXDg6QN4AaABAg.Adx4fqeFXCbAdx6KdMKy4j",
         "video": "Z_reeOe8O74"
+      },
+      "UgzGg_7PVFMnr7MqmuV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "18a82e9c3936be1858fbcfddc955bade2d5c5d5e3db4fca10e43e73ae8cfac2a",
+        "reviewed_at": 1796284912,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzLKs-RLz_eDRKDq9h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "595504f011268d0a9b11eb5c1de0c340599db305dfbcad8e02ecf03b1640d15c",
+        "reviewed_at": 1796284912,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwAvXp8SvXvln1mTgJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b7d04acbe0a396e49012c7c1cf8ddc30a1e3c8756819ace7b91e610a397e81e5",
+        "reviewed_at": 1796284912,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxiaGoztnW9CzAxMIF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8ea952cad8a8563678b11a3d482e0aff86b5fcc0d22a81d75d004b26851f0a2a",
+        "reviewed_at": 1796284912,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyZTtOSi1yPz0alBSl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reviewed_at": 1796284912,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-02",
-      "read": 336,
-      "write": 600
+      "date": "2026-12-03",
+      "read": 6,
+      "write": 0
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 2,
+      "reviewed_no_reply": 5,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 336,
-      "write_units": 600
+      "read_units": 6,
+      "write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTkUxcVl6Qk9SRUY1VG5wbk1VOUVZM05OVkdNMVRrUm5lVTU2VVRCTlJFa3pUMFJWTkU1NWQybFdWMlEyV2xWMFQxcFdXa2hVYkRsV1VrVlNWbFJWTVZSaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JGTXdOV3hXYTJSUFdERldSVkpHVms1VVZrNXZUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997935,
+  "last_successful_run_slot": 997936,
   "footballi_recent_publications": {
     "1079180": 1796283087.45947,
     "1079178": 1796281283.831984,
@@ -46573,18 +46631,20 @@
         "generation": 1,
         "sha256": "60f1de723e8fbb0f4dfd2367a466b844e70e4a62318231cbea7937b0411e333e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکاشته دیدنی آردا گولر به رئال سوسیداد از دید هوادران\nhttps://footballi.net/video/1079108/%DA%A9%D8%A7%D8%B4%D8%AA%D9%87-%D8%AF%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D8%B1%D8%AF%D8%A7-%DA%AF%D9%88%D9%84%D8%B1-%D8%A8%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D8%B3%D9%88%D8%B3%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکاشته دیدنی آردا گولر به رئال سوسیداد از دید هوادران\nhttps://footballi.net/video/1079108/%DA%A9%D8%A7%D8%B4%D8%AA%D9%87-%D8%AF%DB%8C%D8%AF%D9%86%DB%8C-%D8%A2%D8%B1%D8%AF%D8%A7-%DA%AF%D9%88%D9%84%D8%B1-%D8%A8%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D8%B3%D9%88%D8%B3%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 435
       }
     },
     "updated_at": 1796236617.4126523,
     "keyboard_codes": [
+      "F47E3EEC5DBB",
       "2012D152E6C7",
       "8D8441E85DEF",
       "7F241BBEFA4C"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -47548,6 +47608,18 @@
       "unknown_format": 56,
       "proposed": [
         {
+          "title": "باشگاه صنعت نفت",
+          "videos": 6,
+          "required": 5,
+          "reason": "recent_demand",
+          "demand_signals": 2,
+          "examples": [
+            "4zgErPxvMmE",
+            "BLv2n6rwN5U",
+            "BNS2ZzR-vGw"
+          ]
+        },
+        {
           "title": "باشگاه ملوان",
           "videos": 6,
           "required": 5,
@@ -47557,6 +47629,17 @@
             "DgUAHIJ9KOY",
             "MZA1NXvV1SQ",
             "URucfHuv2YE"
+          ]
+        },
+        {
+          "title": "مصاحبه | باشگاه استقلال",
+          "videos": 2,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 2,
+          "examples": [
+            "vYkdhCcuYK8",
+            "z8SbwfYk9lQ"
           ]
         },
         {
@@ -47581,18 +47664,6 @@
             "48Pn7rcatgw",
             "HwOKDxYAWtQ",
             "b7Ob44QjsiU"
-          ]
-        },
-        {
-          "title": "باشگاه صنعت نفت",
-          "videos": 6,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "4zgErPxvMmE",
-            "BLv2n6rwN5U",
-            "BNS2ZzR-vGw"
           ]
         },
         {
@@ -47629,18 +47700,6 @@
             "HkT-X8Koc1o",
             "RXK1XYqjl-A",
             "UCKY8tUWbi0"
-          ]
-        },
-        {
-          "title": "باشگاه ذوب آهن",
-          "videos": 3,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "6x1xTAsYM3o",
-            "Qf5fgvIgYI8",
-            "nfwnT5E57s8"
           ]
         }
       ],
