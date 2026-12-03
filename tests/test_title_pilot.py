@@ -13,6 +13,7 @@ import telegram_weekly_analytics as weekly
 
 SOURCES = " ".join(f"footballi:{1076500 + n}" for n in range(6))
 ENV = {"FOOTBALLI_TITLE_PILOT": "true", "FOOTBALLI_TITLE_PILOT_SOURCES": SOURCES,
+       "FOOTBALLI_DESCRIPTION_PILOT": "", "FOOTBALLI_DESCRIPTION_PILOT_SOURCES": "",
        "FOOTBALLI_ORIGINALS_ONLY": "true", "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false",
        "FOOTBALLI_TELEGRAM_CHECKPOINT": "false", "FOOTBALLI_PACKAGING_PILOT": "true",
        "FOOTBALLI_PACKAGING_START": "2026-12-01"}
@@ -25,27 +26,27 @@ VIDEO_ID = "abcdefghijk"
 @patch.dict(os.environ, ENV)
 class TitlePilotTests(unittest.TestCase):
     def test_stable_balanced_roster_and_exclusions(self):
-        roster = pilot.title_roster(SOURCES)
+        roster = pilot.trial_roster(SOURCES)
         options = {"is_short": False, "priority_class": "", "route": "telegram_review", "category": "VIDEO"}
         for arm, keys in (("control", roster[:3]), ("treatment", roster[3:])):
             for key in keys:
-                self.assertEqual(pilot.title_assignment({}, key, **options), (roster, arm))
+                self.assertEqual(pilot.trial_assignment({}, key, **options), (pilot.TITLE_PILOT_VERSION, roster, arm))
         with patch.dict(os.environ, {"FOOTBALLI_TITLE_PILOT_SOURCES": " ".join(reversed(roster))}):
-            self.assertEqual(pilot.title_assignment({}, roster[-1], **options), (roster, "treatment"))
+            self.assertEqual(pilot.trial_assignment({}, roster[-1], **options), (pilot.TITLE_PILOT_VERSION, roster, "treatment"))
         for overrides in ({"is_short": True}, {"priority_class": "match_day"},
                           {"route": "manual_link"}, {"route": "trusted_show"}, {"category": "SUMMARY"}):
-            self.assertEqual(pilot.title_assignment({}, roster[-1], **(options | overrides)), ((), None))
-        self.assertEqual(pilot.title_assignment({}, "footballi:9999999", **options), ((), None))
+            self.assertEqual(pilot.trial_assignment({}, roster[-1], **(options | overrides)), (None, (), None))
+        self.assertEqual(pilot.trial_assignment({}, "footballi:9999999", **options), (None, (), None))
         changed = " ".join([*roster[1:], "footballi:9999999"])
         with patch.dict(os.environ, {"FOOTBALLI_TITLE_PILOT_SOURCES": changed}):
-            self.assertEqual(pilot.title_assignment({"title_pilot_sources": list(roster)}, roster[-1],
-                                                    **options), ((), None))
+            self.assertEqual(pilot.trial_assignment({"title_pilot_sources": list(roster)}, roster[-1],
+                                                    **options), (None, (), None))
         for value in (SOURCES + " footballi:9", SOURCES.replace(roster[0], roster[-1]),
                       SOURCES.replace("footballi:", "instagram:", 1)):
             with patch.dict(os.environ, {"FOOTBALLI_TITLE_PILOT_SOURCES": value}):
-                self.assertEqual(pilot.title_assignment({}, roster[-1], **options), ((), None))
+                self.assertEqual(pilot.trial_assignment({}, roster[-1], **options), (None, (), None))
         with patch.dict(os.environ, {"FOOTBALLI_TITLE_PILOT": ""}):
-            self.assertEqual(pilot.title_assignment({}, roster[-1], **options), ((), None))
+            self.assertEqual(pilot.trial_assignment({}, roster[-1], **options), (None, (), None))
 
     def test_preview_preserves_questions_attribution_uncertainty_and_scores(self):
         self.assertEqual(pilot.source_title_variant(HEADLINE), (PROPOSED, "person_team_first"))
@@ -86,7 +87,7 @@ class TitlePilotTests(unittest.TestCase):
         return result, state, insert, seo
 
     def test_normal_publish_path_uses_held_out_metadata_and_records_applied_title(self):
-        roster = pilot.title_roster(SOURCES)
+        roster = pilot.trial_roster(SOURCES)
         results = {}
         for arm, key in (("control", roster[0]), ("treatment", roster[-1])):
             ok, state, insert, seo = self.publish(key)
@@ -108,7 +109,7 @@ class TitlePilotTests(unittest.TestCase):
                               "Footballi ID: same-marker"])
 
     def test_approval_and_exact_file_checks_block_trial_publication(self):
-        key = pilot.title_roster(SOURCES)[-1]
+        key = pilot.trial_roster(SOURCES)[-1]
         for options in ({"approved": False}, {"valid_file": False}):
             ok, state, insert, _ = self.publish(key, **options)
             self.assertFalse(ok)

@@ -17,7 +17,7 @@ from requests import RequestException
 from analytics import AnalyticsUnavailable, _get_credentials
 from footballi_uploader import load_state, save_state
 from learning import PACIFIC, TEHRAN, timestamp
-from packaging_pilot import TITLE_PILOT_VERSION
+from packaging_pilot import DESCRIPTION_PILOT_VERSION, TITLE_PILOT_VERSION
 from telegram_review import TelegramReview, preview_only
 
 REPORT_TYPE = "channel_reach_combined_a1"
@@ -187,10 +187,11 @@ def format_report(rows, start, end, counts, covered, published=None):
         lines.append("YouTube Reach data is not available yet. Missing values are not zero.")
     if not current:
         lines.append("No confirmed long videos in the latest cohort.")
+    trial_labels = {TITLE_PILOT_VERSION: "Title trial", DESCRIPTION_PILOT_VERSION: "Description trial"}
     for row in reversed(rows):
         vid, title, day, metrics = row
         record = published.get(vid, {})
-        trial = record.get("packaging_experiment") == TITLE_PILOT_VERSION
+        trial = trial_labels.get(record.get("packaging_experiment"))
         if day < start and not trial:
             continue
         views = metrics.get("views")
@@ -201,7 +202,7 @@ def format_report(rows, start, end, counts, covered, published=None):
             watch_time = f"{watched:,} min watched" if isinstance(watched, (int, float)) else "watch time n/a"
             stamp = timestamp(record.get("published_at"))
             local_time = stamp.astimezone(PACIFIC).strftime("%H:%M") if stamp else "n/a"
-            detail = (f"\nTitle trial {record['packaging_arm']} • {record['packaging_variant']} "
+            detail = (f"\n{trial} {record['packaging_arm']} • {record['packaging_variant']} "
                       f"({record['packaging_outcome']}) • {day} {local_time} Pacific • {watch_time}")
         lines.append(f"{title[:55]} [{vid}]\n{label} • Browse {reach_label(row, 'browse', counts, covered)}"
                      f" • Home {reach_label(row, 'home', counts, covered)}{detail}")
