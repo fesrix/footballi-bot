@@ -184,3 +184,21 @@ are reused when equivalent. To pause smart writes, set the variable to
 Compare playlist views and watch time in Studio after 28 days. The report
 lists the new public playlists and shows additions and outstanding work.
 
+
+## Weekly long-video digest on Telegram
+
+Set the GitHub Actions repository variable `FOOTBALLI_TELEGRAM_WEEKLY_REPORT` to
+`true` to enable it. It uses the existing Telegram bot and private
+`TELEGRAM_REVIEWER_ID`; no new token or destination is needed. It runs after
+9 a.m. Tehran time on the first normal scheduled run each week. Preview mode
+suppresses it. The workflow never changes videos, titles, or thumbnails for
+this report.
+
+Enable **YouTube Reporting API** in the Google Cloud project for the existing
+`YOUTUBE_TOKEN` if it isn't already enabled. The first enabled run can request
+YouTube's Reach Combined report; CSVs may take up to 48 hours to start
+appearing. The digest waits for measured Browse impressions and CTR, shows
+other unavailable figures as `n/a`, and compares the
+first three Pacific reporting days across adjacent long-video upload weeks.
+Browse includes all Browse features; the narrower Home line reflects
+YouTube's `what-to-watch` detail when available. Shorts are excluded.
