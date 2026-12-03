@@ -36181,7 +36181,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T13:01:43.071942+00:00",
+    "finished_at": "2026-12-03T16:33:22.130622+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36202,6 +36202,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 43,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 108,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -36388,26 +36406,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgzHptqxIYW_7xrxQAh4AaABAg": {
-        "parent": "UgzHptqxIYW_7xrxQAh4AaABAg",
-        "video": "Z_reeOe8O74",
-        "hash": "5b18426e4a1686d51e3b1d2dcc9085bd9db415975e8f20f480dfc225eb79f3c1",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796302937.0197914
-      },
-      "Ugx2djTFoQJN9Z-Naw94AaABAg": {
-        "parent": "Ugx2djTFoQJN9Z-Naw94AaABAg",
-        "video": "NadlE7E4rCc",
-        "hash": "116dab5168c894c90a118013a7863948592b58e3bfd13e74a923bf4326646b83",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796302937.0198045
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -41129,38 +41128,74 @@
         "reviewed_at": 1796300766,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxDAnjZgDbmSRFLc_t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "2ca995f3ddc08f492f5ff5e4b851abb00b697335acba4427c72997807ec14b29",
+        "reviewed_at": 1796303009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy_vAeMyQeCWCujKpt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "80592c0cd27e2f4e2f6b7db7bfb2fea40c13a6a41afb05a8c741f9f8383c8b4b",
+        "reviewed_at": 1796303009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzHptqxIYW_7xrxQAh4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "5b18426e4a1686d51e3b1d2dcc9085bd9db415975e8f20f480dfc225eb79f3c1",
+        "reviewed_at": 1796303010,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzHptqxIYW_7xrxQAh4AaABAg.AdxdDHlOUB6AdxhC1Acemb",
+        "video": "Z_reeOe8O74"
+      },
+      "Ugx2djTFoQJN9Z-Naw94AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "116dab5168c894c90a118013a7863948592b58e3bfd13e74a923bf4326646b83",
+        "reviewed_at": 1796303011,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugx2djTFoQJN9Z-Naw94AaABAg.AdxcxeLhI5oAdxhC8msp5N",
+        "video": "NadlE7E4rCc"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 106,
-      "write": 650
+      "read": 118,
+      "write": 750
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 2,
+      "replied": 2,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
-      "remaining": 2,
+      "archive_pages": 3,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 106,
-      "write_units": 650
+      "read_units": 118,
+      "write_units": 750
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUUxRVNYbE9hazE2VGxSamVrMTZSWE5OVkdNMVRsUkZkMDFxU1RKTmVrMHhUbnBOZWsxVGQybFdWMlEwVGtWb1JHSkVVWFJTU0d4RFkyNXJNMDVXYkZoVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pObk1GTkZUbk5PUXpGRlpWVktlV1ZVWXpGWFZtUkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997945,
+  "last_successful_run_slot": 997946,
   "footballi_recent_publications": {
     "1079254": 1796302899.66849,
     "1079253": 1796302899.66849,
@@ -41334,7 +41369,8 @@
       "discovery_timestamp": 1796302900.2135239,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079250,
@@ -41386,7 +41422,8 @@
       "discovery_timestamp": 1796302902.061796,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079245,
@@ -47668,14 +47705,17 @@
         "generation": 1,
         "sha256": "d8fb807f62fee502ef0ea8290cc58c1b9bc5ecc003fc6dced6c604a4af4f5ce8",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگفت و گو با هواداران استقلال قبل از بازی مقابل ذوب آهن\nhttps://footballi.net/video/1079250/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 327 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت و گو با هواداران استقلال قبل از بازی مقابل ذوب آهن\nhttps://footballi.net/video/1079250/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 327 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 455
       }
     },
     "updated_at": 1796300659.033792,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E60F76E7C2B9"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -48802,7 +48842,7 @@
         }
       ],
       "queued": 2,
-      "verified_missing": 1,
+      "verified_missing": 0,
       "missing_examples": [],
       "added_today": 4,
       "archive_added_today": 4,
