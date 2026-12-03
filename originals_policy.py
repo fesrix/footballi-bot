@@ -10,6 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 import requests
 
+from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS
 from programme_hold import blocked_programme, _text_values
 
 APPROVALS = Path(__file__).with_name("approved_originals.json")
@@ -185,16 +186,17 @@ def audit_with_ai(candidate, final, evidence, *, screening=False):
             lambda body: body["candidates"][0]["content"]["parts"][0]["text"],
         ))
     if fallback_key:
-        providers.append((
-            "Arvan", "https://ai.najafivip.ir/v1/chat/completions",
-            {"Authorization": f"Bearer {fallback_key}"},
-            {"model": "Gemini-2.5-Flash-lite", "temperature": 0, "max_completion_tokens": 1024,
-             "messages": [{"role": "system", "content": instructions}, {"role": "user", "content": data}]},
-            lambda body: body["choices"][0]["message"]["content"],
-        ))
+        for model in ARVAN_FALLBACK_MODELS:
+            providers.append((
+                f"Arvan {model}", f"{ARVAN_BASE_URL}/chat/completions",
+                {"Authorization": f"Bearer {fallback_key}"},
+                {"model": model, "temperature": 0, "max_completion_tokens": 1024,
+                 "messages": [{"role": "system", "content": instructions}, {"role": "user", "content": data}]},
+                lambda body: body["choices"][0]["message"]["content"],
+            ))
     for name, url, headers, body, extract_text in providers:
         try:
-            response = requests.post(url, headers=headers, json=body, timeout=(5, 15))
+            response = requests.post(url, headers=headers, json=body, allow_redirects=False, timeout=(5, 15))
             response.raise_for_status()
             answer = extract_text(response.json()).strip()
             answer = re.sub(r"\A```(?:json)?\s*(.*?)\s*```\Z", r"\1", answer, flags=re.DOTALL)

@@ -14,6 +14,7 @@ from urllib.parse import urljoin
 from originals_policy import source_key
 
 from config import (
+    ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS,
     PROTO,
     HEADERS,
     ENTRY_URLS,
@@ -459,7 +460,7 @@ def ai_judge_videos(candidates: list, state: dict = None) -> list:
                 pass
 
         if not decisions and arvan_key:
-            for model_name in ["Gemini-2.5-Flash-lite", "GPT-4o-mini", "GPT-4.1-Nano"]:
+            for model_name in ARVAN_FALLBACK_MODELS:
                 try:
                     body = {
                         "model": model_name,
@@ -471,9 +472,10 @@ def ai_judge_videos(candidates: list, state: dict = None) -> list:
                         "max_completion_tokens": max(1024, 256 * len(batch)),
                     }
                     r = requests.post(
-                        f"{PROTO}ai.najafivip.ir/v1/chat/completions",
+                        f"{ARVAN_BASE_URL}/chat/completions",
                         headers={"Authorization": f"Bearer {arvan_key}", "Content-Type": "application/json"},
                         json=body,
+                        allow_redirects=False,
                         timeout=35,
                     )
                     if r.status_code == 200:

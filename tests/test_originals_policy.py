@@ -12,6 +12,29 @@ import originals_policy as policy
 
 @patch.dict("os.environ", {"FOOTBALLI_ORIGINALS_ONLY": "", "GEMINI_API_KEY": "mock"})
 class OriginalsPolicyTests(unittest.TestCase):
+    def test_outage_rolls_to_two_non_gemini_models(self):
+        fallback = Mock()
+        fallback.json.return_value = {"choices": [{"message": {"content": json.dumps({
+            "footballi_original": True, "third_party_or_excluded": False,
+        })}}]}
+        with patch.dict("os.environ", {"ARVAN_API_KEY": "test-key"}), \
+             patch.object(policy.requests, "post", side_effect=[
+                 policy.requests.Timeout(), policy.requests.Timeout(), fallback,
+             ]) as send:
+            self.assertEqual(policy.audit_with_ai({}, {}, "recorded by Footballi"), "approved")
+        self.assertEqual([call.kwargs["json"]["model"] for call in send.call_args_list[1:]],
+                         ["GPT-4o-mini", "GPT-4.1-Nano"])
+
+    def test_explicit_rejection_does_not_try_another_model(self):
+        reply = Mock()
+        reply.json.return_value = {"candidates": [{"content": {"parts": [{"text": json.dumps({
+            "footballi_original": False, "third_party_or_excluded": True,
+        })}]}}]}
+        with patch.dict("os.environ", {"ARVAN_API_KEY": "test-key"}), \
+             patch.object(policy.requests, "post", return_value=reply) as send:
+            self.assertEqual(policy.audit_with_ai({}, {}, "", screening=True), "ai_third_party")
+        send.assert_called_once()
+
     def setUp(self):
         self.item = {"url": "https://footballi.net/video/1076500/مصاحبه",
                      "title": "مصاحبه اختصاصی فوتبالی با مربی", "is_short": False,
