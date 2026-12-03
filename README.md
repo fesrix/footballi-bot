@@ -192,7 +192,38 @@ Pacific dates for every upload. Publication day is partial, so compare similar
 Pacific publication times. Use Browse CTR with its impressions and check watch
 minutes alongside it. Compare the same traffic source for reach, flag unmatched
 topics or durations, and keep unavailable metrics as missing. The six uploads
-are a feasibility check. Use a separate trial for descriptions.
+are a feasibility check.
+
+## Six-video Persian description trial
+
+The description trial defaults to off. Choose six upcoming, comparable regular
+long videos from Footballi's site that will use the usual Telegram approval
+route. Preview using the exact official page headline and description, and
+supply the expected final title when available.
+
+```bash
+python packaging_pilot.py 'واکنش سرمربی فرد البرز به تساوی' \
+  --source-description 'این مصاحبه پس از پایان بازی در ورزشگاه انقلاب کرج ضبط شد.'
+```
+
+After approval to start, set `FOOTBALLI_DESCRIPTION_PILOT_SOURCES` to the six
+space-separated `footballi:<numeric-id>` values and set
+`FOOTBALLI_DESCRIPTION_PILOT=true`. The bot freezes the roster at the first
+eligible upload attempt and assigns three stable controls and three treatments.
+Run only one of the title and description trials at a time. When both flags
+are on, enrollment pauses for both. Their configured and frozen rosters must
+use different source IDs. An overlap blocks enrollment for the selected trial.
+
+The six enrolled videos use ordinary title and tag generation, with the older
+combined packaging pilot bypassed for those uploads. Controls retain the
+ordinary description. Treatment copies one or two complete Persian
+sentences from the official source when they add context to the headline.
+Source credit and the Telegram approval marker follow the copied text. If the
+official copy is missing, redundant, truncated, ambiguous, or fails the
+publication checks, the usual description is used and the reason is recorded.
+A fallback stays in its assigned arm. The digest shows the description arm
+and outcome with the same per-video reporting windows and missing-value rules
+as for the title trial.
 
 ## Smart playlists
 

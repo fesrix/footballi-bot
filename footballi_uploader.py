@@ -1286,11 +1286,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     route = telegram.approval_route(state, candidate)
     title_category = approval_card.get("programme", cat) if approval_card else cat
     trial_category = cat if cat == title_category and not footballi_show(candidate) else ""
-    roster, title_arm = packaging_pilot.title_assignment(
+    trial, roster, trial_arm = packaging_pilot.trial_assignment(
         state, source_id, is_short=is_short, priority_class=priority_class,
         route=route, category=trial_category,
     )
-    arm = None if title_arm else packaging_pilot.assignment(
+    arm = None if trial_arm else packaging_pilot.assignment(
         source_id, is_short=is_short, priority_class=priority_class, route=route, today=tehran_now.date(),
     )
     if priority_summary or originals.originals_only():
@@ -1356,21 +1356,36 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         return False
 
     baseline_title = final_title
-    title_variant = title_outcome = "baseline"
-    if title_arm == "treatment":
+    variant = trial_outcome = "baseline"
+    if trial == packaging_pilot.TITLE_PILOT_VERSION and trial_arm == "treatment":
         proposal = packaging_pilot.source_title_variant(source_title)
-        title_outcome = "no_safe_source_title"
+        trial_outcome = "no_safe_source_title"
         if proposal:
-            proposed, title_variant = proposal
-            title_outcome = "same_as_control"
+            proposed, variant = proposal
+            trial_outcome = "same_as_control"
             if proposed != baseline_title:
                 proposed_metadata = {"title": proposed, "description": final_desc, "tags": final_tags}
                 if (originals.prohibited(candidate, proposed_metadata)
                         or blocked_candidate_programme(candidate, proposed)):
-                    title_outcome = "safety_fallback"
+                    trial_outcome = "safety_fallback"
                 else:
                     final_title = proposed
-                    title_outcome = "applied"
+                    trial_outcome = "applied"
+
+    if trial == packaging_pilot.DESCRIPTION_PILOT_VERSION and trial_arm == "treatment":
+        context, trial_outcome = packaging_pilot.source_description_variant(final_title, source_title, source_description)
+        if context:
+            variant = "source_context"
+            proposed = format_source_description(context, source_url) + "\n\n" + marker
+            proposed_metadata = {"title": final_title, "description": proposed, "tags": final_tags}
+            if proposed == final_desc:
+                trial_outcome = "same_as_control"
+            elif (len(proposed) > 4900 or originals.prohibited(candidate, proposed_metadata)
+                  or blocked_candidate_programme(candidate, proposed)):
+                trial_outcome = "safety_fallback"
+            else:
+                final_desc = proposed
+                trial_outcome = "applied"
 
     source_published = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
     thumb_measurement = {"source": "not_applicable" if is_short else "unknown",
@@ -1388,22 +1403,20 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         "thumbnail": thumb_measurement,
     }
 
-    if title_arm:
+    if trial_arm:
         measurement.update(
-            packaging_experiment=packaging_pilot.TITLE_PILOT_VERSION,
-            packaging_arm=title_arm,
-            packaging_prompt_version=(
-                packaging_pilot.TITLE_PILOT_VERSION if title_outcome == "applied"
-                else packaging_pilot.CONTROL_VERSION
-            ),
-            packaging_variant=title_variant,
-            packaging_outcome=title_outcome,
+            packaging_experiment=trial,
+            packaging_arm=trial_arm,
+            packaging_prompt_version=trial if trial_outcome == "applied" else packaging_pilot.CONTROL_VERSION,
+            packaging_variant=variant,
+            packaging_outcome=trial_outcome,
         )
-        state.setdefault("title_pilot_sources", list(roster))
+        _, state_key = packaging_pilot.PILOT_SETTINGS[trial]
+        state.setdefault(state_key, list(roster))
 
     print(f"[UPLOAD] Publishing {cat} ({'priority' if priority_summary else fmt} | Score: {candidate.get('ai_score', 6)}/10): {final_title}")
 
-    title_style = None if title_outcome == "applied" else seo.get("title_style")
+    title_style = None if final_title != baseline_title else seo.get("title_style")
     try:
         body = {
             "snippet": {
