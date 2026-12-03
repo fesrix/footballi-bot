@@ -36378,8 +36378,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T21:02:17.280670+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-03T21:31:45.497188+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -36401,11 +36401,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 44,
-        "editorial_approval_missing": 6,
+        "telegram_rejected": 45,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 125,
         "missing_audio": 4
       }
@@ -41500,28 +41500,28 @@
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 221,
+      "read": 223,
       "write": 1200
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
-      "replied": 2,
+      "reviewed_no_reply": 0,
+      "replied": 0,
       "deleted": 0,
-      "errors": 0,
+      "errors": 1,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 0,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 221,
+      "read_units": 223,
       "write_units": 1200
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU1NlJYbE9SR015VGtSUmVrNTZhM05OVkdNMVRsUkZNMDFVU1RCT2Vsa3dUa1JOTTA5VGQybFdWMlF6WlZSQ2MwOVdjRFZrUXpBeFRGZHZkRlpyZUhKYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa05VMUhkelZYYm13d1RGUlZkR0ZwTVZkVVIzUnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
@@ -41639,11 +41639,11 @@
         "kickoff_at": "2026-12-03T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-03T21:00:57.874850+03:30",
+        "fetched_at": "2026-12-03T21:31:05.335931+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-03T21:00:57.874850+03:30",
+    "fetched_at": "2026-12-03T21:31:05.335931+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -41700,7 +41700,7 @@
       "discovery_timestamp": 1796319088.2283285,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079312,
@@ -48617,19 +48617,14 @@
         "card": "پیشنهاد انتشار\nقربانی: در نیم فصل تیم را تقویت خواهیم کرد\nhttps://footballi.net/video/1079335/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AA%DB%8C%D9%85-%D8%B1%D8%A7-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 186 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 484,
         "decided_at": "2026-12-03T18:00:59.884035+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796320859.88406,
-    "keyboard_codes": [
-      "8C128957A227"
-    ],
-    "receipts": {
-      "486": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
