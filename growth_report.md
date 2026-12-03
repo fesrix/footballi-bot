@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-02 → 2026-11-30
 - Tracked videos: 191
 - Queue size: 0
-- Uploads today: 0
+- Uploads today: 2
 
 ## Performance by category
 
@@ -18,40 +18,47 @@
 
 ## Last run
 
-- New web candidates: 4
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 0 main, 0 Shorts, 0 priority highlights
+- Published this run: 1 main, 1 Shorts, 0 priority highlights
+- Published today by format: 1 main, 1 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 1
-- Waiting by reason: {'telegram_rejected': 41, 'editorial_approval_missing': 9, 'quality_or_format_rejected': 90, 'missing_audio': 4}
+- Telegram cards sent: 0
+- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 90, 'missing_audio': 4}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 2
 - Direct-link uploads: 0
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open gQcFNC6V4uw in Studio](https://studio.youtube.com/video/gQcFNC6V4uw/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 5 | New or edited comments reviewed: 5 | Rechecked: 0
-- Kept without reply: 5 | Replied: 0 | Removed: 0
+- Discovered: 2 | New or edited comments reviewed: 2 | Rechecked: 0
+- Kept without reply: 2 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 1 | Read quota: 6 | Write quota: 0
+- Archive pages processed: 3 | Read quota: 14 | Write quota: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-11-30 | Revision: 840f9b0639c5e12f
+- Data through: 2026-11-30 | Revision: a2683b054f050ba3
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 29 mature samples, preferred Tehran times: 16:00
-- short: 31 mature samples, preferred Tehran times: default
+- main: 30 mature samples, preferred Tehran times: 16:00
+- short: 35 mature samples, preferred Tehran times: default
+- Published at 12:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: deferred (YouTube HTTP 404) | Tehran date: 2026-12-03
-- Public uploads indexed: 153 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
+- Public uploads indexed: 155 | Awaiting classification: 1 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
 - Memberships still to check or add: unknown
 - Additions today: 1 (1 archive, 0 new)
 - Additions this week: 7 archive, 0 new
@@ -69,10 +76,10 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 23 related videos
 - باشگاه صنعت نفت · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - باشگاه ملوان · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ), [Video](https://www.youtube.com/watch?v=URucfHuv2YE)
+- باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - مصاحبه | باشگاه استقلال · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=vYkdhCcuYK8), [Video](https://www.youtube.com/watch?v=z8SbwfYk9lQ)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه استقلال خوزستان · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
 - باشگاه شمس آذر · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8)
-- باشگاه چادرملو · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=HkT-X8Koc1o), [Video](https://www.youtube.com/watch?v=RXK1XYqjl-A), [Video](https://www.youtube.com/watch?v=UCKY8tUWbi0)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
