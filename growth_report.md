@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-02 → 2026-11-30
-- Tracked videos: 194
+- Tracked videos: 195
 - Queue size: 0
 - Uploads today: 4
 
@@ -10,7 +10,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 51 | 183650 | 60951.0 | 335 |
-| VIDEO | 111 | 101120 | 196558.0 | 256 |
+| VIDEO | 112 | 101120 | 196558.0 | 256 |
 | SUMMARY | 19 | 43206 | 155295.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3480 | 9815.0 | 12 |
@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 4
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -26,27 +26,21 @@
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 103, 'missing_audio': 4}
+- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 104, 'missing_audio': 4}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 1
+- Telegram-approved uploads: 0
 - Direct-link uploads: 0
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open MS_Tao1N07g in Studio](https://studio.youtube.com/video/MS_Tao1N07g/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 4 | New or edited comments reviewed: 4 | Rechecked: 0
-- Kept without reply: 2 | Replied: 1 | Removed: 1
-- In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 1 | Read quota: 94 | Write quota: 650
+- Discovered: 2 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
+- In queue: 2 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 2 | Retried: 2 | Deferred: none
+- Archive pages processed: 3 | Read quota: 102 | Write quota: 650
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
@@ -54,12 +48,11 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 30 mature samples, preferred Tehran times: 16:00
 - short: 35 mature samples, preferred Tehran times: default
-- Published at 15:55 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-03
 - Public uploads indexed: 157 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
-- Memberships still to check or add: 34
+- Memberships still to check or add: 11
 - Additions today: 3 (3 archive, 0 new)
 - Additions this week: 9 archive, 0 new
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
