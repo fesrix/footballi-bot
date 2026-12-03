@@ -1284,8 +1284,15 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     fmt = "short" if is_short else "main"
     priority_class = candidate.get("priority_class") or ("summary" if priority_summary else "")
     route = telegram.approval_route(state, candidate)
-    arm = packaging_pilot.assignment(source_id, is_short=is_short, priority_class=priority_class,
-                                     route=route, today=tehran_now.date())
+    title_category = approval_card.get("programme", cat) if approval_card else cat
+    trial_category = cat if cat == title_category and not footballi_show(candidate) else ""
+    roster, title_arm = packaging_pilot.title_assignment(
+        state, source_id, is_short=is_short, priority_class=priority_class,
+        route=route, category=trial_category,
+    )
+    arm = None if title_arm else packaging_pilot.assignment(
+        source_id, is_short=is_short, priority_class=priority_class, route=route, today=tehran_now.date(),
+    )
     if priority_summary or originals.originals_only():
         style, explore = "direct", False
     else:
@@ -1299,7 +1306,6 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "competition": candidate.get("competition"),
             "kickoff_at": candidate.get("kickoff_at"),
         }
-    title_category = approval_card.get("programme", cat) if approval_card else cat
     source_title, source_description = candidate["title"], candidate.get("description") or ""
     fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
     if not fallback:
@@ -1349,6 +1355,23 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         save_state(state)
         return False
 
+    baseline_title = final_title
+    title_variant = title_outcome = "baseline"
+    if title_arm == "treatment":
+        proposal = packaging_pilot.source_title_variant(source_title)
+        title_outcome = "no_safe_source_title"
+        if proposal:
+            proposed, title_variant = proposal
+            title_outcome = "same_as_control"
+            if proposed != baseline_title:
+                proposed_metadata = {"title": proposed, "description": final_desc, "tags": final_tags}
+                if (originals.prohibited(candidate, proposed_metadata)
+                        or blocked_candidate_programme(candidate, proposed)):
+                    title_outcome = "safety_fallback"
+                else:
+                    final_title = proposed
+                    title_outcome = "applied"
+
     source_published = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
     thumb_measurement = {"source": "not_applicable" if is_short else "unknown",
                          "outcome": "not_applicable" if is_short else "pending"}
@@ -1365,8 +1388,22 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         "thumbnail": thumb_measurement,
     }
 
+    if title_arm:
+        measurement.update(
+            packaging_experiment=packaging_pilot.TITLE_PILOT_VERSION,
+            packaging_arm=title_arm,
+            packaging_prompt_version=(
+                packaging_pilot.TITLE_PILOT_VERSION if title_outcome == "applied"
+                else packaging_pilot.CONTROL_VERSION
+            ),
+            packaging_variant=title_variant,
+            packaging_outcome=title_outcome,
+        )
+        state.setdefault("title_pilot_sources", list(roster))
+
     print(f"[UPLOAD] Publishing {cat} ({'priority' if priority_summary else fmt} | Score: {candidate.get('ai_score', 6)}/10): {final_title}")
 
+    title_style = None if title_outcome == "applied" else seo.get("title_style")
     try:
         body = {
             "snippet": {
@@ -1427,8 +1464,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "publication_route": route or None,
             "published_at": (response.get("snippet") or {}).get("publishedAt")
                             or datetime.now(timezone.utc).isoformat(),
-            "title_style": seo.get("title_style"),
-            "title_experiment": explore and seo.get("title_style") == style,
+            "title_style": title_style,
+            "title_experiment": explore and title_style == style,
             "learning_revision": policy["revision"],
             "topic": topic_for(candidate["title"]),
             "source_title": candidate["title"],
@@ -1447,7 +1484,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             state["last_run"].setdefault("end_screen_video_ids", []).append(vid_id)
             print(f"[END-SCREEN] Add Best for viewer and Subscribe in Studio: "
                   f"https://studio.youtube.com/video/{vid_id}/editor")
-        state["last_run"]["learning"].update(title_style=seo.get("title_style"),
+        state["last_run"]["learning"].update(title_style=title_style,
                                              selected_factor=candidate["learning_factor"],
                                              published_tehran=tehran_now.strftime("%H:%M"))
         state["upload_limit_cooldown_until"] = 0
@@ -1478,7 +1515,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             save_state(state)
 
         matched_playlists = detect_all_matching_playlists(
-            final_title, is_short=is_short, source_title=candidate["title"]
+            baseline_title, is_short=is_short, source_title=candidate["title"]
         )
         if deadline - time.monotonic() >= 20:
             add_video_to_playlists(youtube, vid_id, matched_playlists, state.get("playlists", {}), state)

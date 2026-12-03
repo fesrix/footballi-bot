@@ -160,6 +160,40 @@ sample counts. If the result is inconclusive after eight weeks, the pilot ends
 with the existing prompt as the default. Queue ranking, alternate thumbnails,
 and Shorts opening edits are separate experiments.
 
+## Six-video Persian title trial
+
+Preview a proposed title locally using the exact headline from the official
+Footballi page. This command uses no credentials, network, or bot state.
+
+```bash
+python packaging_pilot.py 'واکنش سرمربی فرد البرز به تساوی ۳-۳ مقابل مس رفسنجان'
+```
+
+The trial defaults to off. To prepare it for a later run, choose six upcoming
+official Footballi videos with comparable topics, durations, and publication
+times. Review each preview against its source. If approved to start the trial,
+set `FOOTBALLI_TITLE_PILOT_SOURCES` to the six space-separated source IDs
+(`footballi:<numeric-id>`), then set `FOOTBALLI_TITLE_PILOT=true`. The bot freezes
+the roster at the first eligible upload attempt and assigns three IDs to each
+arm using a stable hash. Only regular long videos on the ordinary Telegram
+approval route are eligible. Ineligible or unpublished sources leave gaps.
+
+Controls use ordinary metadata. Treatment uses the same description, tags, and
+upload path, with a source-grounded title where one passes the checks. The older
+packaging test is bypassed for the six enrolled uploads. The bot records arm,
+variant, and whether the proposed title was applied. A treatment fallback
+stays in the treatment arm. Turning the title flag off stops new trial
+assignments.
+
+The optional weekly digest includes arm, variant, publication time, Browse
+and Home impressions and CTR, and all-source watch minutes for trial uploads
+from its two reporting weeks. Compare the publication date and following two
+Pacific dates for every upload. Publication day is partial, so compare similar
+Pacific publication times. Use Browse CTR with its impressions and check watch
+minutes alongside it. Compare the same traffic source for reach, flag unmatched
+topics or durations, and keep unavailable metrics as missing. The six uploads
+are a feasibility check. Use a separate trial for descriptions.
+
 ## Smart playlists
 
 The scheduled workflow defaults to `FOOTBALLI_DYNAMIC_PLAYLISTS=report`.
