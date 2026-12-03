@@ -36378,7 +36378,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T17:31:29.443494+00:00",
+    "finished_at": "2026-12-03T21:02:17.280670+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36399,6 +36399,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 44,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 125,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -41449,38 +41467,66 @@
         "reviewed_at": 1796317305,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyYew89sGQevJrph814AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e53726c478b51d6078c3200bcdf7d11f001704d3d9808bfaf7240a95e72e12d8",
+        "reviewed_at": 1796319143,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwhklwMBXupZcBE_WJ4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "4fe94898ca4b00fc7103bc0a1a4859f4ea5179cf3ca4b97a858544048371c2b4",
+        "reviewed_at": 1796319144,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwhklwMBXupZcBE_WJ4AaABAg.AdyATT-N_8TAdyAyX4Gsid",
+        "video": "NadlE7E4rCc"
+      },
+      "UgxDAnjZgDbmSRFLc_t4AaABAg.AdxgSpRIdjcAdy86bv-Vkz": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "4945be90bac5daf7b588b883085da8cad89fef57af08bffd1923e542ae712798",
+        "reviewed_at": 1796319145,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxDAnjZgDbmSRFLc_t4AaABAg.AdxgSpRIdjcAdyAybxBSZJ",
+        "video": "NadlE7E4rCc"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 210,
-      "write": 1100
+      "read": 221,
+      "write": 1200
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 0,
+      "replied": 2,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 210,
-      "write_units": 1100
+      "read_units": 221,
+      "write_units": 1200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU1NlJYbE9SR015VGtSUmVrNTZhM05OVkdNMVRsUkZNMDFVU1RCT2Vsa3dUa1JOTTA5VGQybFdWMlF6WlZSQ2MwOVdjRFZrUXpBeFRGZHZkRlpyZUhKYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa05VMUhkelZYYm13d1RGUlZkR0ZwTVZkVVIzUnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997954,
+  "last_successful_run_slot": 997955,
   "footballi_recent_publications": {
     "1079336": 1796319087.2437534,
     "1079335": 1796319087.2437534,
@@ -48568,14 +48614,17 @@
         "generation": 1,
         "sha256": "eca652360342cc8c732ed3d6438e47eb80a44b3909994447043b9bab579f65d8",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nقربانی: در نیم فصل تیم را تقویت خواهیم کرد\nhttps://footballi.net/video/1079335/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AA%DB%8C%D9%85-%D8%B1%D8%A7-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 186 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nقربانی: در نیم فصل تیم را تقویت خواهیم کرد\nhttps://footballi.net/video/1079335/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AA%DB%8C%D9%85-%D8%B1%D8%A7-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 186 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 484
       }
     },
     "updated_at": 1796315651.198803,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "8C128957A227"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
