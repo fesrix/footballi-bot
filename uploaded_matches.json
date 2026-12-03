@@ -33852,7 +33852,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T07:31:29.465283+00:00",
+    "finished_at": "2026-12-03T11:02:26.578910+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -33873,6 +33873,24 @@
     "learning": {
       "revision": "fd54bb567fdcc6bd",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 41,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 90,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796238148.44894,
@@ -38477,38 +38495,58 @@
         "policy_version": 2,
         "reply_id": "UgwI4IihEj-49_7k_UR4AaABAg.AdwyvZMyCiJAdx-LmUb6tb",
         "video": "EyfelH_EgpU"
+      },
+      "UgzxAXz3yAH04amb6Ul4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "c0ec4cd83250bbd1cb7effb4038a45a9ec0da78071fd642e16f0cf29306925a8",
+        "reviewed_at": 1796283157,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzxAXz3yAH04amb6Ul4AaABAg.Adx4pZd0XLFAdx6KXkEgOY",
+        "video": "Z_reeOe8O74"
+      },
+      "Ugz8RqQ7Tt8YgXDg6QN4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "9d3fbfe2c52482e5a134e918d8a5b2c5fdff146491eb0af83d0cfd908bcd9b29",
+        "reviewed_at": 1796283157,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugz8RqQ7Tt8YgXDg6QN4AaABAg.Adx4fqeFXCbAdx6KdMKy4j",
+        "video": "Z_reeOe8O74"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-02",
-      "read": 324,
-      "write": 500
+      "read": 336,
+      "write": 600
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
+      "replied": 2,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 324,
-      "write_units": 500
+      "read_units": 336,
+      "write_units": 600
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTkUxcVl6Qk9SRUY1VG5wbk1VOUVZM05OVkdNMVRrUm5lVTU2VVRCTlJFa3pUMFJWTkU1NWQybFdWMlEyV2xWMFQxcFdXa2hVYkRsV1VrVlNWbFJWTVZSaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JGTXdOV3hXYTJSUFdERldSVkpHVms1VVZrNXZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997934,
+  "last_successful_run_slot": 997935,
   "footballi_recent_publications": {
     "1079180": 1796283087.45947,
     "1079178": 1796281283.831984,
@@ -44467,16 +44505,19 @@
         "generation": 1,
         "sha256": "a2f2aaf82d30d2b1a6c607c68ced25ef42785bf6ed3e8b38f71641b796a0c90a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nصحنه خطای پنالتی کوکه روی لامین یامال\nhttps://footballi.net/video/1079119/%D8%B5%D8%AD%D9%86%D9%87-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%DA%A9%D9%88%DA%A9%D9%87-%D8%B1%D9%88%DB%8C-%D9%84%D8%A7%D9%85%DB%8C%D9%86-%DB%8C%D8%A7%D9%85%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 13 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nصحنه خطای پنالتی کوکه روی لامین یامال\nhttps://footballi.net/video/1079119/%D8%B5%D8%AD%D9%86%D9%87-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%DA%A9%D9%88%DA%A9%D9%87-%D8%B1%D9%88%DB%8C-%D9%84%D8%A7%D9%85%DB%8C%D9%86-%DB%8C%D8%A7%D9%85%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 13 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 433
       }
     },
     "updated_at": 1796236617.4126523,
     "keyboard_codes": [
+      "2012D152E6C7",
+      "8D8441E85DEF",
       "7F241BBEFA4C"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
