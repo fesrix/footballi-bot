@@ -1,4 +1,5 @@
 import hashlib
+import json
 import os
 import time
 import unittest
@@ -6,6 +7,8 @@ from datetime import datetime, timedelta, timezone
 from unittest.mock import Mock, patch
 
 import requests
+from googleapiclient.errors import HttpError
+from httplib2 import Response
 
 import dynamic_playlists as smart
 
@@ -228,3 +231,96 @@ class ArchiveAndPublicationTests(unittest.TestCase):
         self.assertEqual(insert.call_count, 6)
         self.assertEqual(len(members), 7)
         self.youtube.playlists.return_value.insert.assert_not_called()
+
+class QueueErrorTests(unittest.TestCase):
+    def setUp(self):
+        self.youtube = Mock()
+        self.items = self.youtube.playlistItems.return_value
+        self.video_lookup = self.youtube.videos.return_value.list
+        self.dynamic = {
+            "started_at": NOW.isoformat(),
+            "daily": {"attempts": 0, "added": 0, "new_added": 0, "archive_added": 0},
+            "weekly": {"new_added": 0, "archive_added": 0},
+            "videos": {vid: video(NOW - timedelta(days=1)) for vid in IDS[:3]},
+        }
+
+    @staticmethod
+    def error(reason, status=404):
+        body = {"error": {"message": "raw response must not be logged", "errors": [{"reason": reason}]}}
+        return HttpError(Response({"status": str(status)}), json.dumps(body).encode(),
+                         uri="https://example.test?key=must-not-be-logged")
+
+    @staticmethod
+    def request(result=None, *, failure=None):
+        request = Mock()
+        if failure is not None:
+            request.execute.side_effect = failure
+        else:
+            request.execute.return_value = result or {"items": []}
+        return request
+
+    def apply(self, pairs, *, auto):
+        additions = {pid: {"ids": set(ids)} for pid, ids in pairs.items()}
+        return smart.apply_additions(self.youtube, self.dynamic, additions, Mock(),
+                                     auto=auto, deadline=time.monotonic() + 10)
+
+    def test_report_skips_missing_playlist_without_attempting_other_videos_in_it(self):
+        failure = self.error("playlistNotFound")
+        self.items.list.side_effect = lambda **kw: (
+            self.request(failure=failure) if kw["playlistId"] == "PLa" else self.request())
+        unavailable = [f"stale_{i:05d}" for i in range(30)]
+        self.dynamic["videos"].update({vid: video(NOW - timedelta(days=2)) for vid in unavailable})
+        with patch("builtins.print") as output:
+            queued, missing = self.apply({"PLa": unavailable, "PLb": IDS[2:3]}, auto=False)
+        self.assertEqual(self.items.list.call_count, 2)
+        self.assertEqual(queued, 31)
+        self.assertEqual(missing, [{"playlist": "PLb", "video": IDS[2]}])
+        self.assertEqual(self.dynamic["known_members"], {})
+        self.items.insert.assert_not_called()
+        diagnostic = json.loads(output.call_args.args[1])
+        self.assertEqual(diagnostic["operation"], "playlistItems.list")
+        self.assertEqual(diagnostic["reason"], "playlistNotFound")
+        self.assertEqual(diagnostic["playlist"], "PLa")
+        self.assertNotIn("must-not-be-logged", str(output.call_args))
+        self.assertNotIn("raw response", str(output.call_args))
+
+    def test_auto_skips_missing_video_when_checking_public_status(self):
+        failure = self.error("videoNotFound")
+        self.items.list.return_value = self.request()
+        self.video_lookup.side_effect = lambda **kw: (
+            self.request(failure=failure) if kw["id"] == IDS[0]
+            else self.request({"items": [{"id": kw["id"], "status": {"privacyStatus": "public"}}]}))
+        with patch("builtins.print") as output:
+            queued, _ = self.apply({"PLa": IDS[:2], "PLb": IDS[:1]}, auto=True)
+        self.assertEqual(self.dynamic["known_members"], {"PLa": {IDS[1]: True}})
+        self.items.insert.assert_called_once()
+        self.assertEqual(self.dynamic["daily"]["attempts"], 1)
+        self.assertEqual(queued, 2)
+        self.assertEqual(self.video_lookup.call_count, 2)
+        diagnostic = json.loads(output.call_args.args[1])
+        self.assertEqual((diagnostic["operation"], diagnostic["playlist"], diagnostic["video"]),
+                         ("videos.list", "PLa", IDS[0]))
+
+    def test_auto_continues_after_playlist_disappears_during_insert(self):
+        self.items.list.return_value = self.request()
+        self.video_lookup.side_effect = lambda **kw: self.request(
+            {"items": [{"id": kw["id"], "status": {"privacyStatus": "public"}}]})
+        failure = self.error("playlistNotFound")
+        self.items.insert.side_effect = lambda **kw: (
+            self.request(failure=failure) if kw["body"]["snippet"]["playlistId"] == "PLa"
+            else self.request())
+        with patch("builtins.print") as output:
+            self.apply({"PLa": IDS[:2], "PLb": IDS[2:3]}, auto=True)
+        self.assertEqual(self.items.insert.call_count, 2)
+        self.assertEqual(self.dynamic["daily"]["attempts"], 2)
+        self.assertEqual(self.dynamic["daily"]["added"], 1)
+        self.assertEqual(self.dynamic["known_members"], {"PLb": {IDS[2]: True}})
+        self.assertEqual(json.loads(output.call_args.args[1])["operation"], "playlistItems.insert")
+
+    def test_unexpected_error_is_still_raised(self):
+        for failure in (self.error("notFound"), self.error("videoNotFound", status=403)):
+            with self.subTest(failure=failure):
+                self.items.list.return_value = self.request(failure=failure)
+                with patch("builtins.print"), self.assertRaises(HttpError) as raised:
+                    self.apply({"PLa": IDS[:1]}, auto=False)
+                self.assertIs(raised.exception, failure)
