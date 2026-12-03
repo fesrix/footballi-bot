@@ -852,7 +852,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1796311881.171478,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -36334,13 +36334,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T19:45:05.164386+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-03T19:47:56.791345+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -41412,31 +41410,31 @@
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 180,
+      "read": 184,
       "write": 1050
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 180,
+      "read_units": 184,
       "write_units": 1050
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU1VVRUSk5WR3MwVFZSTmVrNVVRWE5OVkdNMVRsUkZNVTE2V1hoUFZHZDRUWHBOTVUxRGQybFdWMlExWTFkT2VGWnRUbHBUU0doSlZtMDVXbVZ0Y0hKalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2VGa3pSbGRaTVd4SlpVVm9WMkl4YkRaaGJYUjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 997952,
   "footballi_recent_publications": {
@@ -41551,11 +41549,11 @@
         "kickoff_at": "2026-12-03T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-03T19:42:11.883227+03:30",
+        "fetched_at": "2026-12-03T19:47:26.995176+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-03T19:42:11.883227+03:30",
+    "fetched_at": "2026-12-03T19:47:26.995176+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -48476,9 +48474,7 @@
     },
     "updated_at": 1796314643.5322955,
     "keyboard_codes": [],
-    "receipts": {
-      "475": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
@@ -49427,7 +49423,8 @@
     "footballi:1079274": "excluded_content",
     "footballi:1079244": "excluded_content",
     "footballi:1079314": "excluded_content",
-    "footballi:1079282": "excluded_content"
+    "footballi:1079282": "excluded_content",
+    "footballi:1079269": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
