@@ -371,28 +371,62 @@ def existing_for(group, playlists):
     return [row for row in playlists if norm(row["snippet"]["title"]) in names]
 
 
+def youtube_error_reason(exc):
+    try:
+        payload = json.loads(exc.content)
+        reasons = payload["error"]["errors"]
+    except (TypeError, ValueError, UnicodeError, KeyError):
+        return "unknown"
+    if isinstance(reasons, list):
+        valid = [item["reason"] for item in reasons
+                 if isinstance(item, dict) and isinstance(item.get("reason"), str)
+                 and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]{0,63}", item["reason"])]
+        for reason in valid:
+            if reason in {"videoNotFound", "playlistNotFound"}:
+                return reason
+        if valid:
+            return valid[0]
+    return "unknown"
+
+
+def execute_playlist_request(request, operation, *, playlist_id=None, video_id=None):
+    try:
+        return request.execute()
+    except HttpError as exc:
+        # Never log the full exception, request URI, or API response body.
+        print("[DYNAMIC-PLAYLISTS] YouTube request failed:", json.dumps({
+            "operation": operation, "status": exc.resp.status, "reason": youtube_error_reason(exc),
+            "playlist": playlist_id, "video": video_id,
+        }), flush=True)
+        raise
+
+
 def membership(youtube, playlist_id, video_id):
-    return bool(youtube.playlistItems().list(part="id", playlistId=playlist_id,
-                                             videoId=video_id, maxResults=1).execute().get("items"))
+    request = youtube.playlistItems().list(part="id", playlistId=playlist_id, videoId=video_id, maxResults=1)
+    return bool(execute_playlist_request(request, "playlistItems.list",
+                                         playlist_id=playlist_id, video_id=video_id).get("items"))
 
 
-def is_public(youtube, video_id):
-    results = youtube.videos().list(part="status", id=video_id).execute().get("items", [])
+def is_public(youtube, video_id, *, playlist_id=None):
+    request = youtube.videos().list(part="status", id=video_id)
+    results = execute_playlist_request(request, "videos.list", playlist_id=playlist_id,
+                                       video_id=video_id).get("items", [])
     return any(row["id"] == video_id and row["status"].get("privacyStatus") == "public" for row in results)
 
 
 def insert_member(youtube, dynamic, playlist_id, video_id, save):
     daily = dynamic["daily"]
-    if daily["attempts"] >= 6 or not is_public(youtube, video_id):
+    if daily["attempts"] >= 6 or not is_public(youtube, video_id, playlist_id=playlist_id):
         return
     if membership(youtube, playlist_id, video_id):
         return
     daily["attempts"] += 1
     save()
-    youtube.playlistItems().insert(
+    request = youtube.playlistItems().insert(
         part="snippet", body={"snippet": {"playlistId": playlist_id,
                                           "resourceId": {"kind": "youtube#video", "videoId": video_id}}}
-    ).execute()
+    )
+    execute_playlist_request(request, "playlistItems.insert", playlist_id=playlist_id, video_id=video_id)
     daily["added"] += 1
     pub = timestamp(dynamic["videos"][video_id]["published_at"])
     cohort = "new_added" if pub >= timestamp(dynamic["started_at"]) else "archive_added"
@@ -640,15 +674,34 @@ def apply_additions(youtube, dynamic, additions, save, *, auto, deadline):
         if new_index is not None:
             work.insert(0, work.pop(new_index))
     verified_missing = []
-    for _, playlist_id, video_id in work[:24]:
-        if time.monotonic() >= deadline or (auto and daily["attempts"] >= 6):
+    missing_playlists = set()
+    missing_videos = set()
+    checked = 0
+    for _, playlist_id, video_id in work:
+        if checked >= 24 or time.monotonic() >= deadline or (auto and daily["attempts"] >= 6):
             break
-        if membership(youtube, playlist_id, video_id):
-            known.setdefault(playlist_id, {})[video_id] = True
+        if playlist_id in missing_playlists or video_id in missing_videos:
+            continue
+        checked += 1
+        try:
+            if membership(youtube, playlist_id, video_id):
+                known.setdefault(playlist_id, {})[video_id] = True
+                continue
+            if auto and insert_member(youtube, dynamic, playlist_id, video_id, save):
+                known.setdefault(playlist_id, {})[video_id] = True
+        except HttpError as exc:
+            if exc.resp.status != 404:
+                raise
+            reason = youtube_error_reason(exc)
+            if reason == "playlistNotFound":
+                missing_playlists.add(playlist_id)
+            elif reason == "videoNotFound":
+                missing_videos.add(video_id)
+            else:
+                raise
+            # Reconsider next run; never mark an unavailable resource as verified.
             continue
         verified_missing.append({"playlist": playlist_id, "video": video_id})
-        if auto and insert_member(youtube, dynamic, playlist_id, video_id, save):
-            known.setdefault(playlist_id, {})[video_id] = True
     queued = sum(len(row["ids"] - set(known.get(playlist_id, {}))) for playlist_id, row in additions.items())
     return queued, verified_missing
 
