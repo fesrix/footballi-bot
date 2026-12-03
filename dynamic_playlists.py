@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 import requests
 from googleapiclient.errors import HttpError
 
-from config import IRANIAN_DOMESTIC_CLUBS, PLAYLIST_DEFINITIONS
+from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, IRANIAN_DOMESTIC_CLUBS, PLAYLIST_DEFINITIONS
 from learning import PACIFIC, timestamp
 from scrapers import normalize_persian
 
@@ -154,20 +154,22 @@ def request_classification(batch):
             return decode_classification(response.json()["candidates"][0]["content"]["parts"][0]["text"])
         except (requests.RequestException, ValueError, KeyError, TypeError, IndexError) as exc:
             provider_notice("Gemini", exc)
-    if key := os.getenv("ARVAN_API_KEY"):
-        try:
-            response = requests.post(
-                "https://ai.najafivip.ir/v1/chat/completions",
-                headers={"Authorization": f"Bearer {key}"},
-                json={"model": "Gemini-2.5-Flash-lite", "temperature": 0.1, "max_completion_tokens": 4000,
-                      "messages": [{"role": "system", "content": instruction},
-                                   {"role": "user", "content": payload}]},
-                timeout=24,
-            )
-            response.raise_for_status()
-            return decode_classification(response.json()["choices"][0]["message"]["content"])
-        except (requests.RequestException, ValueError, KeyError, TypeError, IndexError) as exc:
-            provider_notice("Arvan", exc)
+    if key := os.getenv("ARVAN_API_KEY", "").strip():
+        for model in ARVAN_FALLBACK_MODELS:
+            try:
+                response = requests.post(
+                    f"{ARVAN_BASE_URL}/chat/completions",
+                    headers={"Authorization": f"Bearer {key}"},
+                    json={"model": model, "temperature": 0.1, "max_completion_tokens": 4000,
+                          "messages": [{"role": "system", "content": instruction},
+                                       {"role": "user", "content": payload}]},
+                    allow_redirects=False,
+                    timeout=12,
+                )
+                response.raise_for_status()
+                return decode_classification(response.json()["choices"][0]["message"]["content"])
+            except (requests.RequestException, ValueError, KeyError, TypeError, IndexError) as exc:
+                provider_notice(f"Arvan {model}", exc)
     return None
 
 

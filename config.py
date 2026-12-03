@@ -250,6 +250,9 @@ PLAYLIST_DEFINITIONS = {
     },
 }
 
+# Prefer non-Gemini models on the existing gateway when direct Gemini fails.
+ARVAN_FALLBACK_MODELS = ("GPT-4o-mini", "GPT-4.1-Nano")
+
 PLAYLIST_NAMES = {k: v["title"] for k, v in PLAYLIST_DEFINITIONS.items()}
 
 

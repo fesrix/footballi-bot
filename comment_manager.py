@@ -9,7 +9,7 @@ import requests
 from datetime import datetime
 from googleapiclient.errors import HttpError
 
-from config import ARVAN_BASE_URL, PROTO
+from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, PROTO
 from footballi_uploader import (get_authenticated_service, load_history, save_history,
                                 get_quota_reset_key)
 
@@ -23,7 +23,6 @@ RUN_SECONDS = 210
 REPLY_POLICY_VERSION = 2
 RECHECK_WINDOW_SECONDS = 30 * 24 * 60 * 60
 AUDIT_RECENT_SECONDS = 14 * 24 * 60 * 60
-ARVAN_ECONOMY_MODELS = ("Gemini-2.5-Flash-lite", "GPT-4o-mini", "GPT-4.1-Nano")
 UNAVAILABLE_PROVIDER_STATUSES = {401, 403, 404, 429}
 REPLYABLE_REASONS = {"ENGAGE", "BANTER_KEEP", "CRITICISM_KEEP"}
 
@@ -278,7 +277,7 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
             print("[COMMENT-WARN] ARVAN_BASE_URL must use HTTPS.")
             unavailable.add("Arvan")
             return decisions
-        for model_name in ARVAN_ECONOMY_MODELS:
+        for model_name in ARVAN_FALLBACK_MODELS:
             if not pending:
                 break
             model_label = f"Arvan {model_name}"

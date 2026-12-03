@@ -50,9 +50,12 @@ class ClassificationTests(unittest.TestCase):
         secondary = Mock()
         secondary.json.return_value = {"choices": [{"message": {"content": '```json\n{"video": {}}\n```'}}]}
         with patch.dict(os.environ, {"GEMINI_API_KEY": "test-key", "ARVAN_API_KEY": "test-fallback"}), \
-             patch.object(smart.requests, "post", side_effect=[unavailable, secondary]) as send:
+             patch.object(smart.requests, "post", side_effect=[unavailable, requests.Timeout(), secondary]) as send:
             self.assertEqual(smart.request_classification([]), {"video": {}})
         self.assertIn("ai.najafivip.ir", send.call_args.args[0])
+        self.assertEqual([call.kwargs["json"]["model"] for call in send.call_args_list[1:]],
+                         ["GPT-4o-mini", "GPT-4.1-Nano"])
+        self.assertTrue(all(not call.kwargs["allow_redirects"] for call in send.call_args_list[1:]))
 
     def test_complete_club_names_and_evidence(self):
         source = "خلاصه بازی استقلال خوزستان و فولاد خوزستان"

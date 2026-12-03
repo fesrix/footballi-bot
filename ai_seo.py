@@ -5,7 +5,7 @@ import json
 import requests
 from urllib.parse import quote, urlsplit, urlunsplit
 
-from config import PROTO, FORBIDDEN_KEYWORDS
+from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, PROTO, FORBIDDEN_KEYWORDS
 import packaging_pilot
 
 
@@ -268,10 +268,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             pass
 
     if arvan_key:
-        models = ["Gemini-2.5-Flash-lite"] if category == "SUMMARY" else [
-            "Gemini-2.5-Flash-lite", "GPT-4o-mini", "GPT-4.1-Nano"
-        ]
-        for model_name in models:
+        for model_name in ARVAN_FALLBACK_MODELS:
             try:
                 body = {
                     "model": model_name,
@@ -283,9 +280,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                     "max_completion_tokens": 1200,
                 }
                 r = requests.post(
-                    f"{PROTO}ai.najafivip.ir/v1/chat/completions",
+                    f"{ARVAN_BASE_URL}/chat/completions",
                     headers={"Authorization": f"Bearer {arvan_key}", "Content-Type": "application/json"},
                     json=body,
+                    allow_redirects=False,
                     timeout=15 if category == "SUMMARY" else 30,
                 )
                 if r.status_code == 200:
