@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 4 | New or edited comments reviewed: 4 | Rechecked: 0
-- Kept without reply: 3 | Replied: 0 | Removed: 1
+- Discovered: 5 | New or edited comments reviewed: 5 | Rechecked: 0
+- Kept without reply: 3 | Replied: 0 | Removed: 2
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 1 | Read quota: 232 | Write quota: 250
+- Archive pages processed: 3 | Read quota: 242 | Write quota: 350
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-29 | Revision: fd54bb567fdcc6bd
