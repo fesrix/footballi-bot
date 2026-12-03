@@ -26,7 +26,7 @@
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 104, 'missing_audio': 4}
+- Waiting by reason: {'telegram_rejected': 43, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 105, 'missing_audio': 4}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 2 | New or edited comments reviewed: 0 | Rechecked: 0
+- Discovered: 0 | New or edited comments reviewed: 0 | Rechecked: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 2 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 2 | Retried: 2 | Deferred: none
-- Archive pages processed: 3 | Read quota: 102 | Write quota: 650
+- Errors: 0 | Retried: 0 | Deferred: none
+- Archive pages processed: 1 | Read quota: 106 | Write quota: 650
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
@@ -52,9 +52,9 @@
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-03
 - Public uploads indexed: 157 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 56 | Full inventory reviewed: yes
-- Memberships still to check or add: 11
-- Additions today: 3 (3 archive, 0 new)
-- Additions this week: 9 archive, 0 new
+- Memberships still to check or add: 2
+- Additions today: 4 (4 archive, 0 new)
+- Additions this week: 10 archive, 0 new
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 4 related videos
