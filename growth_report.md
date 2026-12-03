@@ -18,29 +18,29 @@
 
 ## Last run
 
-- New web candidates: 3
+- New web candidates: 4
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 0 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 2
-- Waiting by reason: {'telegram_rejected': 50, 'editorial_approval_missing': 9, 'quality_or_format_rejected': 125, 'missing_audio': 5}
+- Telegram cards sent: 1
+- Waiting by reason: {'telegram_rejected': 54, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 125, 'missing_audio': 5}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 1
+- Fixture source: ok | Iranian fixtures: 8
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 5 | New or edited comments reviewed: 5 | Rechecked: 0
-- Kept without reply: 3 | Replied: 2 | Removed: 0
-- In queue: 4 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Discovered: 7 | New or edited comments reviewed: 11 | Rechecked: 0
+- Kept without reply: 10 | Replied: 1 | Removed: 0
+- In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 295 | Write quota: 1900
+- Archive pages processed: 2 | Read quota: 306 | Write quota: 1950
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
@@ -50,11 +50,12 @@
 - short: 35 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-04
-- Public uploads indexed: 164 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 0 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-04
+- Public uploads indexed: 164 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 0 new
+- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=CfD4h3iDisU), [Video](https://www.youtube.com/watch?v=IAOEJz57u2Q)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 4 related videos
@@ -66,7 +67,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 8 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 26 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 27 related videos
 - باشگاه صنعت نفت · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - باشگاه ملوان · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=MZA1NXvV1SQ), [Video](https://www.youtube.com/watch?v=URucfHuv2YE)
 - مصاحبه | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk), [Video](https://www.youtube.com/watch?v=vYkdhCcuYK8)
