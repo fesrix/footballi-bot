@@ -852,7 +852,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1796311881.171478,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2299,7 +2299,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079306,
+  "max_seen_video_id": 1079314,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -36334,12 +36334,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T19:37:46.747798+03:30",
+    "finished_at": "2026-12-03T19:45:05.164386+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "download_failed": 1,
       "review_download_failed": 1
     },
     "uploads": {
@@ -36347,7 +36346,7 @@
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 1
+      "priority_match_day": 0
     },
     "live_scores": {
       "status": "ok",
@@ -36357,24 +36356,15 @@
     },
     "learning": {
       "revision": "a2683b054f050ba3",
-      "changes": [],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "19:34"
+      "changes": []
     },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "e16GQZFKFi4"
-    ],
     "telegram_proposals": {
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 44,
         "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 120,
+        "quality_or_format_rejected": 123,
         "missing_audio": 4
       }
     },
@@ -41409,39 +41399,51 @@
         "policy_version": 2,
         "reply_id": "UgxFefq0jj7lbvTBYIF4AaABAg.Ady1E-g0cV1Ady1J-qdrA1",
         "video": "QHdMO1lKVzk"
+      },
+      "Ugyjk55L_VqKo2VbXBZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b3d2485062c12fa0dcd94fc00dcc88702ff754e64045414c3bf3953ff678c4e5",
+        "reviewed_at": 1796314512,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 172,
+      "read": 180,
       "write": 1050
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 4,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
-      "replied": 2,
+      "reviewed_no_reply": 1,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 172,
+      "read_units": 180,
       "write_units": 1050
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU1VVRUSk5WR3MwVFZSTmVrNVVRWE5OVkdNMVRsUkZNVTE2V1hoUFZHZDRUWHBOTVUxRGQybFdWMlExWTFkT2VGWnRUbHBUU0doSlZtMDVXbVZ0Y0hKalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2VGa3pSbGRaTVd4SlpVVm9WMkl4YkRaaGJYUjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 997952,
   "footballi_recent_publications": {
+    "1079314": 1796314354.1035733,
+    "1079312": 1796314354.1035733,
+    "1079311": 1796314354.1035733,
+    "1079310": 1796314354.1035733,
     "1079306": 1796313687.2976794,
     "1079299": 1796313687.2976794,
     "1079298": 1796313687.2976794,
@@ -41537,11 +41539,7 @@
     "1079085": 1796243491.017014,
     "1079081": 1796241690.4379728,
     "1079078": 1796241690.4379728,
-    "1079075": 1796241690.4379728,
-    "1079074": 1796241690.4379728,
-    "1079073": 1796241690.4379728,
-    "1079072": 1796241690.4379728,
-    "1079069": 1796239900.6180096
+    "1079075": 1796241690.4379728
   },
   "live_fixtures": {
     "fixtures": [
@@ -41553,16 +41551,98 @@
         "kickoff_at": "2026-12-03T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-03T19:31:07.078173+03:30",
+        "fetched_at": "2026-12-03T19:42:11.883227+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-03T19:31:07.078173+03:30",
+    "fetched_at": "2026-12-03T19:42:11.883227+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079312,
+      "published_at": null,
+      "discovered_at": 1796314354.5799077,
+      "url": "https://footballi.net/video/1079312/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%B9%D8%AC%DB%8C%D8%A8-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D9%88%D9%84%D8%A7%D8%AF%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "وضعیت عجیب چمن ورزشگاه فولادشهر در پایان بازی ذوب آهن و استقلال",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | استقلال,ذوب آهن,ورزشگاه فولادشهر,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-d66819eb-1cd3-4400-b98e-2ef3221be54a.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Y5lZEboS0bb5aNvWAfAuBkCJUDpmHFUyaSx1BLMY.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079312/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%B9%D8%AC%DB%8C%D8%A8-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D9%88%D9%84%D8%A7%D8%AF%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": null,
+      "source_first_seen_at": 1796314354.1035733,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796314354.579947,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079311,
+      "published_at": null,
+      "discovered_at": 1796314354.8418303,
+      "url": "https://footballi.net/video/1079311/%D8%B3%D8%B9%DB%8C%D8%AF-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A2%D9%86%D8%A7%D9%84%D8%B2-%D8%AE%D9%88%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C%D9%85-%D9%88%D9%84%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D9%85%D8%A7-%D9%86%D8%AF%D8%A7%D8%AF",
+      "title": "سعید کریمی: آنالز خوبی از استقلال داشتیم ولی زمین بازی اجازه بازی به ما نداد",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | استقلال,ذوب آهن,سعید کریمی",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-4b5712be-4cd0-47e1-8517-fcaa294f208c.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/KCUInNy2K6EDorsyxnLFwOnC1p5QS8Yjc6XKGyv5.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079311/%D8%B3%D8%B9%DB%8C%D8%AF-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A2%D9%86%D8%A7%D9%84%D8%B2-%D8%AE%D9%88%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C%D9%85-%D9%88%D9%84%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D9%85%D8%A7-%D9%86%D8%AF%D8%A7%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796314354.1035733,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796314354.8418705,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079310,
+      "published_at": null,
+      "discovered_at": 1796314355.276173,
+      "url": "https://footballi.net/video/1079310/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%A7-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86",
+      "title": "خروج بازیکنان استقلال بدون انجام مصاحبه با خبرنگاران",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | استقلال,ذوب آهن,سعید سحرخیزان",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/03/tus-221c4eff-1fd6-48ef-a7e3-4ba6e34c7648.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/hrbGiVumTaQMVcw3kFDqGzG7i5eBpGvgX78xC7d8.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079310/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%A7-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796314354.1035733,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796314355.2761986,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1796315580.9032388
+    },
     {
       "video_id": 1079306,
       "published_at": null,
@@ -41696,7 +41776,8 @@
       "discovery_timestamp": 1796313689.1504352,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079293,
@@ -48395,9 +48476,7 @@
     },
     "updated_at": 1796314326.4881313,
     "keyboard_codes": [],
-    "receipts": {
-      "473": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
@@ -49344,7 +49423,9 @@
     "footballi:1079281": "excluded_content",
     "footballi:1079277": "excluded_content",
     "footballi:1079274": "excluded_content",
-    "footballi:1079244": "excluded_content"
+    "footballi:1079244": "excluded_content",
+    "footballi:1079314": "excluded_content",
+    "footballi:1079282": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
