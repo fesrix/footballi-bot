@@ -36242,7 +36242,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T15:31:24.707173+00:00",
+    "finished_at": "2026-12-03T19:03:43.868076+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36263,6 +36263,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 44,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 117,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -36449,7 +36467,26 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgypkijH63LbsFrrJaB4AaABAg": {
+        "parent": "UgypkijH63LbsFrrJaB4AaABAg",
+        "video": "Z_reeOe8O74",
+        "hash": "6ecaa0776f5c2e9a96499d4bb91b93c4111d56e9b108326162f6c687aa5840f5",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796313852.1928978
+      },
+      "UgxDe1HLiVC_WEPLWLZ4AaABAg": {
+        "parent": "UgxDe1HLiVC_WEPLWLZ4AaABAg",
+        "video": "CfD4h3iDisU",
+        "hash": "d68162fbca1f7df529645a8d4de4f33729f37d61e61bdd8a3bec57a902f9aae4",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796313852.192915
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -41256,31 +41293,31 @@
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 154,
+      "read": 162,
       "write": 950
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 2,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 0,
-      "retries": 0,
-      "archive_pages": 1,
-      "remaining": 0,
+      "errors": 2,
+      "retries": 2,
+      "archive_pages": 3,
+      "remaining": 2,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 154,
+      "read_units": 162,
       "write_units": 950
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUUxVVRYbE5la1Y1VFdwamVrNUVSWE5OVkdNMVRsUkZlRTE2U1hwTlZFbDVUbnBOTUUxVGQybFdWMlF6V2tob1EyVlZTa2RrU0VwMlZteENUVk5YVmtwWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2EyVkZTalZSYTFvd1kyMDVWMVZGZUVwYVZXeGhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 997950,
   "footballi_recent_publications": {
@@ -41536,7 +41573,8 @@
       "discovery_timestamp": 1796311882.6959403,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079287,
@@ -48128,14 +48166,18 @@
         "generation": 1,
         "sha256": "74914bd394deecdbaa0ebe5c95cb12326edf5cb19018c0239eba560fde7cc993",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری ذوب آهن - استقلال با حیدر سلیمانی\nhttps://footballi.net/video/1079292/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 246 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری ذوب آهن - استقلال با حیدر سلیمانی\nhttps://footballi.net/video/1079292/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 246 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 466
       }
     },
     "updated_at": 1796306461.0626786,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E8E16C6B57B0",
+      "1AC2D7DFEEB9"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
