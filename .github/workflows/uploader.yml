@@ -205,6 +205,16 @@ jobs:
             '${{ steps.analytics.outcome }}' '${{ steps.comments.outcome }}' '${{ steps.uploader.outcome }}' \
             '${{ steps.dynamic_playlists.outcome }}' >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Send weekly long-video analytics to Telegram
+        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && (github.event_name == 'schedule' || inputs.scheduled) && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply && vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT == 'true' }}
+        env:
+          FOOTBALLI_TELEGRAM_WEEKLY_REPORT: ${{ vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT }}
+          FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
+        run: timeout --kill-after=5s 110s python -u telegram_weekly_analytics.py
+
       - name: Save state on main
         id: save
         if: ${{ always() && steps.slot.outputs.live == 'true' }}
