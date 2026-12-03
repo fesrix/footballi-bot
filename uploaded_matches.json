@@ -36242,7 +36242,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-03T13:51:04.377393+00:00",
+    "finished_at": "2026-12-03T17:21:37.015265+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36263,6 +36263,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 43,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 111,
+        "missing_audio": 4
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1796299299.650754,
@@ -41215,36 +41233,64 @@
         "reviewed_at": 1796304761,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy8zOCPND9k5qa1Pcl4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "85f8f0740e9ad6a1c6cc362659331a1f85e77596a80a15b61410fdae1134d185",
+        "reviewed_at": 1796305903,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxdPdBvpTl17a4oxg14AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "2a11dd49fae10cdf89fc4de9ece27876fa682bcf594f1845f55225f9729aa434",
+        "reviewed_at": 1796305904,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxdPdBvpTl17a4oxg14AaABAg.AdxljMKNn9cAdxmiKnF-1T",
+        "video": "CfD4h3iDisU"
+      },
+      "Ugz_afp1JXAweE24VvV4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "fc56db18f3754bad129d2db4066a9173d87e96239ebee8c2eb66429f35575251",
+        "reviewed_at": 1796305905,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugz_afp1JXAweE24VvV4AaABAg.AdxkvLVDgtyAdxmiR9ye1N",
+        "video": "NadlE7E4rCc"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 125,
-      "write": 800
+      "read": 138,
+      "write": 950
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
+      "replied": 2,
       "deleted": 1,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 125,
-      "write_units": 800
+      "read_units": 138,
+      "write_units": 950
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUUxRWF6Uk9WR016VG5wbk5VMUVUWE5OVkdNMVRsUkZkMDlVWnpGT2VtTXpUMFJyZDAxNWQybFdWMlF6VmpKS01saDZiREJaTVVwcFlXdGFXbFpXT0RSVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1dGbHVXbVpQV0ZKcVZXMUtjVkpzYkZaWWVtaExUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 997947,
   "footballi_recent_publications": {
@@ -47857,14 +47903,17 @@
         "generation": 1,
         "sha256": "26272efbdbef567720dcba3d37ef6b5c844603ea5a4a4b08d9907a5e218109ae",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتشابه خطای ماشاریپوف با خطای مسی در جام جهانی 2026\nhttps://footballi.net/video/1079262/%D8%AA%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%85%D8%A7%D8%B4%D8%A7%D8%B1%DB%8C%D9%BE%D9%88%D9%81-%D8%A8%D8%A7-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%85%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتشابه خطای ماشاریپوف با خطای مسی در جام جهانی 2026\nhttps://footballi.net/video/1079262/%D8%AA%D8%B4%D8%A7%D8%A8%D9%87-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%85%D8%A7%D8%B4%D8%A7%D8%B1%DB%8C%D9%BE%D9%88%D9%81-%D8%A8%D8%A7-%D8%AE%D8%B7%D8%A7%DB%8C-%D9%85%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 460
       }
     },
     "updated_at": 1796304656.2822099,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B32D970221B6"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -51056,7 +51105,7 @@
       },
       "QHdMO1lKVzk": {
         "title": "گفت و گو با هواداران استقلال قبل از بازی با ذوب آهن",
-        "published_at": "2026-12-03T13:32:15Z",
+        "published_at": "2026-12-03T13:32:59Z",
         "generation": 1,
         "signature": "a7d63d176fc9cf4acc41155508e044cb24ab3fde2d12e306ab774a9b6ebb9d0c",
         "checked_day": "2026-12-03",
