@@ -9,16 +9,16 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 49 | 177504 | 58562.0 | 324 |
-| VIDEO | 110 | 100248 | 195355.0 | 255 |
+| SHORTS | 49 | 177495 | 58558.0 | 324 |
+| VIDEO | 110 | 100245 | 195349.0 | 255 |
 | SUMMARY | 19 | 43137 | 155124.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 2639 | 7041.0 | 9 |
+| VIDEOCAST | 5 | 2639 | 7024.0 | 9 |
 | POSHTE_KHAT | 5 | 656 | 1234.0 | 4 |
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 5 | New or edited comments reviewed: 5 | Rechecked: 0
-- Kept without reply: 3 | Replied: 0 | Removed: 2
+- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
+- Kept without reply: 1 | Replied: 0 | Removed: 0
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 242 | Write quota: 350
+- Archive pages processed: 1 | Read quota: 248 | Write quota: 350
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-29 | Revision: fd54bb567fdcc6bd
