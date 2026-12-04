@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 4
+- New web candidates: 3
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 3 | New or edited comments reviewed: 3 | Rechecked: 0
-- Kept without reply: 2 | Replied: 0 | Removed: 0
-- In queue: 17 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Discovered: 5 | New or edited comments reviewed: 17 | Rechecked: 0
+- Kept without reply: 16 | Replied: 0 | Removed: 0
+- In queue: 6 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: daily_moderation_budget
-- Archive pages processed: 3 | Read quota: 358 | Write quota: 2400
+- Archive pages processed: 3 | Read quota: 370 | Write quota: 2400
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
@@ -50,7 +50,7 @@
 - short: 36 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-05
+- Mode: auto | Status: ready | Tehran date: 2026-12-05
 - Public uploads indexed: 198 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 13 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
