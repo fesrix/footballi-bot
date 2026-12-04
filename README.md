@@ -287,6 +287,13 @@ Conversational replies need a specific point from the viewer's comment and an
 unambiguous tone. Sarcasm and friendly banter are not taken as literal praise or
 moderation violations. Direct top-level questions about AI get an honest answer
 when eligible. Replies inside a thread are still moderated, but the bot does
-not post their answers beneath the wrong top-level comment. Existing quota,
-moderation and prior-reply checks are retained; stale unsent drafts are reviewed
-again rather than posted unchanged.
+not post their answers beneath the wrong top-level comment. Moderation
+and prior-reply checks are retained; stale unsent drafts are reviewed again
+rather than posted unchanged.
+
+The bot budgets up to 50 comment write attempts per Pacific day, with the
+last 10 available for replies only (a maximum of 40 moderation writes). Unused
+moderation capacity can still be spent on replies. The per-run reply cap is
+12 and the ordinary AI review pass still evaluates up to 96 comments in
+batches. At the daily write cap, discovery and the queue are preserved but
+the bot does not spend model calls drafting replies it cannot send.

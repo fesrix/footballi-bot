@@ -20,7 +20,10 @@ MAX_REPLIES_PER_RUN = 12
 COMMENT_PAGE_SIZE = 100
 QUEUE_LIMIT = 500
 READ_BUDGET = 1000
-WRITE_BUDGET = 2000
+COMMENT_WRITE_COST = 50
+WRITE_BUDGET = 2500       # Up to 50 write attempts, shared across both actions.
+REPLY_RESERVE = 500       # Moderation cannot consume the last 10 reply slots.
+MODERATION_BUDGET = WRITE_BUDGET - REPLY_RESERVE
 RUN_SECONDS = 210
 REPLY_POLICY_VERSION = 2  # Do not reopen an old backlog for a writing change.
 GROUNDED_REPLY_VERSION = 1
@@ -429,7 +432,12 @@ class CommentReview:
         self.reset = get_quota_reset_key()
         self.quota = self.data.get("quota")
         if not self.quota or self.quota.get("date") != self.reset:
-            self.quota = self.data["quota"] = {"date": self.reset, "read": 0, "write": 0}
+            self.quota = self.data["quota"] = {
+                "date": self.reset, "read": 0, "write": 0, "moderation_write": 0,
+            }
+        # If upgrading mid-day, old writes are unclassified. Count them
+        # conservatively toward moderation until the next Pacific reset.
+        self.quota.setdefault("moderation_write", self.quota["write"])
         self.reply_attempts = 0
         self.channel_id = None
         self.facts = None
@@ -440,16 +448,21 @@ class CommentReview:
                                  "replies_remaining": sum(e.get("action") == "REPLY" for e in self.queue.values()),
                                  "deferred": sorted(self.deferred),
                                  "reply_threads_remaining": len(self.threads),
-                                 "read_units": self.quota["read"], "write_units": self.quota["write"]}
+                                 "read_units": self.quota["read"], "write_units": self.quota["write"],
+                                 "moderation_write_units": self.quota["moderation_write"]}
         save_history(self.state)
 
-    def api(self, request, cost=1, kind="read"):
+    def api(self, request, cost=1, kind="read", *, moderation=False):
         limit = READ_BUDGET if kind == "read" else WRITE_BUDGET
         if self.deadline - time.monotonic() < 12:
             raise ReviewDeferred("time")
         if self.quota[kind] + cost > limit:
             raise ReviewDeferred(f"daily_{kind}_budget")
+        if moderation and self.quota["moderation_write"] + cost > MODERATION_BUDGET:
+            raise ReviewDeferred("daily_moderation_budget")
         self.quota[kind] += cost
+        if moderation:
+            self.quota["moderation_write"] += cost
         self.checkpoint()
         try:
             return request.execute()
@@ -620,6 +633,11 @@ class CommentReview:
         return by_id
 
     def review_pending(self, batches=12):
+        if self.quota["write"] + COMMENT_WRITE_COST > WRITE_BUDGET:
+            # Preserve discovery and the queue, but don't pay the model to
+            # draft replies that can't be sent and may expire by tomorrow.
+            self.deferred.add("daily_write_budget")
+            return
         missing_batches = 0
         eligible = [cid for cid, entry in self.queue.items()
                     if not entry.get("action") and entry.get("retry_at", 0) <= time.time()]
@@ -762,9 +780,12 @@ class CommentReview:
             if action == "REPLY" and self.reply_attempts >= MAX_REPLIES_PER_RUN:
                 self.deferred.add("reply_limit")
                 continue
-            if self.quota["write"] + 50 > WRITE_BUDGET:
+            if self.quota["write"] + COMMENT_WRITE_COST > WRITE_BUDGET:
                 self.deferred.add("daily_write_budget")
                 return
+            if action == "DELETE" and self.quota["moderation_write"] + COMMENT_WRITE_COST > MODERATION_BUDGET:
+                self.deferred.add("daily_moderation_budget")
+                continue  # Moderation cannot block a reply later in the queue.
             try:
                 if action == "REPLY" and self.records.get(cid, {}).get("has_replied"):
                     self.terminal(cid, "reviewed_no_reply", "previously_replied")
@@ -801,13 +822,13 @@ class CommentReview:
                     result = self.api(self.youtube.comments().insert(
                         part="snippet", body={"snippet": {"parentId": entry["parent"],
                                                            "textOriginal": entry["reply"]}}),
-                             cost=50, kind="write")
+                             cost=COMMENT_WRITE_COST, kind="write")
                     if result and result.get("id"):
                         entry["reply_id"] = result["id"]
                     self.terminal(cid, "replied", entry["reason"])
                 else:
                     self.api(self.youtube.comments().setModerationStatus(id=cid, moderationStatus="rejected"),
-                             cost=50, kind="write")
+                             cost=COMMENT_WRITE_COST, kind="write", moderation=True)
                     self.terminal(cid, "deleted", entry["reason"])
             except (HttpError, OSError) as exc:
                 reason = error_reason(exc)
