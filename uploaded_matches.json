@@ -2340,7 +2340,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079528,
+  "max_seen_video_id": 1079538,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -38994,8 +38994,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T17:02:04.959474+03:30",
-    "new_web_candidates": 10,
+    "finished_at": "2026-12-04T17:31:31.780123+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -39017,12 +39017,12 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 66,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 152,
+        "telegram_rejected": 67,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 154,
         "missing_audio": 5
       }
     },
@@ -39219,7 +39219,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "Ugw1QcIounyxPBq6K8h4AaABAg": {
+        "parent": "Ugw1QcIounyxPBq6K8h4AaABAg",
+        "video": "3KS9sLHcHO0",
+        "hash": "c724686886f13789869ffee398a5b728d5c028452fddcd9c2129bfa433ab39e9",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796394712.4182413
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -44793,39 +44803,60 @@
         "policy_version": 2,
         "reply_id": "UgxN2JSqmnctOpRBvIF4AaABAg.Ae-C71x0uWZAe-DVUqgtA7",
         "video": "LHBdiwGtG74"
+      },
+      "Ugz_A-7UxtbeN69cjvN4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "389fe63a1173073de499beb3f9135f18f7de6c53b2533576f178126e8f868188",
+        "reviewed_at": 1796392913,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1N2K97SQ80W8DuSt4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "3765bd89990e8582c77abc636ad5a41bb824282e26f799875d7e2c55c44de55f",
+        "reviewed_at": 1796392913,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 151,
-      "write": 1450
+      "read": 160,
+      "write": 1550
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 0,
-      "errors": 0,
-      "retries": 0,
-      "archive_pages": 3,
-      "remaining": 0,
+      "deleted": 2,
+      "errors": 1,
+      "retries": 1,
+      "archive_pages": 2,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 151,
-      "write_units": 1450
+      "read_units": 160,
+      "write_units": 1550
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVFYcE9la0UxVGtSTk1VMXFUWE5OVkdNMVRsUmplVTFFVFROTlJHc3dUWHBWZVUxNWQybFdWMlExVkROYWNFMVljRzVYVm13d1kxVm9kMU5yZUVWTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VHUnRhM2hsYldSYVYxaFNlRk5JUWt0VVJWRjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997995,
+  "last_successful_run_slot": 997996,
   "footballi_recent_publications": {
+    "1079538": 1796392880.8368611,
+    "1079537": 1796392880.8368611,
+    "1079534": 1796392880.8368611,
+    "1079533": 1796392880.8368611,
+    "1079531": 1796392880.8368611,
     "1079528": 1796391073.386831,
     "1079526": 1796391073.386831,
     "1079525": 1796391073.386831,
@@ -44920,12 +44951,7 @@
     "1079292": 1796311880.6448333,
     "1079291": 1796311880.6448333,
     "1079290": 1796311880.6448333,
-    "1079288": 1796311880.6448333,
-    "1079287": 1796311880.6448333,
-    "1079286": 1796311880.6448333,
-    "1079281": 1796310086.4315066,
-    "1079279": 1796310086.4315066,
-    "1079277": 1796310086.4315066
+    "1079288": 1796311880.6448333
   },
   "live_fixtures": {
     "fixtures": [
@@ -44937,7 +44963,7 @@
         "kickoff_at": "2026-12-04T19:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T17:00:54.411196+03:30",
+        "fetched_at": "2026-12-04T17:31:01.136793+03:30",
         "parser_version": 1
       },
       {
@@ -44948,7 +44974,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T17:00:54.411196+03:30",
+        "fetched_at": "2026-12-04T17:31:01.136793+03:30",
         "parser_version": 1
       },
       {
@@ -44959,7 +44985,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T17:00:54.411196+03:30",
+        "fetched_at": "2026-12-04T17:31:01.136793+03:30",
         "parser_version": 1
       },
       {
@@ -44970,16 +44996,70 @@
         "kickoff_at": "2026-12-04T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T17:00:54.411196+03:30",
+        "fetched_at": "2026-12-04T17:31:01.136793+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-04T17:00:54.411196+03:30",
+    "fetched_at": "2026-12-04T17:31:01.136793+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079537,
+      "published_at": null,
+      "discovered_at": 1796392881.2921915,
+      "url": "https://footballi.net/video/1079537/%D9%84%D8%AD%D8%B8%D9%87-%D8%A7%D9%85%D8%B6%D8%A7%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "title": "لحظه امضای قرارداد افشین قطبی به عنوان سرمربی ملوان",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | ملوان بندرانزلی,افشین قطبی,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-478f64a5-c75a-4497-bbba-c7de466fbc2f.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/YaMzOKv9qJm214SHHYh7jH5M8L57CD0oCglwoGnR.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079537/%D9%84%D8%AD%D8%B8%D9%87-%D8%A7%D9%85%D8%B6%D8%A7%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D9%87-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796392880.8368611,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796392881.2922156,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079534,
+      "published_at": null,
+      "discovered_at": 1796392881.7144265,
+      "url": "https://footballi.net/video/1079534/%D8%AF%D9%88-%D9%85%D9%88%D9%82%D8%B9%DB%8C%D8%AA-%D8%AE%D9%88%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%A9%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A8%DB%8C%D9%81%D9%88%D9%85%D8%A7-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA",
+      "title": "دو موقعیت خوب پرسپولیس که توسط بیفوما از دست رفت!",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-8b4e5272-94b5-41b0-b528-68ad75f9638c.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/T3U7Kb86lS4jurUkm74P5y4lUTheDajIlVzAYRqV.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079534/%D8%AF%D9%88-%D9%85%D9%88%D9%82%D8%B9%DB%8C%D8%AA-%D8%AE%D9%88%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%A9%D9%87-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A8%DB%8C%D9%81%D9%88%D9%85%D8%A7-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796392880.8368611,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796392881.7144518,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
     {
       "video_id": 1079528,
       "published_at": null,
@@ -45031,7 +45111,7 @@
       "discovery_timestamp": 1796391073.836996,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079524,
@@ -53744,19 +53824,14 @@
         "card": "پیشنهاد انتشار\nگلزنی اسپایدرمن برای پرسپولیس!\nhttps://footballi.net/video/1079526/%DA%AF%D9%84%D8%B2%D9%86%DB%8C-%D8%A7%D8%B3%D9%BE%D8%A7%DB%8C%D8%AF%D8%B1%D9%85%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 18 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 613,
         "decided_at": "2026-12-04T14:00:56.950936+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796392856.950959,
-    "keyboard_codes": [
-      "B7B8BF98B5A9"
-    ],
-    "receipts": {
-      "615": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -54737,7 +54812,10 @@
     "footballi:1079525": "excluded_content",
     "footballi:1079522": "excluded_content",
     "footballi:1079520": "excluded_content",
-    "footballi:1079519": "excluded_content"
+    "footballi:1079519": "excluded_content",
+    "footballi:1079538": "excluded_content",
+    "footballi:1079533": "excluded_content",
+    "footballi:1079531": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
