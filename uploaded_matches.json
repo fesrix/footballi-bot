@@ -39081,7 +39081,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T16:25:01.247334+00:00",
+    "finished_at": "2026-12-04T19:58:57.717637+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39112,7 +39112,25 @@
     "end_screen_video_ids": [
       "fh7-glg5Zig",
       "rqKicoG1Tt0"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 70,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 155,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
+    }
   },
   "last_short_upload_timestamp": 1796389627.844831,
   "learning": {
@@ -39298,7 +39316,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgxqEw28LAxqSOV0lDB4AaABAg": {
+        "parent": "UgxqEw28LAxqSOV0lDB4AaABAg",
+        "video": "-zc73CByBso",
+        "hash": "4639659d8d331532d00718abe1583acdd2583d92b665f5e7582b8635a11b306f",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796403566.1530013
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -44947,31 +44975,31 @@
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 195,
+      "read": 203,
       "write": 1700
     },
     "last_run": {
       "discovered": 1,
-      "reviewed": 1,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 0,
-      "retries": 0,
-      "archive_pages": 2,
-      "remaining": 0,
+      "errors": 1,
+      "retries": 1,
+      "archive_pages": 3,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 195,
+      "read_units": 203,
       "write_units": 1700
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVdUQlBSRTEzVDFSamVFOUVTWE5OVkdNMVRsUmplVTVxVVRSTmVrRTFUbnBGTkUxcGQybFdWMlExWVZoUk5XUlhPVkJaVjNjMVYwaGtkbUpHWkZwWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NHUkViREZpTURsb1lrUnNXV1F5T1hOV01XeGhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998000,
   "footballi_recent_publications": {
@@ -54118,17 +54146,17 @@
         "generation": 1,
         "sha256": "4a240d3310a286af0cf9e23dce0eba82476db2591fe59e6460641a3bddad32ba",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری پرسپولیس - سپاهان با حیدر سلیمانی\nhttps://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 575 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری پرسپولیس - سپاهان با حیدر سلیمانی\nhttps://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 575 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 637
       }
     },
     "updated_at": 1796401444.0877235,
     "keyboard_codes": [
-      "9A9AB697DCB9",
-      "57959578E250"
+      "4A72382EE55C"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -55145,7 +55173,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 12
+      "classified_attempts": 14
     },
     "weekly": {
       "since": "2026-11-30",
@@ -55155,9 +55183,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-04",
-      "status": "ready",
-      "scanned": 170,
-      "unclassified": 3,
+      "status": "invalid_classifications",
+      "scanned": 172,
+      "unclassified": 4,
       "ambiguous": 2,
       "ambiguous_examples": [
         "CfD4h3iDisU",
@@ -57541,6 +57569,25 @@
         "published_at": "2026-12-04T13:12:34Z",
         "generation": 1,
         "signature": "c9507ebe236c1aad18dcba01fe1d8b4d8590f13f2c1b981bbf39a92a56012874",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
+      },
+      "rqKicoG1Tt0": {
+        "title": "واکنش پیام نیازمند به انتخاب بیرانوند به عنوان مرد سال آسیا و شایعات جنجالی",
+        "published_at": "2026-12-04T16:27:34Z",
+        "generation": 1,
+        "signature": "5a671e9be2e48a237fffc6e5ab095cce296dae6adbab83adc5a6b21432086e4e",
+        "checked_day": "2026-12-04",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "fh7-glg5Zig": {
+        "title": "مدیرعامل پرسپولیس پاسخ می دهد؛ با اسکوچیچ و مورایس مذاکره کردند؟",
+        "published_at": "2026-12-04T16:27:01Z",
+        "generation": 1,
+        "signature": "78e8bb2c8cf3cacba59047f388f778fb8cd18b70ed1040498c356e589758a09c",
         "checked_day": "2026-12-04",
         "invalid_attempts": 1
       }

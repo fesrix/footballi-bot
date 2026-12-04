@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-03 → 2026-12-01
 - Tracked videos: 208
 - Queue size: 0
-- Uploads today: 6
+- Uploads today: 8
 
 ## Performance by category
 
@@ -18,29 +18,36 @@
 
 ## Last run
 
-- New web candidates: 6
+- New web candidates: 2
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 0 main, 2 Shorts, 0 priority highlights
+- Published this run: 2 main, 0 Shorts, 0 priority highlights
+- Published today by format: 2 main, 2 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 2
-- Waiting by reason: {'telegram_rejected': 70, 'editorial_approval_missing': 7, 'quality_or_format_rejected': 154, 'missing_audio': 5}
+- Telegram cards sent: 1
+- Waiting by reason: {'telegram_rejected': 70, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 155, 'missing_audio': 5}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 2
 - Direct-link uploads: 0
 
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open fh7-glg5Zig in Studio](https://studio.youtube.com/video/fh7-glg5Zig/editor)
+- [Open rqKicoG1Tt0 in Studio](https://studio.youtube.com/video/rqKicoG1Tt0/editor)
+
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
+- Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
-- Kept without reply: 1 | Replied: 0 | Removed: 0
-- In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 2 | Read quota: 195 | Write quota: 1700
+- Discovered: 1 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
+- In queue: 1 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 1 | Retried: 1 | Deferred: none
+- Archive pages processed: 3 | Read quota: 203 | Write quota: 1700
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
@@ -48,10 +55,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 32 mature samples, preferred Tehran times: 16:00
 - short: 36 mature samples, preferred Tehran times: default
+- Published at 19:56 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-04
-- Public uploads indexed: 170 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-04
+- Public uploads indexed: 172 | Awaiting classification: 4 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 0 new
