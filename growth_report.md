@@ -38,9 +38,9 @@
 ## Comment review
 - Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 9 | Recheck items queued: 0 | Replies queued: 8 | Threads awaiting a reply scan: 0
+- In queue: 10 | Recheck items queued: 0 | Replies queued: 9 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 3 | Read quota: 346 | Write quota: 2000
+- Archive pages processed: 2 | Read quota: 353 | Write quota: 2000
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
