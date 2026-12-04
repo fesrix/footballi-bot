@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-02 → 2026-11-30
-- Tracked videos: 202
+- Analytics window: 2026-09-03 → 2026-12-01
+- Tracked videos: 204
 - Queue size: 0
 - Uploads today: 2
 
@@ -9,26 +9,26 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 54 | 183617 | 60944.0 | 335 |
-| VIDEO | 116 | 101109 | 196529.0 | 256 |
-| SUMMARY | 19 | 43206 | 155295.0 | 81 |
+| SHORTS | 56 | 195368 | 69219.0 | 350 |
+| VIDEO | 116 | 101963 | 197190.0 | 259 |
+| SUMMARY | 19 | 43305 | 155515.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3478 | 9815.0 | 12 |
-| POSHTE_KHAT | 5 | 839 | 1648.0 | 4 |
+| VIDEOCAST | 5 | 3694 | 10240.0 | 12 |
+| POSHTE_KHAT | 5 | 883 | 1715.0 | 4 |
 
 ## Last run
 
 - New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 1 Shorts, 0 priority highlights
+- Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 0 main, 1 Shorts, 0 priority highlights
 
 ## Publication routes
 - Telegram cards sent: 0
 - Waiting by reason: {'telegram_rejected': 59, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 127, 'missing_audio': 5}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 2
+- Telegram-approved uploads: 0
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -36,22 +36,21 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 2 | New or edited comments reviewed: 2 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 16 | Recheck items queued: 0 | Replies queued: 15 | Threads awaiting a reply scan: 0
-- Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 3 | Read quota: 456 | Write quota: 2000
+- Discovered: 6 | New or edited comments reviewed: 4 | Rechecked: 0
+- Kept without reply: 0 | Replied: 12 | Removed: 2
+- In queue: 8 | Recheck items queued: 0 | Replies queued: 6 | Threads awaiting a reply scan: 0
+- Errors: 2 | Retried: 2 | Deferred: reply_limit
+- Archive pages processed: 2 | Read quota: 34 | Write quota: 700
 
 ## Publishing decisions from Analytics
-- Data through: 2026-11-30 | Revision: a2683b054f050ba3
-- Updated profiles: none
+- Data through: 2026-12-01 | Revision: d62bb8e9cee26659
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 30 mature samples, preferred Tehran times: 16:00
-- short: 35 mature samples, preferred Tehran times: default
-- Published at 11:01 Tehran | Title style: direct | Queue factor: 1
+- main: 32 mature samples, preferred Tehran times: 16:00
+- short: 36 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-04
+- Mode: auto | Status: ready | Tehran date: 2026-12-04
 - Public uploads indexed: 166 | Awaiting classification: 1 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
