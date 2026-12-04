@@ -39866,7 +39866,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T18:31:30.830412+00:00",
+    "finished_at": "2026-12-04T22:04:44.638863+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39897,7 +39897,25 @@
     "end_screen_video_ids": [
       "MBCVvWSPkVk",
       "qs595z9bIJk"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 72,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 160,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 15,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
+    }
   },
   "last_short_upload_timestamp": 1796389627.844831,
   "learning": {
@@ -40084,25 +40102,14 @@
   "comment_manager": {
     "version": 1,
     "queue": {
-      "UgwP8lxHk9YRKa0nIPp4AaABAg": {
-        "parent": "UgwP8lxHk9YRKa0nIPp4AaABAg",
-        "video": "5A8yyByGDhc",
-        "hash": "b7a132b2df80bb0be911d4c4e6a04c34109cc18448c5985a48073ef6ac367c1e",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "REPLY",
-        "reason": "BANTER_KEEP",
-        "reply": "به نظر میاد که خیلی خوشحال بودی! 😂"
-      },
-      "UgxKcPX6gun0XLoDFRp4AaABAg": {
-        "parent": "UgxKcPX6gun0XLoDFRp4AaABAg",
-        "video": "1LuQl_3gz2k",
-        "hash": "80c8a63d1cac86bffd9b623dabf5a9d74a7f3f88fdd99a64626b5916a36fd68f",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "REPLY",
-        "reason": "ENGAGE",
-        "reply": "تیم باید بیشتر تمرین کنه تا دفاعش قوی‌تر بشه."
+      "UgymzDMarCWKSY-oB6Z4AaABAg": {
+        "parent": "UgymzDMarCWKSY-oB6Z4AaABAg",
+        "video": "Sp9e9xxXH58",
+        "hash": "4027a8c1e0410ae0d8276f60ba306f9b799ff603fef8d054c452f3f5f601339c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796411107.808816
       }
     },
     "records": {
@@ -45852,40 +45859,70 @@
         "reviewed_at": 1796407552,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwP8lxHk9YRKa0nIPp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b7a132b2df80bb0be911d4c4e6a04c34109cc18448c5985a48073ef6ac367c1e",
+        "reviewed_at": 1796409307,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxKcPX6gun0XLoDFRp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "80c8a63d1cac86bffd9b623dabf5a9d74a7f3f88fdd99a64626b5916a36fd68f",
+        "reviewed_at": 1796409307,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgybKymIwZ3CMwP8rMt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3e556542730a8f4b46b3bd2a39f8a280544163ddc074265cbd9f3114013ec795",
+        "reviewed_at": 1796409307,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy2EqoaLJ-Fd4D_cmB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9c947b41860342c7b0d141621e362517336bc5a1a3efd83013c196b56932f3c8",
+        "reviewed_at": 1796409307,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 261,
+      "read": 269,
       "write": 2000
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 3,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
-      "errors": 0,
-      "retries": 0,
-      "archive_pages": 2,
-      "remaining": 2,
+      "errors": 1,
+      "retries": 1,
+      "archive_pages": 3,
+      "remaining": 1,
       "recheck_remaining": 0,
-      "replies_remaining": 2,
-      "deferred": [
-        "daily_write_budget"
-      ],
+      "replies_remaining": 0,
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 261,
+      "read_units": 269,
       "write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1cVZYaE5lazAxVG1wSk1rMTZVWE5OVkdNMVRsUmpNazVVUlhwTmVtc3lUV3BaZWs1RGQybFdWMlExVWxkMFJGVkhNVlpXYlZaTFUzcFdjMVF3UlhwWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JtRXdUbEZpVmxaWFdsVndURTVYZUZCUlZFNWhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998004,
+  "last_successful_run_slot": 998005,
   "footballi_recent_publications": {
     "1079640": 1796409086.6349428,
     "1079639": 1796409086.6349428,
@@ -55690,17 +55727,21 @@
         "generation": 1,
         "sha256": "aa4333e6e656f91149ec6808e55a0be801bdc21f6b2fa442a136d6d01ea123f8",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپورموسوی: هنوز هم می‌گویم پنالتی ما را در بازی با استقلال نگرفتند!\nhttps://footballi.net/video/1079630/%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D9%87%D9%86%D9%88%D8%B2-%D9%87%D9%85-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D9%85-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%85%D8%A7-%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 724 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپورموسوی: هنوز هم می‌گویم پنالتی ما را در بازی با استقلال نگرفتند!\nhttps://footballi.net/video/1079630/%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D9%87%D9%86%D9%88%D8%B2-%D9%87%D9%85-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D9%85-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%85%D8%A7-%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%DA%AF%D8%B1%D9%81%D8%AA%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 724 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 697
       }
     },
     "updated_at": 1796409052.1902678,
     "keyboard_codes": [
-      "202A366148A8",
-      "3179CD919251"
+      "BBB8A456F7D9",
+      "3A39C8021A6D",
+      "B8A52319C41F",
+      "F4D3A8836EB4",
+      "1C7C8CE61462"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 5
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -56726,7 +56767,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 25
+      "classified_attempts": 27
     },
     "weekly": {
       "since": "2026-11-30",
@@ -56736,9 +56777,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-04",
-      "status": "ready",
-      "scanned": 183,
-      "unclassified": 7,
+      "status": "invalid_classifications",
+      "scanned": 185,
+      "unclassified": 8,
       "ambiguous": 2,
       "ambiguous_examples": [
         "CfD4h3iDisU",
@@ -59264,6 +59305,25 @@
           ],
           "topic": "other"
         }
+      },
+      "qs595z9bIJk": {
+        "title": "دقیقی: امیدوارم اگر روزی از اینجا جدا شدم ماندگار جدا شوم",
+        "published_at": "2026-12-04T18:33:34Z",
+        "generation": 1,
+        "signature": "ecea12779228db82f254841006f7af96947d3e25fc634f00ebb35d3c54caa382",
+        "checked_day": "2026-12-04",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "MBCVvWSPkVk": {
+        "title": "صحبتهای بازیکنان چادرملو و نساجی در پایان بازی",
+        "published_at": "2026-12-04T18:32:46Z",
+        "generation": 1,
+        "signature": "8109683b601daa86913ef8605fc7973c75bda723266b20368ca8404c447d0b07",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
       }
     },
     "scan": {
