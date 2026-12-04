@@ -39111,7 +39111,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T17:01:26.371003+00:00",
+    "finished_at": "2026-12-04T20:34:30.988773+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39132,6 +39132,24 @@
     "learning": {
       "revision": "d62bb8e9cee26659",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 6,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 70,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 155,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1796389627.844831,
@@ -39318,17 +39336,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgxqEw28LAxqSOV0lDB4AaABAg": {
-        "parent": "UgxqEw28LAxqSOV0lDB4AaABAg",
-        "video": "-zc73CByBso",
-        "hash": "4639659d8d331532d00718abe1583acdd2583d92b665f5e7582b8635a11b306f",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796403566.1530013
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -44972,38 +44980,66 @@
         "reviewed_at": 1796400127,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxqEw28LAxqSOV0lDB4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "4639659d8d331532d00718abe1583acdd2583d92b665f5e7582b8635a11b306f",
+        "reviewed_at": 1796403899,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxqEw28LAxqSOV0lDB4AaABAg.Ae-dQ-dg0b3Ae-hcbjYzbw",
+        "video": "-zc73CByBso"
+      },
+      "Ugwb3hTZwNkBTA9dAIV4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "62e965d5b7ca5dc28bf87d67120d874a3f02f45dceef68f9c85c301cb305799d",
+        "reviewed_at": 1796403900,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugwb3hTZwNkBTA9dAIV4AaABAg.Ae-hNQg0oCaAe-hck4V5FS",
+        "video": "5A8yyByGDhc"
+      },
+      "UgxdJds3imsSkRGinWx4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "2ed17d68cc0e6d54a351f75d729760a69dc93b94962607772113e1daf30d1917",
+        "reviewed_at": 1796403901,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 208,
-      "write": 1700
+      "read": 221,
+      "write": 1850
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 3,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
-      "deleted": 0,
+      "replied": 2,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
-      "remaining": 1,
+      "archive_pages": 3,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 208,
-      "write_units": 1700
+      "read_units": 221,
+      "write_units": 1850
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVkzcE5lbWQ1VFdwVk1FNVVhM05OVkdNMVRsUmplVTU2VFhwUFJFbDVUbFJSTVU5VGQybFdWMlEwVXpOS1ptRkVhRkZpUlZadVdYcE9iRlJXT1ZkT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RHTnNPVzlQUmtKelVsZGthazB5Vms1WU1Wa3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998001,
+  "last_successful_run_slot": 998002,
   "footballi_recent_publications": {
     "1079599": 1796403683.2247725,
     "1079598": 1796403683.2247725,
@@ -54445,17 +54481,24 @@
         "generation": 1,
         "sha256": "816c8f5faeb0e757e51b2f27869db7264fdd96ca0c9077c8d1f64b63858972a2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتمرینات بایرن مونیخ پیش از تقابل با پادربورن در هفته دوازدهم بوندسلیگا\nhttps://footballi.net/video/1079580/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A8%D8%A7%DB%8C%D8%B1%D9%86-%D9%85%D9%88%D9%86%DB%8C%D8%AE-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%A7%D8%AF%D8%B1%D8%A8%D9%88%D8%B1%D9%86-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85-%D8%A8%D9%88%D9%86%D8%AF%D8%B3%D9%84%DB%8C%DA%AF%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتمرینات بایرن مونیخ پیش از تقابل با پادربورن در هفته دوازدهم بوندسلیگا\nhttps://footballi.net/video/1079580/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A8%D8%A7%DB%8C%D8%B1%D9%86-%D9%85%D9%88%D9%86%DB%8C%D8%AE-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%A7%D8%AF%D8%B1%D8%A8%D9%88%D8%B1%D9%86-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85-%D8%A8%D9%88%D9%86%D8%AF%D8%B3%D9%84%DB%8C%DA%AF%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 646
       }
     },
     "updated_at": 1796401444.0877235,
     "keyboard_codes": [
+      "A9A330464289",
+      "AF38CBB926D2",
+      "FC9478745BE0",
+      "93EA0D2C7FB4",
+      "CB939E506963",
+      "D267731902FD",
       "192ABB9F45C4",
       "4A72382EE55C"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 8
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
