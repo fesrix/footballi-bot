@@ -1,0 +1,250 @@
+"""Small, time-bounded first-party evidence for Footballi comment replies."""
+import json
+import re
+import time
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
+
+import requests
+from bs4 import BeautifulSoup
+
+from config import HEADERS
+from match_title_review import club_mentions
+from scrapers import normalize_persian, parse_published_timestamp
+
+
+TEHRAN = ZoneInfo("Asia/Tehran")
+NEWS_URL = "https://footballi.net/news"
+MAX_PAGE_BYTES = 2_000_000
+NEWS_AGE = timedelta(hours=72)
+RESULT_AGE = timedelta(hours=48)
+DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+STOP = set("این اون برای خیلی امروز دیروز امشب الان بود شده شده‌است میشه هست آیا باشه بگو بازی مسابقه تیم خبر نتیجه فوتبالی خوب داد گفت دیدگاه نظر میگه ولی چرا چی چیه چقدر چند مرسی همه معلوم باشگاه ممنون لطفا واقعاً واقعا شما ما فقط بعد قبل".split())
+_RESULT = re.compile(r"نتیجه|چند\s*چند|چند\s*(?:شد|زدن|زد)|چند\s*تا\s*زد|ک(?:ی|دوم تیم)\s+(?:برد|برنده شد)|کی\s+باخت|برنده\s+کی")
+_OTHER_MATCH_DETAIL = re.compile(r"چرا|گلزن|گل(?:\s+(?:اول|دوم|سوم|چهارم|آخر|تساوی|برتری))?\s*(?:رو|را)?\s*کی|کی\s+گل|ترکیب|داور|آفساید|پنالتی|بعدی|ساعت|کی\s+(?:بازی|شروع)")
+_NEWS_QUESTION = re.compile(r"خبر\s*(?:دار|چی)|آخرین\s+خبر|چه\s+خبری|چه\s+خبر|واقعیت\s+دار|راسته|درسته\s+که|تأیید\s+شد|تایید\s+شد|رسمی\s+شد")
+_FACT_LANGUAGE = re.compile(r"\d|ساعت|فردا|امروز|دیشب|دیروز|امشب|الان|هفته\s+(?:بعد|پیش)|نتیجه|بازی بعدی|(?:منتقل|مصدوم|اخراج|تمدید|رسمی|قطعی|کنسل|لغو)\s+شد|گل\s+زد|معرفی\s+شد|(?:برد|باخت)\s+(?:تیم|استقلال|پرسپولیس|سپاهان|تراکتور)")
+_UNSAFE_HEADLINE = re.compile(r"\?|؟|شنیده|شایع[هاهٔ]|گمانه|احتمال|ادعا|اتهام|رشوه|جنسی|درگذشت|کشته|توهین|هوش مصنوعی|https?:|@")
+# Literal words alone are not evidence of tone: require contrast and a negative cue.
+_PRAISE = re.compile(r"بی\s*نقص|عالی|شاهکار|فوق\s*العاده|چه\s+(?:داوری|بازی|عملکرد)|عجب")
+_CONTRAST = re.compile(r"فقط|ولی|اما|به\s*جز|حیف")
+_NEGATIVE = re.compile(r"نگرفت|ندید|نزد|نشد|نذاشت|نزاشت|اشتباه|افتضاح|خراب|باخت|رد کرد")
+_LITERAL_AGREEMENT = re.compile(r"حق با|درست می|دقیقا|دقیقاً|کاملا موافق|(?:واقعا\s+)?عالی|بی\s*نقص|شاهکار|فوق\s*العاده")
+_DISCLOSURE = re.compile(r"(?:هوش\s*مصنوعی|چت\s*جی\s*پی\s*تی|\b(?:ربات|روبوت|بات|ai)\b)", re.I)
+_QUESTION = re.compile(r"[؟?]|میده|می\s+ده|میدین|می\s+دین|جواب می|هست(?:ی|ه|ین)|می\s?نویسه|مینویسه|جواب.*(?:هوش|ربات|بات)")
+_REPLY_TOPIC = re.compile(r"کامنت|ریپلای|جواب|پاسخ|\bهستی\b|\bهستین\b")
+DISCLOSURE_REPLY = "آره، بعضی جواب‌های این کانال رو هوش مصنوعی می‌نویسه."
+
+
+def public_text(value, limit=220):
+    if not isinstance(value, str):
+        return ""
+    value = re.sub(r"https?://[^\s]+", " ", value, flags=re.I)
+    return " ".join(re.sub(r"[<>\x00-\x1f\u202a-\u202e\u2066-\u2069]", " ", value).split())[:limit]
+
+
+def _norm(value):
+    return normalize_persian(value).casefold()
+
+
+def tokens(value):
+    return {word for word in re.findall(r"[^\W\d_]+", _norm(value)) if len(word) >= 3 and word not in STOP}
+
+
+def _stamp(value):
+    stamp = parse_published_timestamp(value)
+    try:
+        return datetime.fromtimestamp(stamp, timezone.utc) if stamp is not None else None
+    except (ValueError, OverflowError, OSError):
+        return None
+
+
+def _club_names(name):
+    return club_mentions(_norm(name))
+
+
+def parse_footballi(html, now):
+    """Use only the site's structured public state, not comments or promotions."""
+    script = BeautifulSoup(html, "html.parser").select_one("script#footballi-state")
+    if not script or not script.string:
+        return []
+    try:
+        data = json.loads(script.string)
+    except (TypeError, ValueError):
+        return []
+    if not isinstance(data, dict):
+        return []
+    try:
+        competitions = data["match/tab"]["data"]["competition_matches"]
+    except (KeyError, TypeError):
+        competitions = []
+    facts = {}
+    for league in competitions if isinstance(competitions, list) else ():
+        if not isinstance(league, dict) or not isinstance(league.get("matches"), list):
+            continue
+        for match in league["matches"]:
+            if not isinstance(match, dict) or match.get("match_ended") is not True:
+                continue
+            if _norm(public_text(match.get("status"))) not in {"پایان", "اتمام", "تمام شده", "پایان بازی"}:
+                continue
+            when = _stamp(match.get("timestamp"))
+            ident = match.get("match_id")
+            home = public_text((match.get("home_team") or {}).get("name_fa"), 65) if isinstance(match.get("home_team"), dict) else ""
+            away = public_text((match.get("away_team") or {}).get("name_fa"), 65) if isinstance(match.get("away_team"), dict) else ""
+            hs, aws = match.get("home_team_score"), match.get("away_team_score")
+            if (not when or not timedelta(0) <= now - when <= RESULT_AGE or type(ident) is not int
+                    or not home or not away or home == away or "http" in home + away
+                    or not all(type(score) is int and 0 <= score <= 30 for score in (hs, aws))):
+                continue
+            hp, ap = match.get("home_team_pen"), match.get("away_team_pen")
+            shootout = (hp, ap) if all(type(n) is int and 0 <= n <= 40 for n in (hp, ap)) and hp != ap else None
+            if home and away:
+                facts[f"match-{ident}"] = {"kind": "result", "home": home, "away": away,
+                    "score": (hs, aws), "penalties": shootout, "at": when,
+                    "source": f"https://footballi.net/match/{ident}"}
+
+    latest = data.get("news/latest?version=2")
+    payload = latest.get("data") if isinstance(latest, dict) else None
+    news = payload.get("news") if isinstance(payload, dict) else None
+    for article in news[:40] if isinstance(news, list) else ():
+        if not isinstance(article, dict) or str(article.get("type")) != "2" or article.get("source") != "فوتبالی":
+            continue
+        published = _stamp(article.get("published_at"))
+        title = public_text(article.get("title"), 181)
+        try:
+            link = article.get("share_link")
+            url = urlsplit(link.strip()) if isinstance(link, str) and len(link) <= 500 else urlsplit("")
+        except ValueError:
+            continue
+        if (not published or not timedelta(0) <= now - published <= NEWS_AGE
+                or not title or len(title) > 180 or _UNSAFE_HEADLINE.search(title)
+                or url.scheme != "https" or url.netloc != "footballi.net"
+                or not (route := re.fullmatch(r"/news/r/(\d+)(?:/[^/]*)?/?", url.path))):
+            continue
+        facts[f"news-{route[1]}"] = {"kind": "news", "title": title,
+                                   "summary": public_text(article.get("summary"), 280),
+                                   "at": published, "source": f"https://footballi.net/news/r/{route[1]}"}
+    return [{"id": key, **fact} for key, fact in facts.items()]
+
+
+def fetch_facts(deadline):
+    remaining = deadline - time.monotonic()
+    if remaining < 28:
+        return []
+    try:
+        with requests.get(NEWS_URL, headers={**HEADERS, "Cache-Control": "no-cache"},
+                          timeout=(2, 4), allow_redirects=False, stream=True) as response:
+            if response.status_code != 200:
+                return []
+            chunks = bytearray()
+            for chunk in response.iter_content(chunk_size=65536):
+                if len(chunks) + len(chunk) > MAX_PAGE_BYTES or deadline - time.monotonic() < 24:
+                    return []
+                chunks.extend(chunk)
+        return parse_footballi(chunks.decode("utf-8", errors="replace"), datetime.now(timezone.utc))
+    except (requests.RequestException, OSError, TypeError, ValueError):
+        return []
+
+
+def possible_irony(text):
+    text = _norm(text)
+    contrast = _CONTRAST.search(text)
+    return bool(contrast and _PRAISE.search(text[:contrast.start()]) and _NEGATIVE.search(text[contrast.end():]))
+
+
+def intent_of(text):
+    text = _norm(text)
+    if _DISCLOSURE.search(text) and _QUESTION.search(text) and _REPLY_TOPIC.search(text):
+        return "disclosure"
+    if possible_irony(text):
+        return "conversation"
+    if _RESULT.search(text) and not _OTHER_MATCH_DETAIL.search(text):
+        return "result"
+    if _NEWS_QUESTION.search(text):
+        return "news"
+    return "conversation"
+
+
+def matching_facts(facts, text, video_title, comment_at, video_at, now):
+    intent = intent_of(text)
+    if intent == "result":
+        question_clubs = _club_names(text)
+        video_clubs = _club_names(video_title)
+        if comment_at is None or not 0 <= (now - comment_at).total_seconds() <= 48 * 3600:
+            return []
+        words = _norm(text)
+        if "امروز" in words or "امشب" in words or "دیروز" in words or "دیشب" in words:
+            day = comment_at.astimezone(TEHRAN).date() - timedelta(days=int("دیروز" in words or "دیشب" in words))
+            if not question_clubs and (not video_at or not 0 <= (now - video_at).total_seconds() <= 48 * 3600):
+                return []
+            wanted = question_clubs or video_clubs
+            date_ok = lambda at: at.astimezone(TEHRAN).date() == day
+        else:
+            wanted = question_clubs | video_clubs
+            if len(wanted) != 2 or not video_at or not timedelta(0) <= now - video_at <= RESULT_AGE:
+                return []
+            date_ok = lambda at: abs(video_at - at) <= timedelta(hours=24)
+        if not wanted or len(wanted) > 2:
+            return []
+        matches = [f for f in facts if f["kind"] == "result" and date_ok(f["at"])
+                   and wanted <= (_club_names(f["home"]) | _club_names(f["away"]))]
+        return matches if len(matches) == 1 else []
+    if intent == "news":
+        if comment_at is None or not timedelta(0) <= now - comment_at <= timedelta(hours=24):
+            return []
+        terms = tokens(text)
+        clubs = _club_names(text)
+        scored = []
+        for f in facts:
+            if f["kind"] != "news":
+                continue
+            title_terms = tokens(f["title"])
+            score = len(terms & title_terms)
+            if score >= 2 and (not clubs or clubs <= _club_names(f["title"])):
+                scored.append((score, f))
+        scored.sort(key=lambda hit: (hit[0], hit[1]["at"]), reverse=True)
+        return [f for score, f in scored[:3] if score == scored[0][0]]
+    return []
+
+
+def evidence_prompt(fact):
+    if fact["kind"] == "result":
+        return {"id": fact["id"], "date_tehran": fact["at"].astimezone(TEHRAN).date().isoformat(),
+                "home": fact["home"], "away": fact["away"], "final_score": fact["score"],
+                "penalties": fact["penalties"]}
+    return {"id": fact["id"], "reported_at": fact["at"].isoformat(), "headline": fact["title"],
+            "summary": fact["summary"]}
+
+
+def render_fact(fact):
+    if fact["kind"] == "news":
+        return "به گزارش فوتبالی: " + fact["title"]
+    hs, aws = fact["score"]
+    reply = f"نتیجهٔ ثبت‌شده: {fact['home']} {hs}، {fact['away']} {aws}."
+    if fact["penalties"]:
+        hp, ap = fact["penalties"]
+        reply += f" پنالتی‌ها به‌ترتیب {hp} و {ap}."
+    return reply.translate(DIGITS)
+
+
+def conversational_reply(text, reply, anchor, tone):
+    if not isinstance(tone, str) or tone not in {"LITERAL", "SARCASM", "BANTER"}:
+        return False
+    if not isinstance(anchor, str) or not isinstance(reply, str) or not re.search(r"[آ-ی]", reply):
+        return False
+    if not 3 <= len(reply.split()) <= 18 or len(reply) > 170:
+        return False
+    normalized = _norm(reply)
+    ironic = possible_irony(text)
+    if ironic and tone != "SARCASM":
+        return False
+    if tone == "SARCASM" and (_LITERAL_AGREEMENT.search(normalized) or _NEGATIVE.search(normalized)):
+        return False
+    if ("http" in normalized or "@" in normalized or _FACT_LANGUAGE.search(normalized)
+            or re.search(r"(?:همراه گرامی|نظر ارزشمند|درست می\s*گی|دقیقا|حق با شما|ممنون از نظرت|"
+                         r"خودم|دیدم|ما رفتیم|من اونجا|من انسان|من ربات نیستم|پیگیری می\s*کنیم)", normalized)):
+        return False
+    anchor = _norm(anchor)
+    return (anchor in tokens(text) & tokens(reply) and normalized != _norm(text)
+            and not (_DISCLOSURE.search(normalized) and intent_of(text) != "disclosure"))

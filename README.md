@@ -274,3 +274,19 @@ other unavailable figures as `n/a`, and compares the
 first three Pacific reporting days across adjacent long-video upload weeks.
 Browse includes all Browse features; the narrower Home line reflects
 YouTube's `what-to-watch` detail when available. Shorts are excluded.
+
+### Grounded YouTube comment replies
+The existing Gemini/Arvan route receives the comment, its video metadata and
+only directly relevant, dated evidence from Footballi's public news/score page.
+Final scores and attributed headlines are rendered from the selected record;
+model-written scores or transfer claims are not used. If a date, match or
+headline cannot be matched, it skips the factual reply. This feed is bounded to
+recent results and articles, not a complete fixture or player database.
+
+Conversational replies need a specific point from the viewer's comment and an
+unambiguous tone. Sarcasm and friendly banter are not taken as literal praise or
+moderation violations. Direct top-level questions about AI get an honest answer
+when eligible. Replies inside a thread are still moderated, but the bot does
+not post their answers beneath the wrong top-level comment. Existing quota,
+moderation and prior-reply checks are retained; stale unsent drafts are reviewed
+again rather than posted unchanged.

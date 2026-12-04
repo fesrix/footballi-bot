@@ -129,7 +129,8 @@ class CommentReviewTests(unittest.TestCase):
         youtube.lose_response = True
         worker = self.review(youtube)
         worker.scan(None, 1)
-        worker.queue["0"].update(action="REPLY", reason="ENGAGE", reply="درست می‌گی")
+        worker.queue["0"].update(action="REPLY", reason="ENGAGE", reply="درست می‌گی",
+                                 reply_quality_version=cm.GROUNDED_REPLY_VERSION, reply_checked_at=time.time())
         worker.apply_decisions()
         self.assertEqual(worker.queue["0"]["status"], "retry")
         self.assertEqual(worker.quota["write"], 50)
@@ -146,9 +147,11 @@ class CommentReviewTests(unittest.TestCase):
         worker = self.review(youtube)
         worker.scan(None, 1)
         del youtube.top["1"]
+        youtube.top["2"]["snippet"]["textDisplay"] = "پنالتی واقعاً بحث داشت"
         with patch.object(cm, "ai_evaluate_comments", return_value={
             "0": {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""},
-            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "درست می‌گی"},
+            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "سر پنالتی می‌شه دو برداشت داشت.",
+                  "anchor": "پنالتی", "tone": "LITERAL"},
             "2": {"action": "IGNORE", "reason": "BANTER_KEEP", "reply": ""},
         }) as evaluator:
             worker.review_pending()
@@ -201,6 +204,7 @@ class CommentReviewTests(unittest.TestCase):
 
     def test_rollout_rechecks_recent_skips_once_without_retroactive_deletion(self):
         youtube = YouTube(5)
+        youtube.top["2"]["snippet"]["textDisplay"] = "پنالتی واقعاً بحث داشت"
         worker = self.review(youtube)
         started = int(time.time())
         cutoff = started - cm.RECHECK_WINDOW_SECONDS
@@ -221,7 +225,7 @@ class CommentReviewTests(unittest.TestCase):
 
         with patch.object(cm, "ai_evaluate_comments", return_value={
             "0": {"action": "DELETE", "reason": "SPAM_SCAM", "reply": ""},
-            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "چه نکته خوبی گفتی"},
+            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "سر پنالتی می‌شه دو برداشت داشت.", "anchor": "پنالتی", "tone": "LITERAL"},
             "2": {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""},
         }):
             worker.review_pending()
@@ -242,7 +246,8 @@ class CommentReviewTests(unittest.TestCase):
         youtube = YouTube(1)
         worker = self.review(youtube)
         worker.scan(None, 1)
-        worker.queue["0"].update(action="REPLY", reason="ENGAGE", reply="درست می‌گی")
+        worker.queue["0"].update(action="REPLY", reason="ENGAGE", reply="درست می‌گی",
+                                 reply_quality_version=cm.GROUNDED_REPLY_VERSION, reply_checked_at=time.time())
         with patch.object(worker, "scan", side_effect=lambda *_: self.assertEqual(youtube.insert_calls, 1)):
             worker.run()
         self.assertEqual(worker.records["0"]["status"], "replied")
@@ -267,13 +272,62 @@ class CommentReviewTests(unittest.TestCase):
         youtube = YouTube(2)
         worker = self.review(youtube)
         worker.scan(None, 1)
+        youtube.top["0"]["snippet"]["textDisplay"] = "پنالتی واقعاً بحث داشت"
         worker.reply_attempts = cm.MAX_REPLIES_PER_RUN
         with patch.object(cm, "ai_evaluate_comments",
-                          return_value={"0": {"action": "REPLY", "reason": "ENGAGE", "reply": "درست می‌گی"}}):
+                          return_value={"0": {"action": "REPLY", "reason": "ENGAGE", "reply": "سر پنالتی می‌شه دو برداشت داشت.",
+                                              "anchor": "پنالتی", "tone": "LITERAL"}}):
             worker.review_pending()
         worker.apply_decisions()
         self.assertEqual(worker.queue["0"]["action"], "REPLY")
         self.assertEqual(worker.queue["1"]["status"], "retry")
+        self.assertEqual(youtube.insert_calls, 0)
+
+    def test_result_reply_uses_exact_score_through_youtube_write_path(self):
+        youtube = YouTube(1)
+        now = datetime.now(timezone.utc)
+        youtube.top["0"]["snippet"]["textDisplay"] = "نتیجه بازی امروز پرسپولیس چند شد؟"
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        evidence = {"id": "match-17", "kind": "result", "home": "پرسپولیس", "away": "سپاهان",
+                    "score": (3, 1), "penalties": None, "at": now,
+                    "source": "https://footballi.net/match/17"}
+        with patch.object(cm.context, "fetch_facts", return_value=[evidence]) as fetch, \
+             patch.object(cm, "ai_evaluate_comments", return_value={
+                 "0": {"action": "REPLY", "reason": "ENGAGE", "reply": "", "fact_id": "match-17",
+                       "tone": "LITERAL"},
+             }) as evaluator:
+            worker.review_pending()
+        fetch.assert_called_once()
+        self.assertEqual(evaluator.call_args.args[0][0]["evidence"][0]["id"], "match-17")
+        worker.apply_decisions()
+        self.assertEqual(youtube.insert_calls, 1)
+        self.assertEqual(youtube.replies[-1]["snippet"]["textDisplay"],
+                         "نتیجهٔ ثبت‌شده: پرسپولیس ۳، سپاهان ۱.")
+        self.assertEqual(worker.records["0"]["reply_basis"], "result")
+
+    def test_legacy_unsent_reply_is_rechecked_not_posted(self):
+        youtube = YouTube(1)
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        worker.queue["0"].update(action="REPLY", reason="ENGAGE", reply="متن قدیمی")
+        worker.apply_decisions()
+        self.assertNotIn("action", worker.queue["0"])
+        self.assertEqual(youtube.insert_calls, 0)
+
+    def test_nested_reply_is_kept_without_misaddressing_top_level(self):
+        youtube = YouTube(1)
+        youtube.replies = [comment("viewer-reply", text="کامنتا رو هوش مصنوعی جواب میده؟")]
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        worker.scan_replies()
+        with patch.object(cm, "ai_evaluate_comments", return_value={
+            "0": {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""},
+            "1": {"action": "REPLY", "reason": "ENGAGE", "reply": "", "tone": "LITERAL"},
+        }):
+            worker.review_pending()
+        worker.apply_decisions()
+        self.assertEqual(worker.records["viewer-reply"]["reason"], "thread_reply_not_addressable")
         self.assertEqual(youtube.insert_calls, 0)
 
     def test_quota_and_deadline_prevent_extra_calls(self):
