@@ -27,6 +27,12 @@ def source_id(candidate):
     return originals.source_key(candidate.get("source_url") or candidate.get("url"))
 
 
+def link_request_can_reopen(item):
+    """Retry title-only (or legacy unclassified) skips only on a fresh owner request."""
+    return (item["status"] in {"waiting", "file_changed", "rejected"}
+            or (item["status"] == "duplicate" and item.get("duplicate_kind") in {None, "title"}))
+
+
 def approval_route(state, candidate):
     item = state.get("telegram_review", {}).get("items", {}).get(source_id(candidate), {})
     if item.get("status") == "approved" and not item.get("preview"):
@@ -145,7 +151,7 @@ class TelegramReview:
         if any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
             return "این ویدیو قبلاً منتشر شده است."
         previous = review["items"].get(key)
-        if previous and not previous["preview"] and previous["status"] not in {"waiting", "file_changed", "rejected"}:
+        if previous and not previous["preview"] and not link_request_can_reopen(previous):
             return previous.get("result") or "این ویدیو قبلاً بررسی شده است."
         url = urlsplit(link)._replace(query="", fragment="").geturl()
         requests = review.setdefault("link_requests", {})

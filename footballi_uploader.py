@@ -56,6 +56,7 @@ from scrapers import (
     MIN_ABSOLUTE_VIDEO_ID,
 )
 import ai_seo
+import match_title_review
 import media_utils
 import packaging_pilot
 import scrapers
@@ -272,23 +273,34 @@ def publication_block(item, category, state, policy, now, *, is_short=None):
     return ""
 
 
-def is_duplicate_title(candidate_title: str, existing_norm_titles: set) -> bool:
+def is_duplicate_title(candidate_title: str, existing_norm_titles: set, *,
+                       defer_ambiguous=False, review_fixture=None) -> bool:
     clean = re.sub(r"\|.*$", "", candidate_title).replace("#Shorts", "").replace("#shorts", "").strip()
     norm_cand = normalize_persian(clean).lower()
-    if not norm_cand:
+    if not norm_cand or norm_cand in existing_norm_titles:
         return True
-    if norm_cand in existing_norm_titles:
-        return True
+    ambiguous = set()
     for ext in existing_norm_titles:
         clean_ext = re.sub(r"\|.*$", "", ext).replace("#shorts", "").strip()
-        if not clean_ext:
-            continue
         if norm_cand == clean_ext:
             return True
-        if len(norm_cand) > 15 and len(clean_ext) > 15:
-            if SequenceMatcher(None, norm_cand, clean_ext).ratio() >= 0.85:
-                return True
-    return False
+        if min(len(norm_cand), len(clean_ext)) <= 15:
+            continue
+        if SequenceMatcher(None, norm_cand, clean_ext).ratio() < 0.85:
+            continue
+        clubs_a = match_title_review.club_mentions(norm_cand)
+        clubs_b = match_title_review.club_mentions(clean_ext)
+        if len(clubs_a) != 2 or len(clubs_b) != 2 or clubs_a == clubs_b:
+            return True
+        if match_title_review.explicit_pair(norm_cand) and match_title_review.explicit_pair(clean_ext):
+            continue
+        ambiguous.add(clean_ext)
+    # Discovery may keep a plausible candidate for the final check. Before
+    # publishing, require a grounded answer and bound AI calls to one comparison.
+    if not ambiguous or defer_ambiguous:
+        return False
+    return not (len(ambiguous) == 1 and review_fixture
+                and review_fixture(norm_cand, next(iter(ambiguous))))
 
 
 def load_state() -> dict:
@@ -848,7 +860,8 @@ def deduplicate_and_balance_queue(
                 q_urls.add(u)
             continue
         item.pop("programme_hold", None)
-        if (is_duplicate_title(item.get("title", ""), known_norm_titles | q_titles)
+        if (is_duplicate_title(item.get("title", ""), known_norm_titles | q_titles,
+                            defer_ambiguous=True)
                 and not (priority_state and is_priority_item(item, priority_state, now))):
             continue
 
@@ -1122,15 +1135,25 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         priority_context = priority_item_context(top, state, datetime.now(ZoneInfo("Asia/Tehran")))
         priority_item = bool(priority_context)
         review_item = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
-        duplicate_title = (route != "trusted_show" and (not priority_item or route == "manual_link")
-                           and is_duplicate_title(top["title"], known_norm_titles))
-        if (duplicate_title
-                or telegram.source_id(top) in uploaded_sources
-                or top["url"] in uploaded_urls or top["mp4_url"] in seen_mp4s):
-            print(f"♻️ [SKIP-DUPLICATE] Already uploaded to channel: {top['title']}")
+        duplicate_kind = None
+        if telegram.source_id(top) in uploaded_sources or top["url"] in uploaded_urls:
+            duplicate_kind = "source"
+        elif top["mp4_url"] in seen_mp4s:
+            duplicate_kind = "file"
+        elif (route != "trusted_show" and (not priority_item or route == "manual_link")
+              and is_duplicate_title(top["title"], known_norm_titles,
+                                     review_fixture=match_title_review.ai_confirms_different_fixture)):
+            duplicate_kind = "title"
+        if duplicate_kind:
+            print(f"♻️ [SKIP-DUPLICATE] {duplicate_kind}: {top['title']}")
             if review_item and review_item["status"] == "approved":
-                review_item["status"] = "duplicate"
-                telegram.set_notice(review_item, "انتشار انجام نشد. منبع، فایل یا عنوان مشابه قبلاً منتشر شده است.")
+                review_item.update(status="duplicate", duplicate_kind=duplicate_kind)
+                notices = {
+                    "source": "انتشار انجام نشد: همین منبع قبلاً منتشر شده است.",
+                    "file": "انتشار انجام نشد: لینک فایل قبلاً در ربات ثبت شده است.",
+                    "title": "انتشار انجام نشد: عنوان مشابه پیدا شد و تفاوت مسابقه احراز نشد.",
+                }
+                telegram.set_notice(review_item, notices[duplicate_kind])
             state["pending_queue"].remove(top)
             continue
         tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
@@ -1611,7 +1634,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
         if request.get("retry_at", 0) > time.time():
             continue
         old = review["items"].get(key)
-        if old and not old["preview"] and old["status"] not in {"waiting", "file_changed", "rejected"}:
+        if old and not old["preview"] and not telegram.link_request_can_reopen(old):
             review.setdefault("receipts", {})[str(request["message_id"])] = (
                 old.get("result") or "این ویدیو قبلاً بررسی شده است."
             )
