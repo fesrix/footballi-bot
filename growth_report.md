@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 1
+- New web candidates: 0
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,15 +36,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 6 | New or edited comments reviewed: 4 | Rechecked: 0
-- Kept without reply: 0 | Replied: 12 | Removed: 2
-- In queue: 8 | Recheck items queued: 0 | Replies queued: 6 | Threads awaiting a reply scan: 0
-- Errors: 2 | Retried: 2 | Deferred: reply_limit
-- Archive pages processed: 2 | Read quota: 34 | Write quota: 700
+- Discovered: 0 | New or edited comments reviewed: 1 | Rechecked: 0
+- Kept without reply: 0 | Replied: 6 | Removed: 0
+- In queue: 2 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 0 | Retried: 0 | Deferred: none
+- Archive pages processed: 3 | Read quota: 57 | Write quota: 1000
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 32 mature samples, preferred Tehran times: 16:00
 - short: 36 mature samples, preferred Tehran times: default
