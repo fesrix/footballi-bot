@@ -26,7 +26,7 @@
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 73, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 165, 'missing_audio': 6}
+- Waiting by reason: {'telegram_rejected': 73, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 166, 'missing_audio': 6}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 5 | New or edited comments reviewed: 4 | Rechecked: 0
-- Kept without reply: 3 | Replied: 0 | Removed: 0
-- In queue: 9 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 1 | Retried: 1 | Deferred: daily_moderation_budget
-- Archive pages processed: 3 | Read quota: 390 | Write quota: 2450
+- Discovered: 5 | New or edited comments reviewed: 5 | Rechecked: 0
+- Kept without reply: 1 | Replied: 0 | Removed: 0
+- In queue: 13 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 0 | Retried: 0 | Deferred: daily_moderation_budget
+- Archive pages processed: 3 | Read quota: 398 | Write quota: 2450
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
