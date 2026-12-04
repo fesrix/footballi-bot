@@ -38994,7 +38994,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T15:33:21.165377+00:00",
+    "finished_at": "2026-12-04T19:03:55.418611+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39015,6 +39015,24 @@
     "learning": {
       "revision": "d62bb8e9cee26659",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 69,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 154,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1796389627.844831,
@@ -44827,13 +44845,23 @@
         "policy_version": 2,
         "reply_id": "UgzYYMIZN7yDG-pesvN4AaABAg.Ae-VdyfUsWUAe-W-CAYpaB",
         "video": "no0QLRN06SU"
+      },
+      "UgxiaGoztnW9CzAxMIF4AaABAg.Adx78tBOeUbAe-XAnLYsaW": {
+        "status": "replied",
+        "reason": "CRITICISM_KEEP",
+        "hash": "74a9959a2949f12209a8f0567b8a6beaff530338364c18ab63c03a31c1402f0a",
+        "reviewed_at": 1796398456,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxiaGoztnW9CzAxMIF4AaABAg.Adx78tBOeUbAe-YF7c0nB1",
+        "video": "Z_reeOe8O74"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 179,
-      "write": 1650
+      "read": 188,
+      "write": 1700
     },
     "last_run": {
       "discovered": 1,
@@ -44844,21 +44872,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 179,
-      "write_units": 1650
+      "read_units": 188,
+      "write_units": 1700
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVVYZFBWRlV5VFhwbk1FOUVUWE5OVkdNMVRsUmplVTVFUVRWT1ZGbDZUMFJSTkUxNWQybFdWMlEwWlVWb2VsSlZaRVJVVkVWMFlWZHdXbFZyWkdaU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb05GTklUa1pTTUU1T1RWTXhjR0ZzYkZOU01UbEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997998,
+  "last_successful_run_slot": 997999,
   "footballi_recent_publications": {
     "1079567": 1796398399.0057065,
     "1079566": 1796398399.0057065,
@@ -53943,14 +53971,17 @@
         "generation": 1,
         "sha256": "2a84e6ffeabe3d113b03f442798118ff814ba1a55e29ad6fff48ef16944e04a0",
         "evidence": "⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nپیام نیازمند، دژبان مطمئن پرسپولیس\nhttps://footballi.net/video/1079566/%D9%BE%DB%8C%D8%A7%D9%85-%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF%D8%8C-%D8%AF%DA%98%D8%A8%D8%A7%D9%86-%D9%85%D8%B7%D9%85%D8%A6%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیام نیازمند، دژبان مطمئن پرسپولیس\nhttps://footballi.net/video/1079566/%D9%BE%DB%8C%D8%A7%D9%85-%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF%D8%8C-%D8%AF%DA%98%D8%A8%D8%A7%D9%86-%D9%85%D8%B7%D9%85%D8%A6%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 626
       }
     },
     "updated_at": 1796397207.306799,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "14E8B1CBE8EA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
