@@ -40120,7 +40120,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T18:40:18.740570+00:00",
+    "finished_at": "2026-12-04T22:14:31.494366+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 6,
     "rejected_by_reason": {},
@@ -40154,7 +40154,25 @@
       "jVr6o49d46A",
       "jltUxFdEeHw",
       "In0TkfbdL1o"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 72,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 160,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 19,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 5
+    }
   },
   "last_short_upload_timestamp": 1796389627.844831,
   "learning": {
@@ -40349,6 +40367,33 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796411107.808816
+      },
+      "UgzC4_wpgUak1qiCXNF4AaABAg": {
+        "parent": "UgzC4_wpgUak1qiCXNF4AaABAg",
+        "video": "1LuQl_3gz2k",
+        "hash": "1b9a3c471c5ea63a21f2922f7c8beafbd6971c4a218c48f3db516e4f83d04ac1",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796411700.414617
+      },
+      "UgyuWx_leMgWlryd-Fl4AaABAg": {
+        "parent": "UgyuWx_leMgWlryd-Fl4AaABAg",
+        "video": "1LuQl_3gz2k",
+        "hash": "4f63dc53e0b87c82bed212b813b1876a81aed27f80ecb0e5c15fa7e6725f3085",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796411700.4146285
+      },
+      "UgzgyUKBbXnbZ5z7cZ14AaABAg": {
+        "parent": "UgzgyUKBbXnbZ5z7cZ14AaABAg",
+        "video": "1LuQl_3gz2k",
+        "hash": "735d9d5b4db34cc65e7f9b20594470b5278513190a2e29292332b350ec2ed7dc",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796411700.4146335
       }
     },
     "records": {
@@ -46135,31 +46180,33 @@
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 269,
-      "write": 2000
+      "read": 276,
+      "write": 2000,
+      "moderation_write": 2000
     },
     "last_run": {
       "discovered": 3,
-      "reviewed": 4,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 1,
-      "retries": 1,
-      "archive_pages": 3,
-      "remaining": 1,
+      "errors": 3,
+      "retries": 3,
+      "archive_pages": 2,
+      "remaining": 4,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 269,
-      "write_units": 2000
+      "read_units": 276,
+      "write_units": 2000,
+      "moderation_write_units": 2000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1cVZYaE5lazAxVG1wSk1rMTZVWE5OVkdNMVRsUmpNazVVUlhwTmVtc3lUV3BaZWs1RGQybFdWMlExVWxkMFJGVkhNVlpXYlZaTFUzcFdjMVF3UlhwWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JtRXdUbEZpVmxaWFdsVndURTVYZUZCUlZFNWhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998005,
   "footballi_recent_publications": {
@@ -56097,20 +56144,20 @@
         "generation": 1,
         "sha256": "a11c63b6e4f2182fbda8ac54edb11ab02f6b593cd60c5e9376e827b3c8d29f05",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nعلیپور: حسینی دوست خوب من است\nhttps://www.instagram.com/p/DgiSOqQtXz_/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796406813.0\nشورت | 91 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nعلیپور: حسینی دوست خوب من است\nhttps://www.instagram.com/p/DgiSOqQtXz_/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796406813.0\nشورت | 91 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 712
       }
     },
     "updated_at": 1796409589.708786,
     "keyboard_codes": [
-      "BBB8A456F7D9",
-      "3A39C8021A6D",
-      "B8A52319C41F",
-      "F4D3A8836EB4",
-      "1C7C8CE61462"
+      "2AAE846B5506",
+      "C7059EB6664C",
+      "C9CE8731C2C9",
+      "945761D48B16"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 5
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -57137,7 +57184,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 27
+      "classified_attempts": 32
     },
     "weekly": {
       "since": "2026-11-30",
@@ -57148,8 +57195,8 @@
       "mode": "auto",
       "date": "2026-12-04",
       "status": "invalid_classifications",
-      "scanned": 185,
-      "unclassified": 8,
+      "scanned": 190,
+      "unclassified": 12,
       "ambiguous": 2,
       "ambiguous_examples": [
         "CfD4h3iDisU",
@@ -59692,6 +59739,49 @@
         "published_at": "2026-12-04T18:32:46Z",
         "generation": 1,
         "signature": "8109683b601daa86913ef8605fc7973c75bda723266b20368ca8404c447d0b07",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
+      },
+      "In0TkfbdL1o": {
+        "title": "پورموسوی: هنوز هم می‌گویم پنالتی ما را در بازی با استقلال نگرفتند!",
+        "published_at": "2026-12-04T18:43:50Z",
+        "generation": 1,
+        "signature": "5dd5ab3948468b3ca763227f0d42003926dd1a1995fcd571a55323290a7e3664",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
+      },
+      "jltUxFdEeHw": {
+        "title": "واکنش پیروز قربانی به نتیجه بازی آلومینیوم اراک",
+        "published_at": "2026-12-04T18:43:09Z",
+        "generation": 1,
+        "signature": "3225a992c668838579459cfaff1a0bcdf6fc21b2c3fa412287e61f953a1376a8",
+        "checked_day": "2026-12-04",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "jVr6o49d46A": {
+        "title": "غفوری: با انتخاب شمس‌آذر ریسک بزرگی کردم",
+        "published_at": "2026-12-04T18:42:36Z",
+        "generation": 1,
+        "signature": "da20e0f9adab2cf9721f07cb939d81fa916c569e25441748ca59f3d5cf4715c6",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
+      },
+      "9WbS0V7JJJU": {
+        "title": "حواشی بازی نساجی و چادرملو از زاویه دوربین فوتبالی",
+        "published_at": "2026-12-04T18:41:58Z",
+        "generation": 1,
+        "signature": "0e54156c178ffe84e184cc331d76c4b546acd1dcb876dab337fef3c33c0904e7",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
+      },
+      "40E9FMxCkTs": {
+        "title": "صحبت‌های بلدار کولا پس از دیدار گل‌گهر و مس شهربابک",
+        "published_at": "2026-12-04T18:41:21Z",
+        "generation": 1,
+        "signature": "6b09a368278c847a7cceb489d22fa87ddfe2b55b5dd733e20c57609c2c4dee16",
         "checked_day": "2026-12-04",
         "invalid_attempts": 1
       }
