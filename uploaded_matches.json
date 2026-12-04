@@ -36556,7 +36556,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T00:31:32.876590+00:00",
+    "finished_at": "2026-12-04T04:02:10.960976+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36577,6 +36577,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 55,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 125,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796328544.824824,
@@ -42050,24 +42068,32 @@
         "policy_version": 2,
         "reply_id": "UgwftUyxXAAJQ7CqDbx4AaABAg.AdyaG9YbQtnAdybKir0Cyg",
         "video": "kIEhnmM3Y6Y"
+      },
+      "UgyFivJ4iuUo-Q72IDd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "cba9076a15c8aee756e80c45d69126b151a4e140e74320120990c2c75d1241cf",
+        "reviewed_at": 1796344352,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 353,
+      "read": 361,
       "write": 2000
     },
     "last_run": {
       "discovered": 1,
       "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 10,
       "recheck_remaining": 0,
       "replies_remaining": 9,
@@ -42075,15 +42101,15 @@
         "daily_write_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 353,
+      "read_units": 361,
       "write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVUxcVJURlBSRVV6VDBSSmVrMTZRWE5OVkdNMVRsUkplVTFVVlRSTlZHTTBUV3BOZWsxRGQybFdWMlEwVTIxNE5sWnNUbFpqTTFGM1UwWkplVkZXV21GT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1MySkljRmRWTVZaNlpFUkNTVlZxU2tKV2JHOHhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997968,
+  "last_successful_run_slot": 997969,
   "footballi_recent_publications": {
     "1079389": 1796344291.4104521,
     "1079388": 1796344291.4104521,
@@ -49805,14 +49831,18 @@
         "generation": 1,
         "sha256": "02c95b25890c5b8c565f84436a55290e61559f0e491155a460ce0aef9679d2dd",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبه مدعی اول قهرمانی این فصل سری آ سلام کنید!\nhttps://footballi.net/video/1079388/%D8%A8%D9%87-%D9%85%D8%AF%D8%B9%DB%8C-%D8%A7%D9%88%D9%84-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D9%86-%D9%81%D8%B5%D9%84-%D8%B3%D8%B1%DB%8C-%D8%A2-%D8%B3%D9%84%D8%A7%D9%85-%DA%A9%D9%86%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 410 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبه مدعی اول قهرمانی این فصل سری آ سلام کنید!\nhttps://footballi.net/video/1079388/%D8%A8%D9%87-%D9%85%D8%AF%D8%B9%DB%8C-%D8%A7%D9%88%D9%84-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D9%86-%D9%81%D8%B5%D9%84-%D8%B3%D8%B1%DB%8C-%D8%A2-%D8%B3%D9%84%D8%A7%D9%85-%DA%A9%D9%86%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 410 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 548
       }
     },
     "updated_at": 1796333451.1322155,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E34C888762EE",
+      "7A3353364F21"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
