@@ -330,6 +330,54 @@ class CommentReviewTests(unittest.TestCase):
         self.assertEqual(worker.records["viewer-reply"]["reason"], "thread_reply_not_addressable")
         self.assertEqual(youtube.insert_calls, 0)
 
+    def test_reply_reserve_does_not_get_blocked_by_earlier_moderation_item(self):
+        youtube = YouTube(2)
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        worker.quota.update(write=cm.MODERATION_BUDGET, moderation_write=cm.MODERATION_BUDGET)
+        worker.queue["0"].update(action="DELETE", reason="SPAM_SCAM", reply="")
+        worker.queue["1"].update(action="REPLY", reason="ENGAGE", reply="سر پنالتی جای بحث هست.",
+                                 reply_quality_version=cm.GROUNDED_REPLY_VERSION, reply_checked_at=time.time())
+        worker.apply_decisions()
+        self.assertIn("0", worker.queue)
+        self.assertIn("daily_moderation_budget", worker.deferred)
+        self.assertEqual(youtube.insert_calls, 1)
+        self.assertEqual(worker.quota["write"], cm.MODERATION_BUDGET + cm.COMMENT_WRITE_COST)
+        self.assertEqual(worker.quota["moderation_write"], cm.MODERATION_BUDGET)
+
+    def test_moderation_uses_both_counters_and_cannot_take_reserved_slots(self):
+        worker = self.review(YouTube(0))
+        action = SimpleNamespace(execute=lambda: {"ok": True})
+        worker.quota.update(write=2000, moderation_write=1950)
+        self.assertEqual(worker.api(action, cost=50, kind="write", moderation=True), {"ok": True})
+        self.assertEqual(worker.quota["moderation_write"], 2000)
+        self.assertEqual(worker.quota["write"], 2050)
+        with self.assertRaisesRegex(cm.ReviewDeferred, "daily_moderation_budget"):
+            worker.api(action, cost=50, kind="write", moderation=True)
+        self.assertEqual(worker.quota["write"], 2050)
+
+    def test_no_model_drafting_when_daily_write_cap_is_exhausted(self):
+        youtube = YouTube(1)
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        worker.quota["write"] = cm.WRITE_BUDGET
+        with patch.object(cm, "ai_evaluate_comments") as evaluate:
+            worker.review_pending()
+        evaluate.assert_not_called()
+        self.assertIn("0", worker.queue)
+        self.assertEqual(youtube.lookup_calls, [])
+        self.assertIn("daily_write_budget", worker.deferred)
+
+    def test_legacy_midday_budget_preserves_writes_and_resets_next_day(self):
+        self.state["comment_manager"] = {"quota": {"date": "day-one", "read": 100, "write": 2000}}
+        with patch.object(cm, "get_quota_reset_key", return_value="day-one"):
+            worker = self.review(YouTube(0))
+        self.assertEqual(worker.quota["write"], 2000)
+        self.assertEqual(worker.quota["moderation_write"], 2000)
+        with patch.object(cm, "get_quota_reset_key", return_value="day-two"):
+            worker = self.review(YouTube(0))
+        self.assertEqual(worker.quota, {"date": "day-two", "read": 0, "write": 0, "moderation_write": 0})
+
     def test_quota_and_deadline_prevent_extra_calls(self):
         worker = self.review(YouTube(1))
         worker.quota["read"] = cm.READ_BUDGET
