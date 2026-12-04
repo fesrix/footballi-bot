@@ -9,24 +9,24 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 54 | 183650 | 60951.0 | 335 |
-| VIDEO | 116 | 101120 | 196558.0 | 256 |
+| SHORTS | 54 | 183617 | 60944.0 | 335 |
+| VIDEO | 116 | 101109 | 196529.0 | 256 |
 | SUMMARY | 19 | 43206 | 155295.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3480 | 9815.0 | 12 |
+| VIDEOCAST | 5 | 3478 | 9815.0 | 12 |
 | POSHTE_KHAT | 5 | 839 | 1648.0 | 4 |
 
 ## Last run
 
 - New web candidates: 0
-- New Instagram candidates: 0
+- New Instagram candidates: 1
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 0 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 55, 'editorial_approval_missing': 7, 'quality_or_format_rejected': 125, 'missing_audio': 5}
+- Telegram cards sent: 1
+- Waiting by reason: {'telegram_rejected': 55, 'editorial_approval_missing': 8, 'quality_or_format_rejected': 125, 'missing_audio': 5}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 3 | New or edited comments reviewed: 3 | Rechecked: 0
-- Kept without reply: 2 | Replied: 0 | Removed: 0
+- Discovered: 0 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
 - In queue: 14 | Recheck items queued: 0 | Replies queued: 13 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 2 | Read quota: 411 | Write quota: 2000
+- Archive pages processed: 3 | Read quota: 417 | Write quota: 2000
 
 ## Publishing decisions from Analytics
 - Data through: 2026-11-30 | Revision: a2683b054f050ba3
