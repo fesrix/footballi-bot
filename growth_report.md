@@ -18,15 +18,15 @@
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 2
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 0 main, 1 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 59, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 127, 'missing_audio': 5}
+- Telegram cards sent: 1
+- Waiting by reason: {'telegram_rejected': 59, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 128, 'missing_audio': 5}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 0 | New or edited comments reviewed: 1 | Rechecked: 0
-- Kept without reply: 0 | Replied: 6 | Removed: 0
-- In queue: 2 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Discovered: 2 | New or edited comments reviewed: 4 | Rechecked: 0
+- Kept without reply: 2 | Replied: 2 | Removed: 0
+- In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 57 | Write quota: 1000
+- Archive pages processed: 2 | Read quota: 67 | Write quota: 1100
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
