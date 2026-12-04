@@ -2308,7 +2308,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079469,
+  "max_seen_video_id": 1079486,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -38748,8 +38748,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T15:31:47.662264+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-04T16:02:50.974908+03:30",
+    "new_web_candidates": 10,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -38771,12 +38771,12 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 63,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 133,
+        "telegram_rejected": 65,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 141,
         "missing_audio": 5
       }
     },
@@ -44513,39 +44513,82 @@
         "reviewed_at": 1796385731,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzDcwIKXONGmtde93l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c1b1f470d89afebf82de39cbee5123eb3189818fe43da011f607cb673cbadb29",
+        "reviewed_at": 1796387579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzQxxqR33S31Rs-Ax14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "de49607d1fb7cd0ec7651542f7d20cb10ccbd308cf4d78e82fc0554e5e1c46a8",
+        "reviewed_at": 1796387579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw6wEuEOdBipwpCUtF4AaABAg.Ae-7ZlwJLEIAe-CY2mErK0": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f780e46d0c6bb2dc75212faabaca835fe191c42369655ba4ea10b3dfd7b62647",
+        "reviewed_at": 1796387579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxN2JSqmnctOpRBvIF4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "dad98f739ff0fdc49d39b29d67721c62ee12471a91fd86aa59f3d92678967a28",
+        "reviewed_at": 1796387580,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxN2JSqmnctOpRBvIF4AaABAg.Ae-C71x0uWZAe-DVUqgtA7",
+        "video": "LHBdiwGtG74"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 119,
-      "write": 1400
+      "read": 129,
+      "write": 1450
     },
     "last_run": {
       "discovered": 4,
       "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 3,
-      "deleted": 1,
+      "reviewed_no_reply": 3,
+      "replied": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 119,
-      "write_units": 1400
+      "read_units": 129,
+      "write_units": 1450
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVFYcE9la0UxVGtSTk1VMXFUWE5OVkdNMVRsUmplVTFFVFROTlJHc3dUWHBWZVUxNWQybFdWMlExVkROYWNFMVljRzVYVm13d1kxVm9kMU5yZUVWTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VHUnRhM2hsYldSYVYxaFNlRk5JUWt0VVJWRjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997992,
+  "last_successful_run_slot": 997993,
   "footballi_recent_publications": {
+    "1079486": 1796387477.4483373,
+    "1079481": 1796387477.4483373,
+    "1079480": 1796387477.4483373,
+    "1079477": 1796387477.4483373,
+    "1079475": 1796387477.4483373,
+    "1079474": 1796387477.4483373,
+    "1079472": 1796387477.4483373,
+    "1079471": 1796387477.4483373,
+    "1079470": 1796387477.4483373,
     "1079469": 1796385683.1038725,
     "1079468": 1796385683.1038725,
     "1079467": 1796385683.1038725,
@@ -44636,16 +44679,7 @@
     "1079235": 1796299782.1171675,
     "1079233": 1796299282.693132,
     "1079232": 1796299282.693132,
-    "1079231": 1796299282.693132,
-    "1079230": 1796299282.693132,
-    "1079229": 1796299282.693132,
-    "1079226": 1796299282.693132,
-    "1079225": 1796299282.693132,
-    "1079224": 1796299282.693132,
-    "1079222": 1796297481.3256576,
-    "1079221": 1796297481.3256576,
-    "1079220": 1796297481.3256576,
-    "1079219": 1796297481.3256576
+    "1079231": 1796299282.693132
   },
   "live_fixtures": {
     "fixtures": [
@@ -44657,7 +44691,7 @@
         "kickoff_at": "2026-12-04T19:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
@@ -44668,7 +44702,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
@@ -44679,7 +44713,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
@@ -44690,18 +44724,18 @@
         "kickoff_at": "2026-12-04T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "87bd6e18c6ad86b5",
+        "fixture_id": "1b535720e6435370",
         "home_team": "نساجی مازندران",
         "away_team": "چادرملو اردکان",
         "competition": "",
-        "kickoff_at": "2026-12-04T16:00:00+03:30",
+        "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
@@ -44712,7 +44746,7 @@
         "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
@@ -44723,7 +44757,7 @@
         "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       },
       {
@@ -44734,16 +44768,232 @@
         "kickoff_at": "2026-12-04T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+        "fetched_at": "2026-12-04T16:00:55.732357+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-04T15:31:02.940343+03:30",
+    "fetched_at": "2026-12-04T16:00:55.732357+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079486,
+      "published_at": null,
+      "discovered_at": 1796387477.6833766,
+      "url": "https://footballi.net/video/1079486/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%DA%AF%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A8%D8%A7%D8%B2%D8%AF%D8%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%B1%D9%88%D8%AF",
+      "title": "هوادار پرسپولیس: اگر پرسپولیس ببازد، تارتار باید برود",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,پرسپولیس,سپاهان,هواداران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-9ef92290-6a26-47f0-97eb-0050e6f5cb6a.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/SXhwEmYVcUEHrcqrYWQ65gyFzLdw5CyZIxtDEfxt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079486/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%DA%AF%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A8%D8%A7%D8%B2%D8%AF%D8%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D8%B1%D9%88%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387477.6833994,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079481,
+      "published_at": null,
+      "discovered_at": 1796387478.0555995,
+      "url": "https://footballi.net/video/1079481/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AA%D8%B9%D8%A7%D8%B1%D9%81-%D9%87%D8%A7-%D8%B1%D8%A7-%DA%A9%D9%86%D8%A7%D8%B1-%D8%A8%DA%AF%D8%B0%D8%A7%D8%B1%D8%AF-%D8%AA%D8%A7-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%A8%DA%AF%DB%8C%D8%B1%D8%AF",
+      "title": "هوادار پرسپولیس: تارتار باید تعارف‌ها را کنار بگذارد تا نتیجه بگیرد",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,پرسپولیس,سپاهان,هواداران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-653bbb9e-4862-4391-8dcf-38e5a796bf21.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/mfieWkr2tYS7VkaXmP6wIv1HuE0QHXRToBWo5qZA.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079481/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AA%D8%B9%D8%A7%D8%B1%D9%81-%D9%87%D8%A7-%D8%B1%D8%A7-%DA%A9%D9%86%D8%A7%D8%B1-%D8%A8%DA%AF%D8%B0%D8%A7%D8%B1%D8%AF-%D8%AA%D8%A7-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%A8%DA%AF%DB%8C%D8%B1%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387478.0556202,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079480,
+      "published_at": null,
+      "discovered_at": 1796387478.940406,
+      "url": "https://footballi.net/video/1079480/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D8%A8%D8%B1%D8%AF-%D9%88-%D8%A8%D8%A7%D8%AE%D8%AA-%D8%B7%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA%D8%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%85%D8%A7%D9%86%D8%AF",
+      "title": "بانوی پرسپولیسی: برد و باخت طبیعی است، تارتار باید بماند",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,پرسپولیس,سپاهان",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-aa134c07-4106-483e-9d68-829b31e395f6.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/OqYUiwCCzYbrGc8oRIOXMYRcwZDkXFCfAjneuNrj.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079480/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D8%A8%D8%B1%D8%AF-%D9%88-%D8%A8%D8%A7%D8%AE%D8%AA-%D8%B7%D8%A8%DB%8C%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA%D8%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%85%D8%A7%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387478.9404292,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079474,
+      "published_at": null,
+      "discovered_at": 1796387480.2712708,
+      "url": "https://footballi.net/video/1079474/%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D9%81%D9%88%D8%B0%DB%8C-%D8%AF%D8%B1-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%D8%B1-%D9%82%D8%AF%D8%B3-%D8%A8%D8%A7-%D9%BE%D8%B1%DA%86%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "حضور نفوذی در ورزشگاه شهر قدس با پرچم پرسپولیس",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-adc89dcc-50ce-49cf-bd5b-1a77e25ac712.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/LUYrlJzdLdver3nBerboqjhDeNR6Gdf3aEpM6fxK.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079474/%D8%AD%D8%B6%D9%88%D8%B1-%D9%86%D9%81%D9%88%D8%B0%DB%8C-%D8%AF%D8%B1-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%D8%B1-%D9%82%D8%AF%D8%B3-%D8%A8%D8%A7-%D9%BE%D8%B1%DA%86%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387480.2712893,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079472,
+      "published_at": null,
+      "discovered_at": 1796387480.5031333,
+      "url": "https://footballi.net/video/1079472/%D8%B4%D9%88%D8%B1-%D9%88-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D8%AF%D8%B1-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%D8%B1-%D9%82%D8%AF%D8%B3-%DA%A9%D9%85%D8%AA%D8%B1-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%AA%D8%A7-%D8%B3%D9%88%D8%AA-%D8%A2%D8%BA%D8%A7%D8%B2",
+      "title": "شور و هیجان در ورزشگاه شهر قدس؛ کمتر از یک ساعت تا سوت آغاز!",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | اختصاصی,پرسپولیس,سپاهان",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-43e5e278-075b-4dc8-b869-24d08188268e.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/GwvBU2xmQDwowhQdK4Uyqoy0IFVmTSbgXBNPR44b.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079472/%D8%B4%D9%88%D8%B1-%D9%88-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D8%AF%D8%B1-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%D8%B1-%D9%82%D8%AF%D8%B3-%DA%A9%D9%85%D8%AA%D8%B1-%D8%A7%D8%B2-%DB%8C%DA%A9-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%AA%D8%A7-%D8%B3%D9%88%D8%AA-%D8%A2%D8%BA%D8%A7%D8%B2",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387480.5031533,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079471,
+      "published_at": null,
+      "discovered_at": 1796387480.8519077,
+      "url": "https://footballi.net/video/1079471/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7-%D9%BE%D8%B1%DA%86%D9%85-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%D8%B1%D9%82%D8%AF%D8%B3-%D8%A8%D8%A7-%D9%BE%D8%B1%DA%86%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "ورود با پرچم ممنوع؛ تلاش دو هوادار برای حضور در ورزشگاه شهرقدس با پرچم پرسپولیس",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-43ddf679-99c9-4449-8b37-945f09ee7fc4.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/uA1DumZ3DWKyKZGjbX3KGVeTQLzZJT08S5x3AXR1.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079471/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7-%D9%BE%D8%B1%DA%86%D9%85-%D9%85%D9%85%D9%86%D9%88%D8%B9-%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%D8%B1%D9%82%D8%AF%D8%B3-%D8%A8%D8%A7-%D9%BE%D8%B1%DA%86%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387480.851937,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079470,
+      "published_at": null,
+      "discovered_at": 1796387481.2371283,
+      "url": "https://footballi.net/video/1079470/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D9%88%D9%82%D8%AA%DB%8C-%DA%AF%D9%81%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7%D8%B1%D8%B3%D8%A7-%D9%88-%D8%B1%D8%A6%D8%A7%D9%84-%D8%B1%D8%A7-%D9%87%D9%85-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%DB%8C-%D8%AF%D9%87%DB%8C%D9%85%D8%8C-%DB%8C%DA%A9-%DA%AF%D9%84-%D9%87%D9%85-%D9%86%D8%B2%D8%AF%DB%8C%D9%85",
+      "title": "هوادار پرسپولیس: از وقتی گفتیم بارسا و رئال را هم شکست می دهیم، یک گل هم نزدیم",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-11a31639-240f-441d-9b5d-cdf866729129.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/8K1FWkQNYVK4IV5Wnk0WjugdhkM3tDJVf557psnP.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079470/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D9%88%D9%82%D8%AA%DB%8C-%DA%AF%D9%81%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7%D8%B1%D8%B3%D8%A7-%D9%88-%D8%B1%D8%A6%D8%A7%D9%84-%D8%B1%D8%A7-%D9%87%D9%85-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%DB%8C-%D8%AF%D9%87%DB%8C%D9%85%D8%8C-%DB%8C%DA%A9-%DA%AF%D9%84-%D9%87%D9%85-%D9%86%D8%B2%D8%AF%DB%8C%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1796387477.4483373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387481.237148,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079469,
+      "published_at": null,
+      "discovered_at": 1796387481.6420693,
+      "url": "https://footballi.net/video/1079469/%D9%88%D8%B1%D9%88%D8%AF-%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "ورود کاروان سپاهان به ورزشگاه برای تقابل با پرسپولیس",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-5a2b7b75-111e-49b8-bccc-30789fdb9712.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/zFRh4dKV4Od3VFfKycLrQeC1UM77H3qcFX61F64Z.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079469/%D9%88%D8%B1%D9%88%D8%AF-%DA%A9%D8%A7%D8%B1%D9%88%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": null,
+      "source_first_seen_at": 1796385683.1038725,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796387481.6420884,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
     {
       "video_id": 1079468,
       "published_at": null,
@@ -44768,7 +45018,7 @@
       "discovery_timestamp": 1796385684.0543664,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079467,
@@ -44794,7 +45044,7 @@
       "discovery_timestamp": 1796385684.2587607,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079462,
@@ -52819,8 +53069,7 @@
         "card": "پیشنهاد انتشار\nپرسپولیس آماده تقابل امروز\nhttps://footballi.net/video/1079468/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%D8%B1%D9%88%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 42 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 585,
         "decided_at": "2026-12-04T12:30:50.630177+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1079467": {
         "status": "rejected",
@@ -52832,21 +53081,14 @@
         "card": "پیشنهاد انتشار\nکاپیتان حاج صفی آماده رویارویی با پرسپولیس\nhttps://footballi.net/video/1079467/%DA%A9%D8%A7%D9%BE%DB%8C%D8%AA%D8%A7%D9%86-%D8%AD%D8%A7%D8%AC-%D8%B5%D9%81%DB%8C-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B1%D9%88%DB%8C%D8%A7%D8%B1%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 586,
         "decided_at": "2026-12-04T12:30:50.630132+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796387450.630184,
-    "keyboard_codes": [
-      "908ECE90D1F7",
-      "33CF30241407"
-    ],
-    "receipts": {
-      "588": "رد شد.",
-      "589": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -53817,7 +54059,9 @@
     "footballi:1079402": "excluded_content",
     "footballi:1079401": "excluded_content",
     "footballi:1079451": "excluded_content",
-    "footballi:1079456": "excluded_content"
+    "footballi:1079456": "excluded_content",
+    "footballi:1079477": "excluded_content",
+    "footballi:1079475": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
