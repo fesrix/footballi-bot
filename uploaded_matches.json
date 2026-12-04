@@ -39611,7 +39611,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T17:34:31.788823+00:00",
+    "finished_at": "2026-12-04T21:06:53.028396+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39643,7 +39643,25 @@
       "Q0Tlfte1G6s",
       "0AyyStckIWA",
       "6Ku2za1Gjdg"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 71,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 157,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 11,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
+    }
   },
   "last_short_upload_timestamp": 1796389627.844831,
   "learning": {
@@ -39829,7 +39847,18 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgwP8lxHk9YRKa0nIPp4AaABAg": {
+        "parent": "UgwP8lxHk9YRKa0nIPp4AaABAg",
+        "video": "5A8yyByGDhc",
+        "hash": "b7a132b2df80bb0be911d4c4e6a04c34109cc18448c5985a48073ef6ac367c1e",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "REPLY",
+        "reason": "BANTER_KEEP",
+        "reply": "به نظر میاد که خیلی خوشحال بودی! 😂"
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -45542,31 +45571,33 @@
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 241,
+      "read": 248,
       "write": 2000
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 1,
-      "deleted": 1,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
-      "remaining": 0,
+      "archive_pages": 2,
+      "remaining": 1,
       "recheck_remaining": 0,
-      "replies_remaining": 0,
-      "deferred": [],
+      "replies_remaining": 1,
+      "deferred": [
+        "daily_write_budget"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 241,
+      "read_units": 248,
       "write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxNlJYbE5SRmw2VFZSRk1rMXFXWE5OVkdNMVRsUmplazFVU1hkT2FrMTRUVlJaZVU1cGQybFdWMlEyWVVabk0xSXlTbGxSYkVwelUxaENlRnBHVmpSYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IxZEVaRWhaYkdoRFZXMTRTbU5JUm10V1dHaHJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998003,
   "footballi_recent_publications": {
@@ -55049,18 +55080,17 @@
         "generation": 1,
         "sha256": "67f9d68447183883fa66147ef941497e0c0443a84b23eb4ccabf30f0f56674b6",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحواشی و لحظات حساس بازی پرسپولیس و سپاهان از قاب فوتبالی\nhttps://footballi.net/video/1079614/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 248 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحواشی و لحظات حساس بازی پرسپولیس و سپاهان از قاب فوتبالی\nhttps://footballi.net/video/1079614/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 248 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 675
       }
     },
     "updated_at": 1796405635.243594,
     "keyboard_codes": [
-      "D5927049378A",
-      "166764063AD3",
-      "02B9E46B1DC5"
+      "0CD2F2E8C682"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -56084,7 +56114,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 20
+      "classified_attempts": 23
     },
     "weekly": {
       "since": "2026-11-30",
@@ -56094,9 +56124,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-04",
-      "status": "ready",
-      "scanned": 178,
-      "unclassified": 6,
+      "status": "invalid_classifications",
+      "scanned": 181,
+      "unclassified": 7,
       "ambiguous": 2,
       "ambiguous_examples": [
         "CfD4h3iDisU",
@@ -56237,7 +56267,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 21
+          "related": 23
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -58561,6 +58591,40 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "6Ku2za1Gjdg": {
+        "title": "علی علیپور: چیزی جز قهرمانی در لیگ برتر و جام حذفی پرسپولیس را قانع نمی کند",
+        "published_at": "2026-12-04T17:36:23Z",
+        "generation": 1,
+        "signature": "10966286882e3f8022369937f87300e0d140829a81fc5a7455ddd63da8dca222",
+        "checked_day": "2026-12-04",
+        "invalid_attempts": 1
+      },
+      "0AyyStckIWA": {
+        "title": "واکنش علی علیپور به شایعه ترک تمرین پرسپولیس",
+        "published_at": "2026-12-04T17:36:05Z",
+        "generation": 1,
+        "signature": "574da2a9aa1e0832cfaf25a1fa153dc0a2bbeec9149112531844ad938aa7f3bc",
+        "checked_day": "2026-12-04",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "Q0Tlfte1G6s": {
+        "title": "کریمیان: پرسپولیس مدیون پیام نیازمند و سیوهایش است",
+        "published_at": "2026-12-04T17:35:23Z",
+        "generation": 1,
+        "signature": "273af6c63eb38408c94e5f4e41ea0f6458bc52f0488d5392fa135715241bc0ea",
+        "checked_day": "2026-12-04",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -58659,7 +58723,9 @@
         "eSG7qVEMvPA": true,
         "XQRNWSOeS2M": true,
         "L0xoLOzlr80": true,
-        "5A8yyByGDhc": true
+        "5A8yyByGDhc": true,
+        "Q0Tlfte1G6s": true,
+        "0AyyStckIWA": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,

@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-03 → 2026-12-01
 - Tracked videos: 216
 - Queue size: 0
-- Uploads today: 14
+- Uploads today: 17
 
 ## Performance by category
 
@@ -18,29 +18,37 @@
 
 ## Last run
 
-- New web candidates: 4
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 8 main, 2 Shorts, 0 priority highlights
+- Published this run: 3 main, 0 Shorts, 0 priority highlights
+- Published today by format: 11 main, 2 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 3
-- Waiting by reason: {'telegram_rejected': 71, 'editorial_approval_missing': 8, 'quality_or_format_rejected': 157, 'missing_audio': 5}
+- Telegram cards sent: 1
+- Waiting by reason: {'telegram_rejected': 71, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 157, 'missing_audio': 5}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 0
+- Telegram-approved uploads: 3
 - Direct-link uploads: 0
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open Q0Tlfte1G6s in Studio](https://studio.youtube.com/video/Q0Tlfte1G6s/editor)
+- [Open 0AyyStckIWA in Studio](https://studio.youtube.com/video/0AyyStckIWA/editor)
+- [Open 6Ku2za1Gjdg in Studio](https://studio.youtube.com/video/6Ku2za1Gjdg/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 2 | New or edited comments reviewed: 2 | Rechecked: 0
-- Kept without reply: 0 | Replied: 1 | Removed: 1
-- In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 241 | Write quota: 2000
+- Discovered: 1 | New or edited comments reviewed: 1 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
+- In queue: 1 | Recheck items queued: 0 | Replies queued: 1 | Threads awaiting a reply scan: 0
+- Errors: 0 | Retried: 0 | Deferred: daily_write_budget
+- Archive pages processed: 2 | Read quota: 248 | Write quota: 2000
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
@@ -48,10 +56,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 32 mature samples, preferred Tehran times: 16:00
 - short: 36 mature samples, preferred Tehran times: default
+- Published at 21:06 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-04
-- Public uploads indexed: 178 | Awaiting classification: 6 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-04
+- Public uploads indexed: 181 | Awaiting classification: 7 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 0 new
@@ -62,7 +71,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 3 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 21 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 23 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 7 related videos
