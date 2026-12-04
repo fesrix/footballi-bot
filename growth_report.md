@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-03 → 2026-12-01
 - Tracked videos: 232
 - Queue size: 0
-- Uploads today: 30
+- Uploads today: 0
 
 ## Performance by category
 
@@ -18,15 +18,15 @@
 
 ## Last run
 
-- New web candidates: 6
+- New web candidates: 9
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 19 main, 6 Shorts, 0 priority highlights
+- Published today by format: 0 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 72, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 160, 'missing_audio': 6}
+- Telegram cards sent: 5
+- Waiting by reason: {'telegram_rejected': 72, 'editorial_approval_missing': 10, 'quality_or_format_rejected': 161, 'missing_audio': 6}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 12 | New or edited comments reviewed: 4 | Rechecked: 0
-- Kept without reply: 3 | Replied: 0 | Removed: 0
-- In queue: 15 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 8 | Retried: 8 | Deferred: daily_moderation_budget
-- Archive pages processed: 2 | Read quota: 314 | Write quota: 2100
+- Discovered: 16 | New or edited comments reviewed: 13 | Rechecked: 0
+- Kept without reply: 10 | Replied: 2 | Removed: 0
+- In queue: 19 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 16 | Retried: 16 | Deferred: daily_moderation_budget
+- Archive pages processed: 3 | Read quota: 332 | Write quota: 2200
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
@@ -50,12 +50,12 @@
 - short: 36 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-04
-- Public uploads indexed: 194 | Awaiting classification: 12 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-05
+- Public uploads indexed: 194 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 13 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
-- Additions today: 1 (0 archive, 1 new)
+- Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 1 new
-- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=CfD4h3iDisU), [Video](https://www.youtube.com/watch?v=IAOEJz57u2Q)
+- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=40E9FMxCkTs), [Video](https://www.youtube.com/watch?v=6Ku2za1Gjdg), [Video](https://www.youtube.com/watch?v=9WbS0V7JJJU), [Video](https://www.youtube.com/watch?v=CfD4h3iDisU)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 5 related videos
