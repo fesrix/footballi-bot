@@ -39111,7 +39111,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T16:31:23.796218+00:00",
+    "finished_at": "2026-12-04T20:01:54.782788+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39132,6 +39132,24 @@
     "learning": {
       "revision": "d62bb8e9cee26659",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 70,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 155,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1796389627.844831,
@@ -44977,33 +44995,33 @@
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 203,
+      "read": 208,
       "write": 1700
     },
     "last_run": {
-      "discovered": 1,
+      "discovered": 0,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 1,
-      "retries": 1,
-      "archive_pages": 3,
+      "errors": 0,
+      "retries": 0,
+      "archive_pages": 2,
       "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 203,
+      "read_units": 208,
       "write_units": 1700
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVdUQlBSRTEzVDFSamVFOUVTWE5OVkdNMVRsUmplVTVxVVRSTmVrRTFUbnBGTkUxcGQybFdWMlExWVZoUk5XUlhPVkJaVjNjMVYwaGtkbUpHWkZwWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NHUkViREZpTURsb1lrUnNXV1F5T1hOV01XeGhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998000,
+  "last_successful_run_slot": 998001,
   "footballi_recent_publications": {
     "1079589": 1796401881.3246868,
     "1079588": 1796401881.3246868,
@@ -54229,16 +54247,18 @@
         "generation": 1,
         "sha256": "851475c2095ba3ed056ff20a7b4193da710b598938fe47ea9ce3600bc8811e7e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nماجدی: امیدوارم سال دیگر بتوانیم از آزادی استفاده کنیم\nhttps://footballi.net/video/1079588/%D9%85%D8%A7%D8%AC%D8%AF%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%D9%85-%D8%B3%D8%A7%D9%84-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%A8%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D9%85-%D8%A7%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%DA%A9%D9%86%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 192 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nماجدی: امیدوارم سال دیگر بتوانیم از آزادی استفاده کنیم\nhttps://footballi.net/video/1079588/%D9%85%D8%A7%D8%AC%D8%AF%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%D9%85-%D8%B3%D8%A7%D9%84-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%A8%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D9%85-%D8%A7%D8%B2-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%DA%A9%D9%86%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 192 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 639
       }
     },
     "updated_at": 1796401444.0877235,
     "keyboard_codes": [
+      "192ABB9F45C4",
       "4A72382EE55C"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -55269,7 +55289,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-04",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 172,
       "unclassified": 4,
       "ambiguous": 2,
