@@ -38748,7 +38748,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T14:01:30.990488+03:30",
+    "finished_at": "2026-12-04T14:31:33.805464+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -38774,8 +38774,8 @@
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 59,
-        "editorial_approval_missing": 8,
+        "telegram_rejected": 62,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 131,
         "missing_audio": 5
       }
@@ -44462,33 +44462,33 @@
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 90,
+      "read": 95,
       "write": 1150
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 90,
+      "read_units": 95,
       "write_units": 1150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZWsxRVZYbE9lbGw0VGtSak1FNTZSWE5OVkdNMVRsUk5kMDVVU1ROT2FrVXdUbnBSTTAxVGQybFdWMlExWTBkU2VVNUlRbFZVU0ZKWVRVaENORk5YUmxwa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2QxcElTVEJqUmxKTlpFWmpkMk5JYUVwWlZtd3dUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 997989,
+  "last_successful_run_slot": 997990,
   "footballi_recent_publications": {
     "1079429": 1796376709.0440145,
     "1079428": 1796376709.0440145,
@@ -44601,7 +44601,7 @@
         "kickoff_at": "2026-12-04T19:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44612,7 +44612,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44623,7 +44623,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44634,7 +44634,7 @@
         "kickoff_at": "2026-12-04T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44645,7 +44645,7 @@
         "kickoff_at": "2026-12-04T16:00:00+03:30",
         "status": "live",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44656,7 +44656,7 @@
         "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44667,7 +44667,7 @@
         "kickoff_at": "2026-12-04T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       },
       {
@@ -44678,11 +44678,11 @@
         "kickoff_at": "2026-12-04T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+        "fetched_at": "2026-12-04T14:31:02.394536+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-04T14:00:57.883883+03:30",
+    "fetched_at": "2026-12-04T14:31:02.394536+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -44739,7 +44739,7 @@
       "discovery_timestamp": 1796376709.5545425,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079427,
@@ -44792,7 +44792,7 @@
       "discovery_timestamp": 1796376710.242712,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079420,
@@ -44845,7 +44845,7 @@
       "discovery_timestamp": 1796374888.5408454,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079418,
@@ -52596,8 +52596,7 @@
         "card": "پیشنهاد انتشار\nحواشی بازیهای ابتدایی هفته پانزدهم لیگ برتر با مهدی شریفی\nhttps://footballi.net/video/1079428/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%D9%87%D8%A7%DB%8C-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D9%BE%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A8%D8%A7-%D9%85%D9%87%D8%AF%DB%8C-%D8%B4%D8%B1%DB%8C%D9%81%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 295 ثانیه | 1280×720\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 571,
         "decided_at": "2026-12-04T11:00:58.208328+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1079424": {
         "status": "rejected",
@@ -52609,23 +52608,14 @@
         "card": "پیشنهاد انتشار\nعلی نادری: حق بازیکنان ساحلی است که مشکل سربازی آنها حل شود\nhttps://footballi.net/video/1079424/%D8%B9%D9%84%DB%8C-%D9%86%D8%A7%D8%AF%D8%B1%DB%8C-%D8%AD%D9%82-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA-%DA%A9%D9%87-%D9%85%D8%B4%DA%A9%D9%84-%D8%B3%D8%B1%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A2%D9%86%D9%87%D8%A7-%D8%AD%D9%84-%D8%B4%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 634 ثانیه | 1280×720\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 572,
         "decided_at": "2026-12-04T11:00:58.208345+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796382058.2083497,
-    "keyboard_codes": [
-      "8645EBCEF2C8",
-      "0AF665EF3E92",
-      "7A42E919FBCD"
-    ],
-    "receipts": {
-      "574": "رد شد.",
-      "575": "رد شد.",
-      "576": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
