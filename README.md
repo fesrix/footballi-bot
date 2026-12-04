@@ -105,6 +105,13 @@ The next run verifies the official source and exact file, runs media and
 duplicate checks, and generates the title and description. Results are
 sent as replies to the link message.
 
+For near-duplicate titles, clearly different club pairings are not blocked
+just for similar wording. In ambiguous cases with two identifiable clubs
+per title, the existing Gemini/Arvan setup may confirm that both titles are
+actually about different matches. Missing or inconclusive AI results do not
+override the duplicate check. An owner can resend a link after a title-only
+skip; source/file checks and the exact-file publication checks still apply.
+
 To test on the live schedule, set the repository variable
 `FOOTBALLI_TELEGRAM_PREVIEW_ONLY=true` before configuring the secrets.
 Wait for a card and click a button, then confirm the result on the following

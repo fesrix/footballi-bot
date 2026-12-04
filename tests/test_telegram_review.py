@@ -336,6 +336,26 @@ class TelegramReviewTests(unittest.TestCase):
         self.assertEqual(review["link_requests"], {})
         self.assertEqual(review["items"][self.key]["request_message_id"], 151)
 
+    def test_fresh_link_request_can_retry_old_title_duplicate(self):
+        self.card.update(status="duplicate")
+        self.assertIn("درخواست انتشار ثبت شد", self.reviewer.register_link(self.state, self.source["url"], 152))
+        self.path.with_name("telegram-request.mp4").write_bytes(self.path.read_bytes())
+        with patch.object(uploader, "extract_video_page_details", return_value=self.source), \
+             patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1280, 720, 240)):
+            pending = uploader.prepare_telegram_link_requests(self.reviewer, self.state, str(self.path.parent),
+                                                              time.monotonic() + 300)
+        self.assertEqual(len(pending), 1)
+        self.assertEqual(telegram.approval_route(self.state, self.source), "manual_link")
+
+    def test_fresh_link_cannot_retry_known_file_or_known_source(self):
+        self.card.update(status="duplicate", duplicate_kind="file", result="فایل تکراری")
+        self.assertEqual(self.reviewer.register_link(self.state, self.source["url"], 152), "فایل تکراری")
+        self.card.pop("duplicate_kind")
+        self.state["uploaded_urls"] = [self.source["url"]]
+        self.assertIn("قبلاً منتشر", self.reviewer.register_link(self.state, self.source["url"], 153))
+        self.assertNotIn("link_requests", telegram.review_state(self.state))
+
     def test_same_link_is_a_duplicate_until_its_first_failure(self):
         review = telegram.review_state(self.state)
         url = self.source["url"]
