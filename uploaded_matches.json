@@ -38994,7 +38994,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T13:31:17.406163+00:00",
+    "finished_at": "2026-12-04T17:02:04.959474+03:30",
     "new_web_candidates": 10,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -39015,6 +39015,24 @@
     "learning": {
       "revision": "d62bb8e9cee26659",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 66,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 152,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1796389627.844831,
@@ -44780,7 +44798,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 145,
+      "read": 151,
       "write": 1450
     },
     "last_run": {
@@ -44792,21 +44810,21 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 145,
+      "read_units": 151,
       "write_units": 1450
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxcVFYcE9la0UxVGtSTk1VMXFUWE5OVkdNMVRsUmplVTFFVFROTlJHc3dUWHBWZVUxNWQybFdWMlExVkROYWNFMVljRzVYVm13d1kxVm9kMU5yZUVWTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VHUnRhM2hsYldSYVYxaFNlRk5JUWt0VVJWRjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997994,
+  "last_successful_run_slot": 997995,
   "footballi_recent_publications": {
     "1079528": 1796391073.386831,
     "1079526": 1796391073.386831,
@@ -45093,7 +45111,8 @@
       "discovery_timestamp": 1796391076.057207,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079517,
@@ -53722,14 +53741,17 @@
         "generation": 1,
         "sha256": "0ec2425be25585b17c8fea23cda9c9e983b45f2df32e511d875ecf2ce44ee8e3",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگلزنی اسپایدرمن برای پرسپولیس!\nhttps://footballi.net/video/1079526/%DA%AF%D9%84%D8%B2%D9%86%DB%8C-%D8%A7%D8%B3%D9%BE%D8%A7%DB%8C%D8%AF%D8%B1%D9%85%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 18 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگلزنی اسپایدرمن برای پرسپولیس!\nhttps://footballi.net/video/1079526/%DA%AF%D9%84%D8%B2%D9%86%DB%8C-%D8%A7%D8%B3%D9%BE%D8%A7%DB%8C%D8%AF%D8%B1%D9%85%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 18 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 613
       }
     },
     "updated_at": 1796389878.041466,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B7B8BF98B5A9"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -54732,7 +54754,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-04",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 170,
       "unclassified": 3,
       "ambiguous": 2,
@@ -57115,7 +57137,7 @@
       },
       "-zc73CByBso": {
         "title": "پرسپولیس و سپاهان در لیگ برتر؛ صحبت‌های هوادار پرسپولیس",
-        "published_at": "2026-12-04T13:12:07Z",
+        "published_at": "2026-12-04T13:12:34Z",
         "generation": 1,
         "signature": "c9507ebe236c1aad18dcba01fe1d8b4d8590f13f2c1b981bbf39a92a56012874",
         "checked_day": "2026-12-04",
