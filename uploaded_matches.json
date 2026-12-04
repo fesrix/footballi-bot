@@ -873,7 +873,52 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1079581,
+      "published_at": null,
+      "discovered_at": 1796407306.2562535,
+      "url": "https://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C",
+      "title": "کارشناسی داوری پرسپولیس - سپاهان با حیدر سلیمانی",
+      "description": "در این ویدیو، کارشناسی داوری دیدار پرسپولیس - سپاهان با حضور حیدر سلیمانی، داور پیشین و کارشناس داوری فوتبال ایران، بررسی می‌شود. صحنه‌های مهم مسابقه، تصمیمات داور و موقعیت‌های بحث‌برانگیز این دیدار مورد تحلیل قرار گرفته و عملکرد تیم داوری در لحظات حساس بازی ارزیابی می‌شود.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-2b507526-f933-47d9-956e-d10b74f5007c.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-67f306ea-db4a-4854-b2f8-ef0675d93c37.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/6cHXGukNLqHBenBJa61dVCbOPYeEUvokK6Z0hDcg.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C",
+      "category": "VIDEO",
+      "is_short": false,
+      "learning_factor": 1,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "source_published_at": null,
+      "rights_status": "",
+      "content_type": "video",
+      "discovery_timestamp": 1796407336.799193,
+      "attempt_count": 1,
+      "verified_is_short": false,
+      "duration_seconds": 574.641,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 574.641,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2415,7 +2460,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079616,
+  "max_seen_video_id": 1079629,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -39717,13 +39762,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T21:09:25.610011+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-04T18:01:43.970933+00:00",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -39737,34 +39782,7 @@
     },
     "learning": {
       "revision": "d62bb8e9cee26659",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "21:09"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "8riIHTGIjMw"
-    ],
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 71,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 157,
-        "missing_audio": 5
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 12,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 4
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1796389627.844831,
@@ -45705,6 +45723,10 @@
   },
   "last_successful_run_slot": 998003,
   "footballi_recent_publications": {
+    "1079629": 1796407301.7822268,
+    "1079628": 1796407301.7822268,
+    "1079627": 1796407301.7822268,
+    "1079626": 1796407301.7822268,
     "1079616": 1796405923.3986483,
     "1079614": 1796405669.4199464,
     "1079612": 1796405474.793893,
@@ -45800,11 +45822,7 @@
     "1079427": 1796376709.0440145,
     "1079424": 1796376709.0440145,
     "1079420": 1796376709.0440145,
-    "1079419": 1796374887.8397026,
-    "1079418": 1796374887.8397026,
-    "1079403": 1796367676.1486452,
-    "1079402": 1796367676.1486452,
-    "1079398": 1796365889.733935
+    "1079419": 1796374887.8397026
   },
   "live_fixtures": {
     "fixtures": [
@@ -45816,7 +45834,7 @@
         "kickoff_at": "2026-12-04T19:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
+        "fetched_at": "2026-12-04T21:31:10.842426+03:30",
         "parser_version": 1
       },
       {
@@ -45827,7 +45845,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
+        "fetched_at": "2026-12-04T21:31:10.842426+03:30",
         "parser_version": 1
       },
       {
@@ -45838,7 +45856,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
+        "fetched_at": "2026-12-04T21:31:10.842426+03:30",
         "parser_version": 1
       },
       {
@@ -45849,16 +45867,120 @@
         "kickoff_at": "2026-12-04T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
+        "fetched_at": "2026-12-04T21:31:10.842426+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-04T21:08:14.368136+03:30",
+    "fetched_at": "2026-12-04T21:31:10.842426+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079629,
+      "published_at": null,
+      "discovered_at": 1796407302.280994,
+      "url": "https://footballi.net/video/1079629/%D8%A7%D9%84%D9%87%D8%A7%D9%85%DB%8C-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AE%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "title": "الهامی: پیروز قربانی تیم خیلی خوبی درست کرده است",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | پیکان,ساکت الهامی,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-8c304e4b-92a7-48d0-a855-1b82c020fe3f.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/eqWnVuOXayqk1AH95POKOB9uM0rozvgUxSiJMoOm.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079629/%D8%A7%D9%84%D9%87%D8%A7%D9%85%DB%8C-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%DB%8C%D9%85-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AE%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796407301.7822268,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796407302.2810292,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079628,
+      "published_at": null,
+      "discovered_at": 1796407302.5761535,
+      "url": "https://footballi.net/video/1079628/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
+      "title": "خروج بازیکنان سپاهان و پرسپولیس از ورزشگاه بدون گفت و گو با رسانه ها",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-76710771-100d-4d74-955d-a868659e0bac.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/fxC9sHSUYM573byrVworVTS6sszE6HZjqZJK72MC.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079628/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
+      "source_published_at": null,
+      "source_first_seen_at": 1796407301.7822268,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796407302.5761883,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079627,
+      "published_at": null,
+      "discovered_at": 1796407302.8469698,
+      "url": "https://footballi.net/video/1079627/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "title": "صحبتهای بازیکنان چادرملو و نساجی در پایان بازی",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | نساجی,لیگ برتر ایران,چادرملو اردکان",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-bb88d054-431f-4821-adaa-16f97fa96c2c.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/XS9NdqItz5QSoQhGGZOgVpNzOXLzS13xZJUcEGnD.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079627/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796407301.7822268,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796407302.8469963,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079626,
+      "published_at": null,
+      "discovered_at": 1796407303.3044713,
+      "url": "https://footballi.net/video/1079626/%D8%AF%D9%82%DB%8C%D9%82%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%D9%85-%D8%A7%DA%AF%D8%B1-%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%D8%AC%D8%AF%D8%A7-%D8%B4%D8%AF%D9%85-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%AC%D8%AF%D8%A7-%D8%B4%D9%88%D9%85",
+      "title": "دقیقی: امیدوارم اگر روزی از اینجا جدا شدم ماندگار جدا شوم",
+      "description": "🔴مربی باید روی اصولش بماند/ امروز گفتم می‌رویم برای یک برد خوب/ سعی می‌کنیم بازی باکیفیتی ارایه دهیم/ بازیکنان باتجربه و جوانمان امروز خوب کار کردند/ امامعلی خدا را شکر به شرایط بازی برگشت/ درود به شرافت بازیکنانم/ امیدوارم اگر روزی از اینجا حدا شدم ماندگار جدا شوم",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-eac66ecf-e221-4a45-b2a9-6c7b7b840405.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/vMsmLVvzpV0Q8hftfFpugVLYzIGSDuktpk8OqaS2.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079626/%D8%AF%D9%82%DB%8C%D9%82%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%D9%85-%D8%A7%DA%AF%D8%B1-%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%D8%AC%D8%AF%D8%A7-%D8%B4%D8%AF%D9%85-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%AC%D8%AF%D8%A7-%D8%B4%D9%88%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1796407301.7822268,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796407303.30451,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1079616,
       "published_at": null,
@@ -45883,7 +46005,7 @@
       "discovery_timestamp": 1796405923.7634876,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079606,
@@ -54967,23 +55089,24 @@
         "video_id": "rqKicoG1Tt0"
       },
       "footballi:1079581": {
-        "status": "duplicate",
+        "status": "upload_uncertain",
         "preview": false,
-        "button_id": "4a72382ee55c50b0c4ee612b9ceb6917",
-        "generation": 1,
+        "button_id": "03dc495cab86d6e86798f7059bc04702",
+        "generation": 2,
         "sha256": "4a240d3310a286af0cf9e23dce0eba82476db2591fe59e6460641a3bddad32ba",
-        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری پرسپولیس - سپاهان با حیدر سلیمانی\nhttps://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 575 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 637,
-        "decided_at": "2026-12-04T17:15:35.084658+00:00",
+        "evidence": "The reviewer supplied the exact official source link.",
+        "card": "پیشنهاد انتشار\nکارشناسی داوری پرسپولیس - سپاهان با حیدر سلیمانی\nhttps://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 575 ثانیه | 1920×1080\nدلیل پیشنهاد: The reviewer supplied the exact official source link.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "request_message_id": 682,
+        "decided_at": "2026-12-04T18:02:16.407017+00:00",
         "approval": {
           "sha256": "4a240d3310a286af0cf9e23dce0eba82476db2591fe59e6460641a3bddad32ba",
-          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "production_evidence": "An authorized Footballi reviewer confirmed by submitting a direct Footballi URL as a publishing request that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. The reviewer supplied the exact official source link.",
           "visual_rights_confirmed": true,
           "audio_rights_confirmed": true,
-          "route": "telegram_review"
+          "route": "manual_link"
         },
-        "result": "انتشار انجام نشد. منبع، فایل یا عنوان مشابه قبلاً منتشر شده است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1079588": {
         "status": "published",
@@ -55215,16 +55338,8 @@
     "keyboard_codes": [
       "051142438DA0"
     ],
-    "receipts": {
-      "681": "رد شد.",
-      "682": "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."
-    },
-    "link_requests": {
-      "footballi:1079581": {
-        "url": "https://footballi.net/video/1079581/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C",
-        "message_id": 682
-      }
-    },
+    "receipts": {},
+    "link_requests": {},
     "keyboard_waiting": 1
   },
   "originals_exclusions": {
