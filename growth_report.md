@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-03 → 2026-12-01
-- Tracked videos: 210
+- Tracked videos: 216
 - Queue size: 0
 - Uploads today: 14
 
@@ -10,7 +10,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 58 | 195368 | 69219.0 | 350 |
-| VIDEO | 120 | 101963 | 197190.0 | 259 |
+| VIDEO | 126 | 101963 | 197190.0 | 259 |
 | SUMMARY | 19 | 43305 | 155515.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3694 | 10240.0 | 12 |
@@ -18,29 +18,18 @@
 
 ## Last run
 
-- New web candidates: 3
+- New web candidates: 4
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 6 main, 0 Shorts, 0 priority highlights
+- Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 8 main, 2 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 71, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 157, 'missing_audio': 5}
+- Telegram cards sent: 3
+- Waiting by reason: {'telegram_rejected': 71, 'editorial_approval_missing': 8, 'quality_or_format_rejected': 157, 'missing_audio': 5}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 6
+- Telegram-approved uploads: 0
 - Direct-link uploads: 0
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open 1LuQl_3gz2k in Studio](https://studio.youtube.com/video/1LuQl_3gz2k/editor)
-- [Open 7TCZYRdMEIE in Studio](https://studio.youtube.com/video/7TCZYRdMEIE/editor)
-- [Open dWWjk0F_dOI in Studio](https://studio.youtube.com/video/dWWjk0F_dOI/editor)
-- [Open W_BvHArMRME in Studio](https://studio.youtube.com/video/W_BvHArMRME/editor)
-- [Open aDUeGK0yEss in Studio](https://studio.youtube.com/video/aDUeGK0yEss/editor)
-- [Open Re2vYLoo6Cg in Studio](https://studio.youtube.com/video/Re2vYLoo6Cg/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
@@ -48,10 +37,10 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 
 ## Comment review
 - Discovered: 2 | New or edited comments reviewed: 2 | Rechecked: 0
-- Kept without reply: 1 | Replied: 1 | Removed: 0
+- Kept without reply: 0 | Replied: 1 | Removed: 1
 - In queue: 0 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 2 | Read quota: 230 | Write quota: 1900
+- Archive pages processed: 3 | Read quota: 241 | Write quota: 2000
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
@@ -59,10 +48,9 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 32 mature samples, preferred Tehran times: 16:00
 - short: 36 mature samples, preferred Tehran times: default
-- Published at 20:50 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-04
+- Mode: auto | Status: ready | Tehran date: 2026-12-04
 - Public uploads indexed: 178 | Awaiting classification: 6 | Reviewed against archive decisions: 153 | Ambiguous: 2 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
