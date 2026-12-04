@@ -36556,7 +36556,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T06:31:31.149008+00:00",
+    "finished_at": "2026-12-04T10:01:54.624463+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -36577,6 +36577,24 @@
     "learning": {
       "revision": "a2683b054f050ba3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 55,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 125,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796328544.824824,
@@ -42149,19 +42167,19 @@
     "threads": {},
     "quota": {
       "date": "2026-12-03",
-      "read": 437,
+      "read": 443,
       "write": 2000
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 14,
       "recheck_remaining": 0,
       "replies_remaining": 13,
@@ -42169,15 +42187,15 @@
         "daily_write_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 437,
+      "read_units": 443,
       "write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVU1VVJUQk5lbU0xVDBSTk1rMXFSWE5OVkdNMVRsUkpNVTFVVVhwT2VtczBUWHBaZVUxVGQybFdWMlEyWWtoR1JVOUlVa3RWYlVaS1l6SlJNRkpZY0hWT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2MyTlZVVFJrUlhCVFdWVnNlbHBFVWtabGJUUXhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997980,
+  "last_successful_run_slot": 997981,
   "footballi_recent_publications": {
     "1079398": 1796365889.733935,
     "1079397": 1796365889.733935,
@@ -50051,18 +50069,22 @@
         "generation": 1,
         "sha256": "5993d64a92c61886fc5421cfae6bf32730967d9d8271877aa2ac686658c2ea96",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nانیمیشن باشگاه پرسپولیس برای تقابل با سپاهان\nhttps://footballi.net/video/1079396/%D8%A7%D9%86%DB%8C%D9%85%DB%8C%D8%B4%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 18 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nانیمیشن باشگاه پرسپولیس برای تقابل با سپاهان\nhttps://footballi.net/video/1079396/%D8%A7%D9%86%DB%8C%D9%85%DB%8C%D8%B4%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 18 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 554
       }
     },
     "updated_at": 1796333451.1322155,
     "keyboard_codes": [
+      "3E138ADB4B9B",
+      "6295FD942617",
+      "BB9919BABA98",
       "C2BE80413442",
       "E34C888762EE",
       "7A3353364F21"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 6
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
