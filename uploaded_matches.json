@@ -871,7 +871,53 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1079614,
+      "published_at": null,
+      "discovered_at": 1796405671.1634488,
+      "url": "https://footballi.net/video/1079614/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "title": "حواشی و لحظات حساس بازی پرسپولیس و سپاهان از قاب فوتبالی",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,پرسپولیس,سپاهان,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-c8eaf6e2-5ddd-43b3-beb2-403b95834460.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ZzqOowBbRtLuDtsVCSsY5QQsUR0L8NGodiv5rtaL.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079614/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796405669.4199464,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796405671.1634705,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 247.814,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 247.814,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "control",
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2408,7 +2454,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079614,
+  "max_seen_video_id": 1079616,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -39656,13 +39702,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T21:06:53.028396+03:30",
+    "finished_at": "2026-12-04T17:38:44.434844+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 3,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -39676,36 +39722,7 @@
     },
     "learning": {
       "revision": "d62bb8e9cee26659",
-      "changes": [],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "21:06"
-    },
-    "publication_routes": {
-      "telegram_review": 3
-    },
-    "end_screen_video_ids": [
-      "Q0Tlfte1G6s",
-      "0AyyStckIWA",
-      "6Ku2za1Gjdg"
-    ],
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 71,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 157,
-        "missing_audio": 5
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 11,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 4
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1796389627.844831,
@@ -45646,6 +45663,7 @@
   },
   "last_successful_run_slot": 998003,
   "footballi_recent_publications": {
+    "1079616": 1796405923.3986483,
     "1079614": 1796405669.4199464,
     "1079612": 1796405474.793893,
     "1079610": 1796405474.793893,
@@ -45744,8 +45762,7 @@
     "1079418": 1796374887.8397026,
     "1079403": 1796367676.1486452,
     "1079402": 1796367676.1486452,
-    "1079398": 1796365889.733935,
-    "1079397": 1796365889.733935
+    "1079398": 1796365889.733935
   },
   "live_fixtures": {
     "fixtures": [
@@ -45757,7 +45774,7 @@
         "kickoff_at": "2026-12-04T19:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:03:59.533552+03:30",
+        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
         "parser_version": 1
       },
       {
@@ -45768,7 +45785,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:03:59.533552+03:30",
+        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
         "parser_version": 1
       },
       {
@@ -45779,7 +45796,7 @@
         "kickoff_at": "2026-12-04T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:03:59.533552+03:30",
+        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
         "parser_version": 1
       },
       {
@@ -45790,38 +45807,38 @@
         "kickoff_at": "2026-12-04T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-04T21:03:59.533552+03:30",
+        "fetched_at": "2026-12-04T21:08:14.368136+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-04T21:03:59.533552+03:30",
+    "fetched_at": "2026-12-04T21:08:14.368136+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1079614,
+      "video_id": 1079616,
       "published_at": null,
-      "discovered_at": 1796405671.1634488,
-      "url": "https://footballi.net/video/1079614/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
-      "title": "حواشی و لحظات حساس بازی پرسپولیس و سپاهان از قاب فوتبالی",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,پرسپولیس,سپاهان,لیگ برتر ایران",
+      "discovered_at": 1796405923.7634654,
+      "url": "https://footballi.net/video/1079616/%D8%B9%D9%85%D9%88%D8%8C-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%DB%8C-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A8%DB%8C%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D9%86%D9%87",
+      "title": "عمو، اجازه میدی رونالدو بیاد بازی کنه؟",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | لیونل مسی,کریستیانو رونالدو,کارلوس توز,انیمیشن",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-c8eaf6e2-5ddd-43b3-beb2-403b95834460.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-639c72eb-0160-4e1e-a67c-9e66f9e4dd12.mp4",
       "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ZzqOowBbRtLuDtsVCSsY5QQsUR0L8NGodiv5rtaL.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/CNvTvWHY10juUaObJjt2dPFzsEUTL5M0kTyXWGUO.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1079614/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AD%D8%B3%D8%A7%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%A7%D8%B2-%D9%82%D8%A7%D8%A8-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "source_url": "https://footballi.net/video/1079616/%D8%B9%D9%85%D9%88%D8%8C-%D8%A7%D8%AC%D8%A7%D8%B2%D9%87-%D9%85%DB%8C%D8%AF%DB%8C-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A8%DB%8C%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D9%86%D9%87",
       "source_published_at": null,
-      "source_first_seen_at": 1796405669.4199464,
+      "source_first_seen_at": 1796405923.3986483,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796405671.1634705,
+      "discovery_timestamp": 1796405923.7634876,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -55119,7 +55136,7 @@
         "video_id": "6Ku2za1Gjdg"
       },
       "footballi:1079614": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "0cd2f2e8c682f7a93ae5f874ba4b4386",
         "generation": 1,
@@ -55135,17 +55152,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796405889.8181171,
     "keyboard_codes": [
       "0CD2F2E8C682"
     ],
-    "receipts": {
-      "677": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
