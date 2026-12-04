@@ -38748,7 +38748,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-04T11:31:12.908814+00:00",
+    "finished_at": "2026-12-04T15:01:25.431029+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -38769,6 +38769,24 @@
     "learning": {
       "revision": "d62bb8e9cee26659",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 62,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 131,
+        "missing_audio": 5
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1796369512.745219,
@@ -44439,38 +44457,56 @@
         "reviewed_at": 1796380303,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzIGPUnRDl6cjdAHJB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "3e2dd7665aa961c7aeda0998fb9dfa3f22ebee7a11420facc2e38b149e152ed1",
+        "reviewed_at": 1796383892,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzWYrQBSeB37hi3xTl4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "259544b51614fd47f75a82f9946ab0c93b405479246ae8db372b54d5bc80b7f1",
+        "reviewed_at": 1796383893,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzWYrQBSeB37hi3xTl4AaABAg.Ae-3AwXFWMEAe-6TTCR0xI",
+        "video": "no0QLRN06SU"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-04",
-      "read": 95,
-      "write": 1150
+      "read": 105,
+      "write": 1200
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 1,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 95,
-      "write_units": 1150
+      "read_units": 105,
+      "write_units": 1200
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxRVozbE5hbXQ1VGxSck1rMTZXWE5OVkdNMVRsUmpkMDlFU1hsUFZFa3hUMVJaZWs1cGQybFdWMlExVGtob2FGVkZjekZUU0VwdFkxWkpNVnBGV25OYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOck1HVkhSbEZUZWxaSlkyMWFlRlZxVm10U2JYaHJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 997990,
+  "last_successful_run_slot": 997991,
   "footballi_recent_publications": {
     "1079451": 1796383871.6990027,
     "1079450": 1796383871.6990027,
@@ -52624,14 +52660,17 @@
         "generation": 1,
         "sha256": "2fa7df51ccbbefe68dc160a176eb6383d101f2edc513a3913c9d8a442f37d24d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاستوری یاسر آسانی از استادیوم آزادی!\nhttps://footballi.net/video/1079450/%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%DB%8C-%DB%8C%D8%A7%D8%B3%D8%B1-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 17 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاستوری یاسر آسانی از استادیوم آزادی!\nhttps://footballi.net/video/1079450/%D8%A7%D8%B3%D8%AA%D9%88%D8%B1%DB%8C-%DB%8C%D8%A7%D8%B3%D8%B1-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 17 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 581
       }
     },
     "updated_at": 1796382058.2083497,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "418935F2357D"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
