@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-03 → 2026-12-01
+- Analytics window: 2026-09-04 → 2026-12-02
 - Tracked videos: 242
 - Queue size: 0
 - Uploads today: 10
@@ -9,16 +9,16 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 68 | 195367 | 69219.0 | 350 |
-| VIDEO | 142 | 101963 | 197190.0 | 259 |
-| SUMMARY | 19 | 43305 | 155515.0 | 81 |
+| SHORTS | 68 | 220578 | 78531.0 | 373 |
+| VIDEO | 142 | 103783 | 199510.0 | 262 |
+| SUMMARY | 19 | 43386 | 155706.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3694 | 10240.0 | 12 |
-| POSHTE_KHAT | 5 | 883 | 1715.0 | 4 |
+| VIDEOCAST | 5 | 3734 | 10271.0 | 12 |
+| POSHTE_KHAT | 5 | 913 | 1745.0 | 4 |
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,18 +36,18 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 0 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 65 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 3 | Read quota: 501 | Write quota: 2500
+- Discovered: 5 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 12
+- In queue: 58 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 16 | Retried: 16 | Deferred: ai_unavailable
+- Archive pages processed: 3 | Read quota: 22 | Write quota: 600
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-01 | Revision: d62bb8e9cee26659
-- Updated profiles: none
+- Data through: 2026-12-02 | Revision: 88cff1b739255ab0
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 32 mature samples, preferred Tehran times: 16:00
-- short: 36 mature samples, preferred Tehran times: default
+- main: 35 mature samples, preferred Tehran times: 16:00
+- short: 38 mature samples, preferred Tehran times: default
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-05
