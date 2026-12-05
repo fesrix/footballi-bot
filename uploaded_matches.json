@@ -2597,7 +2597,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079828,
+  "max_seen_video_id": 1079843,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -43714,8 +43714,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T18:32:00.155989+03:30",
-    "new_web_candidates": 7,
+    "finished_at": "2026-12-05T15:31:22.165422+00:00",
+    "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -43735,24 +43735,6 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 77,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 182,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 4,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1796448729.912545,
@@ -51645,6 +51627,13 @@
   },
   "last_successful_run_slot": 998045,
   "footballi_recent_publications": {
+    "1079843": 1796484680.121338,
+    "1079839": 1796484680.121338,
+    "1079838": 1796484680.121338,
+    "1079837": 1796484680.121338,
+    "1079834": 1796484680.121338,
+    "1079832": 1796484680.121338,
+    "1079829": 1796484680.121338,
     "1079828": 1796482892.7980301,
     "1079827": 1796482892.7980301,
     "1079826": 1796482892.7980301,
@@ -51737,14 +51726,7 @@
     "1079630": 1796409086.6349428,
     "1079629": 1796407301.7822268,
     "1079628": 1796407301.7822268,
-    "1079627": 1796407301.7822268,
-    "1079626": 1796407301.7822268,
-    "1079616": 1796405923.3986483,
-    "1079614": 1796405669.4199464,
-    "1079612": 1796405474.793893,
-    "1079610": 1796405474.793893,
-    "1079609": 1796405474.793893,
-    "1079608": 1796405474.793893
+    "1079627": 1796407301.7822268
   },
   "live_fixtures": {
     "fixtures": [
@@ -51756,7 +51738,7 @@
         "kickoff_at": "2026-12-05T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T18:30:58.641260+03:30",
+        "fetched_at": "2026-12-05T19:00:51.220842+03:30",
         "parser_version": 1
       },
       {
@@ -51765,18 +51747,148 @@
         "away_team": "خیبر خرم آباد",
         "competition": "لیگ برتر خلیج فارس",
         "kickoff_at": "2026-12-05T20:00:00+03:30",
-        "status": "scheduled",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T18:30:58.641260+03:30",
+        "fetched_at": "2026-12-05T19:00:51.220842+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-05T18:30:58.641260+03:30",
+    "fetched_at": "2026-12-05T19:00:51.220842+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079839,
+      "published_at": null,
+      "discovered_at": 1796484680.6956446,
+      "url": "https://footballi.net/video/1079839/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C",
+      "title": "چالش فوتبالی بازیکنان منچسترسیتی",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | منچسترسیتی,لیگ برتر انگلیس,چالش,چالش فوتبالی",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-bf3412c2-bbf9-408b-9972-e9e3de873c6a.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-3e7b673b-44b6-4334-abbb-7c1bbb4bef04.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/jYYUHWP2mqTWtFzUm7SVWrqNE6PgHQzveca58W4p.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079839/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796484680.121338,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796484680.6956763,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079837,
+      "published_at": null,
+      "discovered_at": 1796484681.1749592,
+      "url": "https://footballi.net/video/1079837/%D8%B8%D9%87%D9%88%D8%B1-%D9%86%D8%A7%D8%AF%D8%B1-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A7%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86",
+      "title": "ظهور نادر محمدی جدید این بار برای صنعت نفت آبادان!",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | صنعت نفت آبادان,خیبر خرم آباد,نادر محمدی",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-3f7bc8fa-5d6a-4b4b-97b1-936ba733e05b.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-3e7b673b-44b6-4334-abbb-7c1bbb4bef04.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/0466uHHsQWwAAsUgrHJfmzqoFC0ikVYXzRp5cP21.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079837/%D8%B8%D9%87%D9%88%D8%B1-%D9%86%D8%A7%D8%AF%D8%B1-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A7%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796484680.121338,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796484681.174983,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079834,
+      "published_at": null,
+      "discovered_at": 1796484681.4080124,
+      "url": "https://footballi.net/video/1079834/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AA%DB%8C%D9%85%D9%88%D8%B1%DB%8C-%D9%88-%D8%AF%DB%8C%D9%86%D8%A7%D8%B1%D9%88%D9%86%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%88-%D8%AE%DB%8C%D8%A8%D8%B1",
+      "title": "واکنش تیموری و دیناروند بعد از تساوی صنعت نفت و خیبر",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,صنعت نفت آبادان,خیبر خرم آباد,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-dbe9d064-d6fc-49d6-8f73-79e1987a3f53.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-df705269-69b0-4659-a296-f09fbbcf5589.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/lrXVWGfnnXhDhNZHHqa9r68QnibSkR0qOmPcQq1O.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079834/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AA%DB%8C%D9%85%D9%88%D8%B1%DB%8C-%D9%88-%D8%AF%DB%8C%D9%86%D8%A7%D8%B1%D9%88%D9%86%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%88-%D8%AE%DB%8C%D8%A8%D8%B1",
+      "source_published_at": null,
+      "source_first_seen_at": 1796484680.121338,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796484681.4080472,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079832,
+      "published_at": null,
+      "discovered_at": 1796484681.7718801,
+      "url": "https://footballi.net/video/1079832/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%88%D9%86%D9%84-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%85%D9%81%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%DB%8C%D8%AC-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%BE%D8%B1%DA%AF%D9%84-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%84%DB%8C%D9%88%D8%B1%D9%BE%D9%88%D9%84",
+      "title": "شادی بازیکنان چلسی در تونل ورزشگاه استمفوردبریج پس از برد پرگل مقابل لیورپول",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | لیگ برتر انگلیس,لیورپول,چلسی,استمفوردبریج",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-720ceb29-a834-48b3-9ea9-3fcf6e05a6db.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-022b52cc-6a20-4137-b7a6-4243e661e44e.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/9B73e9exkY7t4qIoWehRghZ0MOGKDiT808yF3hR3.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079832/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%88%D9%86%D9%84-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%85%D9%81%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%DB%8C%D8%AC-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%BE%D8%B1%DA%AF%D9%84-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%84%DB%8C%D9%88%D8%B1%D9%BE%D9%88%D9%84",
+      "source_published_at": null,
+      "source_first_seen_at": 1796484680.121338,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796484681.7719045,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1079829,
+      "published_at": null,
+      "discovered_at": 1796484682.1653707,
+      "url": "https://footballi.net/video/1079829/%D8%AA%D9%84%D8%A7%D8%B4-%D9%85%D8%AC%D8%AF%D8%AF-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AA%DB%8C%D9%85-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86",
+      "title": "تلاش مجدد اتوبوس تیم منچستریونایتد برای خروج از زمین تمرین",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | منچستریونایتد,لیگ برتر انگلیس,هواداران,اتوبوس",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-3e7b673b-44b6-4334-abbb-7c1bbb4bef04.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-f261f232-fb55-4f3c-92ba-80772b380ad8.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/tGURnndCSfKUKyc6NMcjdvRb9QXN9c10k4L4PZlx.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079829/%D8%AA%D9%84%D8%A7%D8%B4-%D9%85%D8%AC%D8%AF%D8%AF-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AA%DB%8C%D9%85-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796484680.121338,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796484682.165394,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1079825,
       "published_at": null,
@@ -51854,7 +51966,7 @@
       "discovery_timestamp": 1796481082.121409,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079807,
@@ -62629,8 +62741,7 @@
         "card": "پیشنهاد انتشار\nتجمع و اعتراض هواداران منچستریونایتد جلوی زمین تمرین کارینگتون\nhttps://footballi.net/video/1079809/%D8%AA%D8%AC%D9%85%D8%B9-%D9%88-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%AC%D9%84%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%DB%8C%D9%86%DA%AF%D8%AA%D9%88%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 807,
         "decided_at": "2026-12-05T15:30:47.164602+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1079821": {
         "status": "waiting",
@@ -62639,16 +62750,24 @@
         "generation": 1,
         "sha256": "fd67388073432f5bef1cd99419dda4e35afc3376e4423a91071025f1a239d29f",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحال و هوای رختکن پرسپولیس پس از برد حساس مقابل سپاهان\nhttps://footballi.net/video/1079821/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D8%B1%D8%AE%D8%AA%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 26 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحال و هوای رختکن پرسپولیس پس از برد حساس مقابل سپاهان\nhttps://footballi.net/video/1079821/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D8%B1%D8%AE%D8%AA%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 26 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 811
+      },
+      "footballi:1079839": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "4ca15498e72f59de2c3ea8d4d06d860f",
+        "generation": 1,
+        "sha256": "6509bd479d3fbb7199734f2391c5c0c2c83b71b4bb90317f13d4c2d4ad12816e",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nچالش فوتبالی بازیکنان منچسترسیتی\nhttps://footballi.net/video/1079839/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 14 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796484647.1646261,
     "keyboard_codes": [
       "639FBE62C385"
     ],
-    "receipts": {
-      "809": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
@@ -63710,7 +63829,8 @@
     "footballi:1079827": "excluded_content",
     "footballi:1079826": "excluded_content",
     "footballi:1079822": "excluded_content",
-    "footballi:1079820": "excluded_content"
+    "footballi:1079820": "excluded_content",
+    "footballi:1079838": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
