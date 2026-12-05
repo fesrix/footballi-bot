@@ -2551,6 +2551,7 @@
       "INTERVIEW"
     ],
     "khMr6udS9uA": [
+      "INTERVIEW",
       "PERSEPOLIS",
       "POSHTE_KHAT",
       "SEPAHAN"
@@ -43683,7 +43684,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T14:31:22.121436+00:00",
+    "finished_at": "2026-12-05T18:02:47.071090+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -43713,7 +43714,25 @@
     },
     "end_screen_video_ids": [
       "GMC-8M9oxyk"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 77,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 181,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 5
+    }
   },
   "last_short_upload_timestamp": 1796448729.912545,
   "learning": {
@@ -44044,60 +44063,6 @@
         "attempts": 4,
         "retry_at": 1796493841.1877434
       },
-      "UgwQy7CxzvKrdnD8LAt4AaABAg": {
-        "parent": "UgwQy7CxzvKrdnD8LAt4AaABAg",
-        "video": "O2cEtcwrc8k",
-        "hash": "77aca3f7b90d6b8e6074326bbe51bc42711c2b6bccb17b66610487e4b6abc225",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796481145.395161
-      },
-      "Ugx3y2376SNNslDaiQN4AaABAg": {
-        "parent": "Ugx3y2376SNNslDaiQN4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "8568af088e7cd45a0aa36a14851b9a0249f469f2b8e3e62e4e54056fe1640e0e",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796481145.395163
-      },
-      "UgwjX5L7myLGhpqTJ1x4AaABAg": {
-        "parent": "UgwjX5L7myLGhpqTJ1x4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "55388f7997ba3641ecc1aaecde2ab7a82498d773c473d0db9294d68d7827969b",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796481145.3951647
-      },
-      "UgyyYqlwACA5SwdFh654AaABAg": {
-        "parent": "UgyyYqlwACA5SwdFh654AaABAg",
-        "video": "qh7j6uM8mKQ",
-        "hash": "1788e97d9b951e99156fcb7ddb05171f192c62e3aaf1e7be89505e8b76be86cc",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796481145.3951662
-      },
-      "Ugx-63v37ghh24b2Wfl4AaABAg": {
-        "parent": "Ugx-63v37ghh24b2Wfl4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "e68ca4a70dd797e895ede0895d2d63ea239464f516f18c86fc90f71ef09d7da1",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796481145.3951676
-      },
-      "Ugzpb6QWTucRUUc3mZ94AaABAg": {
-        "parent": "Ugzpb6QWTucRUUc3mZ94AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "be3571ba0373f81aef93a5f6edc588fa92832fa340d5beea8c4ef67c31363da1",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796481145.3951685
-      },
       "UgwtF2UCj9a0TatvX1h4AaABAg": {
         "parent": "UgwtF2UCj9a0TatvX1h4AaABAg",
         "video": "O2cEtcwrc8k",
@@ -44170,24 +44135,6 @@
         "attempts": 3,
         "retry_at": 1796486667.129623
       },
-      "UgzUpNUmgH_f77wAFdN4AaABAg": {
-        "parent": "UgzUpNUmgH_f77wAFdN4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "68de6ce0ad8b6fac6f8e4aab29373ef131bfd726a61f2058275b3dcbbc013e3b",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796479517.7445474
-      },
-      "UgzM7qqRhw7qxoRFqqB4AaABAg": {
-        "parent": "UgzM7qqRhw7qxoRFqqB4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "836b7da929652d88d47d0790603b1e8fea9743839fccc25cdb2b511f63060056",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796479517.7445574
-      },
       "Ugxz1JWBxD1lgRWJVD94AaABAg": {
         "parent": "Ugxz1JWBxD1lgRWJVD94AaABAg",
         "video": "2CgMepNGEWs",
@@ -44210,25 +44157,10 @@
         "parent": "UgyimkZhHmamDSU1XhJ4AaABAg",
         "video": "l-7bTbhUMEQ",
         "hash": "3316e44be3dfa28f01a6339922c5f7e7f15e4ac04d9aeafdfca06a937337f5f6",
-        "status": "pending"
-      },
-      "UgwYsTsk5eE0LxgzwWV4AaABAg": {
-        "parent": "UgwYsTsk5eE0LxgzwWV4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "115811f8a32d8323f6c1e9cc11a32078b972568b90bcf3d60d7e027a22dfe404",
-        "status": "pending"
-      },
-      "Ugz_QnPlTxRDhpVNySV4AaABAg": {
-        "parent": "Ugz_QnPlTxRDhpVNySV4AaABAg",
-        "video": "l-7bTbhUMEQ",
-        "hash": "7713255a41a45eee69f2c4d49769e12e35efe489a561689e1eb8829332d4d07d",
-        "status": "pending"
-      },
-      "UgwQy7CxzvKrdnD8LAt4AaABAg.Ae1AsezM9qSAe1wP0UJ0jF": {
-        "parent": "UgwQy7CxzvKrdnD8LAt4AaABAg",
-        "video": "O2cEtcwrc8k",
-        "hash": "d959c282188a8a0c4dff41962036676c7993780ab159263c9e2c310a93708e3a",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796483000.7857094
       }
     },
     "records": {
@@ -51508,42 +51440,144 @@
         "reviewed_at": 1796475954,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwQy7CxzvKrdnD8LAt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "77aca3f7b90d6b8e6074326bbe51bc42711c2b6bccb17b66610487e4b6abc225",
+        "reviewed_at": 1796481182,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx3y2376SNNslDaiQN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8568af088e7cd45a0aa36a14851b9a0249f469f2b8e3e62e4e54056fe1640e0e",
+        "reviewed_at": 1796481182,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwjX5L7myLGhpqTJ1x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "55388f7997ba3641ecc1aaecde2ab7a82498d773c473d0db9294d68d7827969b",
+        "reviewed_at": 1796481182,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyyYqlwACA5SwdFh654AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "1788e97d9b951e99156fcb7ddb05171f192c62e3aaf1e7be89505e8b76be86cc",
+        "reviewed_at": 1796481182,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx-63v37ghh24b2Wfl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e68ca4a70dd797e895ede0895d2d63ea239464f516f18c86fc90f71ef09d7da1",
+        "reviewed_at": 1796481183,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzpb6QWTucRUUc3mZ94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "be3571ba0373f81aef93a5f6edc588fa92832fa340d5beea8c4ef67c31363da1",
+        "reviewed_at": 1796481183,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzUpNUmgH_f77wAFdN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "68de6ce0ad8b6fac6f8e4aab29373ef131bfd726a61f2058275b3dcbbc013e3b",
+        "reviewed_at": 1796481183,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzM7qqRhw7qxoRFqqB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "836b7da929652d88d47d0790603b1e8fea9743839fccc25cdb2b511f63060056",
+        "reviewed_at": 1796481183,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwYsTsk5eE0LxgzwWV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "115811f8a32d8323f6c1e9cc11a32078b972568b90bcf3d60d7e027a22dfe404",
+        "reviewed_at": 1796481200,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_QnPlTxRDhpVNySV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "7713255a41a45eee69f2c4d49769e12e35efe489a561689e1eb8829332d4d07d",
+        "reviewed_at": 1796481200,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwQy7CxzvKrdnD8LAt4AaABAg.Ae1AsezM9qSAe1wP0UJ0jF": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d959c282188a8a0c4dff41962036676c7993780ab159263c9e2c310a93708e3a",
+        "reviewed_at": 1796481200,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwV1bgvbGDW_DCXHxF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "114661765604e826e472a32f460a0eb4011266aa7ed32bd0df8076976c7f4adc",
+        "reviewed_at": 1796481200,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy6OzvISw_tV-3hNwd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "a457f2373f8f9e5ce6bdd082a2d286563cfda1a5e573d5aab0f1edf13c4c0f73",
+        "reviewed_at": 1796481201,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 196,
+      "read": 206,
       "write": 1500,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 13,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 13,
       "replied": 0,
       "deleted": 0,
-      "errors": 16,
-      "retries": 16,
-      "archive_pages": 1,
-      "remaining": 38,
+      "errors": 1,
+      "retries": 1,
+      "archive_pages": 3,
+      "remaining": 27,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 196,
+      "read_units": 206,
       "write_units": 1500,
       "moderation_write_units": 1300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5RVNYcE9la0V3VG5wak5VNXFSWE5OVkdNMVRtcEpORTFxVFROTlJGRXpUbnByTWsxVGQybFdWMlEyWlVWR1dXVnFUalZSVldkM1RrZEdkRmxxV2xaaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd05GRldhRFpOTTJ4Q1UwUkJNRmxYTVdsT2JGWnpUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998042,
+  "last_successful_run_slot": 998045,
   "footballi_recent_publications": {
     "1079819": 1796481079.511364,
     "1079818": 1796481079.511364,
@@ -62473,19 +62507,17 @@
         "generation": 1,
         "sha256": "d40d53f0002069d09c043397f16c1e9b67ba8fbe847961d5a1b0ce693aa0d311",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتجمع و اعتراض هواداران منچستریونایتد جلوی زمین تمرین کارینگتون\nhttps://footballi.net/video/1079809/%D8%AA%D8%AC%D9%85%D8%B9-%D9%88-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%AC%D9%84%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%DB%8C%D9%86%DA%AF%D8%AA%D9%88%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتجمع و اعتراض هواداران منچستریونایتد جلوی زمین تمرین کارینگتون\nhttps://footballi.net/video/1079809/%D8%AA%D8%AC%D9%85%D8%B9-%D9%88-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%AC%D9%84%D9%88%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%DB%8C%D9%86%DA%AF%D8%AA%D9%88%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 807
       }
     },
     "updated_at": 1796481044.8552973,
     "keyboard_codes": [
-      "CE1A4A691EE5",
-      "71C326B4AB34",
-      "89F658250545",
-      "61E23D325DDB"
+      "639FBE62C385"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -63552,7 +63584,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 30
+      "classified_attempts": 33
     },
     "weekly": {
       "since": "2026-11-30",
@@ -63562,8 +63594,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-05",
-      "status": "ai_unavailable",
-      "scanned": 208,
+      "status": "invalid_classifications",
+      "scanned": 210,
       "unclassified": 5,
       "ambiguous": 13,
       "ambiguous_examples": [
@@ -63591,14 +63623,14 @@
         },
         {
           "title": "باشگاه ملوان",
-          "videos": 7,
+          "videos": 8,
           "required": 5,
           "reason": "recent_demand",
           "demand_signals": 2,
           "examples": [
             "DgUAHIJ9KOY",
-            "MZA1NXvV1SQ",
-            "URucfHuv2YE"
+            "GMC-8M9oxyk",
+            "MZA1NXvV1SQ"
           ]
         },
         {
@@ -63698,7 +63730,7 @@
         {
           "id": "PLR0tpppGNZKg",
           "title": "پُشتِ خَط (برنامه اختصاصی فوتبالی)",
-          "related": 5
+          "related": 6
         },
         {
           "id": "PLR2Lb5kN0V38",
@@ -63708,7 +63740,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 26
+          "related": 27
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -66401,7 +66433,35 @@
         "title": "پُشتِ‌ خَط؛ صحبت‌های عباس آقایی درباره بازی پرسپولیس و سپاهان",
         "published_at": "2026-12-05T14:03:20Z",
         "generation": 1,
-        "signature": "a505edc804775b330697536668aad484308f54070e21c83342e5ab8bfc316fdb"
+        "signature": "a505edc804775b330697536668aad484308f54070e21c83342e5ab8bfc316fdb",
+        "checked_day": "2026-12-05",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "GMC-8M9oxyk": {
+        "title": "نظر هوادار ملوان درباره عملکرد تیم مقابل شمس آذر قزوین",
+        "published_at": "2026-12-05T14:32:58Z",
+        "generation": 1,
+        "signature": "4dc4ce8743a65554e51333b563c87323371e349a65e6500d054d66dd4b0dcafe",
+        "checked_day": "2026-12-05",
+        "classification": {
+          "clubs": [
+            "ملوان"
+          ],
+          "topic": "other"
+        }
+      },
+      "Mj7K8pGPmbY": {
+        "title": "انتقال داوران VAR به سکوها در بازی صنعت نفت و خیبر",
+        "published_at": "2026-12-05T14:31:54Z",
+        "generation": 1,
+        "signature": "352146f02435269e68224da0da6c3c56689fa02190eaf18ffe7361bc36c61095",
+        "checked_day": "2026-12-05",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -66487,7 +66547,8 @@
         "SBlVEUMTVj8": true,
         "zGtFsiqwcLM": true,
         "esdlTAsMb9I": true,
-        "eSG7qVEMvPA": true
+        "eSG7qVEMvPA": true,
+        "khMr6udS9uA": true
       },
       "PLSBYmn6QjpY0": {
         "_kfhPpKTxp0": true,
@@ -66514,7 +66575,8 @@
         "0AyyStckIWA": true,
         "8riIHTGIjMw": true,
         "s47qdjHq3nU": true,
-        "lGldqEtaYu8": true
+        "lGldqEtaYu8": true,
+        "khMr6udS9uA": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
