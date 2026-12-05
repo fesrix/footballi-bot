@@ -23,7 +23,6 @@
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 7 main, 6 Shorts, 0 priority highlights
-- Retained media failures: {'download_failed': 1}
 
 ## Publication routes
 - Telegram cards sent: 0
@@ -37,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 1 | New or edited comments reviewed: 0 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 0
+- Discovered: 6 | New or edited comments reviewed: 6 | Rechecked: 0
+- Kept without reply: 6 | Replied: 0 | Removed: 0
 - In queue: 40 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 3 | Retried: 3 | Deferred: none
-- Archive pages processed: 1 | Read quota: 302 | Write quota: 1700
+- Errors: 8 | Retried: 8 | Deferred: none
+- Archive pages processed: 3 | Read quota: 312 | Write quota: 1700
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
@@ -51,7 +50,7 @@
 - short: 40 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-05
+- Mode: auto | Status: ready | Tehran date: 2026-12-05
 - Public uploads indexed: 214 | Awaiting classification: 8 | Reviewed against archive decisions: 153 | Ambiguous: 13 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
