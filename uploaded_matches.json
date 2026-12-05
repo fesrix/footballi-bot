@@ -43746,7 +43746,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T16:31:40.340627+00:00",
+    "finished_at": "2026-12-05T20:05:51.747020+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -43767,6 +43767,24 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 82,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 187,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 4,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1796448729.912545,
@@ -43960,8 +43978,8 @@
         "hash": "05befa96262f8ad79f444477a6f102bebcb51330bd33db3fe06f0dd1b5e4d09f",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796488345.3951476
+        "attempts": 5,
+        "retry_at": 1796510174.328183
       },
       "Ugx8xhfHC5oofF6oEHd4AaABAg": {
         "parent": "Ugx8xhfHC5oofF6oEHd4AaABAg",
@@ -43969,8 +43987,8 @@
         "hash": "de5a217f917d8ad57dcbce1b8fc04663b8fd9c8717b086beed9990a3d3c55268",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796488345.3951566
+        "attempts": 5,
+        "retry_at": 1796510174.3281918
       },
       "UgwBqLuh0WVCT8CZ2Ed4AaABAg.Ae03FrQWQ1vAe0skWs6TEm": {
         "parent": "UgwBqLuh0WVCT8CZ2Ed4AaABAg",
@@ -44176,8 +44194,8 @@
         "hash": "3316e44be3dfa28f01a6339922c5f7e7f15e4ac04d9aeafdfca06a937337f5f6",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796488482.5545113
+        "attempts": 3,
+        "retry_at": 1796495774.3281956
       },
       "UgxoVZZgI8kbxXqlBAB4AaABAg": {
         "parent": "UgxoVZZgI8kbxXqlBAB4AaABAg",
@@ -44185,8 +44203,8 @@
         "hash": "8be3b2fe4e58b1ee9a9d8f4e3dcbddd9013c851a13218c1c4d10b8b86209bf9a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796488482.602599
+        "attempts": 3,
+        "retry_at": 1796495774.3281987
       },
       "UgwUQa6fcYK5y3ZpBXZ4AaABAg": {
         "parent": "UgwUQa6fcYK5y3ZpBXZ4AaABAg",
@@ -44194,8 +44212,8 @@
         "hash": "656ef1face9a2986f99ba73083809c3127c6e7c33f6c3398fe7e96357673bb97",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796488482.6026132
+        "attempts": 3,
+        "retry_at": 1796495774.3282003
       },
       "Ugy5Xhz5gK_41T6UMlt4AaABAg": {
         "parent": "Ugy5Xhz5gK_41T6UMlt4AaABAg",
@@ -44203,8 +44221,8 @@
         "hash": "0d1fd92ca5a8ab73b1841c14302727b2baefc48632927b67631cf073821cb38a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796488482.6525612
+        "attempts": 3,
+        "retry_at": 1796495774.3282022
       },
       "UgwHX_kgmmmVFNHSc3V4AaABAg": {
         "parent": "UgwHX_kgmmmVFNHSc3V4AaABAg",
@@ -44212,8 +44230,8 @@
         "hash": "2278c8228f2ef6053790f076e4ef12316ab4cee4dd9c0d29cc225145da784d3e",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796488356.527578
+        "attempts": 2,
+        "retry_at": 1796492174.3282032
       },
       "UgxuOaqC5MYsEMvZ7Ax4AaABAg": {
         "parent": "UgxuOaqC5MYsEMvZ7Ax4AaABAg",
@@ -44221,8 +44239,8 @@
         "hash": "bbfd05ebdb6ae363857c7397e6c402be6522c84331e0bc737c913a8dfc82dc63",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796488356.5275872
+        "attempts": 2,
+        "retry_at": 1796492174.3282046
       },
       "UgxYS7ddfLheyOGGTIt4AaABAg": {
         "parent": "UgxYS7ddfLheyOGGTIt4AaABAg",
@@ -44230,8 +44248,8 @@
         "hash": "97d1261a1e557ce7fe4b44f572cae5049aa51abe438ed93619f419b0ddfa55a3",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796488356.527591
+        "attempts": 2,
+        "retry_at": 1796492192.6458812
       },
       "Ugx2G3ejfYmeibntiRJ4AaABAg": {
         "parent": "Ugx2G3ejfYmeibntiRJ4AaABAg",
@@ -44239,8 +44257,8 @@
         "hash": "688e255aa6327b30e35785e29c1a08efa03f7077a5e0602b6436512a33e2c925",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796488356.5275936
+        "attempts": 2,
+        "retry_at": 1796492192.6458893
       },
       "Ugy4A4TovBhUkSiWpd54AaABAg": {
         "parent": "Ugy4A4TovBhUkSiWpd54AaABAg",
@@ -44250,6 +44268,24 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796489475.299407
+      },
+      "UgwKIMvvyFmGBPe0ACZ4AaABAg": {
+        "parent": "UgwKIMvvyFmGBPe0ACZ4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "cf2f0dc056e0915f9b7b3b333fb6101f398c5085db8f4a588a6c12d1213d45f9",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796490392.6458929
+      },
+      "UgwNqyHKfjQNIO_KJS54AaABAg": {
+        "parent": "UgwNqyHKfjQNIO_KJS54AaABAg",
+        "video": "SPzHR8U3EjA",
+        "hash": "83293efde10e52ab4969190273380a8a4b77ee6c4253ba21c44bea104db0e76a",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796490392.6458962
       }
     },
     "records": {
@@ -51759,33 +51795,35 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 252,
+      "read": 262,
       "write": 1650,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 1,
+      "discovered": 2,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 1,
-      "retries": 1,
-      "archive_pages": 1,
-      "remaining": 33,
+      "errors": 12,
+      "retries": 12,
+      "archive_pages": 3,
+      "remaining": 35,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 252,
+      "read_units": 262,
       "write_units": 1650,
       "moderation_write_units": 1300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxRVFYbE5lbU16VG1wWk1FMVVZM05OVkdNMVRtcE5kMDFFU1hwT2VtTXlUbXBSZUU1NWQybFdWMlEyVlZaWk0wMXVVWHBPVlU1WVZXdGtVbE5GY0VSUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1VsWnFZM2xrUkUweFVURmtVMUl4UmtsVGEwNURUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998048,
   "footballi_recent_publications": {
@@ -63124,14 +63162,18 @@
         "generation": 1,
         "sha256": "b580f791c2c9ff33cb86a21b23c474b23e3d0dbc275b2dff0b4b24496fffcce5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپورموسوی: خیبر به دنبال تک امتیاز بود و ما هم کم دقت بودیم\nhttps://footballi.net/video/1079861/%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AA%DA%A9-%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2-%D8%A8%D9%88%D8%AF-%D9%88-%D9%85%D8%A7-%D9%87%D9%85-%DA%A9%D9%85-%D8%AF%D9%82%D8%AA-%D8%A8%D9%88%D8%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 384 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپورموسوی: خیبر به دنبال تک امتیاز بود و ما هم کم دقت بودیم\nhttps://footballi.net/video/1079861/%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AA%DA%A9-%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2-%D8%A8%D9%88%D8%AF-%D9%88-%D9%85%D8%A7-%D9%87%D9%85-%DA%A9%D9%85-%D8%AF%D9%82%D8%AA-%D8%A8%D9%88%D8%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 384 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 830
       }
     },
     "updated_at": 1796487201.41663,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "A56D955A8098",
+      "E78DA502C3F7"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
