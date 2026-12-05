@@ -2560,7 +2560,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079734,
+  "max_seen_video_id": 1079736,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -43354,8 +43354,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T13:31:55.609221+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-05T14:01:26.336162+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -43377,11 +43377,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 73,
-        "editorial_approval_missing": 6,
+        "telegram_rejected": 74,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 168,
         "missing_audio": 6
       }
@@ -43580,32 +43580,14 @@
   "comment_manager": {
     "version": 1,
     "queue": {
-      "UgxxEMhN-4hrH7L8C7h4AaABAg": {
-        "parent": "UgxxEMhN-4hrH7L8C7h4AaABAg",
-        "video": "w5f5mJtCkXE",
-        "hash": "7052a2882ad027a02f72e81922ffe484e26479e41a5c083474c37e47805b7736",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796464923.4601853
-      },
-      "UgyIZawQjKeDwyvJJMN4AaABAg": {
-        "parent": "UgyIZawQjKeDwyvJJMN4AaABAg",
-        "video": "s47qdjHq3nU",
-        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796464930.667083
-      },
       "UgyR41lT7j-gIf6LeE54AaABAg": {
         "parent": "UgyR41lT7j-gIf6LeE54AaABAg",
         "video": "s47qdjHq3nU",
         "hash": "05befa96262f8ad79f444477a6f102bebcb51330bd33db3fe06f0dd1b5e4d09f",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796464930.6670961
+        "attempts": 3,
+        "retry_at": 1796473906.122287
       },
       "Ugx8xhfHC5oofF6oEHd4AaABAg": {
         "parent": "Ugx8xhfHC5oofF6oEHd4AaABAg",
@@ -43613,35 +43595,8 @@
         "hash": "de5a217f917d8ad57dcbce1b8fc04663b8fd9c8717b086beed9990a3d3c55268",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796464930.6671011
-      },
-      "UgwBqLuh0WVCT8CZ2Ed4AaABAg.Ae03FrQWQ1vAe0Zrfm7Ikx": {
-        "parent": "UgwBqLuh0WVCT8CZ2Ed4AaABAg",
-        "video": "s47qdjHq3nU",
-        "hash": "a174ff4ac26bf90ed91cfef7f0eeb8d617a192d098cca303415c16625e8a6c96",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796464930.6671045
-      },
-      "UgxMfjQo3wiH_ct8s594AaABAg.Ae-ndHzDi09Ae0bOvp19d4": {
-        "parent": "UgxMfjQo3wiH_ct8s594AaABAg",
-        "video": "aDUeGK0yEss",
-        "hash": "11d6b56ebd5d141b22297d4aa3a30f0fa3edc379ff9b5b10a15fd0b142a2953b",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796464930.6671069
-      },
-      "UgxX4ap5kSAm7gqWhxt4AaABAg": {
-        "parent": "UgxX4ap5kSAm7gqWhxt4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "36987d8ab14a03558578e3d5eef29aa03ec5bd49b86e35acd824d3eb0f026159",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796464930.6671088
+        "attempts": 3,
+        "retry_at": 1796473906.1222968
       },
       "UgwItkphhjg9VNLWjDl4AaABAg": {
         "parent": "UgwItkphhjg9VNLWjDl4AaABAg",
@@ -43820,8 +43775,8 @@
         "hash": "c0a6a9ee6d3e1f5d5d266fd13fa4ff3f2bcd8b65d188d8aa7af83616dc24e7b3",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.074693
+        "attempts": 2,
+        "retry_at": 1796470306.259904
       },
       "UgxvUTAgPNbxN3eRJzJ4AaABAg": {
         "parent": "UgxvUTAgPNbxN3eRJzJ4AaABAg",
@@ -43829,8 +43784,8 @@
         "hash": "36d30ce291825ed973375df0f85bbdcfb1882519cfab393e41c6d51b17c3cc84",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.074697
+        "attempts": 2,
+        "retry_at": 1796470325.749851
       },
       "Ugw3QmJhbf7wyDmuCoJ4AaABAg": {
         "parent": "Ugw3QmJhbf7wyDmuCoJ4AaABAg",
@@ -43838,8 +43793,8 @@
         "hash": "e38267e9e8365bcf4e24c69edc9f36dd1e79d46cd8de84079baeffa12f55972e",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.074699
+        "attempts": 2,
+        "retry_at": 1796470325.749858
       },
       "Ugzce2ZvS2VXcGFCNml4AaABAg": {
         "parent": "Ugzce2ZvS2VXcGFCNml4AaABAg",
@@ -43847,8 +43802,8 @@
         "hash": "c6241b3d9b808c5b96c9133af69baf02ad68442a8dd8f014b8e4bd5a8ef7d74c",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.0747013
+        "attempts": 2,
+        "retry_at": 1796470325.749861
       },
       "UgxoD2fnMKBHuU88od94AaABAg": {
         "parent": "UgxoD2fnMKBHuU88od94AaABAg",
@@ -43856,8 +43811,8 @@
         "hash": "0e8dd43ad966e68e1d800f0b1ae28c16781783e91fdb0225308193c3875ea524",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.0747032
+        "attempts": 2,
+        "retry_at": 1796470325.749863
       },
       "Ugw-5cQFeSPlQUdCgkV4AaABAg": {
         "parent": "Ugw-5cQFeSPlQUdCgkV4AaABAg",
@@ -43865,8 +43820,8 @@
         "hash": "ed8fe7eeea429c0caad1a14b0fe0f40a636731509b04adc294d26a023b3081d3",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.0747046
+        "attempts": 2,
+        "retry_at": 1796470325.7498643
       },
       "UgzajdV31qvEeMGPtQ54AaABAg": {
         "parent": "UgzajdV31qvEeMGPtQ54AaABAg",
@@ -43874,8 +43829,8 @@
         "hash": "d805df7ef8f505dfaef6b2e36af76d5bef5422f6e61074c79a1ba05e7db18f78",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796464919.074706
+        "attempts": 2,
+        "retry_at": 1796470325.749866
       },
       "UgwQy7CxzvKrdnD8LAt4AaABAg": {
         "parent": "UgwQy7CxzvKrdnD8LAt4AaABAg",
@@ -43935,61 +43890,91 @@
         "parent": "UgykDoxppM_wo93wg1N4AaABAg",
         "video": "pcqCyoOmtOA",
         "hash": "be3571ba0373f81aef93a5f6edc588fa92832fa340d5beea8c4ef67c31363da1",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468525.7498686
       },
       "UgzMEWcziwn6n-yhYOx4AaABAg": {
         "parent": "UgzMEWcziwn6n-yhYOx4AaABAg",
         "video": "pcqCyoOmtOA",
         "hash": "ec3b573af0e3f7d34fa1c5da39f0f084d919b9f01db8d6c4591be4f2a1004bee",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468525.7498705
       },
       "Ugxkvs27tBbEnO4f7BZ4AaABAg.Ae-xZBuXE9NAe1Fy8SSzWY": {
         "parent": "Ugxkvs27tBbEnO4f7BZ4AaABAg",
         "video": "1LuQl_3gz2k",
         "hash": "53af159bbbe76553383a918661a86cb9d3961c25b5ce230eec4614265c19b991",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683715
       },
       "UgwnwjD8NvHrNUqh9F94AaABAg": {
         "parent": "UgwnwjD8NvHrNUqh9F94AaABAg",
         "video": "pcqCyoOmtOA",
         "hash": "b2d537fa3d2dbde20126066005752ba61acc46e0213663c1c5438dab2c8c772d",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683775
       },
       "UgxiObqsTB5juSKhXMF4AaABAg": {
         "parent": "UgxiObqsTB5juSKhXMF4AaABAg",
         "video": "_5SHsEhEijI",
         "hash": "d40b943c4f21ad91aec82a039ef5a654d6eb0fa0c8925f8803ffc6679f1392dc",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683804
       },
       "Ugw5HPZeFd3KMWMcyNV4AaABAg": {
         "parent": "Ugw5HPZeFd3KMWMcyNV4AaABAg",
         "video": "O2cEtcwrc8k",
         "hash": "128c4c9849c3381a6c5b817d725e6be5b04a9c19e430769d8ca59da233b3d87d",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683823
       },
       "Ugy9bjvAfZGfWItwpad4AaABAg": {
         "parent": "Ugy9bjvAfZGfWItwpad4AaABAg",
         "video": "LwN23EeGv84",
         "hash": "07ec5c883c7815d25ba38a8cd7f15ed43cfe2b9d77e488c7d25d5f9a29d7cf70",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683842
       },
       "UgwhYkaSJR-Zk3r8WEx4AaABAg": {
         "parent": "UgwhYkaSJR-Zk3r8WEx4AaABAg",
         "video": "1LuQl_3gz2k",
         "hash": "8096bbce12a159e1951b69efd87e6cf418240c04f57125b46d757a6006256108",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.568386
       },
       "UgyIhoZnddOS9mrhcCd4AaABAg": {
         "parent": "UgyIhoZnddOS9mrhcCd4AaABAg",
         "video": "pcqCyoOmtOA",
         "hash": "e4a7be6f4a50a7be42b961369686bfc08ce21229cd735d7bed83815ba5c3929f",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683875
       },
       "UgzGfyLDFiDhJOiT_uV4AaABAg": {
         "parent": "UgzGfyLDFiDhJOiT_uV4AaABAg",
         "video": "LHBdiwGtG74",
         "hash": "93c065be1b7adea7076a106ae616c8c3c7205540c509dcd23dfefbb08a7843e6",
-        "status": "pending"
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796468544.5683892
       },
       "UgzS5SM_jnCoqyF0o4p4AaABAg": {
         "parent": "UgzS5SM_jnCoqyF0o4p4AaABAg",
@@ -44109,6 +44094,30 @@
         "parent": "UgziZppwQY5W793GL-R4AaABAg",
         "video": "lGldqEtaYu8",
         "hash": "8d1923ea46fe2efd0591225ecf929e5bb93afb0834e375e1c580bc59504b691b",
+        "status": "pending"
+      },
+      "UgzUlXSMXnMIwy5Ua8t4AaABAg": {
+        "parent": "UgzUlXSMXnMIwy5Ua8t4AaABAg",
+        "video": "s47qdjHq3nU",
+        "hash": "4e870307152092cd325d7f4e35b4c358215c0f26cc29dede64c1d11b500f18d3",
+        "status": "pending"
+      },
+      "Ugy4441_-WevA85M-Zl4AaABAg": {
+        "parent": "Ugy4441_-WevA85M-Zl4AaABAg",
+        "video": "lGldqEtaYu8",
+        "hash": "4d6ee2b62cdf8a5e556dbf5b3fbc594188ed5b496f79a8e63b027364abb3cec4",
+        "status": "pending"
+      },
+      "UgwMeoh__xRgsgK9Fzl4AaABAg": {
+        "parent": "UgwMeoh__xRgsgK9Fzl4AaABAg",
+        "video": "1LuQl_3gz2k",
+        "hash": "b73f6dbc0981491d91819d391fd4b58c445941f62aa677a53f36df87a8fa9e34",
+        "status": "pending"
+      },
+      "Ugw42DACxAfG34uwKtV4AaABAg": {
+        "parent": "Ugw42DACxAfG34uwKtV4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "cb5becc18ce6cc338e05afa6ad88c72559d8be27679bec42eeaf73f1065c329d",
         "status": "pending"
       }
     },
@@ -50756,43 +50765,84 @@
         "reviewed_at": 1796463121,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyIZawQjKeDwyvJJMN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
+        "reviewed_at": 1796466706,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwBqLuh0WVCT8CZ2Ed4AaABAg.Ae03FrQWQ1vAe0Zrfm7Ikx": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a174ff4ac26bf90ed91cfef7f0eeb8d617a192d098cca303415c16625e8a6c96",
+        "reviewed_at": 1796466706,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxX4ap5kSAm7gqWhxt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "36987d8ab14a03558578e3d5eef29aa03ec5bd49b86e35acd824d3eb0f026159",
+        "reviewed_at": 1796466706,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxxEMhN-4hrH7L8C7h4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "7052a2882ad027a02f72e81922ffe484e26479e41a5c083474c37e47805b7736",
+        "reviewed_at": 1796466745,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxMfjQo3wiH_ct8s594AaABAg.Ae-ndHzDi09Ae0bOvp19d4": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "11d6b56ebd5d141b22297d4aa3a30f0fa3edc379ff9b5b10a15fd0b142a2953b",
+        "reviewed_at": 1796466746,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 70,
-      "write": 750,
-      "moderation_write": 700
+      "read": 82,
+      "write": 850,
+      "moderation_write": 800
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 0,
+      "discovered": 4,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 0,
-      "errors": 16,
-      "retries": 16,
-      "archive_pages": 3,
-      "remaining": 69,
+      "deleted": 2,
+      "errors": 19,
+      "retries": 19,
+      "archive_pages": 1,
+      "remaining": 68,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "ai_unavailable"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 70,
-      "write_units": 750,
-      "moderation_write_units": 700
+      "read_units": 82,
+      "write_units": 850,
+      "moderation_write_units": 800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWs1RVZYZFBSRWw2VFZSWk5FMVVRWE5OVkdNMVRrUk5NRTVVUVRSTmFrMTRUbXBuZUUxRGQybFdWMlEyVG01YWRXTXhVbmRTVkd4TVZGZDBkRlJYYUhoYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1tUnROWHBXU0VKR1QxVjBUbUV5TVU1aFNFWnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998035,
+  "last_successful_run_slot": 998037,
   "footballi_recent_publications": {
+    "1079736": 1796466681.6522179,
     "1079734": 1796464896.743454,
     "1079729": 1796464896.743454,
     "1079727": 1796461285.4449494,
@@ -50891,8 +50941,7 @@
     "1079546": 1796396809.566146,
     "1079538": 1796392880.8368611,
     "1079537": 1796392880.8368611,
-    "1079534": 1796392880.8368611,
-    "1079533": 1796392880.8368611
+    "1079534": 1796392880.8368611
   },
   "live_fixtures": {
     "fixtures": [
@@ -50904,7 +50953,7 @@
         "kickoff_at": "2026-12-05T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T13:31:05.140204+03:30",
+        "fetched_at": "2026-12-05T14:00:54.160639+03:30",
         "parser_version": 1
       },
       {
@@ -50915,7 +50964,7 @@
         "kickoff_at": "2026-12-05T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T13:31:05.140204+03:30",
+        "fetched_at": "2026-12-05T14:00:54.160639+03:30",
         "parser_version": 1
       },
       {
@@ -50926,7 +50975,7 @@
         "kickoff_at": "2026-12-05T16:15:00+03:30",
         "status": "postponed",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T13:31:05.140204+03:30",
+        "fetched_at": "2026-12-05T14:00:54.160639+03:30",
         "parser_version": 1
       },
       {
@@ -50937,11 +50986,11 @@
         "kickoff_at": "2026-12-05T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T13:31:05.140204+03:30",
+        "fetched_at": "2026-12-05T14:00:54.160639+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-05T13:31:05.140204+03:30",
+    "fetched_at": "2026-12-05T14:00:54.160639+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -50971,7 +51020,7 @@
       "discovery_timestamp": 1796464896.9270358,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079726,
@@ -61124,19 +61173,14 @@
         "card": "پیشنهاد انتشار\nبهترین لحظات فدریکو والورده در رئال مادرید\nhttps://footballi.net/video/1079734/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%DB%8C%DA%A9%D9%88-%D9%88%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%87-%D8%AF%D8%B1-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 381 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 770,
         "decided_at": "2026-12-05T10:30:50.460356+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796466650.460378,
-    "keyboard_codes": [
-      "E41C9F7F4550"
-    ],
-    "receipts": {
-      "772": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -62179,7 +62223,8 @@
     "footballi:1079716": "excluded_content",
     "footballi:1079722": "excluded_content",
     "footballi:1079727": "excluded_content",
-    "footballi:1079729": "excluded_content"
+    "footballi:1079729": "excluded_content",
+    "footballi:1079736": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
