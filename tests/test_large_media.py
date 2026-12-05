@@ -1,0 +1,215 @@
+import contextlib
+import hashlib
+import io
+import os
+import re
+import socket
+import tempfile
+import threading
+import time
+import unittest
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+import footballi_uploader as uploader
+import large_media
+
+
+PAYLOAD = bytes(range(256)) * 4096
+VIDEO_URL = "https://vod.cdnboks.com/approved.mp4?signature=private-test-value"
+SOURCE = "https://footballi.net/video/1079847"
+ETAG = '"strong-v1"'
+
+
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, *_args):
+        pass
+
+    def do_GET(self):
+        start, end = map(int, re.fullmatch(r"bytes=(\d+)-(\d+)", self.headers["Range"]).groups())
+        probe = end == 0
+        record = (start, end, self.headers.get("If-Range"), self.headers["Accept-Encoding"])
+        self.server.seen.append(record)
+        if not probe:
+            self.server.transfers += 1
+        number = self.server.transfers
+        mode = self.server.mode
+        if mode == "stall" and not probe:
+            time.sleep(0.28)
+        ignored = not probe and number > 1 and mode == "ignored"
+        self.send_response(200 if ignored else 206)
+        first = start + int(not probe and number > 1 and mode == "invalid_range")
+        validator = '"changed-v2"' if not probe and number > 1 and mode == "changed" else ETAG
+        if not ignored:
+            self.send_header("Content-Range", f"bytes {first}-{end}/{len(PAYLOAD)}")
+        self.send_header("ETag", 'W/' + ETAG if mode == "weak" else validator)
+        self.send_header("Content-Encoding", "gzip" if mode == "encoded" else "identity")
+        self.send_header("Content-Length", str(end - start + 1))
+        self.end_headers()
+        try:
+            body = PAYLOAD[start:end + 1]
+            if not probe and number == 1 and mode in {"resume", "ignored", "invalid_range", "changed"}:
+                self.wfile.write(body[:300 * 1024])
+                self.wfile.flush()
+                self.connection.shutdown(socket.SHUT_RDWR)
+            else:
+                self.wfile.write(body)
+        except OSError:
+            pass
+
+
+@contextlib.contextmanager
+def origin(mode):
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    server.mode, server.seen, server.transfers = mode, [], 0
+    thread = threading.Thread(target=server.serve_forever, kwargs={"poll_interval": 0.02}, daemon=True)
+    thread.start()
+    try:
+        yield server, f"http://127.0.0.1:{server.server_port}/fixture"
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join()
+
+
+@patch.multiple(large_media, MIN_BYTES=1, SPAN_BYTES=768 * 1024, DISK_RESERVE=0)
+class LargeMediaTests(unittest.TestCase):
+    def download(self, mode, seconds=5):
+        with origin(mode) as (server, url), tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "video.mp4"
+            identity = large_media.probe(url, SOURCE)
+            outcome = large_media.download(url, SOURCE, target, identity, max_seconds=seconds)
+            result = target.read_bytes() if target.exists() else None
+            self.assertFalse(target.with_suffix(".part").exists())
+            return outcome, result, server.seen
+
+    def test_interrupted_range_resumes_at_written_offset_and_matches_bytes(self):
+        outcome, content, seen = self.download("resume")
+        self.assertEqual(outcome, "complete")
+        self.assertEqual(hashlib.sha256(content).digest(), hashlib.sha256(PAYLOAD).digest())
+        self.assertEqual(seen[:3], [(0, 0, None, "identity"), (0, 768 * 1024 - 1, ETAG, "identity"),
+                                   (256 * 1024, len(PAYLOAD) - 1, ETAG, "identity")])
+
+    def test_invalid_range_changed_validator_and_ignored_range_abort_after_partial(self):
+        for mode in ("invalid_range", "changed", "ignored"):
+            with self.subTest(mode=mode):
+                outcome, content, seen = self.download(mode)
+                self.assertEqual(outcome, "range_or_validator_changed")
+                self.assertIsNone(content)
+                self.assertEqual(len(seen), 3)
+                self.assertGreater(seen[-1][0], 0)
+
+    def test_probe_refuses_weak_validator_and_encoded_representation(self):
+        for mode in ("weak", "encoded"):
+            with origin(mode) as (_, url):
+                self.assertIsNone(large_media.probe(url, SOURCE))
+
+    def test_size_disk_request_and_wall_time_limits(self):
+        with origin("normal") as (server, url), tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "video.mp4"
+            identity = large_media.probe(url, SOURCE)
+            with patch.object(large_media, "MAX_BYTES", len(PAYLOAD) - 1):
+                self.assertEqual(large_media.download(url, SOURCE, target, identity), "size_limit")
+            with patch.object(large_media.shutil, "disk_usage", return_value=Mock(free=len(PAYLOAD) - 1)):
+                self.assertEqual(large_media.download(url, SOURCE, target, identity), "disk_limit")
+            self.assertEqual(server.transfers, 0)
+            with patch.object(large_media, "MAX_REQUESTS", 1):
+                self.assertEqual(large_media.download(url, SOURCE, target, identity), "request_limit")
+            self.assertFalse(target.exists())
+        started = time.monotonic()
+        outcome, content, _ = self.download("stall", seconds=0.08)
+        self.assertEqual(outcome, "time_limit")
+        self.assertIsNone(content)
+        self.assertLess(time.monotonic() - started, 0.8)
+
+
+def state_with_approval(digest):
+    item = {"url": SOURCE, "mp4_url": VIDEO_URL, "title": "گفتگو با سرمربی تیم",
+            "description": "مصاحبه فوتبالی", "source": "footballi_web", "category": "VIDEO",
+            "is_short": False, "learning_factor": 1, "download_failures": 2}
+    approval = {"route": "telegram_review", "sha256": digest, "visual_rights_confirmed": True,
+                "audio_rights_confirmed": True}
+    card = {"status": "approved", "preview": False, "approval": approval, "sha256": digest,
+            "button_id": "expected-marker"}
+    state = {"pending_queue": [item], "telegram_review": {"items": {"footballi:1079847": card}},
+             "uploaded_urls": [], "uploaded_titles": [], "seen_raw_titles": [], "seen_mp4s": [],
+             "rejected_urls": [], "daily_uploads": {}, "learning": {"revision": "test"},
+             "last_run": {"uploads": {}, "learning": {}, "media_retries": {}, "rejected_by_reason": {}}}
+    return item, card, state
+
+
+@patch.dict(os.environ, {"FOOTBALLI_ORIGINALS_ONLY": "true", "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false",
+                         "FOOTBALLI_TELEGRAM_CHECKPOINT": "false", "FOOTBALLI_LARGE_MEDIA_STAGE": "true",
+                         "FOOTBALLI_PACKAGING_PILOT": "false", "FOOTBALLI_TITLE_PILOT": "false",
+                         "FOOTBALLI_DESCRIPTION_PILOT": "false"})
+@patch.multiple(large_media, MIN_BYTES=1, SPAN_BYTES=768 * 1024, DISK_RESERVE=0)
+class LargeMediaQueueTests(unittest.TestCase):
+    def test_entry_point_checks_approval_hash_and_hands_exact_file_to_normal_upload(self):
+        verify_probe, receive_file = large_media.probe, large_media.download
+        for digest_matches in (True, False):
+            with self.subTest(digest_matches=digest_matches), origin("resume") as (server, local_url):
+                digest = hashlib.sha256(PAYLOAD if digest_matches else b"changed").hexdigest()
+                _, card, state = state_with_approval(digest)
+                youtube = Mock()
+                insert = youtube.videos.return_value.insert
+                insert.return_value.next_chunk.return_value = None, {"id": "mock-upload"}
+                captured = []
+
+                def media(path, **_kwargs):
+                    captured.append(Path(path).read_bytes())
+                    return Mock()
+
+                output = io.StringIO()
+                with contextlib.redirect_stdout(output), \
+                     patch.object(large_media, "probe", side_effect=lambda _, ref: verify_probe(local_url, ref)), \
+                     patch.object(large_media, "download",
+                                  side_effect=lambda _, *args, **kw: receive_file(local_url, *args, **kw)), \
+                     patch.object(uploader, "load_state", return_value=state), \
+                     patch.object(uploader, "save_state"), patch.object(uploader, "get_youtube_client", return_value=youtube), \
+                     patch.object(uploader, "fetch_channel_existing_videos", return_value=[]), \
+                     patch.object(uploader, "MediaFileUpload", side_effect=media), \
+                     patch.object(uploader, "download_candidate") as ordinary, \
+                     patch.object(uploader, "get_exact_video_dimensions", return_value=(1920, 1080, 240)), \
+                     patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -5)) as audio, \
+                     patch.object(uploader, "call_generate_seo", return_value={"title": "گفتگو با سرمربی تیم"}), \
+                     patch.object(uploader, "call_prepare_thumbnail", return_value=None), \
+                     patch.object(uploader, "add_video_to_playlists"):
+                    uploader.process_large_media()
+                ordinary.assert_not_called()
+                self.assertNotIn("private-test-value", output.getvalue())
+                self.assertGreater(server.seen[-1][0], 0)
+                if digest_matches:
+                    audio.assert_called_once()
+                    insert.assert_called_once()
+                    self.assertEqual(captured, [PAYLOAD])
+                    self.assertEqual(card["status"], "published")
+                else:
+                    audio.assert_not_called()
+                    insert.assert_not_called()
+                    self.assertEqual(card["status"], "file_changed")
+
+    def test_ordinary_queue_defers_large_retry_and_keeps_processing(self):
+        digest = hashlib.sha256(PAYLOAD).hexdigest()
+        item, card, state = state_with_approval(digest)
+        other = {**item, "url": SOURCE.replace("1079847", "1079848"),
+                 "mp4_url": VIDEO_URL.replace("approved", "other"), "download_failures": 0}
+        state["pending_queue"].append(other)
+        state["telegram_review"]["items"]["footballi:1079848"] = card.copy()
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(large_media, "probe", return_value=large_media.Representation(len(PAYLOAD), ETAG)), \
+             patch.object(uploader, "download_candidate", return_value="") as regular, \
+             patch.object(uploader, "save_state"):
+            uploader.process_queue(Mock(), state, state["learning"], "today", set(), set(), set(),
+                                   directory, time.monotonic() + 200, priority_only=True)
+        regular.assert_called_once()
+        self.assertIs(regular.call_args.args[0], other)
+        self.assertEqual(item["download_failures"], 2)
+
+    def test_only_matching_approved_retry_on_trusted_media_host_can_use_late_stage(self):
+        item, card, state = state_with_approval(hashlib.sha256(PAYLOAD).hexdigest())
+        self.assertIsNotNone(uploader.approved_large_media_retry(item, state))
+        self.assertIsNone(uploader.approved_large_media_retry({**item, "is_short": True}, state))
+        self.assertIsNone(uploader.approved_large_media_retry({**item, "mp4_url": "https://unknown.test/video"}, state))
+        card["sha256"] = "f" * 64
+        self.assertIsNone(uploader.approved_large_media_retry(item, state))

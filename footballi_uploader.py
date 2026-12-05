@@ -57,6 +57,7 @@ from scrapers import (
 )
 import ai_seo
 import match_title_review
+import large_media
 import media_utils
 import packaging_pilot
 import scrapers
@@ -1029,6 +1030,35 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
     return {"title": clean_t, "description": full_desc, "tags": tags}
 
 
+LARGE_MEDIA_HOSTS = {"footballi.net", "www.footballi.net", "cdn.oddrun.ir", "vod.cdnboks.com"}
+
+
+def approved_large_media_retry(item, state):
+    """Limit long transfers to retrying approved website videos with matching approval hashes."""
+    key = telegram.source_id(item)
+    if (not key.startswith("footballi:") or item.get("source") != "footballi_web"
+            or item.get("is_short") or item.get("verified_is_short") or not safe_int(item.get("download_failures"))):
+        return None
+    review = state.get("telegram_review", {}).get("items", {}).get(key, {})
+    approval = review.get("approval", {})
+    digest = str(approval.get("sha256") or "")
+    if (review.get("status") != "approved" or review.get("preview")
+            or approval.get("route") not in {"telegram_review", "manual_link", "trusted_show"}
+            or approval.get("audio_rights_confirmed") is not True
+            or approval.get("visual_rights_confirmed") is not True
+            or not re.fullmatch(r"[a-fA-F0-9]{64}", digest)
+            or str(review.get("sha256") or "").lower() != digest.lower()):
+        return None
+    url = item.get("mp4_url") or ""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return None
+    if parts.scheme != "https" or parts.netloc not in LARGE_MEDIA_HOSTS:
+        return None
+    return key, url
+
+
 def download_candidate(top, path, state, deadline):
     source_url = top.get("source_url") or top["url"]
     attempts = safe_int(top.get("download_failures"))
@@ -1097,7 +1127,7 @@ def platform_upload_block(state, quota_key):
 
 
 def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls, seen_mp4s,
-                  media_directory, deadline, *, priority_only, trusted_only=False):
+                  media_directory, deadline, *, priority_only, trusted_only=False, prefetched=None):
     if telegram.preview_only() or platform_upload_block(state, quota_key):
         return
     video_file = os.path.join(media_directory, "video.mp4")
@@ -1108,6 +1138,8 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
     strict = originals.originals_only()
     queue = [item for item in state["pending_queue"]
              if (priority_only if strict else is_priority_item(item, state, now) == priority_only)]
+    if prefetched:
+        queue = [item for item in queue if approved_large_media_retry(item, state) == prefetched]
     if trusted_only:
         queue = [item for item in queue if telegram.approval_route(state, item) == "trusted_show"]
     if strict:
@@ -1190,7 +1222,13 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
                     telegram.set_notice(review_item, "فایل از بررسی کپی‌رایت اولیه عبور نکرد.")
                 continue
 
-        downloaded_url = download_candidate(top, video_file, state, deadline)
+        if not prefetched and os.getenv("FOOTBALLI_LARGE_MEDIA_STAGE") == "true":
+            if approved_large_media_retry(top, state):
+                representation = large_media.probe(top["mp4_url"], top.get("source_url") or top["url"])
+                if representation and representation.size >= large_media.MIN_BYTES:
+                    print("[LARGE-MEDIA] Approved retry left for the separate transfer stage.")
+                    continue
+        downloaded_url = prefetched[1] if prefetched else download_candidate(top, video_file, state, deadline)
         if (not downloaded_url and not top.get("programme_hold") and priority_item
                 and deadline - time.monotonic() > 150):
             top["download_failures"] = max(1, safe_int(top.get("download_failures")))
@@ -1226,6 +1264,9 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         is_short = h >= w and dur <= 180
         top["verified_is_short"] = is_short
         top["is_short"] = is_short
+        if prefetched and is_short:
+            print("[LARGE-MEDIA] Verified as a Short; leaving it to the regular queue.")
+            continue
         if not route and is_short and not is_strictly_domestic_short(top["title"], top.get("description", "")):
             state["pending_queue"].remove(top)
             state["rejected_urls"].append(top["url"])
@@ -1800,6 +1841,77 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
     return trusted_staged
 
 
+def process_large_media():
+    """Process one eligible transfer after the ordinary workflow stages."""
+    if telegram.preview_only():
+        return
+    state = load_state()
+    quota_key = get_quota_reset_key()
+    if platform_upload_block(state, quota_key):
+        return
+    now = datetime.now(ZoneInfo("Asia/Tehran"))
+    policy = state.get("learning") or build_policy(state, now)
+    uploaded = set(state["uploaded_urls"])
+    sources = {originals.source_key(url) for url in uploaded}
+    seen = set(state["seen_mp4s"])
+    checked = 0
+    transfer_deadline = time.monotonic() + large_media.TRANSFER_SECONDS
+    for item in state["pending_queue"]:
+        identity = approved_large_media_retry(item, state)
+        if not identity or identity[0] in sources or item["url"] in uploaded or identity[1] in seen:
+            continue
+        priority = is_priority_item(item, state, now)
+        next_attempt = timestamp(item.get("next_media_attempt"))
+        if next_attempt and now < next_attempt and not priority:
+            continue
+        route = telegram.approval_route(state, item)
+        if route != "manual_link" and programme_hold_enabled() and (
+                item.get("programme_hold") or blocked_candidate_programme(item)):
+            continue
+        if publication_block(item, item.get("category", "VIDEO"), state, policy, now):
+            continue
+
+        referer = item.get("source_url") or item["url"]
+        representation = large_media.probe(identity[1], referer)
+        checked += 1
+        if representation and large_media.MIN_BYTES <= representation.size <= large_media.MAX_BYTES:
+            break
+        if representation and representation.size > large_media.MAX_BYTES:
+            print("[LARGE-MEDIA] Approved source exceeds the 1 GiB transfer cap.")
+        if checked >= 3:
+            return
+    else:
+        return
+
+    with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
+        path = os.path.join(directory, "video.mp4")
+        result = large_media.download(identity[1], referer, path, representation,
+                                      max_seconds=transfer_deadline - time.monotonic())
+        if result != "complete":
+            print(f"[LARGE-MEDIA] Transfer stopped ({result}); partial file discarded.")
+            state.setdefault("last_run", {}).setdefault("media_retries", {})
+            retain_media_retry(item, state, "large_download_failed", priority=priority)
+            return
+        print(f"[LARGE-MEDIA] Downloaded {representation.size:,} bytes; rechecking the usual publication gates.")
+        deadline = time.monotonic() + PUBLISHING_BUDGET_SECONDS
+        quota_key = get_quota_reset_key()
+        if platform_upload_block(state, quota_key):
+            return
+        youtube = get_youtube_client()
+        if not youtube:
+            return
+        try:
+            channel = fetch_channel_existing_videos(youtube, state, max_items=180)
+            known_titles = {normalize_persian(t).lower()
+                            for t in state["uploaded_titles"] + state["seen_raw_titles"]}
+            known_titles.update(normalize_persian(row["title"]).lower() for row in channel)
+            priority_now = is_priority_item(item, state, datetime.now(ZoneInfo("Asia/Tehran")))
+            process_queue(youtube, state, policy, quota_key, known_titles, uploaded, seen, directory,
+                          deadline, priority_only=originals.originals_only() or priority_now, prefetched=identity)
+        finally:
+            save_state(state)
+
+
 def main():
     print("[START] Footballi Bot — independent format schedules and priority match highlights.")
     deadline = time.monotonic() + PUBLISHING_BUDGET_SECONDS
@@ -2009,6 +2121,8 @@ if __name__ == "__main__":
         print(f"[DRY-RUN] Trusted programme candidates: {trusted} | Telegram review candidates: "
               f"{len(waiting) - trusted} | Direct link requests: "
               f"{len(telegram.review_state(audit_state).get('link_requests', {}))}")
+    elif "--process-large-media" in sys.argv[1:]:
+        process_large_media()
     elif "--playlists-only" in sys.argv[1:]:
         run_playlists_only()
     elif sys.argv[1:2] == ["--repair-official-thumbnail"]:

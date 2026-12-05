@@ -49,6 +49,29 @@ The workflow reads `YOUTUBE_TOKEN` and `CLIENT_SECRETS` for YouTube authenticati
 
 For troubleshooting, start with the job summary and stage logs in the [Actions run](https://github.com/fesrix/footballi-bot/actions/workflows/uploader.yml), then check the [upload history](uploaded_matches.json) for the recorded state.
 
+## Approved large-video retries
+
+The regular queue keeps its 105-second per-source download limit. A retry for
+an already-approved Footballi website video can move to a separate stage when
+the CDN confirms a size of at least 48 MiB using a strong ETag. The stage runs
+after the ordinary queue, comments, playlists, and digest. It checks up to three
+eligible sources and transfers at most one per workflow run.
+
+Transfers accept 48 MiB through 1 GiB, reserve 256 MiB of free disk beyond the
+file size, and allow up to 48 requests in 28 minutes. An interrupted response
+can resume from the last written byte using the same ETag. An ignored range,
+changed validator, unexpected range, or encoding aborts the transfer.
+Publishing then uses the normal queue to check the approval hash, audio,
+dimensions, duration, duplicates, publication timing, and quota.
+
+Transfer files live only in the current runner's temporary directory. A fresh
+runner starts at byte zero. No transfer files or raw approval state are saved
+as GitHub Actions artifacts or cache entries. The existing Git state save and
+Telegram checkpoint are still used for bot state. A run that reaches the late
+stage may occupy the serialized workflow for longer than one half-hour slot,
+so a later scheduled run can wait even though the current run's ordinary
+queue and comments have already finished.
+
 ## Renew YouTube access
 
 If Google returns `invalid_grant`, authorize the bot again from a computer
