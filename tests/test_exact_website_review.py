@@ -76,3 +76,41 @@ class ExactWebsiteReviewTests(unittest.TestCase):
         self.assertFalse(uploader.can_recheck_exact_review(base, {"status": "rejected"}, now))
         self.assertFalse(uploader.can_recheck_exact_review(base, None, now + 49 * 3600))
         self.assertFalse(uploader.can_recheck_exact_review({**base, "telegram_screening_version": 3}, None, now))
+
+    def test_replace_changed_direct_file_despite_stale_review_screening(self):
+        source = {"url": "https://footballi.net/video/1234/press", "video_id": 1234,
+                  "source": "footballi_web", "mp4_url": PRIMARY, "alternate_mp4_url": OTHER,
+                  "title": "نشست خبری مربی", "description": "نشست خبری پس از بازی",
+                  "telegram_screening": "quality_or_format_rejected", "telegram_screening_version": 3,
+                  "originals_decision": "editorial_approval_missing"}
+        verified = {**source, "exact_mp4": True, "alternate_mp4_url": ""}
+        old = {"status": "file_changed", "preview": False, "request_message_id": 81,
+               "generation": 1, "sha256": "a" * 64, "approval": {"route": "manual_link"}}
+        state = {"originals_waiting": [source], "seen_mp4s": [],
+                 "telegram_review": {"items": {"footballi:1234": old}}}
+        reviewer = Mock()
+        reviewer.send_card.return_value = True
+        with tempfile.TemporaryDirectory() as tmp:
+            def download(item, path, state, deadline, **kwargs):
+                self.assertEqual(item["mp4_url"], PRIMARY)
+                self.assertEqual(item["alternate_mp4_url"], "")
+                Path(path).write_bytes(b"changed complete version")
+                return PRIMARY
+            with patch.object(uploader, "extract_video_page_details", return_value=verified), \
+                 patch.object(uploader, "download_candidate", side_effect=download) as fetch, \
+                 patch.object(uploader, "get_exact_video_dimensions", side_effect=[(1920, 1080, 68), (1920, 1080, 531)]), \
+                 patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -3)), \
+                 patch.object(uploader.telegram, "checkpoint"):
+                uploader.propose_telegram_reviews(reviewer, state, tmp, time.monotonic() + 400)
+                self.assertEqual(source["telegram_screening_generation"], 1)
+                uploader.propose_telegram_reviews(reviewer, state, tmp, time.monotonic() + 400)
+                self.assertEqual(fetch.call_count, 1)
+                source.pop("telegram_screening_generation")
+                uploader.propose_telegram_reviews(reviewer, state, tmp, time.monotonic() + 400)
+        reviewer.send_card.assert_called_once()
+        replacement = state["telegram_review"]["items"]["footballi:1234"]
+        self.assertEqual(replacement["generation"], 2)
+        self.assertEqual(replacement["status"], "waiting")
+        self.assertNotIn("approval", replacement)
+        self.assertEqual(replacement["request_message_id"], 81)
+        self.assertNotEqual(replacement["sha256"], old["sha256"])
