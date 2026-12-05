@@ -958,7 +958,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1796486494.268424,
-      "attempt_count": 7,
+      "attempt_count": 8,
       "is_short": false,
       "originals_decision": "excluded_content",
       "ai_score": 6,
@@ -966,6 +966,51 @@
       "learning_factor": 1,
       "verified_is_short": false,
       "duration_seconds": 460.343
+    },
+    {
+      "video_id": 1079875,
+      "published_at": null,
+      "discovered_at": 1796490099.724058,
+      "url": "https://footballi.net/video/1079875/%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AA%D8%AD%D9%85%D9%84-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B2-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AF%D9%88%D8%B1-%D8%A8%D8%A7%D8%B4%D9%85",
+      "title": "وریا غفوری: تحمل نداشتم بیشتر از این از فوتبال دور باشم",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,ملوان بندرانزلی,وریا غفوری,شمس آذر قزوین",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-5c38589f-56c6-440b-a657-b7ce42d01935.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/YWStNkCP1YBcUx9iuGhIUQrQLps2gv9nhIHZG8Y6.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079875/%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AA%D8%AD%D9%85%D9%84-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B2-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AF%D9%88%D8%B1-%D8%A8%D8%A7%D8%B4%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1796490098.492848,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796490099.7240808,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 359.693,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 359.693,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -2648,7 +2693,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079889,
+  "max_seen_video_id": 1079894,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -43927,8 +43972,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T21:02:27.713578+03:30",
-    "new_web_candidates": 8,
+    "finished_at": "2026-12-05T21:25:35.858880+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {
       "excluded_content": 1
@@ -43939,7 +43984,7 @@
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 1
+      "priority_match_day": 0
     },
     "live_scores": {
       "status": "ok",
@@ -43949,28 +43994,19 @@
     },
     "learning": {
       "revision": "13006cd31f3e2785",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "21:01"
+      "changes": []
     },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "SfPhvH3KgmQ"
-    ],
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 82,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 191,
+        "telegram_rejected": 83,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 194,
         "missing_audio": 6
       }
     },
-    "queue_size": 1,
+    "queue_size": 2,
     "daily_uploads": {
       "main": 6,
       "short": 6,
@@ -44188,8 +44224,8 @@
         "hash": "b6e3f426b21f03711333a56ded336bcf1bc8af6af28bdaca5977c96fb6b17d47",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0470984
+        "attempts": 5,
+        "retry_at": 1796514958.8414247
       },
       "Ugx_ePwNxvo4db7P4eF4AaABAg": {
         "parent": "Ugx_ePwNxvo4db7P4eF4AaABAg",
@@ -44197,8 +44233,8 @@
         "hash": "8a29734ea69cfe9607b3842fc3f5ce3fae718027bf54389d59832a21c84497da",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471098
+        "attempts": 5,
+        "retry_at": 1796514958.8414326
       },
       "Ugx6co5w8ZPkjMPLo254AaABAg": {
         "parent": "Ugx6co5w8ZPkjMPLo254AaABAg",
@@ -44206,8 +44242,8 @@
         "hash": "a700e91ea09f95861598286ffc68da358bf4bcdf34f27f9e8a76f0c384d2376d",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471141
+        "attempts": 5,
+        "retry_at": 1796514958.8414354
       },
       "UgyCFbfTDPJkE3G46sV4AaABAg": {
         "parent": "UgyCFbfTDPJkE3G46sV4AaABAg",
@@ -44215,8 +44251,8 @@
         "hash": "d324858200466eccc5bad23097bfb56ef7a3e1b05327f4893e104cef5da7809f",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471168
+        "attempts": 5,
+        "retry_at": 1796514958.8414376
       },
       "UgxbEwioHuNpRh7PCY14AaABAg": {
         "parent": "UgxbEwioHuNpRh7PCY14AaABAg",
@@ -44224,8 +44260,8 @@
         "hash": "3acad90141637c622b993558be45b5bf61cc566f90a7880785ee612b774c847d",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471194
+        "attempts": 5,
+        "retry_at": 1796514958.841442
       },
       "UgwwIEuJGuz3nkHrEHx4AaABAg": {
         "parent": "UgwwIEuJGuz3nkHrEHx4AaABAg",
@@ -44233,8 +44269,8 @@
         "hash": "e9df31128395fc1ac639e44023ac862b608402a34142c252038729a460043210",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471215
+        "attempts": 5,
+        "retry_at": 1796514958.841444
       },
       "UgzB2eLwNjCvOwPurn54AaABAg": {
         "parent": "UgzB2eLwNjCvOwPurn54AaABAg",
@@ -44242,8 +44278,8 @@
         "hash": "a402201e2554eac3c822112a5cd4b42f80a9178fc2f5feab6a85fdd1b7dc8fe4",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471234
+        "attempts": 5,
+        "retry_at": 1796514958.8414464
       },
       "UgxMizW5UYccEvTE6v94AaABAg": {
         "parent": "UgxMizW5UYccEvTE6v94AaABAg",
@@ -44251,8 +44287,8 @@
         "hash": "32d22e04d3c8a6f5988a84db174a23fca7016cbdf8d6996da223515733cb84bc",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796492090.0471253
+        "attempts": 5,
+        "retry_at": 1796514958.8414476
       },
       "UgxvUTAgPNbxN3eRJzJ4AaABAg": {
         "parent": "UgxvUTAgPNbxN3eRJzJ4AaABAg",
@@ -44422,8 +44458,8 @@
         "hash": "2278c8228f2ef6053790f076e4ef12316ab4cee4dd9c0d29cc225145da784d3e",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796492174.3282032
+        "attempts": 3,
+        "retry_at": 1796500577.5831811
       },
       "UgxuOaqC5MYsEMvZ7Ax4AaABAg": {
         "parent": "UgxuOaqC5MYsEMvZ7Ax4AaABAg",
@@ -44431,8 +44467,8 @@
         "hash": "bbfd05ebdb6ae363857c7397e6c402be6522c84331e0bc737c913a8dfc82dc63",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796492174.3282046
+        "attempts": 3,
+        "retry_at": 1796500577.5831888
       },
       "UgxYS7ddfLheyOGGTIt4AaABAg": {
         "parent": "UgxYS7ddfLheyOGGTIt4AaABAg",
@@ -44440,8 +44476,8 @@
         "hash": "97d1261a1e557ce7fe4b44f572cae5049aa51abe438ed93619f419b0ddfa55a3",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796492192.6458812
+        "attempts": 3,
+        "retry_at": 1796500577.5831914
       },
       "Ugx2G3ejfYmeibntiRJ4AaABAg": {
         "parent": "Ugx2G3ejfYmeibntiRJ4AaABAg",
@@ -44449,8 +44485,8 @@
         "hash": "688e255aa6327b30e35785e29c1a08efa03f7077a5e0602b6436512a33e2c925",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796492192.6458893
+        "attempts": 3,
+        "retry_at": 1796500577.5831933
       },
       "Ugy4A4TovBhUkSiWpd54AaABAg": {
         "parent": "Ugy4A4TovBhUkSiWpd54AaABAg",
@@ -44467,8 +44503,8 @@
         "hash": "8310b0bd1b44d61fc2ce51448c263be9b0793e613e9b57ce84006bc0e3315d83",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796492165.3975341
+        "attempts": 2,
+        "retry_at": 1796496977.5831954
       },
       "UgzW7XbMpZK2-oefRDN4AaABAg": {
         "parent": "UgzW7XbMpZK2-oefRDN4AaABAg",
@@ -44476,8 +44512,8 @@
         "hash": "ccd1da78d58d5c8fe8dc0308963244732c0857cfed1e6017cd7a31b35398a15b",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796492165.3975375
+        "attempts": 2,
+        "retry_at": 1796496977.583197
       },
       "Ugy1352i7Kp3U1JLvGp4AaABAg": {
         "parent": "Ugy1352i7Kp3U1JLvGp4AaABAg",
@@ -44485,8 +44521,29 @@
         "hash": "48192be661fd31980bddc6198681ea32cb8139d28b8f7f0ce594f9a68f68bfe3",
         "status": "retry",
         "error": "ai_missing_or_invalid",
+        "attempts": 2,
+        "retry_at": 1796496977.5831993
+      },
+      "UgyRtrOAmmbekWulzXF4AaABAg": {
+        "parent": "UgyRtrOAmmbekWulzXF4AaABAg",
+        "video": "LwN23EeGv84",
+        "hash": "c78f5e79b464dde57e37850f7ba4a6b0308a09c9fed6eabca4800d79f13a151b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
         "attempts": 1,
-        "retry_at": 1796492165.3975396
+        "retry_at": 1796495177.583201
+      },
+      "UgwjWizxch0ADhK5HD54AaABAg": {
+        "parent": "UgwjWizxch0ADhK5HD54AaABAg",
+        "video": "MUAxJorHRDI",
+        "hash": "4f22194db111414c15c26fd8c7f3cbfc87f9e86d5e2982037a489be226b0bd82",
+        "status": "pending"
+      },
+      "UgwQiHp4KlARudI6fmV4AaABAg": {
+        "parent": "UgwQiHp4KlARudI6fmV4AaABAg",
+        "video": "MUAxJorHRDI",
+        "hash": "3cf1db190fad478fc4be25ae96469b4e7e31dabe3fe1e7f9276abb3f93652d7a",
+        "status": "pending"
       }
     },
     "records": {
@@ -52079,36 +52136,42 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 286,
+      "read": 296,
       "write": 1700,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 10,
+      "discovered": 3,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 9,
-      "replied": 1,
+      "reviewed_no_reply": 0,
+      "replied": 0,
       "deleted": 0,
-      "errors": 0,
-      "retries": 0,
+      "errors": 16,
+      "retries": 16,
       "archive_pages": 3,
-      "remaining": 36,
+      "remaining": 39,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 286,
+      "read_units": 296,
       "write_units": 1700,
       "moderation_write_units": 1300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxVVFUUk9lbU42VGtSSk1rMVVRWE5OVkdNMVRtcE5lRTFFWnpOT2VrMHdUV3BaZUUxRGQybFdWMlEwVWtkVmVGTkZlSEJXYTA1bVZqQldVVlJHWkUxWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1JWcFVSa2xVUjJ4WFVURTVXRkpXUWsxV01IaGhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUUxRVp6Rk9hbWN3VGtSSk0wNXFUWE5OVkdNMVRsUkZkMDlFVlRKUFJGRXdUV3BqTWsxNWQybFdWMlEwVmtkS1VXUXlVbmxrUjBab1pGZHNjMkpyT1VkVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1ZWbHNRak5hU0Vvd1dWZEdNV0ZYZUhWVU1GcFBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998051,
   "footballi_recent_publications": {
+    "1079894": 1796493153.326301,
+    "1079893": 1796493153.326301,
+    "1079892": 1796493153.326301,
+    "1079891": 1796493153.326301,
     "1079889": 1796491881.7746372,
     "1079888": 1796491881.7746372,
     "1079887": 1796491881.7746372,
@@ -52204,11 +52267,7 @@
     "1079694": 1796421679.044572,
     "1079693": 1796421679.044572,
     "1079691": 1796421679.044572,
-    "1079689": 1796419881.6749494,
-    "1079680": 1796419881.6749494,
-    "1079679": 1796418101.3436158,
-    "1079675": 1796418101.3436158,
-    "1079673": 1796418101.3436158
+    "1079689": 1796419881.6749494
   },
   "live_fixtures": {
     "fixtures": [
@@ -52220,7 +52279,7 @@
         "kickoff_at": "2026-12-05T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T21:00:56.279045+03:30",
+        "fetched_at": "2026-12-05T21:22:02.793961+03:30",
         "parser_version": 1
       },
       {
@@ -52231,16 +52290,97 @@
         "kickoff_at": "2026-12-05T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T21:00:56.279045+03:30",
+        "fetched_at": "2026-12-05T21:22:02.793961+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-05T21:00:56.279045+03:30",
+    "fetched_at": "2026-12-05T21:22:02.793961+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1079894,
+      "published_at": null,
+      "discovered_at": 1796493153.567164,
+      "url": "https://footballi.net/video/1079894/%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D9%82%D9%88%D9%84-%D9%85%DB%8C-%D8%AF%D9%87%D9%85-%D8%A7%DB%8C%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%D8%A7-%D8%AE%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D8%AA%D8%B1-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF",
+      "title": "افشین قطبی: قول می دهم این ملوان قطعا خیلی بهتر خواهد شد",
+      "description": "نشست خبری افشین قطبی سرمربی ملوان بعد از شکست مقابل شمس آذرفکر می‌کنم حدود ۲۴ ساعت است که در اینجا حضور دارم، اما شک نکنید که این تیم در ۱۳ روز باقی‌مانده تا بازی بعدی، از هر نظر بسیار بهتر خواهد شد. تلاش می‌کنیم در مسابقات آینده امتیازهای لازم را کسب کنیم.این تیم نیاز دارد که از تعطیلات نیم‌فصل استفاده کند تا خودش را تقویت کند و شرایط بهتری به دست بیاورد تا که بتوانیم در نیم‌فصل دوم نتایج بهتری کسب کنیم. دو بازی باقی‌مانده تا پایان نیم‌فصل نیز به من و کادر فنی‌ای که در کنارم خواهند بود، فرصت می ...",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-52a18971-b353-4dfc-b31c-cc9c87200256.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-f051011b-51cd-4821-8cc0-87e15c6938fd.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/vcVKahqxLP9x39RNkZljorysvvrsNaCgY5NjT83w.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079894/%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D9%82%D9%88%D9%84-%D9%85%DB%8C-%D8%AF%D9%87%D9%85-%D8%A7%DB%8C%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%82%D8%B7%D8%B9%D8%A7-%D8%AE%DB%8C%D9%84%DB%8C-%D8%A8%D9%87%D8%AA%D8%B1-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796493153.326301,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796493153.5671833,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079891,
+      "published_at": null,
+      "discovered_at": 1796493155.3354754,
+      "url": "https://footballi.net/video/1079891/%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88-%D8%B4%D8%B9%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86",
+      "title": "عتراض و شعار هواداران ملوان نسبت به بازیکنان",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,ملوان بندرانزلی,لیگ برتر ایران",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-bffecab4-ad29-40d9-abeb-36d38cae5621.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-f051011b-51cd-4821-8cc0-87e15c6938fd.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Ek6EYuKaQqXkwobW4AuJpV27ouziuEbvwjhxwDxS.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079891/%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88-%D8%B4%D8%B9%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%86%D8%B3%D8%A8%D8%AA-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796493153.326301,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796493155.335492,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
+    {
+      "video_id": 1079823,
+      "published_at": null,
+      "discovered_at": 1796493155.566993,
+      "url": "https://footballi.net/video/1079823/%DA%86%D8%A7%D9%84%D8%B4-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%84%D8%AA%D8%A7%D9%88%DB%8C%DA%AF%D9%88",
+      "title": "چالش تمرینی بازیکنان بارسلونا پیش از تقابل با سلتاویگو",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | لالیگا,بارسلونا,سلتاویگو,تمرین",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-f051011b-51cd-4821-8cc0-87e15c6938fd.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-4a68c380-e6fc-4ee3-a8e9-b994b2120d18.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/9t6FPum9v0mY4OkH22Ccm85zsIDneW4e3owziMZO.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079823/%DA%86%D8%A7%D9%84%D8%B4-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%84%D8%AA%D8%A7%D9%88%DB%8C%DA%AF%D9%88",
+      "source_published_at": null,
+      "source_first_seen_at": 1796493153.326301,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796493155.5670094,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
+    },
     {
       "video_id": 1079782,
       "published_at": null,
@@ -52265,7 +52405,7 @@
       "discovery_timestamp": 1796491884.5551045,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079876,
@@ -52293,34 +52433,6 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected"
-    },
-    {
-      "video_id": 1079875,
-      "published_at": null,
-      "discovered_at": 1796490099.724058,
-      "url": "https://footballi.net/video/1079875/%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AA%D8%AD%D9%85%D9%84-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B2-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AF%D9%88%D8%B1-%D8%A8%D8%A7%D8%B4%D9%85",
-      "title": "وریا غفوری: تحمل نداشتم بیشتر از این از فوتبال دور باشم",
-      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,ملوان بندرانزلی,وریا غفوری,شمس آذر قزوین",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-5c38589f-56c6-440b-a657-b7ce42d01935.mp4",
-      "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/YWStNkCP1YBcUx9iuGhIUQrQLps2gv9nhIHZG8Y6.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1079875/%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AA%D8%AD%D9%85%D9%84-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B2-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AF%D9%88%D8%B1-%D8%A8%D8%A7%D8%B4%D9%85",
-      "source_published_at": null,
-      "source_first_seen_at": 1796490098.492848,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796490099.7240808,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "next_media_attempt": 1796491532.0968115
     },
     {
       "video_id": 1079874,
@@ -63535,8 +63647,7 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content",
-        "notice": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content"
+        "result": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content"
       },
       "footballi:1079865": {
         "status": "published",
@@ -63599,7 +63710,7 @@
         "video_id": "SfPhvH3KgmQ"
       },
       "footballi:1079875": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "3661b75dbf4d29fcbb1f814bb8982775",
         "generation": 1,
@@ -63615,8 +63726,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1079782": {
         "status": "rejected",
@@ -63628,21 +63739,14 @@
         "card": "پیشنهاد انتشار\nهیچکس از تیم فلیک جان سالم به در نمی‌برد؛ سرنوشت سلتاویگو چه خواهد شد؟\nhttps://footballi.net/video/1079782/%D9%87%DB%8C%DA%86%DA%A9%D8%B3-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%81%D9%84%DB%8C%DA%A9-%D8%AC%D8%A7%D9%86-%D8%B3%D8%A7%D9%84%D9%85-%D8%A8%D9%87-%D8%AF%D8%B1-%D9%86%D9%85%DB%8C-%D8%A8%D8%B1%D8%AF-%D8%B3%D8%B1%D9%86%D9%88%D8%B4%D8%AA-%D8%B3%D9%84%D8%AA%D8%A7%D9%88%DB%8C%DA%AF%D9%88-%DA%86%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 844,
         "decided_at": "2026-12-05T17:51:58.921626+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796493118.9216316,
-    "keyboard_codes": [
-      "BF879C7E819A",
-      "3661B75DBF4D"
-    ],
-    "receipts": {
-      "846": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "847": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -64721,7 +64825,9 @@
     "footballi:1079885": "excluded_content",
     "footballi:1079884": "excluded_content",
     "footballi:1079883": "excluded_content",
-    "footballi:1079882": "excluded_content"
+    "footballi:1079882": "excluded_content",
+    "footballi:1079893": "excluded_content",
+    "footballi:1079892": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
