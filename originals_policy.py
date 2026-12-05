@@ -15,6 +15,7 @@ from programme_hold import blocked_programme, _text_values
 
 APPROVALS = Path(__file__).with_name("approved_originals.json")
 ARCHIVED_REASONS = {"excluded_content", "excluded_programme"}
+OWNER_REVIEW = object()
 EDITORIAL_REVIEW_MIGRATION = 2
 FOOTBALLI_DEFAULT_KEYWORDS = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
 EDITORIAL_TOPICS = (
@@ -142,16 +143,18 @@ def prohibited(candidate, *extra):
     return ""
 
 
-def without_generic_summary_tag(candidate, metadata):
-    """Drop only a standalone SEO summary label unsupported by the reviewed source."""
-    from scrapers import normalize_persian
+def owner_review(record):
+    return record.get("_owner_review") is OWNER_REVIEW
 
-    tags = metadata["tags"]
-    kept = [tag for tag in tags if normalize_persian(tag).strip() != "خلاصه بازی"]
-    if len(kept) == len(tags):
-        return None
-    revised = {**metadata, "tags": kept or ["فوتبالی", "Footballi"]}
-    return revised if not prohibited(candidate, revised) else None
+
+def owner_programme_hold(candidate, *extra):
+    """Keep the separate programme hold for ordinary owner-reviewed uploads."""
+    hold = candidate.get("programme_hold")
+    fields = {key: value for key, value in candidate.items()
+              if key not in {"category", "priority_reason", "programme_hold", "originals_decision"}}
+    return bool((hold and hold != "excluded_content")
+                or candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"}
+                or blocked_programme(fields, *extra, force=True))
 
 
 def exclusion_fields(candidate, metadata, path, reason):
@@ -170,6 +173,8 @@ def admission(candidate, approvals):
     record = approvals.get(key) if key else None
     if record and record.get("route") == "manual_link" and key.startswith("footballi:"):
         return record, ""
+    if record and owner_review(record):
+        return record, "excluded_programme" if owner_programme_hold(candidate) else ""
     reason = prohibited(candidate)
     if reason:
         return None, reason
@@ -249,7 +254,11 @@ def file_sha256(path):
 def verify_upload(candidate, path, final, approvals=None):
     record, reason = admission(candidate, load_approvals() if approvals is None else approvals)
     if not reason and record.get("route") != "manual_link":
-        reason = prohibited(candidate, final, Path(path).name)
+        if owner_review(record):
+            if owner_programme_hold(candidate, final, Path(path).name):
+                reason = "excluded_programme"
+        else:
+            reason = prohibited(candidate, final, Path(path).name)
     if reason:
         return reason
     try:
@@ -283,8 +292,13 @@ def repartition_queue(state, candidates=(), *, approvals=None, rejected=()):
             or (review.get("request_message_id") and not review.get("preview")
                 and review.get("status") in {"file_changed", "waiting"})
         )
+        owner = owner_review(approvals.get(key, {}))
         if key in exclusions and not manual:
-            continue
+            if not owner or exclusions[key] != "excluded_content":
+                continue
+            exclusions.pop(key)
+        if owner and item.get("programme_hold") == "excluded_content":
+            item.pop("programme_hold")
         _, reason = admission(item, approvals)
         if key and reason in ARCHIVED_REASONS and not manual:
             exclusions[key] = reason

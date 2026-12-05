@@ -13,6 +13,7 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 import footballi_uploader as uploader
+from telegram_fixtures import owner_card
 import large_media
 
 
@@ -128,10 +129,7 @@ def state_with_approval(digest):
     item = {"url": SOURCE, "mp4_url": VIDEO_URL, "title": "گفتگو با سرمربی تیم",
             "description": "مصاحبه فوتبالی", "source": "footballi_web", "category": "VIDEO",
             "is_short": False, "learning_factor": 1, "download_failures": 2}
-    approval = {"route": "telegram_review", "sha256": digest, "visual_rights_confirmed": True,
-                "audio_rights_confirmed": True}
-    card = {"status": "approved", "preview": False, "approval": approval, "sha256": digest,
-            "button_id": "expected-marker"}
+    card = owner_card(item, digest)
     state = {"pending_queue": [item], "telegram_review": {"items": {"footballi:1079847": card}},
              "uploaded_urls": [], "uploaded_titles": [], "seen_raw_titles": [], "seen_mp4s": [],
              "rejected_urls": [], "daily_uploads": {}, "learning": {"revision": "test"},
@@ -150,7 +148,9 @@ class LargeMediaQueueTests(unittest.TestCase):
         for digest_matches in (True, False):
             with self.subTest(digest_matches=digest_matches), origin("resume") as (server, local_url):
                 digest = hashlib.sha256(PAYLOAD if digest_matches else b"changed").hexdigest()
-                _, card, state = state_with_approval(digest)
+                item, card, state = state_with_approval(digest)
+                item.pop("download_failures")
+                item.update(originals_decision="excluded_content", verified_is_short=False, duration_seconds=460.343)
                 youtube = Mock()
                 insert = youtube.videos.return_value.insert
                 insert.return_value.next_chunk.return_value = None, {"id": "mock-upload"}
@@ -191,11 +191,11 @@ class LargeMediaQueueTests(unittest.TestCase):
 
     def test_ordinary_queue_defers_large_retry_and_keeps_processing(self):
         digest = hashlib.sha256(PAYLOAD).hexdigest()
-        item, card, state = state_with_approval(digest)
+        item, _, state = state_with_approval(digest)
         other = {**item, "url": SOURCE.replace("1079847", "1079848"),
                  "mp4_url": VIDEO_URL.replace("approved", "other"), "download_failures": 0}
         state["pending_queue"].append(other)
-        state["telegram_review"]["items"]["footballi:1079848"] = card.copy()
+        state["telegram_review"]["items"]["footballi:1079848"] = owner_card(other, digest)
         with tempfile.TemporaryDirectory() as directory, \
              patch.object(large_media, "probe", return_value=large_media.Representation(len(PAYLOAD), ETAG)), \
              patch.object(uploader, "download_candidate", return_value="") as regular, \

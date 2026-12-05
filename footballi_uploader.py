@@ -501,6 +501,15 @@ def format_source_description(description, source_url):
     return f"{description.rstrip()}\n\n{link}".lstrip()
 
 
+def format_publish_metadata(seo, candidate, category, source_url, marker):
+    description = format_source_description(seo.get("description", candidate.get("description", "")), source_url)
+    return {
+        "title": format_upload_title(seo.get("title", candidate["title"]), candidate, category),
+        "description": description[:4900] + "\n\n" + marker if marker else description,
+        "tags": seo.get("tags", ["فوتبالی", "فوتبال ایران"]),
+    }
+
+
 def _playlist_text(value: str) -> str:
     return normalize_persian(value.split("|", 1)[0]).casefold()
 
@@ -1029,17 +1038,25 @@ def approved_large_media_retry(item, state):
     """Limit long transfers to retrying approved website videos with matching approval hashes."""
     key = telegram.source_id(item)
     if (not key.startswith("footballi:") or item.get("source") != "footballi_web"
-            or item.get("is_short") or item.get("verified_is_short") or not safe_int(item.get("download_failures"))):
+            or item.get("is_short") or item.get("verified_is_short")):
         return None
     review = state.get("telegram_review", {}).get("items", {}).get(key, {})
     approval = review.get("approval", {})
     digest = str(approval.get("sha256") or "")
     if (review.get("status") != "approved" or review.get("preview")
-            or approval.get("route") not in {"telegram_review", "manual_link", "trusted_show"}
+            or telegram.approval_route(state, item) not in {"telegram_review", "manual_link", "trusted_show"}
             or approval.get("audio_rights_confirmed") is not True
             or approval.get("visual_rights_confirmed") is not True
             or not re.fullmatch(r"[a-fA-F0-9]{64}", digest)
             or str(review.get("sha256") or "").lower() != digest.lower()):
+        return None
+    previously_rejected_after_download = (
+        approval.get("route") == "telegram_review" and item.get("originals_decision") == "excluded_content"
+        and item.get("category") == "VIDEO" and item.get("verified_is_short") is False
+        and isinstance(item.get("duration_seconds"), (float, int)) and item["duration_seconds"] > 0
+        and not originals.prohibited(item)
+    )
+    if not safe_int(item.get("download_failures")) and not previously_rejected_after_download:
         return None
     url = item.get("mp4_url") or ""
     try:
@@ -1065,7 +1082,10 @@ def download_candidate(top, path, state, deadline):
             manual = telegram.approval_route(state, top) == "manual_link"
             programme = "" if manual else blocked_candidate_programme(fresh)
             if not manual and not programme and originals.originals_only():
-                programme = originals.prohibited(fresh)
+                if telegram.owner_approval(telegram.source_id(top), review or {}):
+                    programme = "excluded_programme" if originals.owner_programme_hold(fresh) else ""
+                else:
+                    programme = originals.prohibited(fresh)
             if programme:
                 top["programme_hold"] = programme
                 print(f"[PROGRAMME-HOLD] {programme}: refreshed source for candidate {top.get('video_id')}")
@@ -1118,6 +1138,13 @@ def platform_upload_block(state, quota_key):
     return ""
 
 
+def queued_programme_hold(item, route):
+    if route == "manual_link" or not programme_hold_enabled():
+        return False
+    hold = item.get("programme_hold")
+    return (hold and (hold != "excluded_content" or route != "telegram_review")) or blocked_candidate_programme(item)
+
+
 def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls, seen_mp4s,
                   media_directory, deadline, *, priority_only, trusted_only=False, prefetched=None):
     if telegram.preview_only() or platform_upload_block(state, quota_key):
@@ -1149,8 +1176,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
 
     for top in queue:
         route = telegram.approval_route(state, top)
-        if route != "manual_link" and programme_hold_enabled() and (
-                top.get("programme_hold") or blocked_candidate_programme(top)):
+        if queued_programme_hold(top, route):
             continue
         if deadline - time.monotonic() < MIN_TIME_TO_START_CANDIDATE:
             print("[BUDGET] Leaving remaining candidates for the next half-hour run.")
@@ -1372,27 +1398,19 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     else:
         seo = call_generate_seo(source_title, source_description, cat, is_short,
                                 learning_context=style, match_context=match_context)
-    final_title = format_upload_title(seo.get("title", candidate["title"]), candidate, title_category)
-    final_desc = seo.get("description", candidate.get("description", ""))
-    final_tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
     source_url = candidate.get("source_url") or candidate.get("url")
-    final_desc = format_source_description(final_desc, source_url)
-
-    if approval_card:
-        marker = f"Footballi ID: {approval_card['button_id']}"
-        final_desc = final_desc[:4900] + "\n\n" + marker
+    marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
+    metadata = format_publish_metadata(seo, candidate, title_category, source_url, marker)
     if originals.originals_only() or approval_card:
-        metadata = {"title": final_title, "description": final_desc, "tags": final_tags}
         approvals = telegram.approvals_for(state)
+        approved = approvals.get(source_id, {})
+        if originals.owner_review(approved) and originals.prohibited(candidate, metadata):
+            source_seo = ai_seo.source_seo_metadata(source_title, source_description, cat, is_short)
+            if source_seo:
+                seo = {**source_seo, "packaging_outcome": "vetted_source_fallback"}
+                metadata = format_publish_metadata(seo, candidate, title_category, source_url, marker)
+                print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
-        if (decision == "excluded_content" and route == "telegram_review"
-                and source_id.startswith("footballi:") and cat == "VIDEO" and not is_short):
-            revised = originals.without_generic_summary_tag(candidate, metadata)
-            if revised:
-                decision = originals.verify_upload(candidate, video_file, revised, approvals)
-                metadata = revised
-                final_tags = revised["tags"]
-                print("[ORIGINALS] Removed an unsupported generic SEO summary tag and reapplied final checks.")
         candidate["originals_decision"] = decision
         if decision != "approved":
             fields = (originals.exclusion_fields(candidate, metadata, video_file, decision)
@@ -1412,6 +1430,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             save_state(state)
             return False
 
+    final_title, final_desc, final_tags = metadata["title"], metadata["description"], metadata["tags"]
     programme = ("" if route == "manual_link" else
                  blocked_candidate_programme(candidate, video_file, final_title, final_desc, final_tags))
     if programme:
@@ -1868,8 +1887,7 @@ def process_large_media():
         if next_attempt and now < next_attempt and not priority:
             continue
         route = telegram.approval_route(state, item)
-        if route != "manual_link" and programme_hold_enabled() and (
-                item.get("programme_hold") or blocked_candidate_programme(item)):
+        if queued_programme_hold(item, route):
             continue
         if publication_block(item, item.get("category", "VIDEO"), state, policy, now):
             continue

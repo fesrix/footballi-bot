@@ -111,10 +111,13 @@ ten review cards within its time budget. Outstanding cards stay open
 between runs. The reply keyboard shows recent cards, and every new card
 includes copyable decision commands that work even after it leaves the keyboard.
 AI screening warnings are included in the card. Approve only when Footballi produced the video
-and holds permission to publish its picture and sound on YouTube. The next
-run reads the decision and checks the exact file before publishing. Rejecting
-a card removes that source from automatic consideration. Current status and the
-YouTube URL are added to the original card.
+and holds permission to publish its picture and sound on YouTube. A decision
+from the configured owner's private chat is final for the reviewed source
+and exact file. When generated metadata conflicts with the editorial screening,
+the uploader uses the original source copy. A different file requires a fresh
+decision. The separate programme hold, duplicate checks, media checks, and
+YouTube limits still apply. Rejecting a card removes that source from automatic
+consideration. Current status and the YouTube URL are added to the original card.
 
 Fresh episodes of Footballi's Videocast and Posht-e Khat publish automatically
 when the official source identifies the programme and the exact file passes
