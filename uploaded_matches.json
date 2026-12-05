@@ -960,12 +960,12 @@
       "discovery_timestamp": 1796486494.268424,
       "attempt_count": 7,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "excluded_content",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 2,
-      "next_media_attempt": 1796491265.4736357
+      "verified_is_short": false,
+      "duration_seconds": 460.343
     }
   ],
   "organized_playlist_vids": [
@@ -43912,10 +43912,12 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T17:31:24.555135+00:00",
+    "finished_at": "2026-12-05T21:02:27.713578+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
-    "rejected_by_reason": {},
+    "rejected_by_reason": {
+      "excluded_content": 1
+    },
     "media_retries": {},
     "uploads": {
       "main": 0,
@@ -43942,7 +43944,25 @@
     },
     "end_screen_video_ids": [
       "SfPhvH3KgmQ"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 82,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 191,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 6,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 6
+    }
   },
   "last_short_upload_timestamp": 1796448729.912545,
   "learning": {
@@ -44425,24 +44445,6 @@
         "error": "ai_missing_or_invalid",
         "attempts": 2,
         "retry_at": 1796493965.3975246
-      },
-      "UgwKIMvvyFmGBPe0ACZ4AaABAg": {
-        "parent": "UgwKIMvvyFmGBPe0ACZ4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "cf2f0dc056e0915f9b7b3b333fb6101f398c5085db8f4a588a6c12d1213d45f9",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796490392.6458929
-      },
-      "UgwNqyHKfjQNIO_KJS54AaABAg": {
-        "parent": "UgwNqyHKfjQNIO_KJS54AaABAg",
-        "video": "SPzHR8U3EjA",
-        "hash": "83293efde10e52ab4969190273380a8a4b77ee6c4253ba21c44bea104db0e76a",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796490392.6458962
       },
       "UgxRu1v_FmPDelVTUSd4AaABAg": {
         "parent": "UgxRu1v_FmPDelVTUSd4AaABAg",
@@ -51974,40 +51976,123 @@
         "reply_id": "UgzczT_IC2MkjL9ZH-h4AaABAg.Ae26yCmwwXCAe2Bw4a_L2y",
         "video": "l-7bTbhUMEQ",
         "reply_basis": "conversation"
+      },
+      "UgwKIMvvyFmGBPe0ACZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "cf2f0dc056e0915f9b7b3b333fb6101f398c5085db8f4a588a6c12d1213d45f9",
+        "reviewed_at": 1796491963,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwNqyHKfjQNIO_KJS54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "83293efde10e52ab4969190273380a8a4b77ee6c4253ba21c44bea104db0e76a",
+        "reviewed_at": 1796491963,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy02iAx1ipbsOQfqJV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b8b08f09c9a066d0f9b8f288b3f4fbe79f38a22ef84b2918ef79ce3b77b963f7",
+        "reviewed_at": 1796491964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxf0mPKLfrFiEHHxXN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5cb3d43a5454144e1828f14f64a15833bf8d58406f17e2d389a75799b5a2d33f",
+        "reviewed_at": 1796491964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzg8Cbt32Oka4fX5pZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "3b7bc2a54661db5e7965da0612ab4e2f44bfa200afc13568f578ae9998f4d774",
+        "reviewed_at": 1796491964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwsS5YDnMwcLmRsnFN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "8dec4779d88c4cf6889e80b68456224f31870b95e5685935a28cc4fc5f32ddd1",
+        "reviewed_at": 1796491964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwy27BDBo9LbASk4VZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "779f2ea2d3ae6996fa13c66d93fabf900e211406aa1827dccd09dc7820d56190",
+        "reviewed_at": 1796491964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwCh5Iogt7FsoTBnTJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5144379f79c01dc852a83b140086feef9ed201a96dec5701ed9957beb4e8b4a7",
+        "reviewed_at": 1796491964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw-dGpH8BuuWFRvtjp4AaABAg.Ae-yW0mvgVQAe2JEBKT4xN": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "3d90993b3c7c963d639c5a6fd5469f93de89852025c285682fcf040de6fab39d",
+        "reviewed_at": 1796491974,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwqWZ7YjYcgoo6iZK94AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "8d27fa78aef43f3a627d09da3636f50c7d6018228bcda4a0d13b5990141083b3",
+        "reviewed_at": 1796491975,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwqWZ7YjYcgoo6iZK94AaABAg.Ae2Hr7DkHsuAe2Kc4kQpv4",
+        "video": "s47qdjHq3nU",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 274,
-      "write": 1650,
+      "read": 286,
+      "write": 1700,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 0,
+      "discovered": 8,
+      "reviewed": 10,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 9,
+      "replied": 1,
       "deleted": 0,
-      "errors": 4,
-      "retries": 4,
-      "archive_pages": 1,
-      "remaining": 38,
+      "errors": 0,
+      "retries": 0,
+      "archive_pages": 3,
+      "remaining": 36,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 274,
-      "write_units": 1650,
+      "read_units": 286,
+      "write_units": 1700,
       "moderation_write_units": 1300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxVVFUUk9lbU42VGtSSk1rMVVRWE5OVkdNMVRtcE5lRTFFWnpOT2VrMHdUV3BaZUUxRGQybFdWMlEwVWtkVmVGTkZlSEJXYTA1bVZqQldVVlJHWkUxWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1JWcFVSa2xVUjJ4WFVURTVXRkpXUWsxV01IaGhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998049,
+  "last_successful_run_slot": 998051,
   "footballi_recent_publications": {
     "1079889": 1796491881.7746372,
     "1079888": 1796491881.7746372,
@@ -63435,7 +63520,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content",
+        "notice": "انتشار متوقف شد. نتیجهٔ بررسی نهایی: excluded_content"
       },
       "footballi:1079865": {
         "status": "published",
@@ -63514,16 +63600,18 @@
         "generation": 1,
         "sha256": "be726cfcff27b8ece9df4dcc4239afcea911ed8ef5f55c44bb6c06d405091d20",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nهیچکس از تیم فلیک جان سالم به در نمی‌برد؛ سرنوشت سلتاویگو چه خواهد شد؟\nhttps://footballi.net/video/1079782/%D9%87%DB%8C%DA%86%DA%A9%D8%B3-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%81%D9%84%DB%8C%DA%A9-%D8%AC%D8%A7%D9%86-%D8%B3%D8%A7%D9%84%D9%85-%D8%A8%D9%87-%D8%AF%D8%B1-%D9%86%D9%85%DB%8C-%D8%A8%D8%B1%D8%AF-%D8%B3%D8%B1%D9%86%D9%88%D8%B4%D8%AA-%D8%B3%D9%84%D8%AA%D8%A7%D9%88%DB%8C%DA%AF%D9%88-%DA%86%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهیچکس از تیم فلیک جان سالم به در نمی‌برد؛ سرنوشت سلتاویگو چه خواهد شد؟\nhttps://footballi.net/video/1079782/%D9%87%DB%8C%DA%86%DA%A9%D8%B3-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%81%D9%84%DB%8C%DA%A9-%D8%AC%D8%A7%D9%86-%D8%B3%D8%A7%D9%84%D9%85-%D8%A8%D9%87-%D8%AF%D8%B1-%D9%86%D9%85%DB%8C-%D8%A8%D8%B1%D8%AF-%D8%B3%D8%B1%D9%86%D9%88%D8%B4%D8%AA-%D8%B3%D9%84%D8%AA%D8%A7%D9%88%DB%8C%DA%AF%D9%88-%DA%86%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 844
       }
     },
     "updated_at": 1796491851.091203,
     "keyboard_codes": [
-      "587955A7AF03"
+      "BF879C7E819A",
+      "3661B75DBF4D"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -64614,7 +64702,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 35
+      "classified_attempts": 36
     },
     "weekly": {
       "since": "2026-11-30",
@@ -64625,7 +64713,7 @@
       "mode": "auto",
       "date": "2026-12-05",
       "status": "ready",
-      "scanned": 212,
+      "scanned": 213,
       "unclassified": 7,
       "ambiguous": 13,
       "ambiguous_examples": [
@@ -64641,7 +64729,7 @@
       "proposed": [
         {
           "title": "باشگاه صنعت نفت",
-          "videos": 8,
+          "videos": 9,
           "required": 5,
           "reason": "recent_demand",
           "demand_signals": 2,
@@ -64790,7 +64878,7 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 10
+          "related": 11
         },
         {
           "id": "PLc1DV-r4ubgE",
@@ -67508,6 +67596,19 @@
         "signature": "437365aefe9c58e7b1fc8aebcc496f49210617c5818b4bb8194462362a1341ff",
         "checked_day": "2026-12-05",
         "invalid_attempts": 1
+      },
+      "SfPhvH3KgmQ": {
+        "title": "گفت‌وگو با هواداران صنعت نفت پس از تساوی مقابل خیبر",
+        "published_at": "2026-12-05T17:32:15Z",
+        "generation": 1,
+        "signature": "9e03e8bdfd66362d5790236f076cb57fa8b7f620f600e305950536c57b3a45c3",
+        "checked_day": "2026-12-05",
+        "classification": {
+          "clubs": [
+            "صنعت نفت"
+          ],
+          "topic": "interview"
+        }
       }
     },
     "scan": {
@@ -67703,7 +67804,8 @@
         "vYkdhCcuYK8": true,
         "QHdMO1lKVzk": true,
         "pcqCyoOmtOA": true,
-        "LAxBPbDLfQU": true
+        "LAxBPbDLfQU": true,
+        "SfPhvH3KgmQ": true
       },
       "PLMAF5r2SrEFU": {
         "ZBhclMGMwkA": true,
