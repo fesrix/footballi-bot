@@ -43714,7 +43714,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T15:31:22.165422+00:00",
+    "finished_at": "2026-12-05T19:04:16.855894+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -43735,6 +43735,24 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 78,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 184,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1796448729.912545,
@@ -44162,17 +44180,8 @@
         "hash": "3316e44be3dfa28f01a6339922c5f7e7f15e4ac04d9aeafdfca06a937337f5f6",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796483000.7857094
-      },
-      "UgxOf9kxiwW_qH3g0Qd4AaABAg": {
-        "parent": "UgxOf9kxiwW_qH3g0Qd4AaABAg",
-        "video": "9EgjWZp7TxQ",
-        "hash": "5dfcc4bcdf2808c04e34892a67e8c1dbfe74b35fa58f19a354884870e90130ba",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796484741.0838788
+        "attempts": 2,
+        "retry_at": 1796488482.5545113
       },
       "UgxoVZZgI8kbxXqlBAB4AaABAg": {
         "parent": "UgxoVZZgI8kbxXqlBAB4AaABAg",
@@ -44180,8 +44189,8 @@
         "hash": "8be3b2fe4e58b1ee9a9d8f4e3dcbddd9013c851a13218c1c4d10b8b86209bf9a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796484741.0838814
+        "attempts": 2,
+        "retry_at": 1796488482.602599
       },
       "UgwUQa6fcYK5y3ZpBXZ4AaABAg": {
         "parent": "UgwUQa6fcYK5y3ZpBXZ4AaABAg",
@@ -44189,17 +44198,8 @@
         "hash": "656ef1face9a2986f99ba73083809c3127c6e7c33f6c3398fe7e96357673bb97",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796484741.0838833
-      },
-      "Ugxv3B3Widd-NROhpVd4AaABAg": {
-        "parent": "Ugxv3B3Widd-NROhpVd4AaABAg",
-        "video": "MUAxJorHRDI",
-        "hash": "e01cd5acad8958fdc10dfef9f2890bb2dac62309489656bb4090f4eb64dafd8f",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796484741.083885
+        "attempts": 2,
+        "retry_at": 1796488482.6026132
       },
       "Ugy5Xhz5gK_41T6UMlt4AaABAg": {
         "parent": "Ugy5Xhz5gK_41T6UMlt4AaABAg",
@@ -44207,8 +44207,26 @@
         "hash": "0d1fd92ca5a8ab73b1841c14302727b2baefc48632927b67631cf073821cb38a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
+        "attempts": 2,
+        "retry_at": 1796488482.6525612
+      },
+      "UgzczT_IC2MkjL9ZH-h4AaABAg": {
+        "parent": "UgzczT_IC2MkjL9ZH-h4AaABAg",
+        "video": "l-7bTbhUMEQ",
+        "hash": "ff5359fc07600409f51f73c0daccd2e0d2e438deb946530414904755133a2081",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
         "attempts": 1,
-        "retry_at": 1796484741.083887
+        "retry_at": 1796486682.652575
+      },
+      "Ugx9sxeN-Q7OCFE9qZd4AaABAg": {
+        "parent": "Ugx9sxeN-Q7OCFE9qZd4AaABAg",
+        "video": "GMC-8M9oxyk",
+        "hash": "e5f83bd3031f297785b83804ffab591859233a69c9deeadfdfcddacedea87a37",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796486682.652579
       }
     },
     "records": {
@@ -51592,40 +51610,99 @@
         "reviewed_at": 1796481201,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxOf9kxiwW_qH3g0Qd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5dfcc4bcdf2808c04e34892a67e8c1dbfe74b35fa58f19a354884870e90130ba",
+        "reviewed_at": 1796484882,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxv3B3Widd-NROhpVd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e01cd5acad8958fdc10dfef9f2890bb2dac62309489656bb4090f4eb64dafd8f",
+        "reviewed_at": 1796484882,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxuyzOf4H_6sLs361J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "f3480490b520d5aa02a994f2c3989f0d8dbf977cf146d725f2fa5615dc5ada5e",
+        "reviewed_at": 1796484894,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzv9u53pT8GmkNxnmB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "bb60de98febbf88608899d41df5d573ce62aa496cef63e2942c1adf59d88130e",
+        "reviewed_at": 1796484894,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwvBI3ee0BOTMVdHEZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "bd97887ef74fe46692f4a25b4cbf8a06d0dc5af8697ad6880f1e00f505c02495",
+        "reviewed_at": 1796484894,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxrr7qQ5tbx_tK0iAl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "1c97d099d3f0e2e58eb35bcdbb617f5b1dc3e2c53a5619d7a0d5827a5978c684",
+        "reviewed_at": 1796484894,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx0YP-NoQMhtpR4A4t4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "4e66c8b945e8acecb337349362276708c3cf46bf878e77c5ce32dae071cdac34",
+        "reviewed_at": 1796484895,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugx0YP-NoQMhtpR4A4t4AaABAg.Ae26nXph4ovAe276mRQHy8",
+        "video": "pcqCyoOmtOA",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 214,
-      "write": 1500,
+      "read": 224,
+      "write": 1550,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 0,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 6,
+      "replied": 1,
       "deleted": 0,
-      "errors": 7,
-      "retries": 7,
-      "archive_pages": 3,
+      "errors": 6,
+      "retries": 6,
+      "archive_pages": 1,
       "remaining": 32,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 214,
-      "write_units": 1500,
+      "read_units": 224,
+      "write_units": 1550,
       "moderation_write_units": 1300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTTA5RWEzcE5SRlY2VFVSSk5FMTZhM05OVkdNMVRrUmpORTlVVFhkT1ZFMTNUV3BuZWs5VGQybFdWMlEwV2tZNWVHTnJkREZPYkdRd1kyeG5kMXB0YkVOTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2ExZ3pSbmxUTTFVeVZqTlNlVmRFUW0xaFZVbDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998045,
+  "last_successful_run_slot": 998047,
   "footballi_recent_publications": {
     "1079843": 1796484680.121338,
     "1079839": 1796484680.121338,
@@ -62782,16 +62859,20 @@
         "generation": 1,
         "sha256": "cb86f9e75309d037e87599f0a9b8ab875b291be2c2cc3f61e725397b8188d929",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتلاش مجدد اتوبوس تیم منچستریونایتد برای خروج از زمین تمرین\nhttps://footballi.net/video/1079829/%D8%AA%D9%84%D8%A7%D8%B4-%D9%85%D8%AC%D8%AF%D8%AF-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AA%DB%8C%D9%85-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 837 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتلاش مجدد اتوبوس تیم منچستریونایتد برای خروج از زمین تمرین\nhttps://footballi.net/video/1079829/%D8%AA%D9%84%D8%A7%D8%B4-%D9%85%D8%AC%D8%AF%D8%AF-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AA%DB%8C%D9%85-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D8%B2%D9%85%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 837 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 814
       }
     },
     "updated_at": 1796484647.1646261,
     "keyboard_codes": [
-      "639FBE62C385"
+      "CDF04523B50F",
+      "03EF5FFABD31",
+      "4CA15498E72F",
+      "70ADE5423D5D"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
