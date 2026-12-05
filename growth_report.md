@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 1
+- New web candidates: 0
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -37,14 +37,14 @@
 
 ## Comment review
 - Discovered: 4 | New or edited comments reviewed: 8 | Rechecked: 0
-- Kept without reply: 8 | Replied: 0 | Removed: 0
-- In queue: 66 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Kept without reply: 5 | Replied: 1 | Removed: 2
+- In queue: 62 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 16 | Retried: 16 | Deferred: ai_unavailable
-- Archive pages processed: 3 | Read quota: 44 | Write quota: 600
+- Archive pages processed: 3 | Read quota: 60 | Write quota: 750
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 41 mature samples, preferred Tehran times: 16:00
 - short: 40 mature samples, preferred Tehran times: default
