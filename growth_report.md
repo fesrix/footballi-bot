@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 4 | New or edited comments reviewed: 5 | Rechecked: 0
-- Kept without reply: 3 | Replied: 0 | Removed: 2
-- In queue: 68 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 19 | Retried: 19 | Deferred: ai_unavailable
-- Archive pages processed: 1 | Read quota: 82 | Write quota: 850
+- Discovered: 6 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
+- In queue: 74 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 16 | Retried: 16 | Deferred: ai_unavailable
+- Archive pages processed: 3 | Read quota: 92 | Write quota: 850
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
