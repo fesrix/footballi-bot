@@ -43867,11 +43867,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T17:01:41.410782+00:00",
+    "finished_at": "2026-12-05T20:35:45.543042+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -43888,6 +43890,24 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 82,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 191,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 6,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1796448729.912545,
@@ -44369,8 +44389,8 @@
         "hash": "bce186021693fca3292cfea9d8ecc24b76e3de4ba380ef20fa0c02f7c61ac685",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796489475.299407
+        "attempts": 2,
+        "retry_at": 1796493965.3975246
       },
       "UgwKIMvvyFmGBPe0ACZ4AaABAg": {
         "parent": "UgwKIMvvyFmGBPe0ACZ4AaABAg",
@@ -44389,6 +44409,33 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796490392.6458962
+      },
+      "UgxRu1v_FmPDelVTUSd4AaABAg": {
+        "parent": "UgxRu1v_FmPDelVTUSd4AaABAg",
+        "video": "MUAxJorHRDI",
+        "hash": "8310b0bd1b44d61fc2ce51448c263be9b0793e613e9b57ce84006bc0e3315d83",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796492165.3975341
+      },
+      "UgzW7XbMpZK2-oefRDN4AaABAg": {
+        "parent": "UgzW7XbMpZK2-oefRDN4AaABAg",
+        "video": "l-7bTbhUMEQ",
+        "hash": "ccd1da78d58d5c8fe8dc0308963244732c0857cfed1e6017cd7a31b35398a15b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796492165.3975375
+      },
+      "Ugy1352i7Kp3U1JLvGp4AaABAg": {
+        "parent": "Ugy1352i7Kp3U1JLvGp4AaABAg",
+        "video": "PG7V5RX_aMA",
+        "hash": "48192be661fd31980bddc6198681ea32cb8139d28b8f7f0ce594f9a68f68bfe3",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796492165.3975396
       }
     },
     "records": {
@@ -51898,33 +51945,33 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 268,
+      "read": 274,
       "write": 1650,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 3,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 0,
-      "retries": 0,
-      "archive_pages": 3,
-      "remaining": 35,
+      "errors": 4,
+      "retries": 4,
+      "archive_pages": 1,
+      "remaining": 38,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 268,
+      "read_units": 274,
       "write_units": 1650,
       "moderation_write_units": 1300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDA5RVRURk9la0UwVFhwTk0wMTZVWE5OVkdNMVRsUkJORTE2VlROTlJHZDZUWHBqZWs1RGQybFdWMlEwWkZVNWRtUkdSVFJrTUVZeFpGY3hhRlF5WkhKVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb01WUXlPVEJWVkdnelVWaFdNV0pYUmxCYU1uUlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998049,
   "footballi_recent_publications": {
@@ -52084,7 +52131,8 @@
       "discovery_timestamp": 1796490099.2961068,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079875,
@@ -52110,7 +52158,9 @@
       "discovery_timestamp": 1796490099.7240808,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1796491532.0968115
     },
     {
       "video_id": 1079874,
@@ -52136,7 +52186,8 @@
       "discovery_timestamp": 1796490100.2796829,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079873,
@@ -63399,14 +63450,17 @@
         "generation": 1,
         "sha256": "51411178101758ab4c66f79a02524f3b550bf8253b2176975d43eae5ecf9cef0",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت بعد از تساوی برابر خیبر\nhttps://footballi.net/video/1079870/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE%DB%8C%D8%A8%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 239 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت بعد از تساوی برابر خیبر\nhttps://footballi.net/video/1079870/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE%DB%8C%D8%A8%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 239 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 837
       }
     },
     "updated_at": 1796488618.271019,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "587955A7AF03"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -64500,7 +64554,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-05",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 212,
       "unclassified": 7,
       "ambiguous": 13,
@@ -67371,7 +67425,7 @@
       },
       "a9mu1GSrVh8": {
         "title": "پورموسوی: خیبر به دنبال تک امتیاز بود و ما هم کم دقت بودیم",
-        "published_at": "2026-12-05T16:42:59Z",
+        "published_at": "2026-12-05T16:43:28Z",
         "generation": 1,
         "signature": "2d4ec462c6f182da450c959f196f3caed7e3116bdc5a68fe0ecefdd2780f6a5b",
         "checked_day": "2026-12-05",
