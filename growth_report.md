@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 3
+- New web candidates: 2
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -26,7 +26,7 @@
 
 ## Publication routes
 - Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 83, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 194, 'missing_audio': 6}
+- Waiting by reason: {'telegram_rejected': 83, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 195, 'missing_audio': 6}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,15 +36,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 13 | New or edited comments reviewed: 26 | Rechecked: 0
-- Kept without reply: 21 | Replied: 1 | Removed: 4
-- In queue: 47 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 8 | Retried: 8 | Deferred: none
-- Archive pages processed: 3 | Read quota: 374 | Write quota: 1950
+- Discovered: 10 | New or edited comments reviewed: 8 | Rechecked: 0
+- Kept without reply: 6 | Replied: 0 | Removed: 2
+- In queue: 49 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 13 | Retried: 13 | Deferred: ai_unavailable
+- Archive pages processed: 3 | Read quota: 388 | Write quota: 2050
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
-- Updated profiles: main
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 41 mature samples, preferred Tehran times: 16:30
 - short: 40 mature samples, preferred Tehran times: default
