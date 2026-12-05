@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 import footballi_uploader as uploader
+from telegram_fixtures import owner_card
 import packaging_pilot as pilot
 import telegram_weekly_analytics as weekly
 
@@ -64,10 +65,8 @@ class TitlePilotTests(unittest.TestCase):
         payload = b"local fixture"
         item = {"url": "https://footballi.net/video/" + key.split(":")[1], "title": HEADLINE,
                 "description": "گزارش فوتبالی", "mp4_url": "media.mp4", "learning_factor": 1}
-        card = {"status": "approved" if approved else "waiting", "preview": False,
-                "button_id": "same-marker",
-                "approval": {"route": "telegram_review",
-                             "sha256": hashlib.sha256(payload if valid_file else b"other").hexdigest()}}
+        digest = hashlib.sha256(payload if valid_file else b"other").hexdigest()
+        card = owner_card(item, digest, approved=approved)
         state = {"telegram_review": {"items": {key: card}}, "pending_queue": [item],
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
@@ -106,7 +105,8 @@ class TitlePilotTests(unittest.TestCase):
             source_url = "https://footballi.net/video/" + key.split(":")[1]
             self.assertEqual(results[arm]["description"].splitlines(),
                              ["شرح معمول", "", f"در سایت فوتبالی ببینید: {source_url}", "",
-                              "Footballi ID: same-marker"])
+                              "Footballi ID: " + uploader.telegram.approval_button(
+                                  key, hashlib.sha256(b"local fixture").hexdigest(), 1)])
 
     def test_approval_and_exact_file_checks_block_trial_publication(self):
         key = pilot.trial_roster(SOURCES)[-1]

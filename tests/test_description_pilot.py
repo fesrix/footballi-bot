@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import Mock, patch
 
 import footballi_uploader as uploader
+from telegram_fixtures import owner_card
 import packaging_pilot as pilot
 import telegram_weekly_analytics as weekly
 
@@ -78,9 +79,8 @@ class DescriptionPilotTests(unittest.TestCase):
         payload = b"approved media fixture"
         item = {"url": "https://footballi.net/video/" + key.split(":")[1], "title": TITLE,
                 "description": context, "mp4_url": "media.mp4", "poster_url": POSTER, "learning_factor": 1}
-        card = {"status": "approved", "preview": False, "button_id": "existing-marker",
-                "approval": {"route": "telegram_review",
-                             "sha256": hashlib.sha256(payload if hash_matches else b"changed").hexdigest()}}
+        digest = hashlib.sha256(payload if hash_matches else b"changed").hexdigest()
+        card = owner_card(item, digest)
         state = {"telegram_review": {"items": {key: card}}, "pending_queue": [item],
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
@@ -121,7 +121,8 @@ class DescriptionPilotTests(unittest.TestCase):
                 self.assertEqual(snippet["tags"], ["فوتبالی"])
                 self.assertEqual(snippet["description"].splitlines(), [
                     text, "", "در سایت فوتبالی ببینید: https://footballi.net/video/" + key.split(":")[1],
-                    "", "Footballi ID: existing-marker",
+                    "", "Footballi ID: " + uploader.telegram.approval_button(
+                        key, hashlib.sha256(b"approved media fixture").hexdigest(), 1),
                 ])
                 record = state["published_metadata"][VID]
                 self.assertEqual(record["packaging_experiment"], VERSION)

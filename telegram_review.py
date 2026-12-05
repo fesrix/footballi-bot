@@ -33,10 +33,58 @@ def link_request_can_reopen(item):
             or (item["status"] == "duplicate" and item.get("duplicate_kind") in {None, "title"}))
 
 
+def approval_evidence(item):
+    mechanism = ("by submitting a direct Footballi URL as a publishing request"
+                 if item.get("request_message_id") else "via the private approval card")
+    return (f"An authorized Footballi reviewer confirmed {mechanism} that "
+            "Footballi produced this exact source video and cleared its visual and audio rights "
+            "for YouTube. " + item["evidence"])
+
+
+def approval_button(source, digest, generation):
+    return hashlib.sha256(f"{source}:{digest}:{generation}".encode()).hexdigest()[:32]
+
+
+def owner_approval(source, item):
+    """Validate a persisted explicit decision from the private Telegram review flow."""
+    approval = item.get("approval")
+    if not isinstance(approval, dict):
+        return None
+    route = approval.get("route")
+    digest, generation = item.get("sha256"), item.get("generation")
+    if (route not in {"telegram_review", "manual_link"}
+            or item.get("status") not in {"approved", "upload_uncertain"}
+            or item.get("preview") is not False
+            or not isinstance(digest, str) or not re.fullmatch(r"[a-fA-F0-9]{64}", digest)
+            or digest != approval.get("sha256") or type(generation) is not int or generation < 1
+            or item.get("button_id") != approval_button(source, digest, generation)
+            or not isinstance(item.get("evidence"), str)
+            or approval.get("production_evidence") != approval_evidence(item)
+            or approval.get("visual_rights_confirmed") is not True
+            or approval.get("audio_rights_confirmed") is not True):
+        return None
+    request_message = item.get("request_message_id")
+    message = request_message if route == "manual_link" else item.get("message_id")
+    if (type(message) is not int or message < 1
+            or (route == "manual_link" and not source.startswith("footballi:"))
+            or (route == "telegram_review" and (request_message is not None
+                                                or not source.startswith(("footballi:", "instagram:"))))):
+        return None
+    try:
+        decided = datetime.fromisoformat(item["decided_at"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    return approval if decided.tzinfo is not None else None
+
+
 def approval_route(state, candidate):
-    item = state.get("telegram_review", {}).get("items", {}).get(source_id(candidate), {})
+    source = source_id(candidate)
+    item = state.get("telegram_review", {}).get("items", {}).get(source, {})
     if item.get("status") == "approved" and not item.get("preview"):
-        return item.get("approval", {}).get("route", "")
+        approval = item.get("approval")
+        route = approval.get("route", "") if isinstance(approval, dict) else ""
+        if route not in {"telegram_review", "manual_link"} or owner_approval(source, item):
+            return route
     return ""
 
 
@@ -46,7 +94,15 @@ def approvals_for(state):
         if item["status"] == "rejected" and not item["preview"]:
             approvals.pop(key, None)
         elif item["status"] in {"approved", "upload_uncertain"} and not item["preview"]:
-            approvals[key] = item["approval"]
+            approval = item.get("approval")
+            if not isinstance(approval, dict):
+                continue
+            if approval.get("route") in {"telegram_review", "manual_link"}:
+                if owner_approval(key, item):
+                    # This marker lives only in memory. Website and JSON fields cannot supply it.
+                    approvals[key] = {**approval, "_owner_review": originals.OWNER_REVIEW}
+            else:
+                approvals[key] = approval
     return approvals
 
 
@@ -188,15 +244,9 @@ class TelegramReview:
         item["status"] = "approved" if action == "a" else "rejected"
         item["decided_at"] = datetime.now(timezone.utc).isoformat()
         if action == "a":
-            mechanism = ("by submitting a direct Footballi URL as a publishing request"
-                         if item.get("request_message_id") else "via the private approval card")
             item["approval"] = {
                 "sha256": item["sha256"],
-                "production_evidence": (
-                    f"An authorized Footballi reviewer confirmed {mechanism} that "
-                    "Footballi produced this exact source video and cleared its visual and audio rights "
-                    "for YouTube. " + item["evidence"]
-                ),
+                "production_evidence": approval_evidence(item),
                 "visual_rights_confirmed": True,
                 "audio_rights_confirmed": True,
                 "route": "manual_link" if item.get("request_message_id") else "telegram_review",
@@ -306,7 +356,7 @@ def prepare_card(item, title, media, digest, evidence, *, previous=None):
     width, height, duration, short = media
     preview = preview_only()
     generation = previous["generation"] + 1 if previous else 1
-    button = hashlib.sha256(f"{key}:{digest}:{generation}".encode()).hexdigest()[:32]
+    button = approval_button(key, digest, generation)
     card = (
         ("پیشنهاد آزمایشی — انتشار غیرفعال" if preview else "پیشنهاد انتشار") + "\n"
         f"{title}\n{source}\n"
