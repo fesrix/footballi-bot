@@ -82,7 +82,7 @@ jobs:
   run-bot:
     if: github.event_name != 'pull_request' && !inputs.comment_audit
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 65
     permissions:
       contents: write
     env:
@@ -163,6 +163,7 @@ jobs:
           FOOTBALLI_DESCRIPTION_PILOT: ${{ vars.FOOTBALLI_DESCRIPTION_PILOT }}
           FOOTBALLI_ORIGINALS_ONLY: ${{ vars.FOOTBALLI_ORIGINALS_ONLY }}
           FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          FOOTBALLI_LARGE_MEDIA_STAGE: "true"
           FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
@@ -219,6 +220,26 @@ jobs:
           TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
         run: timeout --kill-after=5s 110s python -u telegram_weekly_analytics.py
 
+      - name: Process one approved large-video retry
+        id: large-media
+        if: ${{ !cancelled() && steps.uploader.outcome == 'success' }}
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+          CLIENT_SECRETS: ${{ secrets.CLIENT_SECRETS }}
+          FOOTBALLI_PROGRAMME_HOLD: ${{ vars.FOOTBALLI_PROGRAMME_HOLD }}
+          FOOTBALLI_PACKAGING_PILOT: ${{ vars.FOOTBALLI_PACKAGING_PILOT }}
+          FOOTBALLI_PACKAGING_START: ${{ vars.FOOTBALLI_PACKAGING_START }}
+          FOOTBALLI_TITLE_PILOT: ${{ vars.FOOTBALLI_TITLE_PILOT }}
+          FOOTBALLI_TITLE_PILOT_SOURCES: ${{ vars.FOOTBALLI_TITLE_PILOT_SOURCES }}
+          FOOTBALLI_DESCRIPTION_PILOT_SOURCES: ${{ vars.FOOTBALLI_DESCRIPTION_PILOT_SOURCES }}
+          FOOTBALLI_DESCRIPTION_PILOT: ${{ vars.FOOTBALLI_DESCRIPTION_PILOT }}
+          FOOTBALLI_ORIGINALS_ONLY: ${{ vars.FOOTBALLI_ORIGINALS_ONLY }}
+          FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
+        run: timeout --kill-after=5s 2220s python -u footballi_uploader.py --process-large-media
+
       - name: Save state on main
         id: save
         if: ${{ always() && steps.slot.outputs.live == 'true' }}
@@ -227,7 +248,6 @@ jobs:
           SLOT: ${{ steps.slot.outputs.slot }}
           PIPELINE_OK: ${{ steps.analytics.outcome == 'success' && steps.comments.outcome == 'success' && steps.uploader.outcome == 'success' && steps.report.outcome == 'success' }}
         run: |
-          cp uploaded_matches.json "$RUNNER_TEMP/footballi-recovery.json"
           if [ "$PIPELINE_OK" = true ]; then
             python - <<'PY'
           from footballi_uploader import load_state, save_state
@@ -246,11 +266,3 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-
-      - name: Keep state for recovery if saving failed
-        if: ${{ always() && steps.save.outcome == 'failure' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: footballi-state-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/footballi-recovery.json
-          retention-days: 3
