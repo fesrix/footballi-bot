@@ -142,6 +142,29 @@ def prohibited(candidate, *extra):
     return ""
 
 
+def without_generic_summary_tag(candidate, metadata):
+    """Drop only a standalone SEO summary label unsupported by the reviewed source."""
+    from scrapers import normalize_persian
+
+    tags = metadata["tags"]
+    kept = [tag for tag in tags if normalize_persian(tag).strip() != "خلاصه بازی"]
+    if len(kept) == len(tags):
+        return None
+    revised = {**metadata, "tags": kept or ["فوتبالی", "Footballi"]}
+    return revised if not prohibited(candidate, revised) else None
+
+
+def exclusion_fields(candidate, metadata, path, reason):
+    """Identify the policy inputs involved without logging their contents."""
+    if prohibited(candidate) == reason:
+        return "source"
+    fields = [field for field, value in metadata.items()
+              if prohibited(candidate, {field: value}) == reason]
+    if prohibited(candidate, Path(path).name) == reason:
+        fields.append("filename")
+    return ",".join(fields) or "unknown"
+
+
 def admission(candidate, approvals):
     key = source_key(candidate.get("source_url") or candidate.get("url"))
     record = approvals.get(key) if key else None
