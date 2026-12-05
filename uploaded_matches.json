@@ -929,7 +929,39 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1079847,
+      "published_at": null,
+      "discovered_at": 1796486494.2684002,
+      "url": "https://footballi.net/video/1079847/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-3-1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "title": "گزارش اختصاصی فوتبالی از بازی جذاب پرسپولیس 3-1 سپاهان",
+      "description": "تیم فوتبال پرسپولیس موفق شد در دیداری جذاب سپاهان صدرنشین را با نتیجه 3 بر 1 شکست دهد.گزارش اختصاصی فوتبالی از این بازی را در این قسمت تماشا کنید.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-58623078-f175-49c0-9131-4b7f981ebfc2.mp4",
+      "alternate_mp4_url": "",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ZYa5myVYPcL1UdAv636V07amzsMIa1YoOb7Rcett.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079847/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-3-1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1796486493.5412698,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796486494.268424,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "download_failures": 1,
+      "next_media_attempt": 1796488466.4322073
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2597,7 +2629,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079851,
+  "max_seen_video_id": 1079855,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -43714,11 +43746,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T19:32:13.095976+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-05T19:46:23.277642+03:30",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -43737,16 +43771,16 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 82,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 184,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 185,
         "missing_audio": 6
       }
     },
-    "queue_size": 0,
+    "queue_size": 1,
     "daily_uploads": {
       "main": 4,
       "short": 6,
@@ -44090,8 +44124,8 @@
         "hash": "b49c392f246b84e8e6d728791faa3cf34b1a9fbf5bb576bf1b342c9e6388163b",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486641.1877458
+        "attempts": 4,
+        "retry_at": 1796501805.8098412
       },
       "Ugx_3PKsYTHSo28G99Z4AaABAg": {
         "parent": "Ugx_3PKsYTHSo28G99Z4AaABAg",
@@ -44099,8 +44133,8 @@
         "hash": "6264e1f34b220d670f1a1f73f2ba300109084996238f3863cfdc4e2b4bae0000",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486641.187748
+        "attempts": 4,
+        "retry_at": 1796501805.809851
       },
       "UgxXZmMf7QcL5dneUHF4AaABAg": {
         "parent": "UgxXZmMf7QcL5dneUHF4AaABAg",
@@ -44108,8 +44142,8 @@
         "hash": "8b9b9766eac6b55c030ae9993e77acffae4c5f9cf7ab2b941f3f35a407250118",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486667.129599
+        "attempts": 4,
+        "retry_at": 1796501805.8098552
       },
       "UgxdBuzJtyL6OkCLE1x4AaABAg": {
         "parent": "UgxdBuzJtyL6OkCLE1x4AaABAg",
@@ -44117,8 +44151,8 @@
         "hash": "5f5a3a3e4fdc07de2a897260e05915b37627a30c57ea107fcc65d0d2eed1d2b4",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486667.1296105
+        "attempts": 4,
+        "retry_at": 1796501805.809858
       },
       "UgxTMPHVDGrGIA7zS2l4AaABAg": {
         "parent": "UgxTMPHVDGrGIA7zS2l4AaABAg",
@@ -44126,8 +44160,8 @@
         "hash": "6884d284ca29a36746f3c0ed930b6715f599e749d3510a95d7bf4dab8b38d0d3",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486667.1296148
+        "attempts": 4,
+        "retry_at": 1796501805.80986
       },
       "Ugyp2ug1FbAK--f7qER4AaABAg": {
         "parent": "Ugyp2ug1FbAK--f7qER4AaABAg",
@@ -44135,8 +44169,8 @@
         "hash": "34e31d07faed61b62c9d3c73e1c75d6d38d254f9275723e140203e82a228c9c8",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486667.1296177
+        "attempts": 4,
+        "retry_at": 1796501805.809862
       },
       "Ugx04XefpHmRC9kllVR4AaABAg": {
         "parent": "Ugx04XefpHmRC9kllVR4AaABAg",
@@ -44144,8 +44178,8 @@
         "hash": "29f7316ba1f4c7b604ff4232a8618c9bceddde1a59814adafeabe9d0c354188e",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486667.1296203
+        "attempts": 4,
+        "retry_at": 1796501805.8098633
       },
       "Ugwyckn4y4U9D3LvZNl4AaABAg.Ae0UCfwFefUAe1gc1EDRqU": {
         "parent": "Ugwyckn4y4U9D3LvZNl4AaABAg",
@@ -44153,26 +44187,8 @@
         "hash": "a8adc02e75d5caf58f9e89fc9321ffb26661a05f4ea58ec48f403085c09cf18d",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796486667.129623
-      },
-      "Ugxz1JWBxD1lgRWJVD94AaABAg": {
-        "parent": "Ugxz1JWBxD1lgRWJVD94AaABAg",
-        "video": "2CgMepNGEWs",
-        "hash": "3f06d849876a017559d90d3191f83bc301712a1261b18c04c97baa380022c11e",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796486541.0838664
-      },
-      "UgzX2pfvJn44bQj4-cx4AaABAg": {
-        "parent": "UgzX2pfvJn44bQj4-cx4AaABAg",
-        "video": "1LuQl_3gz2k",
-        "hash": "4508d94047861ec03d3bce933e7ba7213541f1de11f37f66bb11bed344694602",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796486541.0838752
+        "attempts": 4,
+        "retry_at": 1796501805.809865
       },
       "UgyimkZhHmamDSU1XhJ4AaABAg": {
         "parent": "UgyimkZhHmamDSU1XhJ4AaABAg",
@@ -44209,24 +44225,6 @@
         "error": "ai_missing_or_invalid",
         "attempts": 2,
         "retry_at": 1796488482.6525612
-      },
-      "UgzczT_IC2MkjL9ZH-h4AaABAg": {
-        "parent": "UgzczT_IC2MkjL9ZH-h4AaABAg",
-        "video": "l-7bTbhUMEQ",
-        "hash": "ff5359fc07600409f51f73c0daccd2e0d2e438deb946530414904755133a2081",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796486682.652575
-      },
-      "Ugx9sxeN-Q7OCFE9qZd4AaABAg": {
-        "parent": "Ugx9sxeN-Q7OCFE9qZd4AaABAg",
-        "video": "GMC-8M9oxyk",
-        "hash": "e5f83bd3031f297785b83804ffab591859233a69c9deeadfdfcddacedea87a37",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796486682.652579
       },
       "UgwHX_kgmmmVFNHSc3V4AaABAg": {
         "parent": "UgwHX_kgmmmVFNHSc3V4AaABAg",
@@ -51705,41 +51703,106 @@
         "reply_id": "Ugx0YP-NoQMhtpR4A4t4AaABAg.Ae26nXph4ovAe276mRQHy8",
         "video": "pcqCyoOmtOA",
         "reply_basis": "conversation"
+      },
+      "Ugxz1JWBxD1lgRWJVD94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3f06d849876a017559d90d3191f83bc301712a1261b18c04c97baa380022c11e",
+        "reviewed_at": 1796487418,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx9sxeN-Q7OCFE9qZd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "ENGAGE",
+        "hash": "e5f83bd3031f297785b83804ffab591859233a69c9deeadfdfcddacedea87a37",
+        "reviewed_at": 1796487418,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgybKqAZuPRnrOW3v_54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "ENGAGE",
+        "hash": "648ef5b2d9c774168b4d7687e5be192fe3e885398438d8054552b45cc19de048",
+        "reviewed_at": 1796487418,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwPnqDvOJOf7j1UFnp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "ENGAGE",
+        "hash": "c78442293d612113c525bd433187d50bdf2dd66b90f3a42f2f1808b472369bdd",
+        "reviewed_at": 1796487418,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyrx2p49fBrO-mjBgF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3683b3dc9038e73b42d9eb5043e10209f92b7e2cc2bee10f53a2064e42cbe020",
+        "reviewed_at": 1796487418,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzX2pfvJn44bQj4-cx4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "4508d94047861ec03d3bce933e7ba7213541f1de11f37f66bb11bed344694602",
+        "reviewed_at": 1796487419,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzX2pfvJn44bQj4-cx4AaABAg.Ae1xIZvC_2mAe2Bvwt1L_k",
+        "video": "1LuQl_3gz2k",
+        "reply_basis": "conversation"
+      },
+      "UgzczT_IC2MkjL9ZH-h4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "ff5359fc07600409f51f73c0daccd2e0d2e438deb946530414904755133a2081",
+        "reviewed_at": 1796487421,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzczT_IC2MkjL9ZH-h4AaABAg.Ae26yCmwwXCAe2Bw4a_L2y",
+        "video": "l-7bTbhUMEQ",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 232,
-      "write": 1550,
+      "read": 246,
+      "write": 1650,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 5,
+      "replied": 2,
       "deleted": 0,
-      "errors": 4,
-      "retries": 4,
+      "errors": 8,
+      "retries": 8,
       "archive_pages": 3,
-      "remaining": 36,
+      "remaining": 32,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 232,
-      "write_units": 1550,
+      "read_units": 246,
+      "write_units": 1650,
       "moderation_write_units": 1300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5VVZYZE9WRUV3VFVSck5VMUVVWE5OVkdNMVRtcEpOVTVVUVRGTlJGRjNUMVJyZDA1RGQybFdWMlF6VFZWYWVtUnFaM2RhZWtWNFRqQkdlVlZxU2twTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOamVGSnVUakpQUkVKdVRWUkZNMUZZU2xOTmEydDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDA1NlRUQk9SR014VDBSamVFNTZRWE5OVkdNMVRsUkJNMDE2VVRCT2VsVTBUbnBGTTAxRGQybFdWMlEwVFZZNU5VMTZRalJrYm13MVYyNUNUMlF4V201a1JGSkNXVlZHUTFGWFkybEZhSEJXV2pObmVGZ3phM3BOU0dneVpWaHNZV05GTlROV2JXUXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998047,
+  "last_successful_run_slot": 998048,
   "footballi_recent_publications": {
+    "1079855": 1796487233.214421,
+    "1079853": 1796487233.214421,
+    "1079852": 1796487233.214421,
     "1079851": 1796486493.5412698,
     "1079850": 1796486493.5412698,
     "1079847": 1796486493.5412698,
@@ -51836,10 +51899,7 @@
     "1079644": 1796410894.8601,
     "1079640": 1796409086.6349428,
     "1079639": 1796409086.6349428,
-    "1079637": 1796409086.6349428,
-    "1079636": 1796409086.6349428,
-    "1079635": 1796409086.6349428,
-    "1079633": 1796409086.6349428
+    "1079637": 1796409086.6349428
   },
   "live_fixtures": {
     "fixtures": [
@@ -51851,7 +51911,7 @@
         "kickoff_at": "2026-12-05T19:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T19:30:59.170184+03:30",
+        "fetched_at": "2026-12-05T19:43:25.113036+03:30",
         "parser_version": 1
       },
       {
@@ -51862,41 +51922,42 @@
         "kickoff_at": "2026-12-05T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-05T19:30:59.170184+03:30",
+        "fetched_at": "2026-12-05T19:43:25.113036+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-05T19:30:59.170184+03:30",
+    "fetched_at": "2026-12-05T19:43:25.113036+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1079847,
+      "video_id": 1079855,
       "published_at": null,
-      "discovered_at": 1796486494.2684002,
-      "url": "https://footballi.net/video/1079847/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-3-1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
-      "title": "گزارش اختصاصی فوتبالی از بازی جذاب پرسپولیس 3-1 سپاهان",
-      "description": "تیم فوتبال پرسپولیس موفق شد در دیداری جذاب سپاهان صدرنشین را با نتیجه 3 بر 1 شکست دهد.گزارش اختصاصی فوتبالی از این بازی را در این قسمت تماشا کنید.",
+      "discovered_at": 1796487233.9641294,
+      "url": "https://footballi.net/video/1079855/%D8%B1%D8%AC%D8%A8-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D8%AF%D8%BA%D8%AF%D8%BA%D9%87-%D9%85%D8%A7-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87-%D9%85%D9%88%D9%82%D8%B9-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA",
+      "title": "رجب‌زاده: تنها دغدغه ما پرداخت به موقع قرارداد بازیکنان است",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,مهدی رجب‌ زاده,فجر سپاسی,استقلال خوزستان",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-58623078-f175-49c0-9131-4b7f981ebfc2.mp4",
-      "alternate_mp4_url": "",
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ZYa5myVYPcL1UdAv636V07amzsMIa1YoOb7Rcett.jpg",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/05/tus-133a6fc0-38b4-4af6-af86-4bff6a2c8a4c.mp4",
+      "alternate_mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/04/tus-f051011b-51cd-4821-8cc0-87e15c6938fd.mp4",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/kmhNLxxT7HxK97w2Nj7ysXwqNde5ov5gWdWgEKPo.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1079847/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-3-1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source_url": "https://footballi.net/video/1079855/%D8%B1%D8%AC%D8%A8-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AA%D9%86%D9%87%D8%A7-%D8%AF%D8%BA%D8%AF%D8%BA%D9%87-%D9%85%D8%A7-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%A8%D9%87-%D9%85%D9%88%D9%82%D8%B9-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA",
       "source_published_at": null,
-      "source_first_seen_at": 1796486493.5412698,
+      "source_first_seen_at": 1796487233.214421,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796486494.268424,
+      "discovery_timestamp": 1796487233.964171,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079839,
@@ -62949,19 +63010,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
     "updated_at": 1796487201.41663,
-    "keyboard_codes": [
-      "371F311E73D6"
-    ],
-    "receipts": {
-      "826": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -64026,7 +64082,10 @@
     "footballi:1079850": "excluded_content",
     "footballi:1079846": "excluded_content",
     "footballi:1079844": "excluded_content",
-    "footballi:1079843": "excluded_content"
+    "footballi:1079843": "excluded_content",
+    "footballi:1079853": "excluded_content",
+    "footballi:1079852": "excluded_content",
+    "footballi:1079851": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
