@@ -1766,7 +1766,9 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
     extended_used = False
     def review_order(item):
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
-        return (not footballi_show(item), not originals.editorial_review_topic(item),
+        record = items.get(telegram.source_id(item), {})
+        revision = record.get("status") == "file_changed" and record.get("request_message_id")
+        return (not revision, not footballi_show(item), not originals.editorial_review_topic(item),
                 discovered.timestamp() if discovered else 0)
 
     waiting = sorted(state.get("originals_waiting", []), key=review_order)
@@ -1780,9 +1782,15 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         manual_revision = bool(record and record.get("request_message_id")
                                and record["status"] in {"file_changed", "waiting"}
                                and key.startswith("footballi:"))
+        changed_revision = bool(manual_revision and record["status"] == "file_changed"
+                                and record.get("preview") is False
+                                and candidate.get("source") == "footballi_web")
+        revision_screened = (changed_revision and
+                             candidate.get("telegram_screening_generation") == record["generation"])
         if (not key or (not manual_revision and (originals.prohibited(candidate)
                 or candidate.get("originals_decision") != "editorial_approval_missing"))
-                or (not exact_recheck and candidate.get("telegram_screening") in {
+                or (((not exact_recheck and not changed_revision) or revision_screened)
+                    and candidate.get("telegram_screening") in {
                     "quality_or_format_rejected", "exact_media_recheck", "missing_audio", "silent_audio"})
                 or float(candidate.get("next_media_attempt") or 0) > time.time()):
             continue
@@ -1804,13 +1812,13 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         exact_retry = (candidate.get("exact_mp4") and candidate.get("source") == "footballi_web"
                        and safe_int(candidate.get("download_failures"))
                        and originals.editorial_review_topic(candidate))
-        if exact_recheck or exact_retry:
+        if exact_recheck or exact_retry or changed_revision:
             if extended_used:
                 continue
             extended_used = True
             fresh = extract_video_page_details(candidate.get("source_url") or candidate["url"], allow_existing=True)
             if (not fresh or not fresh.get("exact_mp4") or telegram.source_id(fresh) != key
-                    or originals.prohibited(fresh)):
+                    or (not changed_revision and originals.prohibited(fresh))):
                 if exact_recheck:
                     candidate["telegram_screening"] = "exact_media_recheck"
                 retain_media_retry(candidate, state, "review_exact_source_unavailable")
@@ -1823,7 +1831,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         if not downloaded:
             retain_media_retry(candidate, state, "review_download_failed", priority=False)
             continue
-        if exact_recheck or exact_retry:
+        if exact_recheck or exact_retry or changed_revision:
             candidate.update(mp4_url=downloaded, alternate_mp4_url="", exact_mp4=True)
             candidate.pop("telegram_screening", None)
         width, height, seconds = get_exact_video_dimensions(path)
@@ -1834,6 +1842,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         if (short and width < MIN_SHORTS_WIDTH_PX) or (
                 not short and (height < MIN_HORIZONTAL_HEIGHT_PX or seconds < MIN_HORIZONTAL_DURATION_SECONDS)):
             candidate["telegram_screening"] = "quality_or_format_rejected"
+            if changed_revision:
+                candidate["telegram_screening_generation"] = record["generation"]
             if candidate.get("exact_mp4"):
                 candidate["telegram_screening_version"] = 3
             variant = "exact" if candidate.get("exact_mp4") else (
@@ -1846,6 +1856,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 retain_media_retry(candidate, state, audio_issue, priority=False)
             else:
                 candidate["telegram_screening"] = audio_issue
+                if changed_revision:
+                    candidate["telegram_screening_generation"] = record["generation"]
             continue
         title = format_upload_title(candidate["title"], candidate, episode)
         if not manual_revision and originals.prohibited(candidate, downloaded, title):
@@ -1875,6 +1887,10 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             continue
         candidate.pop("telegram_screening", None)
         candidate.pop("telegram_screening_version", None)
+        candidate.pop("telegram_screening_generation", None)
+        if changed_revision:
+            candidate.pop("download_failures", None)
+            candidate.pop("next_media_attempt", None)
         new_record = telegram.prepare_card(candidate, title, (width, height, seconds, short),
                                            digest, evidence, previous=record)
         if episode:
