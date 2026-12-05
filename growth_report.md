@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-03 → 2026-12-01
-- Tracked videos: 236
+- Tracked videos: 242
 - Queue size: 0
 - Uploads today: 10
 
@@ -9,7 +9,7 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 62 | 195367 | 69219.0 | 350 |
+| SHORTS | 68 | 195367 | 69219.0 | 350 |
 | VIDEO | 142 | 101963 | 197190.0 | 259 |
 | SUMMARY | 19 | 43305 | 155515.0 | 81 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -21,14 +21,14 @@
 - New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
-- Published this run: 0 main, 6 Shorts, 0 priority highlights
+- Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 4 main, 6 Shorts, 0 priority highlights
 
 ## Publication routes
 - Telegram cards sent: 0
 - Waiting by reason: {'telegram_rejected': 73, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 166, 'missing_audio': 6}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 6
+- Telegram-approved uploads: 0
 - Direct-link uploads: 0
 
 ## Live match priority
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 3 | New or edited comments reviewed: 0 | Rechecked: 0
+- Discovered: 2 | New or edited comments reviewed: 0 | Rechecked: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 55 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- In queue: 57 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 3 | Read quota: 477 | Write quota: 2500
+- Archive pages processed: 3 | Read quota: 483 | Write quota: 2500
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-01 | Revision: d62bb8e9cee26659
@@ -48,11 +48,10 @@
 - Candidates with an Analytics adjustment: 0
 - main: 32 mature samples, preferred Tehran times: 16:00
 - short: 36 mature samples, preferred Tehran times: default
-- Published at 09:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-05
-- Public uploads indexed: 203 | Awaiting classification: 4 | Reviewed against archive decisions: 153 | Ambiguous: 13 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-05
+- Public uploads indexed: 204 | Awaiting classification: 4 | Reviewed against archive decisions: 153 | Ambiguous: 13 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 1 new
