@@ -300,6 +300,11 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     if packaging_arm == "treatment":
         return packaging_pilot.build_metadata(None, title, description, category)
 
+    return source_seo_metadata(title, description, category, is_short)
+
+
+def source_seo_metadata(title, description, category, is_short):
+    """Build provider-free metadata using the source copy and brand tags."""
     clean_t = re.sub(r"[<>\r\n]", " ", title).replace("ي", "ی").replace("ك", "ک").strip()
     if category == "SUMMARY":
         prefix = re.compile(r"^(?:خلاصه\s+(?:بازی|دیدار|مسابقه)|گل[‌\s]*های بازی)\s*[:،\-–]?\s*")

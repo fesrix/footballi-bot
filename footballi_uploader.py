@@ -1019,15 +1019,7 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
             except Exception:
                 pass
 
-    suffix = " | خلاصه بازی" if category == "SUMMARY" else (" #Shorts" if is_short else " | فوتبال ایران")
-    clean_t = title[: 95 - len(suffix)] + suffix
-    full_desc = (
-        f"{title}\n\n{desc}\n\n"
-        "⚽ رسانه رسمی فوتبالی در یوتیوب | پوشش لحظه‌ای اخبار، خلاصه بازی‌ها، ویدیوکست و پُشتِ خَط\n"
-        "#فوتبالی #فوتبال_ایران #لیگ_برتر #استقلال #پرسپولیس"
-    )
-    tags = ["فوتبالی", "فوتبال ایران", "لیگ برتر ایران", "استقلال", "پرسپولیس", "خلاصه بازی"]
-    return {"title": clean_t, "description": full_desc, "tags": tags}
+    return ai_seo.source_seo_metadata(title, desc, category, is_short)
 
 
 LARGE_MEDIA_HOSTS = {"footballi.net", "www.footballi.net", "cdn.oddrun.ir", "vod.cdnboks.com"}
@@ -1390,12 +1382,23 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         marker = f"Footballi ID: {approval_card['button_id']}"
         final_desc = final_desc[:4900] + "\n\n" + marker
     if originals.originals_only() or approval_card:
-        decision = originals.verify_upload(candidate, video_file, {
-            "title": final_title, "description": final_desc, "tags": final_tags,
-        }, telegram.approvals_for(state))
+        metadata = {"title": final_title, "description": final_desc, "tags": final_tags}
+        approvals = telegram.approvals_for(state)
+        decision = originals.verify_upload(candidate, video_file, metadata, approvals)
+        if (decision == "excluded_content" and route == "telegram_review"
+                and source_id.startswith("footballi:") and cat == "VIDEO" and not is_short):
+            revised = originals.without_generic_summary_tag(candidate, metadata)
+            if revised:
+                decision = originals.verify_upload(candidate, video_file, revised, approvals)
+                metadata = revised
+                final_tags = revised["tags"]
+                print("[ORIGINALS] Removed an unsupported generic SEO summary tag and reapplied final checks.")
         candidate["originals_decision"] = decision
         if decision != "approved":
-            print(f"[ORIGINALS] skipped {originals.source_key(source_url)} | {decision}")
+            fields = (originals.exclusion_fields(candidate, metadata, video_file, decision)
+                      if decision in originals.ARCHIVED_REASONS else "")
+            detail = f" | inputs={fields}" if fields else ""
+            print(f"[ORIGINALS] skipped {source_id} | {decision}{detail}")
             rejections = state.setdefault("last_run", {}).setdefault("rejected_by_reason", {})
             rejections[decision] = rejections.get(decision, 0) + 1
             if approval_card:
