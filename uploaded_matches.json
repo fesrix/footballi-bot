@@ -43714,7 +43714,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T16:01:36.041357+00:00",
+    "finished_at": "2026-12-05T19:32:13.095976+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -43735,6 +43735,24 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 82,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 184,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1796448729.912545,
@@ -44209,6 +44227,42 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796486682.652579
+      },
+      "UgwHX_kgmmmVFNHSc3V4AaABAg": {
+        "parent": "UgwHX_kgmmmVFNHSc3V4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "2278c8228f2ef6053790f076e4ef12316ab4cee4dd9c0d29cc225145da784d3e",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796488356.527578
+      },
+      "UgxuOaqC5MYsEMvZ7Ax4AaABAg": {
+        "parent": "UgxuOaqC5MYsEMvZ7Ax4AaABAg",
+        "video": "qh7j6uM8mKQ",
+        "hash": "bbfd05ebdb6ae363857c7397e6c402be6522c84331e0bc737c913a8dfc82dc63",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796488356.5275872
+      },
+      "UgxYS7ddfLheyOGGTIt4AaABAg": {
+        "parent": "UgxYS7ddfLheyOGGTIt4AaABAg",
+        "video": "MUAxJorHRDI",
+        "hash": "97d1261a1e557ce7fe4b44f572cae5049aa51abe438ed93619f419b0ddfa55a3",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796488356.527591
+      },
+      "Ugx2G3ejfYmeibntiRJ4AaABAg": {
+        "parent": "Ugx2G3ejfYmeibntiRJ4AaABAg",
+        "video": "NSEeK-oRszo",
+        "hash": "688e255aa6327b30e35785e29c1a08efa03f7077a5e0602b6436512a33e2c925",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796488356.5275936
       }
     },
     "records": {
@@ -51656,33 +51710,33 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 224,
+      "read": 232,
       "write": 1550,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 4,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
-      "replied": 1,
+      "reviewed_no_reply": 0,
+      "replied": 0,
       "deleted": 0,
-      "errors": 6,
-      "retries": 6,
-      "archive_pages": 1,
-      "remaining": 32,
+      "errors": 4,
+      "retries": 4,
+      "archive_pages": 3,
+      "remaining": 36,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 224,
+      "read_units": 232,
       "write_units": 1550,
       "moderation_write_units": 1300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5VVZYZE9WRUV3VFVSck5VMUVVWE5OVkdNMVRtcEpOVTVVUVRGTlJGRjNUMVJyZDA1RGQybFdWMlF6VFZWYWVtUnFaM2RhZWtWNFRqQkdlVlZxU2twTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOamVGSnVUakpQUkVKdVRWUkZNMUZZU2xOTmEydDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998047,
   "footballi_recent_publications": {
@@ -62885,19 +62939,17 @@
         "generation": 1,
         "sha256": "891e577c1708718aa0683d3b3e638406cd2e7c5d53ceb5838330b942701f552a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگزارش اختصاصی فوتبالی از بازی جذاب پرسپولیس 3-1 سپاهان\nhttps://footballi.net/video/1079847/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-3-1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 460 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگزارش اختصاصی فوتبالی از بازی جذاب پرسپولیس 3-1 سپاهان\nhttps://footballi.net/video/1079847/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D8%B5%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-3-1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 460 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 824
       }
     },
     "updated_at": 1796486454.6874647,
     "keyboard_codes": [
-      "CDF04523B50F",
-      "03EF5FFABD31",
-      "4CA15498E72F",
-      "70ADE5423D5D"
+      "371F311E73D6"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
