@@ -43531,7 +43531,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-05T13:31:13.446655+00:00",
+    "finished_at": "2026-12-05T17:04:27.016352+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -43554,6 +43554,24 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "editorial_approval_missing": 7,
+        "telegram_rejected": 75,
+        "quality_or_format_rejected": 175,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1796448729.912545,
@@ -43765,8 +43783,8 @@
         "hash": "b6e3f426b21f03711333a56ded336bcf1bc8af6af28bdaca5977c96fb6b17d47",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.589001
+        "attempts": 4,
+        "retry_at": 1796492090.0470984
       },
       "Ugx_ePwNxvo4db7P4eF4AaABAg": {
         "parent": "Ugx_ePwNxvo4db7P4eF4AaABAg",
@@ -43774,8 +43792,8 @@
         "hash": "8a29734ea69cfe9607b3842fc3f5ce3fae718027bf54389d59832a21c84497da",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.589014
+        "attempts": 4,
+        "retry_at": 1796492090.0471098
       },
       "Ugx6co5w8ZPkjMPLo254AaABAg": {
         "parent": "Ugx6co5w8ZPkjMPLo254AaABAg",
@@ -43783,8 +43801,8 @@
         "hash": "a700e91ea09f95861598286ffc68da358bf4bcdf34f27f9e8a76f0c384d2376d",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.5890195
+        "attempts": 4,
+        "retry_at": 1796492090.0471141
       },
       "UgyCFbfTDPJkE3G46sV4AaABAg": {
         "parent": "UgyCFbfTDPJkE3G46sV4AaABAg",
@@ -43792,8 +43810,8 @@
         "hash": "d324858200466eccc5bad23097bfb56ef7a3e1b05327f4893e104cef5da7809f",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.589023
+        "attempts": 4,
+        "retry_at": 1796492090.0471168
       },
       "UgxbEwioHuNpRh7PCY14AaABAg": {
         "parent": "UgxbEwioHuNpRh7PCY14AaABAg",
@@ -43801,8 +43819,8 @@
         "hash": "3acad90141637c622b993558be45b5bf61cc566f90a7880785ee612b774c847d",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.589026
+        "attempts": 4,
+        "retry_at": 1796492090.0471194
       },
       "UgwwIEuJGuz3nkHrEHx4AaABAg": {
         "parent": "UgwwIEuJGuz3nkHrEHx4AaABAg",
@@ -43810,8 +43828,8 @@
         "hash": "e9df31128395fc1ac639e44023ac862b608402a34142c252038729a460043210",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.5890288
+        "attempts": 4,
+        "retry_at": 1796492090.0471215
       },
       "UgzB2eLwNjCvOwPurn54AaABAg": {
         "parent": "UgzB2eLwNjCvOwPurn54AaABAg",
@@ -43819,8 +43837,8 @@
         "hash": "a402201e2554eac3c822112a5cd4b42f80a9178fc2f5feab6a85fdd1b7dc8fe4",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.589031
+        "attempts": 4,
+        "retry_at": 1796492090.0471234
       },
       "UgxMizW5UYccEvTE6v94AaABAg": {
         "parent": "UgxMizW5UYccEvTE6v94AaABAg",
@@ -43828,8 +43846,8 @@
         "hash": "32d22e04d3c8a6f5988a84db174a23fca7016cbdf8d6996da223515733cb84bc",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796477541.589033
+        "attempts": 4,
+        "retry_at": 1796492090.0471253
       },
       "UgxvUTAgPNbxN3eRJzJ4AaABAg": {
         "parent": "UgxvUTAgPNbxN3eRJzJ4AaABAg",
@@ -44010,6 +44028,24 @@
         "error": "ai_missing_or_invalid",
         "attempts": 2,
         "retry_at": 1796477720.7746477
+      },
+      "UgzUpNUmgH_f77wAFdN4AaABAg": {
+        "parent": "UgzUpNUmgH_f77wAFdN4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "68de6ce0ad8b6fac6f8e4aab29373ef131bfd726a61f2058275b3dcbbc013e3b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796479517.7445474
+      },
+      "UgzM7qqRhw7qxoRFqqB4AaABAg": {
+        "parent": "UgzM7qqRhw7qxoRFqqB4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "836b7da929652d88d47d0790603b1e8fea9743839fccc25cdb2b511f63060056",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796479517.7445574
       }
     },
     "records": {
@@ -51294,33 +51330,35 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 178,
+      "read": 188,
       "write": 1500,
       "moderation_write": 1300
     },
     "last_run": {
       "discovered": 2,
-      "reviewed": 2,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
-      "errors": 0,
-      "retries": 0,
+      "deleted": 0,
+      "errors": 10,
+      "retries": 10,
       "archive_pages": 3,
-      "remaining": 30,
+      "remaining": 32,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 178,
+      "read_units": 188,
       "write_units": 1500,
       "moderation_write_units": 1300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU1cVZUVk9la2w0VFZSWk1VOUVSWE5OVkdNMVRtcEpNazVVYXpOTmFrVjRUbXBWTkUxVGQybFdWMlEwWkhwU1dHUXdXbnBUTVVwWFQxWktiVk51YkhaaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb00wNUdaRE5TYms1TVZXeFpOVlZ0V2t0bFZ6bHpUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTWs5RVJYcE5WR014VGtSWmVVNUVaM05OVkdNMVRrUlpORTFVVFhoT2VsVXdUbXBKTUU5RGQybFdWMlEwVEZSa1IxRnVWWGRqTW5CNlZXNU9jRmx0YUd0UmFsSkNXVlZHUTFGWFkybEZhSEJXV2pObmRFNHdXa05rVkVKNllXNU9VMk15YkdsaFIxSkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998042,
   "footballi_recent_publications": {
@@ -51507,7 +51545,8 @@
       "discovery_timestamp": 1796477471.469271,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079787,
@@ -51533,7 +51572,8 @@
       "discovery_timestamp": 1796477471.9571671,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected"
     },
     {
       "video_id": 1079785,
@@ -61981,14 +62021,17 @@
         "generation": 1,
         "sha256": "4c6a01df412b855cb97a883a451e8f516e3814bc7c1a2659c650e0de843f3e54",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nهوادار ملوان: مشکل ملوان ضعف بازیکنان بود، نه سرمربی!\nhttps://footballi.net/video/1079784/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%B6%D8%B9%D9%81-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D9%88%D8%AF%D8%8C-%D9%86%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 276 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهوادار ملوان: مشکل ملوان ضعف بازیکنان بود، نه سرمربی!\nhttps://footballi.net/video/1079784/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%B6%D8%B9%D9%81-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D9%88%D8%AF%D8%8C-%D9%86%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 276 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 792
       }
     },
     "updated_at": 1796475814.4319212,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "61E23D325DDB"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -65872,7 +65915,7 @@
       },
       "SPzHR8U3EjA": {
         "title": "اظهارات هوادار ملوان درباره مازیار زارع پس از بازی با شمس آذر",
-        "published_at": "2026-12-05T13:05:24Z",
+        "published_at": "2026-12-05T13:06:07Z",
         "generation": 1,
         "signature": "8445f5980c647c91a1ba11149700499a93fe7b85095c106494fbae49632d9d55",
         "checked_day": "2026-12-05",

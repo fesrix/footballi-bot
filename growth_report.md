@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-04 → 2026-12-02
-- Tracked videos: 243
+- Tracked videos: 245
 - Queue size: 0
 - Uploads today: 13
 
@@ -10,7 +10,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 68 | 220578 | 78531.0 | 373 |
-| VIDEO | 143 | 103783 | 199510.0 | 262 |
+| VIDEO | 145 | 103783 | 199510.0 | 262 |
 | SUMMARY | 19 | 43386 | 155706.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3734 | 10271.0 | 12 |
@@ -18,36 +18,30 @@
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 7
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
 - Published today by format: 4 main, 6 Shorts, 0 priority highlights
+- Retained media failures: {'review_download_failed': 1}
 
 ## Publication routes
-- Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 75, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 171, 'missing_audio': 6}
+- Telegram cards sent: 1
+- Waiting by reason: {'editorial_approval_missing': 7, 'telegram_rejected': 75, 'quality_or_format_rejected': 175, 'missing_audio': 6}
 - Trusted programme uploads: 0
-- Telegram-approved uploads: 2
+- Telegram-approved uploads: 0
 - Direct-link uploads: 0
 
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open Gw5Ivd1e5r8 in Studio](https://studio.youtube.com/video/Gw5Ivd1e5r8/editor)
-- [Open SPzHR8U3EjA in Studio](https://studio.youtube.com/video/SPzHR8U3EjA/editor)
-
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
+- Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 2 | New or edited comments reviewed: 2 | Rechecked: 0
-- Kept without reply: 1 | Replied: 0 | Removed: 1
-- In queue: 30 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 0 | Retried: 0 | Deferred: none
-- Archive pages processed: 3 | Read quota: 178 | Write quota: 1500
+- Discovered: 2 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
+- In queue: 32 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 10 | Retried: 10 | Deferred: ai_unavailable
+- Archive pages processed: 3 | Read quota: 188 | Write quota: 1500
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
@@ -55,7 +49,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 41 mature samples, preferred Tehran times: 16:00
 - short: 40 mature samples, preferred Tehran times: default
-- Published at 16:35 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-05
