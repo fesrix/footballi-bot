@@ -10,7 +10,7 @@ from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from originals_policy import source_key
 
 from config import (
@@ -624,6 +624,27 @@ def browser_discover_links(max_pages: int = 6) -> list:
     return discovered_urls
 
 
+def exact_footballi_mp4(soup, video_id: int) -> str:
+    """Read media from this video's detail record, never from nearby recommendations."""
+    node = soup.find("script", id="footballi-state")
+    if not node or not node.string:
+        return ""
+    try:
+        detail = json.loads(node.string)[f"news/{video_id}/video/details"]
+        info = detail["data"]["info"]
+        if info["news_id"] != video_id:
+            return ""
+        url = info["source_url"]
+        parts = urlsplit(url)
+        if (parts.scheme == "https" and parts.netloc in {
+                "footballi.net", "www.footballi.net", "vod.cdnboks.com", "cdn.oddrun.ir"
+        } and parts.path.lower().endswith(".mp4")):
+            return url
+    except (KeyError, TypeError, ValueError, AttributeError):
+        pass
+    return ""
+
+
 def extract_video_page_details(page_url: str, max_site_id: int = 0, session: requests.Session = None,
                                *, allow_existing: bool = False) -> dict:
     video_id = extract_numeric_id(page_url)
@@ -743,7 +764,8 @@ def extract_video_page_details(page_url: str, max_site_id: int = 0, session: req
     if not candidate_mp4s:
         candidate_mp4s.extend(re.findall(r"https?://[^\s\"\'<>\\]+\.mp4", html))
 
-    variants = list(dict.fromkeys(candidate_mp4s))
+    exact_mp4 = exact_footballi_mp4(soup, video_id)
+    variants = [exact_mp4] if exact_mp4 else list(dict.fromkeys(candidate_mp4s))
     mp4_url = pick_highest_quality_mp4(variants)
     if not mp4_url or not title:
         return None
@@ -758,6 +780,7 @@ def extract_video_page_details(page_url: str, max_site_id: int = 0, session: req
         "source_tags": source_tags,
         "mp4_url": mp4_url,
         "alternate_mp4_url": pick_highest_quality_mp4([url for url in variants if url != mp4_url]),
+        "exact_mp4": bool(exact_mp4),
         "poster_url": poster_url,
         "site_views": site_views,
     }
@@ -855,6 +878,7 @@ def crawl_footballi_videos(state: dict, max_new_candidates: int = 20, *, origina
             "source_tags": details.get("source_tags", []),
             "mp4_url": details["mp4_url"],
             "alternate_mp4_url": details.get("alternate_mp4_url", ""),
+            "exact_mp4": details.get("exact_mp4", False),
             "poster_url": details["poster_url"],
             "site_views": details["site_views"],
             "source": "footballi_web",

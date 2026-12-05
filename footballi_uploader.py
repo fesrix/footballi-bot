@@ -1068,7 +1068,7 @@ def approved_large_media_retry(item, state):
     return key, url
 
 
-def download_candidate(top, path, state, deadline):
+def download_candidate(top, path, state, deadline, *, max_seconds=105):
     source_url = top.get("source_url") or top["url"]
     attempts = safe_int(top.get("download_failures"))
     candidates = [top["mp4_url"], top.get("alternate_mp4_url")]
@@ -1109,7 +1109,7 @@ def download_candidate(top, path, state, deadline):
             break
         if url in state["seen_mp4s"]:
             continue
-        if media_utils.download_file(url, path, referer=source_url, max_seconds=min(105, remaining)):
+        if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining)):
             return url
     return ""
 
@@ -1745,10 +1745,25 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     return prepared
 
 
+def can_recheck_exact_review(candidate, record, now):
+    """Retry recent ambiguous website reviews without reopening real decisions."""
+    if (record or candidate.get("source") != "footballi_web"
+            or candidate.get("originals_decision") != "editorial_approval_missing"
+            or candidate.get("telegram_screening") not in {"quality_or_format_rejected", "exact_media_recheck"}
+            or candidate.get("telegram_screening_version") == 3
+            or not candidate.get("alternate_mp4_url")
+            or candidate.get("alternate_mp4_url") == candidate.get("mp4_url")
+            or not originals.editorial_review_topic(candidate)):
+        return False
+    seen = timestamp(candidate.get("source_first_seen_at") or candidate.get("discovered_at"))
+    return bool(seen and 0 <= now - seen.timestamp() <= 48 * 3600)
+
+
 def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False):
     items = telegram.review_state(state)["items"]
     sent = 0
     trusted_staged = 0
+    extended_used = False
     def review_order(item):
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
         return (not footballi_show(item), not originals.editorial_review_topic(item),
@@ -1761,12 +1776,14 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             break
         key = telegram.source_id(candidate)
         record = items.get(key)
+        exact_recheck = can_recheck_exact_review(candidate, record, time.time())
         manual_revision = bool(record and record.get("request_message_id")
                                and record["status"] in {"file_changed", "waiting"}
                                and key.startswith("footballi:"))
         if (not key or (not manual_revision and (originals.prohibited(candidate)
                 or candidate.get("originals_decision") != "editorial_approval_missing"))
-                or candidate.get("telegram_screening") in {"quality_or_format_rejected", "missing_audio", "silent_audio"}
+                or (not exact_recheck and candidate.get("telegram_screening") in {
+                    "quality_or_format_rejected", "exact_media_recheck", "missing_audio", "silent_audio"})
                 or float(candidate.get("next_media_attempt") or 0) > time.time()):
             continue
         if key.startswith("instagram:"):
@@ -1784,10 +1801,31 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 sent += reviewer.send_card(record)
             if record["status"] != "file_changed":
                 continue
-        downloaded = download_candidate(candidate, path, state, deadline)
+        exact_retry = (candidate.get("exact_mp4") and candidate.get("source") == "footballi_web"
+                       and safe_int(candidate.get("download_failures"))
+                       and originals.editorial_review_topic(candidate))
+        if exact_recheck or exact_retry:
+            if extended_used:
+                continue
+            extended_used = True
+            fresh = extract_video_page_details(candidate.get("source_url") or candidate["url"], allow_existing=True)
+            if (not fresh or not fresh.get("exact_mp4") or telegram.source_id(fresh) != key
+                    or originals.prohibited(fresh)):
+                if exact_recheck:
+                    candidate["telegram_screening"] = "exact_media_recheck"
+                retain_media_retry(candidate, state, "review_exact_source_unavailable")
+                continue
+            exact_candidate = {**candidate, "mp4_url": fresh["mp4_url"], "alternate_mp4_url": "",
+                               "exact_mp4": True, "download_failures": 0}
+            downloaded = download_candidate(exact_candidate, path, state, deadline, max_seconds=210)
+        else:
+            downloaded = download_candidate(candidate, path, state, deadline)
         if not downloaded:
             retain_media_retry(candidate, state, "review_download_failed", priority=False)
             continue
+        if exact_recheck or exact_retry:
+            candidate.update(mp4_url=downloaded, alternate_mp4_url="", exact_mp4=True)
+            candidate.pop("telegram_screening", None)
         width, height, seconds = get_exact_video_dimensions(path)
         if width <= 0 or height <= 0 or not math.isfinite(seconds) or seconds <= 0:
             retain_media_retry(candidate, state, "review_probe_failed", priority=False)
@@ -1796,6 +1834,11 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         if (short and width < MIN_SHORTS_WIDTH_PX) or (
                 not short and (height < MIN_HORIZONTAL_HEIGHT_PX or seconds < MIN_HORIZONTAL_DURATION_SECONDS)):
             candidate["telegram_screening"] = "quality_or_format_rejected"
+            if candidate.get("exact_mp4"):
+                candidate["telegram_screening_version"] = 3
+            variant = "exact" if candidate.get("exact_mp4") else (
+                "alternate" if downloaded == candidate.get("alternate_mp4_url") else "primary")
+            print(f"[TELEGRAM] {key}: quality/format rejected ({variant}, {width}x{height}, {seconds:.1f}s).")
             continue
         audio_issue, _ = media_utils.inspect_audio_file(path)
         if audio_issue:
