@@ -5,6 +5,30 @@
 - Queue size: 0
 - Uploads today: 9
 
+## This run at a glance
+
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
+- **Process video queue:** Finished. Details are below or in the step log.
+- **Review YouTube comments:** Finished. Details are below or in the step log.
+- **Review smart playlists:** Finished. Details are below or in the step log.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
+
+### Videos
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
+- 0 videos in the publishing queue at the end of the regular pass.
+- Sent 1 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
+- Telegram review, 6 videos: Missing audio.
+- Telegram review, 206 videos: The file did not pass the video quality or format checks.
+- Telegram review, 92 videos: Declined during Telegram review.
+
+### Comments
+- Found 6 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- 67 still in the queue; 16 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
+
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
@@ -16,31 +40,12 @@
 | VIDEOCAST | 5 | 3743 | 10288.0 | 12 |
 | POSHTE_KHAT | 6 | 935 | 1782.0 | 5 |
 
-## Last run
-
-- New web candidates: 0
-- New Instagram candidates: 0
-- Rejections: {}
-- Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 9 main, 0 Shorts, 0 priority highlights
-
-## Publication routes
-- Telegram cards sent: 0
-- Waiting by reason: {'telegram_rejected': 92, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 206, 'missing_audio': 6}
-- Trusted programme uploads: 0
-- Telegram-approved uploads: 0
-- Direct-link uploads: 0
+## Uploads today
+- Regular long videos: 9; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
 - Match-day candidates: 0 | Priority approved: 0
-
-## Comment review
-- Discovered: 0 | New or edited comments reviewed: 0 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 61 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 5 | Retried: 5 | Deferred: none
-- Archive pages processed: 3 | Read quota: 273 | Write quota: 550
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-03 | Revision: 587a38abe48605eb
