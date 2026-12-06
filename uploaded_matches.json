@@ -945,7 +945,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1079977,
+      "published_at": null,
+      "discovered_at": 1796518891.2292628,
+      "url": "https://footballi.net/video/1079977/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-2-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "title": "حواشی بازی ملوان 1-2 شمس آذر از زاویه دوربین فوتبالی",
+      "description": "تیم ملوان بندر انزلی با هدایت افشین قطبی مقابل شمس آذر قزوین شکست خورد تا خیلی زود قطبی طعم شکست را در ایران بچشد",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/06/tus-1bad3c79-c499-4a91-84f0-46b318277e12.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/T6a9IzZcjx0dLYKDkCqfac3spM91H12FQ0o6SU4t.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1079977/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-2-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796518889.6587641,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796518891.2292984,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 575.92,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 575.92,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "control",
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2648,7 +2695,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079981,
+  "max_seen_video_id": 1079984,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -44195,8 +44242,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T08:01:18.900297+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-06T08:31:41.491357+03:30",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -44222,12 +44269,12 @@
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 83,
-        "editorial_approval_missing": 6,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 195,
         "missing_audio": 6
       }
     },
-    "queue_size": 0,
+    "queue_size": 1,
     "daily_uploads": {
       "main": 1,
       "short": 0,
@@ -44725,6 +44772,42 @@
         "parent": "Ugxifr3ycXa-ZtOizJt4AaABAg",
         "video": "pcqCyoOmtOA",
         "hash": "44047cf330aa09d5193c5a77d07a43fa87e095474db6f34371e28842461a35af",
+        "status": "pending"
+      },
+      "UgzSrKuH6mVTDay0yb14AaABAg": {
+        "parent": "UgzSrKuH6mVTDay0yb14AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "c3fe54ba4dc51a2cd797a0671523d25af053560a3d301a8d7b05b99021b1f675",
+        "status": "pending"
+      },
+      "UgzqSbV5VrBl79UrYKd4AaABAg": {
+        "parent": "UgzqSbV5VrBl79UrYKd4AaABAg",
+        "video": "_5SHsEhEijI",
+        "hash": "41fd8d73916d909cd079e774da0ef77fc9140aad224d89cfc0bece62349e6338",
+        "status": "pending"
+      },
+      "Ugz3JAJmCyw3meCBstN4AaABAg": {
+        "parent": "Ugz3JAJmCyw3meCBstN4AaABAg",
+        "video": "_5SHsEhEijI",
+        "hash": "34e95369e01edede195a8c4be7f731ffbd868381d62162a0f989324fee407dcc",
+        "status": "pending"
+      },
+      "UgyT-z0bcCqYIjrTmdB4AaABAg": {
+        "parent": "UgyT-z0bcCqYIjrTmdB4AaABAg",
+        "video": "l-7bTbhUMEQ",
+        "hash": "294960d5f706cbc904829bce0facdb7da0408f2394510dd38b4481c8d261484d",
+        "status": "pending"
+      },
+      "UgygdN0XveRHe52chal4AaABAg": {
+        "parent": "UgygdN0XveRHe52chal4AaABAg",
+        "video": "SPzHR8U3EjA",
+        "hash": "b827ef75bb7dc9f777edb4f4625a71ef8af31d3651c535eb4e3e1386b559f386",
+        "status": "pending"
+      },
+      "UgyimkZhHmamDSU1XhJ4AaABAg.Ae1w7xH80cTAe3WdcRcCn9": {
+        "parent": "UgyimkZhHmamDSU1XhJ4AaABAg",
+        "video": "l-7bTbhUMEQ",
+        "hash": "f6d0416435b4883268dd7f162cd43d4e81f2ddc26dece6e76c05c00f27542ad3",
         "status": "pending"
       }
     },
@@ -53352,12 +53435,12 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 546,
+      "read": 551,
       "write": 2500,
       "moderation_write": 1800
     },
     "last_run": {
-      "discovered": 1,
+      "discovered": 6,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
@@ -53365,25 +53448,28 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
-      "remaining": 38,
+      "archive_pages": 2,
+      "remaining": 44,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_write_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 546,
+      "read_units": 551,
       "write_units": 2500,
       "moderation_write_units": 1800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA5VVdURlBWR016VFhwTmQwOUVUWE5OVkdNMVRsUmpOVTVxVlRWT2VtTjZUWHBCTkUxNWQybFdWMlEwVFVkT2FXSkhWa0poYmtvd1pXdEtOVlI2VVhSUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pObmQxa3lTbk5hVlVaeFkyNVNObEZ1YkZCT1F6RkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998073,
   "footballi_recent_publications": {
+    "1079984": 1796533296.5916085,
+    "1079983": 1796533296.5916085,
+    "1079982": 1796533296.5916085,
     "1079981": 1796527880.6778576,
     "1079980": 1796524289.996817,
     "1079979": 1796522493.6340256,
@@ -53480,10 +53566,7 @@
     "1079814": 1796481079.511364,
     "1079810": 1796481079.511364,
     "1079809": 1796481079.511364,
-    "1079807": 1796479291.0183887,
-    "1079805": 1796479291.0183887,
-    "1079804": 1796479291.0183887,
-    "1079803": 1796479291.0183887
+    "1079807": 1796479291.0183887
   },
   "live_fixtures": {
     "fixtures": [
@@ -53495,7 +53578,7 @@
         "kickoff_at": "2026-12-06T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-06T08:00:50.538743+03:30",
+        "fetched_at": "2026-12-06T08:31:01.529273+03:30",
         "parser_version": 1
       },
       {
@@ -53506,11 +53589,11 @@
         "kickoff_at": "2026-12-06T16:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-06T08:00:50.538743+03:30",
+        "fetched_at": "2026-12-06T08:31:01.529273+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-06T08:00:50.538743+03:30",
+    "fetched_at": "2026-12-06T08:31:01.529273+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -53544,35 +53627,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1079977,
-      "published_at": null,
-      "discovered_at": 1796518891.2292628,
-      "url": "https://footballi.net/video/1079977/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-2-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
-      "title": "حواشی بازی ملوان 1-2 شمس آذر از زاویه دوربین فوتبالی",
-      "description": "تیم ملوان بندر انزلی با هدایت افشین قطبی مقابل شمس آذر قزوین شکست خورد تا خیلی زود قطبی طعم شکست را در ایران بچشد",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/06/tus-1bad3c79-c499-4a91-84f0-46b318277e12.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/T6a9IzZcjx0dLYKDkCqfac3spM91H12FQ0o6SU4t.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1079977/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-2-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
-      "source_published_at": null,
-      "source_first_seen_at": 1796518889.6587641,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796518891.2292984,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "next_media_attempt": 1796520207.3421838
     },
     {
       "video_id": 1079931,
@@ -65100,7 +65154,7 @@
         "video_id": "2CZn01M2MmM"
       },
       "footballi:1079977": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "38bc6088140b0f5841b7751062b0e4b8",
         "generation": 1,
@@ -65116,19 +65170,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796533257.1401784,
-    "keyboard_codes": [
-      "38BC6088140B"
-    ],
-    "receipts": {
-      "871": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -66253,7 +66303,10 @@
     "footballi:1079961": "excluded_content",
     "footballi:1079960": "excluded_content",
     "footballi:1079946": "excluded_content",
-    "footballi:1079944": "excluded_content"
+    "footballi:1079944": "excluded_content",
+    "footballi:1079984": "excluded_content",
+    "footballi:1079983": "excluded_content",
+    "footballi:1079982": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
