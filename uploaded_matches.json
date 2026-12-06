@@ -46894,7 +46894,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T17:31:32.010687+00:00",
+    "finished_at": "2026-12-06T21:03:40.454142+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -46926,7 +46926,25 @@
     },
     "end_screen_video_ids": [
       "YWAL5bLY_EY"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 91,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 206,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 8,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1796499526.348063,
   "learning": {
@@ -47123,8 +47141,8 @@
         "hash": "44047cf330aa09d5193c5a77d07a43fa87e095474db6f34371e28842461a35af",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796577525.2472453
+        "attempts": 5,
+        "retry_at": 1796600049.8894818
       },
       "UgzSrKuH6mVTDay0yb14AaABAg": {
         "parent": "UgzSrKuH6mVTDay0yb14AaABAg",
@@ -47132,8 +47150,8 @@
         "hash": "c3fe54ba4dc51a2cd797a0671523d25af053560a3d301a8d7b05b99021b1f675",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796577525.2472541
+        "attempts": 5,
+        "retry_at": 1796600049.8894968
       },
       "UgzqSbV5VrBl79UrYKd4AaABAg": {
         "parent": "UgzqSbV5VrBl79UrYKd4AaABAg",
@@ -47141,8 +47159,8 @@
         "hash": "41fd8d73916d909cd079e774da0ef77fc9140aad224d89cfc0bece62349e6338",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796577525.2472584
+        "attempts": 5,
+        "retry_at": 1796600049.8895032
       },
       "Ugz3JAJmCyw3meCBstN4AaABAg": {
         "parent": "Ugz3JAJmCyw3meCBstN4AaABAg",
@@ -47150,8 +47168,8 @@
         "hash": "34e95369e01edede195a8c4be7f731ffbd868381d62162a0f989324fee407dcc",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796577525.2472613
+        "attempts": 5,
+        "retry_at": 1796600049.8895087
       },
       "UgyT-z0bcCqYIjrTmdB4AaABAg": {
         "parent": "UgyT-z0bcCqYIjrTmdB4AaABAg",
@@ -47159,8 +47177,8 @@
         "hash": "294960d5f706cbc904829bce0facdb7da0408f2394510dd38b4481c8d261484d",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 4,
-        "retry_at": 1796577525.247263
+        "attempts": 5,
+        "retry_at": 1796600049.8895133
       },
       "UgygdN0XveRHe52chal4AaABAg": {
         "parent": "UgygdN0XveRHe52chal4AaABAg",
@@ -47465,8 +47483,8 @@
         "hash": "73fd6689dfb7e9eeae7f8e8d4b4e3fd441809673d9a8752152d641944ca93edd",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796576621.3087864
+        "attempts": 3,
+        "retry_at": 1796585649.889517
       },
       "UgzANtR0sS5Tbs88BxR4AaABAg": {
         "parent": "UgzANtR0sS5Tbs88BxR4AaABAg",
@@ -47474,8 +47492,8 @@
         "hash": "335195d802d9662a73c7e9fa84e748d6ac92eec7a2d20a37e04ebd64d2f30b6e",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796576621.3087885
+        "attempts": 3,
+        "retry_at": 1796585649.8895214
       },
       "UgyYrETUagM27fU0QJh4AaABAg": {
         "parent": "UgyYrETUagM27fU0QJh4AaABAg",
@@ -47537,8 +47555,8 @@
         "hash": "3f18678375418bf103acd42819a877236209cb714bb7c4d12a6cbacbbfe968c0",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576650.939059
+        "attempts": 2,
+        "retry_at": 1796582049.8895252
       },
       "Ugz6fjfOSrnUCkXpNDd4AaABAg": {
         "parent": "Ugz6fjfOSrnUCkXpNDd4AaABAg",
@@ -47546,8 +47564,8 @@
         "hash": "11b68923238007b1da3255d7975198748870410716ed9d1a62e7e6be6efb8987",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576650.9390604
+        "attempts": 2,
+        "retry_at": 1796582072.2249756
       },
       "UgzSQjb0ifpnU5Ib6Xd4AaABAg": {
         "parent": "UgzSQjb0ifpnU5Ib6Xd4AaABAg",
@@ -47555,8 +47573,8 @@
         "hash": "0bb63e6b4e14aa413735e83677c843c5dab3b13c76e675eabba851b497b94a0c",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576670.3380482
+        "attempts": 2,
+        "retry_at": 1796582072.2249825
       },
       "UgzSlXGCJ6fsIr8X2-l4AaABAg": {
         "parent": "UgzSlXGCJ6fsIr8X2-l4AaABAg",
@@ -47564,8 +47582,8 @@
         "hash": "39357f2b13f5ea5201e8f525b2c44f409f83d6116bcb0d1b0d7ea3ccd848080a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576670.3878877
+        "attempts": 2,
+        "retry_at": 1796582072.2249851
       },
       "UgwYKOqyC4z9HMZg6Q54AaABAg.Ae45TY5XtcKAe4hvDsxzHe": {
         "parent": "UgwYKOqyC4z9HMZg6Q54AaABAg",
@@ -47573,8 +47591,8 @@
         "hash": "f5f52e2777eedf3602bba15ed2ec2336f6c00d5533e6db0392693d60c308d617",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576670.3878934
+        "attempts": 2,
+        "retry_at": 1796582072.2249877
       },
       "UgwF0xcngefP1R61sAp4AaABAg": {
         "parent": "UgwF0xcngefP1R61sAp4AaABAg",
@@ -47582,8 +47600,8 @@
         "hash": "493eda44cd7fd3d4e656fd43e9fda04168b504f0bda55fbf4c4acccaaa91e5e1",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576670.3878956
+        "attempts": 2,
+        "retry_at": 1796582072.2249897
       },
       "UgxRCfpds7PNQr2pYid4AaABAg.Ae41NjEt1VkAe4kpck9XKh": {
         "parent": "UgxRCfpds7PNQr2pYid4AaABAg",
@@ -47591,8 +47609,8 @@
         "hash": "f2e3b6b5e3f36d52e8e676dbcb0fe2c5b7cf53a353f2d722d6d7219f3ddfa9dc",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796576670.3878973
+        "attempts": 2,
+        "retry_at": 1796582072.2249916
       },
       "Ugw7lB0qhxi0svX8tDB4AaABAg": {
         "parent": "Ugw7lB0qhxi0svX8tDB4AaABAg",
@@ -47600,8 +47618,8 @@
         "hash": "444ad953ca4d13f8cc07b1d9ca655c14dc7c77f26c568f3ef54b3d36d1620dae",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796578317.480689
+        "attempts": 2,
+        "retry_at": 1796582072.2249932
       },
       "Ugz6fjfOSrnUCkXpNDd4AaABAg.Ae4hhGkNDBUAe4ndym8TMY": {
         "parent": "Ugz6fjfOSrnUCkXpNDd4AaABAg",
@@ -47609,8 +47627,8 @@
         "hash": "80c4adb3dc9d44a648b4e678d713b44fb376970943e245941f5757554db6e777",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796578317.4806983
+        "attempts": 2,
+        "retry_at": 1796582072.224995
       },
       "Ugz6fjfOSrnUCkXpNDd4AaABAg.Ae4hhGkNDBUAe4o3kj34Sd": {
         "parent": "Ugz6fjfOSrnUCkXpNDd4AaABAg",
@@ -47620,6 +47638,18 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796578317.4807024
+      },
+      "UgwbSXFE1rj0ZWcP83t4AaABAg": {
+        "parent": "UgwbSXFE1rj0ZWcP83t4AaABAg",
+        "video": "MUAxJorHRDI",
+        "hash": "9fc09fab33579e108f7c616048ef990a64d35f2caef1860e3efb02081dcdbe2a",
+        "status": "pending"
+      },
+      "UgzOsSOyeY5owq1osfN4AaABAg": {
+        "parent": "UgzOsSOyeY5owq1osfN4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "ac5502098449cdf9fb2bc6fbb055773781628e8561042f0342d4c04a0439877e",
+        "status": "pending"
       }
     },
     "records": {
@@ -56852,33 +56882,35 @@
     "threads": {},
     "quota": {
       "date": "2026-12-06",
-      "read": 218,
+      "read": 228,
       "write": 400,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 3,
+      "discovered": 2,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 3,
-      "retries": 3,
+      "errors": 16,
+      "retries": 16,
       "archive_pages": 3,
-      "remaining": 56,
+      "remaining": 58,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 218,
+      "read_units": 228,
       "write_units": 400,
       "moderation_write_units": 300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU1NlJYbE5lbFV4VGtSRk1rNTZXWE5OVkdNMVRsUnJNMDFVU1hwT1ZGVXdUVlJaTTA1cGQybFdWMlExVm1wR1dsbFlRbGhsUmxrMVYyMXNWVlJVVmxSVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1YwMVdiR2hqUm1RMFZtcHNZV0ZXVWs1T1ZrNVBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998097,
   "footballi_recent_publications": {
@@ -57055,7 +57087,9 @@
       "discovery_timestamp": 1796578292.0106604,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1080107,
@@ -69379,18 +69413,17 @@
         "generation": 1,
         "sha256": "529c179a8b0b020012439dad4627bfb1f8c1d104105108e14399fb5cd5c605cc",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nفرمین لوپز بهترین بازیکن جوان ماه نوامبر لالیگا شد\nhttps://footballi.net/video/1080120/%D9%81%D8%B1%D9%85%DB%8C%D9%86-%D9%84%D9%88%D9%BE%D8%B2-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D9%85%D8%A7%D9%87-%D9%86%D9%88%D8%A7%D9%85%D8%A8%D8%B1-%D9%84%D8%A7%D9%84%DB%8C%DA%AF%D8%A7-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 10 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nفرمین لوپز بهترین بازیکن جوان ماه نوامبر لالیگا شد\nhttps://footballi.net/video/1080120/%D9%81%D8%B1%D9%85%DB%8C%D9%86-%D9%84%D9%88%D9%BE%D8%B2-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D9%85%D8%A7%D9%87-%D9%86%D9%88%D8%A7%D9%85%D8%A8%D8%B1-%D9%84%D8%A7%D9%84%DB%8C%DA%AF%D8%A7-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 10 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 933
       }
     },
     "updated_at": 1796578247.105228,
     "keyboard_codes": [
-      "B4B2F43A7AE4",
-      "8CA4265A64FC",
-      "5EA2EA65198D"
+      "9ADC0AE91A30"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -70564,7 +70597,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 17
+      "classified_attempts": 18
     },
     "weekly": {
       "since": "2026-11-30",
@@ -70575,7 +70608,7 @@
       "mode": "auto",
       "date": "2026-12-06",
       "status": "ready",
-      "scanned": 224,
+      "scanned": 225,
       "unclassified": 1,
       "ambiguous": 16,
       "ambiguous_examples": [
@@ -73627,6 +73660,17 @@
         "published_at": "2026-12-06T06:37:30Z",
         "generation": 1,
         "signature": "f649fa282ad8694422168b9a8b917e0a00bb7018e677d4dcad78fc74a5892d7d",
+        "checked_day": "2026-12-06",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "YWAL5bLY_EY": {
+        "title": "صحبت‌های مهدی رجب‌زاده درباره شرایط فوتبال",
+        "published_at": "2026-12-06T17:33:50Z",
+        "generation": 1,
+        "signature": "4456760323cd0c4cd13c65bc3d29b6b25dd4dbd36ed34a40ac019546380d5d07",
         "checked_day": "2026-12-06",
         "classification": {
           "clubs": [],
