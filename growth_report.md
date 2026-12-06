@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
+- Found 4 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,8 +24,8 @@
 - Telegram review, 93 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 21.
-- Sent 1 replies, removed 2 comments, and kept 18 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
 - 29 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -81,3 +81,4 @@
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
 - باشگاه شمس آذر · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
+- [New public playlist](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 2026-12-07
