@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-05 → 2026-12-03
-- Tracked videos: 264
+- Tracked videos: 265
 - Queue size: 0
 - Uploads today: 1
 
@@ -15,7 +15,7 @@
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 5 videos: Waiting for editorial approval.
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 71 | 289679 | 97518.0 | 421 |
-| VIDEO | 160 | 112882 | 214241.0 | 276 |
+| VIDEO | 161 | 112882 | 214241.0 | 276 |
 | SUMMARY | 19 | 43455 | 155862.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3743 | 10288.0 | 12 |
@@ -41,12 +41,6 @@
 
 ## Uploads today
 - Regular long videos: 1; Shorts: 0; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open V_FKyscQn5Q in Studio](https://studio.youtube.com/video/V_FKyscQn5Q/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 19
@@ -58,7 +52,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 49 mature samples, preferred Tehran times: 16:00
 - short: 41 mature samples, preferred Tehran times: default
-- Published at 01:46 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07
