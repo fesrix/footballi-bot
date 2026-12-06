@@ -2684,7 +2684,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1079999,
+  "max_seen_video_id": 1080000,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -46816,7 +46816,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T11:31:46.572622+03:30",
+    "finished_at": "2026-12-06T08:31:10.815152+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -46835,29 +46835,10 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "de7b22bbe71a55e3",
+      "revision": "587a38abe48605eb",
       "changes": [
-        "main",
-        "short"
+        "main"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 83,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 195,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 7,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -56152,6 +56133,7 @@
   },
   "last_successful_run_slot": 998079,
   "footballi_recent_publications": {
+    "1080000": 1796545870.5971386,
     "1079999": 1796544085.8508534,
     "1079994": 1796542281.3170485,
     "1079993": 1796540474.3422318,
@@ -56250,8 +56232,7 @@
     "1079826": 1796482892.7980301,
     "1079825": 1796482892.7980301,
     "1079822": 1796482892.7980301,
-    "1079821": 1796482892.7980301,
-    "1079820": 1796482892.7980301
+    "1079821": 1796482892.7980301
   },
   "live_fixtures": {
     "fixtures": [
@@ -56263,7 +56244,7 @@
         "kickoff_at": "2026-12-06T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-06T11:30:57.339029+03:30",
+        "fetched_at": "2026-12-06T12:00:49.127368+03:30",
         "parser_version": 1
       },
       {
@@ -56274,16 +56255,43 @@
         "kickoff_at": "2026-12-06T16:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-06T11:30:57.339029+03:30",
+        "fetched_at": "2026-12-06T12:00:49.127368+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-06T11:30:57.339029+03:30",
+    "fetched_at": "2026-12-06T12:00:49.127368+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080000,
+      "published_at": null,
+      "discovered_at": 1796545870.8150933,
+      "url": "https://footballi.net/video/1080000/%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A8%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AA%D8%A7-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D8%A7%D8%AA%DB%8C%D9%86%DB%8C-%D8%A7%D8%B2-%D9%81%DB%8C%D9%81%D8%A7",
+      "title": "از بازگشت آزمون به اروپا تا شکایت پلاتینی از فیفا",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | سردار آزمون,میشل پلاتینی,دست اول",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/06/tus-bb67f89d-dec3-4ae3-ada1-218e5c8a2676.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/heqgOxvKw95OKwDPpvVoL8C7KPQPdUnxWhWZy2g0.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080000/%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A8%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AA%D8%A7-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D8%A7%D8%AA%DB%8C%D9%86%DB%8C-%D8%A7%D8%B2-%D9%81%DB%8C%D9%81%D8%A7",
+      "source_published_at": null,
+      "source_first_seen_at": 1796545870.5971386,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796545870.8151238,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1079999,
       "published_at": null,
@@ -56309,7 +56317,7 @@
       "discovery_timestamp": 1796544086.532127,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1079978,
@@ -67995,17 +68003,23 @@
         "card": "پیشنهاد انتشار\nمرور تیتر روزنامه ها و مطبوعات مهم داخل و خارجی (15 آذر)\nhttps://footballi.net/video/1079999/%D9%85%D8%B1%D9%88%D8%B1-%D8%AA%DB%8C%D8%AA%D8%B1-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7-%D9%88-%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA-%D9%85%D9%87%D9%85-%D8%AF%D8%A7%D8%AE%D9%84-%D9%88-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-15-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 353 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 891,
         "decided_at": "2026-12-06T08:30:45.309394+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1080000": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "3ce39ab3c510d98c8d638159daf912d1",
+        "generation": 1,
+        "sha256": "668b0da4cbc0d96578e6232e84bbe57a96499c5625ded8c536c14c5131cc5084",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nاز بازگشت آزمون به اروپا تا شکایت پلاتینی از فیفا\nhttps://footballi.net/video/1080000/%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A8%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D8%AA%D8%A7-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D8%A7%D8%AA%DB%8C%D9%86%DB%8C-%D8%A7%D8%B2-%D9%81%DB%8C%D9%81%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 225 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796545845.309417,
     "keyboard_codes": [
       "05DB11A847E1"
     ],
-    "receipts": {
-      "893": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
