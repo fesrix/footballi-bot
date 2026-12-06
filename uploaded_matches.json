@@ -2696,7 +2696,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080141,
+  "max_seen_video_id": 1080146,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -46936,7 +46936,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T23:01:34.629578+03:30",
+    "finished_at": "2026-12-06T23:31:41.096498+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -46959,12 +46959,12 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 92,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 206,
+        "telegram_rejected": 93,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 207,
         "missing_audio": 6
       }
     },
@@ -47436,24 +47436,6 @@
         "attempts": 4,
         "retry_at": 1796596369.4584594
       },
-      "Ugx-qR1T6YTCGHhm_194AaABAg": {
-        "parent": "Ugx-qR1T6YTCGHhm_194AaABAg",
-        "video": "SPzHR8U3EjA",
-        "hash": "73fd6689dfb7e9eeae7f8e8d4b4e3fd441809673d9a8752152d641944ca93edd",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796585649.889517
-      },
-      "UgzANtR0sS5Tbs88BxR4AaABAg": {
-        "parent": "UgzANtR0sS5Tbs88BxR4AaABAg",
-        "video": "NSEeK-oRszo",
-        "hash": "335195d802d9662a73c7e9fa84e748d6ac92eec7a2d20a37e04ebd64d2f30b6e",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796585649.8895214
-      },
       "UgyYrETUagM27fU0QJh4AaABAg": {
         "parent": "UgyYrETUagM27fU0QJh4AaABAg",
         "video": "pcqCyoOmtOA",
@@ -47598,15 +47580,6 @@
         "attempts": 3,
         "retry_at": 1796592717.0007992
       },
-      "UgwbSXFE1rj0ZWcP83t4AaABAg": {
-        "parent": "UgwbSXFE1rj0ZWcP83t4AaABAg",
-        "video": "MUAxJorHRDI",
-        "hash": "9fc09fab33579e108f7c616048ef990a64d35f2caef1860e3efb02081dcdbe2a",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796587248.2740536
-      },
       "UgzOsSOyeY5owq1osfN4AaABAg": {
         "parent": "UgzOsSOyeY5owq1osfN4AaABAg",
         "video": "pcqCyoOmtOA",
@@ -47732,30 +47705,6 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796587340.267019
-      },
-      "UgxdkaXF6aoNPKKD2DR4AaABAg": {
-        "parent": "UgxdkaXF6aoNPKKD2DR4AaABAg",
-        "video": "MUAxJorHRDI",
-        "hash": "9a0aad159ec954c470659fd25f2f0cfc59f5e0f4d164c7ed05133e0cc24296a8",
-        "status": "pending"
-      },
-      "Ugz17Pp1m5Kf1f1gY4J4AaABAg": {
-        "parent": "Ugz17Pp1m5Kf1f1gY4J4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "890738ed5803c5adcf5e398510b1004d2f91e1dbf7c00780888fef628e823e64",
-        "status": "pending"
-      },
-      "UgwbudvaiTt_C8wr_Nt4AaABAg.Ae429FOzYOgAe54O4WiaFi": {
-        "parent": "UgwbudvaiTt_C8wr_Nt4AaABAg",
-        "video": "pcqCyoOmtOA",
-        "hash": "10dc9721612c600eb96cfe54b350feaed50db59d508b9c25afdab6ac981c547b",
-        "status": "pending"
-      },
-      "UgzQV72t35CWRGQHJCB4AaABAg.AdxbucdZUj1Ae524qDAb96": {
-        "parent": "UgzQV72t35CWRGQHJCB4AaABAg",
-        "video": "NadlE7E4rCc",
-        "hash": "2e85378b103bee2f91621ace33b0d42b244008b4e979b627bbe2c5d483469cdf",
-        "status": "pending"
       }
     },
     "records": {
@@ -57063,44 +57012,108 @@
         "reviewed_at": 1796581991,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzANtR0sS5Tbs88BxR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "335195d802d9662a73c7e9fa84e748d6ac92eec7a2d20a37e04ebd64d2f30b6e",
+        "reviewed_at": 1796587320,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwbSXFE1rj0ZWcP83t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "9fc09fab33579e108f7c616048ef990a64d35f2caef1860e3efb02081dcdbe2a",
+        "reviewed_at": 1796587320,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxdkaXF6aoNPKKD2DR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "9a0aad159ec954c470659fd25f2f0cfc59f5e0f4d164c7ed05133e0cc24296a8",
+        "reviewed_at": 1796587320,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz17Pp1m5Kf1f1gY4J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "890738ed5803c5adcf5e398510b1004d2f91e1dbf7c00780888fef628e823e64",
+        "reviewed_at": 1796587320,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwbudvaiTt_C8wr_Nt4AaABAg.Ae429FOzYOgAe54O4WiaFi": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "10dc9721612c600eb96cfe54b350feaed50db59d508b9c25afdab6ac981c547b",
+        "reviewed_at": 1796587321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzQV72t35CWRGQHJCB4AaABAg.AdxbucdZUj1Ae524qDAb96": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2e85378b103bee2f91621ace33b0d42b244008b4e979b627bbe2c5d483469cdf",
+        "reviewed_at": 1796587321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw6jLH8W1J8vlHwmHJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "4284d606f81b47ea6c5222ed449d5a18fba47511c6455afc6d74fbde19067906",
+        "reviewed_at": 1796587321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx-qR1T6YTCGHhm_194AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "73fd6689dfb7e9eeae7f8e8d4b4e3fd441809673d9a8752152d641944ca93edd",
+        "reviewed_at": 1796587322,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-06",
-      "read": 283,
-      "write": 550,
-      "moderation_write": 450
+      "read": 292,
+      "write": 600,
+      "moderation_write": 500
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 7,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
-      "retries": 16,
-      "ai_retries": 16,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 67,
+      "remaining": 60,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 283,
-      "write_units": 550,
-      "moderation_write_units": 450
+      "read_units": 292,
+      "write_units": 600,
+      "moderation_write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU5VVNUQlBWRTB4VFhwUmVFNUVUWE5OVkdNMVRsUnJOVTFxVVRWTmVsVjZUa1JGTUUxNWQybFdWMlF6V1hwcmVXUkVhM2hpTVZWMFkydFNTMkZVYUZkU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2FrOVVTakJQVkVaMlZsTXhlVkpGY0hCUFJscEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998103,
+  "last_successful_run_slot": 998104,
   "footballi_recent_publications": {
+    "1080146": 1796587288.437671,
+    "1080144": 1796587288.437671,
     "1080141": 1796585479.742389,
     "1080139": 1796585479.742389,
     "1080136": 1796583578.8753242,
@@ -57198,9 +57211,7 @@
     "1079934": 1796503752.4025135,
     "1079931": 1796503398.9254978,
     "1079929": 1796503398.9254978,
-    "1079925": 1796502686.9939458,
-    "1079923": 1796502686.9939458,
-    "1079922": 1796502686.9939458
+    "1079925": 1796502686.9939458
   },
   "live_fixtures": {
     "fixtures": [
@@ -57212,16 +57223,45 @@
         "kickoff_at": "2026-12-06T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-06T23:00:55.132879+03:30",
+        "fetched_at": "2026-12-06T23:31:00.947545+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-06T23:00:55.132879+03:30",
+    "fetched_at": "2026-12-06T23:31:00.947545+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080146,
+      "published_at": null,
+      "discovered_at": 1796587288.707805,
+      "url": "https://footballi.net/video/1080146/%DA%86%D9%88%D8%A8-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D9%85%D9%87%D8%B1%D8%AF%D8%A7%D8%AF-%D9%85%DB%8C%D9%86%D8%A7%D9%88%D9%86%D8%AF-%D9%88-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%B9%D8%B1%D9%88%D8%B3%DB%8C-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D9%85%D8%A8%D8%B9%D9%84%DB%8C",
+      "title": "چوب بازی زنده‌یاد مهرداد میناوند و سهراب بختیاری زاده در مراسم عروسی ایمان مبعلی!",
+      "description": "یک ویدیوی جالب و زیرخاکی از جشن عروسی ایمان مبعلی بازیکن اسبق استقلال و تیم ملی به دست فوتبالی رسیده که در این ویدیو سهراب بختیاری زاده سرمربی فعلی استقلال و زنده‌یاد مهرداد میناوند مراسم سنتی چوب بازی را اجرا می کنند. چوب بازی بختیاری ها یکی از آیین های قدیمی و پرهیجان قوم بختیاری است که ریشه در فرهنگ پهلوانی، دلاوری و زندگی عشایری این قوم اصیل ایرانی دارد. زنده یاد میناوند در عروسی مبعلی با لباس قوم بختیاری حضور پیدا کرده بود. روحش شاد و یادش گرامی!",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/06/tus-0dadb212-651a-4029-879f-d7d5542f71b6.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/mH7KMt85kExIq59YVxQ84Dc2viTkpw3qN2pBoMgr.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080146/%DA%86%D9%88%D8%A8-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D9%85%D9%87%D8%B1%D8%AF%D8%A7%D8%AF-%D9%85%DB%8C%D9%86%D8%A7%D9%88%D9%86%D8%AF-%D9%88-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%B9%D8%B1%D9%88%D8%B3%DB%8C-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D9%85%D8%A8%D8%B9%D9%84%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796587288.437671,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796587288.7078278,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1080141,
       "published_at": null,
@@ -57247,7 +57287,7 @@
       "discovery_timestamp": 1796585479.9947045,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080120,
@@ -69643,19 +69683,14 @@
         "card": "پیشنهاد انتشار\nاستقلال آماده نبرد با پاختاکور\nhttps://footballi.net/video/1080141/%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D9%86%D8%A8%D8%B1%D8%AF-%D8%A8%D8%A7-%D9%BE%D8%A7%D8%AE%D8%AA%D8%A7%DA%A9%D9%88%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 18 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 938,
         "decided_at": "2026-12-06T20:00:57.036781+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796587257.036802,
-    "keyboard_codes": [
-      "E18562D89446"
-    ],
-    "receipts": {
-      "940": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -70827,7 +70862,8 @@
     "footballi:1080135": "excluded_content",
     "footballi:1080134": "excluded_content",
     "footballi:1080133": "excluded_content",
-    "footballi:1080139": "excluded_content"
+    "footballi:1080139": "excluded_content",
+    "footballi:1080144": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
