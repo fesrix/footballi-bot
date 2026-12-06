@@ -33,26 +33,34 @@ def link_request_can_reopen(item):
             or (item["status"] == "duplicate" and item.get("duplicate_kind") in {None, "title"}))
 
 
-HORIZONTAL_REJECTION = "فایل شرایط انتشار را ندارد. علت: horizontal_under_three_minutes"
+MEDIA_REJECTION_PREFIX = "فایل شرایط انتشار را ندارد. علت: "
+FORCEABLE_MEDIA_REASONS = {"horizontal_under_three_minutes", "resolution_under_720p", "missing_audio", "silent_audio"}
 
 
-def horizontal_rejection(source, item):
-    """Recognize only a previous exact file rejected solely for duration."""
+def prior_manual_media_rejection(source, item):
+    """Recognize only a previously approved file rejected by a media preference."""
+    line = str(item.get("result") or "").split("\n", 1)[0]
     return (item.get("status") == "media_rejected"
-            and str(item.get("result") or "").split("\n", 1)[0] == HORIZONTAL_REJECTION
-            and (owner_approval(source, {**item, "status": "approved"}) or {}).get("route") == "manual_link")
+            and line.startswith(MEDIA_REJECTION_PREFIX)
+            and line.removeprefix(MEDIA_REJECTION_PREFIX) in FORCEABLE_MEDIA_REASONS
+            and owner_approval(source, {**item, "status": "approved"}) is not None)
 
 
-def horizontal_exception_url(state, candidate):
+def force_can_request(source, item):
+    return not item or (item.get("status") not in {"approved", "published", "upload_uncertain"}
+                        and (link_request_can_reopen(item) or prior_manual_media_rejection(source, item)))
+
+
+def force_approved_url(state, candidate):
     """Read the exact MP4 bound to an authorized, source-specific exception."""
     source = source_id(candidate)
-    review = review_state(state)["items"].get(source, {})
+    review = state.get("telegram_review", {}).get("items", {}).get(source, {})
     if review.get("status") != "approved" or candidate.get("source") != "footballi_web":
         return ""
     approval = owner_approval(source, review)
     if not approval or approval.get("route") != "manual_link":
         return ""
-    permission = approval.get("horizontal_exception")
+    permission = approval.get("force")
     url = candidate.get("mp4_url")
     if (isinstance(permission, dict) and url and permission.get("url") == url
             and permission.get("sha256") == approval["sha256"]
@@ -209,9 +217,9 @@ class TelegramReview:
                               if len(items) == 1 and items[0].get("message_id")
                               else "این پیشنهاد پیدا نشد یا منقضی شده است.")
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
-                elif content.startswith("/allowhorizontal "):
-                    link = content.removeprefix("/allowhorizontal ").strip()
-                    result = self.register_link(state, link, message["message_id"], horizontal=True)
+                elif content.startswith("/force "):
+                    link = content.removeprefix("/force ").strip()
+                    result = self.register_link(state, link, message["message_id"], force=True)
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
                 elif content.startswith(("/upload", "https://", "http://")):
                     link = content.removeprefix("/upload ").strip()
@@ -230,7 +238,7 @@ class TelegramReview:
         chat = message.get("chat") or {}
         return sender.get("id") == self.owner and chat.get("id") == self.owner and chat.get("type") == "private"
 
-    def register_link(self, state, link, message_id, *, horizontal=False):
+    def register_link(self, state, link, message_id, *, force=False):
         key = originals.source_key(link) if not re.search(r"\s", link) else ""
         if not key.startswith("footballi:"):
             return "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی با https بفرست."
@@ -240,27 +248,27 @@ class TelegramReview:
         if any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
             return "این ویدیو قبلاً منتشر شده است."
         previous = review["items"].get(key)
-        if horizontal:
-            if previous and not horizontal_rejection(key, previous):
+        if force:
+            if not force_can_request(key, previous):
                 return "این ویدیو قبلاً بررسی شده و این فرمان دلیل دیگری را دور نمی‌زند."
         elif previous and not previous["preview"] and not link_request_can_reopen(previous):
-            if horizontal_rejection(key, previous):
-                return HORIZONTAL_REJECTION + "\nبرای استثنای همین فایل، بفرست:\n/allowhorizontal " + link
+            if prior_manual_media_rejection(key, previous):
+                return str(previous["result"]).split("\n", 1)[0] + "\nبرای استثنای همین فایل، بفرست:\n/force " + link
             return previous.get("result") or "این ویدیو قبلاً بررسی شده است."
         url = urlsplit(link)._replace(query="", fragment="").geturl()
         requests = review.setdefault("link_requests", {})
         pending = requests.get(key)
         if (pending and pending["url"] == url and not pending.get("last_reason")
-                and (pending.get("horizontal") or not horizontal)):
+                and (pending.get("force") or not force)):
             return "این لینک از قبل در صف بررسی است."
         requests[key] = {"url": url, "message_id": message_id}
         if pending:
             review.get("receipts", {}).pop(str(pending["message_id"]), None)
-        if horizontal:
-            requests[key]["horizontal"] = True
-            if previous:
-                requests[key]["horizontal_sha256"] = previous["sha256"]
-            return "استثنا برای همین فایل ثبت شد. ربات طول، کیفیت، صدا و تطابق فایل را دوباره بررسی می‌کند."
+        if force:
+            requests[key]["force"] = True
+            if previous and prior_manual_media_rejection(key, previous):
+                requests[key]["force_sha256"] = previous["sha256"]
+            return "درخواست انتشار مستقیم ثبت شد. سلامت و تطابق فایل، حق انتشار و تکراری نبودن بررسی می‌شود."
         if pending:
             return "لینک صف به‌روزرسانی شد. پس از بررسی فایل، نتیجه را همین‌جا می‌فرستم."
         return "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."

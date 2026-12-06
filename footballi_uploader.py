@@ -258,6 +258,8 @@ def publication_block(item, category, state, policy, now, *, is_short=None):
         return "rejected in Telegram"
     if originals.originals_only():
         return originals.admission(item, telegram.approvals_for(state))[1]
+    if telegram.force_approved_url(state, item):
+        return ""
     if not is_priority_item(item, state, now):
         short = category == "SHORTS" if is_short is None else is_short
         fmt = "short" if short else "main"
@@ -1163,6 +1165,10 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
     strict = originals.originals_only()
     queue = [item for item in state["pending_queue"]
              if (priority_only if strict else is_priority_item(item, state, now) == priority_only)]
+    if not strict and not trusted_only:
+        forced = [item for item in state["pending_queue"] if telegram.force_approved_url(state, item)]
+        queue = ([item for item in queue if item not in forced] if not priority_only else
+                 [*forced, *(item for item in queue if item not in forced)])
     if prefetched:
         queue = [item for item in queue if approved_large_media_retry(item, state) == prefetched]
     if trusted_only:
@@ -1170,6 +1176,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
     if strict:
         review_items = state.get("telegram_review", {}).get("items", {})
         queue.sort(key=lambda item: (
+            not telegram.force_approved_url(state, item),
             telegram.approval_route(state, item) != "trusted_show",
             not review_items.get(telegram.source_id(item), {}).get("request_message_id"),
             not footballi_show(item),
@@ -1191,13 +1198,13 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         priority_context = priority_item_context(top, state, datetime.now(ZoneInfo("Asia/Tehran")))
         priority_item = bool(priority_context)
         review_item = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
-        exception_url = telegram.horizontal_exception_url(state, top)
+        exception_url = telegram.force_approved_url(state, top)
         duplicate_kind = None
         if telegram.source_id(top) in uploaded_sources or top["url"] in uploaded_urls:
             duplicate_kind = "source"
         elif top["mp4_url"] in seen_mp4s and not exception_url:
             duplicate_kind = "file"
-        elif (route != "trusted_show" and (not priority_item or route == "manual_link")
+        elif (not exception_url and route != "trusted_show" and (not priority_item or route == "manual_link")
               and is_duplicate_title(top["title"], known_norm_titles,
                                      review_fixture=match_title_review.ai_confirms_different_fixture)):
             duplicate_kind = "title"
@@ -1309,10 +1316,10 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             continue
 
         reason = ""
-        if (is_short and w < MIN_SHORTS_WIDTH_PX) or (not is_short and h < MIN_HORIZONTAL_HEIGHT_PX):
+        if not exception_url and ((is_short and w < MIN_SHORTS_WIDTH_PX)
+                                  or (not is_short and h < MIN_HORIZONTAL_HEIGHT_PX)):
             reason = "resolution_under_720p"
-        elif (not is_short and dur < MIN_HORIZONTAL_DURATION_SECONDS
-              and not (w > h and exception_url and downloaded_url == exception_url)):
+        elif not exception_url and not is_short and dur < MIN_HORIZONTAL_DURATION_SECONDS:
             reason = "horizontal_under_three_minutes"
         elif is_short or priority_only or strict or exception_url:
             audio_issue, peak = media_utils.inspect_audio_file(video_file)
@@ -1320,7 +1327,10 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
                 retain_media_retry(top, state, audio_issue, priority=priority_item)
                 continue
             if audio_issue:
-                reason = audio_issue
+                if exception_url and audio_issue in {"missing_audio", "silent_audio"}:
+                    print("[AUDIO] The file has no audible track; the owner explicitly requested this exact file.")
+                else:
+                    reason = audio_issue
             else:
                 print(f"[AUDIO] Decoded audio peak: {peak:.1f} dBFS")
 
@@ -1335,15 +1345,14 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             if review_item and review_item["status"] == "approved":
                 review_item["status"] = "media_rejected"
                 telegram.set_notice(review_item, f"فایل شرایط انتشار را ندارد. علت: {reason}")
-                if (reason == "horizontal_under_three_minutes" and route == "manual_link"
-                        and not exception_url and w > h):
-                    review_item["horizontal_rejected_url"] = downloaded_url
-                    telegram.set_notice(review_item, telegram.HORIZONTAL_REJECTION + (
-                        "\nبرای استثنای همین فایل، این فرمان را بفرست:\n/allowhorizontal "
+                if reason in telegram.FORCEABLE_MEDIA_REASONS and route == "manual_link" and not exception_url:
+                    review_item["media_rejected_url"] = downloaded_url
+                    telegram.set_notice(review_item, telegram.MEDIA_REJECTION_PREFIX + reason + (
+                        "\nبرای استثنای همین فایل، این فرمان را بفرست:\n/force "
                         + (top.get("source_url") or top["url"])))
             continue
-        if exception_url and w > h and dur < MIN_HORIZONTAL_DURATION_SECONDS:
-            print(f"[MEDIA] Video {top.get('video_id', 'unknown')}: owner approved a one-file exception to the 3-minute minimum.")
+        if exception_url:
+            print(f"[MEDIA] Video {top.get('video_id', 'unknown')}: owner requested this exact file; optional selection filters were skipped.")
         if deadline - time.monotonic() < 60:
             print("[BUDGET] Video verified; deferring upload to allow a safe checkpoint.")
             break
@@ -1715,21 +1724,22 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
         if request.get("retry_at", 0) > time.time():
             continue
         old = review["items"].get(key)
-        horizontal = request.get("horizontal") is True
-        requested_digest = request.get("horizontal_sha256") if horizontal else None
-        if horizontal and any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
+        force = request.get("force") is True
+        requested_digest = request.get("force_sha256") if force else None
+        if force and any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
             review.setdefault("receipts", {})[str(request["message_id"])] = "این ویدیو قبلاً منتشر شده است."
             requests.pop(key)
             continue
-        if horizontal and ((old and (not telegram.horizontal_rejection(key, old)
-                                      or requested_digest != old["sha256"]))
-                           or (requested_digest and not old)):
+        if force and (not telegram.force_can_request(key, old)
+                      or ((old or {}).get("status") == "media_rejected" and not requested_digest)
+                      or (requested_digest and (not old or not telegram.prior_manual_media_rejection(key, old)
+                                                or requested_digest != old["sha256"]))):
             review.setdefault("receipts", {})[str(request["message_id"])] = (
                 "استثنا منقضی شده و فایل دوباره باید بررسی شود."
             )
             requests.pop(key)
             continue
-        if not horizontal and old and not old["preview"] and not telegram.link_request_can_reopen(old):
+        if not force and old and not old["preview"] and not telegram.link_request_can_reopen(old):
             review.setdefault("receipts", {})[str(request["message_id"])] = (
                 old.get("result") or "این ویدیو قبلاً بررسی شده است."
             )
@@ -1742,9 +1752,9 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
             reason = "صفحه یا فایل منبع فعلاً در دسترس نیست. دوباره تلاش می‌شود."
         elif telegram.source_id(details) != key or not (details.get("title") and details.get("mp4_url")):
             reason = "اطلاعات منبع کامل نیست. دوباره تلاش می‌شود."
-        elif horizontal and (not details.get("exact_mp4")
-                                   or (old and old.get("horizontal_rejected_url")
-                                       and details["mp4_url"] != old["horizontal_rejected_url"])
+        elif force and (not details.get("exact_mp4")
+                                   or (old and old.get("media_rejected_url")
+                                       and details["mp4_url"] != old["media_rejected_url"])
                                    or state.get("seen_mp4s", []).count(details["mp4_url"]) > int(bool(requested_digest))
                                    or details["mp4_url"] in state.get("uploaded_mp4s", [])):
             review.setdefault("receipts", {})[str(request["message_id"])] = (
@@ -1756,7 +1766,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
             category = detect_primary_category(details["title"])
             candidate = {**details, "source": "footballi_web", "source_url": url,
                          "category": category, "is_short": False, "learning_factor": 1}
-            options = {"exact_exception_url": candidate["mp4_url"]} if horizontal else {}
+            options = {"exact_exception_url": candidate["mp4_url"]} if force else {}
             downloaded = download_candidate(candidate, path, state, deadline, **options)
             if not downloaded:
                 reason = "دانلود فایل منبع انجام نشد. دوباره تلاش می‌شود."
@@ -1768,10 +1778,9 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
                     reason = "بررسی فایل ممکن نبود. دوباره تلاش می‌شود."
                 else:
                     width, height, seconds = get_exact_video_dimensions(path)
-                    if horizontal and ((requested_digest and digest != requested_digest)
+                    if force and ((requested_digest and digest != requested_digest)
                                        or downloaded != details["mp4_url"]
-                                       or not (width > height >= MIN_HORIZONTAL_HEIGHT_PX
-                                               and 0 < seconds < MIN_HORIZONTAL_DURATION_SECONDS)):
+                                       or not (width > 0 and height > 0 and math.isfinite(seconds) and seconds > 0)):
                         review.setdefault("receipts", {})[str(request["message_id"])] = (
                             "فایل با نسخهٔ قبلی یکی نیست یا شرایط این استثنا را ندارد؛ منتشر نشد."
                         )
@@ -1780,14 +1789,14 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
                     card = telegram.prepare_card(
                         candidate, format_upload_title(candidate["title"], candidate, category),
                         (width, height, seconds, height >= width and seconds <= 180), digest,
-                        ("The reviewer requested a duration exception for this exact source file."
-                         if horizontal else "The reviewer supplied the exact official source link."),
+                        ("The reviewer requested a one-file exception to optional publishing filters."
+                         if force else "The reviewer supplied the exact official source link."),
                         previous=old,
                     )
                     card["request_message_id"] = request["message_id"]
                     reviewer.record_decision(card, "a")
-                    if horizontal:
-                        card["approval"]["horizontal_exception"] = {
+                    if force:
+                        card["approval"]["force"] = {
                             "url": downloaded, "sha256": digest, "retry_rejected_file": bool(requested_digest),
                         }
                     card.pop("notice", None)
