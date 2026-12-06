@@ -25,8 +25,8 @@
 - Published today by format: 7 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 1
-- Waiting by reason: {'telegram_rejected': 84, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 195, 'missing_audio': 6}
+- Telegram cards sent: 0
+- Waiting by reason: {'telegram_rejected': 85, 'editorial_approval_missing': 5, 'quality_or_format_rejected': 196, 'missing_audio': 6}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
 - Direct-link uploads: 0
@@ -36,15 +36,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 2 | New or edited comments reviewed: 1 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 1
-- In queue: 62 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 31 | Retried: 31 | Deferred: ai_unavailable
-- Archive pages processed: 3 | Read quota: 25 | Write quota: 50
+- Discovered: 6 | New or edited comments reviewed: 0 | Rechecked: 0
+- Kept without reply: 0 | Replied: 0 | Removed: 0
+- In queue: 68 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 16 | Retried: 16 | Deferred: ai_unavailable
+- Archive pages processed: 3 | Read quota: 35 | Write quota: 50
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-03 | Revision: 587a38abe48605eb
-- Updated profiles: main
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 49 mature samples, preferred Tehran times: 16:30
 - short: 41 mature samples, preferred Tehran times: default
