@@ -268,6 +268,42 @@ class CommentReviewTests(unittest.TestCase):
         self.assertEqual(json.dumps(self.state, sort_keys=True), before)
         self.assertEqual(youtube.insert_calls, 0)
 
+    def test_ai_outage_finishes_without_failing_and_preserves_comments(self):
+        for count in (1, 24):
+            with self.subTest(count=count):
+                state = {}
+                youtube = YouTube(count)
+                youtube._http = SimpleNamespace(timeout=None)
+                with patch.object(cm, "load_history", return_value=state), \
+                     patch.object(cm, "get_authenticated_service", return_value=youtube), \
+                     patch.object(cm, "ai_evaluate_comments", return_value={}) as ai:
+                    self.assertEqual(cm.main(), 0)
+                data = state["comment_manager"]
+                retried = min(count, 2 * cm.BATCH_SIZE)
+                self.assertEqual(data["last_run"]["ai_retries"], retried)
+                self.assertEqual(data["last_run"]["errors"], 0)
+                self.assertIn("ai_unavailable", data["last_run"]["deferred"])
+                self.assertEqual(len(data["queue"]), count)
+                self.assertEqual(sum(v.get("status") == "retry" for v in data["queue"].values()), retried)
+                self.assertEqual(ai.call_count, min(2, count))
+                self.assertEqual(youtube.insert_calls, 0)
+                self.assertEqual(data["records"], {})
+
+    def test_congested_queue_does_not_restart_failed_model_pass(self):
+        youtube = YouTube(30)
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        with patch.object(cm, "QUEUE_LIMIT", 24), patch.object(cm, "COMMENT_PAGE_SIZE", 8), \
+             patch.object(cm, "ai_evaluate_comments", return_value={}) as ai:
+            worker.run()
+        self.assertEqual(ai.call_count, 2)
+        self.assertEqual(len(worker.queue), 30)
+
+    def test_unexpected_api_failure_still_fails_the_job(self):
+        with patch.object(cm, "load_history", return_value={}), \
+             patch.object(cm, "get_authenticated_service", side_effect=RuntimeError("broken client")):
+            self.assertEqual(cm.main(), 1)
+
     def test_partial_ai_reply_is_preserved_even_at_write_cap(self):
         youtube = YouTube(2)
         worker = self.review(youtube)
