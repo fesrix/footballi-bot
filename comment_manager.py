@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from googleapiclient.errors import HttpError
 
 import comment_context as context
+from run_log import comment_lines
 
 from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, PROTO
 from footballi_uploader import (get_authenticated_service, load_history, save_history,
@@ -310,7 +311,7 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
                 if resp.status_code == 200:
                     collect(resp.json()["candidates"][0]["content"]["parts"][0]["text"], "Gemini")
                 else:
-                    print(f"[COMMENT-WARN] Gemini: HTTP {resp.status_code}")
+                    print(f"[COMMENTS] Gemini could not review this batch (HTTP {resp.status_code}). Trying the next available model.")
                     if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
                         unavailable.add("Gemini")
         except Exception as exc:
@@ -348,14 +349,14 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
                 if resp.status_code == 200:
                     collect(resp.json()["choices"][0]["message"]["content"], model_label)
                 else:
-                    print(f"[COMMENT-WARN] {model_label}: HTTP {resp.status_code}")
+                    print(f"[COMMENTS] {model_label} could not review the batch (HTTP {resp.status_code}).")
                     if resp.status_code == 401:
                         unavailable.add("Arvan")
                         break
                     if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
                         unavailable.add(model_label)
             except Exception as exc:
-                print(f"[COMMENT-WARN] {model_label}: {type(exc).__name__}")
+                print(f"[COMMENTS] {model_label} did not return a usable response ({type(exc).__name__}).")
 
     return decisions
 
@@ -938,6 +939,7 @@ def main(audit=False):
         transport.timeout = 8
         audit_comments(state, youtube)
         return 0
+    print("[COMMENTS] Checking YouTube for new comments and previously queued work.")
     review = CommentReview(state, None, deadline)
     try:
         if state.get("quota_exhausted_date") == review.reset:
@@ -956,6 +958,8 @@ def main(audit=False):
         return 1
     finally:
         review.checkpoint()
+        for line in comment_lines(review.data["last_run"]):
+            print(f"[COMMENTS] {line}")
         print("[COMMENT-AGENT]", json.dumps(review.data["last_run"], sort_keys=True))
     return int(bool(review.stats["errors"] and not review.stats["reviewed"]
                     and not review.stats["replied"] and not review.stats["deleted"]))

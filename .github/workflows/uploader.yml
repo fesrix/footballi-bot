@@ -199,17 +199,6 @@ jobs:
           FOOTBALLI_DYNAMIC_PLAYLISTS: ${{ inputs.dynamic_playlists_report && 'report' || inputs.dynamic_playlists_apply && 'auto' || vars.FOOTBALLI_DYNAMIC_PLAYLISTS || 'report' }}
         run: timeout --kill-after=5s 110s python -u dynamic_playlists.py
 
-      - name: Write run report
-        id: report
-        if: ${{ always() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' }}
-        timeout-minutes: 1
-        run: |
-          python growth_report.py
-          cat growth_report.md >> "$GITHUB_STEP_SUMMARY"
-          printf '\n## Stage outcomes\n- Analytics: %s\n- Comments: %s\n- Publishing: %s\n- Smart playlists: %s\n' \
-            '${{ steps.analytics.outcome }}' '${{ steps.comments.outcome }}' '${{ steps.uploader.outcome }}' \
-            '${{ steps.dynamic_playlists.outcome }}' >> "$GITHUB_STEP_SUMMARY"
-
       - name: Send weekly long-video analytics to Telegram
         if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && (github.event_name == 'schedule' || inputs.scheduled) && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply && vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT == 'true' }}
         env:
@@ -239,6 +228,20 @@ jobs:
           FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
           FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
         run: timeout --kill-after=5s 2220s python -u footballi_uploader.py --process-large-media
+
+      - name: Write run report
+        id: report
+        if: ${{ always() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' }}
+        timeout-minutes: 1
+        env:
+          REPORT_ANALYTICS_OUTCOME: ${{ steps.analytics.outcome }}
+          REPORT_VIDEO_OUTCOME: ${{ steps.uploader.outcome }}
+          REPORT_COMMENTS_OUTCOME: ${{ steps.comments.outcome }}
+          REPORT_PLAYLISTS_OUTCOME: ${{ steps.dynamic_playlists.outcome }}
+          REPORT_LARGE_OUTCOME: ${{ steps.large-media.outcome }}
+        run: |
+          python growth_report.py
+          cat growth_report.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Save state on main
         id: save

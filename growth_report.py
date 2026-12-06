@@ -2,15 +2,27 @@
 """Render a compact growth report from the file-based channel state."""
 
 import json
+import os
 from collections import defaultdict
 from pathlib import Path
+
+from run_log import comment_lines, stage_status, video_lines
 
 
 STATE_FILE = Path("uploaded_matches.json")
 REPORT_FILE = Path("growth_report.md")
 
 
-def build_report(state: dict) -> str:
+STAGES = {
+    "analytics": "Sync YouTube Analytics",
+    "video": "Process video queue",
+    "comments": "Review YouTube comments",
+    "playlists": "Review smart playlists",
+    "large": "Process one approved large-video retry",
+}
+
+
+def build_report(state: dict, outcomes=None) -> str:
     analytics = state.get("analytics", {})
     videos = analytics.get("videos", {})
     by_category = defaultdict(lambda: {"videos": 0, "views": 0, "watch_minutes": 0, "subs": 0})
@@ -23,6 +35,20 @@ def build_report(state: dict) -> str:
         row["watch_minutes"] += float(metrics.get("estimatedMinutesWatched", 0) or 0)
         row["subs"] += int(metrics.get("subscribersGained", 0) or 0)
 
+    current = outcomes is not None
+    outcomes = outcomes or {}
+    show_video = not current or outcomes.get("video") == "success"
+    show_comments = not current or outcomes.get("comments") == "success"
+    run = state.get("last_run", {}) if show_video else {}
+    comments = state.get("comment_manager", {}).get("last_run", {}) if show_comments else {}
+    overview = ["## This run at a glance" if current else "## Last saved run at a glance", ""]
+    if current:
+        overview.extend(f"- **{label}:** {stage_status(outcomes.get(key), label)}"
+                        for key, label in STAGES.items())
+    if run:
+        overview.extend(["", "### Videos", *(f"- {line}" for line in video_lines(run))])
+    if comments:
+        overview.extend(["", "### Comments", *(f"- {line}" for line in comment_lines(comments))])
     lines = [
         "# Footballi Growth Report",
         "",
@@ -30,6 +56,8 @@ def build_report(state: dict) -> str:
         f"- Tracked videos: {analytics.get('video_count', 0)}",
         f"- Queue size: {len(state.get('pending_queue', []))}",
         f"- Uploads today: {state.get('daily_uploads', {}).get('count', 0)}",
+        "",
+        *overview,
         "",
         "## Performance by category",
         "",
@@ -41,31 +69,11 @@ def build_report(state: dict) -> str:
             f"| {category} | {row['videos']} | {row['views']} | "
             f"{row['watch_minutes']:.1f} | {row['subs']} |"
         )
-    lines.extend([
-        "",
-        "## Last run",
-        "",
-        f"- New web candidates: {state.get('last_run', {}).get('new_web_candidates', 0)}",
-        f"- New Instagram candidates: {state.get('last_run', {}).get('new_instagram_candidates', 0)}",
-        f"- Rejections: {state.get('last_run', {}).get('rejected_by_reason', {})}",
-    ])
-    run = state.get("last_run", {})
-    for label, key in (("Published this run", "uploads"), ("Published today by format", "daily_uploads")):
-        counts = run.get(key)
-        if counts:
-            lines.append(f"- {label}: {counts.get('main', 0)} main, {counts.get('short', 0)} Shorts, "
-                          f"{counts.get('priority_summaries', 0)} priority highlights")
-    if run.get("media_retries"):
-        lines.append(f"- Retained media failures: {run['media_retries']}")
-    if "telegram_proposals" in run:
-        proposals = run["telegram_proposals"]
-        routes = run.get("publication_routes", {})
-        lines.extend(["", "## Publication routes",
-                      f"- Telegram cards sent: {proposals['sent']}",
-                      f"- Waiting by reason: {proposals['waiting_by_reason']}",
-                      f"- Trusted programme uploads: {routes.get('trusted_show', 0)}",
-                      f"- Telegram-approved uploads: {routes.get('telegram_review', 0)}",
-                      f"- Direct-link uploads: {routes.get('manual_link', 0)}"])
+    daily = run.get("daily_uploads", {})
+    if daily:
+        lines.extend(["", "## Uploads today",
+                      f"- Regular long videos: {daily.get('main', 0)}; Shorts: {daily.get('short', 0)}; "
+                      f"priority uploads: {sum(daily.get(key, 0) for key in ('priority_summaries', 'priority_editorial', 'priority_match_day'))}."])
     if video_ids := run.get("end_screen_video_ids"):
         lines.extend([
             "",
@@ -84,18 +92,8 @@ def build_report(state: dict) -> str:
             f"- Fixture source: {live_scores.get('status', 'unknown')} | Iranian fixtures: {live_scores.get('fixtures', 0)}",
             f"- Match-day candidates: {live_scores.get('match_day_candidates', 0)} | Priority approved: {live_scores.get('priority_approved', 0)}",
         ])
-    comments = state.get("comment_manager", {}).get("last_run", {})
-    if comments:
-        rechecked = comments.get("rechecked", 0)
-        reviewed = comments.get("reviewed", 0)
-        lines.extend(["", "## Comment review",
-                      f"- Discovered: {comments['discovered']} | New or edited comments reviewed: {reviewed - rechecked} | Rechecked: {rechecked}",
-                      f"- Kept without reply: {comments['reviewed_no_reply']} | Replied: {comments['replied']} | Removed: {comments['deleted']}",
-                      f"- In queue: {comments['remaining']} | Recheck items queued: {comments.get('recheck_remaining', 0)} | Replies queued: {comments.get('replies_remaining', 0)} | Threads awaiting a reply scan: {comments['reply_threads_remaining']}",
-                      f"- Errors: {comments['errors']} | Retried: {comments.get('retries', 0)} | Deferred: {', '.join(comments.get('deferred', [])) or 'none'}",
-                      f"- Archive pages processed: {comments['archive_pages']} | Read quota: {comments['read_units']} | Write quota: {comments['write_units']}"])
     policy = state.get("learning", {})
-    decisions = state.get("last_run", {}).get("learning", {})
+    decisions = run.get("learning", {})
     if policy:
         lines.extend(["", "## Publishing decisions from Analytics",
                       f"- Data through: {policy.get('data_through') or 'unavailable'} | Revision: {policy.get('revision')}",
@@ -110,7 +108,7 @@ def build_report(state: dict) -> str:
                          f"{decisions.get('title_style') or 'default'} | Queue factor: {decisions.get('selected_factor')}")
         if decisions.get("timing_deferred"):
             lines.append(f"- Timing preference deferred a {decisions['timing_deferred']} candidate.")
-    smart = state.get("dynamic_playlists", {})
+    smart = state.get("dynamic_playlists", {}) if not current or outcomes.get("playlists") == "success" else {}
     if summary := smart.get("summary"):
         lines.extend(["", "## Smart playlists",
                       f"- Mode: {summary['mode']} | Status: {summary['status']} | Tehran date: {summary['date']}",
@@ -153,7 +151,8 @@ def build_report(state: dict) -> str:
 
 def main() -> int:
     state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
-    REPORT_FILE.write_text(build_report(state), encoding="utf-8")
+    outcomes = {key: os.getenv(f"REPORT_{key.upper()}_OUTCOME", "") for key in STAGES}
+    REPORT_FILE.write_text(build_report(state, outcomes if any(outcomes.values()) else None), encoding="utf-8")
     print(f"[REPORT] Wrote {REPORT_FILE}")
     return 0
 
