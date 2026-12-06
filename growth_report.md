@@ -25,7 +25,7 @@
 - Published today by format: 1 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
-- Telegram cards sent: 1
+- Telegram cards sent: 0
 - Waiting by reason: {'telegram_rejected': 83, 'editorial_approval_missing': 6, 'quality_or_format_rejected': 195, 'missing_audio': 6}
 - Trusted programme uploads: 0
 - Telegram-approved uploads: 0
@@ -38,9 +38,9 @@
 ## Comment review
 - Discovered: 2 | New or edited comments reviewed: 0 | Rechecked: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 28 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- In queue: 30 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 2 | Read quota: 517 | Write quota: 2500
+- Archive pages processed: 3 | Read quota: 523 | Write quota: 2500
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
