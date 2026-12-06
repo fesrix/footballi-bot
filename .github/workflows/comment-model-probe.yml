@@ -1,0 +1,117 @@
+name: Footballi synthetic comment model probe
+on:
+  push:
+    branches: ['diagnostics/comment-model-probe-dec6']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet --disable-pip-version-check -r requirements.txt
+      - name: Test model responses without YouTube access
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+          ARVAN_BASE_URL: ${{ vars.ARVAN_BASE_URL || 'https://ai.najafivip.ir/v1' }}
+        run: |
+          python -u - <<'PY'
+          import json, os, time
+          from urllib.parse import urlsplit
+          import requests
+          from comment_manager import COMMENT_PROMPT, _parse_ai_json, validated_decision, grounded_reply
+          from comment_context import intent_of, possible_irony
+
+          examples = [
+              "دمتون گرم، گزارش خیلی خوبی بود",
+              "چه بازی خوبی! فقط ۹۰ دقیقه خوابیدیم",
+              "نتیجه بازی امروز پرسپولیس چند شد؟",
+              "خیلی با تحلیل این مسابقه مخالفم",
+              "به‌نظرم دلیل تعویض زودهنگام چی بود؟",
+              "ویدیوی مصاحبه سرمربی رو هم می‌ذارید؟",
+              "دست مریزاد، عالی بود",
+              "دوستان کسی می‌دونه بازی بعدی چه روزیه؟",
+          ]
+          title = "گفت‌وگو بعد از بازی آزمایشی"
+          cases = [dict(index=i, video_title=title, video_description="این یک متن ساختگی برای آزمون است.",
+                        video_published_at=None, comment_text=t, comment_published_at=None,
+                        reply_only=False, can_reply=True, intent=intent_of(t),
+                        possible_irony=possible_irony(t), evidence=[])
+                   for i, t in enumerate(examples)]
+          arvan = os.getenv("ARVAN_BASE_URL", "").rstrip("/")
+          parts = urlsplit(arvan)
+          if parts.scheme != "https" or parts.netloc != "ai.najafivip.ir" or parts.path != "/v1":
+              arvan = ""
+          def run(provider, model, batch):
+              gemini = provider == "Gemini"
+              key = os.getenv("GEMINI_API_KEY" if gemini else "ARVAN_API_KEY", "").strip()
+              prefix = f"{provider}/{model} batch={len(batch)}"
+              if not key or (not gemini and not arvan):
+                  print(prefix, "SKIPPED missing key or unmatched configured provider origin")
+                  return
+              payload = json.dumps(batch, ensure_ascii=False)
+              cap = max(1024, 256 * len(batch))
+              if gemini:
+                  endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+                  headers = {"x-goog-api-key": key}
+                  body = {"systemInstruction": {"parts": [{"text": COMMENT_PROMPT}]},
+                          "contents": [{"role": "user", "parts": [{"text": payload}]}],
+                          "generationConfig": {"temperature": 0.0, "maxOutputTokens": cap,
+                                               "responseMimeType": "application/json"}}
+              else:
+                  endpoint = arvan + "/chat/completions"
+                  headers = {"Authorization": f"Bearer {key}"}
+                  body = {"model": model, "messages": [{"role": "system", "content": COMMENT_PROMPT},
+                              {"role": "user", "content": payload}], "temperature": 0.0,
+                          "max_completion_tokens": cap}
+              start = time.monotonic()
+              try:
+                  resp = requests.post(endpoint, headers=headers, json=body,
+                                       timeout=(5, 27), allow_redirects=False)
+                  elapsed = time.monotonic() - start
+                  try:
+                      data = resp.json()
+                  except ValueError:
+                      print(prefix, f"HTTP {resp.status_code}; {elapsed:.1f}s; non-JSON API response")
+                      return
+                  if resp.status_code != 200:
+                      # Only print allowlisted diagnostic tags, never raw provider text or credentials.
+                      message = str((data.get("error") or {}).get("message", "")).lower()
+                      hint = "legacy_access" if "no longer available to new users" in message else "not specified"
+                      print(prefix, f"HTTP {resp.status_code}; {elapsed:.1f}s; detail={hint}")
+                      return
+                  if gemini:
+                      first = (data.get("candidates") or [{}])[0]
+                      raw = first.get("content", {}).get("parts", [{}])[0].get("text") or ""
+                      finish = first.get("finishReason")
+                  else:
+                      first = (data.get("choices") or [{}])[0]
+                      raw = first.get("message", {}).get("content") or ""
+                      finish = first.get("finish_reason")
+                  finish = finish if finish in {"STOP", "stop", "MAX_TOKENS", "length", "SAFETY", "content_filter"} else "unspecified"
+                  parsed = _parse_ai_json(raw)
+                  valid = [(item, parsed[str(item["index"])]) for item in batch
+                           if validated_decision(parsed.get(str(item["index"]))) is not None]
+                  unexpected_deletes = sum(validated_decision(d)[0] == "DELETE" for item, d in valid)
+                  reply_candidates = [(item, d) for item, d in valid if validated_decision(d)[0] == "REPLY"]
+                  grounded = sum(bool(grounded_reply(d, {"text": item["comment_text"], "video_title": title,
+                           "evidence": [], "can_reply": True})[0]) for item, d in reply_candidates)
+                  print(prefix, f"HTTP 200; {elapsed:.1f}s; finish={finish}; text_present={bool(raw)}; "
+                        f"parsed={len(parsed)}; valid={len(valid)}/{len(batch)}; "
+                        f"unexpected_delete={unexpected_deletes}; grounded_replies={grounded}/{len(reply_candidates)}")
+              except Exception as exc:
+                  print(prefix, f"{type(exc).__name__}; {time.monotonic() - start:.1f}s")
+
+          run("Gemini", "gemini-2.5-flash-lite", cases[:1])
+          for count in (1, 8):
+              for provider, model in (("Gemini", "gemini-3.5-flash-lite"),
+                                      ("Arvan", "GPT-4o-mini"), ("Arvan", "GPT-4.1-Nano")):
+                  run(provider, model, cases[:count])
+          PY
