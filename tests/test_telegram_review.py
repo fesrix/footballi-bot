@@ -402,6 +402,94 @@ class TelegramReviewTests(unittest.TestCase):
         self.assertEqual(self.state["last_run"]["publication_routes"]["manual_link"], 1)
         self.assertIn("قبلاً", self.reviewer.register_link(self.state, self.source["url"], 145))
 
+    def mark_short_horizontal_rejected(self):
+        self.card["request_message_id"] = 943
+        self.reviewer.record_decision(self.card, "a")
+        self.card["status"] = "media_rejected"
+        self.card["result"] = telegram.HORIZONTAL_REJECTION
+        self.state["seen_mp4s"] = [self.source["mp4_url"]]
+        self.state["rejected_urls"] = [self.source["url"]]
+
+    def test_horizontal_exception_requires_an_explicit_private_owner_command(self):
+        self.mark_short_horizontal_rejected()
+        self.assertIn("/allowhorizontal", self.reviewer.register_link(self.state, self.source["url"], 950))
+        self.assertFalse(telegram.review_state(self.state).get("link_requests"))
+        for sender, chat, kind in ((9, 8, "private"), (8, 8, "group"), (8, 8, "private")):
+            update = {"update_id": 991 + sender, "message": {"from": {"id": sender},
+                      "chat": {"id": chat, "type": kind}, "message_id": 951,
+                      "text": "/allowhorizontal " + self.source["url"]}}
+            with patch.object(self.reviewer, "call", return_value=[update]):
+                self.reviewer.poll(self.state, Mock())
+            pending = telegram.review_state(self.state).get("link_requests", {})
+            if sender == 8 and kind == "private":
+                self.assertEqual(pending[self.key]["horizontal_sha256"], self.card["sha256"])
+            else:
+                self.assertFalse(pending)
+
+    def test_horizontal_exception_does_not_reopen_other_failures(self):
+        self.mark_short_horizontal_rejected()
+        self.card["result"] = "فایل شرایط انتشار را ندارد. علت: missing_audio"
+        self.reviewer.register_link(self.state, self.source["url"], 952, horizontal=True)
+        self.assertFalse(telegram.review_state(self.state).get("link_requests"))
+
+    def prepare_horizontal(self, *, changed=False):
+        self.mark_short_horizontal_rejected()
+        self.reviewer.register_link(self.state, self.source["url"], 953, horizontal=True)
+        payload = b"changed media" if changed else self.path.read_bytes()
+        self.path.with_name("telegram-request.mp4").write_bytes(payload)
+        with patch.object(uploader, "extract_video_page_details", return_value={**self.source, "exact_mp4": True}), \
+             patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]) as download, \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1920, 1080, 65)):
+            prepared = uploader.prepare_telegram_link_requests(self.reviewer, self.state, str(self.path.parent),
+                                                               time.monotonic() + 320)
+        self.assertEqual(download.call_args.kwargs["exact_exception_url"], self.source["mp4_url"])
+        return prepared
+
+    def test_horizontal_command_also_works_on_first_submission(self):
+        telegram.review_state(self.state)["items"].clear()
+        self.state["seen_mp4s"] = []
+        self.reviewer.register_link(self.state, self.source["url"], 954, horizontal=True)
+        self.path.with_name("telegram-request.mp4").write_bytes(self.path.read_bytes())
+        with patch.object(uploader, "extract_video_page_details", return_value={**self.source, "exact_mp4": True}), \
+             patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1920, 1080, 65)):
+            prepared = uploader.prepare_telegram_link_requests(self.reviewer, self.state, str(self.path.parent),
+                                                               time.monotonic() + 320)
+        self.assertEqual(len(prepared), 1)
+        self.assertEqual(telegram.horizontal_exception_url(self.state, prepared[0]), self.source["mp4_url"])
+        self.assertEqual(telegram.horizontal_exception_url(self.state, {**prepared[0], "mp4_url": "different"}), "")
+        self.state["seen_mp4s"].append(self.source["mp4_url"])
+        self.assertEqual(telegram.horizontal_exception_url(self.state, prepared[0]), "")
+
+    def test_horizontal_exception_never_transfers_to_changed_source_bytes(self):
+        self.assertEqual(self.prepare_horizontal(changed=True), [])
+        self.assertEqual(self.card["status"], "media_rejected")
+        self.assertEqual(telegram.approval_route(self.state, self.source), "")
+
+    def test_horizontal_exception_keeps_audio_and_quality_checks(self):
+        for dimensions, audio, allowed in (((1920, 1080, 65), (None, -4), True),
+                                          ((1920, 1080, 65), ("missing_audio", 0), False),
+                                          ((640, 360, 65), (None, -4), False)):
+            with self.subTest(dimensions=dimensions, audio=audio):
+                self.card = telegram.prepare_card(self.source, self.source["title"], (1920, 1080, 65, False),
+                                                  policy.file_sha256(self.path), "Test")
+                telegram.review_state(self.state)["items"][self.key] = self.card
+                prepared = self.prepare_horizontal()
+                self.assertEqual(len(prepared), 1)
+                self.assertEqual(telegram.horizontal_exception_url(self.state, prepared[0]), self.source["mp4_url"])
+                self.path.with_name("video.mp4").write_bytes(self.path.read_bytes())
+                self.state.update(pending_queue=prepared, daily_uploads={}, uploaded_urls=[],
+                                  last_run={"uploads": {}, "learning": {}, "rejected_by_reason": {}})
+                with patch.object(uploader, "download_candidate", return_value=self.source["mp4_url"]), \
+                     patch.object(uploader, "get_exact_video_dimensions", return_value=dimensions), \
+                     patch.object(uploader.media_utils, "inspect_audio_file", return_value=audio), \
+                     patch.object(uploader, "save_state"), \
+                     patch.object(uploader, "publish_candidate", return_value=True) as upload:
+                    uploader.process_queue(Mock(), self.state, {}, "today", set(), set(),
+                                           set(self.state["seen_mp4s"]), str(self.path.parent),
+                                           time.monotonic() + 350, priority_only=True)
+                self.assertEqual(upload.called, allowed)
+
     def test_ambiguous_or_unavailable_ai_is_visible_and_human_can_publish(self):
         for verdict in ("ai_unconfirmed", "ai_unavailable", "ai_third_party"):
             self.state["telegram_review"]["items"].clear()

@@ -1068,11 +1068,11 @@ def approved_large_media_retry(item, state):
     return key, url
 
 
-def download_candidate(top, path, state, deadline, *, max_seconds=105):
+def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exception_url=""):
     source_url = top.get("source_url") or top["url"]
     attempts = safe_int(top.get("download_failures"))
-    candidates = [top["mp4_url"], top.get("alternate_mp4_url")]
-    if (attempts and top.get("source") == "footballi_web" and is_trusted_source_url(source_url)
+    candidates = ([exact_exception_url] if exact_exception_url else [top["mp4_url"], top.get("alternate_mp4_url")])
+    if (not exact_exception_url and attempts and top.get("source") == "footballi_web" and is_trusted_source_url(source_url)
             and extract_numeric_id(source_url) and deadline - time.monotonic() > 120):
         review = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
         refresh_options = {"allow_existing": True} if review and originals.originals_only() else {}
@@ -1091,7 +1091,7 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105):
                 print(f"[PROGRAMME-HOLD] {programme}: refreshed source for candidate {top.get('video_id')}")
                 return ""
             candidates = [fresh["mp4_url"], fresh.get("alternate_mp4_url"), *candidates]
-    elif attempts and telegram.source_id(top).startswith("instagram:") and deadline - time.monotonic() > 210:
+    elif not exact_exception_url and attempts and telegram.source_id(top).startswith("instagram:") and deadline - time.monotonic() > 210:
         key = telegram.source_id(top)
         reel_url = f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/"
         for fresh in fetch_instagram_reels(state, originals_review=True, refresh_url=reel_url):
@@ -1107,7 +1107,7 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105):
         remaining = deadline - time.monotonic() - 75
         if remaining <= 0:
             break
-        if url in state["seen_mp4s"]:
+        if url in state["seen_mp4s"] and url != exact_exception_url:
             continue
         if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining)):
             return url
@@ -1191,10 +1191,11 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         priority_context = priority_item_context(top, state, datetime.now(ZoneInfo("Asia/Tehran")))
         priority_item = bool(priority_context)
         review_item = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
+        exception_url = telegram.horizontal_exception_url(state, top)
         duplicate_kind = None
         if telegram.source_id(top) in uploaded_sources or top["url"] in uploaded_urls:
             duplicate_kind = "source"
-        elif top["mp4_url"] in seen_mp4s:
+        elif top["mp4_url"] in seen_mp4s and not exception_url:
             duplicate_kind = "file"
         elif (route != "trusted_show" and (not priority_item or route == "manual_link")
               and is_duplicate_title(top["title"], known_norm_titles,
@@ -1252,12 +1253,14 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
                 if representation and representation.size >= large_media.MIN_BYTES:
                     print("[LARGE-MEDIA] Approved retry left for the separate transfer stage.")
                     continue
-        downloaded_url = prefetched[1] if prefetched else download_candidate(top, video_file, state, deadline)
+        download_options = {"exact_exception_url": exception_url} if exception_url else {}
+        downloaded_url = prefetched[1] if prefetched else download_candidate(
+            top, video_file, state, deadline, **download_options)
         if (not downloaded_url and not top.get("programme_hold") and priority_item
                 and deadline - time.monotonic() > 150):
             top["download_failures"] = max(1, safe_int(top.get("download_failures")))
             print(f"[PRIORITY-RETRY] Refreshing source page for {top.get('video_id', 'candidate')}.")
-            downloaded_url = download_candidate(top, video_file, state, deadline)
+            downloaded_url = download_candidate(top, video_file, state, deadline, **download_options)
         if not downloaded_url:
             if top.get("programme_hold"):
                 continue
@@ -1308,9 +1311,10 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         reason = ""
         if (is_short and w < MIN_SHORTS_WIDTH_PX) or (not is_short and h < MIN_HORIZONTAL_HEIGHT_PX):
             reason = "resolution_under_720p"
-        elif not is_short and dur < MIN_HORIZONTAL_DURATION_SECONDS:
+        elif (not is_short and dur < MIN_HORIZONTAL_DURATION_SECONDS
+              and not (w > h and exception_url and downloaded_url == exception_url)):
             reason = "horizontal_under_three_minutes"
-        elif is_short or priority_only or strict:
+        elif is_short or priority_only or strict or exception_url:
             audio_issue, peak = media_utils.inspect_audio_file(video_file)
             if audio_issue == "audio_probe_failed":
                 retain_media_retry(top, state, audio_issue, priority=priority_item)
@@ -1331,7 +1335,15 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             if review_item and review_item["status"] == "approved":
                 review_item["status"] = "media_rejected"
                 telegram.set_notice(review_item, f"فایل شرایط انتشار را ندارد. علت: {reason}")
+                if (reason == "horizontal_under_three_minutes" and route == "manual_link"
+                        and not exception_url and w > h):
+                    review_item["horizontal_rejected_url"] = downloaded_url
+                    telegram.set_notice(review_item, telegram.HORIZONTAL_REJECTION + (
+                        "\nبرای استثنای همین فایل، این فرمان را بفرست:\n/allowhorizontal "
+                        + (top.get("source_url") or top["url"])))
             continue
+        if exception_url and w > h and dur < MIN_HORIZONTAL_DURATION_SECONDS:
+            print(f"[MEDIA] Video {top.get('video_id', 'unknown')}: owner approved a one-file exception to the 3-minute minimum.")
         if deadline - time.monotonic() < 60:
             print("[BUDGET] Video verified; deferring upload to allow a safe checkpoint.")
             break
@@ -1703,7 +1715,21 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
         if request.get("retry_at", 0) > time.time():
             continue
         old = review["items"].get(key)
-        if old and not old["preview"] and not telegram.link_request_can_reopen(old):
+        horizontal = request.get("horizontal") is True
+        requested_digest = request.get("horizontal_sha256") if horizontal else None
+        if horizontal and any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
+            review.setdefault("receipts", {})[str(request["message_id"])] = "این ویدیو قبلاً منتشر شده است."
+            requests.pop(key)
+            continue
+        if horizontal and ((old and (not telegram.horizontal_rejection(key, old)
+                                      or requested_digest != old["sha256"]))
+                           or (requested_digest and not old)):
+            review.setdefault("receipts", {})[str(request["message_id"])] = (
+                "استثنا منقضی شده و فایل دوباره باید بررسی شود."
+            )
+            requests.pop(key)
+            continue
+        if not horizontal and old and not old["preview"] and not telegram.link_request_can_reopen(old):
             review.setdefault("receipts", {})[str(request["message_id"])] = (
                 old.get("result") or "این ویدیو قبلاً بررسی شده است."
             )
@@ -1716,11 +1742,22 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
             reason = "صفحه یا فایل منبع فعلاً در دسترس نیست. دوباره تلاش می‌شود."
         elif telegram.source_id(details) != key or not (details.get("title") and details.get("mp4_url")):
             reason = "اطلاعات منبع کامل نیست. دوباره تلاش می‌شود."
+        elif horizontal and (not details.get("exact_mp4")
+                                   or (old and old.get("horizontal_rejected_url")
+                                       and details["mp4_url"] != old["horizontal_rejected_url"])
+                                   or state.get("seen_mp4s", []).count(details["mp4_url"]) > int(bool(requested_digest))
+                                   or details["mp4_url"] in state.get("uploaded_mp4s", [])):
+            review.setdefault("receipts", {})[str(request["message_id"])] = (
+                "فایل رسمی قبلی تأیید نشد یا قبلاً ثبت شده است. این استثنا اعمال نشد."
+            )
+            requests.pop(key)
+            continue
         else:
             category = detect_primary_category(details["title"])
             candidate = {**details, "source": "footballi_web", "source_url": url,
                          "category": category, "is_short": False, "learning_factor": 1}
-            downloaded = download_candidate(candidate, path, state, deadline)
+            options = {"exact_exception_url": candidate["mp4_url"]} if horizontal else {}
+            downloaded = download_candidate(candidate, path, state, deadline, **options)
             if not downloaded:
                 reason = "دانلود فایل منبع انجام نشد. دوباره تلاش می‌شود."
             else:
@@ -1731,14 +1768,28 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
                     reason = "بررسی فایل ممکن نبود. دوباره تلاش می‌شود."
                 else:
                     width, height, seconds = get_exact_video_dimensions(path)
+                    if horizontal and ((requested_digest and digest != requested_digest)
+                                       or downloaded != details["mp4_url"]
+                                       or not (width > height >= MIN_HORIZONTAL_HEIGHT_PX
+                                               and 0 < seconds < MIN_HORIZONTAL_DURATION_SECONDS)):
+                        review.setdefault("receipts", {})[str(request["message_id"])] = (
+                            "فایل با نسخهٔ قبلی یکی نیست یا شرایط این استثنا را ندارد؛ منتشر نشد."
+                        )
+                        requests.pop(key)
+                        continue
                     card = telegram.prepare_card(
                         candidate, format_upload_title(candidate["title"], candidate, category),
                         (width, height, seconds, height >= width and seconds <= 180), digest,
-                        "The reviewer supplied the exact official source link.",
+                        ("The reviewer requested a duration exception for this exact source file."
+                         if horizontal else "The reviewer supplied the exact official source link."),
                         previous=old,
                     )
                     card["request_message_id"] = request["message_id"]
                     reviewer.record_decision(card, "a")
+                    if horizontal:
+                        card["approval"]["horizontal_exception"] = {
+                            "url": downloaded, "sha256": digest, "retry_rejected_file": bool(requested_digest),
+                        }
                     card.pop("notice", None)
                     review["items"][key] = card
                     prepared.append(candidate)

@@ -33,6 +33,35 @@ def link_request_can_reopen(item):
             or (item["status"] == "duplicate" and item.get("duplicate_kind") in {None, "title"}))
 
 
+HORIZONTAL_REJECTION = "فایل شرایط انتشار را ندارد. علت: horizontal_under_three_minutes"
+
+
+def horizontal_rejection(source, item):
+    """Recognize only a previous exact file rejected solely for duration."""
+    return (item.get("status") == "media_rejected"
+            and str(item.get("result") or "").split("\n", 1)[0] == HORIZONTAL_REJECTION
+            and (owner_approval(source, {**item, "status": "approved"}) or {}).get("route") == "manual_link")
+
+
+def horizontal_exception_url(state, candidate):
+    """Read the exact MP4 bound to an authorized, source-specific exception."""
+    source = source_id(candidate)
+    review = review_state(state)["items"].get(source, {})
+    if review.get("status") != "approved" or candidate.get("source") != "footballi_web":
+        return ""
+    approval = owner_approval(source, review)
+    if not approval or approval.get("route") != "manual_link":
+        return ""
+    permission = approval.get("horizontal_exception")
+    url = candidate.get("mp4_url")
+    if (isinstance(permission, dict) and url and permission.get("url") == url
+            and permission.get("sha256") == approval["sha256"]
+            and state.get("seen_mp4s", []).count(url) <= int(permission.get("retry_rejected_file") is True)
+            and url not in state.get("uploaded_mp4s", [])):
+        return url
+    return ""
+
+
 def approval_evidence(item):
     mechanism = ("by submitting a direct Footballi URL as a publishing request"
                  if item.get("request_message_id") else "via the private approval card")
@@ -180,6 +209,10 @@ class TelegramReview:
                               if len(items) == 1 and items[0].get("message_id")
                               else "این پیشنهاد پیدا نشد یا منقضی شده است.")
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
+                elif content.startswith("/allowhorizontal "):
+                    link = content.removeprefix("/allowhorizontal ").strip()
+                    result = self.register_link(state, link, message["message_id"], horizontal=True)
+                    review.setdefault("receipts", {})[str(message["message_id"])] = result
                 elif content.startswith(("/upload", "https://", "http://")):
                     link = content.removeprefix("/upload ").strip()
                     result = self.register_link(state, link, message["message_id"])
@@ -197,7 +230,7 @@ class TelegramReview:
         chat = message.get("chat") or {}
         return sender.get("id") == self.owner and chat.get("id") == self.owner and chat.get("type") == "private"
 
-    def register_link(self, state, link, message_id):
+    def register_link(self, state, link, message_id, *, horizontal=False):
         key = originals.source_key(link) if not re.search(r"\s", link) else ""
         if not key.startswith("footballi:"):
             return "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی با https بفرست."
@@ -207,16 +240,28 @@ class TelegramReview:
         if any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
             return "این ویدیو قبلاً منتشر شده است."
         previous = review["items"].get(key)
-        if previous and not previous["preview"] and not link_request_can_reopen(previous):
+        if horizontal:
+            if previous and not horizontal_rejection(key, previous):
+                return "این ویدیو قبلاً بررسی شده و این فرمان دلیل دیگری را دور نمی‌زند."
+        elif previous and not previous["preview"] and not link_request_can_reopen(previous):
+            if horizontal_rejection(key, previous):
+                return HORIZONTAL_REJECTION + "\nبرای استثنای همین فایل، بفرست:\n/allowhorizontal " + link
             return previous.get("result") or "این ویدیو قبلاً بررسی شده است."
         url = urlsplit(link)._replace(query="", fragment="").geturl()
         requests = review.setdefault("link_requests", {})
         pending = requests.get(key)
-        if pending and pending["url"] == url and not pending.get("last_reason"):
+        if (pending and pending["url"] == url and not pending.get("last_reason")
+                and (pending.get("horizontal") or not horizontal)):
             return "این لینک از قبل در صف بررسی است."
         requests[key] = {"url": url, "message_id": message_id}
         if pending:
             review.get("receipts", {}).pop(str(pending["message_id"]), None)
+        if horizontal:
+            requests[key]["horizontal"] = True
+            if previous:
+                requests[key]["horizontal_sha256"] = previous["sha256"]
+            return "استثنا برای همین فایل ثبت شد. ربات طول، کیفیت، صدا و تطابق فایل را دوباره بررسی می‌کند."
+        if pending:
             return "لینک صف به‌روزرسانی شد. پس از بررسی فایل، نتیجه را همین‌جا می‌فرستم."
         return "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."
 
