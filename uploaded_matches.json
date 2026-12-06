@@ -46816,7 +46816,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T13:31:19.047520+00:00",
+    "finished_at": "2026-12-06T17:01:37.121469+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -46837,6 +46837,24 @@
     "learning": {
       "revision": "587a38abe48605eb",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 88,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 201,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 7,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -56591,35 +56609,35 @@
     "threads": {},
     "quota": {
       "date": "2026-12-06",
-      "read": 141,
+      "read": 147,
       "write": 350,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 8,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
-      "errors": 7,
-      "retries": 7,
+      "errors": 0,
+      "retries": 0,
       "archive_pages": 3,
       "remaining": 60,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 141,
+      "read_units": 147,
       "write_units": 350,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxNlRYbE9lbXMxVDBSRk0wNVVRWE5OVkdNMVRtcFJlazE2U1ROUFZHczBUVlJqTVUxRGQybFdWMlExVTFad2FHUXhSbkZUTWxaRlpETnNNbE5yY0U1VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1NsZHRSak5WVjNCTVdsVlNNMlZZV2t0VGF6RlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998090,
+  "last_successful_run_slot": 998091,
   "footballi_recent_publications": {
     "1080068": 1796563877.2921476,
     "1080067": 1796563877.2921476,
@@ -68856,16 +68874,18 @@
         "generation": 1,
         "sha256": "29bee229c59b0174261773ab5576943ff879b92bd30ab6ee4abe9bf2cc292bab",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nنتیجه تمام تقابل های رئال مادرید و اتلتیک بیلبائو\nhttps://footballi.net/video/1080067/%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D9%88-%D8%A7%D8%AA%D9%84%D8%AA%DB%8C%DA%A9-%D8%A8%DB%8C%D9%84%D8%A8%D8%A7%D8%A6%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 54 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nنتیجه تمام تقابل های رئال مادرید و اتلتیک بیلبائو\nhttps://footballi.net/video/1080067/%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%AA%D9%85%D8%A7%D9%85-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D9%88-%D8%A7%D8%AA%D9%84%D8%AA%DB%8C%DA%A9-%D8%A8%DB%8C%D9%84%D8%A8%D8%A7%D8%A6%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 54 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 915
       }
     },
     "updated_at": 1796563024.7029026,
     "keyboard_codes": [
+      "8FAD9D485382",
       "8B9AB24A3DBE"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
