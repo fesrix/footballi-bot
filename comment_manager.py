@@ -16,6 +16,7 @@ from footballi_uploader import (get_authenticated_service, load_history, save_hi
                                 get_quota_reset_key)
 
 BATCH_SIZE = 8
+MAX_EMPTY_AI_BATCHES = 2
 MAX_REPLIES_PER_RUN = 12
 COMMENT_PAGE_SIZE = 100
 QUEUE_LIMIT = 500
@@ -426,9 +427,10 @@ class CommentReview:
         self.threads = self.data.setdefault("threads", {})
         self.deleted = set(state.get("deleted_comments", []))
         self.stats = dict.fromkeys(("discovered", "reviewed", "rechecked", "reviewed_no_reply",
-                                    "replied", "deleted", "errors", "retries", "archive_pages"), 0)
+                                    "replied", "deleted", "errors", "retries", "ai_retries", "archive_pages"), 0)
         self.deferred = set()
         self.unavailable_ai = set()
+        self.empty_ai_batches = 0
         self.reset = get_quota_reset_key()
         self.quota = self.data.get("quota")
         if not self.quota or self.quota.get("date") != self.reset:
@@ -606,12 +608,12 @@ class CommentReview:
             self.stats[status] += 1
         self.checkpoint()
 
-    def retry(self, cid, reason):
+    def retry(self, cid, reason, *, ai_deferred=False):
         entry = self.queue[cid]
         attempts = entry.get("attempts", 0) + 1
         entry.update(status="retry", error=reason, attempts=attempts,
                      retry_at=time.time() + min(21600, 1800 * 2 ** min(attempts - 1, 4)))
-        self.stats["errors"] += 1
+        self.stats["ai_retries" if ai_deferred else "errors"] += 1
         self.stats["retries"] += 1
 
     def lookup_comments(self, cids):
@@ -633,12 +635,13 @@ class CommentReview:
         return by_id
 
     def review_pending(self, batches=12):
+        if self.empty_ai_batches >= MAX_EMPTY_AI_BATCHES:
+            return
         if self.quota["write"] + COMMENT_WRITE_COST > WRITE_BUDGET:
             # Preserve discovery and the queue, but don't pay the model to
             # draft replies that can't be sent and may expire by tomorrow.
             self.deferred.add("daily_write_budget")
             return
-        missing_batches = 0
         eligible = [cid for cid, entry in self.queue.items()
                     if not entry.get("action") and entry.get("retry_at", 0) <= time.time()]
         for offset in range(0, min(len(eligible), batches * BATCH_SIZE), BATCH_SIZE):
@@ -692,7 +695,7 @@ class CommentReview:
                 cid = comment["comment_id"]
                 decision = validated_decision(decisions.get(str(index)))
                 if decision is None:
-                    self.retry(cid, "ai_missing_or_invalid")
+                    self.retry(cid, "ai_missing_or_invalid", ai_deferred=True)
                     continue
                 action, reason, reply = decision
                 valid_count += 1
@@ -717,10 +720,12 @@ class CommentReview:
                     self.terminal(cid, "reviewed_no_reply", reason)
                 else:
                     entry.update(action=action, reason=reason, reply=reply, status="pending")
-            self.checkpoint()
-            missing_batches = 0 if valid_count else missing_batches + 1
-            if missing_batches >= 2:
+            if valid_count < len(batch):
                 self.deferred.add("ai_unavailable")
+            self.empty_ai_batches = 0 if valid_count else self.empty_ai_batches + 1
+            self.checkpoint()
+            if self.empty_ai_batches >= MAX_EMPTY_AI_BATCHES:
+                print("[COMMENT-WARN] No valid AI decisions in consecutive batches; remaining work queued.")
                 break
 
     def existing_reply(self, cid, entry):
