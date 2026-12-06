@@ -46816,7 +46816,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T12:31:09.312597+00:00",
+    "finished_at": "2026-12-06T16:02:42.031428+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -46837,6 +46837,24 @@
     "learning": {
       "revision": "587a38abe48605eb",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 86,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 197,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 7,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -47151,8 +47169,8 @@
         "hash": "ac352beb85f214f9001ef854abc2b1435e6e27c4e0ba0b1890b28de98e3dae38",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796558509.1317418
+        "attempts": 4,
+        "retry_at": 1796574784.2524555
       },
       "UgzrF4pSaC8C2DSMiW94AaABAg": {
         "parent": "UgzrF4pSaC8C2DSMiW94AaABAg",
@@ -47160,8 +47178,8 @@
         "hash": "89cf29eb7bb294686c0e52675edd29edec88111db5d2b7732a297cc3e1d43b34",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796558509.131753
+        "attempts": 4,
+        "retry_at": 1796574784.2524638
       },
       "UgzFpMk2kjw1rztPSCB4AaABAg": {
         "parent": "UgzFpMk2kjw1rztPSCB4AaABAg",
@@ -47169,8 +47187,8 @@
         "hash": "40336717ca79393f03fa05b60eac482c8410a1afdd05ccb083f0d8b274ac0839",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796558509.131757
+        "attempts": 4,
+        "retry_at": 1796574784.2524676
       },
       "UgwW77F-gWKe04NLpnl4AaABAg": {
         "parent": "UgwW77F-gWKe04NLpnl4AaABAg",
@@ -47178,8 +47196,8 @@
         "hash": "84812163a04a3d436b66124cd803757aaf1f121097e4bb2780ec78ccb8d2a1f8",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1796558509.1317592
+        "attempts": 4,
+        "retry_at": 1796574784.2524698
       },
       "UgxjhS69wfhOEuwyuEx4AaABAg.Ae1RJQftZgMAe3HZLlVEl9": {
         "parent": "UgxjhS69wfhOEuwyuEx4AaABAg",
@@ -47430,8 +47448,8 @@
         "hash": "3579c61ee216eb364b6b754864b872f3d66867b76512770f1d2afdd844dc23b5",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796558550.679686
+        "attempts": 3,
+        "retry_at": 1796567584.2524722
       },
       "UgywvNNOtZCfLkLTGTh4AaABAg": {
         "parent": "UgywvNNOtZCfLkLTGTh4AaABAg",
@@ -47439,8 +47457,8 @@
         "hash": "90308d46a939564b75366b3f9133dfcd41c8b8bd9e98d71ff40b2dfe5531b775",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796558550.6796885
+        "attempts": 3,
+        "retry_at": 1796567584.2524745
       },
       "UgwHeTOpi1D1fCP_1ZB4AaABAg": {
         "parent": "UgwHeTOpi1D1fCP_1ZB4AaABAg",
@@ -47448,8 +47466,8 @@
         "hash": "69fed959229ad591619206a51ae1a1d65376c2edbc7dac8341a6864b4c37e316",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796558550.67969
+        "attempts": 3,
+        "retry_at": 1796567584.2524805
       },
       "UgzFM9HoeXRPw8QeDSd4AaABAg": {
         "parent": "UgzFM9HoeXRPw8QeDSd4AaABAg",
@@ -47457,8 +47475,8 @@
         "hash": "e3df59ac55d4c55b9d43a41890d674c24a25563b336549e098f168b147e37fa1",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796560341.8372667
+        "attempts": 3,
+        "retry_at": 1796567584.2524834
       },
       "UgxrSPXQqXsLWu1_m-x4AaABAg.Ae3bm0BJuROAe3yFqUoGKz": {
         "parent": "UgxrSPXQqXsLWu1_m-x4AaABAg",
@@ -47466,8 +47484,8 @@
         "hash": "1111077f5129286bf2c172d9043120558f9e8223d7b26b33454ec5043906112a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1796560341.8372686
+        "attempts": 3,
+        "retry_at": 1796567603.782631
       },
       "UgzeCScZOU98v3nifMh4AaABAg": {
         "parent": "UgzeCScZOU98v3nifMh4AaABAg",
@@ -47475,8 +47493,8 @@
         "hash": "f2322f7cf68b7472d0418fc62612ed5f6f917ae9dfbf570af86cedca39f42c49",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796560318.3488789
+        "attempts": 2,
+        "retry_at": 1796564003.7826378
       },
       "UgyXidQzJvo9qlEcSSd4AaABAg.Ae3ymtwIgomAe4EwTA95Sb": {
         "parent": "UgyXidQzJvo9qlEcSSd4AaABAg",
@@ -47484,8 +47502,8 @@
         "hash": "34352e27db1b5e70d31ef3753391ef81bea01c80995446a235ce3432b8afe48a",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796560318.3488898
+        "attempts": 2,
+        "retry_at": 1796564003.782641
       },
       "UgyKlfTktzncpH8GgDl4AaABAg": {
         "parent": "UgyKlfTktzncpH8GgDl4AaABAg",
@@ -47493,8 +47511,8 @@
         "hash": "67f337e43bc0345123322844d5f80c05a77d412f85dd0f183d0a2900803f6690",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796560318.3488955
+        "attempts": 2,
+        "retry_at": 1796564003.7826428
       },
       "Ugy1V2bF2gPacrn76Lx4AaABAg": {
         "parent": "Ugy1V2bF2gPacrn76Lx4AaABAg",
@@ -47502,8 +47520,8 @@
         "hash": "f944492f1c269463cb83b7c8325e0985af2457aa141033e665fb79aaada237d0",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796560318.3488996
+        "attempts": 2,
+        "retry_at": 1796564003.7826455
       },
       "Ugyws44dcUgFmcLsHQd4AaABAg": {
         "parent": "Ugyws44dcUgFmcLsHQd4AaABAg",
@@ -47511,8 +47529,8 @@
         "hash": "e16c1487f5c9338a275fbd048ba649c30b8081d82a468e4ef0464198dc550050",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796560318.3489034
+        "attempts": 2,
+        "retry_at": 1796564003.7826474
       },
       "UgwjCgfDsmAGBsMq2ot4AaABAg": {
         "parent": "UgwjCgfDsmAGBsMq2ot4AaABAg",
@@ -47520,8 +47538,59 @@
         "hash": "a91cd8472896d11b32abb3507f34bbcebdb52461354e1d1823b566fc06a684ec",
         "status": "retry",
         "error": "ai_missing_or_invalid",
+        "attempts": 2,
+        "retry_at": 1796564003.7826488
+      },
+      "UgyUaenRRSUUbaSkmDt4AaABAg": {
+        "parent": "UgyUaenRRSUUbaSkmDt4AaABAg",
+        "video": "l-7bTbhUMEQ",
+        "hash": "741b3c2b40834832fb2a9a5632c63f22a4df6ab81e168021f2f3340d0c719c26",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
         "attempts": 1,
-        "retry_at": 1796560318.348908
+        "retry_at": 1796562203.7826505
+      },
+      "Ugzsgj8SSaI5ggOXiq14AaABAg": {
+        "parent": "Ugzsgj8SSaI5ggOXiq14AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "ba25258ed04c34b2ba9ec597f47d8d9259efc7362374968f79c456b8c0432516",
+        "status": "pending"
+      },
+      "UgyFk-7-UhPagh2wMzJ4AaABAg": {
+        "parent": "UgyFk-7-UhPagh2wMzJ4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "a5f637da41350db9795465f74e14281ac3e5bb482d482f36819af6750d625e54",
+        "status": "pending"
+      },
+      "UgyM8ZRlEml_ewcWuct4AaABAg": {
+        "parent": "UgyM8ZRlEml_ewcWuct4AaABAg",
+        "video": "s47qdjHq3nU",
+        "hash": "9226fdfc0d47dfce1860e5daf09009fd530e8aece3fe18cf9e7894a7804f89c2",
+        "status": "pending"
+      },
+      "UgwhCvLDYi0Jas_ffM54AaABAg": {
+        "parent": "UgwhCvLDYi0Jas_ffM54AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "ffb404899ed53ba3931cf1e8485ff7fa19a7ca1c805efa34031e2b8fc0f22dfe",
+        "status": "pending"
+      },
+      "UgzWDXkLV2xrzu13aCF4AaABAg": {
+        "parent": "UgzWDXkLV2xrzu13aCF4AaABAg",
+        "video": "PG7V5RX_aMA",
+        "hash": "e735530bf7cb0eb3f1f6901d2847e7784c7e7355a07587b30344de71bc3a5d77",
+        "status": "pending"
+      },
+      "Ugy3BQeQUlC3d88kfyd4AaABAg": {
+        "parent": "Ugy3BQeQUlC3d88kfyd4AaABAg",
+        "video": "pcqCyoOmtOA",
+        "hash": "944c49e347f9c8f85d92b3cf0322c99d99463f2595e9f6002678f6026608e89e",
+        "status": "pending"
+      },
+      "UgwbAg7ikC_xxN_4tVN4AaABAg.Ae2VbZy-M_pAe4J_qHmXKl": {
+        "parent": "UgwbAg7ikC_xxN_4tVN4AaABAg",
+        "video": "SPzHR8U3EjA",
+        "hash": "5d068c67f6176fc55bcfdc79db8f591ec904bbdd2132a1a1aba212460bf880f2",
+        "status": "pending"
       }
     },
     "records": {
@@ -56482,33 +56551,35 @@
     "threads": {},
     "quota": {
       "date": "2026-12-06",
-      "read": 111,
+      "read": 121,
       "write": 350,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 8,
+      "discovered": 8,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
-      "errors": 6,
-      "retries": 6,
+      "deleted": 0,
+      "errors": 16,
+      "retries": 16,
       "archive_pages": 3,
-      "remaining": 55,
+      "remaining": 63,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 111,
+      "read_units": 121,
       "write_units": 350,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxNlNYcE9lbEY2VG5wTk5VOVVhM05OVkdNMVRtcFJlazFxVFROT1JFMHpUWHByTlU5VGQybFdWMlF6VjJ0YVVWSnJkR1pVVnpGeVpXeFJkR1ZZWkZWUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1lWSnNRa2RUTVRsT1lsZDBObFpETVRWa01WRTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998088,
   "footballi_recent_publications": {
@@ -68527,14 +68598,17 @@
         "generation": 1,
         "sha256": "c1bd760e8dff2da1f828351e6483d1133e694acb638c1a6db16b604803091cd8",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nموقعیت های از دست رفته هفته چهاردهم لیگ برتر 06-1405\nhttps://footballi.net/video/1080044/%D9%85%D9%88%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AA%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-06-1405\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 208 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nموقعیت های از دست رفته هفته چهاردهم لیگ برتر 06-1405\nhttps://footballi.net/video/1080044/%D9%85%D9%88%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AA%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-06-1405\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 208 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 905
       }
     },
     "updated_at": 1796558452.367864,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "99D7F82C50EF"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
