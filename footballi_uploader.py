@@ -1121,7 +1121,13 @@ def retain_media_retry(item, state, reason, *, priority=False):
     delay_minutes = 1 if priority else min(120, 20 * 2 ** min(failures - 1, 3))
     item["next_media_attempt"] = time.time() + delay_minutes * 60
     label = item.get("video_id") or item.get("source", "unknown")
-    print(f"[MEDIA-RETRY] {label}: {reason}; trying the next eligible candidate.")
+    explanations = {
+        "download_failed": "the source download failed",
+        "review_download_failed": "the source download failed during review",
+        "large_download_failed": "the large-file download failed",
+    }
+    print(f"[MEDIA-RETRY] Video {label}: {explanations.get(reason, reason.replace('_', ' '))}. "
+          f"Kept in the queue; eligible to retry in {delay_minutes} min.")
     counts = state["last_run"]["media_retries"]
     counts[reason] = counts.get(reason, 0) + 1
     review = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(item))
@@ -1925,10 +1931,12 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
 def process_large_media():
     """Process one eligible transfer after the ordinary workflow stages."""
     if telegram.preview_only():
+        print("[LARGE-MEDIA] Skipped: Telegram is in preview mode.")
         return
     state = load_state()
     quota_key = get_quota_reset_key()
-    if platform_upload_block(state, quota_key):
+    if blocked := platform_upload_block(state, quota_key):
+        print(f"[LARGE-MEDIA] Not attempted: {blocked}.")
         return
     now = datetime.now(ZoneInfo("Asia/Tehran"))
     policy = state.get("learning") or build_policy(state, now)
@@ -1959,12 +1967,15 @@ def process_large_media():
         if representation and representation.size > large_media.MAX_BYTES:
             print("[LARGE-MEDIA] Approved source exceeds the 1 GiB transfer cap.")
         if checked >= 3:
+            print("[LARGE-MEDIA] Checked 3 source files; none qualified for the large-file transfer.")
             return
     else:
+        print("[LARGE-MEDIA] No approved large-file retry was ready to download.")
         return
 
     with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
         path = os.path.join(directory, "video.mp4")
+        print(f"[LARGE-MEDIA] Video {item.get('video_id', 'unknown')}: starting download ({representation.size:,} bytes).")
         result = large_media.download(identity[1], referer, path, representation,
                                       max_seconds=transfer_deadline - time.monotonic())
         if result != "complete":
@@ -1993,7 +2004,7 @@ def process_large_media():
 
 
 def main():
-    print("[START] Footballi Bot — independent format schedules and priority match highlights.")
+    print("[START] Checking Footballi and Instagram for candidates, then publishing eligible videos.")
     deadline = time.monotonic() + PUBLISHING_BUDGET_SECONDS
     state = load_state()
     strict = originals.originals_only()
