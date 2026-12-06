@@ -179,6 +179,19 @@ class CommentReviewTests(unittest.TestCase):
         inputs = [json.loads(call.kwargs["json"]["messages"][1]["content"]) for call in post.call_args_list[1:]]
         self.assertEqual([[item["index"] for item in payload] for payload in inputs], [[1, 2, 3], [1, 3]])
 
+    def test_gemini_35_valid_response_does_not_call_fallback(self):
+        batch = [{"video_title": "Footballi", "text": "Great report"}]
+        decision = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}
+        body = {"candidates": [{"content": {"parts": [{"text": json.dumps({"0": decision})}]}}]}
+        response = SimpleNamespace(status_code=200, json=lambda: body)
+        with patch.dict(cm.os.environ, {"GEMINI_API_KEY": "fake-gemini", "ARVAN_API_KEY": "fake-arvan"}):
+            with patch.object(cm.requests, "post", return_value=response) as post:
+                self.assertEqual(cm.ai_evaluate_comments(batch, time.monotonic() + 210), {"0": decision})
+        post.assert_called_once()
+        self.assertEqual(post.call_args.args[0],
+                         "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent")
+        self.assertFalse(post.call_args.kwargs["allow_redirects"])
+
     def test_unavailable_providers_use_arvan_economy_models_at_the_configured_url(self):
         batch = [{"video_title": "Footballi", "author": "Viewer", "text": "Test"}]
         valid = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}

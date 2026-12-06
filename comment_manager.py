@@ -296,7 +296,7 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
 
     if gemini_key and "Gemini" not in unavailable:
         try:
-            g_url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent"
+            g_url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
             body = {
                 "systemInstruction": {"parts": [{"text": COMMENT_PROMPT}]},
                 "contents": [{"role": "user", "parts": [{"text": json.dumps(payload_items, ensure_ascii=False)}]}],
