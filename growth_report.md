@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-05 → 2026-12-03
 - Tracked videos: 264
 - Queue size: 0
-- Uploads today: 0
+- Uploads today: 1
 
 ## This run at a glance
 
@@ -14,19 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 5 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
 - Telegram review, 206 videos: The file did not pass the video quality or format checks.
 - Telegram review, 93 videos: Declined during Telegram review.
-- Not selected, 1 events: Horizontal under three minutes.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 28 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +40,13 @@
 | POSHTE_KHAT | 6 | 935 | 1782.0 | 5 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 0; priority uploads: 0.
+- Regular long videos: 1; Shorts: 0; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open V_FKyscQn5Q in Studio](https://studio.youtube.com/video/V_FKyscQn5Q/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 19
@@ -53,10 +58,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 49 mature samples, preferred Tehran times: 16:00
 - short: 41 mature samples, preferred Tehran times: default
+- Published at 01:46 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07
-- Public uploads indexed: 226 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
+- Public uploads indexed: 227 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 13
 - Additions today: 6 (1 archive, 5 new)
 - Additions this week: 1 archive, 5 new
