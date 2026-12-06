@@ -44195,7 +44195,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-06T02:01:34.505503+00:00",
+    "finished_at": "2026-12-06T05:32:01.594659+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -44216,6 +44216,24 @@
     "learning": {
       "revision": "13006cd31f3e2785",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 83,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 195,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -44636,6 +44654,18 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796520871.3628879
+      },
+      "UgwRsyjm2HCvbBLAMKx4AaABAg": {
+        "parent": "UgwRsyjm2HCvbBLAMKx4AaABAg",
+        "video": "5A8yyByGDhc",
+        "hash": "e4aa6c6432f41d3d2f712623fd8438d4d32ae5f8604158196aa407695856dcc9",
+        "status": "pending"
+      },
+      "UgyKCZPC5xgtnVXhNcx4AaABAg": {
+        "parent": "UgyKCZPC5xgtnVXhNcx4AaABAg",
+        "video": "2CZn01M2MmM",
+        "hash": "29e8bc5f630e442e83ff8bd40fe98837ef399231999fd89815a405e51e29ca9f",
+        "status": "pending"
       }
     },
     "records": {
@@ -53262,12 +53292,12 @@
     "threads": {},
     "quota": {
       "date": "2026-12-05",
-      "read": 512,
+      "read": 517,
       "write": 2500,
       "moderation_write": 1800
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 2,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
@@ -53275,24 +53305,24 @@
       "deleted": 0,
       "errors": 0,
       "retries": 0,
-      "archive_pages": 3,
-      "remaining": 26,
+      "archive_pages": 2,
+      "remaining": 28,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_write_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 512,
+      "read_units": 517,
       "write_units": 2500,
       "moderation_write_units": 1800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1NldUUk9hbEUxVFhwRmVFNXFaM05OVkdNMVRsUmpNMDVxWnpKT1JHdDZUVlJGTWs5RGQybFdWMlF6WXpGQ00xSlVWazlqUlVreVZFVnZNbFF5TVVkUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2VsVklaRVpPVlRWM1VXcGFUVk5xV2xCaVZWcERUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998067,
+  "last_successful_run_slot": 998068,
   "footballi_recent_publications": {
     "1079979": 1796522493.6340256,
     "1079978": 1796518889.6587641,
@@ -65016,14 +65046,17 @@
         "generation": 1,
         "sha256": "dba990f35a9fdc2834e0e9466f581eb1070187424cbec2bef076cdc36373eb2e",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحواشی بازی ملوان 1-2 شمس آذر از زاویه دوربین فوتبالی\nhttps://footballi.net/video/1079977/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-2-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 576 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحواشی بازی ملوان 1-2 شمس آذر از زاویه دوربین فوتبالی\nhttps://footballi.net/video/1079977/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-2-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 576 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 869
       }
     },
     "updated_at": 1796504693.2872279,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "38BC6088140B"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
