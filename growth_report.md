@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-05 → 2026-12-03
 - Tracked videos: 264
 - Queue size: 0
-- Uploads today: 9
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,9 +24,9 @@
 - Telegram review, 93 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 8.
-- Sent 0 replies, removed 1 comments, and kept 7 without a reply.
-- 60 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 3 new comments; reviewed 13.
+- Sent 2 replies, removed 0 comments, and kept 11 without a reply.
+- 50 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -40,7 +40,7 @@
 | POSHTE_KHAT | 6 | 935 | 1782.0 | 5 |
 
 ## Uploads today
-- Regular long videos: 9; Shorts: 0; priority uploads: 0.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
@@ -48,18 +48,18 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-03 | Revision: 587a38abe48605eb
-- Updated profiles: none
+- Updated profiles: main
 - Candidates with an Analytics adjustment: 0
-- main: 49 mature samples, preferred Tehran times: 16:30
+- main: 49 mature samples, preferred Tehran times: 16:00
 - short: 41 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-06
-- Public uploads indexed: 226 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 16 | Unverified format: 57 | Full inventory reviewed: yes
-- Memberships still to check or add: 2
+- Mode: auto | Status: deferred (YouTube HTTP 404) | Tehran date: 2026-12-07
+- Public uploads indexed: 226 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
+- Memberships still to check or add: unknown
 - Additions today: 0 (0 archive, 0 new)
-- Additions this week: 10 archive, 1 new
-- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=40E9FMxCkTs), [Video](https://www.youtube.com/watch?v=6Ku2za1Gjdg), [Video](https://www.youtube.com/watch?v=9WbS0V7JJJU)
+- Additions this week: 0 archive, 0 new
+- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=40E9FMxCkTs), [Video](https://www.youtube.com/watch?v=6Ku2za1Gjdg)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 6 related videos
