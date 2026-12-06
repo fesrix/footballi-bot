@@ -24,10 +24,11 @@ jobs:
         run: |
           python -u - <<'PY'
           import json, os, time
+          from datetime import datetime, timezone
           from urllib.parse import urlsplit
           import requests
           from comment_manager import COMMENT_PROMPT, _parse_ai_json, validated_decision, grounded_reply
-          from comment_context import intent_of, possible_irony
+          from comment_context import intent_of, possible_irony, evidence_prompt
 
           examples = [
               "دمتون گرم، گزارش خیلی خوبی بود",
@@ -45,6 +46,10 @@ jobs:
                         reply_only=False, can_reply=True, intent=intent_of(t),
                         possible_irony=possible_irony(t), evidence=[])
                    for i, t in enumerate(examples)]
+          fact = {"id": "test-match", "kind": "result", "home": "پرسپولیس", "away": "سپاهان",
+                  "score": (3, 1), "penalties": None, "at": datetime.now(timezone.utc),
+                  "source": "https://example.invalid/synthetic-match"}
+          cases[2]["evidence"] = [evidence_prompt(fact)]
           arvan = os.getenv("ARVAN_BASE_URL", "").rstrip("/")
           parts = urlsplit(arvan)
           if parts.scheme != "https" or parts.netloc != "ai.najafivip.ir" or parts.path != "/v1":
@@ -101,17 +106,18 @@ jobs:
                            if validated_decision(parsed.get(str(item["index"]))) is not None]
                   unexpected_deletes = sum(validated_decision(d)[0] == "DELETE" for item, d in valid)
                   reply_candidates = [(item, d) for item, d in valid if validated_decision(d)[0] == "REPLY"]
-                  grounded = sum(bool(grounded_reply(d, {"text": item["comment_text"], "video_title": title,
-                           "evidence": [], "can_reply": True})[0]) for item, d in reply_candidates)
+                  outputs = {item["index"]: grounded_reply(d, {"text": item["comment_text"],
+                             "video_title": title, "evidence": [fact] if item["index"] == 2 else [],
+                             "can_reply": True})[0] for item, d in reply_candidates}
+                  grounded = sum(bool(value) for value in outputs.values())
+                  expected = "نتیجهٔ ثبت‌شده: پرسپولیس ۳، سپاهان ۱."
+                  print(prefix, f"exact_synthetic_score={outputs.get(2) == expected}")
                   print(prefix, f"HTTP 200; {elapsed:.1f}s; finish={finish}; text_present={bool(raw)}; "
                         f"parsed={len(parsed)}; valid={len(valid)}/{len(batch)}; "
                         f"unexpected_delete={unexpected_deletes}; grounded_replies={grounded}/{len(reply_candidates)}")
               except Exception as exc:
                   print(prefix, f"{type(exc).__name__}; {time.monotonic() - start:.1f}s")
 
-          run("Gemini", "gemini-2.5-flash-lite", cases[:1])
-          for count in (1, 8):
-              for provider, model in (("Gemini", "gemini-3.5-flash-lite"),
-                                      ("Arvan", "GPT-4o-mini"), ("Arvan", "GPT-4.1-Nano")):
-                  run(provider, model, cases[:count])
+          run("Gemini", "gemini-3.5-flash-lite", cases)
+          run("Gemini", "gemini-3.5-flash-lite", cases)
           PY
