@@ -18,7 +18,7 @@
 
 ## Last run
 
-- New web candidates: 0
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 6 | New or edited comments reviewed: 9 | Rechecked: 0
-- Kept without reply: 8 | Replied: 1 | Removed: 0
-- In queue: 30 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 1 | Retried: 1 | Deferred: none
-- Archive pages processed: 3 | Read quota: 471 | Write quota: 2400
+- Discovered: 9 | New or edited comments reviewed: 17 | Rechecked: 0
+- Kept without reply: 16 | Replied: 0 | Removed: 1
+- In queue: 22 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 0 | Retried: 0 | Deferred: none
+- Archive pages processed: 3 | Read quota: 484 | Write quota: 2450
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
