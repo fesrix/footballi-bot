@@ -1,16 +1,16 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-04 → 2026-12-02
-- Tracked videos: 256
-- Queue size: 1
-- Uploads today: 1
+- Tracked videos: 257
+- Queue size: 0
+- Uploads today: 2
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 71 | 220576 | 78532.0 | 373 |
-| VIDEO | 152 | 103782 | 199500.0 | 262 |
+| VIDEO | 153 | 103782 | 199500.0 | 262 |
 | SUMMARY | 19 | 43386 | 155706.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3734 | 10271.0 | 12 |
@@ -18,11 +18,11 @@
 
 ## Last run
 
-- New web candidates: 3
+- New web candidates: 1
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 1 main, 0 Shorts, 0 priority highlights
+- Published today by format: 2 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
 - Telegram cards sent: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 6 | New or edited comments reviewed: 0 | Rechecked: 0
+- Discovered: 2 | New or edited comments reviewed: 0 | Rechecked: 0
 - Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 44 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- In queue: 46 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
 - Errors: 0 | Retried: 0 | Deferred: daily_write_budget
-- Archive pages processed: 2 | Read quota: 551 | Write quota: 2500
+- Archive pages processed: 3 | Read quota: 557 | Write quota: 2500
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-02 | Revision: 13006cd31f3e2785
@@ -51,7 +51,7 @@
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-06
-- Public uploads indexed: 218 | Awaiting classification: 1 | Reviewed against archive decisions: 153 | Ambiguous: 16 | Unverified format: 57 | Full inventory reviewed: yes
+- Public uploads indexed: 219 | Awaiting classification: 1 | Reviewed against archive decisions: 153 | Ambiguous: 16 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 1 new
@@ -68,7 +68,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 27 related videos
-- باشگاه ملوان · 10 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=2wR4RF-hok4), [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=GMC-8M9oxyk)
+- باشگاه ملوان · 11 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=2wR4RF-hok4), [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=GMC-8M9oxyk)
 - باشگاه صنعت نفت · 9 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - مصاحبه | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk), [Video](https://www.youtube.com/watch?v=vYkdhCcuYK8)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
