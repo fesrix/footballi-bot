@@ -1,16 +1,16 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-05 → 2026-12-03
-- Tracked videos: 263
-- Queue size: 1
-- Uploads today: 8
+- Tracked videos: 264
+- Queue size: 0
+- Uploads today: 9
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 71 | 289679 | 97518.0 | 421 |
-| VIDEO | 159 | 112882 | 214241.0 | 276 |
+| VIDEO | 160 | 112882 | 214241.0 | 276 |
 | SUMMARY | 19 | 43455 | 155862.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3743 | 10288.0 | 12 |
@@ -18,11 +18,11 @@
 
 ## Last run
 
-- New web candidates: 2
+- New web candidates: 3
 - New Instagram candidates: 0
 - Rejections: {}
 - Published this run: 0 main, 0 Shorts, 0 priority highlights
-- Published today by format: 8 main, 0 Shorts, 0 priority highlights
+- Published today by format: 9 main, 0 Shorts, 0 priority highlights
 
 ## Publication routes
 - Telegram cards sent: 0
@@ -36,11 +36,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Comment review
-- Discovered: 5 | New or edited comments reviewed: 0 | Rechecked: 0
-- Kept without reply: 0 | Replied: 0 | Removed: 0
-- In queue: 63 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
-- Errors: 16 | Retried: 16 | Deferred: ai_unavailable
-- Archive pages processed: 3 | Read quota: 238 | Write quota: 400
+- Discovered: 6 | New or edited comments reviewed: 10 | Rechecked: 0
+- Kept without reply: 7 | Replied: 0 | Removed: 3
+- In queue: 59 | Recheck items queued: 0 | Replies queued: 0 | Threads awaiting a reply scan: 0
+- Errors: 20 | Retried: 20 | Deferred: none
+- Archive pages processed: 3 | Read quota: 255 | Write quota: 550
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-03 | Revision: 587a38abe48605eb
@@ -50,8 +50,8 @@
 - short: 41 mature samples, preferred Tehran times: default
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-06
-- Public uploads indexed: 225 | Awaiting classification: 1 | Reviewed against archive decisions: 153 | Ambiguous: 16 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-06
+- Public uploads indexed: 226 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 16 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 10 archive, 1 new
