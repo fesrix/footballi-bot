@@ -965,7 +965,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1080271,
+      "published_at": null,
+      "discovered_at": 1796659026.5589252,
+      "url": "https://footballi.net/video/1080271/%D9%81%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DB%8C%D8%AD%DB%8C%DB%8C-%DA%AF%D9%84-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%DA%AF%D9%84%D9%87-%D8%AF%D8%A7%D8%B1%D9%85",
+      "title": "فدایی: از یحیی گل‌محمدی گله‌ دارم!",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,نیروی زمینی,محمد فدایی,بعثت کرمانشاه",
+      "source_editorial_description": "نشست خبری محمد فدایی سرمربی تیم نیروی زمینی بعد از بازی با بعثت کرمانشاه",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-4bcd3e10-07f4-43c0-bda6-b4d050a7a495.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/gqOq37JAesrehnRd23BgFs7EOQxM127YR8YsOUD9.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080271/%D9%81%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DB%8C%D8%AD%DB%8C%DB%8C-%DA%AF%D9%84-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%DA%AF%D9%84%D9%87-%D8%AF%D8%A7%D8%B1%D9%85",
+      "category": "VIDEO",
+      "is_short": false,
+      "learning_factor": 1,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "source_published_at": null,
+      "rights_status": "",
+      "content_type": "video",
+      "discovery_timestamp": 1796659042.0655751,
+      "attempt_count": 1,
+      "verified_is_short": false,
+      "duration_seconds": 353.587,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 353.587,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2706,7 +2753,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080278,
+  "max_seen_video_id": 1080283,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -49850,13 +49897,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T19:02:43.725116+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-07T15:57:04.399629+00:00",
+    "new_web_candidates": 20,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -49873,24 +49918,6 @@
     "learning": {
       "revision": "6c35ef17896b40e4",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 94,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 212,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -60441,6 +60468,10 @@
   },
   "last_successful_run_slot": 998143,
   "footballi_recent_publications": {
+    "1080283": 1796659017.0308425,
+    "1080282": 1796659017.0308425,
+    "1080281": 1796659017.0308425,
+    "1080279": 1796659017.0308425,
     "1080278": 1796657482.433608,
     "1080277": 1796657482.433608,
     "1080276": 1796657482.433608,
@@ -60536,11 +60567,7 @@
     "1080063": 1796563053.0380454,
     "1080061": 1796563053.0380454,
     "1080060": 1796562086.3533351,
-    "1080058": 1796562086.3533351,
-    "1080053": 1796560268.4245687,
-    "1080051": 1796560268.4245687,
-    "1080047": 1796560268.4245687,
-    "1080044": 1796560268.4245687
+    "1080058": 1796562086.3533351
   },
   "live_fixtures": {
     "fixtures": [
@@ -60552,7 +60579,7 @@
         "kickoff_at": "2026-12-08T01:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60563,7 +60590,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60574,7 +60601,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60585,7 +60612,7 @@
         "kickoff_at": "2026-12-07T18:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60596,7 +60623,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60607,7 +60634,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60618,7 +60645,7 @@
         "kickoff_at": "2026-12-07T19:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60629,7 +60656,7 @@
         "kickoff_at": "2026-12-07T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60638,9 +60665,9 @@
         "away_team": "هوادار",
         "competition": "جام آزادگان",
         "kickoff_at": "2026-12-07T20:45:00+03:30",
-        "status": "scheduled",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60649,9 +60676,9 @@
         "away_team": "تراکتور",
         "competition": "لیگ نخبگان آسیا",
         "kickoff_at": "2026-12-07T19:30:00+03:30",
-        "status": "live",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       },
       {
@@ -60662,16 +60689,128 @@
         "kickoff_at": "2026-12-07T21:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+        "fetched_at": "2026-12-07T19:25:45.787295+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-07T19:00:53.413818+03:30",
+    "fetched_at": "2026-12-07T19:25:45.787295+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080283,
+      "published_at": null,
+      "discovered_at": 1796659017.276633,
+      "url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
+      "title": "گفت و گو با هواداران استقلال در مرز ایران و عراق",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,ایران,عراق",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-8129ae90-e70e-4c95-85b7-01cb81181a22.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/h9NGO4I1cQocHxP0ilzFsVJ1tw2y5uB1pHxTMJZQ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
+      "source_published_at": null,
+      "source_first_seen_at": 1796659017.0308425,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796659017.2766664,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080282,
+      "published_at": null,
+      "discovered_at": 1796659017.647014,
+      "url": "https://footballi.net/video/1080282/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%DB%B1%DB%B7-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B1%D8%A7%D9%87%D9%86-%DB%8C%D8%A7%D8%B3%D8%B1-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C",
+      "title": "ماجرای هزینه ۱۷ میلیون تومانی برای پیراهن یاسر آسانی",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | استقلال,نفتچی,لیگ نخبگان آسیا,هواداران استقلال",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-54394377-9ddb-471f-a442-79e4bea70ae3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/xuw8m4smZsqKNsRKEKo4ZbhkBlDPDWpMVW9LRXy6.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080282/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%DB%B1%DB%B7-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B1%D8%A7%D9%87%D9%86-%DB%8C%D8%A7%D8%B3%D8%B1-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796659017.0308425,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796659017.6470516,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080281,
+      "published_at": null,
+      "discovered_at": 1796659017.8958273,
+      "url": "https://footballi.net/video/1080281/%D8%B4%D9%88%D8%AA-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AA%DB%8C%D8%B1-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D9%BE%D8%A7%D8%AE%D8%AA%D8%A7%DA%A9%D9%88%D8%B1-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF",
+      "title": "شوت حسین‌زاده برای دومین بار به تیر دروازه پاختاکور برخورد کرد",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | پاختاکور,تراکتور,امیرحسین حسین‌زاده,لیگ نخبگان آسیا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-3f6925f2-05c2-4ce8-8ed6-8204bcc43901.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/54P4NIOIJUFcnmlF3M8Wk9MhMzHELwsUDLihF6tk.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080281/%D8%B4%D9%88%D8%AA-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1-%D8%A8%D9%87-%D8%AA%DB%8C%D8%B1-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D9%BE%D8%A7%D8%AE%D8%AA%D8%A7%DA%A9%D9%88%D8%B1-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796659017.0308425,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796659017.8958614,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080279,
+      "published_at": null,
+      "discovered_at": 1796659018.1505098,
+      "url": "https://footballi.net/video/1080279/%D8%B4%D9%88%D8%AA-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AA%DB%8C%D8%B1-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D9%BE%D8%A7%D8%AE%D8%AA%D8%A7%DA%A9%D9%88%D8%B1-%D8%B1%D8%A7-%D9%84%D8%B1%D8%B2%D8%A7%D9%86%D8%AF",
+      "title": "شوت امیرحسین حسین‌زاده تیر دروازه پاختاکور را لرزاند",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | پاختاکور,تراکتور,امیرحسین حسین‌زاده,لیگ نخبگان آسیا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-8e282e8d-1dd4-4135-bad4-aef032e11598.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/EocLjYec5mIjpPpVqZ5q1bvpAlNdLQWR8dvQTMWW.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080279/%D8%B4%D9%88%D8%AA-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AA%DB%8C%D8%B1-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D9%BE%D8%A7%D8%AE%D8%AA%D8%A7%DA%A9%D9%88%D8%B1-%D8%B1%D8%A7-%D9%84%D8%B1%D8%B2%D8%A7%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796659017.0308425,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796659018.1505475,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1080276,
       "published_at": null,
@@ -73386,19 +73525,32 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=_aLFBmva0UQ",
         "video_id": "_aLFBmva0UQ"
+      },
+      "footballi:1080271": {
+        "status": "upload_uncertain",
+        "preview": false,
+        "button_id": "8d95b00504ee91dd6b0ed62d3ce73078",
+        "generation": 1,
+        "sha256": "40e77456a1ee7cdc7fa23435ebcb824b9c8e197ec7ff4378ec3bda753c884d35",
+        "evidence": "The reviewer supplied the exact official source link.",
+        "card": "پیشنهاد انتشار\nفدایی: از یحیی گل‌محمدی گله‌ دارم!\nhttps://footballi.net/video/1080271/%D9%81%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DB%8C%D8%AD%DB%8C%DB%8C-%DA%AF%D9%84-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%DA%AF%D9%84%D9%87-%D8%AF%D8%A7%D8%B1%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 354 ثانیه | 1920×1080\nدلیل پیشنهاد: The reviewer supplied the exact official source link.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "request_message_id": 960,
+        "decided_at": "2026-12-07T15:57:21.667703+00:00",
+        "approval": {
+          "sha256": "40e77456a1ee7cdc7fa23435ebcb824b9c8e197ec7ff4378ec3bda753c884d35",
+          "production_evidence": "An authorized Footballi reviewer confirmed by submitting a direct Footballi URL as a publishing request that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. The reviewer supplied the exact official source link.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "manual_link"
+        },
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796658941.5697198,
     "keyboard_codes": [],
-    "receipts": {
-      "960": "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."
-    },
-    "link_requests": {
-      "footballi:1080271": {
-        "url": "https://footballi.net/video/1080271/%D9%81%D8%AF%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DB%8C%D8%AD%DB%8C%DB%8C-%DA%AF%D9%84-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%DA%AF%D9%84%D9%87-%D8%AF%D8%A7%D8%B1%D9%85",
-        "message_id": 960
-      }
-    },
+    "receipts": {},
+    "link_requests": {},
     "keyboard_waiting": 0
   },
   "originals_exclusions": {
@@ -74585,7 +74737,22 @@
     "footballi:1080180": "excluded_content",
     "footballi:1080176": "excluded_content",
     "footballi:1080175": "excluded_content",
-    "footballi:1080222": "excluded_content"
+    "footballi:1080222": "excluded_content",
+    "footballi:1080278": "excluded_content",
+    "footballi:1080277": "excluded_content",
+    "footballi:1080270": "excluded_content",
+    "footballi:1080268": "excluded_content",
+    "footballi:1080267": "excluded_content",
+    "footballi:1080261": "excluded_content",
+    "footballi:1080260": "excluded_content",
+    "footballi:1080259": "excluded_content",
+    "footballi:1080255": "excluded_content",
+    "footballi:1080254": "excluded_content",
+    "footballi:1080253": "excluded_content",
+    "footballi:1080252": "excluded_content",
+    "footballi:1080186": "excluded_content",
+    "footballi:1080185": "excluded_content",
+    "footballi:1080182": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
