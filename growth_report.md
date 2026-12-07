@@ -24,9 +24,9 @@
 - Telegram review, 94 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 2 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 1 new comments; reviewed 3.
+- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -44,7 +44,7 @@
 - Regular long videos: 1; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 15
+- Fixture source: ok | Iranian fixtures: 13
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
