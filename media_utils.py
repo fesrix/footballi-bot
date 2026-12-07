@@ -108,7 +108,7 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
     partial_path = dest_path + ".part"
     try:
         started = time.monotonic()
-        headers = {**HEADERS, "Referer": referer} if referer else HEADERS
+        headers = {**HEADERS, "Referer": requests.utils.requote_uri(referer)} if referer else HEADERS
         with requests.get(clean_u, headers=headers, stream=True,
                           timeout=(min(10, max_seconds), min(30, max_seconds))) as r:
             r.raise_for_status()
