@@ -16,7 +16,7 @@ from programme_hold import blocked_programme, _text_values
 APPROVALS = Path(__file__).with_name("approved_originals.json")
 ARCHIVED_REASONS = {"excluded_content", "excluded_programme"}
 OWNER_REVIEW = object()
-EDITORIAL_REVIEW_MIGRATION = 2
+EDITORIAL_REVIEW_MIGRATION = 3
 FOOTBALLI_DEFAULT_KEYWORDS = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
 EDITORIAL_TOPICS = (
     ("fan", r"هوادار(?:ان|ی)?|تماشاگر(?:ان)?|روی سکوها|جو ورزشگاه|روی سکو"),
@@ -34,7 +34,22 @@ CLIP_TITLE = re.compile(
 )
 
 
-def editorial_review_topic(candidate):
+PRESS_DESCRIPTION = re.compile(r"^(?:ویدیو[:：]\s*)?(?:نشست خبری|کنفرانس خبری)(?!\w)")
+FLOWER_SURNAME = re.compile(r"(?<!\w)گل[\s-]*محمدی(?!\w)")
+
+
+def source_press_conference(candidate):
+    """Recognize only a clear press conference in the official detail body."""
+    from scrapers import normalize_persian
+
+    key = source_key(candidate.get("source_url") or candidate.get("url"))
+    description = candidate.get("source_editorial_description")
+    return bool(key.startswith("footballi:") and candidate.get("exact_mp4") is True
+                and isinstance(description, str)
+                and PRESS_DESCRIPTION.search(normalize_persian(description)))
+
+
+def editorial_review_topic(candidate, *, title_only=False):
     from scrapers import normalize_persian
 
     title = normalize_persian(candidate.get("title") or candidate.get("source_title") or "").casefold()
@@ -44,7 +59,11 @@ def editorial_review_topic(candidate):
         signal = re.search(rf"(?<!\w)(?:{pattern})(?!\w)", title)
         if signal and (clip is None or signal.start() < clip.start()):
             matches.append((signal.start(), topic))
-    return min(matches)[1] if matches else ""
+    if matches:
+        return min(matches)[1]
+    if not title_only and not clip and source_press_conference(candidate):
+        return "interview"
+    return ""
 
 
 def originals_only():
@@ -125,6 +144,16 @@ def prohibited(candidate, *extra):
     if blocked_programme(fields, *extra, force=True):
         return "excluded_programme"
     if editorial:
+        if source_press_conference(candidate) and not editorial_review_topic(candidate, title_only=True):
+            # The body can establish the format, not excuse a clip title or
+            # real footage indicators. Avoid treating Golmohammadi as a goal.
+            title = normalize_persian(candidate.get("title") or candidate.get("source_title") or "").casefold()
+            description = normalize_persian(candidate["source_editorial_description"]).casefold()
+            if (is_match_broadcast_footage(FLOWER_SURNAME.sub("گلمحمدی", title))
+                    or CLIP_TITLE.search(description)
+                    or any(is_match_broadcast_footage(normalize_persian(value).casefold())
+                           for value in _text_values(review_source_tags(candidate)))):
+                return "excluded_content"
         if any(EXPLICIT_BROADCAST.search(re.sub(r"[-_/]", " ", normalize_persian(unquote(value)).casefold()))
                for value in _text_values((fields, extra))):
             return "excluded_content"
@@ -184,7 +213,7 @@ def admission(candidate, approvals):
 def audit_with_ai(candidate, final, evidence, *, screening=False):
     key = os.getenv("GEMINI_API_KEY", "").strip()
     fallback_key = os.getenv("ARVAN_API_KEY", "").strip()
-    payload = {k: candidate[k] for k in ("title", "description", "source_tags", "source_metadata") if k in candidate}
+    payload = {k: candidate[k] for k in ("title", "description", "source_editorial_description", "source_tags", "source_metadata") if k in candidate}
     if "source_tags" in payload:
         payload["source_tags"] = review_source_tags(candidate)
     payload.update(final=final, production_evidence=evidence)
