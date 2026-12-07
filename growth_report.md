@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-06 → 2026-12-04
-- Tracked videos: 276
+- Tracked videos: 277
 - Queue size: 0
-- Uploads today: 12
+- Uploads today: 13
 
 ## This run at a glance
 
@@ -14,26 +14,27 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 6 new website candidates and 0 new Instagram candidates.
+- Found 4 new website candidates and 0 new Instagram candidates.
 - Published 1 videos.
-- 1 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- 0 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 5 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
-- Telegram review, 224 videos: The file did not pass the video quality or format checks.
-- Telegram review, 96 videos: Declined during Telegram review.
+- Telegram review, 226 videos: The file did not pass the video quality or format checks.
+- Telegram review, 97 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
+- Found 1 new comments; reviewed 0.
 - Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- 1 still in the queue; 1 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 73 | 350989 | 114885.0 | 474 |
-| VIDEO | 169 | 145008 | 291532.0 | 360 |
+| VIDEO | 170 | 145008 | 291532.0 | 360 |
 | SUMMARY | 19 | 43511 | 155977.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3762 | 10328.0 | 12 |
@@ -41,13 +42,13 @@
 | UNKNOWN | 1 | 558 | 116.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 8; Shorts: 1; priority uploads: 2.
+- Regular long videos: 9; Shorts: 1; priority uploads: 3.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open 2uuCZwb1aVc in Studio](https://studio.youtube.com/video/2uuCZwb1aVc/editor)
+- [Open y6hWxDNKLpw in Studio](https://studio.youtube.com/video/y6hWxDNKLpw/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 9
@@ -59,12 +60,12 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 55 mature samples, preferred Tehran times: 16:00
 - short: 48 mature samples, preferred Tehran times: 18:00
-- Published at 22:05 Tehran | Title style: direct | Queue factor: 1
+- Published at 22:33 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07
-- Public uploads indexed: 237 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
-- Memberships still to check or add: 20
+- Public uploads indexed: 239 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
+- Memberships still to check or add: 22
 - Additions today: 6 (1 archive, 5 new)
 - Additions this week: 1 archive, 5 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=40E9FMxCkTs), [Video](https://www.youtube.com/watch?v=6Ku2za1Gjdg)
@@ -79,9 +80,9 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 7 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 12 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 13 related videos
 - باشگاه صنعت نفت · 9 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
-- مصاحبه | باشگاه استقلال · 5 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=NhVLb_lqlFc), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk)
+- مصاحبه | باشگاه استقلال · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=NhVLb_lqlFc), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه استقلال خوزستان · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
