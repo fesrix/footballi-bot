@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-06 → 2026-12-04
-- Tracked videos: 268
+- Tracked videos: 269
 - Queue size: 0
 - Uploads today: 4
 
@@ -14,13 +14,13 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
-- Telegram review, 215 videos: The file did not pass the video quality or format checks.
+- Telegram review, 216 videos: The file did not pass the video quality or format checks.
 - Telegram review, 94 videos: Declined during Telegram review.
 
 ### Comments
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 71 | 350989 | 114885.0 | 474 |
-| VIDEO | 163 | 145008 | 291532.0 | 360 |
+| VIDEO | 164 | 145008 | 291532.0 | 360 |
 | SUMMARY | 19 | 43511 | 155977.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3762 | 10328.0 | 12 |
@@ -42,12 +42,6 @@
 
 ## Uploads today
 - Regular long videos: 4; Shorts: 0; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open NhVLb_lqlFc in Studio](https://studio.youtube.com/video/NhVLb_lqlFc/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 11
@@ -59,7 +53,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 55 mature samples, preferred Tehran times: 16:00
 - short: 48 mature samples, preferred Tehran times: 18:00
-- Published at 19:53 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07

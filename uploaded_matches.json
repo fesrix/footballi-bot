@@ -49971,7 +49971,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T16:31:21.096863+00:00",
+    "finished_at": "2026-12-07T20:01:55.126080+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -49992,6 +49992,24 @@
     "learning": {
       "revision": "6c35ef17896b40e4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 94,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 216,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -60535,7 +60553,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 156,
+      "read": 160,
       "write": 50,
       "moderation_write": 0
     },
@@ -60549,22 +60567,22 @@
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 156,
+      "read_units": 160,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1VVFYZE9WRWwzVGtSbk1FMUVWWE5OVkdNMVRrUlJNVTFFUVRGTmFrRXdUMFJSZDA1VGQybFdWMlEyWVVSc1RHUlVUblZXVlRBelZWZDRTVk5GVGsxVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IwOVZkREZOTWpWV1ZGUmtVbUpGYUVsUk1IaFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998144,
+  "last_successful_run_slot": 998145,
   "footballi_recent_publications": {
     "1080290": 1796661079.7872496,
     "1080289": 1796661079.7872496,
@@ -73712,14 +73730,17 @@
         "generation": 1,
         "sha256": "db3ca140f260e633a30630e0e053b84e16194718897d92d349ecb6f9a459fa2b",
         "evidence": "⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nوحید کلهر: تیم بعثت خیلی دیر بسته شد\nhttps://footballi.net/video/1080290/%D9%88%D8%AD%DB%8C%D8%AF-%DA%A9%D9%84%D9%87%D8%B1-%D8%AA%DB%8C%D9%85-%D8%A8%D8%B9%D8%AB%D8%AA-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AF%DB%8C%D8%B1-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 258 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nوحید کلهر: تیم بعثت خیلی دیر بسته شد\nhttps://footballi.net/video/1080290/%D9%88%D8%AD%DB%8C%D8%AF-%DA%A9%D9%84%D9%87%D8%B1-%D8%AA%DB%8C%D9%85-%D8%A8%D8%B9%D8%AB%D8%AA-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AF%DB%8C%D8%B1-%D8%A8%D8%B3%D8%AA%D9%87-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 258 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 969
       }
     },
     "updated_at": 1796660460.5099864,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "04467090FA18"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -78069,7 +78090,7 @@
       },
       "NhVLb_lqlFc": {
         "title": "گفت و گو با هواداران استقلال در مرز ایران و عراق",
-        "published_at": "2026-12-07T16:23:49Z",
+        "published_at": "2026-12-07T16:24:31Z",
         "generation": 1,
         "signature": "2664d8b7f6dce46c6c6417b475d87be14fea1aa35fafb6ab45ed6a8c8366a4b0",
         "checked_day": "2026-12-07",
