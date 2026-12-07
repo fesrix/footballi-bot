@@ -967,7 +967,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1080283,
+      "published_at": null,
+      "discovered_at": 1796660492.38224,
+      "url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
+      "title": "گفت و گو با هواداران استقلال در مرز ایران و عراق",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,استقلال,ایران,عراق",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-8129ae90-e70e-4c95-85b7-01cb81181a22.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/h9NGO4I1cQocHxP0ilzFsVJ1tw2y5uB1pHxTMJZQ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
+      "category": "VIDEO",
+      "is_short": false,
+      "learning_factor": 1,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "source_published_at": null,
+      "rights_status": "",
+      "content_type": "video",
+      "discovery_timestamp": 1796660563.4649427,
+      "attempt_count": 1,
+      "verified_is_short": false,
+      "duration_seconds": 379.746,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 379.746,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -49910,8 +49957,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T19:49:19.656386+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-07T16:21:30.890198+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -49931,24 +49978,6 @@
     "learning": {
       "revision": "6c35ef17896b40e4",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 94,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 215,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 3,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796499526.348063,
@@ -60634,7 +60663,7 @@
         "kickoff_at": "2026-12-08T01:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60645,7 +60674,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60656,7 +60685,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60667,7 +60696,7 @@
         "kickoff_at": "2026-12-07T18:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60678,7 +60707,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60689,7 +60718,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60700,7 +60729,7 @@
         "kickoff_at": "2026-12-07T19:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60711,7 +60740,7 @@
         "kickoff_at": "2026-12-07T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60722,7 +60751,7 @@
         "kickoff_at": "2026-12-07T20:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60733,7 +60762,7 @@
         "kickoff_at": "2026-12-07T21:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       },
       {
@@ -60744,46 +60773,16 @@
         "kickoff_at": "2026-12-07T21:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+        "fetched_at": "2026-12-07T19:51:04.739312+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-07T19:48:47.334194+03:30",
+    "fetched_at": "2026-12-07T19:51:04.739312+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1080283,
-      "published_at": null,
-      "discovered_at": 1796659017.276633,
-      "url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
-      "title": "گفت و گو با هواداران استقلال در مرز ایران و عراق",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,ایران,عراق",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-8129ae90-e70e-4c95-85b7-01cb81181a22.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/h9NGO4I1cQocHxP0ilzFsVJ1tw2y5uB1pHxTMJZQ.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
-      "source_published_at": null,
-      "source_first_seen_at": 1796659017.0308425,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796659017.2766664,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "next_media_attempt": 1796660487.7806828
-    },
     {
       "video_id": 1080282,
       "published_at": null,
@@ -73608,20 +73607,37 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=axXUN9OTHWw",
         "video_id": "axXUN9OTHWw"
+      },
+      "footballi:1080283": {
+        "status": "upload_uncertain",
+        "preview": false,
+        "button_id": "089a328bb6a7448d0e82842cb4e2a8cf",
+        "generation": 1,
+        "sha256": "379a91b49908c4fd862892d5c43147e3c8b85e88cd0a0120812b772c7028068c",
+        "evidence": "The reviewer requested a one-file exception to optional publishing filters.",
+        "card": "پیشنهاد انتشار\nگفت و گو با هواداران استقلال در مرز ایران و عراق\nhttps://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 380 ثانیه | 1920×1080\nدلیل پیشنهاد: The reviewer requested a one-file exception to optional publishing filters.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "request_message_id": 966,
+        "decided_at": "2026-12-07T16:22:43.184240+00:00",
+        "approval": {
+          "sha256": "379a91b49908c4fd862892d5c43147e3c8b85e88cd0a0120812b772c7028068c",
+          "production_evidence": "An authorized Footballi reviewer confirmed by submitting a direct Footballi URL as a publishing request that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. The reviewer requested a one-file exception to optional publishing filters.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "manual_link",
+          "force": {
+            "url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-8129ae90-e70e-4c95-85b7-01cb81181a22.mp4",
+            "sha256": "379a91b49908c4fd862892d5c43147e3c8b85e88cd0a0120812b772c7028068c",
+            "retry_rejected_file": false
+          }
+        },
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796660460.5099864,
     "keyboard_codes": [],
-    "receipts": {
-      "966": "درخواست انتشار مستقیم ثبت شد. سلامت و تطابق فایل، حق انتشار و تکراری نبودن بررسی می‌شود."
-    },
-    "link_requests": {
-      "footballi:1080283": {
-        "url": "https://footballi.net/video/1080283/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%B2-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%B9%D8%B1%D8%A7%D9%82",
-        "message_id": 966,
-        "force": true
-      }
-    },
+    "receipts": {},
+    "link_requests": {},
     "keyboard_waiting": 0
   },
   "originals_exclusions": {
