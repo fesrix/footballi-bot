@@ -101,7 +101,7 @@ def enhance_short_to_1080p(input_path, width, height):
     return input_path
 
 
-def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=180):
+def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=180, max_bytes=None):
     clean_u = sanitize_url(url)
     if not clean_u:
         return False
@@ -117,6 +117,9 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
                     if time.monotonic() - started > max_seconds:
                         raise TimeoutError("Download time budget exceeded")
                     if chunk:
+                        if max_bytes is not None and f.tell() + len(chunk) > max_bytes:
+                            print("[WARN] Media download exceeded the byte limit.")
+                            return False
                         f.write(chunk)
         if os.path.getsize(partial_path) <= min_bytes:
             return False
