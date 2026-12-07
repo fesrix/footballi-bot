@@ -624,16 +624,24 @@ def browser_discover_links(max_pages: int = 6) -> list:
     return discovered_urls
 
 
-def exact_footballi_mp4(soup, video_id: int) -> str:
-    """Read media from this video's detail record, never from nearby recommendations."""
+def footballi_detail_info(soup, video_id: int) -> dict:
+    """Return only the structured record belonging to the requested video."""
     node = soup.find("script", id="footballi-state")
     if not node or not node.string:
-        return ""
+        return {}
     try:
-        detail = json.loads(node.string)[f"news/{video_id}/video/details"]
-        info = detail["data"]["info"]
-        if info["news_id"] != video_id:
-            return ""
+        info = json.loads(node.string)[f"news/{video_id}/video/details"]["data"]["info"]
+        if isinstance(info, dict) and info.get("news_id") == video_id:
+            return info
+    except (KeyError, TypeError, ValueError):
+        pass
+    return {}
+
+
+def exact_footballi_mp4(soup, video_id: int) -> str:
+    """Read media from this video's detail record, never from nearby recommendations."""
+    info = footballi_detail_info(soup, video_id)
+    try:
         url = info["source_url"]
         parts = urlsplit(url)
         if (parts.scheme == "https" and parts.netloc in {
@@ -733,6 +741,13 @@ def extract_video_page_details(page_url: str, max_site_id: int = 0, session: req
     if og_desc and og_desc.get("content"):
         description = og_desc["content"].strip()
 
+    # Open Graph often contains a generic site blurb. Use the same-ID record
+    # for editorial evidence; do not use descriptions of related videos.
+    detail = footballi_detail_info(soup, video_id)
+    body = detail.get("body")
+    editorial_description = (BeautifulSoup(body, "html.parser").get_text(" ", strip=True)
+                             if isinstance(body, str) else "")
+
     source_tags = [
         tag["content"] for tag in soup.select(
             'meta[name="keywords"][content], meta[property="article:tag"][content], '
@@ -777,6 +792,7 @@ def extract_video_page_details(page_url: str, max_site_id: int = 0, session: req
         "url": page_url,
         "title": title,
         "description": description or title,
+        "source_editorial_description": editorial_description,
         "source_tags": source_tags,
         "mp4_url": mp4_url,
         "alternate_mp4_url": pick_highest_quality_mp4([url for url in variants if url != mp4_url]),
@@ -875,6 +891,7 @@ def crawl_footballi_videos(state: dict, max_new_candidates: int = 20, *, origina
             "url": details["url"],
             "title": details["title"],
             "description": details["description"],
+            "source_editorial_description": details.get("source_editorial_description", ""),
             "source_tags": details.get("source_tags", []),
             "mp4_url": details["mp4_url"],
             "alternate_mp4_url": details.get("alternate_mp4_url", ""),

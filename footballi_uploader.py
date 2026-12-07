@@ -453,6 +453,9 @@ def footballi_show(item):
 
 
 def trusted_episode(item, now):
+    if (originals.source_press_conference(item)
+            and not originals.editorial_review_topic(item, title_only=True)):
+        return ""  # The new description-only route always requires human review.
     key = telegram.source_id(item)
     metadata = item.get("source_metadata") or {}
     if not (key.startswith("footballi:") or (key.startswith("instagram:")
