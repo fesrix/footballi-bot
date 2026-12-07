@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-06 → 2026-12-04
 - Tracked videos: 269
 - Queue size: 0
-- Uploads today: 4
+- Uploads today: 5
 
 ## This run at a glance
 
@@ -14,13 +14,13 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 5 new website candidates and 2 new Instagram candidates.
+- Published 1 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 3 Telegram review cards.
+- Telegram review, 9 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
-- Telegram review, 216 videos: The file did not pass the video quality or format checks.
+- Telegram review, 217 videos: The file did not pass the video quality or format checks.
 - Telegram review, 94 videos: Declined during Telegram review.
 
 ### Comments
@@ -41,7 +41,13 @@
 | UNKNOWN | 1 | 558 | 116.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 4; Shorts: 0; priority uploads: 0.
+- Regular long videos: 5; Shorts: 0; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open DcfavBon_Z4 in Studio](https://studio.youtube.com/video/DcfavBon_Z4/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 11
@@ -53,10 +59,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 55 mature samples, preferred Tehran times: 16:00
 - short: 48 mature samples, preferred Tehran times: 18:00
+- Published at 20:24 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07
-- Public uploads indexed: 230 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
+- Public uploads indexed: 231 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 16
 - Additions today: 6 (1 archive, 5 new)
 - Additions this week: 1 archive, 5 new
