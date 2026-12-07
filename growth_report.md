@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-06 → 2026-12-04
 - Tracked videos: 276
-- Queue size: 1
-- Uploads today: 11
+- Queue size: 0
+- Uploads today: 12
 
 ## This run at a glance
 
@@ -14,15 +14,14 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 6 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 5 videos: Waiting for editorial approval.
+- Sent 2 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
-- Telegram review, 221 videos: The file did not pass the video quality or format checks.
+- Telegram review, 224 videos: The file did not pass the video quality or format checks.
 - Telegram review, 96 videos: Declined during Telegram review.
-- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
 - Found 0 new comments; reviewed 0.
@@ -44,8 +43,14 @@
 ## Uploads today
 - Regular long videos: 8; Shorts: 1; priority uploads: 2.
 
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open 2uuCZwb1aVc in Studio](https://studio.youtube.com/video/2uuCZwb1aVc/editor)
+
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 11
+- Fixture source: ok | Iranian fixtures: 9
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
@@ -54,6 +59,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 55 mature samples, preferred Tehran times: 16:00
 - short: 48 mature samples, preferred Tehran times: 18:00
+- Published at 22:05 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07
