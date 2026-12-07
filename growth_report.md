@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-05 → 2026-12-03
-- Tracked videos: 265
+- Analytics window: 2026-09-06 → 2026-12-04
+- Tracked videos: 266
 - Queue size: 0
 - Uploads today: 1
 
@@ -14,30 +14,32 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 5 videos: Waiting for editorial approval.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
-- Telegram review, 207 videos: The file did not pass the video quality or format checks.
+- Telegram review, 208 videos: The file did not pass the video quality or format checks.
 - Telegram review, 93 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
 - Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 1 comments, and kept 0 without a reply.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 71 | 289512 | 97514.0 | 421 |
-| VIDEO | 161 | 112864 | 214239.0 | 276 |
-| SUMMARY | 19 | 43451 | 155862.0 | 82 |
+| SHORTS | 71 | 350989 | 114885.0 | 474 |
+| VIDEO | 161 | 145008 | 291532.0 | 360 |
+| SUMMARY | 19 | 43511 | 155977.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3743 | 10288.0 | 12 |
-| POSHTE_KHAT | 6 | 935 | 1782.0 | 5 |
+| VIDEOCAST | 5 | 3762 | 10328.0 | 12 |
+| POSHTE_KHAT | 6 | 973 | 1862.0 | 5 |
+| UNKNOWN | 1 | 558 | 116.0 | 0 |
 
 ## Uploads today
 - Regular long videos: 1; Shorts: 0; priority uploads: 0.
@@ -47,11 +49,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-03 | Revision: 587a38abe48605eb
-- Updated profiles: none
+- Data through: 2026-12-04 | Revision: 68ff257cd2ca58bf
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 49 mature samples, preferred Tehran times: 16:00
-- short: 41 mature samples, preferred Tehran times: default
+- main: 52 mature samples, preferred Tehran times: 16:00
+- short: 43 mature samples, preferred Tehran times: default
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-07
@@ -77,8 +79,8 @@
 - مصاحبه | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk), [Video](https://www.youtube.com/watch?v=vYkdhCcuYK8)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - باشگاه استقلال خوزستان · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
+- باشگاه فولاد · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=RXK1XYqjl-A)
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
 - باشگاه شمس آذر · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=MW3dG4P4lqw), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8)
-- باشگاه نساجی · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=3KS9sLHcHO0), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=R2Uy8OtsuQM)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
 - [New public playlist](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 2026-12-07
