@@ -50509,7 +50509,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T21:01:25.138344+00:00",
+    "finished_at": "2026-12-08T00:32:18.022094+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -50530,6 +50530,24 @@
     "learning": {
       "revision": "6c35ef17896b40e4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 97,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 229,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796662957.884424,
@@ -61124,7 +61142,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 228,
+      "read": 234,
       "write": 100,
       "moderation_write": 0
     },
@@ -61144,16 +61162,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 228,
+      "read_units": 234,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU1VVVYZE5SR04zVFVSRk1FNXFUWE5OVkdNMVRtcEpNVTVFUVhkT2VrRjNUVlJSTWsxNWQybFdWMlEwWTBWTk0wOVlaRTlTTVZwUFltcEdURmt4YUc5YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2QxRjZZelZrTURWSVZtczFkVTFWZEdwWFIyaHJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTVUxcVFUQk5SRWw1VGxSRmVrMXFWWE5OVkdNMVRrUlZlVTFFVVhkTmFra3hUVlJOZVU1VGQybFdWMlEyVVd4c2JVMVZWVEJPZWs1R1ZXdEtURmt4VWxkalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ExZFhXWGhTVkZFelRUQldVMUZyZEdwV1JscDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998153,
+  "last_successful_run_slot": 998154,
   "footballi_recent_publications": {
     "1080381": 1796677281.6759207,
     "1080379": 1796677281.6759207,
@@ -74841,14 +74859,17 @@
         "generation": 1,
         "sha256": "6dd6933b8f6481d5b04a8bbf52e2b9bf4c7521a4e02ee587bb1b510047dcb56b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری استقلال - نفتچی با غلامرضا جباری\nhttps://footballi.net/video/1080376/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 203 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری استقلال - نفتچی با غلامرضا جباری\nhttps://footballi.net/video/1080376/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 203 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1013
       }
     },
     "updated_at": 1796670059.8873281,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "718E873651DA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -76285,7 +76306,7 @@
         }
       ],
       "queued": 2,
-      "verified_missing": 5,
+      "verified_missing": 0,
       "missing_examples": [],
       "added_today": 5,
       "archive_added_today": 5,
