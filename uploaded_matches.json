@@ -50555,7 +50555,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T21:18:32.771497+00:00",
+    "finished_at": "2026-12-08T00:49:59.018287+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -50585,7 +50585,25 @@
     },
     "end_screen_video_ids": [
       "nJAfZjQklGg"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 97,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 231,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1796662957.884424,
   "learning": {
@@ -61179,7 +61197,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 234,
+      "read": 238,
       "write": 100,
       "moderation_write": 0
     },
@@ -61193,20 +61211,20 @@
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 234,
+      "read_units": 238,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTVUxcVFUQk5SRWw1VGxSRmVrMXFWWE5OVkdNMVRrUlZlVTFFVVhkTmFra3hUVlJOZVU1VGQybFdWMlEyVVd4c2JVMVZWVEJPZWs1R1ZXdEtURmt4VWxkalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ExZFhXWGhTVkZFelRUQldVMUZyZEdwV1JscDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998154,
   "footballi_recent_publications": {
@@ -61375,7 +61393,9 @@
       "discovery_timestamp": 1796678311.8728795,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1080386,
@@ -74974,12 +74994,13 @@
         "generation": 1,
         "sha256": "b9d3bb50ec577e15ddaccc73b505d184619872eaa4ace0ecdca42db504c34e8b",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nسهراب بختیاری‌زاده: از هواداران عذرخواهی می‌کنم\nhttps://footballi.net/video/1080386/%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B9%D8%B0%D8%B1%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 282 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nسهراب بختیاری‌زاده: از هواداران عذرخواهی می‌کنم\nhttps://footballi.net/video/1080386/%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B9%D8%B0%D8%B1%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 282 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1017
       }
     },
     "updated_at": 1796678268.4567366,
     "keyboard_codes": [
-      "718E873651DA"
+      "9AC441F63227"
     ],
     "receipts": {},
     "link_requests": {},
@@ -76239,7 +76260,7 @@
       "added": 5,
       "new_added": 0,
       "archive_added": 5,
-      "classified_attempts": 3
+      "classified_attempts": 4
     },
     "weekly": {
       "since": "2026-12-07",
@@ -76250,7 +76271,7 @@
       "mode": "auto",
       "date": "2026-12-08",
       "status": "ready",
-      "scanned": 239,
+      "scanned": 240,
       "unclassified": 0,
       "ambiguous": 19,
       "ambiguous_examples": [
@@ -76375,7 +76396,7 @@
         {
           "id": "PLMAF5r2SrEFU",
           "title": "کارشناسی داوری و صحنه‌های مشکوک",
-          "related": 6
+          "related": 7
         },
         {
           "id": "PLQv9XAlsEx8o",
@@ -79491,6 +79512,19 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "nJAfZjQklGg": {
+        "title": "کارشناسی داوری استقلال - نفتچی با غلامرضا جباری",
+        "published_at": "2026-12-07T21:19:29Z",
+        "generation": 1,
+        "signature": "62b3f2c5a1c68ded1decbc88690a1abb6a74ec0afea14dbe6fb1ab22e6541f34",
+        "checked_day": "2026-12-08",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -79647,7 +79681,8 @@
         "NhVLb_lqlFc": true,
         "lMkr6y13B_g": true,
         "3puJIjQZcfw": true,
-        "y6hWxDNKLpw": true
+        "y6hWxDNKLpw": true,
+        "nJAfZjQklGg": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -79712,7 +79747,8 @@
         "ETKnN_mUYA4": true,
         "P6e2uWnSC-w": true,
         "s47qdjHq3nU": true,
-        "exukp_MCi7s": true
+        "exukp_MCi7s": true,
+        "nJAfZjQklGg": true
       },
       "PLc20gneNt7W0": {
         "DgUAHIJ9KOY": true,
