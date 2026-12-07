@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-06 → 2026-12-04
-- Tracked videos: 273
+- Tracked videos: 274
 - Queue size: 0
-- Uploads today: 9
+- Uploads today: 11
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 13 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
 - Telegram review, 220 videos: The file did not pass the video quality or format checks.
-- Telegram review, 95 videos: Declined during Telegram review.
+- Telegram review, 96 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 1.
-- Sent 1 replies, removed 0 comments, and kept 0 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 73 | 350989 | 114885.0 | 474 |
-| VIDEO | 166 | 145008 | 291532.0 | 360 |
+| VIDEO | 167 | 145008 | 291532.0 | 360 |
 | SUMMARY | 19 | 43511 | 155977.0 | 82 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3762 | 10328.0 | 12 |
@@ -41,13 +41,14 @@
 | UNKNOWN | 1 | 558 | 116.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 7; Shorts: 1; priority uploads: 1.
+- Regular long videos: 8; Shorts: 1; priority uploads: 2.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open -DgTwm6SzPc in Studio](https://studio.youtube.com/video/-DgTwm6SzPc/editor)
+- [Open BgrL6PBa1WQ in Studio](https://studio.youtube.com/video/BgrL6PBa1WQ/editor)
+- [Open 3puJIjQZcfw in Studio](https://studio.youtube.com/video/3puJIjQZcfw/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 11
@@ -59,12 +60,12 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 55 mature samples, preferred Tehran times: 16:00
 - short: 48 mature samples, preferred Tehran times: 18:00
-- Published at 21:02 Tehran | Title style: direct | Queue factor: 1
+- Published at 21:09 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-07
-- Public uploads indexed: 235 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
-- Memberships still to check or add: 18
+- Mode: auto | Status: ready | Tehran date: 2026-12-07
+- Public uploads indexed: 237 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 18 | Unverified format: 57 | Full inventory reviewed: yes
+- Memberships still to check or add: 20
 - Additions today: 6 (1 archive, 5 new)
 - Additions this week: 1 archive, 5 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=40E9FMxCkTs), [Video](https://www.youtube.com/watch?v=6Ku2za1Gjdg)
@@ -73,7 +74,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 6 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 3 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 29 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
