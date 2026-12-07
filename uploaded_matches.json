@@ -1010,12 +1010,26 @@
       "discovery_timestamp": 1796665063.3670077,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1796667802.1140482
+      "verified_is_short": false,
+      "duration_seconds": 428.762,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 428.762,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "control",
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -50425,7 +50439,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T18:31:18.169623+00:00",
+    "finished_at": "2026-12-07T22:02:39.714327+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -50446,6 +50460,24 @@
     "learning": {
       "revision": "6c35ef17896b40e4",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 96,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 224,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 8,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1796662957.884424,
@@ -61000,7 +61032,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 194,
+      "read": 200,
       "write": 100,
       "moderation_write": 0
     },
@@ -61020,14 +61052,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 194,
+      "read_units": 200,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1NlNURlBSR013VFdwQmVFNUVXWE5OVkdNMVRtcFJNMDFxVlRST2VsRjVUVVJGTUU1cGQybFdWMlF6WlZSYWJXRXpaRE5rYWxwdVYwUnJOVmxZUlRSU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa05VNXRXbkprTTJReVRtMWtXVTlVYkdoalZHaEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVUxNmF6Uk5SR2MxVFZSak1FMVVXWE5OVkdNMVRtcEplazlVWjNkUFJHdDRUbnBSZUU1cGQybFdWMlEwVkVka2JsZ3lNWE5VUkZJMVUycEdXR0pGVmtwTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RWb3laR1ppVjNoTlRraHNTMDFXWkhOU1ZXdDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998148,
   "footballi_recent_publications": {
@@ -74609,7 +74641,7 @@
         "video_id": "BgrL6PBa1WQ"
       },
       "footballi:1080323": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "111e18e4175e12eb5bb39cd98cd1b30d",
         "generation": 1,
@@ -74625,7 +74657,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1080331": {
         "status": "waiting",
@@ -74644,14 +74677,18 @@
         "generation": 1,
         "sha256": "d049652241b310f938aaefaad66dad31a856038a0511707549f6bcd88db44598",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمحمد حسین اسلامی: اتحادمان باعث رقم خوردن نتایج خوبمان شده است\nhttps://footballi.net/video/1080332/%D9%85%D8%AD%D9%85%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B9%D8%AB-%D8%B1%D9%82%D9%85-%D8%AE%D9%88%D8%B1%D8%AF%D9%86-%D9%86%D8%AA%D8%A7%DB%8C%D8%AC-%D8%AE%D9%88%D8%A8%D9%85%D8%A7%D9%86-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 53 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمحمد حسین اسلامی: اتحادمان باعث رقم خوردن نتایج خوبمان شده است\nhttps://footballi.net/video/1080332/%D9%85%D8%AD%D9%85%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B9%D8%AB-%D8%B1%D9%82%D9%85-%D8%AE%D9%88%D8%B1%D8%AF%D9%86-%D9%86%D8%AA%D8%A7%DB%8C%D8%AC-%D8%AE%D9%88%D8%A8%D9%85%D8%A7%D9%86-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 53 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1006
       }
     },
     "updated_at": 1796666457.939837,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "EB6B9A166331",
+      "B58F12443D78"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
