@@ -987,7 +987,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1080376,
+      "published_at": null,
+      "discovered_at": 1796677283.355978,
+      "url": "https://footballi.net/video/1080376/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C",
+      "title": "کارشناسی داوری استقلال - نفتچی با غلامرضا جباری",
+      "description": "در این ویدیو، کارشناسی داوری دیدار استقلال - نفتچی با حضور غلامرضا جباری، داور پیشین و کارشناس داوری فوتبال ایران، بررسی می‌شود. صحنه‌های مهم مسابقه، تصمیمات داور و موقعیت‌های بحث‌برانگیز این دیدار مورد تحلیل قرار گرفته و عملکرد تیم داوری در لحظات حساس بازی ارزیابی می‌شود.",
+      "source_editorial_description": "در این ویدیو، کارشناسی داوری دیدار استقلال - نفتچی با حضور غلامرضا جباری، داور پیشین و کارشناس داوری فوتبال ایران، بررسی می‌شود. صحنه‌های مهم مسابقه، تصمیمات داور و موقعیت‌های بحث‌برانگیز این دیدار مورد تحلیل قرار گرفته و عملکرد تیم داوری در لحظات حساس بازی ارزیابی می‌شود.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-0055b8cb-417d-4918-909c-4f85b8b5423c.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Q9mdiaQZXZnxCU3ymblzbEo0XxgNCVAt6nSa70VK.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080376/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796677281.6759207,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796677283.3560064,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 202.76,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 202.76,
+        "packaging_prompt_version": "extractive-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "treatment",
+        "packaging_outcome": "selected",
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2773,7 +2821,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080381,
+  "max_seen_video_id": 1080391,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -50509,8 +50557,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T00:32:18.022094+03:30",
-    "new_web_candidates": 8,
+    "finished_at": "2026-12-07T21:18:32.771497+00:00",
+    "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -50530,24 +50578,6 @@
     "learning": {
       "revision": "6c35ef17896b40e4",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 97,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 229,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796662957.884424,
@@ -61173,6 +61203,13 @@
   },
   "last_successful_run_slot": 998154,
   "footballi_recent_publications": {
+    "1080391": 1796678310.542596,
+    "1080390": 1796678310.542596,
+    "1080389": 1796678310.542596,
+    "1080387": 1796678310.542596,
+    "1080386": 1796678310.542596,
+    "1080385": 1796678310.542596,
+    "1080384": 1796678310.542596,
     "1080381": 1796677281.6759207,
     "1080379": 1796677281.6759207,
     "1080376": 1796677281.6759207,
@@ -61265,47 +61302,96 @@
     "1080209": 1796630476.027488,
     "1080207": 1796628666.9495306,
     "1080196": 1796625086.3411813,
-    "1080194": 1796623281.0572731,
-    "1080193": 1796623281.0572731,
-    "1080192": 1796621496.68682,
-    "1080189": 1796610676.2887182,
-    "1080188": 1796603486.6036112,
-    "1080186": 1796598088.4550073,
-    "1080185": 1796596263.3385367,
-    "1080182": 1796595382.7750485
+    "1080194": 1796623281.0572731
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-08T00:30:57.885030+03:30",
+    "fetched_at": "2026-12-08T00:47:52.447530+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1080376,
+      "video_id": 1080391,
       "published_at": null,
-      "discovered_at": 1796677283.355978,
-      "url": "https://footballi.net/video/1080376/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C",
-      "title": "کارشناسی داوری استقلال - نفتچی با غلامرضا جباری",
-      "description": "در این ویدیو، کارشناسی داوری دیدار استقلال - نفتچی با حضور غلامرضا جباری، داور پیشین و کارشناس داوری فوتبال ایران، بررسی می‌شود. صحنه‌های مهم مسابقه، تصمیمات داور و موقعیت‌های بحث‌برانگیز این دیدار مورد تحلیل قرار گرفته و عملکرد تیم داوری در لحظات حساس بازی ارزیابی می‌شود.",
-      "source_editorial_description": "در این ویدیو، کارشناسی داوری دیدار استقلال - نفتچی با حضور غلامرضا جباری، داور پیشین و کارشناس داوری فوتبال ایران، بررسی می‌شود. صحنه‌های مهم مسابقه، تصمیمات داور و موقعیت‌های بحث‌برانگیز این دیدار مورد تحلیل قرار گرفته و عملکرد تیم داوری در لحظات حساس بازی ارزیابی می‌شود.",
+      "discovered_at": 1796678310.7983308,
+      "url": "https://footballi.net/video/1080391/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A7%D8%B2-%D9%85%DB%8C%DA%A9%D8%B3%D8%AF%D8%B2%D9%88%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87",
+      "title": "خروج بازیکنان استقلال از میکسدزون ورزشگاه بدون انجام مصاحبه",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,استقلال,بصره,استادیوم بصره",
+      "source_editorial_description": "",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-0055b8cb-417d-4918-909c-4f85b8b5423c.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-e3a7ef56-29f2-43aa-8473-5b1ecd0f30ad.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Q9mdiaQZXZnxCU3ymblzbEo0XxgNCVAt6nSa70VK.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/2HDN2iYfRHHzsSfiNCgPvi1Gj6UIUd2nfrVbWz6E.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1080376/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C",
+      "source_url": "https://footballi.net/video/1080391/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A7%D8%B2-%D9%85%DB%8C%DA%A9%D8%B3%D8%AF%D8%B2%D9%88%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%D8%AF%D9%88%D9%86-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87",
       "source_published_at": null,
-      "source_first_seen_at": 1796677281.6759207,
+      "source_first_seen_at": 1796678310.542596,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796677283.3560064,
+      "discovery_timestamp": 1796678310.7983606,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080387,
+      "published_at": null,
+      "discovered_at": 1796678311.872853,
+      "url": "https://footballi.net/video/1080387/%D8%A8%D9%87%D8%B2%D8%A7%D8%AF-%D8%BA%D9%84%D8%A7%D9%85%D9%BE%D9%88%D8%B1-%D8%AD%D8%A7%D9%84-%D8%AD%D8%A8%DB%8C%D8%A8-%D9%81%D8%B1%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C-%D8%AE%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA",
+      "title": "بهزاد غلامپور: حال حبیب فرعباسی خوب است",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,استقلال,بهزاد غلامپور,حبیب فرعباسی",
+      "source_editorial_description": "وضیح بهزاد غلامپور درباره وضعیت حبیب فرعباسی که در دقایق پایانی بازی با نفتچی، مصدوم شده بود",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-3f75050b-ccf9-4b7d-8ee7-fc07270eaedc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/jXjTZB3eSMPCdWNmZdlu8EYZtv024DjugqXsBff9.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080387/%D8%A8%D9%87%D8%B2%D8%A7%D8%AF-%D8%BA%D9%84%D8%A7%D9%85%D9%BE%D9%88%D8%B1-%D8%AD%D8%A7%D9%84-%D8%AD%D8%A8%DB%8C%D8%A8-%D9%81%D8%B1%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C-%D8%AE%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796678310.542596,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796678311.8728795,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080386,
+      "published_at": null,
+      "discovered_at": 1796678312.1242695,
+      "url": "https://footballi.net/video/1080386/%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B9%D8%B0%D8%B1%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D9%85",
+      "title": "سهراب بختیاری‌زاده: از هواداران عذرخواهی می‌کنم",
+      "description": "صحبت‌های سهراب بختیاری‌زاده سرمربی استقلال در نشست خبری پس از مصاف با نفتچی ازبکستان:- از هواداران عذرخواهی می‌کنم به خصوص عزیزانی که در اینجا حضور داشتند.",
+      "source_editorial_description": "صحبت‌های سهراب بختیاری‌زاده سرمربی استقلال در نشست خبری پس از مصاف با نفتچی ازبکستان: - از هواداران عذرخواهی می‌کنم به خصوص عزیزانی که در اینجا حضور داشتند.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-40dc8ce0-2a01-4d75-96c6-2eee7280bda9.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/nJ5ENb0bgJVq0K4KSB78ovwBVet8N5lxDHl7edm5.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080386/%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B9%D8%B0%D8%B1%D8%AE%D9%88%D8%A7%D9%87%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1796678310.542596,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796678312.124297,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -74853,7 +74939,7 @@
         "result": "رد شد."
       },
       "footballi:1080376": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "718e873651da4406da1d785ed9b8d8fc",
         "generation": 1,
@@ -74869,17 +74955,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796678268.4567366,
     "keyboard_codes": [
       "718E873651DA"
     ],
-    "receipts": {
-      "1015": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
@@ -76121,7 +76205,11 @@
     "footballi:1080372": "excluded_content",
     "footballi:1080369": "excluded_content",
     "footballi:1080368": "excluded_content",
-    "footballi:1080366": "excluded_content"
+    "footballi:1080366": "excluded_content",
+    "footballi:1080390": "excluded_content",
+    "footballi:1080389": "excluded_programme",
+    "footballi:1080385": "excluded_programme",
+    "footballi:1080384": "excluded_programme"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
