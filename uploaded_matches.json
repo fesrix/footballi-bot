@@ -977,7 +977,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1080303,
+      "published_at": null,
+      "discovered_at": 1796662897.1452641,
+      "url": "https://footballi.net/video/1080303/پیوس-روی-تمام-نقاط-ضعف-و-قوت-نفت-مسجدسلیمان-کار-کرده-بودیم",
+      "title": "پیوس: روی تمام نقاط ضعف و قوت نفت مسجدسلیمان کار کرده بودیم",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,لیگ یک,فرشاد پیوس,مس رفسنجان,نفت مسجدسلیمان",
+      "source_editorial_description": "صجبت های فرشاد پیوس سرمربی مس رفسنجان در نشست خبری بعد از بازی با نفت مسجدسلیمان در لیگ یک",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-ed04377e-7f0f-45c6-8f9a-283e2cd7145b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/kBDXkAPPv91dfvbbmp42GPNN3LGHS73brWu7Nfxi.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080303/پیوس-روی-تمام-نقاط-ضعف-و-قوت-نفت-مسجدسلیمان-کار-کرده-بودیم",
+      "source_published_at": null,
+      "source_first_seen_at": 1796662896.3535624,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796662897.1453032,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 257.724,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 257.724,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "control",
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2744,7 +2792,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080303,
+  "max_seen_video_id": 1080322,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -50210,17 +50258,17 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T20:35:36.509007+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-07T17:31:40.111105+00:00",
+    "new_web_candidates": 13,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 1
+      "priority_match_day": 0
     },
     "live_scores": {
       "status": "ok",
@@ -50230,34 +50278,7 @@
     },
     "learning": {
       "revision": "6c35ef17896b40e4",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "20:33"
-    },
-    "publication_routes": {
-      "telegram_review": 3
-    },
-    "end_screen_video_ids": [
-      "lmF7g5mRh-w"
-    ],
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 94,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 218,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 6,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1796662957.884424,
@@ -60844,6 +60865,19 @@
   },
   "last_successful_run_slot": 998146,
   "footballi_recent_publications": {
+    "1080322": 1796664692.3113604,
+    "1080320": 1796664692.3113604,
+    "1080319": 1796664692.3113604,
+    "1080315": 1796664692.3113604,
+    "1080314": 1796664692.3113604,
+    "1080313": 1796664692.3113604,
+    "1080312": 1796664692.3113604,
+    "1080311": 1796664692.3113604,
+    "1080310": 1796664692.3113604,
+    "1080309": 1796664692.3113604,
+    "1080308": 1796664692.3113604,
+    "1080307": 1796664692.3113604,
+    "1080306": 1796664692.3113604,
     "1080303": 1796662896.3535624,
     "1080302": 1796662896.3535624,
     "1080300": 1796662896.3535624,
@@ -60930,20 +60964,7 @@
     "1080106": 1796576481.7748344,
     "1080104": 1796576481.7748344,
     "1080103": 1796576481.7748344,
-    "1080102": 1796576481.7748344,
-    "1080101": 1796574681.2436585,
-    "1080100": 1796574681.2436585,
-    "1080098": 1796574681.2436585,
-    "1080094": 1796572908.92616,
-    "1080093": 1796572908.92616,
-    "1080092": 1796572908.92616,
-    "1080091": 1796572908.92616,
-    "1080089": 1796571091.779143,
-    "1080087": 1796571091.779143,
-    "1080086": 1796571091.779143,
-    "1080085": 1796569296.6981635,
-    "1080082": 1796569296.6981635,
-    "1080081": 1796569296.6981635
+    "1080102": 1796576481.7748344
   },
   "live_fixtures": {
     "fixtures": [
@@ -60955,7 +60976,7 @@
         "kickoff_at": "2026-12-08T01:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -60966,7 +60987,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -60977,7 +60998,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -60988,7 +61009,7 @@
         "kickoff_at": "2026-12-07T18:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -60999,7 +61020,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -61010,7 +61031,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -61021,7 +61042,7 @@
         "kickoff_at": "2026-12-07T19:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -61032,7 +61053,7 @@
         "kickoff_at": "2026-12-07T20:00:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -61043,7 +61064,7 @@
         "kickoff_at": "2026-12-07T20:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -61054,7 +61075,7 @@
         "kickoff_at": "2026-12-07T21:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       },
       {
@@ -61065,40 +61086,124 @@
         "kickoff_at": "2026-12-07T21:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+        "fetched_at": "2026-12-07T21:01:02.146342+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-07T20:31:14.638228+03:30",
+    "fetched_at": "2026-12-07T21:01:02.146342+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1080303,
+      "video_id": 1080315,
       "published_at": null,
-      "discovered_at": 1796662897.1452641,
-      "url": "https://footballi.net/video/1080303/پیوس-روی-تمام-نقاط-ضعف-و-قوت-نفت-مسجدسلیمان-کار-کرده-بودیم",
-      "title": "پیوس: روی تمام نقاط ضعف و قوت نفت مسجدسلیمان کار کرده بودیم",
-      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,لیگ یک,فرشاد پیوس,مس رفسنجان,نفت مسجدسلیمان",
-      "source_editorial_description": "صجبت های فرشاد پیوس سرمربی مس رفسنجان در نشست خبری بعد از بازی با نفت مسجدسلیمان در لیگ یک",
+      "discovered_at": 1796664695.5164793,
+      "url": "https://footballi.net/video/1080315/%D9%88%D8%B1%D9%88%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%86%D9%81%D8%AA%DA%86%DB%8C",
+      "title": "ورود هواداران استقلال به ورزشگاه بین المللی بصره در آستانه بازی با نفتچی",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | استقلال,نفتچی,لیگ نخبگان آسیا,هواداران استقلال,استادیوم بصره",
+      "source_editorial_description": "",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-ed04377e-7f0f-45c6-8f9a-283e2cd7145b.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-90825456-184a-4396-b50d-f58923e0c706.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/kBDXkAPPv91dfvbbmp42GPNN3LGHS73brWu7Nfxi.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/mANPNirps9x0KZcuEiFfJQa8ZJLpmOHmw7aaYSiA.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1080303/پیوس-روی-تمام-نقاط-ضعف-و-قوت-نفت-مسجدسلیمان-کار-کرده-بودیم",
+      "source_url": "https://footballi.net/video/1080315/%D9%88%D8%B1%D9%88%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%B5%D8%B1%D9%87-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%86%D9%81%D8%AA%DA%86%DB%8C",
       "source_published_at": null,
-      "source_first_seen_at": 1796662896.3535624,
+      "source_first_seen_at": 1796664692.3113604,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796662897.1453032,
+      "discovery_timestamp": 1796664695.5165107,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080312,
+      "published_at": null,
+      "discovered_at": 1796664696.9830194,
+      "url": "https://footballi.net/video/1080312/%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B8%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%81%D9%86%DB%8C-%D8%B1%D8%A7%D8%B6%DB%8C-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%DB%8C%D9%85-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF%DB%8C%D9%85",
+      "title": "صادقی: از نظر کیفیت فنی راضی‌کننده بودیم ولی باید به نتیجه می‌رسیدیم",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,پارس جنوبی جم,سایپا,ابراهیم صادقی,لیگ یک",
+      "source_editorial_description": "صحبت های ابراهیم صادقی سرمربی تیم سایپا در نشست خبری بعد از بازی با پارس جنوبی جم در لیگ یک",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-7f3397d6-57bb-4bdb-97cc-5e4fb7e3d738.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/kwmhVU5uiLo0BpdbPYfnxPsZXo9gzsUSinIQI1oE.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080312/%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B8%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%81%D9%86%DB%8C-%D8%B1%D8%A7%D8%B6%DB%8C-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%DB%8C%D9%85-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF%DB%8C%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1796664692.3113604,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796664696.983049,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080308,
+      "published_at": null,
+      "discovered_at": 1796664699.2766118,
+      "url": "https://footballi.net/video/1080308/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%86%D8%AD%D9%88%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D8%A8%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%86%D9%81%D8%AA%DA%86%DB%8C",
+      "title": "اعتراض هواداران استقلال به نحوه عجیب توزیع بلیت بازی با نفتچی",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | استقلال,نفتچی,لیگ نخبگان آسیا,هواداران استقلال",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-c7f47048-a411-4ddd-9381-b6bb3fefc2ab.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/MTQteh7VNdxtf9ZDUaip9Z2puNOr7ULoc5wYEKUJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080308/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%86%D8%AD%D9%88%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D8%A8%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%86%D9%81%D8%AA%DA%86%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796664692.3113604,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796664699.2766402,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080306,
+      "published_at": null,
+      "discovered_at": 1796664700.1105814,
+      "url": "https://footballi.net/video/1080306/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%86%D8%AD%D9%88%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D8%A8%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%DB%8C%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "ویدیوی دیگری از نحوه عجیب توزیع بلیت بازی با نفتچی بین هواداران استقلال",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | استقلال,نفتچی,لیگ نخبگان آسیا,هواداران استقلال",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/07/tus-1fe7b1d1-4d32-4d20-bc67-750e81b3284f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/REMbnmjA7CPJFTnEXDPp5qPldyzvREehEaoF8tKT.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080306/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%86%D8%AD%D9%88%D9%87-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AA%D9%88%D8%B2%DB%8C%D8%B9-%D8%A8%D9%84%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A8%DB%8C%D9%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": null,
+      "source_first_seen_at": 1796664692.3113604,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796664700.110622,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -61129,7 +61234,7 @@
       "discovery_timestamp": 1796662897.404449,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080300,
@@ -74152,7 +74257,7 @@
         "video_id": "e5MBwU5EDWo"
       },
       "footballi:1080303": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "03ec7d40d87b9fe7baacf40dff2df76b",
         "generation": 1,
@@ -74168,8 +74273,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1080302": {
         "status": "rejected",
@@ -74190,10 +74295,7 @@
       "A97DD247013E",
       "03EC7D40D87B"
     ],
-    "receipts": {
-      "986": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "987": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2
   },
@@ -75401,7 +75503,16 @@
     "footballi:1080285": "excluded_content",
     "footballi:1080297": "excluded_content",
     "footballi:1080293": "excluded_content",
-    "footballi:1080292": "excluded_content"
+    "footballi:1080292": "excluded_content",
+    "footballi:1080322": "excluded_content",
+    "footballi:1080320": "excluded_content",
+    "footballi:1080319": "excluded_content",
+    "footballi:1080314": "excluded_content",
+    "footballi:1080313": "excluded_content",
+    "footballi:1080311": "excluded_content",
+    "footballi:1080310": "excluded_content",
+    "footballi:1080309": "excluded_content",
+    "footballi:1080307": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
