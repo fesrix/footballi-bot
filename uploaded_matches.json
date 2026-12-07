@@ -2700,7 +2700,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080214,
+  "max_seen_video_id": 1080223,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -49790,13 +49790,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T12:01:50.164242+03:30",
+    "finished_at": "2026-12-07T12:31:29.599473+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -49811,18 +49809,18 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "28d940645b8768bb",
+      "revision": "6c35ef17896b40e4",
       "changes": [
         "main",
         "short"
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 93,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 94,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 208,
         "missing_audio": 6
       }
@@ -60196,42 +60194,59 @@
         "reviewed_at": 1796632314,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugzp5xGl6hh4_PuJgph4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ec8d36ba1e66c1c1381fd35daef99517568600bf16a2d3637cde3bacfee60cde",
+        "reviewed_at": 1796634092,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxXjcFCVGzxnwHl1eZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3c2453f40698de0e9c73c49add08bd65f940485a86b188cbc115f42454a3131d",
+        "reviewed_at": 1796634092,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 16,
+      "read": 22,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 16,
+      "read_units": 22,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZDA1RVFYbE9lbFV4VG1wcmVVNUVVWE5OVkdNMVRrUkJNRTFFU1ROT1ZGVXlUMVJKTUU1RGQybFdWMlEwVEZaYVNGRnRTalJPYTJ3MFdqRlNVV0ZHVWs5TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pObmRGWnJaRU5aYm1jeVUxaG9ibFpHUW05V1JUUjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998129,
+  "last_successful_run_slot": 998130,
   "footballi_recent_publications": {
+    "1080223": 1796634085.98964,
     "1080214": 1796632279.3823006,
     "1080213": 1796630476.027488,
     "1080209": 1796630476.027488,
@@ -60330,8 +60345,7 @@
     "1079986": 1796538684.557462,
     "1079984": 1796533296.5916085,
     "1079983": 1796533296.5916085,
-    "1079982": 1796533296.5916085,
-    "1079981": 1796527880.6778576
+    "1079982": 1796533296.5916085
   },
   "live_fixtures": {
     "fixtures": [
@@ -60343,7 +60357,7 @@
         "kickoff_at": "2026-12-08T01:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60354,7 +60368,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60365,7 +60379,7 @@
         "kickoff_at": "2026-12-07T17:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60376,7 +60390,7 @@
         "kickoff_at": "2026-12-07T18:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60387,7 +60401,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60398,7 +60412,7 @@
         "kickoff_at": "2026-12-07T18:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60409,7 +60423,7 @@
         "kickoff_at": "2026-12-07T19:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60420,7 +60434,7 @@
         "kickoff_at": "2026-12-07T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60431,7 +60445,7 @@
         "kickoff_at": "2026-12-07T20:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60442,7 +60456,7 @@
         "kickoff_at": "2026-12-07T17:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60453,7 +60467,7 @@
         "kickoff_at": "2026-12-07T21:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60464,7 +60478,7 @@
         "kickoff_at": "2026-12-07T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60475,7 +60489,7 @@
         "kickoff_at": "2026-12-07T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60486,7 +60500,7 @@
         "kickoff_at": "2026-12-07T14:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60497,7 +60511,7 @@
         "kickoff_at": "2026-12-07T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60508,7 +60522,7 @@
         "kickoff_at": "2026-12-07T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60519,7 +60533,7 @@
         "kickoff_at": "2026-12-07T16:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60530,7 +60544,7 @@
         "kickoff_at": "2026-12-07T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       },
       {
@@ -60541,11 +60555,11 @@
         "kickoff_at": "2026-12-07T17:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+        "fetched_at": "2026-12-07T12:31:01.016353+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-07T12:00:50.991245+03:30",
+    "fetched_at": "2026-12-07T12:31:01.016353+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -60576,7 +60590,7 @@
       "discovery_timestamp": 1796632279.6067772,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080213,
@@ -73123,19 +73137,14 @@
         "card": "پیشنهاد انتشار\nحواشی داغ فوتبال ایران و جهان (16 آذر)\nhttps://footballi.net/video/1080214/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D9%87%D8%A7%D9%86-16-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 208 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 952,
         "decided_at": "2026-12-07T09:00:57.273835+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796634057.2738576,
-    "keyboard_codes": [
-      "05DE315C3E2B"
-    ],
-    "receipts": {
-      "954": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -74329,7 +74338,8 @@
     "footballi:1080194": "excluded_content",
     "footballi:1080193": "excluded_content",
     "footballi:1080196": "excluded_content",
-    "footballi:1080207": "excluded_content"
+    "footballi:1080207": "excluded_content",
+    "footballi:1080223": "excluded_content"
   },
   "editorial_review_migration": 2,
   "dynamic_playlists": {
