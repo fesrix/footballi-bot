@@ -1119,6 +1119,50 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
     return ""
 
 
+DIRECT_SOURCE_DOWNLOAD_FAILED = "دانلود فایل منبع انجام نشد. دوباره تلاش می‌شود."
+EXACT_SOURCE_RETRY_SECONDS = 300
+
+
+def exact_source_retry_url(candidate):
+    """Only the verified MP4 for this official Footballi page can be retried."""
+    source = candidate.get("source_url") or candidate.get("url")
+    url = candidate.get("mp4_url") or ""
+    if not candidate.get("exact_mp4") or not originals.source_key(source).startswith("footballi:"):
+        return ""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return ""
+    if parts.scheme == "https" and parts.netloc in LARGE_MEDIA_HOSTS and parts.path.lower().endswith(".mp4"):
+        return url
+    return ""
+
+
+def retry_exact_source(candidate, path, deadline):
+    url = exact_source_retry_url(candidate)
+    if not url or deadline - time.monotonic() < 150:
+        return ""
+    referer = candidate.get("source_url") or candidate["url"]
+    representation = large_media.probe(url, referer)
+    budget = min(EXACT_SOURCE_RETRY_SECONDS, deadline - time.monotonic() - 85)
+    if budget <= 0:
+        return ""
+    video_id = candidate.get("video_id", "unknown")
+    if representation and representation.size > large_media.MAX_BYTES:
+        print(f"[MEDIA-RETRY] Video {video_id}: official file exceeds the 1 GiB transfer limit.")
+        return ""
+    if representation and representation.size >= large_media.MIN_BYTES:
+        print(f"[MEDIA-RETRY] Video {video_id}: retrying the exact official file in ranges, up to {int(budget)}s.")
+        result = large_media.download(url, referer, path, representation, max_seconds=budget)
+        if result == "complete":
+            return url
+        print(f"[MEDIA-RETRY] Video {video_id}: range transfer stopped ({result}); incomplete file was not used.")
+        return ""
+    print(f"[MEDIA-RETRY] Video {video_id}: retrying the exact official file with a longer download window, up to {int(budget)}s.")
+    return url if media_utils.download_file(url, path, referer=referer, max_seconds=budget,
+                                           max_bytes=large_media.MAX_BYTES) else ""
+
+
 def retain_media_retry(item, state, reason, *, priority=False):
     # Delay only this item, limiting repeated requests against broken source URLs.
     failures = safe_int(item.get("download_failures")) + 1
@@ -1264,8 +1308,13 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
                     print("[LARGE-MEDIA] Approved retry left for the separate transfer stage.")
                     continue
         download_options = {"exact_exception_url": exception_url} if exception_url else {}
-        downloaded_url = prefetched[1] if prefetched else download_candidate(
-            top, video_file, state, deadline, **download_options)
+        if prefetched:
+            downloaded_url = prefetched[1]
+        elif (route == "manual_link" and safe_int(top.get("download_failures"))
+              and exact_source_retry_url(top)):
+            downloaded_url = retry_exact_source(top, video_file, deadline)
+        else:
+            downloaded_url = download_candidate(top, video_file, state, deadline, **download_options)
         if (not downloaded_url and not top.get("programme_hold") and priority_item
                 and deadline - time.monotonic() > 150):
             top["download_failures"] = max(1, safe_int(top.get("download_failures")))
@@ -1720,6 +1769,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     review = telegram.review_state(state)
     requests = review.get("link_requests", {})
     prepared = []
+    extended_used = False
     path = os.path.join(media_directory, "telegram-request.mp4")
     for key, request in list(requests.items()):
         if telegram.preview_only() or deadline - time.monotonic() < 210:
@@ -1770,9 +1820,19 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
             candidate = {**details, "source": "footballi_web", "source_url": url,
                          "category": category, "is_short": False, "learning_factor": 1}
             options = {"exact_exception_url": candidate["mp4_url"]} if force else {}
-            downloaded = download_candidate(candidate, path, state, deadline, **options)
+            extended = (request.get("source_download_failed") is True
+                        or request.get("last_reason") == DIRECT_SOURCE_DOWNLOAD_FAILED)
+            extended = extended and bool(exact_source_retry_url(candidate))
+            if extended and extended_used:
+                continue
+            if extended:
+                extended_used = True
+                downloaded = retry_exact_source(candidate, path, deadline)
+            else:
+                downloaded = download_candidate(candidate, path, state, deadline, **options)
             if not downloaded:
-                reason = "دانلود فایل منبع انجام نشد. دوباره تلاش می‌شود."
+                request["source_download_failed"] = True
+                reason = DIRECT_SOURCE_DOWNLOAD_FAILED
             else:
                 candidate["mp4_url"] = downloaded
                 try:
@@ -1804,6 +1864,9 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
                         }
                     card.pop("notice", None)
                     review["items"][key] = card
+                    if extended:
+                        # Keep the existing approved large-media stage available for upload.
+                        candidate["download_failures"] = 1
                     prepared.append(candidate)
                     requests.pop(key)
         if reason and request.get("last_reason") != reason:
@@ -1894,7 +1957,10 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 continue
             exact_candidate = {**candidate, "mp4_url": fresh["mp4_url"], "alternate_mp4_url": "",
                                "exact_mp4": True, "download_failures": 0}
-            downloaded = download_candidate(exact_candidate, path, state, deadline, max_seconds=210)
+            if exact_retry and not exact_recheck and not changed_revision and exact_source_retry_url(exact_candidate):
+                downloaded = retry_exact_source(exact_candidate, path, deadline)
+            else:
+                downloaded = download_candidate(exact_candidate, path, state, deadline, max_seconds=210)
         else:
             downloaded = download_candidate(candidate, path, state, deadline)
         if not downloaded:

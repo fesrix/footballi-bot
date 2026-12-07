@@ -461,6 +461,63 @@ class TelegramReviewTests(unittest.TestCase):
         self.state["seen_mp4s"].append(self.source["mp4_url"])
         self.assertEqual(telegram.force_approved_url(self.state, prepared[0]), "")
 
+    def test_saved_force_timeout_retries_the_exact_file_before_approval(self):
+        for legacy in (False, True):
+            with self.subTest(legacy=legacy):
+                media = "https://vod.cdnboks.com/foot/exact.mp4"
+                details = {**self.source, "mp4_url": media, "exact_mp4": True}
+                state = {"seen_mp4s": []}
+                review = telegram.review_state(state)
+                self.reviewer.register_link(state, details["url"], 963, force=True)
+                request = review["link_requests"][self.key]
+                if legacy:
+                    request["last_reason"] = uploader.DIRECT_SOURCE_DOWNLOAD_FAILED
+                else:
+                    with patch.object(uploader, "extract_video_page_details", return_value=details), \
+                         patch.object(uploader, "download_candidate", return_value="") as fast:
+                        self.assertEqual(uploader.prepare_telegram_link_requests(
+                            self.reviewer, state, str(self.path.parent), time.monotonic() + 400), [])
+                    self.assertEqual(fast.call_args.kwargs["exact_exception_url"], media)
+                    self.assertTrue(request["source_download_failed"])
+                    request["retry_at"] = 0
+                self.assertNotIn(self.key, review["items"])
+                representation = uploader.large_media.Representation(60 * 1024**2, '"abc"')
+                def transfer(url, referer, path, rep, *, max_seconds):
+                    self.assertEqual((url, referer, rep), (media, details["url"], representation))
+                    self.assertLessEqual(max_seconds, 300)
+                    self.assertGreater(max_seconds, 105)
+                    Path(path).write_bytes(b"exact fixture")
+                    return "complete"
+                with patch.object(uploader, "extract_video_page_details", return_value=details), \
+                     patch.object(uploader.large_media, "probe", return_value=representation), \
+                     patch.object(uploader.large_media, "download", side_effect=transfer) as long, \
+                     patch.object(uploader, "download_candidate") as fast, \
+                     patch.object(uploader, "get_exact_video_dimensions", return_value=(1920, 1080, 353)):
+                    result = uploader.prepare_telegram_link_requests(
+                        self.reviewer, state, str(self.path.parent), time.monotonic() + 400)
+                fast.assert_not_called()
+                long.assert_called_once()
+                self.assertEqual(len(result), 1)
+                self.assertEqual(result[0]["download_failures"], 1)
+                self.assertEqual(review["items"][self.key]["request_message_id"], 963)
+                self.assertEqual(telegram.force_approved_url(state, result[0]), media)
+                self.assertFalse(review["link_requests"])
+
+    def test_exact_retry_uses_bounded_streaming_only_when_range_not_supported(self):
+        media = "https://vod.cdnboks.com/foot/exact.mp4"
+        item = {**self.source, "mp4_url": media, "exact_mp4": True}
+        representation = uploader.large_media.Representation(60 * 1024**2, '"abc"')
+        with patch.object(uploader.large_media, "probe", side_effect=[None, representation]), \
+             patch.object(uploader.large_media, "download", return_value="range_or_validator_changed"), \
+             patch.object(uploader.media_utils, "download_file", return_value=True) as stream:
+            self.assertEqual(uploader.retry_exact_source(item, str(self.path), time.monotonic() + 400), media)
+            self.assertEqual(stream.call_args.kwargs["max_bytes"], uploader.large_media.MAX_BYTES)
+            self.assertEqual(uploader.retry_exact_source(item, str(self.path), time.monotonic() + 400), "")
+            stream.assert_called_once()
+            self.assertEqual(uploader.retry_exact_source(
+                {**item, "mp4_url": "https://unrelated.example/v.mp4"},
+                str(self.path), time.monotonic() + 400), "")
+
     def test_horizontal_exception_never_transfers_to_changed_source_bytes(self):
         self.assertEqual(self.prepare_horizontal(changed=True), [])
         self.assertEqual(self.card["status"], "media_rejected")

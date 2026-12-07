@@ -1,4 +1,4 @@
-"""Bounded HTTP range transfers for previously approved media."""
+"""Bounded HTTP range transfers for an exact media representation."""
 import os
 import re
 import shutil
@@ -48,7 +48,7 @@ def response_range(response, start, end, expected=None):
 
 
 def range_headers(referer, start, end, etag=None):
-    headers = {**HEADERS, "Referer": referer, "Range": f"bytes={start}-{end}",
+    headers = {**HEADERS, "Referer": requests.utils.requote_uri(referer), "Range": f"bytes={start}-{end}",
                "Accept-Encoding": "identity"}
     if etag:
         headers["If-Range"] = etag

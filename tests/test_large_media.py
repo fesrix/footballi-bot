@@ -76,6 +76,12 @@ def origin(mode):
 
 @patch.multiple(large_media, MIN_BYTES=1, SPAN_BYTES=768 * 1024, DISK_RESERVE=0)
 class LargeMediaTests(unittest.TestCase):
+    def test_persian_source_permalink_is_safe_in_range_headers(self):
+        referer = "https://footballi.net/video/1080283/گفتگو"
+        value = large_media.range_headers(referer, 0, 0)["Referer"]
+        self.assertIn("%DA%AF", value)
+        value.encode("ascii")
+
     def download(self, mode, seconds=5):
         with origin(mode) as (server, url), tempfile.TemporaryDirectory() as directory:
             target = Path(directory) / "video.mp4"
