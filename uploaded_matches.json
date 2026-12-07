@@ -50255,7 +50255,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T17:31:40.111105+00:00",
+    "finished_at": "2026-12-07T21:05:58.300550+03:30",
     "new_web_candidates": 13,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -50285,7 +50285,25 @@
     },
     "end_screen_video_ids": [
       "-DgTwm6SzPc"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 95,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 220,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 7,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
+    }
   },
   "last_short_upload_timestamp": 1796662957.884424,
   "learning": {
@@ -50481,17 +50499,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgwlcCHg4nMnhXFfcah4AaABAg": {
-        "parent": "UgwlcCHg4nMnhXFfcah4AaABAg",
-        "video": "MUAxJorHRDI",
-        "hash": "60548c8d161fcba65c7e40072dcdb78c368cc783ab42363abc35f8e530f83ac2",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796664958.0357487
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -60833,43 +60841,52 @@
         "reviewed_at": 1796659322,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwlcCHg4nMnhXFfcah4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "60548c8d161fcba65c7e40072dcdb78c368cc783ab42363abc35f8e530f83ac2",
+        "reviewed_at": 1796664965,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwlcCHg4nMnhXFfcah4AaABAg.Ae7R1coY2KiAe7U_-6EdgP",
+        "video": "MUAxJorHRDI",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 174,
-      "write": 50,
+      "read": 184,
+      "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 0,
+      "discovered": 0,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
-      "retries": 1,
-      "ai_retries": 1,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 1,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 174,
-      "write_units": 50,
+      "read_units": 184,
+      "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVUxNlozbE5SR2N5VG5wWmQwNXFZM05OVkdNMVRtcEplazlFU1hkUFJGa3pUbXBCTWs1NWQybFdWMlEyVWtkS1NHTlZWbUZrYmxKT1RWZEdiV0pyUmpGU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JWbHJaSGhTVm5BeVpFVXdlRmxYV25WUldGWkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1VVFYZE9WRWwzVGtSbk1FMUVWWE5OVkdNMVRrUlJNVTFFUVRGTmFrRXdUMFJSZDA1VGQybFdWMlEyWVVSc1RHUlVUblZXVlRBelZWZDRTVk5GVGsxVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IwOVZkREZOTWpWV1ZGUmtVbUpGYUVsUk1IaFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998146,
+  "last_successful_run_slot": 998147,
   "footballi_recent_publications": {
     "1080322": 1796664692.3113604,
     "1080320": 1796664692.3113604,
@@ -74325,17 +74342,19 @@
         "generation": 1,
         "sha256": "9cd145319168953e41312d2de9eddbb1e94432b12e4f503aeb0e0059cf5a26fb",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nصادقی: از نظر کیفیت فنی راضی‌کننده بودیم ولی باید به نتیجه می‌رسیدیم\nhttps://footballi.net/video/1080312/%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B8%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%81%D9%86%DB%8C-%D8%B1%D8%A7%D8%B6%DB%8C-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%DB%8C%D9%85-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 390 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nصادقی: از نظر کیفیت فنی راضی‌کننده بودیم ولی باید به نتیجه می‌رسیدیم\nhttps://footballi.net/video/1080312/%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B8%D8%B1-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%81%D9%86%DB%8C-%D8%B1%D8%A7%D8%B6%DB%8C-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%A8%D9%88%D8%AF%DB%8C%D9%85-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 390 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 994
       }
     },
     "updated_at": 1796664656.7746143,
     "keyboard_codes": [
-      "A97DD247013E",
-      "03EC7D40D87B"
+      "99111B696D17",
+      "9C42C9FA9624",
+      "98411BFF177A"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -75562,7 +75581,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 10
+      "classified_attempts": 11
     },
     "weekly": {
       "since": "2026-12-07",
@@ -75573,8 +75592,8 @@
       "mode": "auto",
       "date": "2026-12-07",
       "status": "invalid_classifications",
-      "scanned": 234,
-      "unclassified": 2,
+      "scanned": 235,
+      "unclassified": 3,
       "ambiguous": 18,
       "ambiguous_examples": [
         "-zc73CByBso",
@@ -78747,6 +78766,14 @@
           ],
           "topic": "other"
         }
+      },
+      "-DgTwm6SzPc": {
+        "title": "پیوس: بررسی نقاط ضعف و قوت نفت مسجدسلیمان",
+        "published_at": "2026-12-07T17:32:30Z",
+        "generation": 1,
+        "signature": "b9cc2984b57fa3259dbdf0eab6a653487b97aeee33508c23d991747b2d6d6571",
+        "checked_day": "2026-12-07",
+        "invalid_attempts": 1
       }
     },
     "scan": {
