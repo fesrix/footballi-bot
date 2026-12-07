@@ -50165,7 +50165,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-07T17:01:37.666438+00:00",
+    "finished_at": "2026-12-07T20:35:36.509007+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -50195,7 +50195,25 @@
     },
     "end_screen_video_ids": [
       "lmF7g5mRh-w"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 94,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 218,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 6,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
+    }
   },
   "last_short_upload_timestamp": 1796662957.884424,
   "learning": {
@@ -50391,7 +50409,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgwlcCHg4nMnhXFfcah4AaABAg": {
+        "parent": "UgwlcCHg4nMnhXFfcah4AaABAg",
+        "video": "MUAxJorHRDI",
+        "hash": "60548c8d161fcba65c7e40072dcdb78c368cc783ab42363abc35f8e530f83ac2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796664958.0357487
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -60738,36 +60766,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-07",
-      "read": 166,
+      "read": 174,
       "write": 50,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 1,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 1,
+      "ai_retries": 1,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 166,
+      "read_units": 174,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1NlNURk5WRlY0VFVSak0wMTZXWE5OVkdNMVRtcFJNMDFxVlhoT1ZFVjNUbnBqZWs1cGQybFdWMlF6V214R1dWTXpWbXhqUlRWeVkyczVUbGRXVlRKT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JWVldhRXhrVjFaM1ZHMTBlVlF3TVZwV1ZGa3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVUxNlozbE5SR2N5VG5wWmQwNXFZM05OVkdNMVRtcEplazlFU1hkUFJGa3pUbXBCTWs1NWQybFdWMlEyVWtkS1NHTlZWbUZrYmxKT1RWZEdiV0pyUmpGU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JWbHJaSGhTVm5BeVpFVXdlRmxYV25WUldGWkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998145,
+  "last_successful_run_slot": 998146,
   "footballi_recent_publications": {
     "1080303": 1796662896.3535624,
     "1080302": 1796662896.3535624,
@@ -61082,7 +61112,9 @@
       "discovery_timestamp": 1796662897.6664128,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1080295,
@@ -74091,18 +74123,18 @@
         "generation": 1,
         "sha256": "c966c73d75ad3ef0c9bad459d85878264a97139a390e3d9ea0850b2f4aee2da5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nسهراب بختیاری‌زاده: نفتچی را می‌شناسیم و با تمرکز بازی می‌کنیم\nhttps://footballi.net/video/1080302/%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C%D9%85-%D9%88-%D8%A8%D8%A7-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 24 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nسهراب بختیاری‌زاده: نفتچی را می‌شناسیم و با تمرکز بازی می‌کنیم\nhttps://footballi.net/video/1080302/%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%B4%D9%86%D8%A7%D8%B3%DB%8C%D9%85-%D9%88-%D8%A8%D8%A7-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 24 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 984
       }
     },
     "updated_at": 1796662868.80439,
     "keyboard_codes": [
-      "C64157B12786",
-      "76D712C23BDD",
-      "8E7B90383D18"
+      "A97DD247013E",
+      "03EC7D40D87B"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -75320,7 +75352,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 7
+      "classified_attempts": 10
     },
     "weekly": {
       "since": "2026-12-07",
@@ -75330,9 +75362,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-07",
-      "status": "ready",
-      "scanned": 231,
-      "unclassified": 0,
+      "status": "invalid_classifications",
+      "scanned": 234,
+      "unclassified": 2,
       "ambiguous": 18,
       "ambiguous_examples": [
         "-zc73CByBso",
@@ -75504,7 +75536,7 @@
           "related": 12
         }
       ],
-      "queued": 16,
+      "queued": 18,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -78474,6 +78506,35 @@
         "checked_day": "2026-12-07",
         "classification": {
           "clubs": [],
+          "topic": "other"
+        }
+      },
+      "lmF7g5mRh-w": {
+        "title": "حسین‌زاده: این برد را به مالک کاراگستر تقدیم می‌کنم",
+        "published_at": "2026-12-07T17:04:16Z",
+        "generation": 1,
+        "signature": "81d59dc20d8c90db17c237f763289b8204e5ecf203288434db02539ed0c29b6d",
+        "checked_day": "2026-12-07",
+        "invalid_attempts": 1
+      },
+      "e5MBwU5EDWo": {
+        "title": "ماجرای هزینه ۱۷ میلیون تومانی برای پیراهن یاسر آسانی",
+        "published_at": "2026-12-07T17:03:05Z",
+        "generation": 1,
+        "signature": "e9b572373b6efd36047594de23de2d334e6d8ca07ac0af7fa749bc904976b623",
+        "checked_day": "2026-12-07",
+        "invalid_attempts": 1
+      },
+      "lMkr6y13B_g": {
+        "title": "نحوه عجیب توزیع بلیت بازی استقلال با نفتچی",
+        "published_at": "2026-12-07T17:02:31Z",
+        "generation": 1,
+        "signature": "23b2ab8826d63b4a8c5c861e833b91cbe7c300be8a556684efbff75535b02e85",
+        "checked_day": "2026-12-07",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
           "topic": "other"
         }
       }
