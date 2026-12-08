@@ -24,9 +24,9 @@
 - Telegram review, 98 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 2 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 0 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
