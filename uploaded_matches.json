@@ -53542,7 +53542,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T13:01:38.284322+00:00",
+    "finished_at": "2026-12-08T16:32:29.496545+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53563,6 +53563,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 99,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 237,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796733094.954023,
@@ -53804,6 +53822,42 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796735050.2041938
+      },
+      "UgxbBN1Z9BrgjQlPCut4AaABAg": {
+        "parent": "UgxbBN1Z9BrgjQlPCut4AaABAg",
+        "video": "MnI1zGFsSTA",
+        "hash": "f79235e92d1e4d640ed0af0e0f1dd6aabde07e3bb774e6e9f54f14f6f18197eb",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796736783.623682
+      },
+      "Ugz--BJh4JKNZvQ4qAt4AaABAg": {
+        "parent": "Ugz--BJh4JKNZvQ4qAt4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "b648c9f1d064148e62c0f34f967cec0a5e407947b6a3b73bea278a50fdaec310",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796736783.6236932
+      },
+      "Ugwx2NEFwRWJ-2xFZ594AaABAg": {
+        "parent": "Ugwx2NEFwRWJ-2xFZ594AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "30c90902c7414debe7180752f6471d87ca5633b9497db839c812ac5f246f57a3",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796736783.6236982
+      },
+      "UgxQRXeb9xKXZrQCofB4AaABAg": {
+        "parent": "UgxQRXeb9xKXZrQCofB4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "83b100396c34a5b8c561cb1d440c04a7c238c4d0a8c311cd6a7c32aab9b657a3",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796736783.6237025
       }
     },
     "records": {
@@ -64930,38 +64984,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 107,
+      "read": 114,
       "write": 500,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 5,
+      "discovered": 4,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 5,
-      "ai_retries": 5,
-      "archive_pages": 3,
-      "remaining": 5,
+      "retries": 4,
+      "ai_retries": 4,
+      "archive_pages": 2,
+      "remaining": 9,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "ai_unavailable"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 107,
+      "read_units": 114,
       "write_units": 500,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5VVVYcE9SR2N6VDBSck0wNTZSWE5OVkdNMVRsUkZOVTVFVFRCUFJHTTBUMVJqTTAxVGQybFdWMlEyWVVNeGJtUldiSFpVVkd4VVYyMWFNMUZxWkVKVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IweFhaREZYVnpsT1QxWk9ZVnB1WkVOT01FWkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998185,
+  "last_successful_run_slot": 998186,
   "footballi_recent_publications": {
     "1080508": 1796734896.505115,
     "1080507": 1796733082.6967623,
@@ -79169,16 +79223,18 @@
         "generation": 1,
         "sha256": "038615dbf0115c65d181db4108576b32c923d72cd9196f16a964239de48f2838",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nلحظات پرالتهاب؛ وقتی بازیکنان کنترل خود را از دست می‌دهند!\nhttps://footballi.net/video/1080499/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%BE%D8%B1%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D9%88%D9%82%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D9%85%DB%8C-%D8%AF%D9%87%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 762 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nلحظات پرالتهاب؛ وقتی بازیکنان کنترل خود را از دست می‌دهند!\nhttps://footballi.net/video/1080499/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%BE%D8%B1%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D9%88%D9%82%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D9%85%DB%8C-%D8%AF%D9%87%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 762 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1056
       }
     },
     "updated_at": 1796733052.7975914,
     "keyboard_codes": [
+      "2842FA610AA6",
       "CC5272F12143"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -80479,7 +80535,7 @@
       "added": 5,
       "new_added": 0,
       "archive_added": 5,
-      "classified_attempts": 15
+      "classified_attempts": 17
     },
     "weekly": {
       "since": "2026-12-07",
@@ -80489,9 +80545,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-08",
-      "status": "ai_unavailable",
+      "status": "invalid_classifications",
       "scanned": 247,
-      "unclassified": 3,
+      "unclassified": 2,
       "ambiguous": 19,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -83803,13 +83859,20 @@
         "title": "واکنش کنعانی‌زادگان به بی‌محلی اورونوف پیش از بازی پرسپولیس و سپاهان",
         "published_at": "2026-12-08T12:10:18Z",
         "generation": 1,
-        "signature": "7be7e20dfd8e40d3b04189001269082c21966fb8d2702a9dda2cae2f7c435a6f"
+        "signature": "7be7e20dfd8e40d3b04189001269082c21966fb8d2702a9dda2cae2f7c435a6f",
+        "checked_day": "2026-12-08",
+        "invalid_attempts": 1
       },
       "URTuA2FyEU0": {
         "title": "افشاگری محمدحسین میثاقی درباره عملکرد تاجرنیا در استقلال",
         "published_at": "2026-12-08T12:31:59Z",
         "generation": 1,
-        "signature": "af02c7b2cfb71dbf3b621ccd5019427b9f7f49c7977481febfef956768ed3da4"
+        "signature": "af02c7b2cfb71dbf3b621ccd5019427b9f7f49c7977481febfef956768ed3da4",
+        "checked_day": "2026-12-08",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -83896,7 +83959,8 @@
         "e5MBwU5EDWo": true,
         "wDCp5aZcT3I": true,
         "nlTR3Yntufs": true,
-        "dGIIdbe5Kr4": true
+        "dGIIdbe5Kr4": true,
+        "URTuA2FyEU0": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -84054,7 +84118,8 @@
         "pegOqCoFyYo": true,
         "XQRNWSOeS2M": true,
         "StzD14OjQYo": true,
-        "pW4P7vTimeQ": true
+        "pW4P7vTimeQ": true,
+        "URTuA2FyEU0": true
       },
       "PLVTpmU9t8LYo": {
         "2wR4RF-hok4": true,
