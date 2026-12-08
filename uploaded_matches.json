@@ -53661,7 +53661,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T15:31:23.620733+00:00",
+    "finished_at": "2026-12-08T19:03:28.274712+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53684,6 +53684,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "editorial_approval_missing": 8,
+        "telegram_rejected": 102,
+        "quality_or_format_rejected": 238,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -65294,22 +65312,78 @@
         "reply_id": "Ugwyxt-6y6bJnyBZUC54AaABAg.Ae9k2mmfAbWAe9mo51pKyG",
         "video": "wDCp5aZcT3I",
         "reply_basis": "conversation"
+      },
+      "Ugx0-YeMDqPP_UUkN7x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e5e6e1280f2c1e8d11baaf1754b5340e4896d649aae28520e3e296970db7fa66",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzny0u18dzbJnkWeYR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "29672d11b86ae15d7157ab136b61f23ee9bca7acf116a99093321c044fddd5cc",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyGeFTGJxXahSAG--l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5a4a01ceca220d0cf937bc4814129ed49597d78f39df8901a3d04cb31f90f410",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxBZcm4zV5oVJ1VodJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a85ebce4ae8dcd06e5018c886fc03b6b20bfff51596162e9923e2257111b22cc",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwnSiqB-u9qSRTZZUJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a1f8f36ec3282f22bb33fb42faaf921b74888a2da6684b244f133454c215b46f",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxM3iGO49kqKA3Lthx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "9e767b6acfe3813297c1ac3210ceabf5e098e1b14532805faa0fbb855eb345af",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyup8xB8Su9BaNu5x54AaABAg.Ae9mJ5LwU2EAe9qFQYfP5j": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bc638eb68a036a27c7a206fedb00b8634b18c7cb618707b717178ed7ec08205e",
+        "reviewed_at": 1796744036,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 163,
+      "read": 171,
       "write": 700,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 7,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -65319,16 +65393,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 163,
+      "read_units": 171,
       "write_units": 700,
       "moderation_write_units": 350
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVJYbE9WR041VGxSbmVVNXFXWE5OVkdNMVRtcFZlRTFVU1RGT2Vra3hUMFJKTWs1cGQybFdWMlExWVd4a1RFMUhjSGxQUnpscllVUkNTMkZ1Y0hoT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NWWXdjM2RoYmtrMFlqSlNiMDFGY0hGbGJrVXhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWs5RVVUVk5hbXMxVGxScmVVMVVVWE5OVkdNMVRtcE5ORTVFYTNsUFZHc3hUMVJKZUU1RGQybFdWMlExVVRCU1VHSnRSa2xpUkU1M1ZXeFdTRk5FVW5oUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JGSkZPWFZaVldoelRUTkNVMVpWWkVsT1NFWkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998190,
+  "last_successful_run_slot": 998191,
   "footballi_recent_publications": {
     "1080526": 1796743881.387515,
     "1080525": 1796743881.387515,
@@ -79756,16 +79830,18 @@
         "generation": 1,
         "sha256": "3825ca8b62c9dc7d7bd196b0c53595e8654a26fe8c1d51b6d9874e05cccc2817",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nچالش فوتبالی با فیلیپه کوتینیو\nhttps://footballi.net/video/1080525/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7-%D9%81%DB%8C%D9%84%DB%8C%D9%BE%D9%87-%DA%A9%D9%88%D8%AA%DB%8C%D9%86%DB%8C%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 69 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nچالش فوتبالی با فیلیپه کوتینیو\nhttps://footballi.net/video/1080525/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7-%D9%81%DB%8C%D9%84%DB%8C%D9%BE%D9%87-%DA%A9%D9%88%D8%AA%DB%8C%D9%86%DB%8C%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 69 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1076
       }
     },
     "updated_at": 1796742066.0643241,
     "keyboard_codes": [
+      "E66013C3C9EC",
       "063870C40341"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -81080,7 +81156,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-08",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 249,
       "unclassified": 3,
       "ambiguous": 19,

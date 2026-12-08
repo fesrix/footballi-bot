@@ -14,26 +14,27 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 3 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
-- Telegram review, 237 videos: The file did not pass the video quality or format checks.
+- Telegram review, 238 videos: The file did not pass the video quality or format checks.
 - Telegram review, 102 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 8 new comments; reviewed 8.
-- Sent 1 replies, removed 1 comments, and kept 6 without a reply.
+- Found 7 new comments; reviewed 7.
+- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 81 | 433935 | 138052.0 | 535 |
-| VIDEO | 172 | 191532 | 370645.0 | 438 |
+| SHORTS | 81 | 433833 | 138045.0 | 537 |
+| VIDEO | 172 | 191488 | 370636.0 | 438 |
 | SUMMARY | 19 | 43565 | 156256.0 | 83 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3776 | 10355.0 | 12 |
@@ -55,7 +56,7 @@
 - short: 55 mature samples, preferred Tehran times: 18:30
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-08
+- Mode: auto | Status: ready | Tehran date: 2026-12-08
 - Public uploads indexed: 249 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 19 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 5 (5 archive, 0 new)
