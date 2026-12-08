@@ -2849,7 +2849,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080543,
+  "max_seen_video_id": 1080554,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -53722,8 +53722,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T21:31:39.810467+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-08T18:31:23.368346+00:00",
+    "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -53743,24 +53743,6 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 106,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 241,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 8,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -65807,6 +65789,14 @@
   },
   "last_successful_run_slot": 998196,
   "footballi_recent_publications": {
+    "1080554": 1796754680.1967595,
+    "1080553": 1796754680.1967595,
+    "1080552": 1796754680.1967595,
+    "1080550": 1796754680.1967595,
+    "1080549": 1796754680.1967595,
+    "1080548": 1796754680.1967595,
+    "1080547": 1796754680.1967595,
+    "1080546": 1796754680.1967595,
     "1080543": 1796752886.7173903,
     "1080541": 1796752886.7173903,
     "1080539": 1796752886.7173903,
@@ -65898,24 +65888,44 @@
     "1080360": 1796675487.3084257,
     "1080359": 1796675487.3084257,
     "1080356": 1796675487.3084257,
-    "1080352": 1796673703.8472764,
-    "1080351": 1796673703.8472764,
-    "1080349": 1796673703.8472764,
-    "1080348": 1796672122.654642,
-    "1080347": 1796672122.654642,
-    "1080346": 1796672122.654642,
-    "1080345": 1796672122.654642,
-    "1080344": 1796672122.654642,
-    "1080343": 1796672122.654642
+    "1080352": 1796673703.8472764
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-08T21:31:02.625847+03:30",
+    "fetched_at": "2026-12-08T22:00:52.917590+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080553,
+      "published_at": null,
+      "discovered_at": 1796754680.8944118,
+      "url": "https://footballi.net/video/1080553/%D8%AC%D9%88-%D9%BE%D8%B1%D8%B4%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D9%88%DB%8C%D9%84%D8%A7%D9%BE%D8%A7%D8%B1%DA%A9",
+      "title": "جو پرشور هواداران پاری‌سن‌ژرمن در اطراف استادیوم ویلاپارک",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | لیگ قهرمانان اروپا,پاری سن ژرمن,استون ویلا,هواداران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/08/tus-b3373f40-ff4e-4dc1-98d9-9e7150005b6b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/dxJghRMXZYpbu9pF1ie6kRzYmftT5kFltl9m4GbJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080553/%D8%AC%D9%88-%D9%BE%D8%B1%D8%B4%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D9%88%DB%8C%D9%84%D8%A7%D9%BE%D8%A7%D8%B1%DA%A9",
+      "source_published_at": null,
+      "source_first_seen_at": 1796754680.1967595,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796754680.894433,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1080543,
       "published_at": null,
@@ -66030,7 +66040,7 @@
       "discovery_timestamp": 1796749299.0438907,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080531,
@@ -80437,17 +80447,23 @@
         "card": "پیشنهاد انتشار\nجنجال صحنه پنالتی دیدار کاراگستر و پالایش نفت، داور لیگ یک را محروم کرد!\nhttps://footballi.net/video/1080532/%D8%AC%D9%86%D8%AC%D8%A7%D9%84-%D8%B5%D8%AD%D9%86%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%D8%A7%DA%AF%D8%B3%D8%AA%D8%B1-%D9%88-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%D9%86%D9%81%D8%AA%D8%8C-%D8%AF%D8%A7%D9%88%D8%B1-%D9%84%DB%8C%DA%AF-%DB%8C%DA%A9-%D8%B1%D8%A7-%D9%85%D8%AD%D8%B1%D9%88%D9%85-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 12 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1091,
         "decided_at": "2026-12-08T18:30:46.527287+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1080553": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "fd9c39d384de846d183470daaf9ceaee",
+        "generation": 1,
+        "sha256": "5d093f0ab1c9356eee44f4650874dbd55d1a5e8dea35e0d761e79a5c6381a8f2",
+        "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nجو پرشور هواداران پاری‌سن‌ژرمن در اطراف استادیوم ویلاپارک\nhttps://footballi.net/video/1080553/%D8%AC%D9%88-%D9%BE%D8%B1%D8%B4%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D9%88%DB%8C%D9%84%D8%A7%D9%BE%D8%A7%D8%B1%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 25 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796754646.5273075,
     "keyboard_codes": [
       "59E881A6764A"
     ],
-    "receipts": {
-      "1093": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
@@ -81745,7 +81761,14 @@
     "footballi:1080520": "excluded_content",
     "footballi:1080536": "excluded_content",
     "footballi:1080541": "excluded_content",
-    "footballi:1080539": "excluded_content"
+    "footballi:1080539": "excluded_content",
+    "footballi:1080554": "excluded_content",
+    "footballi:1080552": "excluded_content",
+    "footballi:1080550": "excluded_content",
+    "footballi:1080549": "excluded_content",
+    "footballi:1080548": "excluded_content",
+    "footballi:1080547": "excluded_content",
+    "footballi:1080546": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
