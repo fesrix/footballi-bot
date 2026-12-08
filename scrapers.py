@@ -12,6 +12,7 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlsplit
 from originals_policy import source_key
+from source_packaging import instagram_caption_headline
 
 from config import (
     ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS,
@@ -998,12 +999,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             )):
                 continue
 
-            clean_lines = [
-                re.sub(r"^[^\w\u0600-\u06FF]+", "", ln).strip()
-                for ln in caption.split("\n")
-                if ln.strip() and len(re.findall(r"[\u0600-\u06FFa-zA-Z]", ln)) >= 4
-            ]
-            first_line = clean_lines[0][:95] if clean_lines else "ویدیوی کوتاه فوتبالی"
+            first_line = instagram_caption_headline(caption) or "ویدیوی کوتاه فوتبالی"
 
             raw_reels.append({
                 "video_id": 0,

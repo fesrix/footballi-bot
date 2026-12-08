@@ -1,6 +1,7 @@
 """Source-backed choices for the active upload metadata generator."""
 
 import re
+import unicodedata
 
 import packaging_pilot as pilot
 from config import VIDEOCAST_KEYWORDS, YOUTUBE_TITLE_LIMIT
@@ -63,6 +64,66 @@ _UNSAFE_CUT = re.compile(
 _INCOMPLETE_END = {"و", "یا", "از", "با", "در", "به", "برای", "که", "پس", "پیش", "درباره"}
 
 
+_REEL_APPOSITION = re.compile(
+    r"^ویدیویی جالب و دیدنی از (?P<topic>[^،,]+)[،,]\s+(?:بازیکن|مربی|سرمربی) اسبق\s+\S"
+)
+_TAGS_LINKS_MENTIONS = re.compile(r"https?://\S+|www\.\S+|[#@][\w\u200c]+", re.I)
+
+
+def description_lines(text):
+    for raw in text.splitlines():
+        if raw.lstrip().startswith("Footballi ID:"):
+            continue
+        line = _TAGS_LINKS_MENTIONS.sub(" ", raw)
+        line = re.sub(r"^[^\w\u0600-\u06FF]+", "", line).strip()
+        if len(re.findall(r"[آ-یa-zA-Z]", line)) >= 4:
+            yield line
+
+
+def instagram_caption_headline(caption):
+    return next(description_lines(caption), "")
+
+
+def readable_headline(title):
+    trimmed = title.strip()
+    return (bool(trimmed) and len(title) <= YOUTUBE_TITLE_LIMIT
+            and not trimmed.endswith((":", "：", "،", "…", "...", "|", "–", "—"))
+            and trimmed.split()[-1] not in _INCOMPLETE_END
+            and not re.search(r"(?:بازیکن|مربی|سرمربی) اسبق$", trimmed))
+
+
+def clipped_source_prefix(title, source_title):
+    if not title or len(title) >= len(source_title) or not source_title.startswith(title):
+        return False
+    next_char = source_title[len(title)]
+    return (title[-1].isalnum() or title[-1] in "\u200c\u200d" or bool(unicodedata.combining(title[-1]))) and (
+        next_char.isalnum() or next_char in "\u200c\u200d" or bool(unicodedata.combining(next_char))
+    )
+
+
+def has_description_prose(text):
+    return any(len(words(line)) >= 2 for line in description_lines(text))
+
+
+def description_prose(description, title, source_description, source_url):
+    if has_description_prose(description):
+        return description
+    if not contains_source_instruction(source_description):
+        known = pilot.description_terms(title)
+        for line in description_lines(source_description):
+            if len(line) <= 220 and len(pilot.description_terms(line) - known) >= 2:
+                prose = "توضیح منبع: " + line
+                return "\n\n".join(part for part in (prose, description) if part)
+    # The canonical credit URL is appended separately by the uploader.
+    if source_url.startswith(("https://instagram.com/", "https://www.instagram.com/")):
+        prose = "منبع این ویدیو، صفحهٔ فوتبالی در اینستاگرام است."
+    elif source_url.startswith(("https://footballi.net/", "https://www.footballi.net/")):
+        prose = "منبع این ویدیو، وب‌سایت فوتبالی است."
+    else:
+        prose = "این ویدیو در کانال فوتبالی منتشر می‌شود."
+    return "\n\n".join(part for part in (prose, description) if part)
+
+
 def programme_label(headline, category):
     if category == "POSHTE_KHAT" or POSHTE_KHAT_TITLE_RE.search(headline):
         return POSHTE_KHAT_TITLE
@@ -81,9 +142,13 @@ def fit_headline(headline, category):
         if brand not in headline:
             headline = f"{brand} | {headline}"
     if len(headline) <= YOUTUBE_TITLE_LIMIT:
-        return headline
+        return headline if readable_headline(headline) else ""
     if _UNSAFE_CUT.search(headline) or _QUALIFIED.search(headline):
         return ""
+    if apposition := _REEL_APPOSITION.match(headline):
+        topic = apposition["topic"].replace(" و به‌یادماندنی", "", 1)
+        if readable_headline(topic):
+            return topic
     # A lone headline or a trailing qualification is never cut mid-statement.
     parts = re.split(r"\s+\|\s+", headline)
     for end in range(len(parts) - 1, 0, -1):
@@ -92,7 +157,7 @@ def fit_headline(headline, category):
             continue
         if brand and brand.casefold() not in prefix.casefold():
             prefix = f"{brand} | {prefix}"
-        if len(prefix) <= YOUTUBE_TITLE_LIMIT:
+        if readable_headline(prefix):
             return prefix
     return ""
 

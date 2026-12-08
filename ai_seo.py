@@ -41,7 +41,9 @@ def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool
     if not t or not d or not isinstance(tags, list):
         return None
     t = re.sub(r"#shorts\b", "", t, flags=re.IGNORECASE)
-    t = re.sub(r"[<>\r\n]", " ", t).strip()[:title_limit]
+    t = re.sub(r"[<>\r\n]", " ", t).strip()
+    if len(t) > title_limit:
+        return None
     d = re.sub(r"[<>]", "", d)
     d = re.sub(r"#shorts\b", "", d, flags=re.IGNORECASE).strip()[:4800]
     if not t or not d:

@@ -30,6 +30,5 @@ class OriginalShowPriorityTests(unittest.TestCase):
                 self.assertEqual(title, f"گفتگو | {name}")
             self.assertEqual(uploader.format_upload_title("گفتگو", candidate, category), f"{name} | گفتگو")
         title = uploader.format_upload_title("گ" * 100 + " | پشت خط", candidate, "VIDEO")
-        self.assertTrue(title.startswith(name))
-        self.assertEqual(len(title), 100)
+        self.assertEqual(title, f"مصاحبه مربی | {name}")
         self.assertEqual(uploader.format_upload_title("مصاحبه", {}, "VIDEO"), "مصاحبه")

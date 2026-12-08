@@ -38,7 +38,6 @@ from config import (
     MAIN_UPLOAD_WINDOWS,
     SHORT_UPLOAD_WINDOWS,
     STATE_FILE,
-    YOUTUBE_TITLE_LIMIT,
     SUMMARY_KEYWORDS,
     VIDEOCAST_KEYWORDS,
     POSHTE_KHAT_KEYWORDS,
@@ -57,6 +56,7 @@ from scrapers import (
     MIN_ABSOLUTE_VIDEO_ID,
 )
 import ai_seo
+import source_packaging
 from source_packaging import POSHTE_KHAT_TITLE, POSHTE_KHAT_TITLE_RE
 import match_title_review
 import large_media
@@ -476,14 +476,27 @@ def trusted_episode(item, now):
     return ""
 
 
+def publication_source_title(candidate):
+    title = candidate.get("title") or candidate.get("source_title") or ""
+    # Older Instagram queue entries stored a 95-character caption prefix.
+    if len(title) == 95 and candidate.get("source") == "instagram" and telegram.source_id(candidate).startswith("instagram:"):
+        full = source_packaging.instagram_caption_headline(candidate.get("description") or "")
+        if len(full) > len(title) and full.startswith(title):
+            return full
+    return title
+
+
 def format_upload_title(title, candidate, category):
-    if category != "POSHTE_KHAT" and footballi_show(candidate) != "POSHTE_KHAT":
-        return title[:YOUTUBE_TITLE_LIMIT]
-    title = POSHTE_KHAT_TITLE_RE.sub(POSHTE_KHAT_TITLE, title)
-    if POSHTE_KHAT_TITLE not in title[:YOUTUBE_TITLE_LIMIT]:
-        topic = POSHTE_KHAT_TITLE_RE.sub("", title).strip(" |–—:-‌")
-        title = f"{POSHTE_KHAT_TITLE} | {topic}" if topic else POSHTE_KHAT_TITLE
-    return title[:YOUTUBE_TITLE_LIMIT]
+    if footballi_show(candidate) == "POSHTE_KHAT":
+        category = "POSHTE_KHAT"
+    source_title = publication_source_title(candidate)
+    if not source_packaging.clipped_source_prefix(title, source_title):
+        fitted = source_packaging.fit_headline(title, category)
+        if fitted:
+            return fitted
+    return (source_packaging.fit_headline(source_title, category)
+            or source_packaging.programme_label(source_title, category)
+            or "ویدیوی فوتبالی")
 
 
 def format_source_description(description, source_url):
@@ -502,10 +515,22 @@ def format_source_description(description, source_url):
 
 
 def format_publish_metadata(seo, candidate, category, source_url, marker):
-    description = format_source_description(seo.get("description", candidate.get("description", "")), source_url)
+    title = format_upload_title(seo.get("title", publication_source_title(candidate)), candidate, category)
+    exact_editorial = (candidate.get("source_editorial_description")
+                       if candidate.get("exact_mp4") and telegram.source_id(candidate).startswith("footballi:")
+                       else None)
+    source_description = exact_editorial or candidate.get("description") or ""
+    description = source_packaging.description_prose(
+        seo.get("description") or "", title, source_description, source_url or "",
+    )
+    if marker:
+        # Reserve space for the source credit and approval marker before adding them.
+        credit = format_source_description("", source_url)
+        description = description[:max(0, 4900 - len(credit) - 2)].rstrip()
+    description = format_source_description(description, source_url)
     return {
-        "title": format_upload_title(seo.get("title", candidate["title"]), candidate, category),
-        "description": description[:4900] + "\n\n" + marker if marker else description,
+        "title": title,
+        "description": description + "\n\n" + marker if marker else description,
         "tags": seo.get("tags", ["فوتبالی", "فوتبال ایران"]),
     }
 
@@ -1462,7 +1487,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "competition": candidate.get("competition"),
             "kickoff_at": candidate.get("kickoff_at"),
         }
-    source_title, source_description = candidate["title"], candidate.get("description") or ""
+    source_title, source_description = publication_source_title(candidate), candidate.get("description") or ""
     fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
     if not fallback:
         arm = None
@@ -1551,6 +1576,15 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             else:
                 final_desc = proposed
                 trial_outcome = "applied"
+
+    if (not source_packaging.readable_headline(final_title)
+            or source_packaging.clipped_source_prefix(final_title, source_title)
+            or not source_packaging.has_description_prose(final_desc)):
+        print(f"[UPLOAD] Deferred {source_id}: incomplete metadata.")
+        if approval_card:
+            telegram.set_notice(approval_card, "انتشار تا آماده شدن عنوان و توضیح کامل به تعویق افتاد.")
+        save_state(state)
+        return False
 
     source_published = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
     thumb_measurement = {"source": "not_applicable" if is_short else "unknown",

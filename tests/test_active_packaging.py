@@ -33,9 +33,12 @@ class SourcePackagingTests(unittest.TestCase):
     def test_source_headline_is_preserved_at_90_91_and_100(self):
         start = "افشین قطبی در نشست خبری درباره نقشش در دوران مربیگری پرسپولیس توضیح داد و پاسخ دیگری داد"
         with patch.dict(os.environ, {"GEMINI_API_KEY": "", "ARVAN_API_KEY": ""}):
-            for size in (90, 91, 100):
+            for size, headline in (
+                (90, start.replace("درباره", "در مورد") + "."),
+                (91, start.replace("نقشش", "نقش خود")),
+                (100, start + " در همان روز"),
+            ):
                 with self.subTest(size=size):
-                    headline = (start + " درباره شرایط آینده")[:size]
                     self.assertEqual(len(headline), size)
                     self.assertEqual(source_packaging.evidence(headline, "", "VIDEO", False)["titles"][0], headline)
                     self.assertEqual(ai_seo.generate_seo_metadata(headline, CONTEXT)["title"], headline)
