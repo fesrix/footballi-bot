@@ -24,8 +24,8 @@
 - Telegram review, 98 videos: Declined during Telegram review.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 1 replies, removed 0 comments, and kept 8 without a reply.
+- Found 8 new comments; reviewed 8.
+- Sent 2 replies, removed 0 comments, and kept 6 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-05 | Revision: a06aa76d0a43242c
-- Updated profiles: main, short
+- Data through: 2026-12-05 | Revision: 019ad5738bdc8944
+- Updated profiles: short
 - Candidates with an Analytics adjustment: 0
 - main: 60 mature samples, preferred Tehran times: 16:30
-- short: 52 mature samples, preferred Tehran times: 18:30
+- short: 55 mature samples, preferred Tehran times: 18:30
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-08
