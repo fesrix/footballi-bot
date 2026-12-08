@@ -53722,7 +53722,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T21:25:39.815873+00:00",
+    "finished_at": "2026-12-09T00:56:33.117633+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -53743,6 +53743,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 109,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 243,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -66231,22 +66249,54 @@
         "reviewed_at": 1796763769,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwyPK4bcFB83BctckZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "20d0d2ce75a61a4887b79fb0b2ed75464a11a29cbb1674f64a5d53f9a8c1c613",
+        "reviewed_at": 1796765202,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx9Sv8IvV-h05KDiSR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "baa3b22219e2d0c963a170af5ff069c59269d7836ab0b7b6869648342fa42b78",
+        "reviewed_at": 1796765203,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyYIIdO6tUKF5me0BB4AaABAg.AeAKrRPe7mEAeAS6-8tSzE": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d3196ce5d09124ed0924c97c7d8e1d5cd0ca2e4d634341ecfd0cdbbc1d662437",
+        "reviewed_at": 1796765203,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxLXYxYL_gvNYuqc9V4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "ec5e7888864c2a7748b4bce4ce95fc1fa8d88bda42c3bdec3c06d69d2a90f037",
+        "reviewed_at": 1796765204,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 283,
-      "write": 1150,
-      "moderation_write": 700
+      "read": 292,
+      "write": 1200,
+      "moderation_write": 750
     },
     "last_run": {
-      "discovered": 9,
-      "reviewed": 11,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 9,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 2,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -66256,14 +66306,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 283,
-      "write_units": 1150,
-      "moderation_write_units": 700
+      "read_units": 292,
+      "write_units": 1200,
+      "moderation_write_units": 750
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1VWF6RlBWRlY0VFVSTk1FNUVSWE5OVkdNMVRtcFZNVTlVVlRWT1ZFVjNUWHBSTUUxVGQybFdWMlEyWXpKa2NVOUdUbFJaVldzeFdqSmtVRmRIYkhoTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2Vsb3lielJWTVU1b1UxUldibG93T1ZsaFdFVjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxcWF6UlBWRWsxVG1wUk5VMTZhM05OVkdNMVRtcFJlVTlVWnpWTmFtc3lUa1JyZWs5VGQybFdWMlF6WlZkT2NtSnFValZPUmxVMVVrUk9UV1JzY0U5aVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa05Wa3lkSFZPU0dzd1ZsUnNSVTB3ZURKWGF6VnpUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998202,
   "footballi_recent_publications": {
@@ -81157,14 +81207,18 @@
         "generation": 1,
         "sha256": "dfb2042bb26450ec1e14a99d1f874623e4e7879a96a0ece365bae8423c2c0da7",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nچرا همه از گزارش‌های عباس قانع بیزارند؟\nhttps://www.instagram.com/p/Dgs1Jc4omg4/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796760697.0\nشورت | 76 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nچرا همه از گزارش‌های عباس قانع بیزارند؟\nhttps://www.instagram.com/p/Dgs1Jc4omg4/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1796760697.0\nشورت | 76 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1106
       }
     },
     "updated_at": 1796763669.9252615,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "128BDE80903C",
+      "65ECFB8340C7"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -82711,7 +82765,7 @@
       "u2mtel-mklE": {
         "title": "مروری بر لحظات به‌یادماندنی، مصاحبه‌های جذاب و خاطرات شیرین مهرداد میناوند",
         "published_at": "2026-12-02T15:39:24Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "0efc1a12345f9b3fe3c217af87764ed7c075ae547d9bad259594ba78a82c43d4",
         "classification": {
           "clubs": [],
@@ -82722,7 +82776,7 @@
       "zvPbpIIt7-Y": {
         "title": "حواشی و لحظات پیش از بازی فولاد و تراکتور",
         "published_at": "2026-12-02T13:35:49Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "ee016e62a457af25f14729eba0dc87635cfa172bcf4b9d3ea57f3b3735d71f0c",
         "classification": {
           "clubs": [
@@ -82736,7 +82790,7 @@
       "VksW0ejaK0I": {
         "title": "ویدیو باشگاه ملوان برای افشین قطبی",
         "published_at": "2026-12-02T08:32:07Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "05470dab6fb92b4f26fb258f82246817cbd8a04a62bd8b7faf2c0cff5ab59908",
         "classification": {
           "clubs": [
@@ -82749,7 +82803,7 @@
       "yu30bnTyPUg": {
         "title": "قهرمانی تیم چهارمحال و بختیاری در مسابقات گلف بانوان کشور",
         "published_at": "2026-12-01T21:37:53Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "02073aac135dd333ed10ad4a2ae6c21a5feeb6a9650e20ff0b07d458ad0f6c6e",
         "classification": {
           "clubs": [],
@@ -82760,7 +82814,7 @@
       "vqxI8u7e5h8": {
         "title": "اعتراض حسین‌زاده پس از شکست برابر پارس جنوبی",
         "published_at": "2026-12-01T19:02:35Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "c01c0ed0733a6236c356c2eeb687ff590b089151b7fc74a38015743e9712ced0",
         "classification": {
           "clubs": [],
@@ -82771,7 +82825,7 @@
       "DYmo7qdP8-I": {
         "title": "لحظات حساس و حواشی بازی آریو اسلامشهر و نیروی زمینی",
         "published_at": "2026-12-01T18:33:09Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "cbd31555a0277c4e162db4f0956a8745def8717cce56ba39a3e75a6bcb0149cc",
         "classification": {
           "clubs": [
@@ -82785,7 +82839,7 @@
       "jyvC9IEWdMA": {
         "title": "صحبت‌های محمد فدایی درباره وضعیت تیم نیروی زمینی",
         "published_at": "2026-12-01T17:32:12Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "e6de4837d293fbf10d952a1ec4b40ec354b2e1301d9a8fbd9b5f6d6e1646a48b",
         "classification": {
           "clubs": [
@@ -82798,7 +82852,7 @@
       "YLq7oe8vLeI": {
         "title": "حمید مطهری: نباید فریب شکست‌های اخیر تراکتور را بخوریم",
         "published_at": "2026-12-01T17:02:51Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "2448d2bbe014508315d95f37e14b4f76bd2e42c6d3613c20687e31b66627669a",
         "classification": {
           "clubs": [],
@@ -82809,7 +82863,7 @@
       "e54pdOgXp0I": {
         "title": "واکنش سرمربی فرد البرز به تساوی ۳ بر ۳ مقابل مس رفسنجان",
         "published_at": "2026-12-01T16:32:11Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "f6a6b7cb3f61c9457698c71b36c9a7afbf9efc961008c72d3e62026602a3f083",
         "classification": {
           "clubs": [
@@ -82822,7 +82876,7 @@
       "tbt5dx1P_nU": {
         "title": "لحظات حساس و جذاب بازی مس رفسنجان ۳-۳ فرد البرز",
         "published_at": "2026-12-01T15:02:30Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "6c651fbd3558f6451423e6f7b6b59a0dec6cd8fa36eb8907704040413ca045d5",
         "classification": {
           "clubs": [
@@ -82836,7 +82890,7 @@
       "P6e2uWnSC-w": {
         "title": "رحمتی: هند منجر به پنالتی کاملا ناخواسته بود!",
         "published_at": "2026-12-01T14:03:40Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "3ddd7ef4edc24bccbcf5e46f24d90e8b0022ba36da295f992f11d7e568d70985",
         "classification": {
           "clubs": [],
@@ -82847,7 +82901,7 @@
       "pW4P7vTimeQ": {
         "title": "صحبت‌های میثاقی درباره وضعیت دنیل گرا",
         "published_at": "2026-12-01T13:33:03Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "736b86a901c593af4687e11c443e04a7a8b6513fe367028bb493138cd89d16a7",
         "classification": {
           "clubs": [],
@@ -82858,7 +82912,7 @@
       "v6NITc-pPIo": {
         "title": "صحبتهای بازیکنان تیم ملی فوتبال ساحلی پس از قهرمانی در آسیا",
         "published_at": "2026-12-01T06:35:32Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "94bd3e36002f4071c91780fe3826fe7b9b966cc111acdb0235225d195254d028",
         "classification": {
           "clubs": [],
@@ -82869,7 +82923,7 @@
       "JKBRib6png8": {
         "title": "حامد مومنی: تیم ملی فوتبال ساحلی از شانس‌های کسب مقام است",
         "published_at": "2026-12-01T06:34:47Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "3b5aeb1b55e19b8d68905074b841fb0772cfa9fe022e877376ac4a8632744c5f",
         "classification": {
           "clubs": [],
@@ -82880,7 +82934,7 @@
       "7G5PjqFc_gA": {
         "title": "جزئیات وام ۴ میلیون دلاری هلدینگ به باشگاه استقلال",
         "published_at": "2026-12-01T06:33:24Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "ca1d8858bfa4922617c35a2e4886d57e8c4fef8d341e921c3f7bd26fa83fae51",
         "classification": {
           "clubs": [
@@ -82893,7 +82947,7 @@
       "StzD14OjQYo": {
         "title": "واکنش میثاقی به نحوه پرداخت طلب کاریله",
         "published_at": "2026-12-01T06:33:15Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "76d3366e20c8a95aabd19913995e44b4e6f5cbc548428fa046a968482a0e8b1e",
         "classification": {
           "clubs": [],
@@ -82904,7 +82958,7 @@
       "XQRNWSOeS2M": {
         "title": "انتقاد میثاقی از خریدهای استقلال و پرسپولیس",
         "published_at": "2026-12-01T06:32:52Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "36bea687721c7ca7d08dfaf1f2b6e2621c782c6bde7e85101448822259ca515e",
         "classification": {
           "clubs": [
@@ -82918,7 +82972,7 @@
       "HNG4wrj7vi8": {
         "title": "واکنش هومن افاضلی به سوالات درباره تیم ملی ایران",
         "published_at": "2026-11-30T19:04:12Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "8ca94afe4f0504803f6b277a56e394d690cfdf9d3cf65699a8412d7384a9ed26",
         "classification": {
           "clubs": [],
@@ -82929,7 +82983,7 @@
       "7XRrHfJgamI": {
         "title": "محمد ربیعی: بازی با استقلال جذاب خواهد بود",
         "published_at": "2026-11-30T18:32:22Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "e8d2fb777ebbf6dfd046016a6c061ee8e4eb61a8755a9790dcc44471d6c60edc",
         "classification": {
           "clubs": [],
@@ -82940,7 +82994,7 @@
       "FRiN0XZ3QL0": {
         "title": "حواشی و اتفاقات بازی هوادار و شاهین بندر عامری در جام آزادگان",
         "published_at": "2026-11-30T17:32:54Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "f2fbfeef3f39afbc244714647404587e86c18fb96caf8aa2bc32bf4782f6b36e",
         "classification": {
           "clubs": [
@@ -82954,7 +83008,7 @@
       "99Sxo6xxfdY": {
         "title": "دانیال فدایی: بیش از نیمی از تیم‌های پایه ملی از تهران هستند",
         "published_at": "2026-11-30T16:33:07Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "1877ffb82eba7d5809c961fc5bbee197ff8a405bee4f0a34340aabeed2198a8d",
         "classification": {
           "clubs": [],
@@ -82965,7 +83019,7 @@
       "Oy3KrX1j0N8": {
         "title": "صحبت‌های مهرداد طهماسبی پس از دیدار هوادار و شاهین بندر عامری",
         "published_at": "2026-11-30T16:32:10Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "76dfc0dd167db09c0431353a6e9bc7b0868a3595d2e39bbdb66f81122bf888aa",
         "classification": {
           "clubs": [
@@ -82978,7 +83032,7 @@
       "eSG7qVEMvPA": {
         "title": "پُشتِ‌ خَط | نظر فرزاد آشوبی درباره حضور تارتار در پرسپولیس",
         "published_at": "2026-11-30T14:35:33Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "7a32c30da63f5df329c1beb92c78620eb0b920f6ab2e09e72d09818abcfa6425",
         "classification": {
           "clubs": [
@@ -82991,7 +83045,7 @@
       "t_tobrRjkWc": {
         "title": "میرشاد ماجدی: چمن مصنوعی بهتر از چمن طبیعی است",
         "published_at": "2026-11-30T13:33:39Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "55db8506d1e1bab371bff9c872fe7c1d56452890db669f357544e55d77888218",
         "classification": {
           "clubs": [],
@@ -83002,7 +83056,7 @@
       "2K25sESygww": {
         "title": "تراکتور ۵۶ ساله شد",
         "published_at": "2026-11-30T12:31:46Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "3c976a416b8cbb5310b5f85ee19ec3d57e83243cc95c5d8b123e582759866940",
         "classification": {
           "clubs": [
@@ -83015,7 +83069,7 @@
       "uDWH63F6tEs": {
         "title": "بررسی عملکرد استقلال، سپاهان، پرسپولیس و تراکتور در هفته ۱۴",
         "published_at": "2026-11-29T18:35:19Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "80ed94bbe87f19530d8dfd928d448af2695b80644d49f6f2722c2a4970f6f7f2",
         "classification": {
           "clubs": [],
@@ -83026,7 +83080,7 @@
       "4zgErPxvMmE": {
         "title": "روایت متفاوت از بازی استقلال و صنعت نفت آبادان",
         "published_at": "2026-11-29T18:27:25Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "871913e9a6b8693d46932ffb22c69db57bd609fe27f22211b44e0100051ffa7d",
         "classification": {
           "clubs": [
@@ -83040,7 +83094,7 @@
       "cf62_RSTt_M": {
         "title": "وضعیت دنیل گرا در پرسپولیس؛ مدافعی که گرم هم نمی‌کند",
         "published_at": "2026-11-29T18:01:58Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "8a2529432f5c2fd57f6fd2b7d9e66bb7c9bada4bedaf850d7ef21f9b5551a8d1",
         "classification": {
           "clubs": [
@@ -83053,7 +83107,7 @@
       "BNS2ZzR-vGw": {
         "title": "حواشی بازی استقلال و صنعت نفت آبادان",
         "published_at": "2026-11-29T07:03:05Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "add7b2d5a02eb7e5130c9c6364cfff1afaf3965c746269b39fe2db4a9bf4ec37",
         "classification": {
           "clubs": [
@@ -83067,7 +83121,7 @@
       "h9Pkue6CZrE": {
         "title": "صحبت‌های بختیاری‌زاده درباره امکانات استقلال",
         "published_at": "2026-11-29T07:01:58Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "46cd705d5c5f0b5deb5b715f543b14288e0441861daf55f1fa12c91603efe158",
         "classification": {
           "clubs": [
@@ -83080,7 +83134,7 @@
       "UdLxLFoTGxs": {
         "title": "شعار هواداران استقلال در بازی با صنعت نفت",
         "published_at": "2026-11-29T07:01:54Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "c027d90cb55af1b2eab38309d1f14ad83f24406864252a68b3fdd9409763ebe5",
         "classification": {
           "clubs": [
@@ -83093,7 +83147,7 @@
       "Gh_ITNJeTcg": {
         "title": "توصیه بختیاری‌زاده به اسلامی برای ترسیم اهداف بزرگتر",
         "published_at": "2026-11-29T07:01:53Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "5f9c49b3d49779ade1005b31eef4ece77f0206212b60c546cc2b0c33fcedd60a",
         "classification": {
           "clubs": [],
@@ -83104,7 +83158,7 @@
       "X7LzeeG4MqY": {
         "title": "صحبت‌های اعضای تیم صنعت نفت پس از شکست مقابل استقلال",
         "published_at": "2026-11-29T06:32:23Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "16f76c664572e59fd55611bd80412b7c79fccdf1a8aca7d7b30d49c8916cfb2b",
         "classification": {
           "clubs": [
@@ -83117,7 +83171,7 @@
       "vYkdhCcuYK8": {
         "title": "گفت‌وگو با هواداران استقلال پس از پیروزی مقابل صنعت نفت",
         "published_at": "2026-11-29T04:32:01Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "7655d2a62a9992eceb8af3e5f9a3c017b27aa6865332b549de968b7fea551aa8",
         "classification": {
           "clubs": [
@@ -83130,7 +83184,7 @@
       "YeGA7a8euJY": {
         "title": "جشن بازیکنان و هواداران سپاهان پس از پیروزی مقابل نساجی",
         "published_at": "2026-11-28T17:32:21Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "56f540913a589ec49289f5d16e5d879c90bb7889462b859611be675375a61ae0",
         "classification": {
           "clubs": [
@@ -83143,7 +83197,7 @@
       "ETKnN_mUYA4": {
         "title": "کارشناسی داوری آلومینیوم و پرسپولیس با حسین زرگر",
         "published_at": "2026-11-28T17:01:54Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "5aa1b759f4e764d24521842eb89dfe091fa952388df319feae54ae940f784fb1",
         "classification": {
           "clubs": [
@@ -83156,7 +83210,7 @@
       "6x1xTAsYM3o": {
         "title": "صحبت‌های محمد ربیعی در رختکن ذوب‌آهن پس از برد مقابل تراکتور",
         "published_at": "2026-11-28T16:31:57Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "0cbc50e650ff20ea496cacef4ebdf1ff0ec100a2a825c814d0f5358c54524124",
         "classification": {
           "clubs": [
@@ -83169,7 +83223,7 @@
       "z8SbwfYk9lQ": {
         "title": "گفت‌وگو با سه هوادار استقلال درباره پرسپولیس",
         "published_at": "2026-11-28T13:41:37Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "b432c4d9d2a4061f2deb6e3612db76935c6ba0ce994bf8e273d4545bb93fd685",
         "classification": {
           "clubs": [
@@ -83182,7 +83236,7 @@
       "u1yfIAO9D4o": {
         "title": "استعفای مجدد مازیار زارع از هدایت ملوان",
         "published_at": "2026-11-28T03:32:07Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "a94770984f27b41c025293bf1da6efbe35c33b266757cfc5dc422b3daf391b7c",
         "classification": {
           "clubs": [
@@ -83195,7 +83249,7 @@
       "P5DEZ3G88hs": {
         "title": "صحبت‌های تارتار درباره تساوی استقلال مقابل آلومینیوم در اراک",
         "published_at": "2026-11-28T03:32:00Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "4275feee40112adab4cba088d1cbd442844d71ae7fffe68e0c7c4300d9b7e614",
         "classification": {
           "clubs": [
@@ -83208,7 +83262,7 @@
       "-2B_OkRW3e0": {
         "title": "واکنش محمدی به حضور خلیفه و گودرزی در استقلال",
         "published_at": "2026-11-28T03:31:44Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "9661e71542936f458b704cd5918e2fd143ddff4e28d38cba1d79f4920b68d8e9",
         "classification": {
           "clubs": [
@@ -83221,7 +83275,7 @@
       "gdq5mAH5Ja0": {
         "title": "پیروز قربانی: من چیزی را زیرسبیلی رد نمی‌کنم",
         "published_at": "2026-11-28T03:31:42Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "af3c010893913a7401120ab3c1b5e527404c537d49ffff6214ecdfa185d1f59a",
         "classification": {
           "clubs": [],
@@ -83232,7 +83286,7 @@
       "dS10hsqkpeE": {
         "title": "صحبتهای بازیکنان آلومینیوم پس از دیدار با پرسپولیس",
         "published_at": "2026-11-27T18:02:40Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "5366cc4dc97c31887fc245ced2c5418fa5278b901fad66acb6ac9daa6cc3677c",
         "classification": {
           "clubs": [
@@ -83245,7 +83299,7 @@
       "GC1sGupdVfw": {
         "title": "مصاحبه بازیکنان پیکان پس از تساوی مقابل فولاد خوزستان",
         "published_at": "2026-11-27T16:33:07Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "7da334720c47078ec65d4b33184cf627966941cf9c7dcf86c87d637585daa2b0",
         "classification": {
           "clubs": [
@@ -84601,7 +84655,7 @@
       "NMN_2ofu41A": {
         "title": "محمد ربیعی: ساختار دفاعی استقلال خیلی منظم است",
         "published_at": "2026-12-02T17:33:58Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "beb136a7c48b05dbc056f76c28938ce20bfe37f41edbcf5218e2f0304c87913d",
         "classification": {
           "clubs": [
@@ -84614,7 +84668,7 @@
       "2CgMepNGEWs": {
         "title": "خروج رامین رضاییان از ورزشگاه بدون مصاحبه",
         "published_at": "2026-12-02T17:32:04Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "32569169228583580d66de797eb3344b3cb402ef432bac6ed2d1901edaaed58c",
         "classification": {
           "clubs": [],
@@ -84625,7 +84679,7 @@
       "RxlQ6-bzyIg": {
         "title": "مظفری‌زاده: بازیکنان ما در پست‌های مختلف بالانس نیستند",
         "published_at": "2026-12-02T17:41:39Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "a0fa9910e04ee48e857dc70b3b66b05e557f0d94292d8155d9f365797a5425b0",
         "classification": {
           "clubs": [],
@@ -84636,7 +84690,7 @@
       "JxOmQv7P32M": {
         "title": "هاشم‌نژاد: انگار در زمین ساحلی بازی می‌کردیم!",
         "published_at": "2026-12-02T17:40:58Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "ea4e0c6a1b8416f3905e0151b73bb2396d52d33408cfe743cc435bf5ca03e083",
         "classification": {
           "clubs": [],
@@ -84647,7 +84701,7 @@
       "kKRilEnQ3GE": {
         "title": "میلاد زکی‌پور: به هواداران تراکتور قول قهرمانی می‌دهیم",
         "published_at": "2026-12-02T17:44:36Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "9576c0c23c4490ae28b997d3d2527bd37fbe53c6bb13968199d94324f875a4f8",
         "classification": {
           "clubs": [
@@ -84695,7 +84749,7 @@
       "EyfelH_EgpU": {
         "title": "واکنش صدا و سیما به صداهای لیدر فولاد در ورزشگاه",
         "published_at": "2026-12-02T18:37:54Z",
-        "generation": 1,
+        "generation": 2,
         "signature": "82124f5bc283bb3bf03636890c86813c342b172529bfacfb24f1ce8ce18e3318",
         "classification": {
           "clubs": [
@@ -85901,7 +85955,7 @@
     "scan": {
       "generation": 2,
       "last_complete": "2026-12-02",
-      "cursor": "EAAaBlBUOkNHUQ"
+      "cursor": "EAAaB1BUOkNKWUI"
     },
     "archive_evidence": {
       "day": "2026-12-09",
