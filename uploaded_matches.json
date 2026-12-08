@@ -53661,7 +53661,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T15:01:45.919737+00:00",
+    "finished_at": "2026-12-08T18:32:31.660161+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53682,6 +53682,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 102,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 237,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -65225,41 +65243,108 @@
         "reviewed_at": 1796740386,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzSRlwSE-j6KoTbBj54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b42cfe8752866b363323335417b99131c398fc25e0a15088dc280e9b21d29c15",
+        "reviewed_at": 1796742156,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyup8xB8Su9BaNu5x54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "185eaeb123b537aab2c6c82c02f82e0177c213987d7531f32ef6a853689739bb",
+        "reviewed_at": 1796742157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKR5Sw-qUMWfFXtPd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f238bb565ade0982fe708537d7fae388b1c39edd5af524031ea24e4aff85efac",
+        "reviewed_at": 1796742157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzdUU--s6-vuqVV61N4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "dec6ca48c975a293bb3d4c910bca960e63cc7a8ebf7c289fcf8bdc1d9f03ecf9",
+        "reviewed_at": 1796742157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgySz27Qj6hYylBbmhd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f541055dd845caee0a520348b391df77dfdf93952cca11634978850321a33314",
+        "reviewed_at": 1796742157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz4ifBIOwicM1DBfp14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "83a836a67dbcb77242f2d58ab1270c40d868f6719742569e2995fe1038dd21cc",
+        "reviewed_at": 1796742157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzV0RC9Y3JSir6d2gJ4AaABAg": {
+        "status": "deleted",
+        "reason": "POLITICAL_SLOGAN",
+        "hash": "033ccf1beefeaf1cdd549e26d15bb160b57848f29d7d2dc3051582c71fac9e62",
+        "reviewed_at": 1796742158,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwyxt-6y6bJnyBZUC54AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "4bf7f149f2c987e8c13ae2e3ce3e460fec195ad09af3d08261b618f35166937e",
+        "reviewed_at": 1796742159,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugwyxt-6y6bJnyBZUC54AaABAg.Ae9k2mmfAbWAe9mo51pKyG",
+        "video": "wDCp5aZcT3I",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 152,
-      "write": 600,
-      "moderation_write": 300
+      "read": 163,
+      "write": 700,
+      "moderation_write": 350
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
-      "replied": 0,
-      "deleted": 0,
+      "reviewed_no_reply": 6,
+      "replied": 1,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 152,
-      "write_units": 600,
-      "moderation_write_units": 300
+      "read_units": 163,
+      "write_units": 700,
+      "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVJYbE9WR041VGxSbmVVNXFXWE5OVkdNMVRtcFZlRTFVU1RGT2Vra3hUMFJKTWs1cGQybFdWMlExWVd4a1RFMUhjSGxQUnpscllVUkNTMkZ1Y0hoT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NWWXdjM2RoYmtrMFlqSlNiMDFGY0hGbGJrVXhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998189,
+  "last_successful_run_slot": 998190,
   "footballi_recent_publications": {
     "1080523": 1796742104.4245343,
     "1080520": 1796740287.822262,
@@ -79589,12 +79674,13 @@
         "generation": 1,
         "sha256": "8ef2ee87caaf1c92da9970ce2c79ace6b00cf6aa7e64d7ac1fee61f9cb5b96d3",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبارسلونا با لشگری از مصدومان به مصاف منچسترسیتی می‌رود\nhttps://footballi.net/video/1080523/%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%A8%D8%A7-%D9%84%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B5%D8%AF%D9%88%D9%85%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%B5%D8%A7%D9%81-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبارسلونا با لشگری از مصدومان به مصاف منچسترسیتی می‌رود\nhttps://footballi.net/video/1080523/%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%A8%D8%A7-%D9%84%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B5%D8%AF%D9%88%D9%85%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%B5%D8%A7%D9%81-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1074
       }
     },
     "updated_at": 1796742066.0643241,
     "keyboard_codes": [
-      "973D7D07E054"
+      "063870C40341"
     ],
     "receipts": {},
     "link_requests": {},
@@ -80903,7 +80989,7 @@
       "added": 5,
       "new_added": 0,
       "archive_added": 5,
-      "classified_attempts": 19
+      "classified_attempts": 21
     },
     "weekly": {
       "since": "2026-12-07",
@@ -80913,9 +80999,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-08",
-      "status": "ai_unavailable",
+      "status": "invalid_classifications",
       "scanned": 249,
-      "unclassified": 4,
+      "unclassified": 3,
       "ambiguous": 19,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -84246,13 +84332,20 @@
         "title": "چرا پرسپولیس در آستانه لغو مجوز حرفه‌ای و حذف از آسیا است؟",
         "published_at": "2026-12-08T14:32:50Z",
         "generation": 1,
-        "signature": "0905404f674eff4b19b8c577387adee0df30684e01cd8b9f8fd73a43fd73c1c3"
+        "signature": "0905404f674eff4b19b8c577387adee0df30684e01cd8b9f8fd73a43fd73c1c3",
+        "checked_day": "2026-12-08",
+        "invalid_attempts": 1
       },
       "olSWJeQXp6s": {
         "title": "کلاهبرداری عجیب یک املاکی از مونیر",
         "published_at": "2026-12-08T14:32:18Z",
         "generation": 1,
-        "signature": "ca6a472121c8ec431cc6272f47684a20553da94802aaaa423c734e3ea86e078b"
+        "signature": "ca6a472121c8ec431cc6272f47684a20553da94802aaaa423c734e3ea86e078b",
+        "checked_day": "2026-12-08",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -84340,7 +84433,8 @@
         "wDCp5aZcT3I": true,
         "nlTR3Yntufs": true,
         "dGIIdbe5Kr4": true,
-        "URTuA2FyEU0": true
+        "URTuA2FyEU0": true,
+        "olSWJeQXp6s": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
