@@ -2829,7 +2829,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080508,
+  "max_seen_video_id": 1080517,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -53542,8 +53542,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T17:01:27.519755+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-08T17:31:34.665714+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -53568,8 +53568,8 @@
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 99,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 101,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 237,
         "missing_audio": 6
       }
@@ -53777,44 +53777,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgxbBN1Z9BrgjQlPCut4AaABAg": {
-        "parent": "UgxbBN1Z9BrgjQlPCut4AaABAg",
-        "video": "MnI1zGFsSTA",
-        "hash": "f79235e92d1e4d640ed0af0e0f1dd6aabde07e3bb774e6e9f54f14f6f18197eb",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796736783.623682
-      },
-      "Ugz--BJh4JKNZvQ4qAt4AaABAg": {
-        "parent": "Ugz--BJh4JKNZvQ4qAt4AaABAg",
-        "video": "wDCp5aZcT3I",
-        "hash": "b648c9f1d064148e62c0f34f967cec0a5e407947b6a3b73bea278a50fdaec310",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796736783.6236932
-      },
-      "Ugwx2NEFwRWJ-2xFZ594AaABAg": {
-        "parent": "Ugwx2NEFwRWJ-2xFZ594AaABAg",
-        "video": "wDCp5aZcT3I",
-        "hash": "30c90902c7414debe7180752f6471d87ca5633b9497db839c812ac5f246f57a3",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796736783.6236982
-      },
-      "UgxQRXeb9xKXZrQCofB4AaABAg": {
-        "parent": "UgxQRXeb9xKXZrQCofB4AaABAg",
-        "video": "wDCp5aZcT3I",
-        "hash": "83b100396c34a5b8c561cb1d440c04a7c238c4d0a8c311cd6a7c32aab9b657a3",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796736783.6237025
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -65033,42 +64996,124 @@
         "reply_id": "UgzC3c9rMipFg0CkN6J4AaABAg.Ae9_a7D-4plAe9cPrCTmEN",
         "video": "dGIIdbe5Kr4",
         "reply_basis": "conversation"
+      },
+      "UgxbBN1Z9BrgjQlPCut4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f79235e92d1e4d640ed0af0e0f1dd6aabde07e3bb774e6e9f54f14f6f18197eb",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz--BJh4JKNZvQ4qAt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b648c9f1d064148e62c0f34f967cec0a5e407947b6a3b73bea278a50fdaec310",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwx2NEFwRWJ-2xFZ594AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "30c90902c7414debe7180752f6471d87ca5633b9497db839c812ac5f246f57a3",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxQRXeb9xKXZrQCofB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "83b100396c34a5b8c561cb1d440c04a7c238c4d0a8c311cd6a7c32aab9b657a3",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzpJZrJeYt_vVlCRgN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "844e87b00e16b8930432b2822e2339411d4cf7ccd389becd9bbaf782e02741ed",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKzH9RYNutytYzXwV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6b11bbf176bb43d250e0f9bc6057e9b07e94f54cad97134fe082a2074a1511f8",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx0H_hRCVi-V20epUd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "7ba78056a69d4ff9214f2ffa38d299c8454c6ebca4a86e9353cd7020984b1c17",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzgOSAhfQF9Jkj5Lrl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5dd82a8907b4841f340fa61033a48eca35deed7f3b5e6ac4440e97bc298c7c97",
+        "reviewed_at": 1796738509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxGzepz__rfBubaVHJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1a99a6c6103829b2ca04d6aeb1c65c95359d0e9eeb59e673eeabc8156b2e1821",
+        "reviewed_at": 1796738511,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzgWLkyVnGIKsF29FB4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "fa59555bd354336e30ffc72a12013c9a5d20bfdc8825eefd43cce62794bdf004",
+        "reviewed_at": 1796738512,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 126,
-      "write": 550,
-      "moderation_write": 250
+      "read": 137,
+      "write": 600,
+      "moderation_write": 300
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 12,
+      "discovered": 6,
+      "reviewed": 10,
       "rechecked": 0,
-      "reviewed_no_reply": 11,
-      "replied": 1,
-      "deleted": 0,
+      "reviewed_no_reply": 9,
+      "replied": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 4,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 126,
-      "write_units": 550,
-      "moderation_write_units": 250
+      "read_units": 137,
+      "write_units": 600,
+      "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxRVVUVk5WRWt5VFVSRk5VOUVVWE5OVkdNMVRtcFZkMDVFYTNoTmFsbDNUVlJyTkU1RGQybFdWMlF6WXpCb2FFNUhhRkZOVmtKTVYycEtlVlpZVmxOTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2VsTkhSVEJoUmtGNFZVVjBZVTF1U2xaa1ZrbDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWs1RVkzcFBWRmw0VG5wak5VNUVXWE5OVkdNMVRtcE5NRTU2VFRWT2FrVXpUbnByTUU1cGQybFdWMlExVWtoV05sRnFVazlTV0VKdFVrVndVRkl3V1hSaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JXUlljRU5PUlRWR1kwZGFSVk5yT1VoU2FURnZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998187,
+  "last_successful_run_slot": 998188,
   "footballi_recent_publications": {
+    "1080517": 1796738487.594202,
+    "1080516": 1796738487.594202,
     "1080508": 1796734896.505115,
     "1080507": 1796733082.6967623,
     "1080506": 1796733082.6967623,
@@ -65166,13 +65211,11 @@
     "1080324": 1796666494.5018477,
     "1080323": 1796665063.144747,
     "1080322": 1796664692.3113604,
-    "1080320": 1796664692.3113604,
-    "1080319": 1796664692.3113604,
-    "1080315": 1796664692.3113604
+    "1080320": 1796664692.3113604
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-08T17:00:51.133644+03:30",
+    "fetched_at": "2026-12-08T17:31:03.836363+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -65204,7 +65247,7 @@
       "discovery_timestamp": 1796733083.2187114,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080502,
@@ -65262,7 +65305,7 @@
       "discovery_timestamp": 1796729483.7691364,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 2,
       "next_media_attempt": 1796733815.9519515
     },
@@ -79268,8 +79311,7 @@
         "card": "پیشنهاد انتشار\nآماده سازی آبی‌ و اناری‌ها برای شکار سیتیزن‌ها!\nhttps://footballi.net/video/1080506/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A2%D8%A8%DB%8C-%D9%88-%D8%A7%D9%86%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%DA%A9%D8%A7%D8%B1-%D8%B3%DB%8C%D8%AA%DB%8C%D8%B2%D9%86-%D9%87%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 403 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1054,
         "decided_at": "2026-12-08T14:00:58.625036+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1080499": {
         "status": "rejected",
@@ -79281,21 +79323,14 @@
         "card": "پیشنهاد انتشار\nلحظات پرالتهاب؛ وقتی بازیکنان کنترل خود را از دست می‌دهند!\nhttps://footballi.net/video/1080499/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%BE%D8%B1%D8%A7%D9%84%D8%AA%D9%87%D8%A7%D8%A8-%D9%88%D9%82%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D9%85%DB%8C-%D8%AF%D9%87%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 762 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1056,
         "decided_at": "2026-12-08T14:00:58.624980+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796738458.6250432,
-    "keyboard_codes": [
-      "2842FA610AA6",
-      "CC5272F12143"
-    ],
-    "receipts": {
-      "1058": "رد شد.",
-      "1059": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -80584,7 +80619,9 @@
     "footballi:1080504": "excluded_content",
     "footballi:1080501": "excluded_content",
     "footballi:1080507": "excluded_content",
-    "footballi:1080508": "excluded_content"
+    "footballi:1080508": "excluded_content",
+    "footballi:1080517": "excluded_content",
+    "footballi:1080516": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
