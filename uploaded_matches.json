@@ -2849,7 +2849,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080533,
+  "max_seen_video_id": 1080536,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -53722,8 +53722,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T20:33:29.912592+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-08T21:01:31.855992+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -53731,7 +53731,7 @@
       "main": 0,
       "short": 0,
       "priority_summaries": 0,
-      "priority_editorial": 1,
+      "priority_editorial": 0,
       "priority_match_day": 0
     },
     "live_scores": {
@@ -53742,35 +53742,26 @@
     },
     "learning": {
       "revision": "019ad5738bdc8944",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "20:42"
+      "changes": []
     },
     "telegram_proposals": {
       "sent": 1,
-      "trusted_staged": 1,
+      "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 102,
-        "editorial_approval_missing": 10,
+        "telegram_rejected": 106,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 239,
         "missing_audio": 6
       }
     },
-    "queue_size": 1,
+    "queue_size": 0,
     "daily_uploads": {
       "main": 2,
       "short": 8,
       "priority_summaries": 0,
-      "priority_editorial": 0,
+      "priority_editorial": 1,
       "priority_match_day": 0
-    },
-    "publication_routes": {
-      "trusted_show": 1
-    },
-    "end_screen_video_ids": [
-      "72rLksBUPd0"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1796740349.351769,
   "learning": {
@@ -65661,44 +65652,124 @@
         "reviewed_at": 1796747559,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy08wYkeGPmjvQVw594AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "13377e5a048e52813f405e3941ee33c6abf89fef10c9b2d1b47c858809780f11",
+        "reviewed_at": 1796751108,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzcalATGOiJTKICzhJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "91968858ec7ad89985b8144c5a03a9e8b5a66b87c07425de33010cfc777fa753",
+        "reviewed_at": 1796751108,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKdHEm0fbV_Qs2OaZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ac838bce80fc2ec175a65f879111219d8dd10990fb26d9014ff3ce218964f2c7",
+        "reviewed_at": 1796751108,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxycwQnW_2pwWDrj0x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "72a5012743ca6e94e13125d2bd1bc9d988ecf4ffd50a508444dbf63ca6c33f84",
+        "reviewed_at": 1796751108,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzQqvZqikwxtrGee-54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d464d42791aa21b65c7ff8b2ee6eb23ea49b6de575ef59e14bc02703de67bc68",
+        "reviewed_at": 1796751108,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwlfqAP7bIpOqbYEA14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "89fb15ead6e599ecf8a928887cd38b4f7c4153a883eca99e51f49a20fe4c0188",
+        "reviewed_at": 1796751109,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxrIi9233zMS3u8ee94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4bf4814dd63074a76bd59391f81697bcef6e98931411427c5c0a718fa8a35696",
+        "reviewed_at": 1796751109,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1mqospTvUICMi71Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b386d3b6f3894e97f3f47b8ac95d9666ea01c7ab2b15d50ffc67d480b0096dbb",
+        "reviewed_at": 1796751109,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxe2Gbv1mjSDkvfO-14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b6e9512324bf048a344608757f5d278cefb0c9b45bb862f6b76e8dc35c08efd8",
+        "reviewed_at": 1796751116,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy-M9wJamaQageZJhl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "99269b4b81644111990bff9e637d5f94001333a318fb4e40d06b3d11766c37ca",
+        "reviewed_at": 1796751116,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 197,
+      "read": 207,
       "write": 750,
       "moderation_write": 400
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 0,
+      "discovered": 10,
+      "reviewed": 10,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 10,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 8,
-      "ai_retries": 8,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 197,
+      "read_units": 207,
       "write_units": 750,
       "moderation_write_units": 400
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxcVRUTlBSR00xVGxSWk0wMXFRWE5OVkdNMVRtcFZlVTE2WXpST2Vtc3hUbXBqZVUxRGQybFdWMlEwVVZkYVVWb3haRnBaYWs1aFlrVmtZVTVWTkROTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1FscHNRbTVXTVd4cFRURndjMUl4YnpGVWFtTjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVJUSk9WRlUxVDBSUk1rOVVSWE5OVkdNMVRtcFJlRTFVV1RGT1ZHczBUa1JaTlUxVGQybFdWMlF6WkRKb01HSlZkSFpXVm5CQ1ZXczRlRko2VmpGalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa00yRklVblJUTWpsV1YydEdVMVI2UmtoT1dGWjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998194,
+  "last_successful_run_slot": 998195,
   "footballi_recent_publications": {
+    "1080536": 1796751084.1703217,
+    "1080534": 1796751084.1703217,
     "1080533": 1796749298.5655189,
     "1080532": 1796749298.5655189,
     "1080531": 1796747494.9842343,
@@ -65796,13 +65867,11 @@
     "1080341": 1796670093.9949641,
     "1080340": 1796670093.9949641,
     "1080339": 1796670093.9949641,
-    "1080337": 1796670093.9949641,
-    "1080335": 1796668276.063525,
-    "1080334": 1796668276.063525
+    "1080337": 1796670093.9949641
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-08T20:31:07.448693+03:30",
+    "fetched_at": "2026-12-08T21:00:54.874500+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -65834,7 +65903,7 @@
       "discovery_timestamp": 1796749298.834081,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080532,
@@ -65920,7 +65989,7 @@
       "discovery_timestamp": 1796745708.6140802,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080526,
@@ -65978,7 +66047,7 @@
       "discovery_timestamp": 1796743881.9315703,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080523,
@@ -66006,7 +66075,7 @@
       "discovery_timestamp": 1796742104.6892695,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080518,
@@ -80202,8 +80271,7 @@
         "card": "پیشنهاد انتشار\nبارسلونا با لشگری از مصدومان به مصاف منچسترسیتی می‌رود\nhttps://footballi.net/video/1080523/%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%A8%D8%A7-%D9%84%D8%B4%DA%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B5%D8%AF%D9%88%D9%85%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%B5%D8%A7%D9%81-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 20 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1074,
         "decided_at": "2026-12-08T17:30:49.587829+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1080525": {
         "status": "rejected",
@@ -80215,8 +80283,7 @@
         "card": "پیشنهاد انتشار\nچالش فوتبالی با فیلیپه کوتینیو\nhttps://footballi.net/video/1080525/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7-%D9%81%DB%8C%D9%84%DB%8C%D9%BE%D9%87-%DA%A9%D9%88%D8%AA%DB%8C%D9%86%DB%8C%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 69 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1076,
         "decided_at": "2026-12-08T17:30:49.587781+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1080528": {
         "status": "rejected",
@@ -80228,8 +80295,7 @@
         "card": "پیشنهاد انتشار\nتمرینات آماده سازی منچستریونایتد پیش از تقابل با لایپزیش\nhttps://footballi.net/video/1080528/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%84%D8%A7%DB%8C%D9%BE%D8%B2%DB%8C%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1078,
         "decided_at": "2026-12-08T17:30:49.587731+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1080524": {
         "status": "published",
@@ -80248,7 +80314,6 @@
           "audio_rights_confirmed": true
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=72rLksBUPd0",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=72rLksBUPd0",
         "video_id": "72rLksBUPd0"
       },
       "footballi:1080533": {
@@ -80261,8 +80326,7 @@
         "card": "پیشنهاد انتشار\nآلبرتو جولیانی سرمربی تیم ملی والیبال شد؛ جزییات و حواشی قرارداد\nhttps://footballi.net/video/1080533/%D8%A2%D9%84%D8%A8%D8%B1%D8%AA%D9%88-%D8%AC%D9%88%D9%84%DB%8C%D8%A7%D9%86%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D8%B4%D8%AF-%D8%AC%D8%B2%DB%8C%DB%8C%D8%A7%D8%AA-%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 236 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1080,
         "decided_at": "2026-12-08T17:30:49.587661+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1080532": {
         "status": "waiting",
@@ -80271,24 +80335,17 @@
         "generation": 1,
         "sha256": "eb18613d5a43873889cd15bb6e76ade58495d607577f5fd42e31af40271ac402",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجنجال صحنه پنالتی دیدار کاراگستر و پالایش نفت، داور لیگ یک را محروم کرد!\nhttps://footballi.net/video/1080532/%D8%AC%D9%86%D8%AC%D8%A7%D9%84-%D8%B5%D8%AD%D9%86%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%D8%A7%DA%AF%D8%B3%D8%AA%D8%B1-%D9%88-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%D9%86%D9%81%D8%AA%D8%8C-%D8%AF%D8%A7%D9%88%D8%B1-%D9%84%DB%8C%DA%AF-%DB%8C%DA%A9-%D8%B1%D8%A7-%D9%85%D8%AD%D8%B1%D9%88%D9%85-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 12 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجنجال صحنه پنالتی دیدار کاراگستر و پالایش نفت، داور لیگ یک را محروم کرد!\nhttps://footballi.net/video/1080532/%D8%AC%D9%86%D8%AC%D8%A7%D9%84-%D8%B5%D8%AD%D9%86%D9%87-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%DA%A9%D8%A7%D8%B1%D8%A7%DA%AF%D8%B3%D8%AA%D8%B1-%D9%88-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%D9%86%D9%81%D8%AA%D8%8C-%D8%AF%D8%A7%D9%88%D8%B1-%D9%84%DB%8C%DA%AF-%DB%8C%DA%A9-%D8%B1%D8%A7-%D9%85%D8%AD%D8%B1%D9%88%D9%85-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 12 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1091
       }
     },
     "updated_at": 1796751049.5878363,
     "keyboard_codes": [
-      "362CC6C3120B",
-      "1C555E6D6E73",
-      "E66013C3C9EC",
-      "063870C40341"
+      "59E881A6764A"
     ],
-    "receipts": {
-      "1082": "رد شد.",
-      "1083": "رد شد.",
-      "1084": "رد شد.",
-      "1085": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -81581,7 +81638,8 @@
     "footballi:1080517": "excluded_content",
     "footballi:1080516": "excluded_content",
     "footballi:1080519": "excluded_content",
-    "footballi:1080520": "excluded_content"
+    "footballi:1080520": "excluded_content",
+    "footballi:1080536": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
@@ -81593,7 +81651,7 @@
       "added": 5,
       "new_added": 0,
       "archive_added": 5,
-      "classified_attempts": 21
+      "classified_attempts": 22
     },
     "weekly": {
       "since": "2026-12-07",
@@ -81603,9 +81661,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-08",
-      "status": "ready",
-      "scanned": 249,
-      "unclassified": 3,
+      "status": "invalid_classifications",
+      "scanned": 250,
+      "unclassified": 4,
       "ambiguous": 19,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -84950,6 +85008,14 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "72rLksBUPd0": {
+        "title": "پُشتِ‌ خَط فوتبالی؛ هوشنگ نصیرزاده: پرسپولیس نگران محرومیت نباشد!",
+        "published_at": "2026-12-08T17:13:11Z",
+        "generation": 1,
+        "signature": "d32cb3a3a2e1437b5963cb8f15bb8a2a694ac745f575ae356b5df188a3e2d9a2",
+        "checked_day": "2026-12-08",
+        "invalid_attempts": 1
       }
     },
     "scan": {
