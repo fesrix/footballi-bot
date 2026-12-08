@@ -49,6 +49,21 @@ The workflow reads `YOUTUBE_TOKEN` and `CLIENT_SECRETS` for YouTube authenticati
 
 For troubleshooting, start with the job summary and stage logs in the [Actions run](https://github.com/fesrix/footballi-bot/actions/workflows/uploader.yml), then check the [upload history](uploaded_matches.json) for the recorded state.
 
+## Metadata for future uploads
+
+The normal upload path asks the AI to select Persian source-backed copy. It
+favors the named person or team and the verified subject in long videos, and
+the identifiable moment in Shorts. Descriptions use up to two supplied context
+sentences that add to the headline. When the downloader has the exact
+Footballi website video, the same-ID editorial description takes precedence
+over its generic page blurb. Source credit still comes from the uploader.
+
+The AI selects up to two visible topic hashtags for long videos or one for
+Shorts. The uploader adds the Footballi brand hashtag and adds `#Shorts` only
+for the verified Short format. Hidden YouTube tags use a separate list. If a
+provider is unavailable or returns an unsupported selection, the usual fallback
+providers or deterministic source choices keep the upload path moving.
+
 ## Approved large-video retries
 
 The regular queue keeps its 105-second per-source download limit. A retry for

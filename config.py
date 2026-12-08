@@ -5,6 +5,7 @@ PROTO = "https://"
 
 HISTORY_FILE = "uploaded_matches.json"
 STATE_FILE = "uploaded_matches.json"
+YOUTUBE_TITLE_LIMIT = 100
 
 # Routine uploads use separate Tehran-day limits and spacing by format.
 # Fresh, authorized match highlights have their own priority path.
