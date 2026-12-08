@@ -53722,7 +53722,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T18:31:23.368346+00:00",
+    "finished_at": "2026-12-08T22:01:42.454600+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53743,6 +53743,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 107,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 241,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -65753,41 +65771,124 @@
         "reviewed_at": 1796752917,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw1ywvVF24SVSek4x54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "e02d3f647131b17c17890289d012691bb45467ae82f268406f42631fb5f3e0ec",
+        "reviewed_at": 1796754715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyVYL8y9oS6c8pQCVV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "e02d3f647131b17c17890289d012691bb45467ae82f268406f42631fb5f3e0ec",
+        "reviewed_at": 1796754715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyLO-xpZuFMHXUaoy54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "8f335fe96fc12ed0e14101062abe5434ae21f47d0d8b67569a1e5b8db424c4c8",
+        "reviewed_at": 1796754715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwg_-HV0od9G8wZHPp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "75fb75107e6249d727e81846f6f82b95f1eda3f19f3fb60bc16b7051475a19bc",
+        "reviewed_at": 1796754715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxveCpttssxlZxKPCd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "ff567facce7b4ab08340b89d6a0e3097c305f92ef1f17f3bc8b8aa51bcae6a92",
+        "reviewed_at": 1796754715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyu7KWuLKCs4lygZ714AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "bddbbc8295e956757009c7bf5a53ceb3aa91956a63a3f856c115b2eb9dab9d66",
+        "reviewed_at": 1796754715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwjJHSQDBUhfwaV4dx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b90ac6a80d90771b973cfbf71e3e221a1c15d090e30afc1bdb26cecb63dd9239",
+        "reviewed_at": 1796754717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzM9IZURNloGLf2K0d4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "8b65aac904f1de0e709f38730eb8ffe3b6109d1000e894d4d303b8c54ecac475",
+        "reviewed_at": 1796754718,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzM9IZURNloGLf2K0d4AaABAg.AeA8BvwU4YBAeA9lD0xwlU",
+        "video": "OKYI7NyD9io",
+        "reply_basis": "conversation"
+      },
+      "Ugyu7KWuLKCs4lygZ714AaABAg.AeA6lj3CM2UAeA8NINSLiw": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "8fe48121b9f3af784cefdb3aca38118f364c4160403bcfb8d26565fad2a38b79",
+        "reviewed_at": 1796754719,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1mqospTvUICMi71Z4AaABAg.AeA-rgXdwjoAeA6l8qahRG": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "b3bb6aec2d420cb96536b93628c9131a80920e41a9b793256521b4d2580d2a10",
+        "reviewed_at": 1796754720,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 218,
-      "write": 800,
-      "moderation_write": 450
+      "read": 231,
+      "write": 950,
+      "moderation_write": 550
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 14,
+      "discovered": 10,
+      "reviewed": 10,
       "rechecked": 0,
-      "reviewed_no_reply": 13,
-      "replied": 0,
-      "deleted": 1,
+      "reviewed_no_reply": 7,
+      "replied": 1,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 218,
-      "write_units": 800,
-      "moderation_write_units": 450
+      "read_units": 231,
+      "write_units": 950,
+      "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1NlFURlBSRVV6VFVSQk5FMXFZM05OVkdNMVRsUmpNMDFFVlRSTlZHTjNUVVJuZVU1NWQybFdWMlExVVZWR1JVNXFRbmxTVmtabVZXNVNNMDFWYUhGa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1FsRlZVVEpOU0VwR1ZWWTVVMlJJWTNoVFIzQXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998196,
+  "last_successful_run_slot": 998197,
   "footballi_recent_publications": {
     "1080554": 1796754680.1967595,
     "1080553": 1796754680.1967595,
@@ -80456,12 +80557,13 @@
         "generation": 1,
         "sha256": "5d093f0ab1c9356eee44f4650874dbd55d1a5e8dea35e0d761e79a5c6381a8f2",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجو پرشور هواداران پاری‌سن‌ژرمن در اطراف استادیوم ویلاپارک\nhttps://footballi.net/video/1080553/%D8%AC%D9%88-%D9%BE%D8%B1%D8%B4%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D9%88%DB%8C%D9%84%D8%A7%D9%BE%D8%A7%D8%B1%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 25 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجو پرشور هواداران پاری‌سن‌ژرمن در اطراف استادیوم ویلاپارک\nhttps://footballi.net/video/1080553/%D8%AC%D9%88-%D9%BE%D8%B1%D8%B4%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B7%D8%B1%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D9%88%DB%8C%D9%84%D8%A7%D9%BE%D8%A7%D8%B1%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 25 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1095
       }
     },
     "updated_at": 1796754646.5273075,
     "keyboard_codes": [
-      "59E881A6764A"
+      "FD9C39D384DE"
     ],
     "receipts": {},
     "link_requests": {},
