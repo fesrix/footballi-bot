@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-07 → 2026-12-05
-- Tracked videos: 288
+- Tracked videos: 290
 - Queue size: 0
 - Uploads today: 2
 
@@ -14,8 +14,8 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
+- Found 10 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 5 videos: Waiting for editorial approval.
@@ -24,15 +24,15 @@
 - Telegram review, 109 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 1 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 81 | 433833 | 138045.0 | 537 |
+| SHORTS | 83 | 433833 | 138045.0 | 537 |
 | VIDEO | 172 | 191488 | 370636.0 | 438 |
 | SUMMARY | 19 | 43565 | 156256.0 | 83 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -53,11 +53,10 @@
 - Candidates with an Analytics adjustment: 0
 - main: 60 mature samples, preferred Tehran times: 17:00
 - short: 55 mature samples, preferred Tehran times: 19:00
-- Published at 01:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-09
-- Public uploads indexed: 244 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 22 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 245 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 22 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new
