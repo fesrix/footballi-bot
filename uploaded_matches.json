@@ -2813,7 +2813,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080476,
+  "max_seen_video_id": 1080477,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -53420,8 +53420,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T13:31:40.215218+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-08T14:01:25.066505+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -53443,11 +53443,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 98,
-        "editorial_approval_missing": 6,
+        "telegram_rejected": 99,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 236,
         "missing_audio": 6
       }
@@ -64484,42 +64484,110 @@
         "reviewed_at": 1796724117,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz1-p31fT373ZEBMfV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "114afebe3964a89e05c7c640819b1d23040911a903d951a9e59bc7d4f6f51d05",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgydQleuStX8UP30-Bl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3fe67a20b35cf433f9e04726e44934c293baee2a63b4ef44f104f32c553c7cf5",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxfr7AJJc6bxxoK8HF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4521a50d819c03cb8f609c8eedbdbce1a2038c2f37a55b0af662f96a2a458404",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzTIOeyTux__qejfGZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "d0cb18f98d89f740f3f0397d2a5fe6ece273ba8960909822774f9aa63f29a793",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyGt7dPeG2VVDhqVD54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e52c3bcd732835f87e9deaa2f7d9b0e0b2bb7dcdad65ab998e5dfe47f46b6df4",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyIVv6ZLzENGP7gxr54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8323c9f25b9514d823d1f9c0a421ded0965a50bcc05f21587d7112cad5636e20",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxdpz2Rx8JVgXgoxWp4AaABAg.Ae8viwZhWIVAe9GDec7cID": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8fcac75fdf6348c28a60df045ecf3683b0b6c2e1a56da7b421aa795ec4ed0351",
+        "reviewed_at": 1796725889,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyrbghW3TrCgqhiOe14AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "36e41e2b76d8d076aa29aa9826f95a6c7ccbe463bd1032964514fdf00f974af1",
+        "reviewed_at": 1796725890,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyrbghW3TrCgqhiOe14AaABAg.Ae9IfX4kftbAe9ImAY1x9P",
+        "video": "wDCp5aZcT3I",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 48,
-      "write": 300,
+      "read": 58,
+      "write": 350,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
-      "replied": 0,
-      "deleted": 1,
+      "reviewed_no_reply": 7,
+      "replied": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 48,
-      "write_units": 300,
+      "read_units": 58,
+      "write_units": 350,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5VVdUQk5hazAxVGtSVmVrMTZaM05OVkdNMVRtcFJOVTVxVVhsTmVtc3dUbFJOZWs5RGQybFdWMlEyWTFab1RHRlZOV1pUYms1c1ZVVnNhMVJYVW0xVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VGZEZkSEJVYkRsTFl6SldVVk5YVWs1YVIxcFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998180,
+  "last_successful_run_slot": 998181,
   "footballi_recent_publications": {
+    "1080477": 1796725881.109897,
     "1080476": 1796724087.4028041,
     "1080475": 1796722279.224064,
     "1080473": 1796720498.9744043,
@@ -64618,12 +64686,11 @@
     "1080311": 1796664692.3113604,
     "1080310": 1796664692.3113604,
     "1080309": 1796664692.3113604,
-    "1080308": 1796664692.3113604,
-    "1080307": 1796664692.3113604
+    "1080308": 1796664692.3113604
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-08T13:30:59.723265+03:30",
+    "fetched_at": "2026-12-08T14:00:50.862245+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -64655,7 +64722,7 @@
       "discovery_timestamp": 1796724088.0107434,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080471,
@@ -78579,19 +78646,14 @@
         "card": "پیشنهاد انتشار\nوقتی بازیکنان هوش خود را به رخ می کشند!\nhttps://footballi.net/video/1080476/%D9%88%D9%82%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%87%D9%88%D8%B4-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B1%D8%AE-%D9%85%DB%8C-%DA%A9%D8%B4%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 58 ثانیه | 1440×1440\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1041,
         "decided_at": "2026-12-08T10:30:46.878758+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796725846.8787863,
-    "keyboard_codes": [
-      "1FA40F14B2AD"
-    ],
-    "receipts": {
-      "1043": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
