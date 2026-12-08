@@ -30,6 +30,68 @@ class SourcePackagingTests(unittest.TestCase):
         self.assertEqual(packaged["description"], CONTEXT + "\n\n#فوتبالی #افشین_قطبی #پرسپولیس")
         self.assertEqual(packaged["tags"], ["فوتبالی", "Footballi", "نشست خبری", "افشین قطبی"])
 
+    def test_source_headline_is_preserved_at_90_91_and_100(self):
+        start = "افشین قطبی در نشست خبری درباره نقشش در دوران مربیگری پرسپولیس توضیح داد و پاسخ دیگری داد"
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "", "ARVAN_API_KEY": ""}):
+            for size in (90, 91, 100):
+                with self.subTest(size=size):
+                    headline = (start + " درباره شرایط آینده")[:size]
+                    self.assertEqual(len(headline), size)
+                    self.assertEqual(source_packaging.evidence(headline, "", "VIDEO", False)["titles"][0], headline)
+                    self.assertEqual(ai_seo.generate_seo_metadata(headline, CONTEXT)["title"], headline)
+
+    def test_only_clear_boundary_is_shortened_and_qualification_stays_in_source_copy(self):
+        safe = "افشین قطبی درباره دوران مربیگری پرسپولیس و شرایط بازگشت خود به فوتبال ایران صحبت کرد."
+        trailing = "جزئیات تکمیلی نشست و صحبت‌های مطرح‌شده بعد از پایان گفت‌وگو"
+        long = f"{safe} | {trailing}"
+        self.assertGreater(len(long), 100)
+        self.assertEqual(source_packaging.evidence(long, "", "VIDEO", False)["titles"][0], safe)
+        for unsafe in (
+            f"{safe} | اما این خبر را افشین قطبی تأیید نکرد و گفت هنوز درست نیست",
+            f"«{safe} | {trailing}»",
+            f"{safe} {trailing}",
+        ):
+            with self.subTest(unsafe=unsafe):
+                self.assertGreater(len(unsafe), 100)
+                self.assertEqual(source_packaging.evidence(unsafe, "", "VIDEO", False)["titles"], [])
+                with patch.dict(os.environ, {"GEMINI_API_KEY": "test", "ARVAN_API_KEY": ""}), \
+                     patch.object(ai_seo.requests, "post") as post:
+                    result = ai_seo.generate_seo_metadata(unsafe, "")
+                post.assert_not_called()
+                self.assertIn(unsafe, result["description"])
+                self.assertNotIn(safe, result["title"])
+
+    def test_programme_budgets_for_the_canonical_brand_before_upload_formatting(self):
+        topic = "افشین قطبی درباره شرایط فوتبال ایران و تجربه مربیگری در پرسپولیس توضیح داد."
+        raw = f"پشت‌خط | {topic} | بخش تکمیلی گفت‌وگو و واکنش‌ها پس از پخش برنامه"
+        self.assertGreater(len(raw), 100)
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "", "ARVAN_API_KEY": ""}):
+            result = ai_seo.generate_seo_metadata(raw, CONTEXT, "POSHTE_KHAT")
+            longer = ai_seo.generate_seo_metadata(f"پشت‌خط | «{topic} درباره جزئیات بازگشت مربیگری همچنان تردید هست»",
+                                                   "", "POSHTE_KHAT")
+        formatted = uploader.format_publish_metadata(
+            result, {"title": raw}, "POSHTE_KHAT", SOURCE, "Footballi ID: marker",
+        )
+        self.assertEqual(formatted["title"], uploader.POSHTE_KHAT_TITLE + " | " + topic)
+        self.assertLessEqual(len(formatted["title"]), 100)
+        self.assertEqual(longer["title"], uploader.POSHTE_KHAT_TITLE)
+        self.assertIn("«" + topic, longer["description"])
+        self.assertTrue(formatted["description"].endswith("Footballi ID: marker"))
+
+    def test_model_selection_is_validated_by_the_upload_normalizer(self):
+        fake = Mock(status_code=200)
+        fake.json.return_value = {"candidates": [{"content": {"parts": [
+            {"text": json.dumps({"title": 0, "context": [0], "hashtags": ["افشین_قطبی"]})}]}}]}
+        text = "افشین قطبی درباره شرايط دوران مربيگری گفتگو كرد."
+        with patch.dict(os.environ, {"GEMINI_API_KEY": "fixture", "ARVAN_API_KEY": ""}), \
+             patch.object(ai_seo.requests, "post", return_value=fake), \
+             patch.object(ai_seo, "validate_seo_result", wraps=ai_seo.validate_seo_result) as validate:
+            result = ai_seo.generate_seo_metadata(TITLE, text, "VIDEO", True)
+        validate.assert_called_once()
+        self.assertEqual(validate.call_args.kwargs["title_limit"], 100)
+        self.assertIn("شرایط دوران مربیگری گفتگو کرد.", result["description"])
+        self.assertEqual(result["description"].count("#Shorts"), 1)
+
     def test_actual_short_format_controls_hashtag_and_moment(self):
         title = "دیدار محمد محبی و سردار آزمون با هوادار عراقی"
         choices = source_packaging.evidence(title, "", "VIDEO", True)
@@ -99,6 +161,7 @@ class ActiveUploadPackagingTests(unittest.TestCase):
              patch.object(ai_seo.requests, "post", return_value=fake) as post, \
              patch.object(uploader, "save_state"), patch.object(uploader, "MediaFileUpload"), \
              patch.object(uploader, "call_prepare_thumbnail", return_value=None) as thumbnail, \
+             patch.object(uploader.originals, "verify_upload", wraps=uploader.originals.verify_upload) as verify, \
              patch.object(uploader, "add_video_to_playlists"):
             video = Path(tmp) / "video.mp4"
             video.write_bytes(payload)
@@ -117,6 +180,8 @@ class ActiveUploadPackagingTests(unittest.TestCase):
         for measurement in ("283,102", "2.136", "5.3%", "305k"):
             self.assertNotIn(measurement, json.dumps(body))
         snippet = insert.call_args.kwargs["body"]["snippet"]
+        verify.assert_called_once()
+        self.assertEqual(verify.call_args.args[2], {key: snippet[key] for key in ("title", "description", "tags")})
         self.assertTrue(snippet["title"].startswith("افشین قطبی"))
         self.assertIn("#افشین_قطبی #پرسپولیس", snippet["description"])
         self.assertIn(SOURCE, snippet["description"])

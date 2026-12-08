@@ -5,7 +5,7 @@ import json
 import requests
 from urllib.parse import quote, urlsplit, urlunsplit
 
-from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, PROTO, FORBIDDEN_KEYWORDS
+from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, PROTO, FORBIDDEN_KEYWORDS, YOUTUBE_TITLE_LIMIT
 import packaging_pilot
 import source_packaging
 
@@ -30,7 +30,7 @@ def clean_persian_text(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool) -> dict:
+def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool, *, title_limit=90) -> dict:
     if not isinstance(res, dict):
         return None
     if not isinstance(res.get("title"), str) or not isinstance(res.get("description"), str):
@@ -41,7 +41,7 @@ def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool
     if not t or not d or not isinstance(tags, list):
         return None
     t = re.sub(r"#shorts\b", "", t, flags=re.IGNORECASE)
-    t = re.sub(r"[<>\r\n]", " ", t).strip()[:90]
+    t = re.sub(r"[<>\r\n]", " ", t).strip()[:title_limit]
     d = re.sub(r"[<>]", "", d)
     d = re.sub(r"#shorts\b", "", d, flags=re.IGNORECASE).strip()[:4800]
     if not t or not d:
@@ -74,6 +74,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     choices = {}
     if packaging_arm != "treatment":
         choices = source_packaging.evidence(title, description, category, is_short)
+        if not choices["titles"]:
+            return source_seo_metadata(title, description, category, is_short)
     payload_data = choices
     if packaging_arm == "treatment":
         _, titles, sentences = packaging_pilot.options(title, description, category)
@@ -93,7 +95,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
 
     def validate(result):
         if packaging_arm != "treatment":
-            return source_packaging.build(result, choices)
+            package = source_packaging.build(result, choices)
+            return validate_seo_result(package, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
         package = packaging_pilot.build_metadata(result, title, description, category)
         return package if package and package["packaging_outcome"] == "selected" else None
 
@@ -156,7 +159,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     if packaging_arm == "treatment":
         return packaging_pilot.build_metadata(None, title, description, category)
 
-    return source_packaging.build({"title": 0, "context": list(range(min(2, len(choices["context"]))))}, choices)
+    return validate({"title": 0, "context": list(range(min(2, len(choices["context"]))))})
 
 
 def source_seo_metadata(title, description, category, is_short):
@@ -169,14 +172,15 @@ def source_seo_metadata(title, description, category, is_short):
     if category == "SUMMARY":
         prefix = re.compile(r"^(?:خلاصه\s+(?:بازی|دیدار|مسابقه)|گل[‌\s]*های بازی)\s*[:،\-–]?\s*")
         clean_t = f"خلاصه بازی {prefix.sub('', clean_t)}".strip()
-    clean_t = clean_t[:88]
+    fitted = source_packaging.fit_headline(clean_t, category)
+    fallback = source_packaging.programme_label(clean_t, category) or "ویدیوی فوتبالی"
     hashtag_tail = "#فوتبالی #Shorts" if is_short else "#فوتبالی"
     clean_d = f"{clean_t}\n\n{description or clean_t}\n\n{hashtag_tail}".strip()
     return validate_seo_result({
-        "title": clean_t,
+        "title": fitted or fallback,
         "description": clean_d,
         "tags": ["فوتبالی", "Footballi"],
-    }, title, description, is_short)
+    }, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
 
 
 ai_generate_seo_metadata = generate_seo_metadata

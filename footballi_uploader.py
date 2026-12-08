@@ -38,6 +38,7 @@ from config import (
     MAIN_UPLOAD_WINDOWS,
     SHORT_UPLOAD_WINDOWS,
     STATE_FILE,
+    YOUTUBE_TITLE_LIMIT,
     SUMMARY_KEYWORDS,
     VIDEOCAST_KEYWORDS,
     POSHTE_KHAT_KEYWORDS,
@@ -56,6 +57,7 @@ from scrapers import (
     MIN_ABSOLUTE_VIDEO_ID,
 )
 import ai_seo
+from source_packaging import POSHTE_KHAT_TITLE, POSHTE_KHAT_TITLE_RE
 import match_title_review
 import large_media
 import media_utils
@@ -435,17 +437,10 @@ def detect_primary_category(title: str, description: str = "", is_short: bool = 
     return "VIDEO"
 
 
-POSHTE_KHAT_TITLE = "پُشتِ‌ خَط"
-_PERSIAN_MARKS = r"[\u064B-\u065F\u0670]*"
-_POSHTE_KHAT_TITLE_RE = re.compile(
-    r"(?<!\w)" + _PERSIAN_MARKS.join("پشت") + _PERSIAN_MARKS
-    + r"[\s\u200c\u200d_-]*" + _PERSIAN_MARKS.join("خط") + _PERSIAN_MARKS + r"(?!\w)"
-)
-
 
 def footballi_show(item):
     for title in (item.get("title") or "", item.get("source_title") or ""):
-        if _POSHTE_KHAT_TITLE_RE.search(title):
+        if POSHTE_KHAT_TITLE_RE.search(title):
             return "POSHTE_KHAT"
         if any(detect_primary_category(part) == "VIDEOCAST" for part in title.split("|")):
             return "VIDEOCAST"
@@ -483,12 +478,12 @@ def trusted_episode(item, now):
 
 def format_upload_title(title, candidate, category):
     if category != "POSHTE_KHAT" and footballi_show(candidate) != "POSHTE_KHAT":
-        return title[:100]
-    title = _POSHTE_KHAT_TITLE_RE.sub(POSHTE_KHAT_TITLE, title)
-    if POSHTE_KHAT_TITLE not in title[:100]:
-        topic = _POSHTE_KHAT_TITLE_RE.sub("", title).strip(" |–—:-‌")
+        return title[:YOUTUBE_TITLE_LIMIT]
+    title = POSHTE_KHAT_TITLE_RE.sub(POSHTE_KHAT_TITLE, title)
+    if POSHTE_KHAT_TITLE not in title[:YOUTUBE_TITLE_LIMIT]:
+        topic = POSHTE_KHAT_TITLE_RE.sub("", title).strip(" |–—:-‌")
         title = f"{POSHTE_KHAT_TITLE} | {topic}" if topic else POSHTE_KHAT_TITLE
-    return title[:100]
+    return title[:YOUTUBE_TITLE_LIMIT]
 
 
 def format_source_description(description, source_url):
@@ -1477,7 +1472,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     else:
         editorial_description = (candidate.get("source_editorial_description")
                                  if candidate.get("exact_mp4") and source_id.startswith("footballi:") else None)
-        seo = call_generate_seo(source_title, editorial_description or source_description, cat, is_short,
+        seo_category = title_category
+        if seo_category != "POSHTE_KHAT" and footballi_show(candidate) == "POSHTE_KHAT":
+            seo_category = "POSHTE_KHAT"
+        seo = call_generate_seo(source_title, editorial_description or source_description, seo_category, is_short,
                                 learning_context=style, match_context=match_context)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
