@@ -1475,7 +1475,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
                                            packaging_arm=arm) or fallback
     else:
-        seo = call_generate_seo(source_title, source_description, cat, is_short,
+        editorial_description = (candidate.get("source_editorial_description")
+                                 if candidate.get("exact_mp4") and source_id.startswith("footballi:") else None)
+        seo = call_generate_seo(source_title, editorial_description or source_description, cat, is_short,
                                 learning_context=style, match_context=match_context)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
