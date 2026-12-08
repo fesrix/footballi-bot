@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-07 → 2026-12-05
 - Tracked videos: 285
 - Queue size: 0
-- Uploads today: 8
+- Uploads today: 10
 
 ## This run at a glance
 
@@ -14,11 +14,11 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 2 new Instagram candidates.
-- Published 0 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
 - Telegram review, 237 videos: The file did not pass the video quality or format checks.
 - Telegram review, 101 videos: Declined during Telegram review.
@@ -41,7 +41,7 @@
 | POSHTE_KHAT | 6 | 1462 | 2859.0 | 5 |
 
 ## Uploads today
-- Regular long videos: 2; Shorts: 6; priority uploads: 0.
+- Regular long videos: 2; Shorts: 8; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -53,10 +53,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 60 mature samples, preferred Tehran times: 16:30
 - short: 55 mature samples, preferred Tehran times: 18:30
+- Published at 18:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-08
-- Public uploads indexed: 247 | Awaiting classification: 2 | Reviewed against archive decisions: 153 | Ambiguous: 19 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-08
+- Public uploads indexed: 249 | Awaiting classification: 4 | Reviewed against archive decisions: 153 | Ambiguous: 19 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 5 (5 archive, 0 new)
 - Additions this week: 6 archive, 5 new

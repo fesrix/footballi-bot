@@ -53631,7 +53631,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T14:31:29.606495+00:00",
+    "finished_at": "2026-12-08T18:03:00.290142+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53658,6 +53658,24 @@
     },
     "publication_routes": {
       "telegram_review": 2
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 101,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 237,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -65177,12 +65195,36 @@
         "reviewed_at": 1796739119,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxgjLQbfZXF7j9p7GF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "de5f9cff1121ba4cb658a34e8c0f06d65e6cd4b50f48943bc7341b083a8ca671",
+        "reviewed_at": 1796740386,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxqsjcsIC5pcXDAqzB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "181de7a01f58384a488b6399fdebbe9d5143bca741ee864d9891af769d27eb98",
+        "reviewed_at": 1796740386,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz3Y0LzZ2SsUSfsMat4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e8d4c548dba407aa3bf4c3e8fc271a3fe12695c41ce1dfcaac0257c935b35d51",
+        "reviewed_at": 1796740386,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 145,
+      "read": 152,
       "write": 600,
       "moderation_write": 300
     },
@@ -65196,22 +65238,22 @@
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 145,
+      "read_units": 152,
       "write_units": 600,
       "moderation_write_units": 300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVUxVVVUUk5SRUV4VDBSVk1FMTZhM05OVkdNMVRsUkplRTVFWjNkTlJGVTBUbFJSZWs5VGQybFdWMlExWVVaU1IyUkVVbTFrYlhSd1dXdE9TV0pxUlRSalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2IxWkZXakJPUjFveVlUSnNhVkV3YUhWTlZHaDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998188,
+  "last_successful_run_slot": 998189,
   "footballi_recent_publications": {
     "1080520": 1796740287.822262,
     "1080519": 1796739034.7878406,
@@ -79501,17 +79543,17 @@
         "generation": 1,
         "sha256": "6a01795f1f025367016440be3219eacce3da743e6df4d3b4f874231dddfa8327",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحضور بی‌شمار مرغ‌های دریایی در جریان بازی لیگ استرالیا\nhttps://footballi.net/video/1080518/%D8%AD%D8%B6%D9%88%D8%B1-%D8%A8%DB%8C-%D8%B4%D9%85%D8%A7%D8%B1-%D9%85%D8%B1%D8%BA-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحضور بی‌شمار مرغ‌های دریایی در جریان بازی لیگ استرالیا\nhttps://footballi.net/video/1080518/%D8%AD%D8%B6%D9%88%D8%B1-%D8%A8%DB%8C-%D8%B4%D9%85%D8%A7%D8%B1-%D9%85%D8%B1%D8%BA-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%DB%8C%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1070
       }
     },
     "updated_at": 1796740249.4388354,
     "keyboard_codes": [
-      "B615449B26F3",
-      "4ABC0D8443A9"
+      "973D7D07E054"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -80816,7 +80858,7 @@
       "added": 5,
       "new_added": 0,
       "archive_added": 5,
-      "classified_attempts": 17
+      "classified_attempts": 19
     },
     "weekly": {
       "since": "2026-12-07",
@@ -80826,9 +80868,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-08",
-      "status": "ready",
-      "scanned": 247,
-      "unclassified": 2,
+      "status": "ai_unavailable",
+      "scanned": 249,
+      "unclassified": 4,
       "ambiguous": 19,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -84154,6 +84196,18 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "OKYI7NyD9io": {
+        "title": "چرا پرسپولیس در آستانه لغو مجوز حرفه‌ای و حذف از آسیا است؟",
+        "published_at": "2026-12-08T14:32:50Z",
+        "generation": 1,
+        "signature": "0905404f674eff4b19b8c577387adee0df30684e01cd8b9f8fd73a43fd73c1c3"
+      },
+      "olSWJeQXp6s": {
+        "title": "کلاهبرداری عجیب یک املاکی از مونیر",
+        "published_at": "2026-12-08T14:32:18Z",
+        "generation": 1,
+        "signature": "ca6a472121c8ec431cc6272f47684a20553da94802aaaa423c734e3ea86e078b"
       }
     },
     "scan": {
