@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-06 → 2026-12-04
 - Tracked videos: 279
 - Queue size: 0
-- Uploads today: 2
+- Uploads today: 6
 
 ## This run at a glance
 
@@ -14,11 +14,11 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 6 new Instagram candidates.
-- Published 0 videos.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 4 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 4 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 5 videos: Waiting for editorial approval.
 - Telegram review, 6 videos: Missing audio.
 - Telegram review, 233 videos: The file did not pass the video quality or format checks.
 - Telegram review, 98 videos: Declined during Telegram review.
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 558 | 116.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 2; Shorts: 0; priority uploads: 0.
+- Regular long videos: 2; Shorts: 4; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -53,10 +53,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 55 mature samples, preferred Tehran times: 16:30
 - short: 48 mature samples, preferred Tehran times: 18:30
+- Published at 08:34 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-08
-- Public uploads indexed: 241 | Awaiting classification: 0 | Reviewed against archive decisions: 153 | Ambiguous: 19 | Unverified format: 57 | Full inventory reviewed: yes
+- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-08
+- Public uploads indexed: 244 | Awaiting classification: 3 | Reviewed against archive decisions: 153 | Ambiguous: 19 | Unverified format: 57 | Full inventory reviewed: yes
 - Memberships still to check or add: 2
 - Additions today: 5 (5 archive, 0 new)
 - Additions this week: 6 archive, 5 new
