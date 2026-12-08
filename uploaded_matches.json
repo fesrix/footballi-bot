@@ -53661,7 +53661,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T16:01:50.134518+00:00",
+    "finished_at": "2026-12-08T19:34:33.359054+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53684,6 +53684,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "editorial_approval_missing": 9,
+        "telegram_rejected": 102,
+        "quality_or_format_rejected": 238,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796740349.351769,
@@ -65350,20 +65368,84 @@
         "reviewed_at": 1796744036,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwJNl5IAcZuFmG4KVt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "67c5eb7b7cb3d2d20157226c9763c87a79a0c3a75d45c0cef91cbb7cbe5c57f2",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyDVFBD1uh5b6TFGCp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "96be6474666e28879c14b0292619479890dd9a3268e07b8c8f3e9548b42574b9",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy-u6cjTaTaONuutxl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d8faf5f5534a062e118d2ff918e2e77a9570d5679e90c75f84cd1397b89c7363",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxbDZ1NzAfpHwflPMp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6253fa59896443cef97af1def6b152a9cc2ba2827f4a0577949e091c3486f7a2",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw5ClRP9g_7JCA2Ikd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "0dd8bc23d238f5305a274af2ab1f00a0c7cc7d2066ae5eb5c614767edd6eb7eb",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzJWdmMiT7hz5eiT_54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "806cb047caa67f09b555d892b0b20a1693ae3495d19d118956427036bf75d6c4",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwlhRVrrBomLc_FsaB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a31aa559477c871a2a5c96cca8077b2183b4cb5b6736b4b5e9dd298bb101e006",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxbBN1Z9BrgjQlPCut4AaABAg.Ae9Zc31jgIQAe9rQ8xnN4V": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "f03f806739b395e09fbaa873ce29289431cc67d6090f9b3ab22d6fbda5ced17a",
+        "reviewed_at": 1796745884,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 171,
+      "read": 179,
       "write": 700,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -65375,16 +65457,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 171,
+      "read_units": 179,
       "write_units": 700,
       "moderation_write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWs5RVVUVk5hbXMxVGxScmVVMVVVWE5OVkdNMVRtcE5ORTVFYTNsUFZHc3hUMVJKZUU1RGQybFdWMlExVVRCU1VHSnRSa2xpUkU1M1ZXeFdTRk5FVW5oUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JGSkZPWFZaVldoelRUTkNVMVpWWkVsT1NFWkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZWsxRVZYbE9lbGw0VGtSak1FNTZSWE5OVkdNMVRsUk5kMDVVU1ROT2FrVXdUbnBSTTAxVGQybFdWMlExWTBkU2VVNUlRbFZVU0ZKWVRVaENORk5YUmxwa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2QxcElTVEJqUmxKTlpFWmpkMk5JYUVwWlZtd3dUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998191,
+  "last_successful_run_slot": 998192,
   "footballi_recent_publications": {
     "1080528": 1796745707.8832173,
     "1080526": 1796743881.387515,
@@ -79850,17 +79932,19 @@
         "generation": 1,
         "sha256": "9c05e33bb0c8a1d7f66eda48675cdc998bd1f34dda7f88c8bb488f69fd4c5081",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nتمرینات آماده سازی منچستریونایتد پیش از تقابل با لایپزیش\nhttps://footballi.net/video/1080528/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%84%D8%A7%DB%8C%D9%BE%D8%B2%DB%8C%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتمرینات آماده سازی منچستریونایتد پیش از تقابل با لایپزیش\nhttps://footballi.net/video/1080528/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%84%D8%A7%DB%8C%D9%BE%D8%B2%DB%8C%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1078
       }
     },
     "updated_at": 1796742066.0643241,
     "keyboard_codes": [
+      "1C555E6D6E73",
       "E66013C3C9EC",
       "063870C40341"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
