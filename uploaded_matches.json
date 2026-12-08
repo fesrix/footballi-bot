@@ -53527,7 +53527,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-08T12:31:25.354120+00:00",
+    "finished_at": "2026-12-08T16:03:37.050131+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53554,6 +53554,24 @@
     },
     "publication_routes": {
       "telegram_review": 1
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 99,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 237,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796733094.954023,
@@ -53750,7 +53768,53 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgxZJ0p97GswjrYS3RV4AaABAg": {
+        "parent": "UgxZJ0p97GswjrYS3RV4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "b4d750c20fe1d7f95ebd44609d0dc352b68601e15e0ebcece0a09ce596fda419",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796735050.2041774
+      },
+      "UgwrRr4ZpJNR0I0a4YR4AaABAg": {
+        "parent": "UgwrRr4ZpJNR0I0a4YR4AaABAg",
+        "video": "dGIIdbe5Kr4",
+        "hash": "3b9888ec5b2ab4e4de6b1f79641e08526a275cd592962b7b20987a0f1526142e",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796735050.2041855
+      },
+      "UgzWo4tXu_T1RlPkAq14AaABAg": {
+        "parent": "UgzWo4tXu_T1RlPkAq14AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "f09a7cc2a0fb1ce1a387e01394586d63f36f0af30c96956904a06eca93fda672",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796735050.2041893
+      },
+      "UgwYmXpHcKmgiFT5lQx4AaABAg.Ae9DX86A4SkAe9UMcTpm2_": {
+        "parent": "UgwYmXpHcKmgiFT5lQx4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "ffe838248e148437bf6d3fd8eab69c991f302ef1940c3b5917bd42cd05c8459e",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796735050.204192
+      },
+      "UgyDp-QSt3ejeTVOW6Z4AaABAg.Ae96LqSkrfYAe9VSanVL6Q": {
+        "parent": "UgyDp-QSt3ejeTVOW6Z4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "4e59849543516a5fae99be819cd51bc29bf60903a9900b995f3172187b68d345",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796735050.2041938
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -64875,36 +64939,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 99,
+      "read": 107,
       "write": 500,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 5,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 5,
+      "ai_retries": 5,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 5,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 99,
+      "read_units": 107,
       "write_units": 500,
       "moderation_write_units": 250
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxNlFUVk9SRkY1VGtSVk5FMUVVWE5OVkdNMVRtcE5lazFFYXpCT1JFa3dUbFJuZDA1RGQybFdWMlEyWlZkR1Jsb3hjRWhVUjNoNlZGUlZNbE5XY0cxU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd05WbFZWbTVYYTJSTllraE9UazVVV2twWGJWcEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5VVVYcE9SR2N6VDBSck0wNTZSWE5OVkdNMVRsUkZOVTVFVFRCUFJHTTBUMVJqTTAxVGQybFdWMlEyWVVNeGJtUldiSFpVVkd4VVYyMWFNMUZxWkVKVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IweFhaREZYVnpsT1QxWk9ZVnB1WkVOT01FWkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998184,
+  "last_successful_run_slot": 998185,
   "footballi_recent_publications": {
     "1080507": 1796733082.6967623,
     "1080506": 1796733082.6967623,
@@ -79102,12 +79168,13 @@
         "generation": 1,
         "sha256": "5713165c7e63986d7b5e52ff1840a8b671e971b8505f7c70ad56d69e890626b5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nآماده سازی آبی‌ و اناری‌ها برای شکار سیتیزن‌ها!\nhttps://footballi.net/video/1080506/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A2%D8%A8%DB%8C-%D9%88-%D8%A7%D9%86%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%DA%A9%D8%A7%D8%B1-%D8%B3%DB%8C%D8%AA%DB%8C%D8%B2%D9%86-%D9%87%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 403 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآماده سازی آبی‌ و اناری‌ها برای شکار سیتیزن‌ها!\nhttps://footballi.net/video/1080506/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A2%D8%A8%DB%8C-%D9%88-%D8%A7%D9%86%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B4%DA%A9%D8%A7%D8%B1-%D8%B3%DB%8C%D8%AA%DB%8C%D8%B2%D9%86-%D9%87%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 403 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1054
       }
     },
     "updated_at": 1796733052.7975914,
     "keyboard_codes": [
-      "71355D1CC12F"
+      "CC5272F12143"
     ],
     "receipts": {},
     "link_requests": {},
@@ -80411,7 +80478,7 @@
       "added": 5,
       "new_added": 0,
       "archive_added": 5,
-      "classified_attempts": 13
+      "classified_attempts": 15
     },
     "weekly": {
       "since": "2026-12-07",
@@ -80422,8 +80489,8 @@
       "mode": "auto",
       "date": "2026-12-08",
       "status": "ai_unavailable",
-      "scanned": 246,
-      "unclassified": 2,
+      "scanned": 247,
+      "unclassified": 3,
       "ambiguous": 19,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -83736,6 +83803,12 @@
         "published_at": "2026-12-08T12:10:18Z",
         "generation": 1,
         "signature": "7be7e20dfd8e40d3b04189001269082c21966fb8d2702a9dda2cae2f7c435a6f"
+      },
+      "URTuA2FyEU0": {
+        "title": "افشاگری محمدحسین میثاقی درباره عملکرد تاجرنیا در استقلال",
+        "published_at": "2026-12-08T12:31:59Z",
+        "generation": 1,
+        "signature": "af02c7b2cfb71dbf3b621ccd5019427b9f7f49c7977481febfef956768ed3da4"
       }
     },
     "scan": {
