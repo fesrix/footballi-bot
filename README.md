@@ -57,6 +57,10 @@ the identifiable moment in Shorts. Descriptions use up to two supplied context
 sentences that add to the headline. When the downloader has the exact
 Footballi website video, the same-ID editorial description takes precedence
 over its generic page blurb. Source credit still comes from the uploader.
+The uploader retains complete source headlines, including captions from
+Instagram, and defers an upload if the final title is still incomplete.
+If selected copy has no prose, it adds supported source context or a plain
+source attribution before the existing credit, hashtags, and approval marker.
 
 The AI selects up to two visible topic hashtags for long videos or one for
 Shorts. The uploader adds the Footballi brand hashtag and adds `#Shorts` only
