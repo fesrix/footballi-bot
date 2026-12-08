@@ -24,8 +24,8 @@
 - Telegram review, 98 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 1 replies, removed 0 comments, and kept 4 without a reply.
+- Found 9 new comments; reviewed 9.
+- Sent 1 replies, removed 0 comments, and kept 8 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-05 | Revision: b680d5fd08a82f40
+- Data through: 2026-12-05 | Revision: a06aa76d0a43242c
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 58 mature samples, preferred Tehran times: 16:30
-- short: 50 mature samples, preferred Tehran times: 18:30
+- main: 60 mature samples, preferred Tehran times: 16:30
+- short: 52 mature samples, preferred Tehran times: 18:30
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-08
@@ -73,8 +73,8 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 13 related videos
+- مصاحبه | باشگاه استقلال · 6 related, 3 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=NhVLb_lqlFc), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk)
 - باشگاه صنعت نفت · 9 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BLv2n6rwN5U), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
-- مصاحبه | باشگاه استقلال · 6 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=NhVLb_lqlFc), [Video](https://www.youtube.com/watch?v=QHdMO1lKVzk)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه استقلال خوزستان · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
