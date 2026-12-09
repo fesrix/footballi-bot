@@ -158,8 +158,9 @@ class ActiveUploadPackagingTests(unittest.TestCase):
                 "source_editorial_description": CONTEXT, "mp4_url": "local.mp4", "poster_url": POSTER,
                 "source": "footballi_web", "exact_mp4": True, "learning_factor": 1}
         fake = Mock(status_code=200)
+        draft = CONTEXT.replace("درباره", "در مورد").replace("توضیح داد", "توضیحاتی ارائه کرد")
         fake.json.return_value = {"candidates": [
-            {"content": {"parts": [{"text": json.dumps(CHOICE, ensure_ascii=False)}]}}]}
+            {"content": {"parts": [{"text": json.dumps({**CHOICE, "prose": draft}, ensure_ascii=False)}]}}]}
         with patch.dict(os.environ, env), tempfile.TemporaryDirectory() as tmp, \
              patch.object(ai_seo.requests, "post", return_value=fake) as post, \
              patch.object(uploader, "save_state"), patch.object(uploader, "MediaFileUpload"), \
@@ -178,14 +179,18 @@ class ActiveUploadPackagingTests(unittest.TestCase):
         youtube.videos.return_value.update.assert_not_called()
         self.assertEqual(thumbnail.call_args.args[1], POSTER)
         body = post.call_args.kwargs["json"]
+        post.assert_called_once()
         choices = json.loads(body["contents"][0]["parts"][0]["text"])
         self.assertEqual(choices["context"], [CONTEXT])
+        self.assertEqual(choices["description_facts"], [CONTEXT])
         for measurement in ("283,102", "2.136", "5.3%", "305k"):
             self.assertNotIn(measurement, json.dumps(body))
         snippet = insert.call_args.kwargs["body"]["snippet"]
         verify.assert_called_once()
         self.assertEqual(verify.call_args.args[2], {key: snippet[key] for key in ("title", "description", "tags")})
         self.assertTrue(snippet["title"].startswith("افشین قطبی"))
+        self.assertEqual(snippet["description"].splitlines()[0], draft)
+        self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
         self.assertIn("#افشین_قطبی #پرسپولیس", snippet["description"])
         self.assertIn(SOURCE, snippet["description"])
         self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])

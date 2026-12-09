@@ -66,7 +66,8 @@ def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool
 
 def generate_seo_metadata(title: str, description: str = "", category: str = "VIDEO",
                           is_short: bool = False, learning_context: str | None = None,
-                          match_context: dict | None = None, packaging_arm: str | None = None) -> dict:
+                          match_context: dict | None = None, packaging_arm: str | None = None,
+                          description_source: str | None = None) -> dict:
     from learning import TITLE_STYLES
 
     guide = TITLE_STYLES.get(learning_context)
@@ -79,6 +80,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
         if not choices["titles"]:
             return source_seo_metadata(title, description, category, is_short)
     payload_data = choices
+    facts = source_packaging.description_facts(description_source, title)
+    if facts and packaging_arm != "treatment":
+        system_prompt += source_packaging.PROSE_PROMPT
+        payload_data = {**choices, "description_facts": facts}
     if packaging_arm == "treatment":
         _, titles, sentences = packaging_pilot.options(title, description, category)
         if not titles:
@@ -98,7 +103,12 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     def validate(result):
         if packaging_arm != "treatment":
             package = source_packaging.build(result, choices)
-            return validate_seo_result(package, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
+            valid = validate_seo_result(package, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
+            if valid and facts:
+                draft = source_packaging.validate_description_draft(result.get("prose"), facts, valid["title"])
+                if draft:
+                    valid["description_draft"] = draft
+            return valid
         package = packaging_pilot.build_metadata(result, title, description, category)
         return package if package and package["packaging_outcome"] == "selected" else None
 

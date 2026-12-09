@@ -514,14 +514,24 @@ def format_source_description(description, source_url):
     return f"{description.rstrip()}\n\n{link}".lstrip()
 
 
-def format_publish_metadata(seo, candidate, category, source_url, marker):
-    title = format_upload_title(seo.get("title", publication_source_title(candidate)), candidate, category)
+def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None):
+    source_title = publication_source_title(candidate)
+    title = format_upload_title(seo.get("title", source_title), candidate, category)
+    description = seo.get("description") or ""
+    tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
+    if description_source is not None:
+        description = source_packaging.authored_description(
+            seo.get("description_draft"), description_source, title, source_title, source_url or "", description,
+        )
+        if marker:
+            description += "\n\n" + marker
+        return {"title": title, "description": format_source_description(description, source_url), "tags": tags}
     exact_editorial = (candidate.get("source_editorial_description")
                        if candidate.get("exact_mp4") and telegram.source_id(candidate).startswith("footballi:")
                        else None)
     source_description = exact_editorial or candidate.get("description") or ""
     description = source_packaging.description_prose(
-        seo.get("description") or "", title, source_description, source_url or "",
+        description, title, source_description, source_url or "",
     )
     if marker:
         # Reserve space for the source credit and approval marker before adding them.
@@ -531,7 +541,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker):
     return {
         "title": title,
         "description": description + "\n\n" + marker if marker else description,
-        "tags": seo.get("tags", ["فوتبالی", "فوتبال ایران"]),
+        "tags": tags,
     }
 
 
@@ -1033,7 +1043,7 @@ def repair_official_thumbnail(video_id):
 
 def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
-                      match_context: dict | None = None) -> dict:
+                      match_context: dict | None = None, *, description_source: str | None = None) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1043,6 +1053,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                     kwargs = {"learning_context": learning_context}
                     if "match_context" in sig.parameters:
                         kwargs["match_context"] = match_context
+                    if "description_source" in sig.parameters:
+                        kwargs["description_source"] = description_source
                     return fn(title, desc, category, is_short, **kwargs)
                 if len(sig.parameters) >= 4:
                     return fn(title, desc, category, is_short)
@@ -1491,20 +1503,35 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
     if not fallback:
         arm = None
+    editorial_description = (candidate.get("source_editorial_description")
+                             if candidate.get("exact_mp4") and source_id.startswith("footballi:") else None)
+    description_source = None
+    if arm != "treatment" and not trial_arm and route != "manual_link":
+        if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
+            description_source = editorial_description or ""
+        elif approval_card and route == "telegram_review" and source_id.startswith("instagram:"):
+            description_source = source_description
     if arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
                                            packaging_arm=arm) or fallback
     else:
-        editorial_description = (candidate.get("source_editorial_description")
-                                 if candidate.get("exact_mp4") and source_id.startswith("footballi:") else None)
         seo_category = title_category
         if seo_category != "POSHTE_KHAT" and footballi_show(candidate) == "POSHTE_KHAT":
             seo_category = "POSHTE_KHAT"
         seo = call_generate_seo(source_title, editorial_description or source_description, seo_category, is_short,
-                                learning_context=style, match_context=match_context)
+                                learning_context=style, match_context=match_context,
+                                description_source=description_source)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
-    metadata = format_publish_metadata(seo, candidate, title_category, source_url, marker)
+    description_options = {"description_source": description_source} if description_source is not None else {}
+    metadata = format_publish_metadata(seo, candidate, title_category, source_url, marker, **description_options)
+    if description_options and seo.get("description_draft") and (
+            originals.prohibited(candidate, metadata)
+            or blocked_candidate_programme(candidate, metadata["description"])):
+        # Keep the existing title and keyword choices when a draft fails policy.
+        metadata = format_publish_metadata(
+            {**seo, "description_draft": ""}, candidate, title_category, source_url, marker, **description_options,
+        )
     if originals.originals_only() or approval_card:
         approvals = telegram.approvals_for(state)
         approved = approvals.get(source_id, {})
@@ -1512,7 +1539,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             source_seo = ai_seo.source_seo_metadata(source_title, source_description, cat, is_short)
             if source_seo:
                 seo = {**source_seo, "packaging_outcome": "vetted_source_fallback"}
-                metadata = format_publish_metadata(seo, candidate, title_category, source_url, marker)
+                # Retain source disclosures when the source itself triggered the policy.
+                clean_source = description_source if not originals.prohibited(candidate) else None
+                metadata = format_publish_metadata(
+                    seo, candidate, title_category, source_url, marker, description_source=clean_source,
+                )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
         candidate["originals_decision"] = decision
