@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-08 → 2026-12-06
 - Tracked videos: 292
 - Queue size: 0
-- Uploads today: 4
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
+- Found 5 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,8 +24,8 @@
 - Telegram review, 125 videos: Declined during Telegram review.
 
 ### Comments
-- Found 8 new comments; reviewed 16.
-- Sent 0 replies, removed 0 comments, and kept 16 without a reply.
+- Found 10 new comments; reviewed 10.
+- Sent 0 replies, removed 1 comments, and kept 9 without a reply.
 - 5 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | POSHTE_KHAT | 8 | 1550 | 2967.0 | 6 |
 
 ## Uploads today
-- Regular long videos: 1; Shorts: 2; priority uploads: 1.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
@@ -55,8 +55,8 @@
 - short: 67 mature samples, preferred Tehran times: 19:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-09
-- Public uploads indexed: 247 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 22 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-10
+- Public uploads indexed: 247 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 23 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new
@@ -65,7 +65,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 1 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 8 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 6 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 3 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 29 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
