@@ -56364,7 +56364,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T09:31:40.551138+00:00",
+    "finished_at": "2026-12-09T13:02:04.418604+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -56388,6 +56388,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 114,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 243,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -70246,22 +70264,94 @@
         "reviewed_at": 1796806921,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx90g__051EapFz1sB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "65cc88c673329efff0aede10cf8deb946627b3624f23f7869e6837d4abe207f9",
+        "reviewed_at": 1796808729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxQZ1U6TRVxErjEuWh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f67751e925645af16e322a0241b28bb4a8c967ebc9b44de6c1995ed4ce9f9353",
+        "reviewed_at": 1796808729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxhC2Ub1ZebLYLybbJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8ea768e3c1f94645bcb071a901c483615cd811128c0eec16e3e2f62ad4e63eaa",
+        "reviewed_at": 1796808729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzR3zyq1zUfD7MrDdl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "787732755c64c6952134610b0faf2cf8df329e3f3c1bcea01e13f611f7172d0a",
+        "reviewed_at": 1796808729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxi7JgLYsDOOwc_QEp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8075699ec4f25d4b3332dbfb8c41757584ac8361242773b8968819c13de9cd2d",
+        "reviewed_at": 1796808729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyfmKRe594sJoGNCXl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "b2c2257775e4ad4f6d3993a5a230812c6f44ac0fb3674f8e3b46032237963c6c",
+        "reviewed_at": 1796808729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwP_tpvRsk_ikMG3P94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "04489abd12933d79a4457702a25f715eab1ce2454fcbf8d2bd8517e1f74aed65",
+        "reviewed_at": 1796808730,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw9eFEJ3upVrfWJrj54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9266258dbfb73b70847e80498d81d658b35e4e9720be2b2013e142d3e8ee763c",
+        "reviewed_at": 1796808731,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz3-Ulh8UTMqVKWTsp4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "98ff6f8572a5c55a93d5d6714414ca4421d7ea746029c91e79afd87a17b03bb8",
+        "reviewed_at": 1796808732,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-09",
-      "read": 41,
-      "write": 400,
-      "moderation_write": 350
+      "read": 52,
+      "write": 450,
+      "moderation_write": 400
     },
     "last_run": {
-      "discovered": 25,
-      "reviewed": 27,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 22,
-      "replied": 1,
-      "deleted": 4,
+      "reviewed_no_reply": 8,
+      "replied": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -70271,16 +70361,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 41,
-      "write_units": 400,
-      "moderation_write_units": 350
+      "read_units": 52,
+      "write_units": 450,
+      "moderation_write_units": 400
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5RVNUUk5WRWt6VDFSQmQwMXFXWE5OVkdNMVRtcFJORTFxWjNoTmFtTTFUVVJCZVU1cGQybFdWMlEwVkRKWk5XRXphSEJrTVdSbVkxVm5lbHA2UWxKYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VGcHFiSEpsUjJ3elZqRTVlRk5FVG01TlJrWnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5RVRURlBSRlV4VG1wbk5FMTZZM05OVkdNMVRtcEpORTE2VlRST1ZGVXlUMFJuZWs1NWQybFdWMlEwWVZkR1NHSXpjREJpYkdNMVVUTndRbVZGTVVwU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2NGbFZaSFpsYmxKMVZucHNSR1ZyUmpSVVZXeEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998226,
+  "last_successful_run_slot": 998227,
   "footballi_recent_publications": {
     "1080682": 1796808698.6382267,
     "1080681": 1796808698.6382267,
@@ -85356,12 +85446,13 @@
         "generation": 1,
         "sha256": "89b183e1ab6fc8cac183df70c8e78f26d12014a2706cff69d17565e1e0a64754",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nستار همدانی: برای مرحله بعد آسیا نیاز به بازیکن های بزرگ داریم\nhttps://footballi.net/video/1080682/%D8%B3%D8%AA%D8%A7%D8%B1-%D9%87%D9%85%D8%AF%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%A8%D8%B9%D8%AF-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%86%DB%8C%D8%A7%D8%B2-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 182 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nستار همدانی: برای مرحله بعد آسیا نیاز به بازیکن های بزرگ داریم\nhttps://footballi.net/video/1080682/%D8%B3%D8%AA%D8%A7%D8%B1-%D9%87%D9%85%D8%AF%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%A8%D8%B9%D8%AF-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%86%DB%8C%D8%A7%D8%B2-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 182 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1136
       }
     },
     "updated_at": 1796808658.8909333,
     "keyboard_codes": [
-      "ED5B9C214DE6"
+      "CB4140D2E8FE"
     ],
     "receipts": {},
     "link_requests": {},
