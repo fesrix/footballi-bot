@@ -56664,7 +56664,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T15:01:32.869361+00:00",
+    "finished_at": "2026-12-09T18:32:01.420144+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -56685,6 +56685,24 @@
     "learning": {
       "revision": "f91f43b4506a1761",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 119,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 251,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -56888,8 +56906,8 @@
         "hash": "7a7778c7d79390dbe70233dbfae4315f693eddacf8e80f091c4292aff2e1962c",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796827935.3226376
+        "attempts": 2,
+        "retry_at": 1796832138.0210948
       },
       "UgzawYprWq29K22pajF4AaABAg": {
         "parent": "UgzawYprWq29K22pajF4AaABAg",
@@ -56897,8 +56915,8 @@
         "hash": "7a33f05ce1bc05cb9371dbe9380637de13c8ba083020692a05e278167785bfa2",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796827935.3226478
+        "attempts": 2,
+        "retry_at": 1796832138.0211167
       },
       "UgwwKY6rm3fdYYpayet4AaABAg": {
         "parent": "UgwwKY6rm3fdYYpayet4AaABAg",
@@ -56906,8 +56924,8 @@
         "hash": "7a33f05ce1bc05cb9371dbe9380637de13c8ba083020692a05e278167785bfa2",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796827935.3226526
+        "attempts": 2,
+        "retry_at": 1796832138.0211291
       },
       "UgySMVgbyLUl8JSuUX94AaABAg.AeC0w7W9hG4AeCGuS5jRzW": {
         "parent": "UgySMVgbyLUl8JSuUX94AaABAg",
@@ -56915,8 +56933,8 @@
         "hash": "4d1a2a150d29d2ca616aa4449cc51dff366ea8f96579f8f1045e0253d7a38ec2",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796827935.3226557
+        "attempts": 2,
+        "retry_at": 1796832138.0211391
       },
       "UgyhssOx6RuRVieqBK94AaABAg.AeBJlrmZncVAeCDjhY7xGf": {
         "parent": "UgyhssOx6RuRVieqBK94AaABAg",
@@ -56924,8 +56942,8 @@
         "hash": "31555cb7d29e6f84000453f7fe453a30188bf4cf53694964eb7b6aec8f88a7df",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1796827935.322658
+        "attempts": 2,
+        "retry_at": 1796832138.0211477
       },
       "UgzsJ4yYGFHl2019kDR4AaABAg": {
         "parent": "UgzsJ4yYGFHl2019kDR4AaABAg",
@@ -56962,6 +56980,129 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796828545.850668
+      },
+      "UgwbwxvoL5dj_tgOH9x4AaABAg": {
+        "parent": "UgwbwxvoL5dj_tgOH9x4AaABAg",
+        "video": "tWtPrDIPJk8",
+        "hash": "5890dbd63118a5ea3e75003ec3df7eb538043fe1e68e336b1960c220df5bb5fc",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830338.0211563
+      },
+      "Ugx7AKG3IbUzLQ-EcO54AaABAg": {
+        "parent": "Ugx7AKG3IbUzLQ-EcO54AaABAg",
+        "video": "OKYI7NyD9io",
+        "hash": "507c7e887c9fad131645f634722457d192bc05f6f38dfd097a6abe8f0c47046e",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830338.0211656
+      },
+      "UgwwX18DJvSpGm9c-xR4AaABAg": {
+        "parent": "UgwwX18DJvSpGm9c-xR4AaABAg",
+        "video": "dGIIdbe5Kr4",
+        "hash": "5d37cd129827cbad6a84606af99f71635e04ca304406a9af29b2f9a47ff606ec",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830338.0211742
+      },
+      "UgyngAxrojWUyUCpnXl4AaABAg": {
+        "parent": "UgyngAxrojWUyUCpnXl4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "d41f44caa85906a1915c2a2d766c152ace520ecf44aca1681bf245d6ee860400",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.1432362
+      },
+      "UgzYVOTVmuPDHdIlFJJ4AaABAg": {
+        "parent": "UgzYVOTVmuPDHdIlFJJ4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "a056c419a98536b92d657d455d281eb7b159a4f8acc520bb11bb495f3913cf9c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.143249
+      },
+      "UgzIq0i2dylKkczjcJd4AaABAg": {
+        "parent": "UgzIq0i2dylKkczjcJd4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "70359a7546994f8327dbd09faa7e8661ff2fc255e4ee2ee41ca4c8f953f64ed3",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.1432567
+      },
+      "UgwFm1GRmmKd8Pow8bN4AaABAg": {
+        "parent": "UgwFm1GRmmKd8Pow8bN4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "eb150d64019af4ee41d19d8acb435cb84ceb9a54a33a1a8c623ee252ede6cd78",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.143262
+      },
+      "Ugx0ExhX2mKmr1p422t4AaABAg": {
+        "parent": "Ugx0ExhX2mKmr1p422t4AaABAg",
+        "video": "e5MBwU5EDWo",
+        "hash": "80b2738fecccbbdc370344090b76a61dc89cb4729157eac38c8694df149d7f59",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.1432672
+      },
+      "UgxiNKcVXZtmdqwoTQd4AaABAg": {
+        "parent": "UgxiNKcVXZtmdqwoTQd4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "4a0e0b9d47d63bde3487bc80799f2fa9d6b141e9066f7d1ba36e9235017a012f",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.1432724
+      },
+      "Ugx6Y03vOF1lOrQMFTJ4AaABAg": {
+        "parent": "Ugx6Y03vOF1lOrQMFTJ4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "cc01a7517a147b1b536df3eb611266c2618c19a155437584a40253a9674a6e8a",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.1432793
+      },
+      "UgzXISgLWoAR6Uonxix4AaABAg": {
+        "parent": "UgzXISgLWoAR6Uonxix4AaABAg",
+        "video": "wDCp5aZcT3I",
+        "hash": "18d5ad16aa9b7c55c7d8e5c717f31508eefc79747102bc97cac4c98bdac16c5c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796830340.1432855
+      },
+      "UgwM7dO8risuHn2EayB4AaABAg": {
+        "parent": "UgwM7dO8risuHn2EayB4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "60d17cd65868320956c254c817953dd32408add71405ca80e267e2bc98ec9ce2",
+        "status": "pending"
+      },
+      "UgxltIcT2NG2iTlssSp4AaABAg": {
+        "parent": "UgxltIcT2NG2iTlssSp4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "267fba71618cdf3b100522be27238630790712b9cc4269e8d60e6de28a6fff98",
+        "status": "pending"
+      },
+      "Ugw7wAQEzd5dnokQ6b54AaABAg": {
+        "parent": "Ugw7wAQEzd5dnokQ6b54AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "pending"
+      },
+      "UgzjzCULnVDpRWhaPG54AaABAg.AeBfabaaxzrAeCLaf935Ep": {
+        "parent": "UgzjzCULnVDpRWhaPG54AaABAg",
+        "video": "tWtPrDIPJk8",
+        "hash": "bd11f718123075b50e24abdc7afac7a0f6e9ae6ad395acbc84c342c2935065c8",
+        "status": "pending"
       }
     },
     "records": {
@@ -71415,38 +71556,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-09",
-      "read": 161,
+      "read": 170,
       "write": 800,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 4,
+      "discovered": 15,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 4,
-      "ai_retries": 4,
-      "archive_pages": 3,
-      "remaining": 9,
+      "retries": 16,
+      "ai_retries": 16,
+      "archive_pages": 2,
+      "remaining": 24,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "ai_unavailable"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 161,
+      "read_units": 170,
       "write_units": 800,
       "moderation_write_units": 550
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5VVZYbE9lazB5VGtSbk5VMXFTWE5OVkdNMVRsUkZOVTVVU1ROTmVsa3dUMFJyZVUxcGQybFdWMlF6VDBaa1JGVjZTa2RqU0ZwV1YwWlNjMVZFUms1VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak5GWXdUbFJOYTFwM1pHeFdXVlpIZUZGTlZURlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998237,
+  "last_successful_run_slot": 998238,
   "footballi_recent_publications": {
     "1080784": 1796828490.6040843,
     "1080779": 1796826695.4976275,
@@ -87020,12 +87161,13 @@
         "generation": 1,
         "sha256": "d1ee193f92107724a45364ac4be1af885053fd585b65ebeb9af6805312c6b288",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتبلیغ فصل جدید هری پاتر برای کریسمس توسط لیونل مسی\nhttps://footballi.net/video/1080784/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA-%D9%81%D8%B5%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%87%D8%B1%DB%8C-%D9%BE%D8%A7%D8%AA%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%AA%D9%88%D8%B3%D8%B7-%D9%84%DB%8C%D9%88%D9%86%D9%84-%D9%85%D8%B3%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 62 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتبلیغ فصل جدید هری پاتر برای کریسمس توسط لیونل مسی\nhttps://footballi.net/video/1080784/%D8%AA%D8%A8%D9%84%DB%8C%D8%BA-%D9%81%D8%B5%D9%84-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%87%D8%B1%DB%8C-%D9%BE%D8%A7%D8%AA%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%AA%D9%88%D8%B3%D8%B7-%D9%84%DB%8C%D9%88%D9%86%D9%84-%D9%85%D8%B3%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 62 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1161
       }
     },
     "updated_at": 1796828463.3938196,
     "keyboard_codes": [
-      "1693C5943699"
+      "2C63477138BD"
     ],
     "receipts": {},
     "link_requests": {},
