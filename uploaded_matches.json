@@ -53840,7 +53840,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T00:01:31.974904+00:00",
+    "finished_at": "2026-12-09T03:31:59.487189+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53861,6 +53861,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 109,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 243,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -66600,22 +66618,94 @@
         "reviewed_at": 1796772736,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzfNFRgi-2rm-HCJS14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "3821ba3e9f252b0f133e4363f43d2c2a93046ed494f1ceda2ed50d48bf4fdfdd",
+        "reviewed_at": 1796774524,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzucaK1om0tG9Z6mmZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "55d1f0af80763f05aeea3ab2cdc38de5fb8cef9d58e46a35edf1ec6cae6ee9ea",
+        "reviewed_at": 1796774524,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyc9vwhfAbIXmHTkzZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f285dbbe42807ee26895417950522f5b19f7ec7c158b705692b1545e25d55022",
+        "reviewed_at": 1796774524,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxZNtgjQn-XfBM2tsh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6ddb2b681ba556e1efa4b975f8766bb4d788086020738388c02ac86f3e1eeabc",
+        "reviewed_at": 1796774524,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwgFwRlPMu0SWL9hLF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ab6927c023e3345a862ff737049785d616b44fd0f3d71327565382285f695587",
+        "reviewed_at": 1796774524,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzgsAG5OyCOVWzVWN14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "728cad429cfafb478af605fab68e83a04bab12d0476450fbb114ccf765f5dde4",
+        "reviewed_at": 1796774524,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwB6VdS9EsPlfeuenF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3b86bfdb5d81da4ca1bebdfe4b1ecbb172962b3b5a591380c983e0bd9f388a1c",
+        "reviewed_at": 1796774528,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyKyHC37e1pNRUHu4l4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "0f7b7bc9144066ba5baf0c49cfd3927b355135b20fda2bbd75f524f56cfdfa7a",
+        "reviewed_at": 1796774529,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw_QVhm44I4EiW2Dil4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "a3e826448d03acd67b8d5c15ef848c590851116c019ce747c7f8695022e410c7",
+        "reviewed_at": 1796774530,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 344,
-      "write": 1350,
-      "moderation_write": 850
+      "read": 356,
+      "write": 1450,
+      "moderation_write": 950
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 7,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -66625,16 +66715,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 344,
-      "write_units": 1350,
-      "moderation_write_units": 850
+      "read_units": 356,
+      "write_units": 1450,
+      "moderation_write_units": 950
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU5RVFUUk9SRkUxVDFSQk5FOUVTWE5OVkdNMVRtcFZORTFFWnpCT1JHczFUVVJuTkUxcGQybFdWMlEwV214Q1ExUlZZek5rVmtaNVkxWmFiMXBVVGpaVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JWVkZTazVTZW1ReFZWaEtlRlp0YUd4Tk0zQlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998207,
+  "last_successful_run_slot": 998208,
   "footballi_recent_publications": {
     "1080648": 1796772690.963748,
     "1080646": 1796772690.963748,
@@ -81510,14 +81600,17 @@
         "generation": 1,
         "sha256": "b08819122ba2e019028cd0bd843527e507d8d8520aa90ac8f3f63e83f39181bb",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبوکس یا فوتبال؟ درگیری شدید و عجیب بازیکنان گالاتاسرای و آ اک آتن\nhttps://footballi.net/video/1080648/%D8%A8%D9%88%DA%A9%D8%B3-%DB%8C%D8%A7-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%88-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%AF%D8%A7%D9%84%D8%A7%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C-%D9%88-%D8%A2-%D8%A7%DA%A9-%D8%A2%D8%AA%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 594 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبوکس یا فوتبال؟ درگیری شدید و عجیب بازیکنان گالاتاسرای و آ اک آتن\nhttps://footballi.net/video/1080648/%D8%A8%D9%88%DA%A9%D8%B3-%DB%8C%D8%A7-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D9%88-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%AF%D8%A7%D9%84%D8%A7%D8%AA%D8%A7%D8%B3%D8%B1%D8%A7%DB%8C-%D9%88-%D8%A2-%D8%A7%DA%A9-%D8%A2%D8%AA%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 594 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1113
       }
     },
     "updated_at": 1796765521.4992354,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "2187FB29D9D0"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
