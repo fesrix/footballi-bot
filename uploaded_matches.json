@@ -2873,7 +2873,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080818,
+  "max_seen_video_id": 1080827,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -56664,13 +56664,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T21:36:08.525954+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-09T18:31:30.269470+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 3
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -56687,24 +56685,6 @@
     "learning": {
       "revision": "f91f43b4506a1761",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 122,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 254,
-        "missing_audio": 6
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 1,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -72142,6 +72122,7 @@
   },
   "last_successful_run_slot": 998244,
   "footballi_recent_publications": {
+    "1080827": 1796841085.790459,
     "1080818": 1796839309.619668,
     "1080813": 1796839309.619668,
     "1080812": 1796839309.619668,
@@ -72240,8 +72221,7 @@
     "1080558": 1796756495.6137867,
     "1080556": 1796756495.6137867,
     "1080554": 1796754680.1967595,
-    "1080553": 1796754680.1967595,
-    "1080552": 1796754680.1967595
+    "1080553": 1796754680.1967595
   },
   "live_fixtures": {
     "fixtures": [
@@ -72253,16 +72233,72 @@
         "kickoff_at": "2026-12-09T20:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-09T21:31:09.468847+03:30",
+        "fetched_at": "2026-12-09T22:00:56.979137+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-09T21:31:09.468847+03:30",
+    "fetched_at": "2026-12-09T22:00:56.979137+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080816,
+      "published_at": null,
+      "discovered_at": 1796841087.1400423,
+      "url": "https://footballi.net/video/1080816/%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B1%D9%82%D8%A8%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%AE%D8%A7%D8%B7%D8%B1-%D8%B3%D8%AE%D8%AA-%DA%A9%D9%88%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA",
+      "title": "محمدپور: اختلاف ایران با رقبای آسیایی بخاطر سخت کوشی بازیکنان است",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | فوتبال ساحلی,تیم ملی فوتبال ساحلی ایران,تیم ملی فوتبال ساحلی,موحد محمدپور",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/09/tus-4efbb524-e30c-43ba-8809-641af2821419.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Snd2ktSnYkZNRWlAHjVW3k62FdIAkecMWRYaciGa.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080816/%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B1%D9%82%D8%A8%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%AE%D8%A7%D8%B7%D8%B1-%D8%B3%D8%AE%D8%AA-%DA%A9%D9%88%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796841085.790459,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796841087.1400704,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080815,
+      "published_at": null,
+      "discovered_at": 1796841087.8834035,
+      "url": "https://footballi.net/video/1080815/%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%A8%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%A9%DA%A9-%D8%B7%D8%A8%D8%B3",
+      "title": "درگیری شدید در فوتسال بین استقلال تهران - کک طبس",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | استقلال,فوتسال,درگیری,درگیری بازیکنان,کک طبس",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/09/tus-d316d0b6-df78-4923-8adc-ad8cd5f46457.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/8DPlnRobSU0UVXt3DxKL74hHJ7NncT59X9y9IP5T.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080815/%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B4%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%A8%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%DA%A9%DA%A9-%D8%B7%D8%A8%D8%B3",
+      "source_published_at": null,
+      "source_first_seen_at": 1796841085.790459,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796841087.8834324,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1080818,
       "published_at": null,
@@ -72409,7 +72445,7 @@
       "discovery_timestamp": 1796837478.3415842,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080801,
@@ -87989,17 +88025,23 @@
         "card": "پیشنهاد انتشار\nتقابل‌های جذاب لیورپول و پورتو\nhttps://footballi.net/video/1080807/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%AC%D8%B0%D8%A7%D8%A8-%D9%84%DB%8C%D9%88%D8%B1%D9%BE%D9%88%D9%84-%D9%88-%D9%BE%D9%88%D8%B1%D8%AA%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 569 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1174,
         "decided_at": "2026-12-09T18:30:52.216114+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1080818": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "e06fb7d0fe76f3c89d16312253cb6259",
+        "generation": 1,
+        "sha256": "47f552e8aae7a52906a2a067c4bc245d1624fd6a3427b8f9c32b76e994bb6302",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nهوشنگ نصیرزاده: مشاور حقوقی AFC حق ندارد پرسپولیس و فدراسیون را تهدید کند\nhttps://footballi.net/video/1080818/%D9%87%D9%88%D8%B4%D9%86%DA%AF-%D9%86%D8%B5%DB%8C%D8%B1%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%D8%B4%D8%A7%D9%88%D8%B1-%D8%AD%D9%82%D9%88%D9%82%DB%8C-AFC-%D8%AD%D9%82-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D8%B1%D8%A7-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 297 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796841052.2161362,
     "keyboard_codes": [
       "959242970B96"
     ],
-    "receipts": {
-      "1176": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
@@ -89369,7 +89411,8 @@
     "footballi:1080794": "excluded_content",
     "footballi:1080791": "excluded_content",
     "footballi:1080799": "excluded_content",
-    "footballi:1080812": "excluded_content"
+    "footballi:1080812": "excluded_content",
+    "footballi:1080827": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
