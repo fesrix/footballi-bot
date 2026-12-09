@@ -53840,7 +53840,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T07:31:10.893861+00:00",
+    "finished_at": "2026-12-09T11:01:23.130341+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53861,6 +53861,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 112,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 243,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -67281,22 +67299,86 @@
         "reviewed_at": 1796799721,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwWrvZezxIgOV3NfkJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "cf1d15f2273e149612c20fdcbf7268d1df5b38b77cf72ee62e1301dd81ff7f82",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy4havWqk2Eb_4urLp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "fa94eb568e3d1638e2cb4d4ce61bee316e8684ad08710d1c89ccc82562caf57e",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzCpGRiEW0TpwbkGUF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9db1a9064a6f2c33a0c78ea6e7dff46930eb101afb995ce152723d50acee9f88",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx3ceUVx_20LUCYp6t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9cbea655b973452a6ff15447fbab9d63d6f2bad4e0370e741a7993d4bb98b41e",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyPQl2CpILw7fg5eoF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d3fcd9de246b8cbb2f890556c573e567e13858471632a69e1544a8332a5ed140",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgySlpCtTvgTuZv5VFh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "3ed68715c81471946493fb59fc6f9f3cc757f49b441ca8c962a86f04686bc908",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy-koAELnmrRA33lg94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "01dbf2dcfac5f406a91f7d2b9d1b9262fb860314a37555a052d6e758c41e04ec",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyrPvrNPMG-9QfmGe94AaABAg.AeAw0xH_A8AAeBYvYBzuah": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "fa0708cf415770e39cd73b19b0ddbcfff9392ae98b2afae6552f9514ad93d86b",
+        "reviewed_at": 1796801489,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 486,
+      "read": 494,
       "write": 2000,
       "moderation_write": 1350
     },
     "last_run": {
-      "discovered": 11,
-      "reviewed": 11,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 10,
+      "reviewed_no_reply": 8,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -67306,16 +67388,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 486,
+      "read_units": 494,
       "write_units": 2000,
       "moderation_write_units": 1350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUU1VVozZFBWR2N5VFdwWmVFMUVSWE5OVkdNMVRtcEZNVTlFUVRWUFJGbDVUbXBGZDAxVGQybFdWMlF6WWtSS1NGSnRWak5UTTFaUFdsZEtTVlZxUlhwU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2MwMXJaRWRhV0dSTVpGVTFiRmxyYUZOTlZFNUhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWsxNmF6Vk9lbWN3VG5wSmVrMVVXWE5OVkdNMVRrUk5lazlVYXpOUFJGRXpUV3BOZUU1cGQybFdWMlExVlVZNWFGTXlaSGRWVkVKcFRXNW5lbFpFVWt4bFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VWZ3lSa3hhTTBKU1RVZEplV1ZFVGxWT1JYUTBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998222,
+  "last_successful_run_slot": 998223,
   "footballi_recent_publications": {
     "1080674": 1796801469.6118956,
     "1080673": 1796801469.6118956,
@@ -82311,12 +82393,13 @@
         "generation": 1,
         "sha256": "dbc657d8ae56d410f2e1dc38496e30d67bd73746717cd9768414e1f8ab0efbe8",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیام ویدیویی علیرضا منصوریان به هواداران الزورا\nhttps://footballi.net/video/1080674/%D9%BE%DB%8C%D8%A7%D9%85-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C%D8%A7%D9%86-%D8%A8%D9%87-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%88%D8%B1%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیام ویدیویی علیرضا منصوریان به هواداران الزورا\nhttps://footballi.net/video/1080674/%D9%BE%DB%8C%D8%A7%D9%85-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C%DB%8C-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D9%85%D9%86%D8%B5%D9%88%D8%B1%DB%8C%D8%A7%D9%86-%D8%A8%D9%87-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%88%D8%B1%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1127
       }
     },
     "updated_at": 1796801447.079066,
     "keyboard_codes": [
-      "1F7BF60A02F6"
+      "791247D34AEE"
     ],
     "receipts": {},
     "link_requests": {},
