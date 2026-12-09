@@ -53840,7 +53840,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T07:01:27.000687+00:00",
+    "finished_at": "2026-12-09T10:31:52.584977+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -53861,6 +53861,24 @@
     "learning": {
       "revision": "019ad5738bdc8944",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 111,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 243,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -67193,20 +67211,108 @@
         "reviewed_at": 1796797905,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwLD-7amZyITPxucwd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e5a390ee8c777f9e66394a910c55779bad42cd19bef8cbfece5d4fa8d65bf3f5",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx5VcanEsp3JvC9VH54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5d2df77dd4ba4eabcaf4daf8b60aaca06034450be95346fdf39f08df29227491",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy8J70NrMQaMd3Az1p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6ac44ffe8169edc7cf8c158404bb0c00941047ce7a6aecf3ecb98a9164bc04cc",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw180dmU6Aut4YLPkd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ae02d865bf9e6289723c59eda0c48cc722cdc64b6c84e935661d87cc92b4347e",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgythA0vMugz1J-9ZUF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4f549bfbedbdc1d56d87687b5b4de261d6cf97fff9c7bb3856d0d1c57ce5f607",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxAcqGVMy3TkGkMmjV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "1b341c252cb40080f79bad0af5b9c7e9f514b987c6b4a0f62d6047d1e2cb3902",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx1UQWTwF49XQJ8ajF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "15072b09a7ad4ee693ac495843da99392d3b60eec71d3e527eadba351045faba",
+        "reviewed_at": 1796799717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwal90lrBmxN4gW_tp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5d97a7fad3df6b86a3a5334c85f3e0e6b6dd00ce8feb762a4e89b2c7a7ec39ba",
+        "reviewed_at": 1796799718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxOB2h9GfxYTBfRxAt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "cb7e086063e19dd696ad1e165711c336dad009430ad4fe0be681dfcd2ae679b1",
+        "reviewed_at": 1796799720,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgydKXjaNl_pz7Q4Rdx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3e9bcbe50c2ed47d43d25eebc5b86bdb3248d85cf42cfd0a34d80718c8ee7fea",
+        "reviewed_at": 1796799720,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxQVIVjkk4hpTDq79l4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "000041f64ff6c887201b80ce7a95c1ee3b9758eb2bcf059e76d4bde2bd10bc5a",
+        "reviewed_at": 1796799721,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-08",
-      "read": 475,
-      "write": 1950,
-      "moderation_write": 1300
+      "read": 486,
+      "write": 2000,
+      "moderation_write": 1350
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 11,
+      "reviewed": 11,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 10,
       "replied": 0,
       "deleted": 1,
       "errors": 0,
@@ -67218,16 +67324,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 475,
-      "write_units": 1950,
-      "moderation_write_units": 1300
+      "read_units": 486,
+      "write_units": 2000,
+      "moderation_write_units": 1350
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1cVdUUk9la0V6VDBSck5FNUVaM05OVkdNMVRtcFJNazVxWnpOTlJHTTBUMVJuTUU5RGQybFdWMlEyV2pKNFdsTnViRVpTUmprMFpVVTViVk5GVlRSV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JtSkdiRXRsVlZaRldETm9ORlF5V2tsU1ZHaFhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUU1VVozZFBWR2N5VFdwWmVFMUVSWE5OVkdNMVRtcEZNVTlFUVRWUFJGbDVUbXBGZDAxVGQybFdWMlF6WWtSS1NGSnRWak5UTTFaUFdsZEtTVlZxUlhwU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2MwMXJaRWRhV0dSTVpGVTFiRmxyYUZOTlZFNUhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998221,
+  "last_successful_run_slot": 998222,
   "footballi_recent_publications": {
     "1080663": 1796799686.0906487,
     "1080662": 1796797885.378423,
@@ -82183,14 +82289,17 @@
         "generation": 1,
         "sha256": "e4c2717d8f3ff89191c961efe62a20cae65557f7ec7e40b241ec575acee37094",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدربی بزرگ آلمان از زاویه دوربین داور\nhttps://footballi.net/video/1080663/%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%AF%D8%A7%D9%88%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 218 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدربی بزرگ آلمان از زاویه دوربین داور\nhttps://footballi.net/video/1080663/%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%AF%D8%A7%D9%88%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 218 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1123
       }
     },
     "updated_at": 1796796059.8999662,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "1F7BF60A02F6"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
