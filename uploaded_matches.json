@@ -56664,7 +56664,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T14:17:35.137879+00:00",
+    "finished_at": "2026-12-09T17:51:58.110914+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -56687,6 +56687,24 @@
     "learning": {
       "revision": "f91f43b4506a1761",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 117,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 251,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -56883,7 +56901,53 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "Ugyfl5sAEynTnnlsWSV4AaABAg": {
+        "parent": "Ugyfl5sAEynTnnlsWSV4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "7a7778c7d79390dbe70233dbfae4315f693eddacf8e80f091c4292aff2e1962c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796827935.3226376
+      },
+      "UgzawYprWq29K22pajF4AaABAg": {
+        "parent": "UgzawYprWq29K22pajF4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "7a33f05ce1bc05cb9371dbe9380637de13c8ba083020692a05e278167785bfa2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796827935.3226478
+      },
+      "UgwwKY6rm3fdYYpayet4AaABAg": {
+        "parent": "UgwwKY6rm3fdYYpayet4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "7a33f05ce1bc05cb9371dbe9380637de13c8ba083020692a05e278167785bfa2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796827935.3226526
+      },
+      "UgySMVgbyLUl8JSuUX94AaABAg.AeC0w7W9hG4AeCGuS5jRzW": {
+        "parent": "UgySMVgbyLUl8JSuUX94AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "4d1a2a150d29d2ca616aa4449cc51dff366ea8f96579f8f1045e0253d7a38ec2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796827935.3226557
+      },
+      "UgyhssOx6RuRVieqBK94AaABAg.AeBJlrmZncVAeCDjhY7xGf": {
+        "parent": "UgyhssOx6RuRVieqBK94AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "31555cb7d29e6f84000453f7fe453a30188bf4cf53694964eb7b6aec8f88a7df",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796827935.322658
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -71263,41 +71327,110 @@
         "reply_id": "UgwlwcYe2xbtez96l_l4AaABAg.AeC9XnQPYR6AeCDGX6Lz9z",
         "video": "f0Xppw6trME",
         "reply_basis": "conversation"
+      },
+      "Ugz2WqZfLDGVKcYbjG94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "740901bf46030b6889ac8cf82a184fd61ea9e1ccc3a8f04081b7c8b5c2f1f432",
+        "reviewed_at": 1796826124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwJX30GiORqzeR_NVl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "3bfdcc0261493ab7893d395ff4042e84629f66495dd1d8a4f23260f57b9bd4c6",
+        "reviewed_at": 1796826124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1aImrLv7FL6iUCIR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "71685acf6e1bffb11d16178b59f424f32ff7654e9bad8134a5f168ef31fe58b6",
+        "reviewed_at": 1796826124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxJ9LRHtdXDtUtfzaF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "298209ac902c9f6450d62e396fce2a177827170e1502cc1865d8a41f00640efc",
+        "reviewed_at": 1796826124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw7brk7L4X4cFk2hMt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "cc13ee6f077aa44e84a51e060f23b74c9f4405d2589b42d9045a4706b6d4431e",
+        "reviewed_at": 1796826124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzOEFSzksgEHPCohA14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "747902a5de9c8593c86b7e30cdd22b3236785849505564c843eebdd7c1399aff",
+        "reviewed_at": 1796826124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz6AVzT0e-LZs54vsV4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "337ff2f55975c404a6dd5b0c0eef34f4ede14f626930bcc0d55f1fb461884498",
+        "reviewed_at": 1796826136,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugz6AVzT0e-LZs54vsV4AaABAg.AeCH7nWKzCmAeCHzBVFiGp",
+        "video": "f0Xppw6trME",
+        "reply_basis": "conversation"
+      },
+      "UgxP7IarmA23aQb8y5J4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "b402e14ad37b98cb2b6fc4379650876251ce2264f6e4b15aef622f23b4e9f836",
+        "reviewed_at": 1796826137,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-09",
-      "read": 140,
-      "write": 700,
-      "moderation_write": 500
+      "read": 153,
+      "write": 800,
+      "moderation_write": 550
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 19,
+      "discovered": 13,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 18,
+      "reviewed_no_reply": 6,
       "replied": 1,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 5,
+      "ai_retries": 5,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 5,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 140,
-      "write_units": 700,
-      "moderation_write_units": 500
+      "read_units": 153,
+      "write_units": 800,
+      "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxRVRYcE9lbXMwVFhwUk5FMVVSWE5OVkdNMVRtcFZkMDE2VFROUFZHZDZUa1JuZUUxVGQybFdWMlEwVm01Qk0xRjZVVEZaYkdSdlUwaFNVRTVzVGt0TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1YyTkVaRVJPUkZacFZqSm9TV1JGT0RKVk1HOTRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxNlNUQk9lbXMwVGxSRk5VNUVUWE5OVkdNMVRtcE5lazFxVVROUFZHY3hUVlJyTUUxNWQybFdWMlEwVkROa2NHTnRPVFpYU0dodlRUTndkRTF0WkROU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VHUXliSGxpTTNCWlpVZG5lbVZ0TUhsYU0yUkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998234,
+  "last_successful_run_slot": 998236,
   "footballi_recent_publications": {
     "1080765": 1796823088.503837,
     "1080759": 1796823088.503837,
@@ -86791,17 +86924,17 @@
         "generation": 1,
         "sha256": "42a145b8b91fffc8e430d05afc86561d586d6c7610116d2af1bf79a9c35c0488",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nلحظات پرحرارت و پر از خشونت لیگ انگلیس ( فصل ۲۷-۲۰۲۶)\nhttps://footballi.net/video/1080765/لحظات-پرحرارت-و-پر-از-خشونت-لیگ-انگلیس-فصل-۲۷-۲۰۲۶\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 1187 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nلحظات پرحرارت و پر از خشونت لیگ انگلیس ( فصل ۲۷-۲۰۲۶)\nhttps://footballi.net/video/1080765/لحظات-پرحرارت-و-پر-از-خشونت-لیگ-انگلیس-فصل-۲۷-۲۰۲۶\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 1187 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1153
       }
     },
     "updated_at": 1796823049.0562212,
     "keyboard_codes": [
-      "1C3196C62F85",
-      "4DB7E61D58BD"
+      "008CA62CD7D1"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -88187,7 +88320,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-09",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 247,
       "unclassified": 2,
       "ambiguous": 22,
