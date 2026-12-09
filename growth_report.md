@@ -14,20 +14,19 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 6 new website candidates and 0 new Instagram candidates.
+- Found 8 new website candidates and 4 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
-- Telegram review, 6 videos: Missing audio.
+- Sent 3 Telegram review cards.
+- Telegram review, 9 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Missing audio.
 - Telegram review, 261 videos: The file did not pass the video quality or format checks.
 - Telegram review, 125 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 4 comments, and kept 5 without a reply.
-- 5 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 14 new comments; reviewed 19.
+- Sent 0 replies, removed 2 comments, and kept 17 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
