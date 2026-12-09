@@ -2873,7 +2873,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080827,
+  "max_seen_video_id": 1080838,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -56664,8 +56664,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T22:04:13.139959+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-09T22:32:46.438415+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -56687,12 +56687,12 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 123,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 257,
+        "telegram_rejected": 125,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 259,
         "missing_audio": 6
       }
     },
@@ -57034,6 +57034,78 @@
         "error": "ai_missing_or_invalid",
         "attempts": 2,
         "retry_at": 1796843190.4579546
+      },
+      "Ugz3slYr5yJ_73aPywJ4AaABAg": {
+        "parent": "Ugz3slYr5yJ_73aPywJ4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "17f768a11a55582ec92dd0b3fdbd65931b27c2bd73ff95bb1212700df868eaa7",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7859983
+      },
+      "UgxhUIP5XVLOPybWBdl4AaABAg": {
+        "parent": "UgxhUIP5XVLOPybWBdl4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "da79964b2e0f8767c529f3f841ebe289da084ca05fe38f7b6ed2dcaa9557a554",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7860096
+      },
+      "UgztJZEjgJt0wEEwrY94AaABAg": {
+        "parent": "UgztJZEjgJt0wEEwrY94AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "095f6ddf34f92f62abb24f609a86eaada8350aa5c15cf3e30da25e68e8f5cee0",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.786015
+      },
+      "Ugyfw1n6WLpLKDtUDC54AaABAg": {
+        "parent": "Ugyfw1n6WLpLKDtUDC54AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "d5b92ea7755272e12a2ce7395415b98d320325b243ce274384a1f38d22a71ae2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7860186
+      },
+      "UgySS3Y_Bwh8oirHOPJ4AaABAg": {
+        "parent": "UgySS3Y_Bwh8oirHOPJ4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "b973e9e95135e248cef1e5f01715deec824c4528d78ac967e36ac4460f247639",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7860215
+      },
+      "Ugy6dF-ghAxXMoILSsF4AaABAg": {
+        "parent": "Ugy6dF-ghAxXMoILSsF4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "a3fecf35d3bdc4543892bf254e7df704b82e1ea80c6dbec62002e80d694ae446",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7860236
+      },
+      "UgymfmkSa-JMdozAFVN4AaABAg": {
+        "parent": "UgymfmkSa-JMdozAFVN4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "4715ce941c0d3370d6bc39004baa771a6a95168d9cd0276abb5ad88052ca34f4",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7860262
+      },
+      "UgwRH7fhJNRijmt595N4AaABAg": {
+        "parent": "UgwRH7fhJNRijmt595N4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "42017bb11a501bcdc093b34231e429a8dab21b446cb4a63adbf8d616d116a353",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796844803.7860284
       }
     },
     "records": {
@@ -72171,37 +72243,42 @@
     "threads": {},
     "quota": {
       "date": "2026-12-09",
-      "read": 264,
+      "read": 272,
       "write": 1550,
       "moderation_write": 1100
     },
     "last_run": {
       "discovered": 8,
-      "reviewed": 8,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 8,
+      "ai_retries": 8,
       "archive_pages": 3,
-      "remaining": 15,
+      "remaining": 23,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 264,
+      "read_units": 272,
       "write_units": 1550,
       "moderation_write_units": 1100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1RVdUUk5hbU15VFZScmQwOUVhM05OVkdNMVRtcFZNRTVxWjNsT2VsbDRUMVJCTkU5VGQybFdWMlF6VTBkV1ZWUXpRbkJOVlZGNFdtdE9VVmg2Um1GUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1NWcFdVbEJqUjJ0NFVrUkdiVkV4UW1aTlZuQkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVdUQk5hbWN5VDFSSk1VMXFWWE5OVkdNMVRtcFJlRTVxVVhsUFJGazFUV3BWZVU1VGQybFdWMlEwV2xWa01XVnFXa05qUjJSWFlXcEtSbHBYTUhoV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JGSXpWalpPYTBwM1dqRmFjVTFyVm14aVZFWlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998245,
+  "last_successful_run_slot": 998246,
   "footballi_recent_publications": {
+    "1080838": 1796842895.0812995,
+    "1080835": 1796842895.0812995,
+    "1080833": 1796842895.0812995,
     "1080827": 1796841085.790459,
     "1080818": 1796839309.619668,
     "1080813": 1796839309.619668,
@@ -72298,10 +72375,7 @@
     "1080564": 1796758284.2107146,
     "1080561": 1796758284.2107146,
     "1080559": 1796756495.6137867,
-    "1080558": 1796756495.6137867,
-    "1080556": 1796756495.6137867,
-    "1080554": 1796754680.1967595,
-    "1080553": 1796754680.1967595
+    "1080558": 1796756495.6137867
   },
   "live_fixtures": {
     "fixtures": [
@@ -72313,16 +72387,76 @@
         "kickoff_at": "2026-12-09T20:45:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-09T22:00:56.979137+03:30",
+        "fetched_at": "2026-12-09T22:31:07.138125+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-09T22:00:56.979137+03:30",
+    "fetched_at": "2026-12-09T22:31:07.138125+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080820,
+      "published_at": null,
+      "discovered_at": 1796842896.7943246,
+      "url": "https://footballi.net/video/1080820/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C-%D9%86%D8%A7%D8%AF%D8%B1%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-2026",
+      "title": "صحبتهای علی نادری سرمربی تیم ملی فوتبال ساحلی درباره قهرمانی ایران در جام ملت های آسیا 2026",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | فوتبال ساحلی,تیم ملی فوتبال ساحلی ایران,علی نادری,تیم ملی فوتبال ساحلی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/09/tus-9b2440ca-0df3-415e-a79c-035cf9b77aa8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/9URSUmOSKOPMqsBnNaVlaHfkonaY13wbqSKNenkc.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080820/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C-%D9%86%D8%A7%D8%AF%D8%B1%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-2026",
+      "source_published_at": null,
+      "source_first_seen_at": 1796842895.0812995,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796842896.7943637,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1080819,
+      "published_at": null,
+      "discovered_at": 1796842897.3915577,
+      "url": "https://footballi.net/video/1080819/%D8%A7%D8%AD%D8%B3%D8%A7%D8%B3-%D9%85%D9%88%D8%AD%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D8%A7%D8%B2-%DA%A9%D8%B3%D8%A8-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%AC%D8%A7%D9%85-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-2026",
+      "title": "احساس موحد محمدپور از کسب عنوان برترین بازیکن فوتبال ساحلی جام ملت های آسیا 2026",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | فوتبال ساحلی,تیم ملی فوتبال ساحلی ایران,برترین بازیکن,تیم ملی فوتبال ساحلی,موحد محمدپور",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/09/tus-08b240c8-4751-454d-a561-c11a316fe283.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/9eflPjW1Pg2sCGQGX9odruewPtCdX9k5Awa8ZXpN.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080819/%D8%A7%D8%AD%D8%B3%D8%A7%D8%B3-%D9%85%D9%88%D8%AD%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D8%A7%D8%B2-%DA%A9%D8%B3%D8%A8-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%AC%D8%A7%D9%85-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-2026",
+      "source_published_at": null,
+      "source_first_seen_at": 1796842895.0812995,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796842897.3915982,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1080816,
       "published_at": null,
@@ -72409,7 +72543,7 @@
       "discovery_timestamp": 1796839309.8578496,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "next_media_attempt": 1796840619.3520234
     },
@@ -72501,7 +72635,7 @@
       "discovery_timestamp": 1796839310.8583226,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "next_media_attempt": 1796840767.7909663
     },
@@ -88123,8 +88257,7 @@
         "card": "پیشنهاد انتشار\nهوشنگ نصیرزاده: مشاور حقوقی AFC حق ندارد پرسپولیس و فدراسیون را تهدید کند\nhttps://footballi.net/video/1080818/%D9%87%D9%88%D8%B4%D9%86%DA%AF-%D9%86%D8%B5%DB%8C%D8%B1%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%D8%B4%D8%A7%D9%88%D8%B1-%D8%AD%D9%82%D9%88%D9%82%DB%8C-AFC-%D8%AD%D9%82-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D8%B1%D8%A7-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 297 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1178,
         "decided_at": "2026-12-09T19:01:01.036924+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1080809": {
         "status": "rejected",
@@ -88136,21 +88269,14 @@
         "card": "پیشنهاد انتشار\nهوشنگ نصیرزاده: شکایت باشگاه پرسپولیس از ای اف سی اشتباه نبود و کار صحیحی انجام دادند\nhttps://footballi.net/video/1080809/%D9%87%D9%88%D8%B4%D9%86%DA%AF-%D9%86%D8%B5%DB%8C%D8%B1%D8%B2%D8%A7%D8%AF%D9%87-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D8%A7%DB%8C-%D8%A7%D9%81-%D8%B3%DB%8C-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D9%86%D8%A8%D9%88%D8%AF-%D9%88-%DA%A9%D8%A7%D8%B1-%D8%B5%D8%AD%DB%8C%D8%AD%DB%8C-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D8%AF%D8%A7%D8%AF%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 362 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1179,
         "decided_at": "2026-12-09T19:01:01.036859+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796842861.0369325,
-    "keyboard_codes": [
-      "92BF4AE003FC",
-      "E06FB7D0FE76"
-    ],
-    "receipts": {
-      "1181": "رد شد.",
-      "1182": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -89519,7 +89645,10 @@
     "footballi:1080791": "excluded_content",
     "footballi:1080799": "excluded_content",
     "footballi:1080812": "excluded_content",
-    "footballi:1080827": "excluded_content"
+    "footballi:1080827": "excluded_content",
+    "footballi:1080838": "excluded_content",
+    "footballi:1080835": "excluded_content",
+    "footballi:1080833": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
