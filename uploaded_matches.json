@@ -56664,7 +56664,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-09T14:31:36.461415+00:00",
+    "finished_at": "2026-12-09T18:02:02.177199+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -56685,6 +56685,24 @@
     "learning": {
       "revision": "f91f43b4506a1761",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 118,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 251,
+        "missing_audio": 6
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796765577.818706,
@@ -56926,6 +56944,42 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1796827935.322658
+      },
+      "UgzsJ4yYGFHl2019kDR4AaABAg": {
+        "parent": "UgzsJ4yYGFHl2019kDR4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "5f1cc0103e0ff3f03c73c15d4b865d5f00bf5704a81d56c57817700202629c2c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796828545.8506482
+      },
+      "UgylXWBuPwLnu_jSm5N4AaABAg": {
+        "parent": "UgylXWBuPwLnu_jSm5N4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "5bc2271e93997c01b1f6380fdffe09c39cd6ea82fa028564cb1c4d59793f74e8",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796828545.8506608
+      },
+      "UgzUQYcY75KhXEcI7qR4AaABAg": {
+        "parent": "UgzUQYcY75KhXEcI7qR4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "d0d49631768cf8d224a397be36824dcc070ebce59e84fc60edf68f082e3173e6",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796828545.8506649
+      },
+      "UgyhssOx6RuRVieqBK94AaABAg.AeBJlrmZncVAeCI9Lpse4V": {
+        "parent": "UgyhssOx6RuRVieqBK94AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "6a30eab734f15502937e089c9ca06c8794a6867abad8e821cbd4b8e392c79d68",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796828545.850668
       }
     },
     "records": {
@@ -71379,38 +71433,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-09",
-      "read": 153,
+      "read": 161,
       "write": 800,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 13,
-      "reviewed": 8,
+      "discovered": 4,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 0,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
-      "retries": 5,
-      "ai_retries": 5,
+      "retries": 4,
+      "ai_retries": 4,
       "archive_pages": 3,
-      "remaining": 5,
+      "remaining": 9,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "ai_unavailable"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 153,
+      "read_units": 161,
       "write_units": 800,
       "moderation_write_units": 550
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxNlNUQk9lbXMwVGxSRk5VNUVUWE5OVkdNMVRtcE5lazFxVVROUFZHY3hUVlJyTUUxNWQybFdWMlEwVkROa2NHTnRPVFpYU0dodlRUTndkRTF0WkROU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VHUXliSGxpTTNCWlpVZG5lbVZ0TUhsYU0yUkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5VVZYbE9lazB5VGtSbk5VMXFTWE5OVkdNMVRsUkZOVTVVU1ROTmVsa3dUMFJyZVUxcGQybFdWMlF6VDBaa1JGVjZTa2RqU0ZwV1YwWlNjMVZFUms1VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak5GWXdUbFJOYTFwM1pHeFdXVlpIZUZGTlZURlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998236,
+  "last_successful_run_slot": 998237,
   "footballi_recent_publications": {
     "1080779": 1796826695.4976275,
     "1080765": 1796823088.503837,
@@ -86944,12 +86998,13 @@
         "generation": 1,
         "sha256": "538dfe6bd3a49b6e7ca6747b203da5b418215ff0405a9ea9e912482ddbd6bc43",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nهنر چیپ زدن؛ ماندگارترین پنالتی‌های تاریخ فوتبال!\nhttps://footballi.net/video/1080779/%D9%87%D9%86%D8%B1-%DA%86%DB%8C%D9%BE-%D8%B2%D8%AF%D9%86-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 235 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهنر چیپ زدن؛ ماندگارترین پنالتی‌های تاریخ فوتبال!\nhttps://footballi.net/video/1080779/%D9%87%D9%86%D8%B1-%DA%86%DB%8C%D9%BE-%D8%B2%D8%AF%D9%86-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 235 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1157
       }
     },
     "updated_at": 1796826660.8467464,
     "keyboard_codes": [
-      "008CA62CD7D1"
+      "1693C5943699"
     ],
     "receipts": {},
     "link_requests": {},
