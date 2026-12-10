@@ -1019,7 +1019,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1080929,
+      "published_at": null,
+      "discovered_at": 1796887872.5820007,
+      "url": "https://footballi.net/video/1080929/%D9%82%D8%A7%D8%B3%D9%85-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D9%82%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B1%D9%88%DB%8C-%DA%86%D8%B4%D9%85-%D9%85%D8%A7%D8%B3%D8%AA",
+      "title": "قاسم رضایی: قدم استقلال و پرسپولیس در کشتی روی چشم ماست",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | کشتی,قاسم رضایی,منهای فوتبالی",
+      "source_editorial_description": "صحبت های قاسم رضایی در حاشیه رقابت های نیمه نهایی لیگ برتر کشتی فرنگی",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-60a913bc-4059-479b-81e3-cbe6baa5e8fc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/6TJ3ETV8YEkhNctXfZ9iqkjiZ2rbHZPxKM7MNcd7.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080929/%D9%82%D8%A7%D8%B3%D9%85-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D9%82%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B1%D9%88%DB%8C-%DA%86%D8%B4%D9%85-%D9%85%D8%A7%D8%B3%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796887872.3267453,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796887872.5820205,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 336.34,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 336.34,
+        "packaging_prompt_version": "extractive-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "treatment",
+        "packaging_outcome": "selected",
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2881,7 +2929,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1080942,
+  "max_seen_video_id": 1080944,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -59339,8 +59387,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T12:01:58.275803+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-10T09:01:38.397072+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -59358,28 +59406,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "163e5ce1fb813e45",
+      "revision": "42d01d9159627097",
       "changes": [
-        "main"
+        "main",
+        "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 127,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 270,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76067,6 +76098,8 @@
   },
   "last_successful_run_slot": 998273,
   "footballi_recent_publications": {
+    "1080944": 1796893296.8697898,
+    "1080943": 1796893296.8697898,
     "1080942": 1796891511.4320705,
     "1080932": 1796889687.1385481,
     "1080929": 1796887872.3267453,
@@ -76164,18 +76197,72 @@
     "1080662": 1796797885.378423,
     "1080661": 1796796090.2227771,
     "1080658": 1796794276.2950203,
-    "1080648": 1796772690.963748,
-    "1080646": 1796772690.963748,
-    "1080643": 1796770909.3329847
+    "1080648": 1796772690.963748
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-10T12:01:08.065212+03:30",
+    "fetched_at": "2026-12-10T12:31:05.196710+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1080944,
+      "published_at": null,
+      "discovered_at": 1796893297.4704251,
+      "url": "https://footballi.net/video/1080944/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%B4%DB%8C%D8%B1%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%DB%8C%D8%B1-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85%D9%87-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "title": "صحبت‌های محمد عشیری کشتی گیر بانک شهر در رقابتهای نیمه نهایی لیگ برتر کشتی فرنگی",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | کشتی,منهای فوتبالی,بانک شهر",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-e3d10f5b-725b-4c7f-85a2-d9f890684210.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/rGEgJxCwB1ytsRgr21CecTkI0NboX3AAbKiMZdyk.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080944/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%B4%DB%8C%D8%B1%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%DB%8C%D8%B1-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85%D9%87-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796893296.8697898,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796893297.4704669,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1080943,
+      "published_at": null,
+      "discovered_at": 1796893297.701926,
+      "url": "https://footballi.net/video/1080943/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B9%D8%B1%D9%81%D8%A7%D9%86-%D8%AC%D8%B1%DA%A9%D9%86%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%DB%8C%D8%B1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85%D9%87-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "title": "صحبت‌های عرفان جرکنی کشتی گیر سپاهان در رقابتهای نیمه نهایی لیگ برتر کشتی فرنگی",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | سپاهان,کشتی,منهای فوتبالی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-14cf56a5-aa34-4d9f-8267-f36500a9c4ec.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/88wHaKjR4EgvqFgTmyMIjekLJPcOlNFg6Es52Jks.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1080943/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B9%D8%B1%D9%81%D8%A7%D9%86-%D8%AC%D8%B1%DA%A9%D9%86%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%DB%8C%D8%B1-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85%D9%87-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796893296.8697898,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796893297.7019691,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1080942,
       "published_at": null,
@@ -76235,34 +76322,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1080929,
-      "published_at": null,
-      "discovered_at": 1796887872.5820007,
-      "url": "https://footballi.net/video/1080929/%D9%82%D8%A7%D8%B3%D9%85-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D9%82%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B1%D9%88%DB%8C-%DA%86%D8%B4%D9%85-%D9%85%D8%A7%D8%B3%D8%AA",
-      "title": "قاسم رضایی: قدم استقلال و پرسپولیس در کشتی روی چشم ماست",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | کشتی,قاسم رضایی,منهای فوتبالی",
-      "source_editorial_description": "صحبت های قاسم رضایی در حاشیه رقابت های نیمه نهایی لیگ برتر کشتی فرنگی",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-60a913bc-4059-479b-81e3-cbe6baa5e8fc.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/6TJ3ETV8YEkhNctXfZ9iqkjiZ2rbHZPxKM7MNcd7.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1080929/%D9%82%D8%A7%D8%B3%D9%85-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D9%82%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B1%D9%88%DB%8C-%DA%86%D8%B4%D9%85-%D9%85%D8%A7%D8%B3%D8%AA",
-      "source_published_at": null,
-      "source_first_seen_at": 1796887872.3267453,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796887872.5820205,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1080926,
@@ -92561,7 +92620,7 @@
         "video_id": "zd4rf6qnROM"
       },
       "footballi:1080929": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "c5d76d1cce136641d601add75a1aaaa8",
         "generation": 1,
@@ -92577,17 +92636,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796893259.8889563,
     "keyboard_codes": [
       "C5D76D1CCE13"
     ],
-    "receipts": {
-      "1199": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1
   },
