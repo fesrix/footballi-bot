@@ -59571,7 +59571,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T13:32:01.861271+00:00",
+    "finished_at": "2026-12-10T17:04:27.525061+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -59592,6 +59592,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 130,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 282,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76713,20 +76731,68 @@
         "reviewed_at": 1796907789,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzxUk10vt1oObedLpF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3a8f901a4961692f2e302d012e1f1d13a0f2f92085b8baf71a72d38208bb7ad0",
+        "reviewed_at": 1796909672,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyhU8M49C96jCyJL6h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "748125af05a0a969026221ab1c2cc1ea0582842e3af8738e283652f5d2ea882a",
+        "reviewed_at": 1796909672,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw2jBxmHf8JK6WqKnl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2318d4d04dad3f91aec3cf1b603b78484a06e52b882f9d706e08891f86bd10f9",
+        "reviewed_at": 1796909672,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxPqsFfBrW7S7OiCZJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b29531af3608952576e55318cc83197ead1308d75073ab6e463125852ced76f1",
+        "reviewed_at": 1796909673,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwJ4sOq63WL_tR6CHZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6befe5cb3dfd7c596b76bbda704c3c44bb84a3d241ca00566ea92e8312a2abfe",
+        "reviewed_at": 1796909673,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwvTT8B93F3rHH6UwZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "75ae99c2115224b0abfe021cbcfd8c20b0dd860b38f0fdfdb6d18781c26225de",
+        "reviewed_at": 1796909673,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 127,
+      "read": 135,
       "write": 600,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -76738,16 +76804,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 127,
+      "read_units": 135,
       "write_units": 600,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5VVl6Vk5hbFUwVGtSTk5FNXFTWE5OVkdNMVRtcEpOVTU2YTNsT1ZHY3dUWHBuTWsxcGQybFdWMlExWVcxT1JtSkdSblZXU0UwelVXMXdOV0l4Umt0aVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NWa3dWbk5WVnpWVlkzcGtRMkZ1YkhaVlZYQnpUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDA1NlFUVlBSRWt5VFdwSmVVNVVZM05OVkdNMVRsUkJNMDFFYXpSTmFsbDVUV3BKTVU1NWQybFdWMlExV2xkNGRsUXdhRFJaTVd4RllsTXhiMk5JUW14V2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2JHSkhPVkJUU0docVYxVlNkRXhYYUhkalIxWlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998282,
+  "last_successful_run_slot": 998283,
   "footballi_recent_publications": {
     "1081047": 1796909519.766086,
     "1081043": 1796909519.766086,
@@ -93829,14 +93895,18 @@
         "generation": 1,
         "sha256": "b150560a12b4d76681d878812c677d23b6b8b8a68fbc4e966669b863907bd2cb",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی علی دارابی مقابل سجاد ایمن طلب\nhttps://footballi.net/video/1081037/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%B9%D9%84%DB%8C-%D8%AF%D8%A7%D8%B1%D8%A7%D8%A8%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%AC%D8%A7%D8%AF-%D8%A7%DB%8C%D9%85%D9%86-%D8%B7%D9%84%D8%A8\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 682 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی علی دارابی مقابل سجاد ایمن طلب\nhttps://footballi.net/video/1081037/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%B9%D9%84%DB%8C-%D8%AF%D8%A7%D8%B1%D8%A7%D8%A8%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%AC%D8%A7%D8%AF-%D8%A7%DB%8C%D9%85%D9%86-%D8%B7%D9%84%D8%A8\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 682 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1223
       }
     },
     "updated_at": 1796907668.1353264,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "F347232BED7E",
+      "0EBBBBCB2DBA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -95265,7 +95335,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 6
+      "classified_attempts": 7
     },
     "weekly": {
       "since": "2026-12-07",
@@ -95275,9 +95345,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-10",
-      "status": "ai_unavailable",
+      "status": "ready",
       "scanned": 251,
-      "unclassified": 3,
+      "unclassified": 2,
       "ambiguous": 23,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -98630,7 +98700,12 @@
         "title": "گفتگو با دکتر عزیزی رئیس فدراسیون گلف",
         "published_at": "2026-12-10T13:02:59Z",
         "generation": 2,
-        "signature": "bd4f593db5d68fded555be831a611c23ce93beda5ffff41637cdfd186cc9f376"
+        "signature": "bd4f593db5d68fded555be831a611c23ce93beda5ffff41637cdfd186cc9f376",
+        "checked_day": "2026-12-10",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
