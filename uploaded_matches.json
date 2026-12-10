@@ -59571,7 +59571,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T16:01:34.776514+00:00",
+    "finished_at": "2026-12-10T19:36:06.757183+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -59592,6 +59592,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 136,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 286,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -77020,20 +77038,60 @@
         "reviewed_at": 1796916945,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxtQ-zOypBwdwGFNrF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "abf1a1455c13d83813f00acbaeeb782abee7da253bd9fafd98ea66f2d2e4e41f",
+        "reviewed_at": 1796918776,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1fQowIzjfluWGZI14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a5b48052d367658f226776229d06dba7fc018c349e25aee911a9c479b9583f14",
+        "reviewed_at": 1796918776,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwYmydE6WILpy33YZd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "852a3c036d926689599e238ca78d01d74a4981f410cc593246c31399032eec7f",
+        "reviewed_at": 1796918776,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxHgCPHNKD_LUAYymp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "58bec032de70ea148a70b45e30c368248432ee2ff6b363b325d5a340db1ad78f",
+        "reviewed_at": 1796918777,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxVJvqsI16bPw4EU794AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "705e997d9f807324c174fcd63f65456a185ce4534c9bad39658943e1c0f23063",
+        "reviewed_at": 1796918777,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 173,
+      "read": 181,
       "write": 800,
       "moderation_write": 400
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -77045,16 +77103,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 173,
+      "read_units": 181,
       "write_units": 800,
       "moderation_write_units": 400
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5VVdUSk5hbFV4VFZSbk1VMVVaM05OVkdNMVRtcFJOVTVxV1hsT1ZGVjRUMFJWZUU5RGQybFdWMlEwWlVkNGJrMVlhR0ZsVkdoQ1kyeGFNVmt5Um5wTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05HSkhZM2hsUm5BMVQwVkdlVlp1Vm1wWldFMTRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxcVFUTlBSR3Q2VFZSRk0wMTZTWE5OVkdNMVRtcE5lVTFFWXpSUFZFMTRUVlJqZWsxcGQybFdWMlEyVm14d00xWnRkRXBWUjJoSVlYcHNUR0p1VlROalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1YxZHVaRmRoTUd4UllVVmtjazlWZEhWa1ZHUjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998287,
+  "last_successful_run_slot": 998288,
   "footballi_recent_publications": {
     "1081085": 1796918492.6808689,
     "1081082": 1796918492.6808689,
@@ -94654,18 +94712,22 @@
         "generation": 1,
         "sha256": "1005296dbf5224a19c8ae8bd5867cdb0022b80efcec34d5060d78a155a96d5c2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی مهدی بالی مقابل امیررضا مرادیان؛ چهارمین برد سپاهان در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081078/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%87%D8%AF%DB%8C-%D8%A8%D8%A7%D9%84%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%DB%8C%D8%B1%D8%B1%D8%B6%D8%A7-%D9%85%D8%B1%D8%A7%D8%AF%DB%8C%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 712 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی مهدی بالی مقابل امیررضا مرادیان؛ چهارمین برد سپاهان در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081078/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D9%87%D8%AF%DB%8C-%D8%A8%D8%A7%D9%84%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%DB%8C%D8%B1%D8%B1%D8%B6%D8%A7-%D9%85%D8%B1%D8%A7%D8%AF%DB%8C%D8%A7%D9%86-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 712 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1253
       }
     },
     "updated_at": 1796916662.161543,
     "keyboard_codes": [
+      "891E3050146B",
+      "E95734061E84",
+      "0A8D53D0954C",
       "E700C87F5A81",
       "7C8362ED97FD",
       "0BC8954AA1B1"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 6
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
