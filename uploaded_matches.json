@@ -1642,8 +1642,8 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-fcb0d5dc-6e29-4e29-98f7-c00fac5006c6.mp4"
   ],
   "daily_uploads": {
-    "date": "2026-12-10",
-    "count": 5
+    "date": "2026-12-11",
+    "count": 0
   },
   "last_upload_timestamp": 1796924021.601498,
   "last_apify_check": 1796916773.8984902,
@@ -2904,7 +2904,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081131,
+  "max_seen_video_id": 1081142,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -59628,11 +59628,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T23:32:40.741698+03:30",
+    "finished_at": "2026-12-11T00:03:22.674211+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -59651,19 +59653,19 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 145,
-        "editorial_approval_missing": 8,
+        "telegram_rejected": 147,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 291,
         "missing_audio": 7
       }
     },
     "queue_size": 0,
     "daily_uploads": {
-      "main": 4,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -77555,42 +77557,78 @@
         "reply_id": "Ugy6ombU22YTXTcHUr14AaABAg.AeFSamXOtOIAeFTmhE2l8X",
         "video": "f0Xppw6trME",
         "reply_basis": "conversation"
+      },
+      "UgwLUkuGTfCYn01DI0Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "85f196f81b1f6707c39b72d5cc5394b821d9066987eeb98e7e5c5281579bc9e8",
+        "reviewed_at": 1796934814,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugysi7Tt09VigxNQIKd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "105525ae8697f725beef2b953da25569ef56304bea6aab944fdcb78a58d63711",
+        "reviewed_at": 1796934814,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyFO8UJxhw5UyE_814AaABAg.AeCNbsiM7ACAeFFy9HASrM": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b49bbadfeeb44e3d9cce38ebf33ac5c6c13113f966e5a058eba5c9007878fafb",
+        "reviewed_at": 1796934814,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyFO8UJxhw5UyE_814AaABAg.AeCNbsiM7ACAeFHGyyedqU": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "01048ae4f0ec8796575553d2d58d317fd517c0ae920ae86047ea8ec6951faee3",
+        "reviewed_at": 1796934814,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 267,
+      "read": 275,
       "write": 1400,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 3,
+      "reviewed_no_reply": 4,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 267,
+      "read_units": 275,
       "write_units": 1400,
       "moderation_write_units": 800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxcWEzZFBWRUUwVFZScmQwNTZUWE5OVkdNMVRtcG5lVTlVUVRWTlJHZDRUMVJCTTAxNWQybFdWMlEwWlZWYVVFOUdWa3RsUjJnelRsWldOVkpXT0RSTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05WSnJPRFJXVlhBMFlVaGpNVlpZYkVaWWVtZDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998296,
+  "last_successful_run_slot": 998297,
   "footballi_recent_publications": {
+    "1081142": 1796934688.3303814,
+    "1081139": 1796934688.3303814,
+    "1081136": 1796934688.3303814,
+    "1081135": 1796934688.3303814,
     "1081131": 1796932902.9942713,
     "1081128": 1796932902.9942713,
     "1081127": 1796932902.9942713,
@@ -77686,15 +77724,11 @@
     "1080861": 1796850101.57081,
     "1080860": 1796850101.57081,
     "1080858": 1796850101.57081,
-    "1080857": 1796848310.110657,
-    "1080856": 1796848310.110657,
-    "1080855": 1796848310.110657,
-    "1080854": 1796848310.110657,
-    "1080853": 1796848310.110657
+    "1080857": 1796848310.110657
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-10T23:31:05.315576+03:30",
+    "fetched_at": "2026-12-11T00:00:53.130830+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -77726,7 +77760,7 @@
       "discovery_timestamp": 1796932903.4857914,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081127,
@@ -77754,7 +77788,7 @@
       "discovery_timestamp": 1796932903.8282356,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081122,
@@ -77811,8 +77845,8 @@
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "download_failures": 2,
-      "next_media_attempt": 1796933591.0956144
+      "download_failures": 3,
+      "next_media_attempt": 1796939601.536651
     },
     {
       "video_id": 1081093,
@@ -95592,8 +95626,7 @@
         "card": "پیشنهاد انتشار\nدرباره شغل عجیب دروازه بان سومی\nhttps://footballi.net/video/1081128/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B4%D8%BA%D9%84-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D8%B3%D9%88%D9%85%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 262 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1288,
         "decided_at": "2026-12-10T20:30:48.109158+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1081127": {
         "status": "rejected",
@@ -95605,21 +95638,14 @@
         "card": "پیشنهاد انتشار\nفوتبال با قوانین ورزش‌های دیگر چگونه می شد؟\nhttps://footballi.net/video/1081127/%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7-%D9%82%D9%88%D8%A7%D9%86%DB%8C%D9%86-%D9%88%D8%B1%D8%B2%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%DB%8C-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 199 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1289,
         "decided_at": "2026-12-10T20:30:48.109106+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796934648.1091642,
-    "keyboard_codes": [
-      "036FDBFA2DC9",
-      "67DDE268D00D"
-    ],
-    "receipts": {
-      "1291": "رد شد.",
-      "1292": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -97047,19 +97073,23 @@
     "footballi:1081123": "excluded_content",
     "footballi:1081119": "excluded_content",
     "footballi:1081131": "excluded_content",
-    "footballi:1081126": "excluded_content"
+    "footballi:1081126": "excluded_content",
+    "footballi:1081142": "excluded_content",
+    "footballi:1081139": "excluded_content",
+    "footballi:1081136": "excluded_content",
+    "footballi:1081135": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
     "started_at": "2026-12-02T16:03:03.331694+00:00",
     "report_days": [],
     "daily": {
-      "day": "2026-12-10",
+      "day": "2026-12-11",
       "attempts": 0,
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 8
+      "classified_attempts": 2
     },
     "weekly": {
       "since": "2026-12-07",
@@ -97068,11 +97098,11 @@
     },
     "summary": {
       "mode": "auto",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "status": "ready",
       "scanned": 252,
-      "unclassified": 2,
-      "ambiguous": 23,
+      "unclassified": 0,
+      "ambiguous": 25,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
         "-zc73CByBso",
@@ -100398,8 +100428,13 @@
         "published_at": "2026-12-09T22:38:02Z",
         "generation": 2,
         "signature": "be02d3f18e9aa8a2cb0dfcb60a95e9b3651033b862b697ea5bf55c4cc74e9d01",
-        "checked_day": "2026-12-10",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-11",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "UBdeWG-VbI0": {
         "title": "قاسم رضایی: قدم استقلال و پرسپولیس در کشتی روی چشم ماست",
@@ -100417,8 +100452,13 @@
         "published_at": "2026-12-10T11:35:44Z",
         "generation": 2,
         "signature": "5df08e4dd0dce0673ad4dac42f41c953cc045ccbb6a8bdc505bd5dbc9c415ee9",
-        "checked_day": "2026-12-10",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-11",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "AxIMpoX9qaY": {
         "title": "گفتگو با دکتر عزیزی رئیس فدراسیون گلف",
@@ -100450,7 +100490,7 @@
       "complete": true
     },
     "archive_evidence": {
-      "day": "2026-12-10",
+      "day": "2026-12-11",
       "ids": []
     },
     "known_members": {
