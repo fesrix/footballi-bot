@@ -59571,12 +59571,12 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T15:01:37.224240+00:00",
+    "finished_at": "2026-12-10T18:37:01.709618+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "review_download_failed": 1
+      "review_download_failed": 2
     },
     "uploads": {
       "main": 0,
@@ -59594,6 +59594,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 134,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 284,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76875,22 +76893,113 @@
         "reviewed_at": 1796913373,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgySIQNMWjXGc-JVSHJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "66c160b9e9f1eb8f559448d08ba2afde3069a1dcfc6f65df28b51dd03e431051",
+        "reviewed_at": 1796915245,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzfcyLPSLhfed3ulht4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b9eb9b78f1a6299799f9546569d8e545f4cd4f103818721e64abd79890e8cf46",
+        "reviewed_at": 1796915245,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgycGVxkxZHA9NzzJAJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7e013ac1d1eb4c763f5196bda17fd96581d861228317bbf2e62135ef8cf58f12",
+        "reviewed_at": 1796915245,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_Fim5WChQ91xKCYV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "0ad3ebb4661b9974a500628f8b8ca7ff65c30c8df8fcd63f1a29357fe8ece82c",
+        "reviewed_at": 1796915245,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyDYaJP0k_VbO2eot14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6ea2f6ff58e4c4b13d77d2c53480a898fe3ea570bf9425f93c4d47bcc57b1dea",
+        "reviewed_at": 1796915246,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyDYaJP0k_VbO2eot14AaABAg.AeEuPZrpUuvAeEu_A80gl3": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d2b81b67eec79024cba0c976d35b62227acf13ce620704b3338e6054d7b391c7",
+        "reviewed_at": 1796915246,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyzSqJ88JjVEBKhCNh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "900b87cf24408a469e07e66a7f4f2b397b1d76a851865f5a98409c2b7cd741a8",
+        "reviewed_at": 1796915246,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyhtDxFpY1plccxGPR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "eaff65d0e6562f356a80f813abd0267c7da0dd33fb8c8b9afd83b5dbb933dbe6",
+        "reviewed_at": 1796915250,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwkXFoBy7KkOZx3pqh4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "000f086557fd4f9bbb8f5b47822343316104ae55e4bf5ba595357a0cc0d9c9cb",
+        "reviewed_at": 1796915251,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwkXFoBy7KkOZx3pqh4AaABAg.AeEvqCZmNjcAeEwxUbT_u_",
+        "video": "f0Xppw6trME",
+        "reply_basis": "conversation"
+      },
+      "Ugwz3uTKcBN73SbesQN4AaABAg.AeAgi-4roGsAeEgD79RV2C": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "961fa234015715b30f703467339ab706e3b1cb679307dfbca3be4a9d52af078e",
+        "reviewed_at": 1796915252,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw_jODEJXoQQcAcCw14AaABAg.AeA3s14WX0yAeEwEFbL05F": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "b74f46f8e554895b8c3b81f1c531eef7471645eac3991a27c09cd844689c4ba8",
+        "reviewed_at": 1796915253,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 150,
-      "write": 650,
-      "moderation_write": 300
+      "read": 165,
+      "write": 800,
+      "moderation_write": 400
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 11,
+      "reviewed": 11,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
-      "replied": 0,
-      "deleted": 0,
+      "reviewed_no_reply": 8,
+      "replied": 1,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -76900,16 +77009,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 150,
-      "write_units": 650,
-      "moderation_write_units": 300
+      "read_units": 165,
+      "write_units": 800,
+      "moderation_write_units": 400
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxVVdYZE9hbFV4VFZSTmVVOVVhM05OVkdNMVRtcG5lRTVxUVRKT1ZGVjRUWHBKTlU5VGQybFdWMlEwVGtjMVJsWnRValZpYW14TVVXeGtTMVl3T1VaalJGSkNXVlZHUTFGWFkybEZhSEJXV2pObk1HSnJWbGRhU0d4MVQxVjBRMVl3Y0ZoVU1GWjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxcVdUTlBWRlUwVG5wak5FOVVUWE5OVkdNMVRtcGplVTVxWXpWT1ZHY3pUbnBuTlUxNWQybFdWMlF6WVZkU1QyUlhSbkpqYld4eVZqSktjR05ZVG10V2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NGcEZOVEZaVjNSNVlWZDBXRmx0Ykhoak1sSlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998285,
+  "last_successful_run_slot": 998286,
   "footballi_recent_publications": {
     "1081072": 1796914894.4931397,
     "1081070": 1796914894.4931397,
@@ -77074,7 +77183,9 @@
       "discovery_timestamp": 1796914895.7593026,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1796916413.2255898
     },
     {
       "video_id": 1081069,
@@ -77102,7 +77213,9 @@
       "discovery_timestamp": 1796914896.023019,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081065,
@@ -94269,16 +94382,18 @@
         "generation": 1,
         "sha256": "55065403bd0fcc50673def2a01473d2fb6152fd1fc927069316a3f4718ffb174",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی امیر عبدی مقابل امین کاویانی‌ نژاد؛ سومین برد استقلال در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081072/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1-%D8%B9%D8%A8%D8%AF%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%DB%8C%D9%86-%DA%A9%D8%A7%D9%88%DB%8C%D8%A7%D9%86%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 752 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی امیر عبدی مقابل امین کاویانی‌ نژاد؛ سومین برد استقلال در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081072/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1-%D8%B9%D8%A8%D8%AF%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%DB%8C%D9%86-%DA%A9%D8%A7%D9%88%DB%8C%D8%A7%D9%86%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 752 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1238
       }
     },
     "updated_at": 1796914859.7571137,
     "keyboard_codes": [
-      "F4E4BF4CC4B2"
+      "424134C86993",
+      "A643FA30141E"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
