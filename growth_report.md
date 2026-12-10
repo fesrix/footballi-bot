@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-09 → 2026-12-07
-- Tracked videos: 293
+- Tracked videos: 294
 - Queue size: 0
 - Uploads today: 2
 
@@ -14,8 +14,8 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 5 videos: Waiting for editorial approval.
@@ -24,8 +24,8 @@
 - Telegram review, 127 videos: Declined during Telegram review.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 0 comments, and kept 9 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 84 | 500691 | 157767.0 | 587 |
-| VIDEO | 173 | 238712 | 426401.0 | 509 |
+| VIDEO | 174 | 238712 | 426401.0 | 509 |
 | SUMMARY | 19 | 43725 | 156953.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3799 | 10433.0 | 12 |
@@ -43,23 +43,16 @@
 ## Uploads today
 - Regular long videos: 1; Shorts: 1; priority uploads: 0.
 
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open UBdeWG-VbI0 in Studio](https://studio.youtube.com/video/UBdeWG-VbI0/editor)
-
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-07 | Revision: 42d01d9159627097
-- Updated profiles: main, short
+- Data through: 2026-12-07 | Revision: 64c311a472e6c322
+- Updated profiles: main
 - Candidates with an Analytics adjustment: 0
-- main: 98 mature samples, preferred Tehran times: 17:00
+- main: 103 mature samples, preferred Tehran times: 17:00
 - short: 70 mature samples, preferred Tehran times: 19:00
-- Published at 12:32 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-10
