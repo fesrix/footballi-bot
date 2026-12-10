@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-08 → 2026-12-06
+- Analytics window: 2026-09-09 → 2026-12-07
 - Tracked videos: 293
 - Queue size: 0
 - Uploads today: 1
@@ -14,32 +14,31 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
+- Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 268 videos: The file did not pass the video quality or format checks.
+- Telegram review, 269 videos: The file did not pass the video quality or format checks.
 - Telegram review, 127 videos: Declined during Telegram review.
 
 ### Comments
-- Found 4 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 20 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
-- The bot reached its daily action budget. Pending actions stay queued.
+- Found 6 new comments; reviewed 26.
+- Sent 3 replies, removed 1 comments, and kept 22 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 84 | 479235 | 149629.0 | 570 |
-| VIDEO | 173 | 224046 | 412211.0 | 500 |
-| SUMMARY | 19 | 43657 | 156718.0 | 84 |
+| SHORTS | 84 | 500691 | 157767.0 | 587 |
+| VIDEO | 173 | 238712 | 426401.0 | 509 |
+| SUMMARY | 19 | 43725 | 156953.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3785 | 10389.0 | 12 |
-| UNKNOWN | 1 | 2793 | 482.0 | 0 |
-| POSHTE_KHAT | 8 | 1549 | 2967.0 | 6 |
+| VIDEOCAST | 5 | 3799 | 10433.0 | 12 |
+| UNKNOWN | 1 | 3160 | 541.0 | 0 |
+| POSHTE_KHAT | 8 | 1572 | 2983.0 | 6 |
 
 ## Uploads today
 - Regular long videos: 0; Shorts: 1; priority uploads: 0.
@@ -49,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-06 | Revision: f91f43b4506a1761
-- Updated profiles: none
+- Data through: 2026-12-07 | Revision: 00ba305c0329cbc0
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 86 mature samples, preferred Tehran times: 17:00
-- short: 67 mature samples, preferred Tehran times: 19:00
+- main: 90 mature samples, preferred Tehran times: 17:00
+- short: 68 mature samples, preferred Tehran times: 19:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-10
