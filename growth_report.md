@@ -20,12 +20,12 @@
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 269 videos: The file did not pass the video quality or format checks.
+- Telegram review, 270 videos: The file did not pass the video quality or format checks.
 - Telegram review, 127 videos: Declined during Telegram review.
 
 ### Comments
-- Found 6 new comments; reviewed 26.
-- Sent 3 replies, removed 1 comments, and kept 22 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 1 replies, removed 1 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -48,10 +48,10 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-07 | Revision: 00ba305c0329cbc0
-- Updated profiles: main, short
+- Data through: 2026-12-07 | Revision: 163e5ce1fb813e45
+- Updated profiles: main
 - Candidates with an Analytics adjustment: 0
-- main: 90 mature samples, preferred Tehran times: 17:00
+- main: 95 mature samples, preferred Tehran times: 17:00
 - short: 68 mature samples, preferred Tehran times: 19:00
 
 ## Smart playlists
