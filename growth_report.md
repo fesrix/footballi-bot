@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-09 → 2026-12-07
-- Tracked videos: 294
+- Tracked videos: 295
 - Queue size: 0
 - Uploads today: 3
 
@@ -15,18 +15,17 @@
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 2 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 273 videos: The file did not pass the video quality or format checks.
 - Telegram review, 128 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 6 new comments; reviewed 10.
-- Sent 0 replies, removed 2 comments, and kept 8 without a reply.
+- Found 7 new comments; reviewed 7.
+- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -34,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 84 | 500691 | 157767.0 | 587 |
-| VIDEO | 174 | 238712 | 426401.0 | 509 |
+| VIDEO | 175 | 238712 | 426401.0 | 509 |
 | SUMMARY | 19 | 43725 | 156953.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3799 | 10433.0 | 12 |
@@ -43,12 +42,6 @@
 
 ## Uploads today
 - Regular long videos: 2; Shorts: 1; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open ymvOA866CPE in Studio](https://studio.youtube.com/video/ymvOA866CPE/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -60,10 +53,9 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 103 mature samples, preferred Tehran times: 17:00
 - short: 70 mature samples, preferred Tehran times: 19:00
-- Published at 15:05 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-10
+- Mode: auto | Status: ready | Tehran date: 2026-12-10
 - Public uploads indexed: 250 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 23 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
