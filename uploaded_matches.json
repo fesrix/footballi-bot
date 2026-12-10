@@ -1643,7 +1643,7 @@
     "count": 4
   },
   "last_upload_timestamp": 1796907742.541564,
-  "last_apify_check": 1796886114.591848,
+  "last_apify_check": 1796916773.8984902,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -2901,7 +2901,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081072,
+  "max_seen_video_id": 1081076,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -59571,13 +59571,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T18:37:01.709618+03:30",
+    "finished_at": "2026-12-10T15:31:57.985026+00:00",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 2
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -59594,24 +59592,6 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 134,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 284,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 3,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -77020,6 +77000,9 @@
   },
   "last_successful_run_slot": 998286,
   "footballi_recent_publications": {
+    "1081076": 1796916714.6561422,
+    "1081074": 1796916714.6561422,
+    "1081073": 1796916714.6561422,
     "1081072": 1796914894.4931397,
     "1081070": 1796914894.4931397,
     "1081069": 1796914894.4931397,
@@ -77116,19 +77099,100 @@
     "1080794": 1796832090.6502001,
     "1080791": 1796832090.6502001,
     "1080790": 1796830290.1305664,
-    "1080788": 1796830290.1305664,
-    "1080784": 1796828490.6040843,
-    "1080779": 1796826695.4976275,
-    "1080765": 1796823088.503837
+    "1080788": 1796830290.1305664
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-10T18:31:04.458215+03:30",
+    "fetched_at": "2026-12-10T19:01:07.594218+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1081076,
+      "published_at": null,
+      "discovered_at": 1796916715.424582,
+      "url": "https://footballi.net/video/1081076/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D9%81%D8%B1%D8%AE%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D9%87%D9%85%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84",
+      "title": "صحبتهای غلامرضا فرخی پس از برد مقابل مهمدی در فینال",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,کشتی,کشتی فرنگی,منهای فوتبالی,لیگ برتر کشتی فرنگی,علیرضا مهمدی,غلامرضا فرخی,تیم کشتی استقلال,استقلال قم",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-5a0bdfac-ea34-41b6-8acd-03382d114cc4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/wNjdPVDbUfJWveVEVqBhh2reSZCNLMWzBSBzulnJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081076/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D9%81%D8%B1%D8%AE%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D9%87%D9%85%D8%AF%DB%8C-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84",
+      "source_published_at": null,
+      "source_first_seen_at": 1796916714.6561422,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796916715.4246144,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081074,
+      "published_at": null,
+      "discovered_at": 1796916716.2374916,
+      "url": "https://footballi.net/video/1081074/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D9%81%D8%B1%D8%AE%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D9%85%D8%AF%DB%8C-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "title": "پیروزی غلامرضا فرخی مقابل علیرضا مهمدی؛ پنجمین برد استقلال در فینال لیگ برتر کشتی فرنگی",
+      "description": "در رقابت‌ فینال لیگ برتر کشتی فرنگی و در وزن 87 کیلوگرم، غلامرضا فرخی از تیم استقلال با امتیاز 6 بر 3 مقابل علیرضا مهمدی از تیم سپاهان به پیروزی رسید.",
+      "source_editorial_description": "در رقابت‌ فینال لیگ برتر کشتی فرنگی و در وزن 87 کیلوگرم، غلامرضا فرخی از تیم استقلال با امتیاز 6 بر 3 مقابل علیرضا مهمدی از تیم سپاهان به پیروزی رسید.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-ca9c64f8-a743-41c6-9448-586f2e0d0d5e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/qOiDHQLqE0bOW5NC1yPfdLgnDIAnhqcN8bHuTUpi.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081074/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D9%81%D8%B1%D8%AE%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D9%85%D8%AF%DB%8C-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796916714.6561422,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796916716.2375314,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081073,
+      "published_at": null,
+      "discovered_at": 1796916717.1858704,
+      "url": "https://footballi.net/video/1081073/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A7%D9%82%D9%88%D8%B3%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "title": "پیروزی محمد ناقوسی مقابل محمدرضا مختاری؛ چهارمین برد استقلال در فینال لیگ برتر کشتی فرنگی",
+      "description": "در رقابت‌ فینال لیگ برتر کشتی فرنگی و در وزن 82 کیلوگرم، محمد ناقوسی از تیم استقلال با امتیاز 3 بر 1 مقابل محمدرضا مختاری از تیم سپاهان به پیروزی رسید.",
+      "source_editorial_description": "در رقابت‌ فینال لیگ برتر کشتی فرنگی و در وزن 82 کیلوگرم، محمد ناقوسی از تیم استقلال با امتیاز 3 بر 1 مقابل محمدرضا مختاری از تیم سپاهان به پیروزی رسید.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-81132153-e59f-4709-aec9-ff0e44d82056.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/cTLsE1UPIxBinxloaTEQi14W5J1hUbE76i2PTefD.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081073/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%A7%D9%82%D9%88%D8%B3%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%DA%86%D9%87%D8%A7%D8%B1%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796916714.6561422,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796916717.1859016,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1081072,
       "published_at": null,
@@ -77155,7 +77219,7 @@
       "discovery_timestamp": 1796914894.7572963,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081070,
@@ -77301,7 +77365,7 @@
       "discovery_timestamp": 1796913102.2249694,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "next_media_attempt": 1796914563.6548805
     },
@@ -94375,8 +94439,7 @@
         "card": "پیشنهاد انتشار\nپیروزی علی احمدی وفا مقابل امیررضا ده بزرگی؛ دومین برد استقلال در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081058/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%B9%D9%84%DB%8C-%D8%A7%D8%AD%D9%85%D8%AF%DB%8C-%D9%88%D9%81%D8%A7-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%DB%8C%D8%B1%D8%B1%D8%B6%D8%A7-%D8%AF%D9%87-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 573 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1237,
         "decided_at": "2026-12-10T15:31:02.161536+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1081072": {
         "status": "rejected",
@@ -94388,8 +94451,16 @@
         "card": "پیشنهاد انتشار\nپیروزی امیر عبدی مقابل امین کاویانی‌ نژاد؛ سومین برد استقلال در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081072/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1-%D8%B9%D8%A8%D8%AF%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%85%DB%8C%D9%86-%DA%A9%D8%A7%D9%88%DB%8C%D8%A7%D9%86%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 752 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1238,
         "decided_at": "2026-12-10T15:31:02.161482+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1081070": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "0bc8954aa1b1eda649b63a67b34a2519",
+        "generation": 1,
+        "sha256": "b0ee6a70ffdd2ec054babe2a2f566efebf2bc490939af5e8423d096fe5640afc",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nپیروزی دانیال سهرابی مقابل محمدجواد رضایی؛ سومین برد سپاهان در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081070/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%AF%D8%A7%D9%86%DB%8C%D8%A7%D9%84-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%AD%D9%85%D8%AF%D8%AC%D9%88%D8%A7%D8%AF-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 951 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1796916662.161543,
@@ -94397,10 +94468,7 @@
       "424134C86993",
       "A643FA30141E"
     ],
-    "receipts": {
-      "1240": "رد شد.",
-      "1241": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2
   },
