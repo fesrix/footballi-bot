@@ -59451,7 +59451,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T11:31:27.845329+00:00",
+    "finished_at": "2026-12-10T15:02:03.690967+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -59472,6 +59472,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 127,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 273,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76382,43 +76400,113 @@
         "reply_id": "UgyZ_Uf6xSErn91BKhh4AaABAg.AeEPH_f8WxlAeESUC4U_bo",
         "video": "f0Xppw6trME",
         "reply_basis": "conversation"
+      },
+      "Ugy6WQqTPvc6yDvYbxt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "21dcca5f31fec8361b469d15afda91418eb7ec77542e5ea8ce29e473a1ceb442",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzpJH18U7CL5MVbMZp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "31cb073f307cc51cafb52b93586306efcb212bcb105eadfd950dd78924d3ce2e",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxgs-DdjqX_ZuY9HRF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "077076626ee6b74fb329a31080effb742f4a29068ff8b3889ce9224ca5bf17cb",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz6CkR2VwIVwkIXp_V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6d619e895c82c33fcc834c07037dca5384f97d5b330bfb976ddaf4e0a4e6f20c",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw6JNJI8Sk_QLAdMYx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "10eb82ee6a020e9c16526501f4511fddb6c081da25c876adabd7f446963bf0e4",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyHh_43U8EIaK71-Td4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "371569e7d0edf7e6e1785716a7baa3020d73db2c9fb359fab3970f86568ffa4b",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzh3yYhRSXXcg3LCPZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d08cd0c424738dc2035789d6052f5f9dd08b6a3ce9ba2ec8853f02009b4924c1",
+        "reviewed_at": 1796902328,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwWRKSpl2-IyG2BLHR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f27b8539849268b3a8c0df743d861dad0763fe83a654891cbcce670a854544db",
+        "reviewed_at": 1796902329,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzpxZPFTYWsf5iEfc54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8f696777b28e661e98c778ef3b55177ca8e36f94e1ae1ccdf6180a701f25879c",
+        "reviewed_at": 1796902330,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 82,
+      "read": 90,
       "write": 500,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 0,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 9,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 4,
-      "ai_retries": 4,
-      "archive_pages": 3,
+      "retries": 0,
+      "ai_retries": 0,
+      "archive_pages": 1,
       "remaining": 4,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 82,
+      "read_units": 90,
       "write_units": 500,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTVUxcVFUQk5SRWw1VGxSRmVrMXFWWE5OVkdNMVRrUlZlVTFFVVhkTmFra3hUVlJOZVU1VGQybFdWMlEyVVd4c2JVMVZWVEJPZWs1R1ZXdEtURmt4VWxkalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ExZFhXWGhTVkZFelRUQldVMUZyZEdwV1JscDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998278,
+  "last_successful_run_slot": 998279,
   "footballi_recent_publications": {
     "1080991": 1796902286.7636094,
     "1080985": 1796900500.5215871,
@@ -93068,16 +93156,18 @@
         "generation": 1,
         "sha256": "bd37d18adfcda834bd5ab452bde7564c51385a581a8462ea4583b777acbfdf4d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتقابل استقلال و نفتچی ازبکستان از زاویه دوربین باشگاه استقلال\nhttps://footballi.net/video/1080991/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A7%D8%B2%D8%A8%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 182 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتقابل استقلال و نفتچی ازبکستان از زاویه دوربین باشگاه استقلال\nhttps://footballi.net/video/1080991/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%86%D9%81%D8%AA%DA%86%DB%8C-%D8%A7%D8%B2%D8%A8%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 182 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1204
       }
     },
     "updated_at": 1796893259.8889563,
     "keyboard_codes": [
+      "90A9A2445A16",
       "5C888A3D138B"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
