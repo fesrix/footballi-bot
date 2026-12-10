@@ -1023,7 +1023,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1081005,
+      "published_at": null,
+      "discovered_at": 1796905888.4006608,
+      "url": "https://footballi.net/video/1081005/%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81",
+      "title": "گفتگو با دکتر عزیزی رئیس فدراسیون گلف",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,گلف,فدراسیون گلف",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-058597d0-7ccf-4bd5-a717-853766bd42d1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/vHA9l3DT6bGr9ztrtr6dgUUTeXXPzGGRTt3qmofI.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081005/%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81",
+      "source_published_at": null,
+      "source_first_seen_at": 1796905885.9790666,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796905888.400688,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 538.872,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 538.872,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "control",
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -2895,7 +2943,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081014,
+  "max_seen_video_id": 1081032,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -59511,8 +59559,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T16:03:30.580362+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-10T13:01:44.569492+00:00",
+    "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -59532,24 +59580,6 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 128,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 276,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76691,6 +76721,12 @@
   },
   "last_successful_run_slot": 998281,
   "footballi_recent_publications": {
+    "1081032": 1796907698.988673,
+    "1081030": 1796907698.988673,
+    "1081026": 1796907698.988673,
+    "1081023": 1796907698.988673,
+    "1081018": 1796907698.988673,
+    "1081015": 1796907698.988673,
     "1081014": 1796905885.9790666,
     "1081013": 1796905885.9790666,
     "1081010": 1796905885.9790666,
@@ -76784,22 +76820,184 @@
     "1080736": 1796817687.0189056,
     "1080734": 1796817687.0189056,
     "1080729": 1796817687.0189056,
-    "1080725": 1796817687.0189056,
-    "1080714": 1796815885.7315037,
-    "1080692": 1796812273.8686497,
-    "1080691": 1796812273.8686497,
-    "1080690": 1796810497.2806048,
-    "1080689": 1796810497.2806048,
-    "1080682": 1796808698.6382267
+    "1080725": 1796817687.0189056
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-10T16:00:53.469824+03:30",
+    "fetched_at": "2026-12-10T16:31:15.886499+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1081032,
+      "published_at": null,
+      "discovered_at": 1796907699.8152587,
+      "url": "https://footballi.net/video/1081032/%D8%A7%D8%B2%D8%AF%D8%AD%D8%A7%D9%85-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%DA%A9%D8%B3-%D8%B3%D9%84%D9%81%DB%8C-%D8%A8%D8%A7-%D8%AD%D8%B3%D9%86-%D8%B1%D9%86%DA%AF%D8%B1%D8%B2",
+      "title": "ازدحام هواداران برای عکس سلفی با حسن رنگرز",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,کشتی,حسن رنگرز,منهای فوتبالی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-b34f5766-725d-41d6-9429-1e7e505320d4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/CA05xQb1zwaCFPh2U5hVMHuo6aQzgIL3END3n7oz.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081032/%D8%A7%D8%B2%D8%AF%D8%AD%D8%A7%D9%85-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%DA%A9%D8%B3-%D8%B3%D9%84%D9%81%DB%8C-%D8%A8%D8%A7-%D8%AD%D8%B3%D9%86-%D8%B1%D9%86%DA%AF%D8%B1%D8%B2",
+      "source_published_at": null,
+      "source_first_seen_at": 1796907698.988673,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796907699.8152866,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081030,
+      "published_at": null,
+      "discovered_at": 1796907700.5295515,
+      "url": "https://footballi.net/video/1081030/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D9%88-%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%D8%B9%D9%85%D8%AA-%D9%BE%D9%88%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C",
+      "title": "شادی سپاهانی ها و صحبتهای نعمت پور پس از پیروزی",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,سپاهان,کشتی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-4e1b7497-0aa1-4d89-81af-9de10184e13f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/n5MOxSKVH5CH6qrn2dO7LU2ZjvzGYDrEjy5AN1gc.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081030/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86%DB%8C-%D9%87%D8%A7-%D9%88-%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%D8%B9%D9%85%D8%AA-%D9%BE%D9%88%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796907698.988673,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796907700.5295775,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081026,
+      "published_at": null,
+      "discovered_at": 1796907701.270983,
+      "url": "https://footballi.net/video/1081026/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%85%D9%87%D8%AF%DB%8C-%D9%85%D8%B4%D9%85%D8%B9-%D8%B3%D8%B1%D9%BE%D8%B1%D8%B3%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%A8%D9%87-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C",
+      "title": "اعتراض مهدی مشمع سرپرست بانک شهر به داوری",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,کشتی,بانک شهر",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-62a31341-045d-453f-b336-57fc2e982dcb.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/VIRW8GGDs5u9fVTiW2rMrbmR52jxQaDjUH9zIhsK.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081026/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%85%D9%87%D8%AF%DB%8C-%D9%85%D8%B4%D9%85%D8%B9-%D8%B3%D8%B1%D9%BE%D8%B1%D8%B3%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%A8%D9%87-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1796907698.988673,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796907701.271011,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081023,
+      "published_at": null,
+      "discovered_at": 1796907702.1322796,
+      "url": "https://footballi.net/video/1081023/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%D8%B9%D9%85%D8%AA-%D9%BE%D9%88%D8%B1-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF-%D8%AA%DB%8C%D9%85-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AE%D9%88%D8%AF",
+      "title": "صحبتهای نعمت پور سرمربی کشتی سپاهان درباره برد تیم و کارت قرمز خود",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,سپاهان,کشتی,طالب نعمت‌ پور",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-1acdd8e1-50d1-462c-a3cf-1353b47e9861.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/p4tgtkYDQL8NpgO44AjMSymcf61MOZGloMptNIyp.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081023/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%D8%B9%D9%85%D8%AA-%D9%BE%D9%88%D8%B1-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF-%D8%AA%DB%8C%D9%85-%D9%88-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%AE%D9%88%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796907698.988673,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796907702.1323106,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081018,
+      "published_at": null,
+      "discovered_at": 1796907702.9256594,
+      "url": "https://footballi.net/video/1081018/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AD%D9%82-%D9%85%D8%A7-%D8%A8%D8%A7%D8%AE%D8%AA-%D9%86%D8%A8%D9%88%D8%AF",
+      "title": "حسین زاده سرمربی بانک شهر: حق ما باخت نبود",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,کشتی,بانک شهر,حسن حسین زاده",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-5930786e-8324-4281-bd4d-d948775d9b89.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/r45IrOe0j051ZT42liyfhZu4UQ3VfZfnhnjJT2Yu.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081018/%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%AF%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AD%D9%82-%D9%85%D8%A7-%D8%A8%D8%A7%D8%AE%D8%AA-%D9%86%D8%A8%D9%88%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796907698.988673,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796907702.925684,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081015,
+      "published_at": null,
+      "discovered_at": 1796907703.7129498,
+      "url": "https://footballi.net/video/1081015/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D8%B1%D9%88%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%DA%A9%D8%B3%D8%A8-%DB%8C%DA%A9-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D8%B1%D8%B2%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1",
+      "title": "صحبتهای ساروی پس از کسب یک پیروزی ارزشمند برای بانک شهر",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,کشتی,هادی ساروی,بانک شهر",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-580ac4f9-779e-4825-80aa-831f6cb9a53a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/koMQoP7ghVTQSLu5s2ggjrfQ951NozYMgnxOrIrN.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081015/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D8%B1%D9%88%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%DA%A9%D8%B3%D8%A8-%DB%8C%DA%A9-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D8%B1%D8%B2%D8%B4%D9%85%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1",
+      "source_published_at": null,
+      "source_first_seen_at": 1796907698.988673,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796907703.7129772,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1081014,
       "published_at": null,
@@ -76891,34 +77089,6 @@
       "telegram_screening_version": 3
     },
     {
-      "video_id": 1081005,
-      "published_at": null,
-      "discovered_at": 1796905888.4006608,
-      "url": "https://footballi.net/video/1081005/%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81",
-      "title": "گفتگو با دکتر عزیزی رئیس فدراسیون گلف",
-      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,گلف,فدراسیون گلف",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/10/tus-058597d0-7ccf-4bd5-a717-853766bd42d1.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/vHA9l3DT6bGr9ztrtr6dgUUTeXXPzGGRTt3qmofI.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1081005/%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81",
-      "source_published_at": null,
-      "source_first_seen_at": 1796905885.9790666,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1796905888.400688,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
-    {
       "video_id": 1081000,
       "published_at": null,
       "discovered_at": 1796904105.9132283,
@@ -76944,7 +77114,7 @@
       "discovery_timestamp": 1796904105.9132612,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1080911,
@@ -76972,7 +77142,7 @@
       "discovery_timestamp": 1796902466.9993653,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "next_media_attempt": 1796903834.166948
     },
@@ -93529,7 +93699,7 @@
         "notice": "رد شد."
       },
       "footballi:1081005": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "487dae793a234c6b951501a9f8a232c5",
         "generation": 1,
@@ -93545,8 +93715,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1796907668.1353264,
@@ -93555,11 +93725,7 @@
       "517911F4BE5E",
       "93FC8729DA94"
     ],
-    "receipts": {
-      "1215": "رد شد.",
-      "1216": "رد شد.",
-      "1217": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3
   },
