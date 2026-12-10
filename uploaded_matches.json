@@ -59571,7 +59571,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T14:01:38.013961+00:00",
+    "finished_at": "2026-12-10T17:32:20.798625+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -59592,6 +59592,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 132,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 283,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76761,41 +76779,97 @@
         "reviewed_at": 1796909673,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzD-VNCEq-my_6033x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "78f8750afcffbd2df994dda1cc1ccc7cf11895cbb1c00e8de6c7fdd4545136fb",
+        "reviewed_at": 1796911344,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzhGCDWLr8zPTeCX5x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f83e113b37bfc25e0422bd19e0c0956e2f414f0174a19d0c96802a682f4822dd",
+        "reviewed_at": 1796911345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugww8fbW9RgtutqkeJt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4872d4dc992c857f3a8826255760df6517df12b2896ae9be3b5bf4824c0bace5",
+        "reviewed_at": 1796911345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyw0nDs0BYwrxLwzKd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "11f7eb73cfaf6ced2f9e4c8abe9c345d361159d2e7c723b99e6f08928693dc68",
+        "reviewed_at": 1796911345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxoFblNF0OT0E_gMo94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c824a3416c54fe02b8aebf27a99fb65465dec24e3378d1c4e978378aadd69a03",
+        "reviewed_at": 1796911345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxasCLCyBbu4zI_JaN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "7e328dd17bed11abdbf6d6c60e925c6e91e175b6288ababa8753cffcf709e26b",
+        "reviewed_at": 1796911345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzK8-VxcMhAFakywbZ4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "5be8c6c4baaaba1eae677739637ad68edb44dfc091a63117833eaff0ddf78dcc",
+        "reviewed_at": 1796911346,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 135,
-      "write": 600,
-      "moderation_write": 250
+      "read": 142,
+      "write": 650,
+      "moderation_write": 300
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
       "reviewed_no_reply": 6,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 135,
-      "write_units": 600,
-      "moderation_write_units": 250
+      "read_units": 142,
+      "write_units": 650,
+      "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDA1NlFUVlBSRWt5VFdwSmVVNVVZM05OVkdNMVRsUkJNMDFFYXpSTmFsbDVUV3BKTVU1NWQybFdWMlExV2xkNGRsUXdhRFJaTVd4RllsTXhiMk5JUW14V2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2JHSkhPVkJUU0docVYxVlNkRXhYYUhkalIxWlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998283,
+  "last_successful_run_slot": 998284,
   "footballi_recent_publications": {
     "1081052": 1796911296.6941905,
     "1081048": 1796911296.6941905,
@@ -76960,7 +77034,9 @@
       "discovery_timestamp": 1796911297.299802,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081047,
@@ -93947,17 +94023,17 @@
         "generation": 1,
         "sha256": "cd0b2242baf4da2f3d0c64635110296425f81922c4144761d4fb4f4484c56006",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی پیام دادمرز مقابل پیام احمدی؛ اولین برد استقلال در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081052/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%BE%DB%8C%D8%A7%D9%85-%D8%AF%D8%A7%D8%AF%D9%85%D8%B1%D8%B2-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A7%D8%AD%D9%85%D8%AF%DB%8C-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 309 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی پیام دادمرز مقابل پیام احمدی؛ اولین برد استقلال در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081052/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D9%BE%DB%8C%D8%A7%D9%85-%D8%AF%D8%A7%D8%AF%D9%85%D8%B1%D8%B2-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%DB%8C%D8%A7%D9%85-%D8%A7%D8%AD%D9%85%D8%AF%DB%8C-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 309 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1229
       }
     },
     "updated_at": 1796911262.4873931,
     "keyboard_codes": [
-      "F347232BED7E",
-      "0EBBBBCB2DBA"
+      "9A801B3915EA"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
