@@ -59571,11 +59571,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T14:31:43.125456+00:00",
+    "finished_at": "2026-12-10T18:06:04.877900+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 2
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -59592,6 +59594,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 133,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 283,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -76817,12 +76837,68 @@
         "reviewed_at": 1796911346,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxFjJZ-7_PPbHIe9k94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reviewed_at": 1796913372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy94H7aCCJ-5Zni-Rx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "97bd002f2a232914d9ab472dee868eee1da16d1f91fbc38545940a27385101f1",
+        "reviewed_at": 1796913372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugya0qIqQbbYEXmwy4V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "e5156eb4ac490678c7e3c8771899fffe8c43ce03a60a31550d06077d8499d8b4",
+        "reviewed_at": 1796913372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyTuth9gFCTKc_kR0J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6ba5bc4080afbcb4882aaaf2ca879fc4b78a26970df5baba5a5daffd0f9a9d33",
+        "reviewed_at": 1796913373,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyeRbw1DuMSHShpKHB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "10e9edf7201308003f10ad544126c1e0306db1c4857cd872b37ab2b1110dbc83",
+        "reviewed_at": 1796913373,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugysa3odrMUVu9I_nE94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "45d3f65a8c62b1ae15d8debc1895b04efb3a4b57f8959c1af1fa9da3e3991877",
+        "reviewed_at": 1796913373,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyFO8UJxhw5UyE_814AaABAg.AeCNbsiM7ACAeEruT6Gn6P": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c7f194a41901098bc021a6386c1b9c920ee582b5949eaec892a37e773f39e8bd",
+        "reviewed_at": 1796913373,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 142,
+      "read": 150,
       "write": 650,
       "moderation_write": 300
     },
@@ -76830,28 +76906,28 @@
       "discovered": 7,
       "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 7,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 142,
+      "read_units": 150,
       "write_units": 650,
       "moderation_write_units": 300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxVVdYZE9hbFV4VFZSTmVVOVVhM05OVkdNMVRtcG5lRTVxUVRKT1ZGVjRUWHBKTlU5VGQybFdWMlEwVGtjMVJsWnRValZpYW14TVVXeGtTMVl3T1VaalJGSkNXVlZHUTFGWFkybEZhSEJXV2pObk1HSnJWbGRhU0d4MVQxVjBRMVl3Y0ZoVU1GWjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998284,
+  "last_successful_run_slot": 998285,
   "footballi_recent_publications": {
     "1081065": 1796913100.740086,
     "1081062": 1796913100.740086,
@@ -77016,7 +77092,9 @@
       "discovery_timestamp": 1796913101.9804041,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1796914458.4331896
     },
     {
       "video_id": 1081058,
@@ -77044,7 +77122,9 @@
       "discovery_timestamp": 1796913102.2249694,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1796914563.6548805
     },
     {
       "video_id": 1081052,
@@ -94101,12 +94181,13 @@
         "generation": 1,
         "sha256": "33b958e104ff72d475d6672f4842566bc7d535835fa523a72af0af2919a16c43",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی سعید اسماعیلی مقابل باماتوف؛ دومین برد سپاهان در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081065/پیروزی-سعید-اسماعیلی-مقابل-باماتوف-دومین-برد-سپاهان-در-فینال-لیگ-برتر-کشتی-فرنگی\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 385 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی سعید اسماعیلی مقابل باماتوف؛ دومین برد سپاهان در فینال لیگ برتر کشتی فرنگی\nhttps://footballi.net/video/1081065/پیروزی-سعید-اسماعیلی-مقابل-باماتوف-دومین-برد-سپاهان-در-فینال-لیگ-برتر-کشتی-فرنگی\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 385 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1233
       }
     },
     "updated_at": 1796913051.5769691,
     "keyboard_codes": [
-      "9A801B3915EA"
+      "F4E4BF4CC4B2"
     ],
     "receipts": {},
     "link_requests": {},
