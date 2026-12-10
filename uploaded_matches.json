@@ -59571,7 +59571,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-10T16:31:40.873649+00:00",
+    "finished_at": "2026-12-10T20:03:21.218935+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -59592,6 +59592,24 @@
     "learning": {
       "revision": "64c311a472e6c322",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 142,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 288,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796855866.665924,
@@ -59792,7 +59810,80 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgyHvoqyC7LHz5-wA1F4AaABAg": {
+        "parent": "UgyHvoqyC7LHz5-wA1F4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "1a81273267fd517ae61d2c104983e21c0a5df90b9e4a7e03b6b4d7dbcb304d2f",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.272489
+      },
+      "UgxA63fd4VF4kR8G3DJ4AaABAg": {
+        "parent": "UgxA63fd4VF4kR8G3DJ4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "01104d480a97c4020a9b5bdd0ecc58fc98c6e6796f80258ecf6cc62f48225590",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.2725031
+      },
+      "Ugx5GhXOJM2Y-OT85bJ4AaABAg": {
+        "parent": "Ugx5GhXOJM2Y-OT85bJ4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "4e8766359f37ccccf32e1ee2b7a9ae73420a7eec2ad8dfc33bdc88756397fe67",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.272508
+      },
+      "UgzCGCpKPl9Ujr68y1J4AaABAg": {
+        "parent": "UgzCGCpKPl9Ujr68y1J4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "ac98d9124d1357e7ec0b0563d01385198dd75371042134b7bdff8ebda9229cdd",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.2725112
+      },
+      "UgzLJn_7xH1XSiTmVg54AaABAg": {
+        "parent": "UgzLJn_7xH1XSiTmVg54AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "251360b1284dae8dfecc8089572c765b42ab8df938950fec0699fbed450364ca",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.2725139
+      },
+      "UgxU6z4I9bJOwPbB5IN4AaABAg": {
+        "parent": "UgxU6z4I9bJOwPbB5IN4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "1d0e69faeef3455aed8516e50d4597d8c719c598906f683b8b3df955c3864e9b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.272516
+      },
+      "UgzNVYzz9hz6bclwzmp4AaABAg": {
+        "parent": "UgzNVYzz9hz6bclwzmp4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "88742969c84e934f07e3d6a8376ed3018045cf5e224fda16b2b1e53375a130c4",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.2725184
+      },
+      "UgzSn80wUX6QQlp6ERR4AaABAg": {
+        "parent": "UgzSn80wUX6QQlp6ERR4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "445d6490280da517feec370f7bd9abd7c071d45e9b01b7975689db90918bc991",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1796922230.2725205
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -77060,41 +77151,59 @@
         "reviewed_at": 1796918777,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxBpLNz8ROeVj5CI9p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3ab3abe28aa51d50a2ecdfc840e6bb874611356598a6949bfdf8839949e52770",
+        "reviewed_at": 1796920433,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyX95c6_sH5tQ_4ogZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "295bffc6712ae1c7921933a9609f81c41dbc1a4585f714760654f1bc626f2b75",
+        "reviewed_at": 1796920433,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 181,
+      "read": 191,
       "write": 800,
       "moderation_write": 400
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 10,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 8,
+      "ai_retries": 8,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 181,
+      "read_units": 191,
       "write_units": 800,
       "moderation_write_units": 400
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxcVFUTlBSR3Q2VFZSRk0wMTZTWE5OVkdNMVRtcE5lVTFFWXpSUFZFMTRUVlJqZWsxcGQybFdWMlEyVm14d00xWnRkRXBWUjJoSVlYcHNUR0p1VlROalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1YxZHVaRmRoTUd4UllVVmtjazlWZEhWa1ZHUjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU1cVZYaFBSR2N6VFhwWmVrMUVWWE5OVkdNMVRsUkZNazVVUlRSUFJHTjZUbXBOZDA1VGQybFdWMlEyVkVkMGNtSkhNWGxSTW5NMVlXNWFjbGRFUWt0alJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RXRXlkSE5pV0VwRVlYcHNjV1J0ZEZsTlJYQjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998288,
+  "last_successful_run_slot": 998289,
   "footballi_recent_publications": {
     "1081089": 1796920297.2306492,
     "1081087": 1796920297.2306492,
@@ -77289,7 +77398,9 @@
       "discovery_timestamp": 1796920300.0600336,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081085,
@@ -94802,21 +94913,17 @@
         "generation": 1,
         "sha256": "7b6ae8ec415b977bad263d7ad9345f49e0a6da3c69c72e21c00c7b722836b4c7",
         "evidence": "⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.",
-        "card": "پیشنهاد انتشار\nمراسم اهدای جام قهرمانی لیگ برتر کشتی فرنگی ایران\nhttps://footballi.net/video/1081087/%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A7%D9%87%D8%AF%D8%A7%DB%8C-%D8%AC%D8%A7%D9%85-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 245 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمراسم اهدای جام قهرمانی لیگ برتر کشتی فرنگی ایران\nhttps://footballi.net/video/1081087/%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A7%D9%87%D8%AF%D8%A7%DB%8C-%D8%AC%D8%A7%D9%85-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 245 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ بررسی هوش مصنوعی در دسترس نبود. منبع تصویر و صدا را بررسی کن.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1270
       }
     },
     "updated_at": 1796920254.8843477,
     "keyboard_codes": [
-      "891E3050146B",
-      "E95734061E84",
-      "0A8D53D0954C",
-      "E700C87F5A81",
-      "7C8362ED97FD",
-      "0BC8954AA1B1"
+      "5EC200709AFF"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 6
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
