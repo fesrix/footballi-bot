@@ -2904,7 +2904,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081158,
+  "max_seen_video_id": 1081168,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -59628,8 +59628,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T02:01:14.978921+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-11T02:31:29.330957+03:30",
+    "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -59654,8 +59654,8 @@
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 147,
-        "editorial_approval_missing": 6,
+        "telegram_rejected": 148,
+        "editorial_approval_missing": 5,
         "quality_or_format_rejected": 291,
         "missing_audio": 7
       }
@@ -77862,42 +77862,96 @@
         "reviewed_at": 1796941880,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzFC1TZLktIOc45n8B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e1e7ffefa8137023ede35cdc409864bb828d7f4b5c8a81695d2063f8ea946847",
+        "reviewed_at": 1796943694,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxJAhJUguaRbo6bZ6B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ff371f3049e28d4b02b06e5303f4899d3821b5a11099727235301443c8951922",
+        "reviewed_at": 1796943694,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyIsnfR3nSa0FE1Iat4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "8a14fd490fbc47404c2b3e170bc5dbb8d0d8aaa995aa0dd6251a12c507614d22",
+        "reviewed_at": 1796943694,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxGpneWsfUwD-k90Kx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "67c782a24208a850f227071e6c8543522d47464391c9f5f90fddeb111fee0a41",
+        "reviewed_at": 1796943695,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy8PWYwvi_NsLFxPKF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "28370da2787693ff7bf0083a61d818223c68d17b4e3d9cf9df89162cc5123ee0",
+        "reviewed_at": 1796943695,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx43CoGK_veSQjwmzF4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "f604a31ed6dc1af70cfbfe31d8130b3fc9c48bc859e904376eba731b02cf0cf1",
+        "reviewed_at": 1796943696,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-10",
-      "read": 317,
-      "write": 1700,
-      "moderation_write": 1050
+      "read": 325,
+      "write": 1750,
+      "moderation_write": 1100
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 317,
-      "write_units": 1700,
-      "moderation_write_units": 1050
+      "read_units": 325,
+      "write_units": 1750,
+      "moderation_write_units": 1100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTAxVWF6Sk9SRlUxVFhwTk1VNXFhM05OVkdNMVRsUmplRTlVV1RCT1ZHdDZUWHBWTWs5VGQybFdWMlEyWTFSTmRGZHRUbmRUU0U1d1UydE9RbFY2UlhSVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VFMTVNV0ZaTTBKSll6SnNTMUV3UmxSTlV6RlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998301,
+  "last_successful_run_slot": 998302,
   "footballi_recent_publications": {
+    "1081168": 1796943682.5943532,
+    "1081167": 1796943682.5943532,
+    "1081166": 1796943682.5943532,
+    "1081165": 1796943682.5943532,
+    "1081164": 1796943682.5943532,
+    "1081161": 1796943682.5943532,
     "1081158": 1796941870.6975985,
     "1081157": 1796941870.6975985,
     "1081156": 1796941870.6975985,
@@ -77991,17 +78045,11 @@
     "1080883": 1796855514.522747,
     "1080882": 1796855514.522747,
     "1080881": 1796853719.5449955,
-    "1080880": 1796853719.5449955,
-    "1080879": 1796853719.5449955,
-    "1080878": 1796853719.5449955,
-    "1080877": 1796853719.5449955,
-    "1080874": 1796853719.5449955,
-    "1080873": 1796853719.5449955,
-    "1080870": 1796851893.5547025
+    "1080880": 1796853719.5449955
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-11T02:00:49.274886+03:30",
+    "fetched_at": "2026-12-11T02:31:01.282039+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -78117,7 +78165,7 @@
       "discovery_timestamp": 1796929294.5672388,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 3,
       "next_media_attempt": 1796939601.536651
     },
@@ -95923,19 +95971,14 @@
         "card": "پیشنهاد انتشار\nداستان یک بازی؛ اتلتیکو مادرید 5-6 بتیس\nhttps://footballi.net/video/1081116/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A7%D8%AA%D9%84%D8%AA%DB%8C%DA%A9%D9%88-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-5-6-%D8%A8%D8%AA%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 584 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1296,
         "decided_at": "2026-12-10T23:00:56.894474+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796943656.8944957,
-    "keyboard_codes": [
-      "CD9DA28DF2C4"
-    ],
-    "receipts": {
-      "1298": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -97377,7 +97420,13 @@
     "footballi:1081151": "excluded_content",
     "footballi:1081158": "excluded_content",
     "footballi:1081157": "excluded_content",
-    "footballi:1081156": "excluded_content"
+    "footballi:1081156": "excluded_content",
+    "footballi:1081168": "excluded_content",
+    "footballi:1081167": "excluded_content",
+    "footballi:1081166": "excluded_content",
+    "footballi:1081165": "excluded_content",
+    "footballi:1081164": "excluded_content",
+    "footballi:1081161": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
