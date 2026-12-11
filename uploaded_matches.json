@@ -62605,11 +62605,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T21:01:35.281307+00:00",
+    "finished_at": "2026-12-12T00:37:59.511152+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 3
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -62626,6 +62628,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 166,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 323,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796987342.340885,
@@ -82735,21 +82755,61 @@
         "reply_id": "Ugy9JI1qwW4qAyby6tF4AaABAg.AeI3qXjMwLZAeI6RD9tEnv",
         "video": "f0Xppw6trME",
         "reply_basis": "conversation"
+      },
+      "UgygsN8kK0mBr0wJY794AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3e92731ce94e5684fc8487fc9468f16a2606ea9a0e7a3dcd26652ae925071520",
+        "reviewed_at": 1797023285,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxwZ08KYV8OWAsXsZt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ac241bbd9ceebba725e526fcea002f6a0da15d056d3e358879bc9b723aa85114",
+        "reviewed_at": 1797023286,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwJIkoXd6C86vRotGd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "63482bafcd3aba74a59a71e59cb49ef4c1efeca08c97e5a42a97caa6bb7f34c1",
+        "reviewed_at": 1797023286,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxAiegrz2jAg3D_ngV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "86356b2e81d1cf369569746ba820dbeff2a534ba146355f6d13d11108a2a88d1",
+        "reviewed_at": 1797023286,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxdpz2Rx8JVgXgoxWp4AaABAg.Ae8viwZhWIVAeHu-9E5s-g": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b193a9b773fc3de7bcbc628ef4ad2613213c1a8ac8e8afe7cda10a5fde057133",
+        "reviewed_at": 1797023286,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 291,
+      "read": 299,
       "write": 1400,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
       "reviewed_no_reply": 5,
-      "replied": 1,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -82760,16 +82820,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 291,
+      "read_units": 299,
       "write_units": 1400,
       "moderation_write_units": 800
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxVVl6Tk9SRWsxVDFSQk1VOUVhM05OVkdNMVRtcGplRTU2WXpCTmFtczFUVVJWTkU5VGQybFdWMlF6VlVaT1ZHRkZWak5OU0hBMVVYcEtlR0ZWVFhkT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VWVXhUbTlTV0dOM1pXNXNSRTF1Um5CUmVrRXhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5RVdUUk5lbFY1VDFSVk1FOVVSWE5OVkdNMVRtcFJORTVxWjNwT1ZFazFUbFJSTlUxVGQybFdWMlF6VlVjMWVGSklXbEJUYXpsdFRqSnZlRlpWV25WalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VXSnVSa1ZrYXpsTFZESlpNMkZxUmxaU2JUVjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998345,
+  "last_successful_run_slot": 998346,
   "footballi_recent_publications": {
     "1081405": 1797022892.8712678,
     "1081403": 1797022892.8712678,
@@ -82951,7 +83011,9 @@
       "discovery_timestamp": 1797022893.847765,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797024477.7329063
     },
     {
       "video_id": 1081403,
@@ -83094,8 +83156,8 @@
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "next_media_attempt": 1797022494.2930207
+      "download_failures": 2,
+      "next_media_attempt": 1797025465.9616354
     },
     {
       "video_id": 1081389,
@@ -83124,8 +83186,8 @@
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "next_media_attempt": 1797022599.658734
+      "download_failures": 2,
+      "next_media_attempt": 1797025572.5472538
     },
     {
       "video_id": 1081387,
@@ -102953,14 +103015,17 @@
         "generation": 1,
         "sha256": "7e07a40c1ebb35d6e3a572a80f4ee9009b9d08d1f22d186ae046bec1272c38ec",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nلحظاتی از نمایش های درخشان جعفر مختاری فر در زمین فوتبال\nhttps://footballi.net/video/1081391/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1-%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%D9%81%D8%B1-%D8%AF%D8%B1-%D8%B2%D9%85%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 217 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nلحظاتی از نمایش های درخشان جعفر مختاری فر در زمین فوتبال\nhttps://footballi.net/video/1081391/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%AC%D8%B9%D9%81%D8%B1-%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%DB%8C-%D9%81%D8%B1-%D8%AF%D8%B1-%D8%B2%D9%85%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 217 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1403
       }
     },
     "updated_at": 1797015659.4433124,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "9DE18EFE93F3"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
