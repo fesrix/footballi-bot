@@ -62605,7 +62605,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T18:31:44.893990+00:00",
+    "finished_at": "2026-12-11T22:02:34.761895+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -62626,6 +62626,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 165,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 320,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796987342.340885,
@@ -82433,12 +82451,60 @@
         "reply_id": "UgyVSxaDB00_plAvIm14AaABAg.AeHoDdK1vzcAeHpxwthpBR",
         "video": "f0Xppw6trME",
         "reply_basis": "reporting_feedback"
+      },
+      "UgyzZcegrp5yOpAMKC54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a0bb78446950deed7e15a4ad5dcd71240ec7fcc765c70f5729980803f2feaeb7",
+        "reviewed_at": 1797013967,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxWs-qGVz-21e_njOB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d15206977bb25bdd185149a65f78e5626b34a2f7c6b89ff2ac1d162d631786d4",
+        "reviewed_at": 1797013967,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz97fhroiSmhyK0FoZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b87d4ac7b72bbb6b6bf2605bc1948513b39533e524ba6ed2e1dffd66d203a51c",
+        "reviewed_at": 1797013967,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzy5vIVszZmrU-FmEB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "149652a4fac86d33ae5ae1129e94d0eb2822f391b06ceccccc6d7010173b8b7a",
+        "reviewed_at": 1797013967,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxtgGa6on3jqAysIvh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "82f2a878544ea501eee30412b38c4289d782cecd79aca40416ec844994b48481",
+        "reviewed_at": 1797013968,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyKJw8fB_i49iwRFMB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "a78a7ff06a4f5eaa1f1bf0b92e8e9acc8fbf65e265f5e7b6baf9f238003719d4",
+        "reviewed_at": 1797013968,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 244,
+      "read": 252,
       "write": 1200,
       "moderation_write": 700
     },
@@ -82446,8 +82512,8 @@
       "discovered": 6,
       "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
-      "replied": 1,
+      "reviewed_no_reply": 6,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -82458,16 +82524,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 244,
+      "read_units": 252,
       "write_units": 1200,
       "moderation_write_units": 700
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUU5VVZUVk9hbXQ1VG5wbk1FMTZXWE5OVkdNMVRtcEZOVTVVYXpKUFZFa3pUMFJSZWs1cGQybFdWMlF6VVRCd2JVMXJVblpsYTFaeFZsaEthRlpZUmxOUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1JGTnRXWGxTUnprMlVsZHdWbU50UmxaalZrazFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUUxVVRUSlBSRmw1VFVSak1VNTZSWE5OVkdNMVRrUlJlRTE2V1RST2FrbDNUbnBWTTAxVGQybFdWMlEwVTBkd00xUlVWa2hVUm14cFZraEtOR0V3T1VwUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NXRnVaRTVPVldSTlYxZEtWV051YUhKVU1HeERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998340,
+  "last_successful_run_slot": 998341,
   "footballi_recent_publications": {
     "1081363": 1797012089.177084,
     "1081362": 1797012089.177084,
@@ -102302,14 +102368,17 @@
         "generation": 1,
         "sha256": "b14dbcd5c2d082fa9d69f8308c1d59e5f23ee326610ba36ba6e8636b5760c0b1",
         "evidence": "⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nعلی نعمتی: قراردادم حدود 350 هزار دلار است؛ زمانی پول تاکسی نداشتم\nhttps://footballi.net/video/1081362/%D8%B9%D9%84%DB%8C-%D9%86%D8%B9%D9%85%D8%AA%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%85-%D8%AD%D8%AF%D9%88%D8%AF-350-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA-%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%BE%D9%88%D9%84-%D8%AA%D8%A7%DA%A9%D8%B3%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 298 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nعلی نعمتی: قراردادم حدود 350 هزار دلار است؛ زمانی پول تاکسی نداشتم\nhttps://footballi.net/video/1081362/%D8%B9%D9%84%DB%8C-%D9%86%D8%B9%D9%85%D8%AA%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%85-%D8%AD%D8%AF%D9%88%D8%AF-350-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA-%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%BE%D9%88%D9%84-%D8%AA%D8%A7%DA%A9%D8%B3%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 298 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1398
       }
     },
     "updated_at": 1797010247.9421494,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "15518C1DCBDE"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -103791,7 +103860,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 9
+      "classified_attempts": 10
     },
     "weekly": {
       "since": "2026-12-07",
@@ -103801,9 +103870,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-11",
-      "status": "ready",
-      "scanned": 259,
-      "unclassified": 1,
+      "status": "invalid_classifications",
+      "scanned": 260,
+      "unclassified": 2,
       "ambiguous": 25,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -107261,6 +107330,14 @@
           ],
           "topic": "interview"
         }
+      },
+      "uo71rIta0ug": {
+        "title": "مهدی رجب زاده: به مرور زمان بازیکنان فجرسپاسی پخته تر می‌شوند",
+        "published_at": "2026-12-11T18:05:32Z",
+        "generation": 2,
+        "signature": "87bfc0115e59737b3b7e16f85879fa504711cfa700dd13948d3db52dbdcfed8e",
+        "checked_day": "2026-12-11",
+        "invalid_attempts": 1
       }
     },
     "scan": {
