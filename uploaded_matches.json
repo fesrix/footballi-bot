@@ -62167,7 +62167,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T09:31:17.036984+00:00",
+    "finished_at": "2026-12-11T13:03:44.481308+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -62190,6 +62190,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 149,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 295,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796979692.203982,
@@ -81015,20 +81033,28 @@
         "reviewed_at": 1796979723,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx9oNLWJCndN_uJsi54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "d46ec5c8b8a183cc81f690a571eea1deca1cc273b3f1da0ce5142e296ede8db8",
+        "reviewed_at": 1796981632,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 27,
+      "read": 35,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -81040,16 +81066,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 27,
+      "read_units": 35,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1cVp6Rk9hbXQ2VGxSak1VMVVWWE5OVkdNMVRtcGpNazlFVlRKUFZFMHhUbnBWZUU1VGQybFdWMlF6VjIxR1RrMUVSazloVnpSNVdqTkNiMVp0YUVSaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1lWbFZNSGROVlRWd1ltcEtibU5IYUZkaFJVNXZUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1cVJYZE9ha2t6VGtSak5FNVVRWE5OVkdNMVRtcFZNazFVUVRKTmFtTXdUbnBuTVUxRGQybFdWMlEyVm0xYVYyVlVUbTlrVlVaRldURldhbE5FUVRSVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1YxcHNXalZOTW1neFVWVlNhbFpYVGtsTlJHaFBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998322,
+  "last_successful_run_slot": 998323,
   "footballi_recent_publications": {
     "1081211": 1796981476.145322,
     "1081199": 1796979684.5656238,
@@ -99325,14 +99351,17 @@
         "generation": 1,
         "sha256": "e75a58bc6d9d1596700d14cbd071ea25adb883d672e65af6c4a7d7964b1ccf9f",
         "evidence": "⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.",
-        "card": "پیشنهاد انتشار\nجنون در مستطیل سبز؛ عجیب‌ترین اخراج‌های دنیای فوتبال!\nhttps://footballi.net/video/1081185/%D8%AC%D9%86%D9%88%D9%86-%D8%AF%D8%B1-%D9%85%D8%B3%D8%AA%D8%B7%DB%8C%D9%84-%D8%B3%D8%A8%D8%B2-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D9%87%D8%A7%DB%8C-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 634 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجنون در مستطیل سبز؛ عجیب‌ترین اخراج‌های دنیای فوتبال!\nhttps://footballi.net/video/1081185/%D8%AC%D9%86%D9%88%D9%86-%D8%AF%D8%B1-%D9%85%D8%B3%D8%AA%D8%B7%DB%8C%D9%84-%D8%B3%D8%A8%D8%B2-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D9%87%D8%A7%DB%8C-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 634 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1310
       }
     },
     "updated_at": 1796979656.759043,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "AFFC23C6666B"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
