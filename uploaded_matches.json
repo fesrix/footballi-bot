@@ -1070,12 +1070,26 @@
       "discovery_timestamp": 1797021078.6761322,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
-      "download_failures": 1,
-      "next_media_attempt": 1797022388.9300158,
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 217.05,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 217.05,
+        "packaging_prompt_version": "extractive-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "treatment",
+        "packaging_outcome": "source_fallback",
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -62639,7 +62653,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T21:09:22.369216+00:00",
+    "finished_at": "2026-12-12T00:42:19.144974+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -62660,6 +62674,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 166,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 325,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796987342.340885,
@@ -82814,15 +82846,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 299,
+      "read": 305,
       "write": 1400,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -82834,14 +82866,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 299,
+      "read_units": 305,
       "write_units": 1400,
       "moderation_write_units": 800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5RVdUUk5lbFY1VDFSVk1FOVVSWE5OVkdNMVRtcFJORTVxWjNwT1ZFazFUbFJSTlUxVGQybFdWMlF6VlVjMWVGSklXbEJUYXpsdFRqSnZlRlpWV25WalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VXSnVSa1ZrYXpsTFZESlpNMkZxUmxaU2JUVjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5VVJYaE5WR013VFdwUmQwMUVSWE5OVkdNMVRtcEpOVTFVUlhoT2VsRjVUa1JCZDAxVGQybFdWMlEwV1ZoWk5HSnVWa1JaTTBKNFVqQldhbVZVWkVwalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FHUnFhSFZrVlU1cVkwaEdTRkpYVGpWT01HeDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998346,
   "footballi_recent_publications": {
@@ -103064,7 +103096,7 @@
         "result": "رد شد."
       },
       "footballi:1081391": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "9de18efe93f3ba45d3ed4661384dfe11",
         "generation": 1,
@@ -103080,7 +103112,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1081403": {
         "status": "waiting",
@@ -103109,16 +103142,19 @@
         "generation": 1,
         "sha256": "044f28470e0baa72c76562ebec39344cee0eac0a32d30542b7531fdd00a02f43",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nویدیوی فوتبالی\nhttps://www.instagram.com/p/Dg0n1-jgEma/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797022132.0\nشورت | 87 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nویدیوی فوتبالی\nhttps://www.instagram.com/p/Dg0n1-jgEma/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797022132.0\nشورت | 87 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1409
       }
     },
     "updated_at": 1797023327.1526496,
     "keyboard_codes": [
-      "9DE18EFE93F3"
+      "7ECD89887279",
+      "845632089D79",
+      "A47809E6F48E"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
