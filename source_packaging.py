@@ -126,6 +126,13 @@ _REACTION_HEADLINE = re.compile(
     r"واکنش (?P<name>[آ-ی‌]+(?: [آ-ی‌]+){1,3}) "
     r"(?P<role>(?:عضو|بازیکن|مربی|سرمربی) [^:!?؟«»\"|]+?) به (?P<event>[^:!?؟«»\"|]+)"
 )
+_EDITORIAL_TOPIC = re.compile(
+    r"(?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){1,3}) درباره(?:ٔ|‌ی)? (?P<topic>.+)[:：]"
+)
+_LEAD_CONTINUATION = re.compile(
+    r"^(?:اما|ولی|بلکه|با این حال|در واقع|به شرط|البته|در حالی که|این خبر|این نشست)(?:\s|[،:])"
+)
+_DIALOGUE_MARKERS = ("💬", "🗣", "✍", "«", '"')
 
 
 def description_lines(text):
@@ -291,6 +298,40 @@ def _editorial_sentence(fact):
         return f"این ویدیو {fact} است."
     if _EDITORIAL_LEAD.match(fact):
         return f"این ویدیو شامل {fact} است."
+    return ""
+
+
+def instagram_editorial_context(headline, caption):
+    """Read an independent caption lead without interpreting the following dialogue."""
+    if (not caption or len(caption) > 4000 or contains_source_instruction(caption)
+            or _PROSE_INSTRUCTION.search(caption) or _conflicting_scores(headline, caption)):
+        return ""
+    paragraphs = [(block.strip(), list(description_lines(block)))
+                  for block in re.split(r"\r?\n[ \t]*\r?\n", caption)]
+    paragraphs = [(raw, lines) for raw, lines in paragraphs if lines]
+    for index, (raw, lines) in enumerate(paragraphs[:4]):
+        if raw.startswith(_DIALOGUE_MARKERS):
+            break
+        following = paragraphs[index + 1] if index + 1 < len(paragraphs) else None
+        between_headline_and_dialogue = (index == 1 and paragraphs[0][1][0] == headline
+                                        and following and following[0].startswith(_DIALOGUE_MARKERS))
+        # An unmarked lead can open the caption or sit between the stored
+        # headline and marked dialogue. Never promote a quoted paragraph.
+        if len(lines) != 1 or (index and not raw.startswith("📝") and not between_headline_and_dialogue):
+            continue
+        if following and _LEAD_CONTINUATION.match(following[1][0]):
+            continue
+        lead = _clean_editorial_line(lines[0])
+        if not 0 < len(lead) <= 220 or _PROMOTION.search(lead):
+            continue
+        if prose := _editorial_sentence(lead):
+            return prose
+        topic = _EDITORIAL_TOPIC.fullmatch(lead)
+        subject = topic["topic"].strip() if topic else ""
+        if (subject and not _PROSE_UNSAFE.search(lead[:-1]) and not _DEPENDENT.search(lead[:-1])
+                and not re.search(r"\b(?:شاید|ممکن است)\b", lead)
+                and not _SENTENCE_END.search(subject) and subject.split()[-1] not in _INCOMPLETE_END):
+            return f"{topic['speaker']} دربارهٔ {subject} صحبت می‌کند."
     return ""
 
 
