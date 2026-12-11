@@ -62,6 +62,15 @@ If sources disagree, the dates or teams differ, or the source answers a
 different question, choose IGNORE; don't guess or use model memory.
 For a direct question about whether AI writes replies (intent=disclosure),
 choose REPLY with empty reply/anchor/fact_id; the app answers truthfully.
+For intent=reporting_feedback, consider a specific respectful criticism of
+commentary standards or a direct question about commentary style for engagement.
+Address only the independent point about impartiality or style. Do not agree
+that an incident occurred, infer a commentator's feelings, or claim why the
+outlet covers someone. Use LITERAL for the clear, respectful cases. The app can
+use a short anchored topic reply if the draft is unusable. Use IGNORE for
+generic praise, mockery, abuse, or an accusation without an independent point.
+For intent=reporting_fact, keep without replying because the reporting
+assignment, schedule or similar fact is not verified by the supplied evidence.
 For conversational REPLY, use a short Persian reply without factual claims
 and set anchor to a distinctive word used in both the comment and the reply.
 Leave fact_id empty. Don't write a generic reply just to fill the slot.
@@ -162,7 +171,10 @@ The following alone NEVER justify deletion:
 - mild swearing or frustration without a clear deletion violation
 Keep these even if rude or unfair.
 Do not endorse corruption allegations or repeat insults in a reply.
-Unverified accusations -> IGNORE, reason=CRITICISM_KEEP.
+Unverified accusations by themselves -> IGNORE, reason=CRITICISM_KEEP.
+When clear, respectful reporting feedback stands independently of an
+unverified impression, you may address the feedback alone. Still ignore
+sensitive allegations or genuinely uncertain comments.
 
 REPLY TO GENUINE ENGAGEMENT
 Favor a reply when a viewer asks a football question you can answer from
@@ -399,12 +411,14 @@ def validated_decision(value):
     return None
 
 
-def grounded_reply(decision, comment):
+def grounded_reply(decision, comment, used_replies=()):
     if not comment["can_reply"]:
         return "", "thread_reply_not_addressable"
     intent = context.intent_of(comment["text"])
     if intent == "disclosure":
         return context.DISCLOSURE_REPLY, "ENGAGE"
+    if intent == "reporting_fact":
+        return "", "no_matching_evidence"
     fact_id = decision.get("fact_id")
     if intent in {"result", "news"}:
         selected = next((f for f in comment["evidence"]
@@ -412,6 +426,13 @@ def grounded_reply(decision, comment):
         if selected and not decision["reply"].strip():
             return context.render_fact(selected), "ENGAGE"
         return "", "no_matching_evidence"
+    if intent == "reporting_feedback" and not fact_id:
+        reply = context.reporting_feedback_reply(
+            comment["text"], decision["reply"].strip(), decision.get("tone"), used_replies,
+        )
+        if reply:
+            return reply, decision["reason"].strip().upper()
+        return "", "insufficient_reply_quality"
     if not fact_id and context.conversational_reply(
             comment["text"], decision["reply"], decision.get("anchor"), decision.get("tone")):
         return decision["reply"].strip(), decision["reason"].strip().upper()
@@ -708,7 +729,7 @@ class CommentReview:
                     if action == "DELETE":
                         action, reason = "IGNORE", self.records[cid]["reason"]
                 if action == "REPLY":
-                    reply, reason = grounded_reply(decisions[str(index)], comment)
+                    reply, reason = grounded_reply(decisions[str(index)], comment, batch_replies)
                     if reply and reply in batch_replies:
                         reply, reason = "", "repeated_batch_reply"
                     if reply:
