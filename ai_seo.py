@@ -67,7 +67,8 @@ def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool
 def generate_seo_metadata(title: str, description: str = "", category: str = "VIDEO",
                           is_short: bool = False, learning_context: str | None = None,
                           match_context: dict | None = None, packaging_arm: str | None = None,
-                          description_source: str | None = None, write_title: bool = False) -> dict:
+                          description_source: str | None = None, write_title: bool = False,
+                          rescue_title: bool = False) -> dict:
     from learning import TITLE_STYLES
 
     guide = TITLE_STYLES.get(learning_context)
@@ -99,6 +100,9 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             "Programme labels and summary scores must stay as supplied."
         )
         payload_data = {"category": category, "titles": titles, "context": sentences}
+    if rescue_title:
+        system_prompt += source_packaging.RESCUED_TITLE_PROMPT
+        payload_data = {**payload_data, "title_source_fact": title}
     facts, headline, headline_options = (source_packaging.description_evidence(title, description_source)
                                          if description_source is not None else ([], "", ()))
     if facts or headline:
@@ -117,6 +121,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             valid = packaging_pilot.build_metadata(result, title, description, category)
             if not valid or valid["packaging_outcome"] != "selected":
                 return None
+        if valid and rescue_title:
+            written = source_packaging.validate_rescued_title(result.get("written_title"), title)
+            if written:
+                valid["title"] = written
         if valid and (facts or headline_options):
             draft = source_packaging.validate_description_draft(
                 result.get("prose"), facts, valid["title"], headline_options=headline_options,

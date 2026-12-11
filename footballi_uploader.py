@@ -486,19 +486,32 @@ def publication_source_title(candidate):
     return title
 
 
+def recovered_publication_title(candidate):
+    source_title = publication_source_title(candidate)
+    source_id = telegram.source_id(candidate)
+    if candidate.get("source") == "instagram" and source_id.startswith("instagram:"):
+        return source_packaging.recover_source_headline(source_title, candidate.get("description") or "", instagram=True)
+    if source_id.startswith("footballi:"):
+        editorial = candidate.get("source_editorial_description") if candidate.get("exact_mp4") else None
+        return source_packaging.recover_source_headline(source_title, editorial or "")
+    return source_title
+
+
 def format_upload_title(title, candidate, category):
     if footballi_show(candidate) == "POSHTE_KHAT":
         category = "POSHTE_KHAT"
     source_title = publication_source_title(candidate)
-    instagram = candidate.get("source") == "instagram" and telegram.source_id(candidate).startswith("instagram:")
-    fitted = ("" if source_packaging.clipped_source_prefix(title, source_title)
+    # A legacy 95-character Instagram prefix can end at a word boundary
+    # while still cutting off the claim. Prefer recovery from the full caption.
+    legacy_prefix = (len(title) == 95 and title == candidate.get("title")
+                     and title != source_title and source_title.startswith(title))
+    fitted = ("" if legacy_prefix or source_packaging.clipped_source_prefix(title, source_title)
               else source_packaging.fit_headline(title, category))
-    if fitted and (not instagram or source_packaging.meaningful_source_headline(fitted)):
+    if fitted and source_packaging.usable_source_headline(fitted):
         return fitted
-    if instagram:
-        useful = source_packaging.instagram_useful_headline(source_title, candidate.get("description") or "")
-        if useful != source_title and (recovered := source_packaging.fit_headline(useful, category)):
-            return recovered
+    useful = recovered_publication_title(candidate)
+    if useful != source_title and (recovered := source_packaging.fit_headline(useful, category)):
+        return recovered
     return (fitted or source_packaging.fit_headline(source_title, category)
             or source_packaging.programme_label(source_title, category)
             or "ویدیوی فوتبالی")
@@ -544,8 +557,15 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
             description = source_packaging.preserve_instagram_caption_hashtags(
                 description, candidate.get("description") or "",
             )
+        description_title = title
+        original_fit = source_packaging.fit_headline(source_title, category)
+        if (not source_packaging.usable_source_headline(original_fit)
+                and recovered_publication_title(candidate) != source_title):
+            # Recovering the title must not turn the only useful editorial
+            # sentence into an empty description.
+            description_title = original_fit or source_packaging.programme_label(source_title, category) or "ویدیوی فوتبالی"
         description, basis = source_packaging.authored_description(
-            draft, description_source, title, source_title, source_url or "", description,
+            draft, description_source, description_title, source_title, source_url or "", description,
             allow_source_headline=instagram or exact_website or long_source_fallback,
         )
         if description_trace is not None:
@@ -1067,7 +1087,7 @@ def repair_official_thumbnail(video_id):
 def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
                       match_context: dict | None = None, *, description_source: str | None = None,
-                      write_title: bool = False) -> dict:
+                      write_title: bool = False, rescue_title: bool = False) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1081,6 +1101,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                         kwargs["description_source"] = description_source
                     if "write_title" in sig.parameters:
                         kwargs["write_title"] = write_title
+                    if "rescue_title" in sig.parameters:
+                        kwargs["rescue_title"] = rescue_title
                     return fn(title, desc, category, is_short, **kwargs)
                 if len(sig.parameters) >= 4:
                     return fn(title, desc, category, is_short)
@@ -1528,8 +1550,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         }
     source_title, source_description = publication_source_title(candidate), candidate.get("description") or ""
     repaired_headline = False
-    if approved_instagram:
-        clean_headline = source_packaging.instagram_useful_headline(source_title, source_description)
+    if approved_instagram or route == "trusted_show" or source_id.startswith("footballi:"):
+        clean_headline = recovered_publication_title(candidate)
         repaired_headline = clean_headline != source_title
         source_title = clean_headline
     fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
@@ -1549,14 +1571,16 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                   or source_description)
     if arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
-                                           packaging_arm=arm, description_source=description_source) or fallback
+                                           packaging_arm=arm, description_source=description_source,
+                                           rescue_title=repaired_headline) or fallback
     else:
         seo_category = title_category
         if seo_category != "POSHTE_KHAT" and footballi_show(candidate) == "POSHTE_KHAT":
             seo_category = "POSHTE_KHAT"
         seo = call_generate_seo(source_title, editorial_description or source_description, seo_category, is_short,
                                 learning_context=style, match_context=match_context,
-                                description_source=description_source, write_title=approved_instagram)
+                                description_source=description_source, write_title=approved_instagram,
+                                rescue_title=repaired_headline)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
@@ -1697,6 +1721,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
     print(f"[DESCRIPTION] basis={description_trace.get('basis', 'existing')} "
           f"contract={source_packaging.DESCRIPTION_PROMPT_VERSION}")
+    if not source_packaging.usable_source_headline(final_title):
+        print("[TITLE] basis=generic_fallback reason=no_safe_complete_source_title")
+    elif repaired_headline:
+        print("[TITLE] basis=recovered_source_title")
     print(f"[UPLOAD] Publishing {cat} ({'priority' if priority_summary else fmt} | Score: {candidate.get('ai_score', 6)}/10): {final_title}")
 
     title_style = None if final_title != baseline_title else seo.get("title_style")

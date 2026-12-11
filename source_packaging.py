@@ -116,6 +116,37 @@ _REEL_RELATIVE_RISK = re.compile(
     r"\bنمی[‌ ]|(?:در صورت|به شرط)|[：:]"
 )
 _REEL_ANAPHORA = re.compile(r"\b(?:آن|این|همان|او|وی|خود|لحظه|آنها|آن‌ها|ایشان)\b")
+_ATTRIBUTED_SENTENCE = re.compile(
+    r"(?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){0,4}) "
+    r"(?P<verb>معتقد است|می[‌ ]گوید|گفت|توضیح داد|عنوان کرد|اظهار کرد)(?: که)? (?P<claim>.+)"
+)
+_TITLE_COMPLETE_END = re.compile(
+    r"\b(?:است|نیست|بود|نبود|شد|نشد|شدند|کرد|کردند|نکرد|داد|دادند|نداد|گفت|گفتند|نگفت|"
+    r"دارد|ندارد|داشت|داشتند|آمد|رفت|رفتند|گرفت|گرفتند|زد|زدند|برد|بردند|باخت|باختند|"
+    r"می[‌ ](?:شود|شوند|گوید|کند|کنند|رسد|رسند)|نمی[‌ ](?:شود|شوند|کند|کنند))$"
+)
+_TITLE_FOLLOWUP_RISK = re.compile(
+    r"\b(?:اما|ولی|البته|بلکه|شاید|اگر|فقط|تنها|هنوز|بعدها|طنز|شوخی|تکذیب|تصحیح|"
+    r"منظور|شایعه|ادعا|گمانه|تناقض|اشتباه|نادرست|دروغ|کمتر|حداکثر|حداقل|برخی|بعضی)\b|"
+    r"به شرط|در صورت|با این حال|در حالی که|برخلاف|نمی[‌ ]|(?:نکرد|نبود|ندارد|نشد|نیست)\b"
+)
+_TITLE_BACKGROUND_END = re.compile(
+    r"(?:بازی کرده (?:است|بود)|حضور داشته (?:است|بود)|سابقه .+ دارد|"
+    r"حضور داشت|برگزار شد|ضبط شد|منتشر شد|انجام شد|ادامه یافت|شرکت کرد)$"
+)
+_TITLE_EDITORIAL_PREFIX = re.compile(
+    r"^(?:نشست خبری|کنفرانس خبری|گفت[‌ ]?و[‌ ]?گو|گفتگو|مصاحبه|حواشی|دیدار|"
+    r"ملاقات|تمرین|واکنش|اظهارات|صحبت[‌ ]های|گزارش)\s+\S"
+)
+RESCUED_TITLE_PROMPT = """
+For a recovered source title, also return a written_title string if you can
+write a clearer complete Persian title within 100 characters from title_source_fact.
+Keep the same names, entities, numbers, quoted claims, comparison direction,
+negation and uncertainty. You may use a complete source sentence, remove only
+terminal punctuation, or rephrase an explicit attribution: X معتقد است که Y
+can become به اعتقاد X، Y or نظر X: Y. X گفت Y can become X: Y.
+Do not infer facts, add hype, or cut a claim halfway. Return "" if unsure.
+"""
 _TAGS_LINKS_MENTIONS = re.compile(r"https?://\S+|www\.\S+|[#@][\w\u200c]+", re.I)
 _SOURCE_LABEL = re.compile(
     r"^[ \t]*(?:توضیح(?:ات)?\s+منبع|توضیح(?:ات)?|منبع|کپشن|description|source)\s*[:：][ \t]*", re.I | re.M,
@@ -192,12 +223,126 @@ def meaningful_source_headline(title):
             }))
 
 
+def usable_source_headline(title):
+    return meaningful_source_headline(title) and readable_headline(title) and not _PROMOTION.search(title)
+
+
 def instagram_headline_without_separator(title):
     headline = title.rstrip()
     if headline.endswith((":", "：")):
         clean = headline.rstrip(":： ").rstrip()
         if meaningful_source_headline(clean) and readable_headline(clean) and not contains_source_instruction(clean):
             return clean
+    return title
+
+
+def title_source_rewrites(title):
+    """Conservative equivalences for a verified, complete source statement."""
+    base = title.strip()
+    options = [base, base.rstrip(".!")]
+    match = _ATTRIBUTED_SENTENCE.fullmatch(base.rstrip(".!"))
+    if match:
+        speaker, verb, claim = (match[key] for key in ("speaker", "verb", "claim"))
+        if verb == "معتقد است":
+            options.extend((f"به اعتقاد {speaker}، {claim}", f"نظر {speaker}: {claim}"))
+        elif verb in {"گفت", "می‌گوید", "می گوید"}:
+            options.append(f"{speaker}: {claim}")
+    return tuple(dict.fromkeys(options))
+
+
+def validate_rescued_title(draft, source_fact):
+    if not isinstance(draft, str) or not readable_headline(draft):
+        return ""
+    return draft if draft in title_source_rewrites(source_fact) else ""
+
+
+def _complete_title_clause(text):
+    if (not meaningful_source_headline(text) or _PROMOTION.search(text)
+            or _PROSE_INSTRUCTIONS_FOR_TITLE.search(text)
+            or text.endswith(("...", "…"))
+            or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in text)):
+        return False
+    plain = text.rstrip(".!؟?").strip()
+    if (plain.count("«") != plain.count("»") or plain.count('"') % 2
+            or plain.split()[-1] in _INCOMPLETE_END):
+        return False
+    return bool(_TITLE_COMPLETE_END.search(plain.rstrip("»\"")) or _TITLE_EDITORIAL_PREFIX.search(plain))
+
+
+_PROSE_INSTRUCTIONS_FOR_TITLE = re.compile(r"https?://|www\.|[#@<>]|[{}\[\]]")
+
+
+def _independent_title_background(title, rest):
+    """Allow a separate contextual sentence, never a continuation or caveat."""
+    attribution = _ATTRIBUTED_SENTENCE.fullmatch(title.rstrip(".!؟?"))
+    starts = ["این مسابقه", "این دیدار", "این تمرین", "این نشست", "این مصاحبه", "این ویدیو",
+              "این رقابت", "این بازی", "این گفت‌وگو", "این برنامه", "این گزارش", "در ادامه"]
+    if attribution:
+        person = attribution["speaker"]
+        starts.extend((person, person.split()[-1], "او", "وی"))
+    elif speaker := _HEADLINE_SPEAKER.fullmatch(title.rstrip(".!؟?")):
+        person = speaker["name"]
+        starts.extend((person, person.split()[-1], "او", "وی"))
+    else:
+        starts.append(" ".join(title.split()[:2]))
+    return all(
+        sentence.endswith(".") and not _TITLE_FOLLOWUP_RISK.search(sentence)
+        and not _UNSAFE_CUT.search(sentence) and not _QUALIFIED.search(sentence)
+        and any(sentence.startswith(start + " ") for start in starts)
+        and bool(_TITLE_BACKGROUND_END.search(sentence.rstrip(".")))
+        for sentence in rest
+    )
+
+
+def complete_source_headline(text):
+    """Select a complete supported statement, with all of its factual qualifiers."""
+    sentences = _SENTENCE.split(text.strip())
+    first = sentences[0]
+    if not _complete_title_clause(first):
+        return ""
+    if len(sentences) > 1 and not _independent_title_background(first, sentences[1:]):
+        return ""
+    return next((candidate for candidate in title_source_rewrites(first) if readable_headline(candidate)), "")
+
+
+def recover_source_headline(title, caption, *, instagram=False):
+    """Recover an official heading without substituting unverified caption details."""
+    title = instagram_headline_without_separator(title)
+    if usable_source_headline(title):
+        return title
+    if (len(title) + len(caption) > 4500 or contains_source_instruction(title + "\n" + caption)
+            or _PROSE_INSTRUCTION.search(title + "\n" + caption) or _conflicting_scores(title, caption)):
+        return title
+    caption_title = instagram_headline_without_separator(instagram_caption_headline(caption))
+    if (instagram and meaningful_source_headline(title) and not _PROMOTION.search(title)
+            and caption_title != title):
+        return title
+    caption_lines = list(description_lines(caption))
+    if instagram and any(_TITLE_FOLLOWUP_RISK.search(line) for line in caption_lines[1:]):
+        return title
+    for heading in dict.fromkeys((title, caption_title)):
+        if heading:
+            recovered = complete_source_headline(heading) or (instagram_compact_headline(heading) if instagram else "")
+            if recovered:
+                return recovered
+    # A standalone marked editorial paragraph can carry another verified topic
+    # when the headline is only a placeholder or cannot safely be shortened.
+    if caption and not _TITLE_FOLLOWUP_RISK.search(caption):
+        placeholder = not meaningful_source_headline(title) or _PROMOTION.search(title)
+        for block in re.split(r"\r?\n[ \t]*\r?\n", caption):
+            lines = list(description_lines(block))
+            raw = block.lstrip()
+            if raw.startswith(_DIALOGUE_MARKERS):
+                break
+            if len(lines) == 1 and (raw.startswith("📝") or placeholder):
+                if recovered := complete_source_headline(lines[0]):
+                    return recovered
+    # Preserve the earlier verified short-caption fallback for name/topic
+    # labels even if they are not complete sentences.
+    if (not meaningful_source_headline(title) and meaningful_source_headline(caption_title)
+            and readable_headline(caption_title) and not _PROMOTION.search(caption_title)
+            and not re.search(r'[!«»"]|\b(?:گفتم|می‌گویم)\b', caption_title)):
+        return caption_title
     return title
 
 
@@ -228,23 +373,7 @@ def instagram_compact_headline(headline):
 
 
 def instagram_useful_headline(title, caption):
-    title = instagram_headline_without_separator(title)
-    if meaningful_source_headline(title) and readable_headline(title):
-        return title
-    caption_title = instagram_headline_without_separator(instagram_caption_headline(caption))
-    if meaningful_source_headline(title) and caption_title != title:
-        return title
-    # Only shorten the verified caption headline (or recover a placeholder).
-    if not meaningful_source_headline(title) or caption_title == title:
-        if not contains_source_instruction(caption) and not _PROSE_INSTRUCTION.search(caption):
-            compact = instagram_compact_headline(caption_title)
-            if compact:
-                return compact
-    if (meaningful_source_headline(caption_title) and readable_headline(caption_title)
-            and not contains_source_instruction(caption) and not _PROSE_INSTRUCTION.search(caption)
-            and not re.search(r'[!«»"]|\b(?:گفتم|می‌گویم)\b', caption_title)):
-        return caption_title
-    return title
+    return recover_source_headline(title, caption, instagram=True)
 
 
 def reaction_title_facts(headline):
