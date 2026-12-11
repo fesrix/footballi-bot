@@ -520,14 +520,15 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
     if description_source is not None:
-        if (telegram.source_id(candidate).startswith("instagram:")
-                and source_packaging.instagram_headline_without_separator(source_title) != source_title):
+        source_id = telegram.source_id(candidate)
+        instagram = source_id.startswith("instagram:")
+        if instagram and source_packaging.instagram_headline_without_separator(source_title) != source_title:
             description = source_packaging.preserve_instagram_caption_hashtags(
                 description, candidate.get("description") or "",
             )
         description = source_packaging.authored_description(
             seo.get("description_draft"), description_source, title, source_title, source_url or "", description,
-            allow_source_headline=bool(candidate.get("exact_mp4") and telegram.source_id(candidate).startswith("footballi:")),
+            allow_source_headline=instagram or bool(candidate.get("exact_mp4") and source_id.startswith("footballi:")),
         )
         if marker:
             description += "\n\n" + marker
@@ -1525,8 +1526,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
             description_source = editorial_description or source_description
         elif approved_instagram:
-            description_source = (source_packaging.instagram_reaction_context(source_title, source_description)
-                                  if repaired_headline else "") or source_description
+            reaction_context = (source_packaging.instagram_reaction_context(source_title, source_description)
+                                if repaired_headline else "")
+            description_source = (reaction_context
+                                  or source_packaging.instagram_editorial_context(source_title, source_description)
+                                  or source_description)
     if arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
                                            packaging_arm=arm) or fallback
