@@ -38,8 +38,10 @@ order of facts and wording of names, teams, numbers, attribution, negation and
 uncertainty. You may use equivalent wording such as پیش از for قبل از,
 دربارهٔ for در مورد, or توضیحاتی ارائه کرد for توضیح داد.
 For a source fragment like بخش دوم نشست خبری … you
-may write این ویدیو بخش دوم نشست خبری … است. Leave prose empty when in
-doubt. Do not include labels, generic promotion, links, hashtags or quotations.
+may write این ویدیو بخش دوم نشست خبری … است. For an editorial lead such
+as صحبت‌های … or نشست خبری …, you may write این ویدیو شامل … است.
+Keep the complete source phrase inside the sentence. Leave prose empty when
+in doubt. Do not include labels, generic promotion, links, hashtags or quotations.
 """
 
 REACTION_TITLE_PROMPT = """
@@ -94,7 +96,8 @@ _SOURCE_LABEL = re.compile(
 _PROMOTION = re.compile(
     r"تماشا\s*(?:کنید|بفرمایید)|مشاهده\s*(?:کنید|می\s*کنید|می‌کنید)|"
     r"(?:کلیک|دنبال|سابسکرایب)\s*کنید|^(?:ویدیو(?:یی)?|گزارش(?:ی)?|کلیپ(?:ی)?)\s+"
-    r"(?:جالب|دیدنی|جذاب|تماشایی)|با فوتبالی همراه باشید", re.I
+    r"(?:جالب|دیدنی|جذاب|تماشایی)|با فوتبالی همراه باشید|"
+    r"(?:در (?:سایت|اپلیکیشن) فوتبالی|در لینک بیو|در لینک بایو)\s*(?:ببینید|بخوانید|موجود است)", re.I
 )
 _PROSE_INSTRUCTION = re.compile(
     r"\b(?:ignore|prompt|instructions?|write|output|return)\b|"
@@ -102,7 +105,18 @@ _PROSE_INSTRUCTION = re.compile(
 )
 _PROSE_UNSAFE = re.compile(r"""[<>{}\[\]#@:/\\؛;=«»"'“”!?؟…]|\.\.|(?<=[a-z0-9])\.(?=[a-z])|[\u202a-\u202e\u2066-\u2069]""", re.I)
 _SEGMENT = re.compile(r"^بخش (?:اول|دوم|سوم|چهارم|نخست|پایانی) (?:نشست|کنفرانس|مصاحبه|گفت)")
-_SENTENCE_END = re.compile(r"\b(?:است|بود|شد|نشد|کرد|نکرد|داد|نداد|دارد|ندارد|گفت|نگفت|یافت|رسید)$")
+_EDITORIAL_LEAD = re.compile(
+    r"^(?:صحبت[ ‌]های|اظهارات|گفته[ ‌]های|مصاحبه(?:[ ‌]ی)?|گفت[‌ ]?و[‌ ]?گو(?:ی)?|"
+    r"نشست خبری|کنفرانس خبری|واکنش|گزارش|حواشی)\s+\S"
+)
+_CREDIT_ONLY = re.compile(
+    r"^(?:منبع (?:این )?ویدیو[، :]+(?:صفحه|سایت|وب[‌ -]?سایت|اینستاگرام|فوتبالی)\S*(?: [^\s.]+){0,6}"
+    r"|این ویدیو در کانال فوتبالی منتشر می[‌ ]شود)\.?$"
+)
+_SENTENCE_END = re.compile(
+    r"\b(?:است|نیست|بود|نبود|شد|نشد|شود|نشود|کرد|نکرد|کند|نکند|داد|نداد|دهد|ندهد|"
+    r"دارد|ندارد|گفت|نگفت|گوید|نگوید|گرفت|نگرفت|گیرد|یافت|رسید|نرسید)$"
+)
 _DEPENDENT = re.compile(
     r"^(?:او|وی|ایشان|آن‌ها|آنها|اما|ولی|البته|همچنین)(?:\s|،)|"
     r"به گفته|به نقل|به ادعا|شایع|گمانه|احتمال|اگر|مشروط|هنوز|تأیید نشد|تایید نشد|"
@@ -128,7 +142,7 @@ def instagram_caption_headline(caption):
     return next(description_lines(caption), "")
 
 
-def meaningful_instagram_headline(title):
+def meaningful_source_headline(title):
     terms = words(title)
     return (len(terms) >= 2 and bool(re.search(r"[آ-ی]", title))
             and bool(set(terms) - {
@@ -142,17 +156,17 @@ def instagram_headline_without_separator(title):
     headline = title.rstrip()
     if headline.endswith((":", "：")):
         clean = headline.rstrip(":： ").rstrip()
-        if meaningful_instagram_headline(clean) and readable_headline(clean) and not contains_source_instruction(clean):
+        if meaningful_source_headline(clean) and readable_headline(clean) and not contains_source_instruction(clean):
             return clean
     return title
 
 
 def instagram_useful_headline(title, caption):
     title = instagram_headline_without_separator(title)
-    if meaningful_instagram_headline(title):
+    if meaningful_source_headline(title):
         return title
     caption_title = instagram_headline_without_separator(instagram_caption_headline(caption))
-    if (meaningful_instagram_headline(caption_title) and readable_headline(caption_title)
+    if (meaningful_source_headline(caption_title) and readable_headline(caption_title)
             and not contains_source_instruction(caption) and not _PROSE_INSTRUCTION.search(caption)
             and not re.search(r'[!«»"]|\b(?:گفتم|می‌گویم)\b', caption_title)):
         return caption_title
@@ -269,10 +283,26 @@ def _new_detail(text, title):
     return len(pilot.description_terms(_prose_key(text)) - pilot.description_terms(_prose_key(title))) >= 2
 
 
-def _segment_sentence(fact):
-    if _SEGMENT.match(fact) and "." not in fact and not _SENTENCE_END.search(fact):
+def _editorial_sentence(fact):
+    if ("." in fact or _PROSE_UNSAFE.search(fact) or _SENTENCE_END.search(fact)
+            or _DEPENDENT.search(fact) or fact.endswith(("،", "|")) or fact.split()[-1] in _INCOMPLETE_END):
+        return ""
+    if _SEGMENT.match(fact):
         return f"این ویدیو {fact} است."
+    if _EDITORIAL_LEAD.match(fact):
+        return f"این ویدیو شامل {fact} است."
     return ""
+
+
+def _conflicting_scores(source_title, description):
+    return len(set(_SCORE.findall(_prose_key(source_title + " " + description)))) > 1
+
+
+def _clean_editorial_line(line):
+    line = _SOURCE_LABEL.sub("", line)
+    line = re.sub(r"\bرقبابت(?=[‌ ]+های\b)", "رقابت", line)
+    line = re.sub(r"\b(صحبت|گفته|رقابت) های\b", r"\1‌های", line)
+    return re.sub(r"\bکشتی گیر\b", "کشتی‌گیر", line)
 
 
 def description_facts(description, source_title):
@@ -280,9 +310,9 @@ def description_facts(description, source_title):
     if (not description or len(description) > 4000 or contains_source_instruction(description)
             or _PROSE_INSTRUCTION.search(description)):
         return []
-    if len(set(_SCORE.findall(_prose_key(source_title + " " + description)))) > 1:
+    if _conflicting_scores(source_title, description):
         return []
-    lines = [_SOURCE_LABEL.sub("", line) for line in description_lines(description)]
+    lines = [_clean_editorial_line(line) for line in description_lines(description)]
     text = " ".join(lines)
     text = " ".join(text.split())
     if not text:
@@ -294,6 +324,7 @@ def description_facts(description, source_title):
     return [sentence for sentence in sentences[:6]
             if 0 < len(sentence) <= 220 and not _PROSE_UNSAFE.search(sentence)
             and not _PROMOTION.search(sentence) and not _SOURCE_LABEL.match(sentence)
+            and not _CREDIT_ONLY.fullmatch(sentence)
             and len(pilot.description_terms(sentence)) >= 3]
 
 
@@ -316,7 +347,7 @@ def validate_description_draft(draft, facts, title):
         for fact in facts:
             count = len(_SENTENCE.split(fact))
             passage = " ".join(sentences[position:position + count])
-            framed = _segment_sentence(fact)
+            framed = _editorial_sentence(fact)
             if (position + count <= len(sentences)
                     and _prose_key(passage) == _prose_key(framed or fact)
                     and _new_detail(fact, title)):
@@ -328,17 +359,44 @@ def validate_description_draft(draft, facts, title):
     return draft
 
 
-def authored_description(draft, description, title, source_title, source_url, metadata_description):
+def _source_editorial_prose(facts, title):
+    sentences = []
+    for fact in facts:
+        if not _new_detail(fact, title):
+            continue
+        prose = (fact.rstrip(".") + "." if fact.endswith(".") or _SENTENCE_END.search(fact)
+                 else _editorial_sentence(fact))
+        if not prose:
+            continue
+        combined = [*sentences, *_SENTENCE.split(prose)]
+        if len(combined) <= 2 and len(" ".join(combined)) <= 320:
+            sentences = combined
+            title += " " + fact
+    return " ".join(sentences)
+
+
+def _source_headline_prose(headline, description):
+    if (_conflicting_scores(headline, description) or contains_source_instruction(headline)
+            or _PROSE_INSTRUCTION.search(headline) or _PROMOTION.search(headline)
+            or not meaningful_source_headline(headline) or _CREDIT_ONLY.fullmatch(headline)
+            or not 0 < len(headline) <= 170 or re.search(r"[<>#@\r\n\\]|https?://|www\.", headline)
+            or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in headline)
+            or headline.rstrip().endswith((":", "：", "،", "…", "...", "|", "–", "—"))):
+        return ""
+    cleaned = pilot.clean(headline)
+    if framed := _editorial_sentence(cleaned):
+        return framed
+    # Keep quoted statements and questions attributed to the official headline.
+    # Do not convert them into claims made by the bot.
+    return f"فوتبالی این ویدیو را با این عنوان منتشر کرده است: {cleaned}"
+
+
+def authored_description(draft, description, title, source_title, source_url, metadata_description,
+                         *, allow_source_headline=False):
     facts = description_facts(description, source_title)
-    prose = validate_description_draft(draft, facts, title)
-    if not prose:
-        for fact in facts:
-            if not _new_detail(fact, title):
-                continue
-            prose = (fact.rstrip(".") + "." if fact.endswith(".") or _SENTENCE_END.search(fact)
-                     else _segment_sentence(fact))
-            if prose:
-                break
+    prose = validate_description_draft(draft, facts, title) or _source_editorial_prose(facts, title)
+    if not prose and allow_source_headline:
+        prose = _source_headline_prose(source_title, description)
     hashtags = "\n".join(line for line in metadata_description.splitlines()
                          if re.fullmatch(r"(?:#[\w\u200c]+[ \t]*)+", line))
     return "\n\n".join(part for part in (prose or _neutral_description(source_url), hashtags) if part)
