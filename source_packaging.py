@@ -97,7 +97,8 @@ _PROMOTION = re.compile(
     r"تماشا\s*(?:کنید|بفرمایید)|مشاهده\s*(?:کنید|می\s*کنید|می‌کنید)|"
     r"(?:کلیک|دنبال|سابسکرایب)\s*کنید|^(?:ویدیو(?:یی)?|گزارش(?:ی)?|کلیپ(?:ی)?)\s+"
     r"(?:جالب|دیدنی|جذاب|تماشایی)|با فوتبالی همراه باشید|"
-    r"(?:در (?:سایت|اپلیکیشن) فوتبالی|در لینک بیو|در لینک بایو)\s*(?:ببینید|بخوانید|موجود است)", re.I
+    r"(?:در (?:سایت|اپلیکیشن) فوتبالی|در لینک بیو|در لینک بایو)\s*(?:ببینید|بخوانید|موجود است)|"
+    r"نزدیک[‌ ]*تر از نیمکت تیم[‌ ]*ها به زمین مسابقه[،,]?\s+با سایت و وید[یئ]و[‌ ]*های فوتبالی", re.I
 )
 _PROSE_INSTRUCTION = re.compile(
     r"\b(?:ignore|prompt|instructions?|write|output|return)\b|"
@@ -437,6 +438,7 @@ def _source_headline_prose(headline, description):
             or headline.rstrip().endswith((":", "：", "،", "…", "...", "|", "–", "—"))):
         return ""
     cleaned = pilot.clean(headline)
+    cleaned = re.sub(r"\bگفت(?:[‌ ]+و[‌ ]+)?گو\b", "گفت‌وگو", cleaned)
     if framed := _editorial_sentence(cleaned):
         return framed
     # Keep quoted statements and questions attributed to the official headline.
