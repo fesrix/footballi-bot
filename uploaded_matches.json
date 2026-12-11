@@ -62483,7 +62483,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T16:01:28.417796+00:00",
+    "finished_at": "2026-12-11T19:33:58.416116+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -62506,6 +62506,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 160,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 317,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796987342.340885,
@@ -62706,71 +62724,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgzoYDuJ7GliVDBVRYJ4AaABAg": {
-        "parent": "UgzoYDuJ7GliVDBVRYJ4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "8df475d547a95edf74a60e5040f96e1c15a3bd42504aa1b49afb97e0e2be02cf",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889415
-      },
-      "UgyaWHbpjBGD3e1Jajp4AaABAg": {
-        "parent": "UgyaWHbpjBGD3e1Jajp4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "18f7ad4e97095ee9d9af093040cd1e26f31e6488f2cd87a7c3b04d4b4fefc6b5",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889518
-      },
-      "UgzuXIXs1fjg4LG65dJ4AaABAg": {
-        "parent": "UgzuXIXs1fjg4LG65dJ4AaABAg",
-        "video": "3GEG2-sQu6g",
-        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889735
-      },
-      "Ugy0ZNYJUWGy2kTsc2l4AaABAg": {
-        "parent": "Ugy0ZNYJUWGy2kTsc2l4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "563ebc7b2f4f3764ab2d370112bc257200a89c759efc99dbadb56db461dde698",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889802
-      },
-      "Ugy5tLefbp8qMDZszTZ4AaABAg": {
-        "parent": "Ugy5tLefbp8qMDZszTZ4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "5f1107f1369d9848d5f488cfd334735070c69a17915d0f181401d3b8f0a47c28",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889837
-      },
-      "UgyeYk2KJUEXGLXft4x4AaABAg": {
-        "parent": "UgyeYk2KJUEXGLXft4x4AaABAg",
-        "video": "olSWJeQXp6s",
-        "hash": "f7355cce9aeecc13201667957112bb195a534a04cf4cd983726036c1a4ff9b86",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889868
-      },
-      "UgwTgdSzQwUZ0nF4H554AaABAg": {
-        "parent": "UgwTgdSzQwUZ0nF4H554AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "2ca4dd27f3818008751f05d2c2722a48d9b304ff757c0526267f7341e4e73e46",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797003412.3889894
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -82008,41 +81962,148 @@
         "reply_id": "Ugw0jm9OXD7HiAqwhTh4AaABAg.AeHWf5X8UVuAeH_6A3_cfH",
         "video": "NZlVvEELNRE",
         "reply_basis": "conversation"
+      },
+      "UgzoYDuJ7GliVDBVRYJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "8df475d547a95edf74a60e5040f96e1c15a3bd42504aa1b49afb97e0e2be02cf",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzuXIXs1fjg4LG65dJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy0ZNYJUWGy2kTsc2l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "563ebc7b2f4f3764ab2d370112bc257200a89c759efc99dbadb56db461dde698",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy5tLefbp8qMDZszTZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5f1107f1369d9848d5f488cfd334735070c69a17915d0f181401d3b8f0a47c28",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyeYk2KJUEXGLXft4x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "f7355cce9aeecc13201667957112bb195a534a04cf4cd983726036c1a4ff9b86",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwTgdSzQwUZ0nF4H554AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "2ca4dd27f3818008751f05d2c2722a48d9b304ff757c0526267f7341e4e73e46",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx0dJzsBIWfqaGt9zV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4e54306f170a9e8abeb61871373e9130255eecb6c3a4f73045802c9519c6f6bf",
+        "reviewed_at": 1797005050,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz5rgZNGOoyIdgUoY14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "150d16eae6cf581c4e734dd6d0ab03908a921be5093a67f7e5309e0750b974fe",
+        "reviewed_at": 1797005052,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyaWHbpjBGD3e1Jajp4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "18f7ad4e97095ee9d9af093040cd1e26f31e6488f2cd87a7c3b04d4b4fefc6b5",
+        "reviewed_at": 1797005053,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw_YwPNfcwIVuFmmSN4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "faa8359f9092f219e7f5280f133e50dc2ff0362a22ed940f7b398a3284a27cc5",
+        "reviewed_at": 1797005054,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugw_YwPNfcwIVuFmmSN4AaABAg.AeHbpK4XJ8PAeHcEiUgo7b",
+        "video": "f0Xppw6trME",
+        "reply_basis": "conversation"
+      },
+      "UgyrLljZMHhVIuHOlUF4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "79f5cdb3d5b39de1002d9d168c6781c4b131e600e408b71993688fe987704f7b",
+        "reviewed_at": 1797005054,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxmDPOdBfT5Qg0cCad4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "f0ac0ace017fe846b2ff988d80e089c88d2fc8efd526192722a28809ff17ec38",
+        "reviewed_at": 1797005055,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyG72Yy2D_84oPfIVl4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "2c6bf55dbc8e6ff6f36ce38fc242b324e4716ee950c8b459f1d68c4ab46ca527",
+        "reviewed_at": 1797005056,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 178,
-      "write": 700,
-      "moderation_write": 350
+      "read": 194,
+      "write": 950,
+      "moderation_write": 550
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 6,
+      "reviewed": 13,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 8,
       "replied": 1,
-      "deleted": 0,
+      "deleted": 4,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 7,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 178,
-      "write_units": 700,
-      "moderation_write_units": 350
+      "read_units": 194,
+      "write_units": 950,
+      "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUUxRVp6Uk5SR2Q0VG5wbmVrNVVUWE5OVkdNMVRtcEZkMDlFWjNkUFJFVXpUMFJOTVUxNWQybFdWMlEwWWxoRk5GUkZXWFJZTUVvMVZUQm9ibFJZU25GTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RHTlVhRTFTYVRGbVVXNXNWRk5IWkU1amJXOTRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998335,
+  "last_successful_run_slot": 998336,
   "footballi_recent_publications": {
     "1081346": 1797004883.875505,
     "1081345": 1797004883.875505,
@@ -101550,18 +101611,17 @@
         "generation": 1,
         "sha256": "1521e47254c0895dbd69176d95d57aa85878caf05e5e40b0e2721ebe11914a80",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی امیرحسین زارع مقابل مرتضی جانمحمد زاده؛ قهرمانی بانک شهر در فینال لیگ برتر کشتی آزاد\nhttps://footballi.net/video/1081336/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%B1%D8%B9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B1%D8%AA%D8%B6%DB%8C-%D8%AC%D8%A7%D9%86%D9%85%D8%AD%D9%85%D8%AF-%D8%B2%D8%A7%D8%AF%D9%87-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 443 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی امیرحسین زارع مقابل مرتضی جانمحمد زاده؛ قهرمانی بانک شهر در فینال لیگ برتر کشتی آزاد\nhttps://footballi.net/video/1081336/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%B2%D8%A7%D8%B1%D8%B9-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B1%D8%AA%D8%B6%DB%8C-%D8%AC%D8%A7%D9%86%D9%85%D8%AD%D9%85%D8%AF-%D8%B2%D8%A7%D8%AF%D9%87-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 443 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1369
       }
     },
     "updated_at": 1797004855.2661123,
     "keyboard_codes": [
-      "858F8BC2E070",
-      "7A337AF16A6A",
-      "58E8550C26B9"
+      "16E314195C70"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
