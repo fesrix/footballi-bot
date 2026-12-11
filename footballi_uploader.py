@@ -515,11 +515,13 @@ def format_source_description(description, source_url):
 
 
 def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
-                            long_source_fallback=False):
+                            long_source_fallback=False, description_trace=None):
     source_title = publication_source_title(candidate)
     title = format_upload_title(seo.get("title", source_title), candidate, category)
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
+    if description_trace is not None:
+        description_trace["basis"] = "existing"
     source_id = telegram.source_id(candidate)
     instagram = source_id.startswith("instagram:")
     exact_website = candidate.get("exact_mp4") and source_id.startswith("footballi:")
@@ -537,10 +539,12 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
             description = source_packaging.preserve_instagram_caption_hashtags(
                 description, candidate.get("description") or "",
             )
-        description = source_packaging.authored_description(
+        description, basis = source_packaging.authored_description(
             draft, description_source, title, source_title, source_url or "", description,
             allow_source_headline=instagram or exact_website or long_source_fallback,
         )
+        if description_trace is not None:
+            description_trace["basis"] = basis
         if marker:
             description += "\n\n" + marker
         return {"title": title, "description": format_source_description(description, source_url), "tags": tags}
@@ -1529,7 +1533,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     editorial_description = (candidate.get("source_editorial_description")
                              if candidate.get("exact_mp4") and source_id.startswith("footballi:") else None)
     description_source = None
-    if arm != "treatment" and not trial_arm and route != "manual_link":
+    if not trial_arm and route != "manual_link":
         if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
             description_source = editorial_description or source_description
         elif approved_instagram:
@@ -1540,7 +1544,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                   or source_description)
     if arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
-                                           packaging_arm=arm) or fallback
+                                           packaging_arm=arm, description_source=description_source) or fallback
     else:
         seo_category = title_category
         if seo_category != "POSHTE_KHAT" and footballi_show(candidate) == "POSHTE_KHAT":
@@ -1553,8 +1557,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
                             and route in {"telegram_review", "trusted_show", "manual_link"})
     description_options = {"description_source": description_source} if description_source is not None else {}
+    description_trace = {}
     metadata = format_publish_metadata(
         seo, candidate, title_category, source_url, marker, long_source_fallback=long_source_fallback,
+        description_trace=description_trace,
         **description_options,
     )
     if description_options and seo.get("description_draft") and (
@@ -1564,6 +1570,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         metadata = format_publish_metadata(
             {**seo, "description_draft": ""}, candidate, title_category, source_url, marker, **description_options,
             long_source_fallback=long_source_fallback,
+            description_trace=description_trace,
         )
     if originals.originals_only() or approval_card:
         approvals = telegram.approvals_for(state)
@@ -1578,6 +1585,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     seo, candidate, title_category, source_url, marker,
                     description_source=None if source_conflict else description_source,
                     long_source_fallback=long_source_fallback and not source_conflict,
+                    description_trace=description_trace,
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
@@ -1644,6 +1652,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             else:
                 final_desc = proposed
                 trial_outcome = "applied"
+                description_trace["basis"] = "trial_source_context"
 
     if (not source_packaging.readable_headline(final_title)
             or source_packaging.clipped_source_prefix(final_title, source_title)
@@ -1681,6 +1690,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         _, state_key = packaging_pilot.PILOT_SETTINGS[trial]
         state.setdefault(state_key, list(roster))
 
+    print(f"[DESCRIPTION] basis={description_trace.get('basis', 'existing')} "
+          f"contract={source_packaging.DESCRIPTION_PROMPT_VERSION}")
     print(f"[UPLOAD] Publishing {cat} ({'priority' if priority_summary else fmt} | Score: {candidate.get('ai_score', 6)}/10): {final_title}")
 
     title_style = None if final_title != baseline_title else seo.get("title_style")

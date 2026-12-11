@@ -158,16 +158,26 @@ class LargeMediaQueueTests(unittest.TestCase):
         promo = "نزدیک‌تر از نیمکت تیم‌ها به زمین مسابقه، با سایت و ویدیوهای فوتبالی | اختصاصی,سپیدار,نوید نمونه"
         official = "نوید نمونه درباره برنامه تمرین تیم پایه توضیح داد."
         authored = official.replace("توضیح داد", "توضیحاتی ارائه کرد")
-        for arm, context, selection, expected in (
-            ("treatment", "", {"title": title, "description": ""}, plain),
-            ("treatment", "", None, plain),
-            (None, "", {"title": 0, "context": [], "prose": promo + "."}, plain),
-            (None, official, {"title": 0, "context": [], "prose": authored}, authored),
+        attributed = "نوید نمونه: به مرور زمان بازیکنان سپیدار باتجربه‌تر می‌شوند"
+        verified = "به گفتهٔ نوید نمونه، به مرور زمان بازیکنان سپیدار باتجربه‌تر می‌شوند."
+        safe_fallback = "نوید نمونه می‌گوید به مرور زمان بازیکنان سپیدار باتجربه‌تر می‌شوند."
+        for source_title, arm, context, selection, expected, basis in (
+            (title, "treatment", "", {"title": title, "description": ""}, plain, "source_headline"),
+            (title, "treatment", "", None, plain, "source_headline"),
+            (title, None, "", {"title": 0, "context": [], "prose": promo + "."}, plain, "source_headline"),
+            (title, None, official, {"title": 0, "context": [], "prose": authored}, authored, "ai_verified"),
+            (title, "treatment", official, {"title": title, "description": "", "prose": authored}, authored, "ai_verified"),
+            (attributed, "treatment", "", {"title": attributed, "description": "", "prose": verified},
+             verified, "ai_verified"),
+            (attributed, "treatment", "", {"title": attributed, "description": "",
+                                          "prose": verified.replace("به مرور زمان", "هفته آینده")},
+             safe_fallback, "source_headline"),
+            (attributed, None, "", {"title": 0, "context": [], "prose": verified}, verified, "ai_verified"),
         ):
-            with self.subTest(arm=arm, official=bool(context), provider=selection is not None):
+            with self.subTest(arm=arm, official=bool(context), provider=selection is not None, basis=basis):
                 digest = hashlib.sha256(PAYLOAD).hexdigest()
                 item, _, state = state_with_approval(digest)
-                item.update(url=source, title=title, description=promo, exact_mp4=True,
+                item.update(url=source, title=source_title, description=promo, exact_mp4=True,
                             source_editorial_description=context)
                 card = owner_card(item, digest)
                 state["telegram_review"]["items"] = {key: card}
@@ -184,7 +194,8 @@ class LargeMediaQueueTests(unittest.TestCase):
                     return "complete"
 
                 keys = {"GEMINI_API_KEY": "fixture" if selection is not None else "", "ARVAN_API_KEY": ""}
-                with patch.dict(os.environ, keys), contextlib.redirect_stdout(io.StringIO()), \
+                log = io.StringIO()
+                with patch.dict(os.environ, keys), contextlib.redirect_stdout(log), \
                      patch.object(uploader.ai_seo.requests, "post", return_value=response) as post, \
                      patch.object(uploader.packaging_pilot, "assignment", return_value=arm), \
                      patch.object(large_media, "probe", return_value=large_media.Representation(len(PAYLOAD), ETAG)), \
@@ -202,13 +213,23 @@ class LargeMediaQueueTests(unittest.TestCase):
                 insert.assert_called_once()
                 self.assertEqual(post.call_count, int(selection is not None))
                 snippet = insert.call_args.kwargs["body"]["snippet"]
-                self.assertEqual(snippet["title"], title)
+                self.assertEqual(snippet["title"], source_title)
                 self.assertEqual(snippet["description"].splitlines()[0], expected)
                 self.assertIn("#فوتبالی", snippet["description"])
                 self.assertNotIn("نیمکت", snippet["description"])
                 self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
                 self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + source)
                 self.assertEqual(card["status"], "published")
+                lines = [line for line in log.getvalue().splitlines() if line.startswith("[DESCRIPTION]")]
+                self.assertEqual(lines, [f"[DESCRIPTION] basis={basis} contract=grounded-prose-v2"])
+                if selection is not None:
+                    request = post.call_args.kwargs["json"]
+                    payload = json.loads(request["contents"][0]["parts"][0]["text"])
+                    prompt = request["systemInstruction"]["parts"][0]["text"]
+                    self.assertIn("opening of the YouTube description", prompt)
+                    self.assertEqual(payload["description_facts"], [official] if context else [])
+                    self.assertEqual(bool(payload["description_headline"]), not bool(context))
+                    self.assertNotIn(promo, json.dumps(payload, ensure_ascii=False))
 
     def test_entry_point_checks_approval_hash_and_hands_exact_file_to_normal_upload(self):
         verify_probe, receive_file = large_media.probe, large_media.download
