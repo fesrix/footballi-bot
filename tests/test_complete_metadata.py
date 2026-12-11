@@ -32,10 +32,78 @@ REACTION_CAPTION = (".\n📌 " + REACTION_TITLE + ":\n\n"
                     "#سپیدار#کشتی#کشتی_آزاد")
 REACTION_PROSE = "نوید نمونه می‌گوید در پایان مسابقه گفته است که با وجود بیماری هم می‌تواند برنده شود."
 WRITTEN_REACTION = "نوید نمونه، عضو تیم کشتی سپیدار، به درگیری‌اش با داور نمونه واکنش نشان داد"
+LONG_SPEECH = ("نوید نمونه که در دیدار برگشت لیگ منطقه موفق شد دروازه سپیدار را باز کند، "
+               "از حس و حال آن لحظه خود می‌گوید و البته توصیه ویژه مربی تیم به او برای بازی حساس را بازگو کرد.")
+LONG_SPEECH_TITLE = "نوید نمونه از حس‌وحال گلزنی به سپیدار در دیدار برگشت لیگ منطقه می‌گوید"
+LONG_SPEECH_CAPTION = ".\n🔴" + LONG_SPEECH + "\n\n#سپیدار #نوید_نمونه"
 
 
 @patch.dict(os.environ, ENV)
 class CompleteMetadataTests(unittest.TestCase):
+    def test_long_caption_uses_same_substantive_title_in_card_and_approved_upload(self):
+        self.assertGreater(len(LONG_SPEECH), 100)
+        self.assertEqual(packaging.instagram_caption_headline(LONG_SPEECH_CAPTION), LONG_SPEECH)
+        item = {"url": SOURCE, "title": LONG_SPEECH, "description": LONG_SPEECH_CAPTION,
+                "mp4_url": "local-review.mp4", "source": "instagram",
+                "source_metadata": {"ownerUsername": "footballiapp"},
+                "originals_decision": "editorial_approval_missing"}
+        state = {"originals_waiting": [item], "telegram_review": {"items": {}}, "last_run": {}}
+        reviewer = Mock()
+        reviewer.send_card.return_value = True
+        data = b"synthetic exact review"
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch.object(uploader, "download_candidate", return_value=item["mp4_url"]), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1080, 1920, 80)), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -5)), \
+             patch.object(uploader.originals, "audit_with_ai", return_value="approved"), \
+             patch.object(uploader, "save_state"):
+            (Path(tmp) / "review.mp4").write_bytes(data)
+            uploader.propose_telegram_reviews(reviewer, state, tmp, time.monotonic() + 160)
+        card = state["telegram_review"]["items"]["instagram:DemoReel001"]
+        reviewer.send_card.assert_called_once_with(card)
+        self.assertEqual(card["card"].splitlines()[1], LONG_SPEECH_TITLE)
+        self.assertEqual(card["status"], "waiting")
+        self.assertEqual(card["sha256"], hashlib.sha256(data).hexdigest())
+        self.assertEqual(item["title"], LONG_SPEECH)
+        self.assertEqual(item["description"], LONG_SPEECH_CAPTION)
+        for provider, reply in ((False, None), (True, {"refusal": "fixture"}), (True, None)):
+            with self.subTest(provider=provider, reply=reply):
+                published, insert, card, request, verify = self.upload(
+                    LONG_SPEECH, LONG_SPEECH_CAPTION, provider=provider, reply=reply,
+                )
+                self.assertTrue(published)
+                self.assertEqual(request.call_count, int(provider))
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(snippet["title"], LONG_SPEECH_TITLE)
+                self.assertLessEqual(len(snippet["title"]), 100)
+                self.assertEqual(snippet["description"].splitlines()[0], LONG_SPEECH)
+                self.assertIn("#Shorts", snippet["description"])
+                self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+                self.assertEqual(snippet["description"].splitlines()[-1], "در اینستاگرام فوتبالی ببینید: " + SOURCE)
+                verify.assert_called_once()
+                self.assertEqual(verify.call_args.args[2], {k: snippet[k] for k in ("title", "description", "tags")})
+
+    def test_long_caption_shortening_keeps_qualifiers_and_avoids_unrelated_subjects(self):
+        for unsafe in (
+            LONG_SPEECH.replace("موفق شد", "نتوانست"),
+            LONG_SPEECH.replace("در دیدار", "اگر در دیدار"),
+            LONG_SPEECH.replace("البته", "اما"),
+            LONG_SPEECH.replace("حس و حال آن لحظه", "«حس و حال آن لحظه»"),
+            LONG_SPEECH.replace("موفق شد دروازه سپیدار را باز کند", "برای تیم سپیدار تمرین کرد"),
+            LONG_SPEECH.replace("نوید نمونه", "نوید\u202e نمونه"),
+        ):
+            with self.subTest(unsafe=unsafe):
+                self.assertEqual(packaging.instagram_compact_headline(unsafe), "")
+        different_caption = LONG_SPEECH_CAPTION.replace("نوید نمونه", "کامیار نمونه")
+        self.assertEqual(packaging.instagram_useful_headline(LONG_SPEECH, different_caption), LONG_SPEECH)
+        self.assertEqual(packaging.instagram_useful_headline("ویدیوی کوتاه فوتبالی", LONG_SPEECH_CAPTION),
+                         LONG_SPEECH_TITLE)
+        self.assertEqual(packaging.instagram_useful_headline("ویدیوی فوتبالی", "#فوتبالی"), "ویدیوی فوتبالی")
+        direct = ("نوید نمونه که پس از تمرین هفتگی در جمع بازیکنان و اعضای تیم سپیدار حضور داشت، "
+                  "درباره برنامه آماده‌سازی تیم سپیدار توضیح داد و البته به برنامه تمرین بعدی اشاره کرد.")
+        self.assertEqual(packaging.instagram_compact_headline(direct),
+                         "نوید نمونه درباره برنامه آماده‌سازی تیم سپیدار توضیح داد")
+
     def upload(self, title, description, *, malformed=None, provider=True, draft=None, reply=None, written=None):
         youtube = Mock()
         insert = youtube.videos.return_value.insert

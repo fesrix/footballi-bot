@@ -101,6 +101,21 @@ _INCOMPLETE_END = {"و", "یا", "از", "با", "در", "به", "برای", "ک
 _REEL_APPOSITION = re.compile(
     r"^ویدیویی جالب و دیدنی از (?P<topic>[^،,]+)[،,]\s+(?:بازیکن|مربی|سرمربی) اسبق\s+\S"
 )
+_REEL_RELATIVE_SPEECH = re.compile(
+    r"(?P<person>[آ-ی‌]+(?: [آ-ی‌]+){1,3}) که (?P<detail>[^،,]+)[،,]\s*"
+    r"(?P<prep>از|درباره) (?P<topic>[^،,.!؟?]+?) "
+    r"(?P<verb>می[‌ ]گوید|صحبت (?:می[‌ ]کند|کرد)|توضیح (?:می[‌ ]دهد|داد))"
+    r"(?: و البته [^.]+)?\.?"
+)
+_REEL_GOAL_DETAIL = re.compile(
+    r"در (?P<event>(?:دربی|دیدار|بازی|مسابقه)(?: [آ-ی‌۰-۹0-9]+){0,10}) "
+    r"موفق شد دروازه (?P<opponent>[آ-ی‌]+(?: [آ-ی‌]+){0,3}) را باز کند"
+)
+_REEL_RELATIVE_RISK = re.compile(
+    r"\b(?:اگر|هنوز|شاید|ممکن|مشروط|مدعی|روایت|نتوانست|نزده|نبوده|نگفته)\b|"
+    r"\bنمی[‌ ]|(?:در صورت|به شرط)|[：:]"
+)
+_REEL_ANAPHORA = re.compile(r"\b(?:آن|این|همان|او|وی|خود|لحظه|آنها|آن‌ها|ایشان)\b")
 _TAGS_LINKS_MENTIONS = re.compile(r"https?://\S+|www\.\S+|[#@][\w\u200c]+", re.I)
 _SOURCE_LABEL = re.compile(
     r"^[ \t]*(?:توضیح(?:ات)?\s+منبع|توضیح(?:ات)?|منبع|کپشن|description|source)\s*[:：][ \t]*", re.I | re.M,
@@ -172,7 +187,7 @@ def meaningful_source_headline(title):
     return (len(terms) >= 2 and bool(re.search(r"[آ-ی]", title))
             and bool(set(terms) - {
                 "ویدیو", "ویدیوی", "فیلم", "کلیپ", "گزارش", "اختصاصی", "فوتبالی",
-                "فوتبال", "جالب", "دیدنی", "جذاب", "منتشر", "شد", "جدید", "تازه",
+                "فوتبال", "جالب", "دیدنی", "جذاب", "منتشر", "شد", "جدید", "تازه", "کوتاه", "بلند",
                 "در", "از", "به", "برای", "با", "و", "یک", "این",
             }))
 
@@ -186,11 +201,45 @@ def instagram_headline_without_separator(title):
     return title
 
 
+def instagram_compact_headline(headline):
+    """Recover a complete, grounded interview headline from a long reel sentence."""
+    if (len(headline) <= YOUTUBE_TITLE_LIMIT or _UNSAFE_CUT.search(headline)
+            or _QUALIFIED.search(headline) or _REEL_RELATIVE_RISK.search(headline)
+            or contains_source_instruction(headline) or _PROSE_INSTRUCTION.search(headline)
+            or _PROMOTION.search(headline)
+            or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in headline)):
+        return ""
+    match = _REEL_RELATIVE_SPEECH.fullmatch(headline)
+    if not match:
+        return ""
+    person, detail, topic = (match[key] for key in ("person", "detail", "topic"))
+    if re.fullmatch(r"حس[‌ ]+و[‌ ]*حال (?:آن|همان) لحظه(?: خود)?", topic):
+        goal = _REEL_GOAL_DETAIL.fullmatch(detail)
+        if not goal:
+            return ""
+        base = f"{person} از حس‌وحال گلزنی به {goal['opponent']}"
+        full = f"{base} در {goal['event']} می‌گوید"
+        proposals = (full, f"{base} می‌گوید")
+    elif not _REEL_ANAPHORA.search(topic):
+        proposals = (f"{person} {match['prep']} {topic} {match['verb']}",)
+    else:
+        return ""
+    return next((title for title in proposals if readable_headline(title)), "")
+
+
 def instagram_useful_headline(title, caption):
     title = instagram_headline_without_separator(title)
-    if meaningful_source_headline(title):
+    if meaningful_source_headline(title) and readable_headline(title):
         return title
     caption_title = instagram_headline_without_separator(instagram_caption_headline(caption))
+    if meaningful_source_headline(title) and caption_title != title:
+        return title
+    # Only shorten the verified caption headline (or recover a placeholder).
+    if not meaningful_source_headline(title) or caption_title == title:
+        if not contains_source_instruction(caption) and not _PROSE_INSTRUCTION.search(caption):
+            compact = instagram_compact_headline(caption_title)
+            if compact:
+                return compact
     if (meaningful_source_headline(caption_title) and readable_headline(caption_title)
             and not contains_source_instruction(caption) and not _PROSE_INSTRUCTION.search(caption)
             and not re.search(r'[!«»"]|\b(?:گفتم|می‌گویم)\b', caption_title)):
