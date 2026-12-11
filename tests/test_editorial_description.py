@@ -73,6 +73,19 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
 
 
 class EditorialDescriptionTests(unittest.TestCase):
+    def test_same_id_website_editorial_recovers_generic_title_without_losing_the_description(self):
+        official = "نشست خبری مربی سپیدار پیش از بازی با تیم نمونه"
+        published, insert, card, post, verify, thumbnail = editorial_upload("ویدیوی فوتبالی", official)
+        self.assertTrue(published)
+        post.assert_not_called()
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertEqual(snippet["title"], official)
+        self.assertEqual(snippet["description"].splitlines()[0], f"این ویدیو شامل {official} است.")
+        self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+        self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
+        self.assertEqual(thumbnail.call_args.args[1], POSTER)
+        verify.assert_called_once()
+
     def assert_upload(self, title, context, expected, *, reply=None, short=False, caption=None):
         published, insert, card, post, verify, thumbnail = editorial_upload(
             title, context, reply=reply, short=short, caption=caption,
