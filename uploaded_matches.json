@@ -62605,7 +62605,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T22:02:34.761895+03:30",
+    "finished_at": "2026-12-11T22:31:46.464090+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -62628,11 +62628,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 165,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 166,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 320,
         "missing_audio": 7
       }
@@ -82499,41 +82499,105 @@
         "reviewed_at": 1797013968,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyxVtzKkTRi1UKk9op4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "81830991b1cd2d43d9938539e5b638b04fe776aa669adf3c7fd9570490664ccb",
+        "reviewed_at": 1797015711,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw7-ots7zAFbZ5TFxx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "1df93f981f2f09d10dd10d85df4375b16a4b581de3b1043683ed82dc933091ef",
+        "reviewed_at": 1797015711,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwK3iPCC11IFV_cz6d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "701b9ccdbad584c2394d2f5c90d89b85bc8ea1e5bc575008118f979dad4a45f4",
+        "reviewed_at": 1797015711,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwWRj96sT2Ph7oeelh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "133768cd7039535b618bfa497c8e96c9d20a6203ffbd76b9b43f115f1dca34f7",
+        "reviewed_at": 1797015711,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugywv_rHSvWlwOE3U0d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "615ffa7a3ec2c4fa94f8b6126099e960bc71a57c1cb98d9b1dae5250f3a8d4dc",
+        "reviewed_at": 1797015711,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxK2lC3OOh7jcsZ_3l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "0bc9a5816bdd666ad89bc4a005c6f8be821fc12aa052a469b739e0e79ef78599",
+        "reviewed_at": 1797015712,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzlZpId4W3ceFfMjRh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d1462f74022aa817f0c08a07346b4dcd215c73f11f2666b2acdb6ce4b865e1a8",
+        "reviewed_at": 1797015712,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxybqPUSUoyt_luG3p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "8e90dbd82b43bd4ea3b2ba76224ea0e7f5454241a30385ae90e36e82fe269f13",
+        "reviewed_at": 1797015712,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 252,
+      "read": 258,
       "write": 1200,
       "moderation_write": 700
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 252,
+      "read_units": 258,
       "write_units": 1200,
       "moderation_write_units": 700
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUUxVVRUSlBSRmw1VFVSak1VNTZSWE5OVkdNMVRrUlJlRTE2V1RST2FrbDNUbnBWTTAxVGQybFdWMlEwVTBkd00xUlVWa2hVUm14cFZraEtOR0V3T1VwUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NXRnVaRTVPVldSTlYxZEtWV051YUhKVU1HeERUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998341,
+  "last_successful_run_slot": 998342,
   "footballi_recent_publications": {
     "1081363": 1797012089.177084,
     "1081362": 1797012089.177084,
@@ -82638,7 +82702,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-11T22:01:04.340802+03:30",
+    "fetched_at": "2026-12-11T22:31:04.018268+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -82670,7 +82734,7 @@
       "discovery_timestamp": 1797012089.9206064,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "next_media_attempt": 1797013433.291051
     },
@@ -102371,19 +102435,14 @@
         "card": "پیشنهاد انتشار\nعلی نعمتی: قراردادم حدود 350 هزار دلار است؛ زمانی پول تاکسی نداشتم\nhttps://footballi.net/video/1081362/%D8%B9%D9%84%DB%8C-%D9%86%D8%B9%D9%85%D8%AA%DB%8C-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%85-%D8%AD%D8%AF%D9%88%D8%AF-350-%D9%87%D8%B2%D8%A7%D8%B1-%D8%AF%D9%84%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA-%D8%B2%D9%85%D8%A7%D9%86%DB%8C-%D9%BE%D9%88%D9%84-%D8%AA%D8%A7%DA%A9%D8%B3%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 298 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ تولید اختصاصی یا نبود بازنشر برای هوش مصنوعی احراز نشد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1398,
         "decided_at": "2026-12-11T19:00:59.443287+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797015659.4433124,
-    "keyboard_codes": [
-      "15518C1DCBDE"
-    ],
-    "receipts": {
-      "1400": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -103875,7 +103934,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-11",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 260,
       "unclassified": 2,
       "ambiguous": 25,
