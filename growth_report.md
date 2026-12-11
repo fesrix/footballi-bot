@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-10 → 2026-12-08
 - Tracked videos: 297
 - Queue size: 0
-- Uploads today: 0
+- Uploads today: 1
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 1 new Instagram candidates.
-- Published 0 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 295 videos: The file did not pass the video quality or format checks.
-- Telegram review, 148 videos: Declined during Telegram review.
+- Telegram review, 149 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 1 comments, and kept 4 without a reply.
+- Found 7 new comments; reviewed 7.
+- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | POSHTE_KHAT | 8 | 2266 | 5433.0 | 8 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 0; priority uploads: 0.
+- Regular long videos: 0; Shorts: 1; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -53,10 +53,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 106 mature samples, preferred Tehran times: 17:00
 - short: 70 mature samples, preferred Tehran times: 19:00
+- Published at 12:31 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-11
-- Public uploads indexed: 252 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 25 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 253 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 25 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new
