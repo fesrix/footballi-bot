@@ -62483,7 +62483,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T12:31:18.199412+00:00",
+    "finished_at": "2026-12-11T16:01:47.228397+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -62504,6 +62504,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 150,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 296,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796987342.340885,
@@ -81632,22 +81650,46 @@
         "reviewed_at": 1796990506,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzoH53azaPKZmnEw9Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "32a81aa91d80651962e26e54f1e24995c595e1e4317a1afd4985f082520f4759",
+        "reviewed_at": 1796992312,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx1avQBDElIP4LtjAV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9d84a048a7226c29d3a55d04ba4c3e6297bd8cc69e1bbd15a180f40e09770391",
+        "reviewed_at": 1796992312,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzC2ahpwH8-l5v9APR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d0830783ffe99a17f09d47dab689ecaf1129e7f49ac0327ea9728610e0cd544f",
+        "reviewed_at": 1796992312,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 112,
+      "read": 120,
       "write": 550,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -81657,16 +81699,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 112,
+      "read_units": 120,
       "write_units": 550,
       "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1RVdYaE9SRUV4VDFSQmVVNUVVWE5OVkdNMVRtcFJNRTVxUlRCTlJGVTFUVVJKTUU1RGQybFdWMlF6WkRCc1JtUlZjRWhrV0c5NlltMTBTV05yVmtsbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa00xTlZWakZUYTJReFpXcE9kV0V3YUhsU1ZXZzBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU1Nll6Tk5SRUV4VFZScmQwMUVZM05OVkdNMVRsUnJNMDU2WTNkTlJGVjRUMVJCZDA1NWQybFdWMlEyVFd0R2JWWnRaekZPYkdkNVpHMXJOV0pxV2tsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOdmVWRlhXbGRoUkZVeVYwUktNbUZVYkhWT2EyY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998328,
+  "last_successful_run_slot": 998329,
   "footballi_recent_publications": {
     "1081234": 1796988674.105149,
     "1081228": 1796985081.650728,
@@ -100082,14 +100124,17 @@
         "generation": 1,
         "sha256": "ff372a07beb300817ea139adb0753a5cf28f036e145d7fa227d108266785c144",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nوقتی دروازه‌بان‌ها وسط بازی حوصله‌شان سر می‌رود!\nhttps://footballi.net/video/1080918/%D9%88%D9%82%D8%AA%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D9%87%D8%A7-%D9%88%D8%B3%D8%B7-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AD%D9%88%D8%B5%D9%84%D9%87-%D8%B4%D8%A7%D9%86-%D8%B3%D8%B1-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 62 ثانیه | 2160×2700\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nوقتی دروازه‌بان‌ها وسط بازی حوصله‌شان سر می‌رود!\nhttps://footballi.net/video/1080918/%D9%88%D9%82%D8%AA%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D9%87%D8%A7-%D9%88%D8%B3%D8%B7-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AD%D9%88%D8%B5%D9%84%D9%87-%D8%B4%D8%A7%D9%86-%D8%B3%D8%B1-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 62 ثانیه | 2160×2700\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1332
       }
     },
     "updated_at": 1796987288.523744,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "9838362C0601"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
