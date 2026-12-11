@@ -1,6 +1,7 @@
 import contextlib
 import hashlib
 import io
+import json
 import os
 import re
 import socket
@@ -149,6 +150,66 @@ def state_with_approval(digest):
                          "FOOTBALLI_DESCRIPTION_PILOT": "false"})
 @patch.multiple(large_media, MIN_BYTES=1, SPAN_BYTES=768 * 1024, DISK_RESERVE=0)
 class LargeMediaQueueTests(unittest.TestCase):
+    def test_sparse_interview_description_ignores_page_promotion_in_both_packaging_paths(self):
+        source = "https://footballi.net/video/123451"
+        key = "footballi:123451"
+        title = "گفت و گو با نوید نمونه پیشکسوت سپیدار"
+        plain = "این ویدیو شامل گفت‌وگو با نوید نمونه پیشکسوت سپیدار است."
+        promo = "نزدیک‌تر از نیمکت تیم‌ها به زمین مسابقه، با سایت و ویدیوهای فوتبالی | اختصاصی,سپیدار,نوید نمونه"
+        official = "نوید نمونه درباره برنامه تمرین تیم پایه توضیح داد."
+        authored = official.replace("توضیح داد", "توضیحاتی ارائه کرد")
+        for arm, context, selection, expected in (
+            ("treatment", "", {"title": title, "description": ""}, plain),
+            ("treatment", "", None, plain),
+            (None, "", {"title": 0, "context": [], "prose": promo + "."}, plain),
+            (None, official, {"title": 0, "context": [], "prose": authored}, authored),
+        ):
+            with self.subTest(arm=arm, official=bool(context), provider=selection is not None):
+                digest = hashlib.sha256(PAYLOAD).hexdigest()
+                item, _, state = state_with_approval(digest)
+                item.update(url=source, title=title, description=promo, exact_mp4=True,
+                            source_editorial_description=context)
+                card = owner_card(item, digest)
+                state["telegram_review"]["items"] = {key: card}
+                youtube = Mock()
+                insert = youtube.videos.return_value.insert
+                insert.return_value.next_chunk.return_value = (None, {"id": "mock-interview"})
+                response = Mock(status_code=200)
+                response.json.return_value = {"candidates": [{"content": {
+                    "parts": [{"text": json.dumps(selection, ensure_ascii=False)}],
+                }}]}
+
+                def receive(_url, _ref, path, _representation, **_kwargs):
+                    Path(path).write_bytes(PAYLOAD)
+                    return "complete"
+
+                keys = {"GEMINI_API_KEY": "fixture" if selection is not None else "", "ARVAN_API_KEY": ""}
+                with patch.dict(os.environ, keys), contextlib.redirect_stdout(io.StringIO()), \
+                     patch.object(uploader.ai_seo.requests, "post", return_value=response) as post, \
+                     patch.object(uploader.packaging_pilot, "assignment", return_value=arm), \
+                     patch.object(large_media, "probe", return_value=large_media.Representation(len(PAYLOAD), ETAG)), \
+                     patch.object(large_media, "download", side_effect=receive), \
+                     patch.object(uploader, "load_state", return_value=state), patch.object(uploader, "save_state"), \
+                     patch.object(uploader, "get_youtube_client", return_value=youtube), \
+                     patch.object(uploader, "fetch_channel_existing_videos", return_value=[]), \
+                     patch.object(uploader, "MediaFileUpload"), patch.object(uploader, "download_candidate") as ordinary, \
+                     patch.object(uploader, "get_exact_video_dimensions", return_value=(1920, 1080, 421)), \
+                     patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -5)), \
+                     patch.object(uploader, "call_prepare_thumbnail", return_value=None), \
+                     patch.object(uploader, "add_video_to_playlists"):
+                    uploader.process_large_media()
+                ordinary.assert_not_called()
+                insert.assert_called_once()
+                self.assertEqual(post.call_count, int(selection is not None))
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(snippet["title"], title)
+                self.assertEqual(snippet["description"].splitlines()[0], expected)
+                self.assertIn("#فوتبالی", snippet["description"])
+                self.assertNotIn("نیمکت", snippet["description"])
+                self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+                self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + source)
+                self.assertEqual(card["status"], "published")
+
     def test_entry_point_checks_approval_hash_and_hands_exact_file_to_normal_upload(self):
         verify_probe, receive_file = large_media.probe, large_media.download
         for digest_matches in (True, False):
