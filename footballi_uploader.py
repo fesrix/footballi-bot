@@ -490,11 +490,16 @@ def format_upload_title(title, candidate, category):
     if footballi_show(candidate) == "POSHTE_KHAT":
         category = "POSHTE_KHAT"
     source_title = publication_source_title(candidate)
-    if not source_packaging.clipped_source_prefix(title, source_title):
-        fitted = source_packaging.fit_headline(title, category)
-        if fitted:
-            return fitted
-    return (source_packaging.fit_headline(source_title, category)
+    instagram = candidate.get("source") == "instagram" and telegram.source_id(candidate).startswith("instagram:")
+    fitted = ("" if source_packaging.clipped_source_prefix(title, source_title)
+              else source_packaging.fit_headline(title, category))
+    if fitted and (not instagram or source_packaging.meaningful_source_headline(fitted)):
+        return fitted
+    if instagram:
+        useful = source_packaging.instagram_useful_headline(source_title, candidate.get("description") or "")
+        if useful != source_title and (recovered := source_packaging.fit_headline(useful, category)):
+            return recovered
+    return (fitted or source_packaging.fit_headline(source_title, category)
             or source_packaging.programme_label(source_title, category)
             or "ویدیوی فوتبالی")
 
