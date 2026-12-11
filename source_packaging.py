@@ -251,6 +251,17 @@ def has_description_prose(text):
     return any(len(words(line)) >= 2 for line in description_lines(text))
 
 
+def has_distinct_description(description, title, source_title):
+    """Keep substantive copy, including existing trial or creator wording."""
+    titles = {_prose_key(title), _prose_key(source_title)}
+    for line in description_lines(description):
+        for sentence in _SENTENCE.split(_SOURCE_LABEL.sub("", line)):
+            if (len(words(sentence)) >= 2 and _prose_key(sentence) not in titles
+                    and not _CREDIT_ONLY.fullmatch(sentence) and not _PROMOTION.search(sentence)):
+                return True
+    return False
+
+
 def _neutral_description(source_url):
     if source_url.startswith(("https://instagram.com/", "https://www.instagram.com/")):
         return "منبع این ویدیو، صفحهٔ فوتبالی در اینستاگرام است."
@@ -322,7 +333,8 @@ def instagram_editorial_context(headline, caption):
         if following and _LEAD_CONTINUATION.match(following[1][0]):
             continue
         lead = _clean_editorial_line(lines[0])
-        if not 0 < len(lead) <= 220 or _PROMOTION.search(lead):
+        if (not 0 < len(lead) <= 220 or _PROMOTION.search(lead)
+                or _prose_key(lead) == _prose_key(headline)):
             continue
         if prose := _editorial_sentence(lead):
             return prose
