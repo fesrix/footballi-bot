@@ -520,6 +520,11 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
     if description_source is not None:
+        if (telegram.source_id(candidate).startswith("instagram:")
+                and source_packaging.instagram_headline_without_separator(source_title) != source_title):
+            description = source_packaging.preserve_instagram_caption_hashtags(
+                description, candidate.get("description") or "",
+            )
         description = source_packaging.authored_description(
             seo.get("description_draft"), description_source, title, source_title, source_url or "", description,
         )
@@ -1043,7 +1048,8 @@ def repair_official_thumbnail(video_id):
 
 def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
-                      match_context: dict | None = None, *, description_source: str | None = None) -> dict:
+                      match_context: dict | None = None, *, description_source: str | None = None,
+                      write_title: bool = False) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1055,6 +1061,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                         kwargs["match_context"] = match_context
                     if "description_source" in sig.parameters:
                         kwargs["description_source"] = description_source
+                    if "write_title" in sig.parameters:
+                        kwargs["write_title"] = write_title
                     return fn(title, desc, category, is_short, **kwargs)
                 if len(sig.parameters) >= 4:
                     return fn(title, desc, category, is_short)
@@ -1477,6 +1485,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     fmt = "short" if is_short else "main"
     priority_class = candidate.get("priority_class") or ("summary" if priority_summary else "")
     route = telegram.approval_route(state, candidate)
+    approved_instagram = bool(approval_card and route == "telegram_review" and source_id.startswith("instagram:"))
     title_category = approval_card.get("programme", cat) if approval_card else cat
     trial_category = cat if cat == title_category and not footballi_show(candidate) else ""
     trial, roster, trial_arm = packaging_pilot.trial_assignment(
@@ -1500,6 +1509,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "kickoff_at": candidate.get("kickoff_at"),
         }
     source_title, source_description = publication_source_title(candidate), candidate.get("description") or ""
+    repaired_headline = False
+    if approved_instagram:
+        clean_headline = source_packaging.instagram_useful_headline(source_title, source_description)
+        repaired_headline = clean_headline != source_title
+        source_title = clean_headline
     fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
     if not fallback:
         arm = None
@@ -1509,8 +1523,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     if arm != "treatment" and not trial_arm and route != "manual_link":
         if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
             description_source = editorial_description or ""
-        elif approval_card and route == "telegram_review" and source_id.startswith("instagram:"):
-            description_source = source_description
+        elif approved_instagram:
+            description_source = (source_packaging.instagram_reaction_context(source_title, source_description)
+                                  if repaired_headline else "") or source_description
     if arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
                                            packaging_arm=arm) or fallback
@@ -1520,7 +1535,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             seo_category = "POSHTE_KHAT"
         seo = call_generate_seo(source_title, editorial_description or source_description, seo_category, is_short,
                                 learning_context=style, match_context=match_context,
-                                description_source=description_source)
+                                description_source=description_source, write_title=approved_instagram)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     description_options = {"description_source": description_source} if description_source is not None else {}

@@ -25,10 +25,18 @@ ENV = {"FOOTBALLI_ORIGINALS_ONLY": "true", "FOOTBALLI_PACKAGING_PILOT": "false",
        "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false", "FOOTBALLI_TELEGRAM_CHECKPOINT": "false",
        "GEMINI_API_KEY": "fixture", "ARVAN_API_KEY": ""}
 
+# Synthetic reaction reproducing the headline, caption and approval shape.
+REACTION_TITLE = "واکنش نوید نمونه عضو تیم کشتی سپیدار به درگیری‌اش با داور نمونه"
+REACTION_CAPTION = (".\n📌 " + REACTION_TITLE + ":\n\n"
+                    "✍️ به او آخر مسابقه گفتم با بیماری هم تو را می‌برم!\n\n"
+                    "#سپیدار#کشتی#کشتی_آزاد")
+REACTION_PROSE = "نوید نمونه می‌گوید در پایان مسابقه گفته است که با وجود بیماری هم می‌تواند برنده شود."
+WRITTEN_REACTION = "نوید نمونه، عضو تیم کشتی سپیدار، به درگیری‌اش با داور نمونه واکنش نشان داد"
+
 
 @patch.dict(os.environ, ENV)
 class CompleteMetadataTests(unittest.TestCase):
-    def upload(self, title, description, *, malformed=None, provider=True, draft=None):
+    def upload(self, title, description, *, malformed=None, provider=True, draft=None, reply=None, written=None):
         youtube = Mock()
         insert = youtube.videos.return_value.insert
         insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
@@ -44,6 +52,10 @@ class CompleteMetadataTests(unittest.TestCase):
         choice = {"title": 0, "context": [], "hashtags": ["کامیار_نمونه"], "tags": []}
         if draft is not None:
             choice["prose"] = draft
+        if written is not None:
+            choice["written_title"] = written
+        if reply is not None:
+            choice = reply
         response.json.return_value = {"candidates": [{"content": {"parts": [{"text":
             json.dumps(choice, ensure_ascii=False)}]}}]}
         format_metadata = uploader.format_publish_metadata
@@ -60,6 +72,81 @@ class CompleteMetadataTests(unittest.TestCase):
             published = uploader.publish_candidate(youtube, state, {"revision": "test"}, "today", item, "SHORTS",
                                                   True, False, str(file), "", None, time.monotonic() + 120)
         return published, insert, card, request, verify
+
+    def test_captured_approved_reaction_uses_substantive_payload_even_without_model(self):
+        safe = REACTION_PROSE.replace("پایان مسابقه", "آخر مسابقه")
+        for provider, reply, draft, expected in (
+            (False, None, None, REACTION_PROSE),
+            (True, None, "", REACTION_PROSE),
+            (True, {"refusal": "fixture refusal"}, None, REACTION_PROSE),
+            (True, None, safe.replace("با وجود بیماری", "با وجود مصدومیت"), REACTION_PROSE),
+            (True, None, safe, safe),
+        ):
+            with self.subTest(provider=provider, reply=reply, draft=draft), \
+                 patch.object(uploader, "blocked_candidate_programme",
+                              wraps=uploader.blocked_candidate_programme) as programme:
+                published, insert, card, request, verify = self.upload(
+                    REACTION_TITLE + ":", REACTION_CAPTION, provider=provider, reply=reply, draft=draft,
+                )
+                self.assertTrue(published)
+                self.assertEqual(request.call_count, int(provider))
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(snippet["title"], REACTION_TITLE)
+                self.assertEqual(snippet["description"].splitlines()[0], expected)
+                self.assertNotIn("ضربه", snippet["description"])
+                self.assertNotIn("منبع این ویدیو", snippet["description"])
+                self.assertIn("#سپیدار #کشتی #کشتی_آزاد", snippet["description"])
+                self.assertEqual(snippet["description"].count("#Shorts"), 1)
+                self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+                self.assertEqual(snippet["description"].splitlines()[-1], "در اینستاگرام فوتبالی ببینید: " + SOURCE)
+                self.assertEqual(verify.call_args.args[2], {key: snippet[key] for key in ("title", "description", "tags")})
+                if draft == safe:
+                    # The draft check passes the candidate and description to the actual variadic policy.
+                    self.assertTrue(any(call.args[1:] == (snippet["description"],)
+                                        for call in programme.call_args_list))
+
+    def test_approved_instagram_uses_safe_written_title_or_falls_back_to_source(self):
+        for proposed, expected in (
+            (WRITTEN_REACTION, WRITTEN_REACTION),
+            (WRITTEN_REACTION.replace("داور نمونه", "فرد دیگر"), REACTION_TITLE),
+            (WRITTEN_REACTION.replace("واکنش نشان داد", "در مسابقه پیروز شد"), REACTION_TITLE),
+            (WRITTEN_REACTION + " و" * 25, REACTION_TITLE),
+        ):
+            with self.subTest(proposed=proposed):
+                published, insert, _, request, verify = self.upload(
+                    REACTION_TITLE + ":", REACTION_CAPTION, written=proposed,
+                )
+                self.assertTrue(published)
+                request.assert_called_once()
+                verify.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(snippet["title"], expected)
+                self.assertTrue(snippet["description"].startswith(REACTION_PROSE))
+
+    def test_sparse_approved_caption_publishes_and_placeholder_yields_to_a_specific_caption(self):
+        for title, caption, expected_title, expected_prose in (
+            ("ویدیوی فوتبالی", "#فوتبالی", "ویدیوی فوتبالی", "منبع این ویدیو، صفحهٔ فوتبالی در اینستاگرام است."),
+            (REACTION_TITLE + ":", REACTION_TITLE + ":\n\n#کشتی", REACTION_TITLE,
+             "منبع این ویدیو، صفحهٔ فوتبالی در اینستاگرام است."),
+            ("ویدیوی فوتبالی", REACTION_CAPTION, REACTION_TITLE, REACTION_PROSE),
+        ):
+            with self.subTest(title=title, caption=caption):
+                published, insert, card, request, verify = self.upload(title, caption, provider=False)
+                self.assertTrue(published)
+                request.assert_not_called()
+                verify.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(snippet["title"], expected_title)
+                self.assertEqual(snippet["description"].splitlines()[0], expected_prose)
+                self.assertEqual(card["status"], "published")
+
+    def test_reaction_reconstruction_does_not_infer_an_embedded_claim(self):
+        caption = REACTION_CAPTION.replace("گفتم با بیماری", "گفتم نمی‌خواهم ادعا کنم که با بیماری")
+        context = packaging.instagram_reaction_context(REACTION_TITLE, caption)
+        self.assertIn("نوید نمونه می‌گوید در پایان مسابقه", context)
+        self.assertNotIn("بیماری", context)
+        self.assertNotIn("برنده", context)
+        self.assertEqual(packaging.instagram_reaction_context("واکنش نام دیگر عضو تیم کشتی", caption), "")
 
     def test_legacy_approved_instagram_ingestion_clip_is_repaired_before_model_selection(self):
         self.assertTrue(packaging.clipped_source_prefix(LEGACY, FULL))

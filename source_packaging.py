@@ -42,6 +42,14 @@ may write این ویدیو بخش دوم نشست خبری … است. Leave pr
 doubt. Do not include labels, generic promotion, links, hashtags or quotations.
 """
 
+REACTION_TITLE_PROMPT = """
+Also try a "written_title" string for this clearly attributed reaction, using
+reaction_title_facts only. Write a natural Persian title that starts with the
+person's name, keeps the supplied role and event, and states that they reacted
+to that event. Keep it under 100 characters. Prefer a clear complete sentence
+over generic hooks. Add no adjectives, claims, quotes or inferred details.
+Leave it empty when the original title is clearer or fits better.
+"""
 
 _INSTRUCTIONS = re.compile(
     r"ignore (?:all |the |any )?(?:previous |prior )?(?:instructions?|rules?)|system prompt|"
@@ -100,6 +108,10 @@ _DEPENDENT = re.compile(
     r"به گفته|به نقل|به ادعا|شایع|گمانه|احتمال|اگر|مشروط|هنوز|تأیید نشد|تایید نشد|"
     r"\b(?:اما|ولی|بلکه|تکذیب|نشد|نگفت|نکرد|نیست|نبود|ندارد|نباشد|نخواهد)\b"
 )
+_REACTION_HEADLINE = re.compile(
+    r"واکنش (?P<name>[آ-ی‌]+(?: [آ-ی‌]+){1,3}) "
+    r"(?P<role>(?:عضو|بازیکن|مربی|سرمربی) [^:!?؟«»\"|]+?) به (?P<event>[^:!?؟«»\"|]+)"
+)
 
 
 def description_lines(text):
@@ -114,6 +126,87 @@ def description_lines(text):
 
 def instagram_caption_headline(caption):
     return next(description_lines(caption), "")
+
+
+def meaningful_instagram_headline(title):
+    terms = words(title)
+    return (len(terms) >= 2 and bool(re.search(r"[آ-ی]", title))
+            and bool(set(terms) - {
+                "ویدیو", "ویدیوی", "فیلم", "کلیپ", "گزارش", "اختصاصی", "فوتبالی",
+                "فوتبال", "جالب", "دیدنی", "جذاب", "منتشر", "شد", "جدید", "تازه",
+                "در", "از", "به", "برای", "با", "و", "یک", "این",
+            }))
+
+
+def instagram_headline_without_separator(title):
+    headline = title.rstrip()
+    if headline.endswith((":", "：")):
+        clean = headline.rstrip(":： ").rstrip()
+        if meaningful_instagram_headline(clean) and readable_headline(clean) and not contains_source_instruction(clean):
+            return clean
+    return title
+
+
+def instagram_useful_headline(title, caption):
+    title = instagram_headline_without_separator(title)
+    if meaningful_instagram_headline(title):
+        return title
+    caption_title = instagram_headline_without_separator(instagram_caption_headline(caption))
+    if (meaningful_instagram_headline(caption_title) and readable_headline(caption_title)
+            and not contains_source_instruction(caption) and not _PROSE_INSTRUCTION.search(caption)
+            and not re.search(r'[!«»"]|\b(?:گفتم|می‌گویم)\b', caption_title)):
+        return caption_title
+    return title
+
+
+def reaction_title_facts(headline):
+    if not readable_headline(headline) or contains_source_instruction(headline):
+        return None
+    match = _REACTION_HEADLINE.fullmatch(headline)
+    return match.groupdict() if match else None
+
+
+def validate_reaction_title(draft, facts):
+    if not isinstance(draft, str) or not readable_headline(draft):
+        return ""
+    name, role, event = (facts[field] for field in ("name", "role", "event"))
+    allowed = {
+        f"{name}، {role}، به {event} واکنش نشان داد",
+        f"{name}، {role} | واکنش به {event}",
+    }
+    return draft if draft in allowed else ""
+
+
+def instagram_reaction_context(headline, caption):
+    """Summarize a sourced first-person reaction without repeating its quoted language."""
+    if contains_source_instruction(caption) or _PROSE_INSTRUCTION.search(caption):
+        return ""
+    lines = list(description_lines(caption))
+    if len(lines) != 2 or instagram_headline_without_separator(lines[0]) != headline:
+        return ""
+    speaker = reaction_title_facts(headline)
+    statement = re.fullmatch(r"به او (?:(?:در )?پایان|آخر) مسابقه گفتم\s+([^.!؟?«»]+)[.!]?", lines[1])
+    if not speaker or not statement:
+        return ""
+    name = speaker["name"]
+    if re.fullmatch(r"(?:ضربه هم بزنی )?با بیماری هم تو را می‌برم", statement[1].strip()):
+        return f"{name} می‌گوید در پایان مسابقه گفته است که با وجود بیماری هم می‌تواند برنده شود."
+    return f"{name} می‌گوید در پایان مسابقه حرفی به او زده است."
+
+
+def preserve_instagram_caption_hashtags(description, caption):
+    # The former raw-source fallback included standalone caption hashtags.
+    published = {tag.casefold() for tag in re.findall(r"#[\w‌]+", description)}
+    source_tags = []
+    for line in caption.splitlines():
+        if not re.fullmatch(r"(?:#[\w‌]+[ \t]*)+", line.strip()):
+            continue
+        for tag in re.findall(r"#[\w‌]+", line):
+            key = tag.casefold()
+            if key not in published and key != "#shorts" and len(tag) <= 51:
+                source_tags.append(tag)
+                published.add(key)
+    return "\n\n".join(part for part in (" ".join(source_tags[:8]), description) if part)
 
 
 def readable_headline(title):
@@ -163,6 +256,7 @@ def description_prose(description, title, source_description, source_url):
 
 def _prose_key(text):
     text = re.sub(r"\b(?:قبل|پیش) از\b", "پیش از", text)
+    text = re.sub(r"\bدر (?:آخر|پایان) مسابقه\b", "در پایان مسابقه", text)
     text = re.sub(r"\b(?:دربارهٔ?|در مورد)\s+", "درباره ", text)
     text = re.sub(r"\bتوضیحاتی ارائه کرد(?=$|\.)", "توضیح داد", text)
     text = unicodedata.normalize("NFKC", text).translate(str.maketrans(

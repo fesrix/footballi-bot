@@ -67,7 +67,7 @@ def validate_seo_result(res: dict, raw_title: str, raw_desc: str, is_short: bool
 def generate_seo_metadata(title: str, description: str = "", category: str = "VIDEO",
                           is_short: bool = False, learning_context: str | None = None,
                           match_context: dict | None = None, packaging_arm: str | None = None,
-                          description_source: str | None = None) -> dict:
+                          description_source: str | None = None, write_title: bool = False) -> dict:
     from learning import TITLE_STYLES
 
     guide = TITLE_STYLES.get(learning_context)
@@ -84,6 +84,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     if facts and packaging_arm != "treatment":
         system_prompt += source_packaging.PROSE_PROMPT
         payload_data = {**choices, "description_facts": facts}
+    title_facts = source_packaging.reaction_title_facts(title) if write_title and packaging_arm != "treatment" else None
+    if title_facts:
+        system_prompt += source_packaging.REACTION_TITLE_PROMPT
+        payload_data = {**payload_data, "reaction_title_facts": title_facts}
     if packaging_arm == "treatment":
         _, titles, sentences = packaging_pilot.options(title, description, category)
         if not titles:
@@ -104,6 +108,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
         if packaging_arm != "treatment":
             package = source_packaging.build(result, choices)
             valid = validate_seo_result(package, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
+            if valid and title_facts:
+                written = source_packaging.validate_reaction_title(result.get("written_title"), title_facts)
+                if written:
+                    valid["title"] = written
             if valid and facts:
                 draft = source_packaging.validate_description_draft(result.get("prose"), facts, valid["title"])
                 if draft:
