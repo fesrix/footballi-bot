@@ -4,6 +4,7 @@ import os
 import tempfile
 import time
 import unittest
+from contextlib import ExitStack
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -19,7 +20,9 @@ LEAD = "صحبت‌های نوید نمونه کشتی‌گیر، در حاشی�
 NEUTRAL = "منبع این ویدیو، وب‌سایت فوتبالی است."
 
 
-def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file=False, short=False):
+def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file=False, short=False,
+                     route="telegram_review", force=False, exact=True, programme=None, trial=False,
+                     supplied_metadata=None, instagram=False):
     youtube = Mock()
     insert = youtube.videos.return_value.insert
     insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
@@ -30,7 +33,10 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
     payload = b"editorial fixture bytes"
     item = {"url": SOURCE, "title": title, "description": caption or title, "mp4_url": "fixture.mp4",
             "source_editorial_description": editorial, "poster_url": POSTER,
-            "source": "footballi_web", "exact_mp4": True, "learning_factor": 1}
+            "source": "footballi_web", "exact_mp4": exact, "learning_factor": 1}
+    if instagram:
+        item.update(url="https://www.instagram.com/reel/LongDemo001/", source="instagram",
+                    source_metadata={"ownerUsername": "footballiapp"}, exact_mp4=False)
     response = Mock(status_code=200)
     response.json.return_value = {"candidates": [
         {"content": {"parts": [{"text": json.dumps(reply, ensure_ascii=False)}]}}]}
@@ -42,13 +48,27 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
          patch.object(uploader, "add_video_to_playlists"):
         video = Path(tmp) / "video.mp4"
         video.write_bytes(payload + b"changed" if changed_file else payload)
-        card = owner_card(item, hashlib.sha256(payload).hexdigest())
-        state = {"telegram_review": {"items": {"footballi:123456": card}}, "pending_queue": [item],
+        digest = hashlib.sha256(payload).hexdigest()
+        card = owner_card(item, digest, route=route)
+        if route == "trusted_show":
+            card["approval"]["route"] = route
+        if programme:
+            card["programme"] = programme
+        if force:
+            card["approval"]["force"] = {"url": item["mp4_url"], "sha256": digest}
+        state = {"telegram_review": {"items": {uploader.telegram.source_id(item): card}}, "pending_queue": [item],
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
-        published = uploader.publish_candidate(youtube, state, {"revision": "test"}, "today", item,
-                                               "SHORTS" if short else "VIDEO", short, False, str(video), "",
-                                               None, time.monotonic() + 150)
+        if force:
+            assert uploader.telegram.force_approved_url(state, item) == item["mp4_url"]
+        with ExitStack() as stack:
+            if trial:
+                stack.enter_context(patch.object(uploader.packaging_pilot, "trial_assignment", return_value=trial))
+            if supplied_metadata is not None:
+                stack.enter_context(patch.object(uploader, "call_generate_seo", return_value=supplied_metadata))
+            published = uploader.publish_candidate(youtube, state, {"revision": "test"}, "today", item,
+                                                   "SHORTS" if short else "VIDEO", short, False, str(video), "",
+                                                   None, time.monotonic() + 150)
     return published, insert, card, post, verify, thumbnail
 
 
@@ -106,3 +126,91 @@ class EditorialDescriptionTests(unittest.TestCase):
         insert.assert_not_called()
         verify.assert_called_once()
         self.assertEqual(card["status"], "file_changed")
+
+
+class LongDescriptionFallbackTests(unittest.TestCase):
+    title = "نشست خبری مربی سپیدار پیش از دیدار با تیم نمونه"
+    interview = "گفت و گو با مربی سپیدار در حاشیه تمرین تیم نمونه"
+
+    def assert_long_payload(self, expected, *, editorial="", reply=None, description_variant=False, **options):
+        published, insert, card, post, verify, thumbnail = editorial_upload(
+            self.title, editorial, reply=reply, **options,
+        )
+        self.assertTrue(published)
+        insert.assert_called_once()
+        verify.assert_called_once()
+        self.assertEqual(post.call_count, int(reply is not None))
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertEqual(snippet["title"], self.title)
+        self.assertEqual(snippet["description"].splitlines()[0], expected)
+        self.assertEqual(snippet["description"].count("Footballi ID: " + card["button_id"]), 1)
+        self.assertNotIn("#Shorts", snippet["description"])
+        self.assertEqual(thumbnail.call_args.args[1], "" if options.get("instagram") else POSTER)
+        verified = verify.call_args.args[2]
+        self.assertEqual((verified["title"], verified["tags"]), (snippet["title"], snippet["tags"]))
+        if not description_variant:
+            self.assertEqual(verified["description"], snippet["description"])
+        return snippet
+
+    def test_manual_force_and_trusted_long_videos_keep_verified_headline_when_the_model_fails(self):
+        for options in ({"route": "manual_link", "force": True},
+                        {"route": "trusted_show", "exact": False, "programme": "VIDEOCAST"}):
+            for reply in (None, {"refusal": "fixture"}):
+                with self.subTest(options=options, reply=reply):
+                    snippet = self.assert_long_payload(f"این ویدیو شامل {self.title} است.", reply=reply, **options)
+                    self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
+                    self.assertEqual(snippet["description"].count(self.title), 1)
+                    self.assertIn("#فوتبالی", snippet["description"])
+
+    def test_trial_baseline_repairs_an_editorial_fragment_without_touching_a_successful_variant(self):
+        pilot = uploader.packaging_pilot
+        roster = ("footballi:123456",)
+        for version, arm in ((pilot.TITLE_PILOT_VERSION, "control"),
+                             (pilot.DESCRIPTION_PILOT_VERSION, "control"),
+                             (pilot.DESCRIPTION_PILOT_VERSION, "treatment")):
+            with self.subTest(version=version, arm=arm):
+                self.assert_long_payload(f"این ویدیو شامل {self.interview} است.", editorial=self.interview,
+                                         reply={"refusal": "fixture"}, trial=(version, roster, arm))
+        copy = "مربی سپیدار در پایان تمرین درباره برنامه تیم توضیح داد."
+        snippet = self.assert_long_payload(copy, caption=copy, description_variant=True,
+                                           trial=(pilot.DESCRIPTION_PILOT_VERSION, roster, "treatment"))
+        self.assertEqual(snippet["description"].splitlines()[-2], "")
+
+    def test_legacy_treatment_fills_duplicated_title_without_replacing_substantive_copy(self):
+        with patch.object(uploader.packaging_pilot, "assignment", return_value="treatment"):
+            snippet = self.assert_long_payload(f"این ویدیو شامل {self.interview} است.", editorial=self.interview)
+        self.assertEqual(snippet["description"].count(self.interview), 1)
+        approved_copy = "این نسخه بخشی از آرشیو تمرین‌های باشگاه سپیدار است."
+        locked = {"title": self.title, "description": approved_copy + "\n\n#سپیدار", "tags": ["سپیدار"]}
+        snippet = self.assert_long_payload(approved_copy, editorial=self.interview,
+                                           route="manual_link", supplied_metadata=locked)
+        self.assertIn("#سپیدار", snippet["description"])
+        self.assertEqual(snippet["tags"], ["سپیدار"])
+
+    def test_trusted_instagram_long_keeps_editorial_lead_and_last_source_link(self):
+        lead = "صحبت‌های نوید نمونه مربی سپیدار پس از تمرین تیم"
+        caption = f"🎙️ {self.title}\n\n📝 {lead}\n\n💬 آن‌ها می‌گویند هنوز زمان مسابقه قطعی نیست."
+        snippet = self.assert_long_payload(f"این ویدیو شامل {lead} است.", caption=caption, instagram=True,
+                                           route="trusted_show", programme="VIDEOCAST", reply={"refusal": "fixture"})
+        self.assertTrue(snippet["description"].splitlines()[-1].endswith("/reel/LongDemo001/"))
+
+    def test_manual_force_still_rejects_a_changed_approved_file(self):
+        published, insert, card, _, verify, thumbnail = editorial_upload(
+            self.title, self.interview, route="manual_link", force=True, changed_file=True,
+        )
+        self.assertFalse(published)
+        insert.assert_not_called()
+        thumbnail.assert_not_called()
+        verify.assert_called_once()
+        self.assertEqual(card["status"], "file_changed")
+
+    def test_sparse_direct_link_still_publishes_after_model_refusal(self):
+        published, insert, card, _, verify, _ = editorial_upload(
+            "ویدیوی فوتبالی", "", route="manual_link", reply={"refusal": "fixture"},
+        )
+        self.assertTrue(published)
+        verify.assert_called_once()
+        description = insert.call_args.kwargs["body"]["snippet"]["description"]
+        self.assertEqual(description.splitlines()[0], NEUTRAL)
+        self.assertIn("Footballi ID: " + card["button_id"], description)
+        self.assertTrue(description.endswith(SOURCE))

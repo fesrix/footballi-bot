@@ -514,29 +514,36 @@ def format_source_description(description, source_url):
     return f"{description.rstrip()}\n\n{link}".lstrip()
 
 
-def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None):
+def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
+                            long_source_fallback=False):
     source_title = publication_source_title(candidate)
     title = format_upload_title(seo.get("title", source_title), candidate, category)
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
+    source_id = telegram.source_id(candidate)
+    instagram = source_id.startswith("instagram:")
+    exact_website = candidate.get("exact_mp4") and source_id.startswith("footballi:")
+    official_editorial = candidate.get("source_editorial_description") if exact_website else None
+    source_description = official_editorial or candidate.get("description") or ""
+    draft = seo.get("description_draft")
+    if description_source is None and long_source_fallback:
+        editorial = source_packaging.instagram_editorial_context(source_title, source_description) if instagram else ""
+        pasted_dialogue = editorial and any(mark in description for mark in ("💬", "🗣", "✍"))
+        if pasted_dialogue or not source_packaging.has_distinct_description(description, title, source_title):
+            description_source = editorial or source_description
+            draft = None
     if description_source is not None:
-        source_id = telegram.source_id(candidate)
-        instagram = source_id.startswith("instagram:")
         if instagram and source_packaging.instagram_headline_without_separator(source_title) != source_title:
             description = source_packaging.preserve_instagram_caption_hashtags(
                 description, candidate.get("description") or "",
             )
         description = source_packaging.authored_description(
-            seo.get("description_draft"), description_source, title, source_title, source_url or "", description,
-            allow_source_headline=instagram or bool(candidate.get("exact_mp4") and source_id.startswith("footballi:")),
+            draft, description_source, title, source_title, source_url or "", description,
+            allow_source_headline=instagram or exact_website or long_source_fallback,
         )
         if marker:
             description += "\n\n" + marker
         return {"title": title, "description": format_source_description(description, source_url), "tags": tags}
-    exact_editorial = (candidate.get("source_editorial_description")
-                       if candidate.get("exact_mp4") and telegram.source_id(candidate).startswith("footballi:")
-                       else None)
-    source_description = exact_editorial or candidate.get("description") or ""
     description = source_packaging.description_prose(
         description, title, source_description, source_url or "",
     )
@@ -1543,14 +1550,20 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                 description_source=description_source, write_title=approved_instagram)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
+    long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
+                            and route in {"telegram_review", "trusted_show", "manual_link"})
     description_options = {"description_source": description_source} if description_source is not None else {}
-    metadata = format_publish_metadata(seo, candidate, title_category, source_url, marker, **description_options)
+    metadata = format_publish_metadata(
+        seo, candidate, title_category, source_url, marker, long_source_fallback=long_source_fallback,
+        **description_options,
+    )
     if description_options and seo.get("description_draft") and (
             originals.prohibited(candidate, metadata)
             or blocked_candidate_programme(candidate, metadata["description"])):
         # Keep the existing title and keyword choices when a draft fails policy.
         metadata = format_publish_metadata(
             {**seo, "description_draft": ""}, candidate, title_category, source_url, marker, **description_options,
+            long_source_fallback=long_source_fallback,
         )
     if originals.originals_only() or approval_card:
         approvals = telegram.approvals_for(state)
@@ -1560,9 +1573,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             if source_seo:
                 seo = {**source_seo, "packaging_outcome": "vetted_source_fallback"}
                 # Retain source disclosures when the source itself triggered the policy.
-                clean_source = description_source if not originals.prohibited(candidate) else None
+                source_conflict = originals.prohibited(candidate)
                 metadata = format_publish_metadata(
-                    seo, candidate, title_category, source_url, marker, description_source=clean_source,
+                    seo, candidate, title_category, source_url, marker,
+                    description_source=None if source_conflict else description_source,
+                    long_source_fallback=long_source_fallback and not source_conflict,
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
@@ -1619,7 +1634,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             variant = "source_context"
             proposed = format_source_description(context, source_url) + "\n\n" + marker
             proposed_metadata = {"title": final_title, "description": proposed, "tags": final_tags}
-            if proposed == final_desc:
+            # A different position for the reconciliation marker is not an editorial variant.
+            if ([line for line in proposed.splitlines() if line and line != marker]
+                    == [line for line in final_desc.splitlines() if line and line != marker]):
                 trial_outcome = "same_as_control"
             elif (len(proposed) > 4900 or originals.prohibited(candidate, proposed_metadata)
                   or blocked_candidate_programme(candidate, proposed)):
