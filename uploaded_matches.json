@@ -2944,7 +2944,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081283,
+  "max_seen_video_id": 1081292,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -62483,8 +62483,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T17:01:49.012730+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-11T17:32:02.012291+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -62506,12 +62506,12 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 151,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 300,
+        "telegram_rejected": 152,
+        "editorial_approval_missing": 5,
+        "quality_or_format_rejected": 304,
         "missing_audio": 7
       }
     },
@@ -81770,22 +81770,94 @@
         "reviewed_at": 1796995914,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy3sfQjossD02iFiXx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "cfd7ba86349ca4eea2fe48c0e67017f7f4b99c21949b1ca11559db484be8e2ab",
+        "reviewed_at": 1796997726,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKGzsqsB2dZOgerUB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "79ac17d28c216a6db01384a7e16891859147244e3eb31e34f0a5471b6200f6ab",
+        "reviewed_at": 1796997726,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxpNffVMBIKAe740yR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "eaa26ec68b5776abf72ec89c43eb394dbd2225e1e81ed009aa4009a694d32e4b",
+        "reviewed_at": 1796997726,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzblwvE5hlyjpxqXv94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f924cbd567bcf02ce7693909aed95287ac42773c00b70e4e0341d7103d0768c1",
+        "reviewed_at": 1796997727,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzjDidB2aiKZbqdod94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e35b9bd37a2c302ed963b640eca9ba032d5cb3fd4e54a1dbabb9b086147598c4",
+        "reviewed_at": 1796997727,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyfQQ4NlKIAkcYovPJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a4ec7a81edf8e5789a4aa2c191d9a4f3b978209feca1da9ce308938f2f5d900a",
+        "reviewed_at": 1796997727,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz6B8s4LEj8P_8lKi14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "7579ab572ceeeea8dfc5b67e7baf2116888efdcb2c70d3e1f3b364ed61235693",
+        "reviewed_at": 1796997727,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw3jQJhAHcSsoLCK-x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2b6a0892ab81a8f58ec789e9c133de5eadf123fd093082d1966eb4186bf84a80",
+        "reviewed_at": 1796997728,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw5M1jT_tWFXmarYpJ4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "e0167b8fcff328454d39deba15c2b31563f507fc9a61f99c53c06eadf5137876",
+        "reviewed_at": 1796997729,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 136,
-      "write": 550,
-      "moderation_write": 300
+      "read": 147,
+      "write": 600,
+      "moderation_write": 350
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 8,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -81795,17 +81867,22 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 136,
-      "write_units": 550,
-      "moderation_write_units": 300
+      "read_units": 147,
+      "write_units": 600,
+      "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1cVdYcE5lbU14VGxSak5FOVVaM05OVkdNMVRtcG5NazVxVFhwT2VsVXhUbnBuTlU5RGQybFdWMlEyVTFSc01sUXdXbkJQV0dzeFlqRkdObUpXT1hGV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1NrOVlXbEJTYldzMVpWUldkbFZZY0hSWU1uQlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5VVJUQk9hbXN4VDFSbmVFOUVZM05OVkdNMVRtcGpOVTFVVVRKUFZGVTFUMFJGTkU1NWQybFdWMlF6Vkd0M00yRnVTbWhSYkdNelZYcEpkRmRYVWs1a1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1QxUkVaSEZqYlVaRFZucGtWRTFwTVZwYVJURXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998331,
+  "last_successful_run_slot": 998332,
   "footballi_recent_publications": {
+    "1081292": 1796997689.6638966,
+    "1081291": 1796997689.6638966,
+    "1081289": 1796997689.6638966,
+    "1081288": 1796997689.6638966,
+    "1081287": 1796997689.6638966,
     "1081283": 1796995897.0064278,
     "1081280": 1796994118.672447,
     "1081279": 1796994118.672447,
@@ -81900,21 +81977,136 @@
     "1081013": 1796905885.9790666,
     "1081010": 1796905885.9790666,
     "1081006": 1796905885.9790666,
-    "1081005": 1796905885.9790666,
-    "1081000": 1796904105.6910405,
-    "1080991": 1796902286.7636094,
-    "1080985": 1796900500.5215871,
-    "1080977": 1796898688.28853,
-    "1080960": 1796898688.28853
+    "1081005": 1796905885.9790666
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-11T17:01:03.784773+03:30",
+    "fetched_at": "2026-12-11T17:30:58.060055+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1081292,
+      "published_at": null,
+      "discovered_at": 1796997690.3370633,
+      "url": "https://footballi.net/video/1081292/%D8%AC%D8%B9%D9%81%D8%B1%DB%8C-%D9%87%D8%AF%D9%81%D9%85%D8%A7%D9%86-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D8%B2-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "title": "جعفری: هدفمان دفاع از عنوان قهرمانی است",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,فوتبال بانوان,لیگ برتر فوتبال بانوان,مرضیه جعفری,خاتون بم,سنگین ماشین ایستا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/11/tus-a2fc3ee3-09cb-4ff3-a780-47a49e526baa.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/qb3ZSBsbblz1pua0QGZbYKG3yRsfnu0BdeOXv41V.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081292/%D8%AC%D8%B9%D9%81%D8%B1%DB%8C-%D9%87%D8%AF%D9%81%D9%85%D8%A7%D9%86-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D8%B2-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796997689.6638966,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796997690.337079,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1081291,
+      "published_at": null,
+      "discovered_at": 1796997690.9287865,
+      "url": "https://footballi.net/video/1081291/%D8%A7%D8%B1%D8%AF%D9%84%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7-%D9%85%D9%88%D8%A7%D9%81%D9%82-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86%D8%B4%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%A7-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF",
+      "title": "اردلان: تیم‌ها موافق انتقال بازیکنانشان به ما نیستند",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,پرسپولیس,فوتبال بانوان,نیلوفر اردلان,تیم بانوان پرسپولیس",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/11/tus-b1af618d-9901-40a7-8910-c110184bb180.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/pU3tiHicIFH7c2xnaLiQvepdTSudyiMzHqM7c65h.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081291/%D8%A7%D8%B1%D8%AF%D9%84%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7-%D9%85%D9%88%D8%A7%D9%81%D9%82-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86%D8%B4%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%A7-%D9%86%DB%8C%D8%B3%D8%AA%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796997689.6638966,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796997690.9288013,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1081289,
+      "published_at": null,
+      "discovered_at": 1796997691.3935225,
+      "url": "https://footballi.net/video/1081289/%D9%86%D8%AC%D9%85%D9%87-%D8%B1%D8%B2%D9%85%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%88%D8%A7%D8%B1%D8%B4-%D8%A8%D8%A7%D8%AE%D8%AA-%D8%A8%D8%AF%DB%8C-%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C%D9%85-%D9%88-%D9%87%DB%8C%DA%86-%DA%86%DB%8C%D8%B2-%D8%B7%D8%A8%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B1%DB%8C%D8%B2%DB%8C-%D9%BE%DB%8C%D8%B4-%D9%86%D8%B1%D9%81%D8%AA",
+      "title": "نجمه رزمی سرمربی وارش: باخت بدی داشتیم و هیچ چیز طبق برنامه‌ریزی پیش نرفت",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,فوتبال بانوان,گل‌گهر سیرجان,گل‌گهر,وارش نوشهر",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/11/tus-428b3b4d-425d-41d2-8641-0b811a6439ed.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/elKkX0IRLvfLEhQnYcEVzp2bY5DYhQm4hiQfoMMx.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081289/%D9%86%D8%AC%D9%85%D9%87-%D8%B1%D8%B2%D9%85%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%88%D8%A7%D8%B1%D8%B4-%D8%A8%D8%A7%D8%AE%D8%AA-%D8%A8%D8%AF%DB%8C-%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C%D9%85-%D9%88-%D9%87%DB%8C%DA%86-%DA%86%DB%8C%D8%B2-%D8%B7%D8%A8%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B1%DB%8C%D8%B2%DB%8C-%D9%BE%DB%8C%D8%B4-%D9%86%D8%B1%D9%81%D8%AA",
+      "source_published_at": null,
+      "source_first_seen_at": 1796997689.6638966,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796997691.3935351,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1081288,
+      "published_at": null,
+      "discovered_at": 1796997692.150042,
+      "url": "https://footballi.net/video/1081288/%D8%AC%D9%87%D8%A7%D9%86-%D9%86%D8%AC%D8%A7%D8%AA%DB%8C-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%A7%DB%8C%D9%86-%D8%B2%D9%85%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%87%D8%B1-%D8%AA%DB%8C%D9%85%DB%8C-%D8%B3%D8%AE%D8%AA-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "title": "جهان‌نجاتی: کیفیت این زمین کار را برای هر تیمی سخت می‌کند",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | فوتبال بانوان,گل‌گهر سیرجان,گل‌گهر,مریم جهان‌نجاتی,وارش نوشهر",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/11/tus-3c6a18b1-cacc-4f6c-ad3a-e41c9a8b737e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/rJYhCVipWxnEyWRAbK1V7IF1tpvMfEh8MCyvNYh2.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081288/%D8%AC%D9%87%D8%A7%D9%86-%D9%86%D8%AC%D8%A7%D8%AA%DB%8C-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D8%A7%DB%8C%D9%86-%D8%B2%D9%85%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%87%D8%B1-%D8%AA%DB%8C%D9%85%DB%8C-%D8%B3%D8%AE%D8%AA-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1796997689.6638966,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1796997692.1500554,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1081283,
       "published_at": null,
@@ -81941,7 +82133,7 @@
       "discovery_timestamp": 1796995897.2579865,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081280,
@@ -100383,19 +100575,14 @@
         "card": "پیشنهاد انتشار\nپسر کو ندارد نشان از پدر!\nhttps://footballi.net/video/1081283/%D9%BE%D8%B3%D8%B1-%DA%A9%D9%88-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF-%D9%86%D8%B4%D8%A7%D9%86-%D8%A7%D8%B2-%D9%BE%D8%AF%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1337,
         "decided_at": "2026-12-11T14:00:54.059682+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1796997654.0597017,
-    "keyboard_codes": [
-      "A8DA192A1A20"
-    ],
-    "receipts": {
-      "1339": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -101855,7 +102042,8 @@
     "footballi:1081187": "excluded_content",
     "footballi:1081199": "excluded_content",
     "footballi:1081198": "excluded_content",
-    "footballi:1081234": "excluded_content"
+    "footballi:1081234": "excluded_content",
+    "footballi:1081287": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
