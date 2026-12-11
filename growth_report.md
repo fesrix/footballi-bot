@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-10 → 2026-12-08
-- Tracked videos: 300
-- Queue size: 1
-- Uploads today: 5
+- Tracked videos: 302
+- Queue size: 0
+- Uploads today: 6
 
 ## This run at a glance
 
@@ -14,8 +14,8 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 5 videos: Waiting for editorial approval.
@@ -24,15 +24,15 @@
 - Telegram review, 150 videos: Declined during Telegram review.
 
 ### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 1 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 85 | 733272 | 249636.0 | 762 |
+| SHORTS | 87 | 733272 | 249636.0 | 762 |
 | VIDEO | 179 | 244460 | 431566.0 | 517 |
 | SUMMARY | 19 | 43782 | 157151.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -42,6 +42,12 @@
 
 ## Uploads today
 - Regular long videos: 2; Shorts: 3; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open NZlVvEELNRE in Studio](https://studio.youtube.com/video/NZlVvEELNRE/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -53,10 +59,10 @@
 - Candidates with an Analytics adjustment: 0
 - main: 106 mature samples, preferred Tehran times: 17:00
 - short: 70 mature samples, preferred Tehran times: 19:00
-- Published at 14:39 Tehran | Title style: direct | Queue factor: 1
+- Published at 15:01 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-11
+- Mode: auto | Status: ready | Tehran date: 2026-12-11
 - Public uploads indexed: 257 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 25 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
