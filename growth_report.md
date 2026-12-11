@@ -8,14 +8,24 @@
 ## This run at a glance
 
 - **Sync YouTube Analytics:** Finished. Details are below or in the step log.
-- **Process video queue:** Failed. Open the Process video queue step log for the error.
+- **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Not run in this execution.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
+
+### Videos
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
+- 0 videos in the publishing queue at the end of the regular pass.
+- Sent 5 Telegram review cards.
+- Telegram review, 11 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Missing audio.
+- Telegram review, 325 videos: The file did not pass the video quality or format checks.
+- Telegram review, 169 videos: Declined during Telegram review.
 
 ### Comments
-- Found 6 new comments; reviewed 6.
-- Sent 0 replies, removed 2 comments, and kept 4 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -29,6 +39,13 @@
 | VIDEOCAST | 5 | 3805 | 10463.0 | 12 |
 | UNKNOWN | 1 | 3199 | 545.0 | 0 |
 | POSHTE_KHAT | 8 | 2266 | 5433.0 | 8 |
+
+## Uploads today
+- Regular long videos: 1; Shorts: 2; priority uploads: 0.
+
+## Live match priority
+- Fixture source: ok | Iranian fixtures: 4
+- Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-08 | Revision: 90fa4ceedb6389ad
