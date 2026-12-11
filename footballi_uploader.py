@@ -497,7 +497,20 @@ def recovered_publication_title(candidate):
     return source_title
 
 
-def format_upload_title(title, candidate, category):
+def short_caption_packaging(candidate):
+    """Only the official Instagram source, never a stored review-card title."""
+    if (candidate.get("source") != "instagram"
+            or not telegram.source_id(candidate).startswith("instagram:")
+            or str((candidate.get("source_metadata") or {}).get("ownerUsername") or "").casefold() != "footballiapp"):
+        return "", "", {}
+    source = publication_source_title(candidate)
+    caption = candidate.get("description") or ""
+    evidence = source_packaging.short_caption_title_evidence(source, caption)
+    titles = evidence.get("titles") or []
+    return (titles[0] if titles else ""), source_packaging.short_caption_narrative(source, caption), evidence
+
+
+def format_upload_title(title, candidate, category, *, short_topic=""):
     if footballi_show(candidate) == "POSHTE_KHAT":
         category = "POSHTE_KHAT"
     source_title = publication_source_title(candidate)
@@ -512,7 +525,7 @@ def format_upload_title(title, candidate, category):
     useful = recovered_publication_title(candidate)
     if useful != source_title and (recovered := source_packaging.fit_headline(useful, category)):
         return recovered
-    return (fitted or source_packaging.fit_headline(source_title, category)
+    return (short_topic or fitted or source_packaging.fit_headline(source_title, category)
             or source_packaging.programme_label(source_title, category)
             or "ویدیوی فوتبالی")
 
@@ -533,9 +546,9 @@ def format_source_description(description, source_url):
 
 
 def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
-                            long_source_fallback=False, description_trace=None):
+                            long_source_fallback=False, description_trace=None, short_topic="", short_narrative=""):
     source_title = publication_source_title(candidate)
-    title = format_upload_title(seo.get("title", source_title), candidate, category)
+    title = format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
     if description_trace is not None:
@@ -568,6 +581,14 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
             draft, description_source, description_title, source_title, source_url or "", description,
             allow_source_headline=instagram or exact_website or long_source_fallback,
         )
+        if short_narrative and basis in {"source_credit", "source_headline"}:
+            # Prose recovery is independent of title recovery. Keep any already
+            # useful authored prose, and avoid duplicating a complete headline.
+            recovered, recovered_basis = source_packaging.authored_description(
+                "", short_narrative, title, source_title, source_url or "", description,
+            )
+            if recovered_basis == "source_editorial":
+                description, basis = recovered, "source_editorial"
         if description_trace is not None:
             description_trace["basis"] = basis
         if marker:
@@ -1087,7 +1108,7 @@ def repair_official_thumbnail(video_id):
 def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
                       match_context: dict | None = None, *, description_source: str | None = None,
-                      write_title: bool = False, rescue_title: bool = False) -> dict:
+                      write_title: bool = False, rescue_title: bool = False, short_title_evidence=None) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1103,6 +1124,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                         kwargs["write_title"] = write_title
                     if "rescue_title" in sig.parameters:
                         kwargs["rescue_title"] = rescue_title
+                    if "short_title_evidence" in sig.parameters:
+                        kwargs["short_title_evidence"] = short_title_evidence
                     return fn(title, desc, category, is_short, **kwargs)
                 if len(sig.parameters) >= 4:
                     return fn(title, desc, category, is_short)
@@ -1554,6 +1577,22 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         clean_headline = recovered_publication_title(candidate)
         repaired_headline = clean_headline != source_title
         source_title = clean_headline
+    short_topic = short_narrative = ""
+    short_title_evidence = None
+    short_editorial = (is_short and approved_instagram and not footballi_show(candidate)
+                       and not source_packaging.programme_label(source_title, title_category))
+    short_rescue = (short_editorial and not source_packaging.usable_source_headline(
+        source_packaging.fit_headline(source_title, title_category)))
+    if short_editorial:
+        evidence_topic, short_narrative, authoring = short_caption_packaging(candidate)
+        if short_rescue:
+            short_topic = evidence_topic
+            short_title_evidence = authoring if authoring and (short_topic or short_narrative) else None
+            print(f"[SHORT-SOURCE] title_tier={authoring.get('tier', 'none')} "
+                  f"narrative={'verified' if short_narrative else 'unavailable'}")
+            if short_topic:
+                source_title = short_topic
+                repaired_headline = True
     fallback = packaging_pilot.build_metadata(None, source_title, source_description, title_category) if arm else None
     if not fallback:
         arm = None
@@ -1566,7 +1605,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         elif approved_instagram:
             reaction_context = (source_packaging.instagram_reaction_context(source_title, source_description)
                                 if repaired_headline else "")
-            description_source = (reaction_context
+            description_source = ((short_narrative if short_rescue else "") or reaction_context
                                   or source_packaging.instagram_editorial_context(source_title, source_description)
                                   or source_description)
     if arm == "treatment":
@@ -1580,12 +1619,16 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         seo = call_generate_seo(source_title, editorial_description or source_description, seo_category, is_short,
                                 learning_context=style, match_context=match_context,
                                 description_source=description_source, write_title=approved_instagram,
-                                rescue_title=repaired_headline)
+                                rescue_title=repaired_headline, short_title_evidence=short_title_evidence)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
                             and route in {"telegram_review", "trusted_show", "manual_link"})
     description_options = {"description_source": description_source} if description_source is not None else {}
+    if short_topic:
+        description_options["short_topic"] = short_topic
+    if short_narrative:
+        description_options["short_narrative"] = short_narrative
     description_trace = {}
     metadata = format_publish_metadata(
         seo, candidate, title_category, source_url, marker, long_source_fallback=long_source_fallback,
@@ -1614,7 +1657,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     seo, candidate, title_category, source_url, marker,
                     description_source=None if source_conflict else description_source,
                     long_source_fallback=long_source_fallback and not source_conflict,
-                    description_trace=description_trace,
+                    description_trace=description_trace, short_topic=short_topic,
+                    short_narrative="" if source_conflict else short_narrative,
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
@@ -1723,6 +1767,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
           f"contract={source_packaging.DESCRIPTION_PROMPT_VERSION}")
     if not source_packaging.usable_source_headline(final_title):
         print("[TITLE] basis=generic_fallback reason=no_safe_complete_source_title")
+    elif short_topic:
+        print(f"[TITLE] basis=source_{short_title_evidence.get('tier', 'topic')} reason=no_safe_complete_headline")
     elif repaired_headline:
         print("[TITLE] basis=recovered_source_title")
     print(f"[UPLOAD] Publishing {cat} ({'priority' if priority_summary else fmt} | Score: {candidate.get('ai_score', 6)}/10): {final_title}")
@@ -2140,7 +2186,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 if changed_revision:
                     candidate["telegram_screening_generation"] = record["generation"]
             continue
-        title = format_upload_title(candidate["title"], candidate, episode)
+        topic = short_caption_packaging(candidate)[0] if short and not episode and not manual_revision else ""
+        title = format_upload_title(candidate["title"], candidate, episode, short_topic=topic)
         if not manual_revision and originals.prohibited(candidate, downloaded, title):
             continue
         if episode:

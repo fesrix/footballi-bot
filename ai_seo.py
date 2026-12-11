@@ -68,7 +68,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           is_short: bool = False, learning_context: str | None = None,
                           match_context: dict | None = None, packaging_arm: str | None = None,
                           description_source: str | None = None, write_title: bool = False,
-                          rescue_title: bool = False) -> dict:
+                          rescue_title: bool = False, short_title_evidence=None) -> dict:
     from learning import TITLE_STYLES
 
     guide = TITLE_STYLES.get(learning_context)
@@ -76,8 +76,13 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     if guide:
         system_prompt += f"\nTitle preference, where supported by the choices: {guide}"
     choices = {}
+    short_authoring = short_title_evidence if is_short and packaging_arm != "treatment" else None
     if packaging_arm != "treatment":
         choices = source_packaging.evidence(title, description, category, is_short)
+        if short_authoring:
+            # Do not let a too-long offer prevent the model receiving the
+            # full trusted passage. A generic title is only a last resort.
+            choices["titles"] = short_authoring.get("titles") or ["ویدیوی فوتبالی"]
         if not choices["titles"]:
             return source_seo_metadata(title, description, category, is_short)
     payload_data = choices
@@ -100,7 +105,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             "Programme labels and summary scores must stay as supplied."
         )
         payload_data = {"category": category, "titles": titles, "context": sentences}
-    if rescue_title:
+    if short_authoring:
+        system_prompt += source_packaging.SHORT_TITLE_EVIDENCE_PROMPT
+        payload_data = {**payload_data, "title_source_fact": short_authoring["source"]}
+    elif rescue_title:
         system_prompt += source_packaging.RESCUED_TITLE_PROMPT
         payload_data = {**payload_data, "title_source_fact": title}
     facts, headline, headline_options = (source_packaging.description_evidence(title, description_source)
@@ -121,7 +129,12 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             valid = packaging_pilot.build_metadata(result, title, description, category)
             if not valid or valid["packaging_outcome"] != "selected":
                 return None
-        if valid and rescue_title:
+        if valid and short_authoring:
+            written = next((safe for offered in choices["titles"]
+                            if (safe := source_packaging.validate_rescued_title(result.get("written_title"), offered))), "")
+            if written:
+                valid["title"] = written
+        elif valid and rescue_title:
             written = source_packaging.validate_rescued_title(result.get("written_title"), title)
             if written:
                 valid["title"] = written
