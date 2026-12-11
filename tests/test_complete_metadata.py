@@ -235,6 +235,9 @@ class CompleteMetadataTests(unittest.TestCase):
                         request.assert_called_once()
                         offered = json.loads(request.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])
                         self.assertEqual(offered["description_facts"], [fallback])
+                        self.assertEqual(offered["description_headline"], "")
+                        prompt = request.call_args.kwargs["json"]["systemInstruction"]["parts"][0]["text"]
+                        self.assertIn("opening of the YouTube description", prompt)
                     else:
                         request.assert_not_called()
 
@@ -301,6 +304,19 @@ class CompleteMetadataTests(unittest.TestCase):
         facts = packaging.description_facts(score, title)
         self.assertEqual(packaging.validate_description_draft(score.replace("۳ بر ۲", "۲ بر ۳"), facts, title), "")
         self.assertEqual(packaging.description_facts(score, "گزارش نتیجه ۲ بر ۳"), [])
+
+    def test_title_only_prose_preserves_negation_and_does_not_recast_first_person(self):
+        # First-person text is carried as the existing attributed headline,
+        # never converted to indirect speech by guessing at its pronouns.
+        personal = "نوید نمونه: من هفته بعد به تمرین برنمی‌گردم"
+        self.assertEqual(packaging.description_evidence(personal, "")[2], ())
+        title = "نوید نمونه: بازیکنان سپیدار معرفی نمی‌شوند"
+        facts, _, options = packaging.description_evidence(title, "")
+        self.assertEqual(len(options), 2)
+        drafted = options[1]
+        self.assertEqual(packaging.validate_description_draft(drafted, facts, title, headline_options=options), drafted)
+        for invalid in (drafted.replace("نمی‌شوند", "می‌شوند"), drafted.replace("سپیدار", "تیم منطقه")):
+            self.assertEqual(packaging.validate_description_draft(invalid, facts, title, headline_options=options), "")
 
     def test_video_segment_fragment_can_be_composed_as_a_sentence(self):
         title = "نشست خبری مربی سپیدار"
