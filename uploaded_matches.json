@@ -62483,12 +62483,12 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-11T15:31:29.803493+00:00",
+    "finished_at": "2026-12-11T19:06:44.203400+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "review_download_failed": 1
+      "review_download_failed": 2
     },
     "uploads": {
       "main": 0,
@@ -62506,6 +62506,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 157,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 314,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1796987342.340885,
@@ -81973,43 +81991,76 @@
         "reply_id": "UgwsikKaheB3iZMtHCR4AaABAg.AeHT1MqV9b9AeHTIZYNFOs",
         "video": "qALDE9nkg3c",
         "reply_basis": "conversation"
+      },
+      "UgwAGRsr9d7Rm5q2X-94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "a0908866eef8f0b2308997ba68021c690bc151f6547a6617c2895d56a9b17ef3",
+        "reviewed_at": 1797003409,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyA6nLCtGOpAeZToF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f30c5a83c1a32128a28b3446ae1861514fab691e7c17eeae5d66547c4bf9a3c9",
+        "reviewed_at": 1797003409,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx_tr0BtHqkDlIUJFR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ce5c3730bd507c741f529db7c2ff93a726fbad4db6a899d4952628d4d367464f",
+        "reviewed_at": 1797003409,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw0jm9OXD7HiAqwhTh4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "704c298a20348bbf47d1a100b0e8cb1b8a8f7ffa0830bf5ef898487dc4c1a3a5",
+        "reviewed_at": 1797003411,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugw0jm9OXD7HiAqwhTh4AaABAg.AeHWf5X8UVuAeH_6A3_cfH",
+        "video": "NZlVvEELNRE",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 168,
-      "write": 650,
+      "read": 178,
+      "write": 700,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 0,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 3,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
-      "retries": 7,
-      "ai_retries": 7,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 7,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 168,
-      "write_units": 650,
+      "read_units": 178,
+      "write_units": 700,
       "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1VVl6Vk9WRWw1VFZSRmQwNUVUWE5OVkdNMVRtcFJNVTU2YXpGTmFrbDRUVlJCTUUxNWQybFdWMlEyVGtSWk5XTlRNWFpUTTJRMlZVVmFlRmR0VlhsYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1FNXFiSGhNVnpsTVpETndVVkp1Um1GYVZFcHJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUUxRVp6Uk5SR2Q0VG5wbmVrNVVUWE5OVkdNMVRtcEZkMDlFWjNkUFJFVXpUMFJOTVUxNWQybFdWMlEwWWxoRk5GUkZXWFJZTUVvMVZUQm9ibFJZU25GTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RHTlVhRTFTYVRGbVVXNXNWRk5IWkU1amJXOTRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998334,
+  "last_successful_run_slot": 998335,
   "footballi_recent_publications": {
     "1081335": 1797003086.36533,
     "1081334": 1797003086.36533,
@@ -82260,7 +82311,9 @@
       "discovery_timestamp": 1797003089.3713508,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797004592.5994527
     },
     {
       "video_id": 1081327,
@@ -82288,7 +82341,9 @@
       "discovery_timestamp": 1797003089.8034582,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081321,
@@ -101379,20 +101434,19 @@
         "generation": 1,
         "sha256": "502aa56ae1782c732536b38287ce0f264e6aefb12fc369c61782188d3ece89c7",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیروزی تسوکایف مقابل مبین عظیمی؛ پنجمین برد بانک شهر در فینال لیگ برتر کشتی آزاد\nhttps://footballi.net/video/1081329/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%AA%D8%B3%D9%88%DA%A9%D8%A7%DB%8C%D9%81-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 516 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیروزی تسوکایف مقابل مبین عظیمی؛ پنجمین برد بانک شهر در فینال لیگ برتر کشتی آزاد\nhttps://footballi.net/video/1081329/%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%AA%D8%B3%D9%88%DA%A9%D8%A7%DB%8C%D9%81-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 516 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1361
       }
     },
     "updated_at": 1797003053.8479228,
     "keyboard_codes": [
-      "8EA45CD89F8F",
-      "F9C841EB1D80",
-      "54DF98562D68",
-      "797BA9955453",
-      "F9F2C621D8CD"
+      "858F8BC2E070",
+      "7A337AF16A6A",
+      "58E8550C26B9"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 5
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
