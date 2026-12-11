@@ -527,6 +527,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
             )
         description = source_packaging.authored_description(
             seo.get("description_draft"), description_source, title, source_title, source_url or "", description,
+            allow_source_headline=bool(candidate.get("exact_mp4") and telegram.source_id(candidate).startswith("footballi:")),
         )
         if marker:
             description += "\n\n" + marker
@@ -1522,7 +1523,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     description_source = None
     if arm != "treatment" and not trial_arm and route != "manual_link":
         if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
-            description_source = editorial_description or ""
+            description_source = editorial_description or source_description
         elif approved_instagram:
             description_source = (source_packaging.instagram_reaction_context(source_title, source_description)
                                   if repaired_headline else "") or source_description
