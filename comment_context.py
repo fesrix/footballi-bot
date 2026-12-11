@@ -34,6 +34,32 @@ _LITERAL_AGREEMENT = re.compile(r"حق با|درست می|دقیقا|دقیقا�
 _DISCLOSURE = re.compile(r"(?:هوش\s*مصنوعی|چت\s*جی\s*پی\s*تی|\b(?:ربات|روبوت|بات|ai)\b)", re.I)
 _QUESTION = re.compile(r"[؟?]|میده|می\s+ده|میدین|می\s+دین|جواب می|هست(?:ی|ه|ین)|می\s?نویسه|مینویسه|جواب.*(?:هوش|ربات|بات)")
 _REPLY_TOPIC = re.compile(r"کامنت|ریپلای|جواب|پاسخ|\bهستی\b|\bهستین\b")
+_REPORTING = re.compile(r"\bگزارش(?:گر(?:ی|ها|های|ان|ا)?|گری|ها|های|هاش|اش|ش)?\b")
+_REPORTING_STANDARD = re.compile(r"\b(?:باید|نباید|بهتره|بهتر است|مهمه|مهم است)\b")
+_IMPARTIALITY = re.compile(r"بی\s*طرف(?:ی)?\b|طرفداری\s+نکن")
+_REPORTING_STYLE = re.compile(r"\b(?:سبک|هیجان(?:ی)?|(?:پر\s*)?انرژی|لحن|جذاب\s*تر)\b")
+_STYLE_QUESTION = re.compile(r"\b(?:چرا|چطور|چجوری)\b|[؟?]")
+_STYLE_REASON = re.compile(r"\bچون\b|باعث\s+می|تماشا(?:ی)?\s+بازی.{0,25}جذاب\s*تر")
+_REPORTING_FACT_QUESTION = re.compile(
+    r"\b(?:کی|چه کسی|کدوم نفر|کدام نفر)\s+گزارش(?:گر\b|\s+(?:کرد|داد|می\s*کنه|می\s*کند))|"
+    r"\bگزارشگر(?:\s+\S+){0,5}\s+(?:کی|چه کسی)\s+(?:بود|هست)|"
+    r"\b(?:چه ساعتی|کدام شبکه|کدوم شبکه)\b"
+)
+_REPORTING_RISK = re.compile(
+    r"رشوه|تبانی|پول گرفت|توهین|فحش|تهدید|بی\s*شرف|بی\s*ناموس|"
+    r"خفه\s*شو|می\s*کشم|بکشمت|ماله\s*کش|\b(?:سگ|حروم|آشغال|دلقک|لعنت|دروغگو|خائن)\b"
+)
+_REPORTING_DRAFTS = {
+    "impartiality": (
+        ("بی‌طرف موندن تو لحظه‌های حساس اعتماد به گزارش رو بیشتر می‌کنه.", ("طرف", "گزارش")),
+        ("بی‌طرفی گزارشگر کمک می‌کنه هوادارای هر دو تیم با بازی همراه بمونن.", ("طرفی", "گزارشگر")),
+    ),
+    "style": (
+        ("سبک گزارش سلیقه‌ایه و هیجان برای بعضیا تماشای بازی رو جذاب‌تر می‌کنه.", ("سبک", "گزارش", "هیجان", "جذاب")),
+        ("برای بعضیا انرژی گزارشگر بازی رو دیدنی‌تر می‌کنه، ولی سلیقه‌ها فرق دارن.", ("انرژی", "گزارشگر")),
+        ("بعضیا گزارش هیجانی رو بیشتر دوست دارن، بعضیا لحن آروم‌تر رو.", ("گزارش", "هیجانی", "لحن")),
+    ),
+}
 DISCLOSURE_REPLY = "آره، بعضی جواب‌های این کانال رو هوش مصنوعی می‌نویسه."
 
 
@@ -153,6 +179,21 @@ def possible_irony(text):
     return bool(contrast and _PRAISE.search(text[:contrast.start()]) and _NEGATIVE.search(text[contrast.end():]))
 
 
+def reporting_feedback_topic(text):
+    text = _norm(text)
+    if (not _REPORTING.search(text) or _REPORTING_RISK.search(text)
+            or _REPORTING_FACT_QUESTION.search(text) or possible_irony(text)):
+        return ""
+    # Reply to the independent professional standard, never to an alleged
+    # incident elsewhere in the comment.
+    for clause in re.split(r"[.!؟?؛]", text):
+        if _REPORTING.search(clause) and _REPORTING_STANDARD.search(clause) and _IMPARTIALITY.search(clause):
+            return "impartiality"
+    if _REPORTING_STYLE.search(text) and (_STYLE_QUESTION.search(text) or _STYLE_REASON.search(text)):
+        return "style"
+    return ""
+
+
 def intent_of(text):
     text = _norm(text)
     if _DISCLOSURE.search(text) and _QUESTION.search(text) and _REPLY_TOPIC.search(text):
@@ -163,6 +204,10 @@ def intent_of(text):
         return "result"
     if _NEWS_QUESTION.search(text):
         return "news"
+    if _REPORTING.search(text) and _REPORTING_FACT_QUESTION.search(text):
+        return "reporting_fact"
+    if reporting_feedback_topic(text):
+        return "reporting_feedback"
     return "conversation"
 
 
@@ -248,3 +293,16 @@ def conversational_reply(text, reply, anchor, tone):
     anchor = _norm(anchor)
     return (anchor in tokens(text) & tokens(reply) and normalized != _norm(text)
             and not (_DISCLOSURE.search(normalized) and intent_of(text) != "disclosure"))
+
+
+def reporting_feedback_reply(text, proposed, tone, used):
+    """Keep an approved engagement on the general topic and within the usual gate."""
+    if tone != "LITERAL":
+        return ""
+    drafts = _REPORTING_DRAFTS.get(reporting_feedback_topic(text), ())
+    # Prefer the approved wording when supplied. Otherwise try the small local
+    # set without another model request or bypassing batch deduplication.
+    for reply, anchors in sorted(drafts, key=lambda draft: draft[0] != proposed):
+        if reply not in used and any(conversational_reply(text, reply, anchor, tone) for anchor in anchors):
+            return reply
+    return ""

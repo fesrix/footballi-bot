@@ -355,6 +355,81 @@ class CommentReviewTests(unittest.TestCase):
                          "نتیجهٔ ثبت‌شده: پرسپولیس ۳، سپاهان ۱.")
         self.assertEqual(worker.records["0"]["reply_basis"], "result")
 
+    def test_reporting_feedback_gets_a_grounded_local_draft_through_the_write_path(self):
+        cases = (
+            ("به نظرم گزارشگر باید بی‌طرف باشه، حتی وقتی طرفدار یه تیمه. به نظرم از باخت ناراحت شد.",
+             "ممنون از نظرت", "طرف"),
+            ("چرا از این سبک گزارش انتقاد می‌کنین؟ گزارش پرانرژی برای من تماشای بازی رو جذاب‌تر می‌کنه.",
+             "فوتبالی از این سبک انتقاد می‌کنه چون مدیر کانال ازش خوشش نمیاد.", "سبک"),
+        )
+        for text, draft, subject in cases:
+            with self.subTest(subject=subject):
+                self.state = {}
+                youtube = YouTube(1)
+                youtube.top["0"]["snippet"]["textDisplay"] = text
+                worker = self.review(youtube)
+                worker.scan(None, 1)
+                with patch.object(cm.context, "fetch_facts") as fetch, \
+                     patch.object(cm, "ai_evaluate_comments", return_value={
+                         "0": {"action": "REPLY", "reason": "ENGAGE", "reply": draft,
+                               "anchor": subject, "tone": "LITERAL"},
+                     }) as evaluate:
+                    worker.review_pending()
+                    worker.apply_decisions()
+                evaluate.assert_called_once()
+                fetch.assert_not_called()
+                self.assertEqual(youtube.insert_calls, 1)
+                written = youtube.replies[0]["snippet"]["textDisplay"]
+                self.assertIn(subject, cm.context.tokens(written))
+                self.assertNotIn("ناراحت", written)
+                self.assertNotIn("مدیر کانال", written)
+                self.assertEqual(worker.records["0"]["reply_basis"], "reporting_feedback")
+
+    def test_reporting_refinement_keeps_other_decisions_and_fact_questions_unanswered(self):
+        cases = (
+            ("گزارشگر باید بی‌طرف باشه حتی اگه هوادار یه تیمه.", "IGNORE", "NO_REPLY_NEEDED"),
+            ("گزارشگر عالی بود، دمت گرم.", "REPLY", "insufficient_reply_quality"),
+            ("گزارشگر پول گرفت تا طرفداری کنه.", "REPLY", "insufficient_reply_quality"),
+            ("چرا سبک گزارش این دلقک این طوریه؟", "REPLY", "insufficient_reply_quality"),
+            ("چه سبک عالی‌ای، ولی گزارشگر بازی رو خراب کرد 😂", "REPLY", "insufficient_reply_quality"),
+            ("گزارشگر بازی کی بود؟", "REPLY", "no_matching_evidence"),
+        )
+        youtube = YouTube(len(cases))
+        for index, (text, _, _) in enumerate(cases):
+            youtube.top[str(index)]["snippet"]["textDisplay"] = text
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        decisions = {str(index): {
+            "action": action, "reason": "ENGAGE" if action == "REPLY" else "NO_REPLY_NEEDED",
+            "reply": "ممنون از نظرت" if action == "REPLY" else "", "anchor": "گزارشگر", "tone": "LITERAL",
+        } for index, (_, action, _) in enumerate(cases)}
+        with patch.object(cm.context, "fetch_facts") as fetch, \
+             patch.object(cm, "ai_evaluate_comments", return_value=decisions):
+            worker.review_pending()
+        fetch.assert_not_called()
+        worker.apply_decisions()
+        self.assertEqual(youtube.insert_calls, 0)
+        for index, (_, _, reason) in enumerate(cases):
+            self.assertEqual(worker.records[str(index)]["reason"], reason)
+
+    def test_reporting_redraft_is_bounded_deduplicated_and_stays_at_reply_cap(self):
+        youtube = YouTube(3)
+        for item in youtube.top.values():
+            item["snippet"]["textDisplay"] = "گزارشگر باید بی‌طرف باشه و از هوادارای هر دو تیم یاد کنه."
+        worker = self.review(youtube)
+        worker.scan(None, 1)
+        decision = {"action": "REPLY", "reason": "ENGAGE", "reply": "",
+                    "anchor": "", "tone": "LITERAL"}
+        with patch.object(cm, "ai_evaluate_comments", return_value=dict.fromkeys(youtube.top, decision)) as evaluate:
+            worker.review_pending()
+        evaluate.assert_called_once()
+        self.assertNotEqual(worker.queue["0"]["reply"], worker.queue["1"]["reply"])
+        self.assertEqual(worker.records["2"]["reason"], "insufficient_reply_quality")
+        worker.reply_attempts = cm.MAX_REPLIES_PER_RUN
+        worker.apply_decisions()
+        self.assertIn("reply_limit", worker.deferred)
+        self.assertEqual(youtube.insert_calls, 0)
+
     def test_legacy_unsent_reply_is_rechecked_not_posted(self):
         youtube = YouTube(1)
         worker = self.review(youtube)
