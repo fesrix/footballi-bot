@@ -67041,7 +67041,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T17:31:19.342085+00:00",
+    "finished_at": "2026-12-12T21:01:52.196246+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -67062,6 +67062,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 178,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 358,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 18,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1797081233.402919,
@@ -88462,20 +88480,52 @@
         "reviewed_at": 1797094501,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyYON1Qe-duvtfucCJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ffb888730db87b2cfabf4f7d104f0c30c9fd7d0916f1d865fd7f341f59146124",
+        "reviewed_at": 1797096717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwLCWhIGwcl65_cX1h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4946aa25aa2d7df092cecc49fc4af61a5d91bbfcc342412baaa4f0319480d4c5",
+        "reviewed_at": 1797096717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxDDMU_3WC8C3IFU5Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f180f78073f5c1a9b290e534f5f03853731b41c2fded5674876597a01c0a91e3",
+        "reviewed_at": 1797096717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_NNHSRchxA3YO2qJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6675733305a157a4a1f339a500d1cfcce809613608c3225f2333cf68714e7f14",
+        "reviewed_at": 1797096717,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 212,
+      "read": 221,
       "write": 400,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -88487,16 +88537,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 212,
+      "read_units": 221,
       "write_units": 400,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1RVNUUlBSRWt5VG5wVmVVOUVUWE5OVkdNMVRtcG5NRTFxWnpSTmFsa3pUbFJKTkUxNWQybFdWMlEyVFROT2MxZFlTVEZsVlhCbVRucE9hRlZJYkROVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOdmVtTXllRnBqYWxZMVUydzRNMDB5UmxGbFdHUkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1VVp6TlBWRVYzVG5wWmVFMVVWWE5OVkdNMVRtcGpNVTlFWXpWTlZFRXpUbXBGZUU1VGQybFdWMlF6VEZoS1dHUkRNWEJaYTBsNlkwZGtkVTVxVm1aUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOamRHTnNaREJNVjJ4cFVXcE9kMW95TkRKT1ZqbERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998386,
+  "last_successful_run_slot": 998387,
   "footballi_recent_publications": {
     "1081617": 1797096676.9504683,
     "1081614": 1797096676.9504683,
@@ -88712,7 +88762,9 @@
       "discovery_timestamp": 1797096678.6245008,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081603,
@@ -110694,14 +110746,18 @@
         "generation": 1,
         "sha256": "2e6077bc41865a8200d141f15b2cd28be925277e513380c2cfe0af3507aae303",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبازیکنان چلسی به ورزشگاه اتحاد رسیدند\nhttps://footballi.net/video/1081612/%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 19 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبازیکنان چلسی به ورزشگاه اتحاد رسیدند\nhttps://footballi.net/video/1081612/%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 19 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1579
       }
     },
     "updated_at": 1797094916.609805,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "A0AF40E54B9E",
+      "4607CC7B0B41"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -112218,7 +112274,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 33
+      "classified_attempts": 34
     },
     "weekly": {
       "since": "2026-12-07",
@@ -112229,8 +112285,8 @@
       "mode": "auto",
       "date": "2026-12-12",
       "status": "invalid_classifications",
-      "scanned": 290,
-      "unclassified": 8,
+      "scanned": 291,
+      "unclassified": 9,
       "ambiguous": 26,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -116006,7 +116062,7 @@
       },
       "EV9keqgGWvE": {
         "title": "بیزاتی: شاید در نیم فصل فقط مهاجم نگیریم و در پست‌های دیگر هم بازیکن بگیریم",
-        "published_at": "2026-12-12T17:02:58Z",
+        "published_at": "2026-12-12T17:03:38Z",
         "generation": 2,
         "signature": "637b8bc3e48542dd5350210d99408fbea18c79680d5ae172df2024da69b8ea39",
         "checked_day": "2026-12-12",
@@ -116020,6 +116076,14 @@
         "published_at": "2026-12-12T17:01:39Z",
         "generation": 2,
         "signature": "04fc97c6586d411e92c1d67157ec250839fd7767696ff8f54ffa4bf99b6409fd",
+        "checked_day": "2026-12-12",
+        "invalid_attempts": 1
+      },
+      "QbdXiO7RAS0": {
+        "title": "صحبتهای بازیکنان فجرسپاسی در پایان بازی با تراکتور",
+        "published_at": "2026-12-12T17:04:41Z",
+        "generation": 2,
+        "signature": "9bd9ccbbca8b9922dde9b9c824d34d60f68971c6011960f63bc489a38cf334ee",
         "checked_day": "2026-12-12",
         "invalid_attempts": 1
       }
