@@ -1711,6 +1711,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
     if trial == packaging_pilot.DESCRIPTION_PILOT_VERSION and trial_arm == "treatment":
         context, trial_outcome = packaging_pilot.source_description_variant(final_title, source_title, source_description)
+        if context and source_packaging.contains_headline_filler(context):
+            context, trial_outcome = "", "safety_fallback"
         if context:
             variant = "source_context"
             proposed = format_source_description(context, source_url) + "\n\n" + marker
