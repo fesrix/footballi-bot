@@ -33,7 +33,7 @@ and adds #Shorts only for actual Shorts. Never add unrelated trends.
 Tags are separate hidden YouTube keywords. Choose a few source-backed terms.
 """
 
-DESCRIPTION_PROMPT_VERSION = "grounded-prose-v7"
+DESCRIPTION_PROMPT_VERSION = "grounded-prose-v8"
 PROSE_PROMPT = """
 Also return a "prose" string for the opening of the YouTube description.
 Write one or two short sentences in plain, conversational Persian, like a
@@ -939,6 +939,14 @@ def _source_editorial_prose(facts, title):
 
 
 def _clean_description_headline(headline, description):
+    # A marked caption heading can introduce several speakers without being
+    # a quote itself. Strip its terminal separator only when the entire
+    # literal heading is corroborated and independently forms a safe event.
+    if (headline.rstrip().endswith((":", "："))
+            and _prose_key(instagram_caption_headline(description)) == _prose_key(headline)):
+        heading = headline.rstrip(":： ")
+        if _nominal_event_prose(heading):
+            headline = heading
     if ((_SCORE.search(headline) and _conflicting_scores(headline, description)) or contains_source_instruction(headline)
             or _PROSE_INSTRUCTION.search(headline) or _description_promotion(headline) or contains_headline_filler(headline)
             or not meaningful_source_headline(headline) or _CREDIT_ONLY.fullmatch(headline)
@@ -1148,9 +1156,44 @@ def _request_prose(headline):
     return f"{prefix}: {claim}."
 
 
+def _nominal_event_prose(headline):
+    """Frame complete source-specified event nouns without guessing a quote.
+
+    Actor, recipient, time, purpose and interview context remain literal;
+    no inference that a request was carried out or a fan prediction came true.
+    """
+    plain = headline.rstrip(".!")
+    if (not plain or not _safe_headline_words(plain)
+            or _QUALIFIED.search(plain) or _TITLE_FOLLOWUP_RISK.search(plain)
+            or _UNSAFE_CUT.search(plain) or _DESCRIPTION_DIRECT.search(plain)
+            or contains_source_instruction(plain) or _PROSE_INSTRUCTION.search(plain)
+            or _description_promotion(plain)):
+        return ""
+    def complete_field(value):
+        return (bool(value.strip()) and value.split()[-1] not in
+                (_INCOMPLETE_END | {"مقابل", "برابر", "درباره", "توسط", "علیه", "نزد", "حوالی"}))
+
+    request = re.fullmatch(
+        r"درخواست (?:عجیب )?(?P<actor>[آ-ی‌ ]{2,55}?) از "
+        r"(?P<recipient>[آ-ی‌ ]{2,55}?)(?P<when> در [آ-ی‌0-9۰-۹ ]{1,55})? "
+        r"برای (?P<purpose>[آ-ی‌0-9۰-۹ ]{3,90})", plain)
+    if request and all(complete_field(value) for value in (request["actor"], request["recipient"],
+                                                            request["purpose"], request["when"] or "زمان")):
+        return (f"درخواست {request['actor']} از {request['recipient']}"
+                f"{request['when'] or ''} برای {request['purpose']} بود.")
+    interview = re.fullmatch(
+        r"گفت[‌ ]?و[‌ ]?گو با (?P<people>[آ-ی‌ ]{2,65}?) "
+        r"(?P<when>قبل از|پیش از|بعد از|پس از) (?P<context>[آ-ی‌0-9۰-۹ ]{3,100})", plain)
+    if interview and all(complete_field(value) for value in (interview["people"], interview["context"])):
+        return f"این گفت‌وگو با {interview['people']} {interview['when']} {interview['context']} انجام شد."
+    return ""
+
+
 def _headline_prose_options(cleaned, description=""):
     if not cleaned or _DESCRIPTION_QUESTION.search(cleaned) or contains_headline_filler(cleaned):
         return ()
+    if nominal := _nominal_event_prose(cleaned):
+        return (nominal,)
     if framed := _editorial_sentence(cleaned):
         return (framed,)
     if request := _request_prose(cleaned):
@@ -1255,7 +1298,8 @@ def primary_description_statement(headline, options):
     """A supported claim or concrete event deserves priority over background."""
     if not headline or not options:
         return False
-    if _DESCRIPTION_SPEAKER.fullmatch(headline) or _request_prose(headline):
+    if (_DESCRIPTION_SPEAKER.fullmatch(headline) or _request_prose(headline)
+            or (headline.startswith("درخواست ") and _nominal_event_prose(headline))):
         return True
     plain = headline.rstrip(".!")
     return (_declarative_headline(plain) and _safe_headline_words(plain)

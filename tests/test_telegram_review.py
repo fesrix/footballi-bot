@@ -63,6 +63,80 @@ class TelegramReviewTests(unittest.TestCase):
         self.assertEqual(original["telegram_review"]["offset"], 43)
         self.assertEqual(original["telegram_review"]["items"][self.key]["status"], "approved")
 
+    def test_decision_batch_ack_retries_when_keyboard_was_never_sent(self):
+        # A card was sent, but the separate reply-keyboard send timed out.
+        with patch.object(self.reviewer, "call", return_value=None):
+            self.reviewer.refresh_keyboard(self.state)
+        review = telegram.review_state(self.state)
+        self.assertFalse(review.get("keyboard_codes"))
+        code = self.card["button_id"][:12].upper()
+        update = {"update_id": 44, "message": {
+            "message_id": 100, "from": {"id": 8}, "chat": {"id": 8, "type": "private"},
+            "text": f"تأیید {code}"}}
+        snapshots = []
+        with patch.object(self.reviewer, "call", return_value=[update]):
+            self.reviewer.poll(self.state, lambda: snapshots.append(copy.deepcopy(self.state)))
+        self.assertEqual(self.card["status"], "approved")
+        self.assertTrue(snapshots[0]["telegram_review"]["keyboard_decisions_pending"])
+        self.assertEqual(len(review["receipts"]), 1)
+        # A failure sending the summary must retain the obligation, independent
+        # of the individual receipt; next run sends exactly one acknowledgement.
+        with patch.object(self.reviewer, "call", return_value={"message_id": 102}):
+            self.reviewer.flush_receipts(self.state, time.monotonic() + 30)
+        self.assertFalse(review["receipts"])
+        with patch.object(self.reviewer, "call", side_effect=[None, {"message_id": 103}]) as api:
+            self.reviewer.refresh_keyboard(self.state)
+            self.assertTrue(review["keyboard_decisions_pending"])
+            self.reviewer.refresh_keyboard(self.state)
+            self.reviewer.refresh_keyboard(self.state)
+            self.assertEqual(api.call_count, 2)
+            for call in api.call_args_list:
+                self.assertEqual(call.kwargs["text"], "تصمیم‌های این صفحه‌کلید پردازش شدند.")
+                self.assertEqual(call.kwargs["reply_markup"], {"remove_keyboard": True})
+        self.assertFalse(review.get("keyboard_decisions_pending"))
+
+    def test_non_owner_and_stale_decisions_do_not_create_batch_obligation(self):
+        review = telegram.review_state(self.state)
+        update = {"update_id": 45, "callback_query": self.callback(owner=4)}
+        with patch.object(self.reviewer, "call", side_effect=[[update], True]):
+            self.reviewer.poll(self.state, Mock())
+        self.assertEqual(self.card["status"], "waiting")
+        self.assertFalse(review.get("keyboard_decisions_pending"))
+        self.approve()
+        update = {"update_id": 46, "callback_query": self.callback()}
+        with patch.object(self.reviewer, "call", side_effect=[[update], True]):
+            self.reviewer.poll(self.state, Mock())
+        self.assertFalse(review.get("keyboard_decisions_pending"))
+        with patch.object(self.reviewer, "call") as api:
+            self.reviewer.refresh_keyboard(self.state)
+        api.assert_not_called()
+
+    def test_acknowledgement_waits_until_remaining_card_is_decided(self):
+        other = copy.deepcopy(self.card)
+        second_key = "footballi:9999"
+        other["button_id"] = telegram.approval_button(second_key, other["sha256"], other["generation"])
+        other["message_id"] = 199
+        review = telegram.review_state(self.state)
+        review["items"][second_key] = other
+        update = {"update_id": 47, "callback_query": self.callback()}
+        with patch.object(self.reviewer, "call", side_effect=[[update], True]):
+            self.reviewer.poll(self.state, Mock())
+        self.assertTrue(review["keyboard_decisions_pending"])
+        with patch.object(self.reviewer, "call", return_value={"message_id": 200}) as api:
+            self.reviewer.refresh_keyboard(self.state)
+        self.assertIn("keyboard", api.call_args.kwargs["reply_markup"])
+        self.assertTrue(review["keyboard_decisions_pending"])
+        code = other["button_id"][:12].upper()
+        update = {"update_id": 48, "message": {
+            "message_id": 201, "from": {"id": 8}, "chat": {"id": 8, "type": "private"}, "text": f"رد {code}"}}
+        with patch.object(self.reviewer, "call", return_value=[update]):
+            self.reviewer.poll(self.state, Mock())
+        self.assertEqual(other["status"], "rejected")
+        with patch.object(self.reviewer, "call", return_value={"message_id": 202}) as api:
+            self.reviewer.refresh_keyboard(self.state)
+        self.assertEqual(api.call_args.kwargs["reply_markup"], {"remove_keyboard": True})
+        self.assertFalse(review.get("keyboard_decisions_pending"))
+
     def test_failed_send_keeps_same_button_for_retry(self):
         self.card.pop("message_id")
         with patch.object(self.reviewer, "call", side_effect=[None, {"message_id": 99}]) as api:

@@ -200,6 +200,8 @@ class TelegramReview:
                             allowed_updates=["message", "callback_query"])
         if not isinstance(updates, list) or not updates:
             return
+        waiting_before = {key for key, item in review["items"].items()
+                          if item["status"] == "waiting"}
         callbacks = []
         for update in sorted(updates, key=lambda value: value["update_id"]):
             callback = update.get("callback_query")
@@ -225,6 +227,12 @@ class TelegramReview:
                     link = content.removeprefix("/upload ").strip()
                     result = self.register_link(state, link, message["message_id"])
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
+        decided_count = sum(review["items"].get(key, {}).get("status") in {"approved", "rejected"}
+                            for key in waiting_before)
+        if decided_count:
+            # This obligation is checkpointed with the decisions and offset.
+            # It must not depend on whether the earlier keyboard send worked.
+            review["keyboard_decisions_pending"] = True
         review["offset"] = max(update["update_id"] for update in updates) + 1
         review["updated_at"] = time.time()
         persist()
@@ -333,7 +341,9 @@ class TelegramReview:
                           and item.get("message_id")), key=lambda item: item["message_id"], reverse=True)
         codes = [item["button_id"][:12].upper() for item in waiting[:KEYBOARD_REVIEW_ROWS]]
         count = len(waiting)
-        if codes == review.get("keyboard_codes", []) and count == review.get("keyboard_waiting", 0):
+        pending_summary = count == 0 and review.get("keyboard_decisions_pending") is True
+        if (not pending_summary and codes == review.get("keyboard_codes", [])
+                and count == review.get("keyboard_waiting", 0)):
             return
         markup = {"keyboard": [[f"تأیید {code}", f"رد {code}"] for code in codes],
                   "resize_keyboard": True} if codes else {"remove_keyboard": True}
@@ -344,9 +354,15 @@ class TelegramReview:
         if self.call("sendMessage", chat_id=self.owner, text=text, reply_markup=markup) is not None:
             review["keyboard_codes"] = codes
             review["keyboard_waiting"] = count
+            if not codes:
+                review.pop("keyboard_decisions_pending", None)
+                print("[TELEGRAM] Decision summary sent.")
+        elif pending_summary:
+            print("[TELEGRAM] Decision summary pending retry.")
 
     def flush_receipts(self, state, deadline):
         receipts = review_state(state).get("receipts", {})
+        before = len(receipts)
         for message_id, result in list(receipts.items()):
             if time.monotonic() + 13 >= deadline:
                 break
@@ -355,6 +371,8 @@ class TelegramReview:
                                                 "allow_sending_without_reply": True})
             if reply is not None:
                 receipts.pop(message_id)
+        if before:
+            print(f"[TELEGRAM] Receipts sent: {before - len(receipts)} | pending: {len(receipts)}")
 
     def send_preview_probe(self, state, persist):
         """Exercise both directions when no real media passed the preview screening."""
