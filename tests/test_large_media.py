@@ -221,7 +221,7 @@ class LargeMediaQueueTests(unittest.TestCase):
                 self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + source)
                 self.assertEqual(card["status"], "published")
                 lines = [line for line in log.getvalue().splitlines() if line.startswith("[DESCRIPTION]")]
-                self.assertEqual(lines, [f"[DESCRIPTION] basis={basis} contract=grounded-prose-v3"])
+                self.assertEqual(lines, [f"[DESCRIPTION] basis={basis} contract=grounded-prose-v4"])
                 if selection is not None:
                     request = post.call_args.kwargs["json"]
                     payload = json.loads(request["contents"][0]["parts"][0]["text"])

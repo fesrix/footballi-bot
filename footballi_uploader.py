@@ -546,7 +546,8 @@ def format_source_description(description, source_url):
 
 
 def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
-                            long_source_fallback=False, description_trace=None, short_topic="", short_narrative=""):
+                            long_source_fallback=False, description_trace=None, short_topic="", short_narrative="",
+                            allow_link_only=False):
     source_title = publication_source_title(candidate)
     title = format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
     description = seo.get("description") or ""
@@ -580,6 +581,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
         description, basis = source_packaging.authored_description(
             draft, description_source, description_title, source_title, source_url or "", description,
             allow_source_headline=instagram or exact_website or long_source_fallback,
+            allow_link_only=allow_link_only,
         )
         if short_narrative and basis in {"source_credit", "source_headline"}:
             # Prose recovery is independent of title recovery. Keep any already
@@ -1624,7 +1626,14 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
                             and route in {"telegram_review", "trusted_show", "manual_link"})
+    # Only an explicitly approved exact website Short with a canonical
+    # source link may deliberately omit the editorial body.
+    allow_link_only = bool(is_short and approval_card and route == "telegram_review"
+                           and candidate.get("exact_mp4") and source_id.startswith("footballi:")
+                           and source_url and description_source is not None)
     description_options = {"description_source": description_source} if description_source is not None else {}
+    if allow_link_only:
+        description_options["allow_link_only"] = True
     if short_topic:
         description_options["short_topic"] = short_topic
     if short_narrative:
@@ -1659,6 +1668,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     long_source_fallback=long_source_fallback and not source_conflict,
                     description_trace=description_trace, short_topic=short_topic,
                     short_narrative="" if source_conflict else short_narrative,
+                    allow_link_only=allow_link_only and not source_conflict,
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
@@ -1729,9 +1739,12 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                 trial_outcome = "applied"
                 description_trace["basis"] = "trial_source_context"
 
+    link_only = (allow_link_only and description_trace.get("basis") == "source_link_only"
+                 and marker in final_desc.splitlines()
+                 and final_desc.splitlines()[-1:] == [format_source_description("", source_url)])
     if (not source_packaging.readable_headline(final_title)
             or source_packaging.clipped_source_prefix(final_title, source_title)
-            or not source_packaging.has_description_prose(final_desc)):
+            or (not link_only and not source_packaging.has_description_prose(final_desc))):
         print(f"[UPLOAD] Deferred {source_id}: incomplete metadata.")
         if approval_card:
             telegram.set_notice(approval_card, "انتشار تا آماده شدن عنوان و توضیح کامل به تعویق افتاد.")

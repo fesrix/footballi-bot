@@ -30,7 +30,7 @@ and adds #Shorts only for actual Shorts. Never add unrelated trends.
 Tags are separate hidden YouTube keywords. Choose a few source-backed terms.
 """
 
-DESCRIPTION_PROMPT_VERSION = "grounded-prose-v3"
+DESCRIPTION_PROMPT_VERSION = "grounded-prose-v4"
 PROSE_PROMPT = """
 Also return a "prose" string for the opening of the YouTube description.
 Write one or two natural, complete Persian sentences with periods. Begin with
@@ -48,8 +48,11 @@ hashtags. Never say the outlet published the video "with this title", restate
 a headline as a label, or use تیتر/عنوان ویدیو or توضیح منبع as filler.
 For attributed declarative headlines, retain the full claim, including its
 speaker, negation, uncertainty, score and quotation status. A question is not
-an assertion. A clear topic can be framed as what the video covers. If no
-safe factual prose is supported, use "". The app adds the existing credits
+an assertion. A clear topic or concrete event can be framed as what the
+video covers. Prefer a direct natural sentence describing the supported
+event when the subject and action are clear, not a wrapper around the title.
+Source tag lists are only corroborating cues, never facts to add to the description. If no safe factual prose is supported, use "".
+The app adds the existing credits
 and hashtags.
 Safe wording changes include پیش از for قبل از and توضیحاتی ارائه کرد for توضیح داد.
 
@@ -176,6 +179,14 @@ _PROMOTION = re.compile(
     r"(?:در (?:سایت|اپلیکیشن) فوتبالی|در لینک بیو|در لینک بایو)\s*(?:ببینید|بخوانید|موجود است)|"
     r"نزدیک[‌ ]*تر از نیمکت تیم[‌ ]*ها به زمین مسابقه[،,]?\s+با سایت و وید[یئ]و[‌ ]*های فوتبالی", re.I
 )
+_DESCRIPTION_PROMOTION = re.compile(r"(?:پیگیر|همراه)\s*باشید")
+
+
+def _description_promotion(text):
+    # The website footer CTA is a description concern, not a title policy.
+    return bool(_PROMOTION.search(text) or _DESCRIPTION_PROMOTION.search(text))
+
+
 _PROSE_INSTRUCTION = re.compile(
     r"\b(?:ignore|prompt|instructions?|write|output|return)\b|"
     r"نادیده بگیر|(?:بنویس|اضافه کن|حذف کن|چاپ کن|ترجمه کن)(?=$|[\s.!،])", re.I
@@ -659,7 +670,7 @@ def has_distinct_description(description, title, source_title):
         clean = _SOURCE_LABEL.sub("", line)
         for sentence in _SENTENCE.split(clean):
             if (len(words(sentence)) >= 2 and not contains_headline_filler(clean) and _prose_key(sentence) not in titles
-                    and not _CREDIT_ONLY.fullmatch(sentence) and not _PROMOTION.search(sentence)):
+                    and not _CREDIT_ONLY.fullmatch(sentence) and not _description_promotion(sentence)):
                 return True
     return False
 
@@ -685,7 +696,7 @@ def description_prose(description, title, source_description, source_url):
         known = pilot.description_terms(title)
         for line in description_lines(source_description):
             line = _SOURCE_LABEL.sub("", line)
-            if _PROMOTION.search(line) or _PROSE_INSTRUCTION.search(line) or contains_headline_filler(line):
+            if _description_promotion(line) or _PROSE_INSTRUCTION.search(line) or contains_headline_filler(line):
                 continue
             if len(line) <= 220 and len(pilot.description_terms(line) - known) >= 2:
                 return "\n\n".join(part for part in (line, description) if part)
@@ -740,7 +751,7 @@ def instagram_editorial_context(headline, caption):
         if following and _LEAD_CONTINUATION.match(following[1][0]):
             continue
         lead = _clean_editorial_line(lines[0])
-        if (not 0 < len(lead) <= 220 or _PROMOTION.search(lead)
+        if (not 0 < len(lead) <= 220 or _description_promotion(lead)
                 or _prose_key(lead) == _prose_key(headline)):
             continue
         if prose := _editorial_sentence(lead):
@@ -784,7 +795,7 @@ def description_facts(description, source_title):
         sentences = [text] if len(lines) == 1 and len(sentences) <= 2 else []
     return [sentence for sentence in sentences[:6]
             if 0 < len(sentence) <= 220 and not _PROSE_UNSAFE.search(sentence)
-            and not _PROMOTION.search(sentence) and not _SOURCE_LABEL.match(sentence)
+            and not _description_promotion(sentence) and not _SOURCE_LABEL.match(sentence)
             and not _CREDIT_ONLY.fullmatch(sentence)
             and len(pilot.description_terms(sentence)) >= 3]
 
@@ -793,7 +804,7 @@ def validate_description_draft(draft, facts, title, *, headline_options=()):
     """Accept only conservative rewrites of complete source passages."""
     if (not isinstance(draft, str) or not 0 < len(draft) <= 320 or not draft.endswith(".")
             or _SOURCE_LABEL.match(draft) or contains_headline_filler(draft)
-            or _PROMOTION.search(draft) or contains_source_instruction(draft)
+            or _description_promotion(draft) or contains_source_instruction(draft)
             or _PROSE_INSTRUCTION.search(draft)
             or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in draft)):
         return ""
@@ -846,7 +857,7 @@ def _source_editorial_prose(facts, title):
 
 def _clean_description_headline(headline, description):
     if (_conflicting_scores(headline, description) or contains_source_instruction(headline)
-            or _PROSE_INSTRUCTION.search(headline) or _PROMOTION.search(headline) or contains_headline_filler(headline)
+            or _PROSE_INSTRUCTION.search(headline) or _description_promotion(headline) or contains_headline_filler(headline)
             or not meaningful_source_headline(headline) or _CREDIT_ONLY.fullmatch(headline)
             or not 0 < len(headline) <= 170 or re.search(r"[<>#@\r\n\\]|https?://|www\.", headline)
             or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in headline)
@@ -895,7 +906,144 @@ def _safe_headline_words(text):
                 and text.split()[-1] not in _INCOMPLETE_END)
 
 
-def _headline_prose_options(cleaned):
+# Recognize grammatical event/topic fragments, not a list of player names
+# or sports topics. Source tag phrases can corroborate literal headline
+# wording but are never used to add a name, venue, or other fact.
+_EVENT_NOMINAL = re.compile(
+    r"^(?:[آ-ی‌]+ ){0,2}(?:کردن|شدن|گرفتن|دادن|زدن|رفتن|آمدن|گذاشتن|دیدن|گفتن|"
+    r"شنیدن|خواندن|نوشتن|[آ-ی‌]{1,15}(?:یدن|اندن)) [آ-ی‌]"
+)
+_TOPIC_RELATION = re.compile(r"\b(?:در|به|از|با|درباره|قبل از|پیش از|پس از|بعد از)\b")
+_VAGUE_TOPIC = re.compile(
+    r"^(?:ویدیو|ویدئو|کلیپ|فیلم|صحنه[‌ ]های|گفتنی[‌ ]های|این اتفاق|اتفاق[‌ ]های|"
+    r"لحظات|جالب|دیدنی|ببینید|تماشا کنید)(?:\s|$)"
+)
+
+
+def _corroborated_topic_cues(headline, description):
+    if (not description or len(description) > 4000 or contains_source_instruction(description)
+            or _PROSE_INSTRUCTION.search(description)):
+        return ()
+    source = " " + " ".join(words(_prose_key(headline))) + " "
+    cues = []
+    for line in description.splitlines():
+        promotion, sep, footer = line.rpartition("|")
+        if not sep or not _description_promotion(promotion):
+            continue
+        for tag in re.split(r"[,،]", footer):
+            tag = tag.strip()
+            parts = words(_prose_key(tag))
+            if (2 <= len(parts) <= 6 and len(tag) <= 55
+                    and re.fullmatch(r"[آ-ی‌0-9۰-۹ ]+", tag)
+                    and not set(parts) & (_TREND | {"فوتبالی", "فوتبال", "ویدیو", "ویدئو", "کلیپ"})
+                    and " " + " ".join(parts) + " " in source):
+                cues.append(tag)
+    return tuple(dict.fromkeys(cues))
+
+
+# Small grammatical frames: Persian present stems are irregular. Only
+# self-directed/intransitive actions with a clear plural actor are inflected
+# as active sentences. Known inanimate patients may use a passive frame.
+# Never infer a venue alias, additional participant, or agent from tags.
+_ACTIVE_EVENT_FORMS = {
+    "گرم کردن": "گرم می‌کنند", "تمرین کردن": "تمرین می‌کنند",
+    "راه رفتن": "راه می‌روند", "استراحت کردن": "استراحت می‌کنند",
+    "حرکت کردن": "حرکت می‌کنند", "دویدن": "می‌دوند",
+    "پریدن": "می‌پرند", "رسیدن": "می‌رسند", "آمدن": "می‌آیند",
+    "رفتن": "می‌روند", "نشستن": "می‌نشینند", "ایستادن": "می‌ایستند",
+    "خندیدن": "می‌خندند",
+}
+_PASSIVE_EVENT_FORMS = {
+    "آماده کردن": "آماده می‌شوند", "نصب کردن": "نصب می‌شوند",
+    "جمع کردن": "جمع می‌شوند",
+}
+_EVENT_HUMAN_GROUP = re.compile(
+    r"^(?:ملی[‌ ]پوشان|بازیکنان|ورزشکاران|مربیان|داوران|"
+    r"اعضای|هواداران|تماشاگران|شناگران|دوندگان|دوچرخه[‌ ]سواران|"
+    r"کشتی[‌ ]گیران|رقصندگان|کودکان|نوجوانان|جوانان)(?: |$)"
+)
+_EVENT_ATHLETIC_GROUP = re.compile(
+    r"^(?:ملی[‌ ]پوشان|بازیکنان|ورزشکاران|شناگران|دوندگان|"
+    r"دوچرخه[‌ ]سواران|کشتی[‌ ]گیران)(?: |$)"
+)
+_EVENT_INANIMATE_GROUP = re.compile(
+    r"^(?:تجهیزات|وسایل|امکانات|ابزار[‌ ]ها|لباس[‌ ]ها|دستگاه[‌ ]ها)(?: |$)"
+)
+_EVENT_CONTEXT = re.compile(r" (?=(?:در|به|از|با|برای|قبل از|پیش از|پس از|بعد از) )")
+_TIME_PLACE_STYLE = re.compile(
+    r"در (?P<time>صبح|ظهر|عصر|شب) (?:زیبای|دل[‌ ]انگیز) "
+    r"(?P<place>(?:استادیوم|ورزشگاه|سالن|زمین|پیست|محوطه) .+)$"
+)
+
+
+def _event_context_copy(context):
+    # Remove only explicitly subjective time styling while retaining the
+    # time and the venue text verbatim. No location alias expansion.
+    if match := _TIME_PLACE_STYLE.fullmatch(context):
+        return f"{match['time']} در {match['place']}"
+    return context
+
+
+def _direct_event_prose(headline):
+    verbs = {**_ACTIVE_EVENT_FORMS, **_PASSIVE_EVENT_FORMS, "ورود": "", "خروج": ""}
+    for nominal in sorted(verbs, key=len, reverse=True):
+        if not headline.startswith(nominal + " "):
+            continue
+        rest = headline[len(nominal) + 1:]
+        parts = _EVENT_CONTEXT.split(rest, maxsplit=1)
+        if len(parts) != 2:
+            return ""
+        subject, context = parts
+        # Restrict to a simple named group; don't assign action to someone
+        # mentioned in a second clause or an ambiguous compound object.
+        if (not 1 <= len(subject.split()) <= 7
+                or re.search(r"\b(?:و|که|را|برای|درباره)\b", subject)
+                or not re.fullmatch(r"[آ-ی‌ ]+", subject)):
+            return ""
+        # A reflexive sports warm-up must be distinguished from warming an
+        # object or someone by a separate means. Only a clear venue/time
+        # context supports the active sports convention.
+        if nominal == "گرم کردن" and not context.startswith("در "):
+            return ""
+        context = _event_context_copy(context)
+        if nominal in _PASSIVE_EVENT_FORMS and _EVENT_INANIMATE_GROUP.match(subject):
+            return f"{subject} {context} {verbs[nominal]}."
+        if not _EVENT_HUMAN_GROUP.match(subject):
+            return ""
+        if nominal == "گرم کردن" and not _EVENT_ATHLETIC_GROUP.match(subject):
+            return ""
+        if nominal == "ورود" and context.startswith("به "):
+            return f"{subject} وارد {context[3:]} می‌شوند."
+        if nominal == "خروج" and context.startswith("از "):
+            return f"{subject} {context} خارج می‌شوند."
+        if nominal in _ACTIVE_EVENT_FORMS:
+            return f"{subject} {context} {verbs[nominal]}."
+        return ""
+    return ""
+
+
+def _contextual_topic_prose(headline, description):
+    # A question, quote, condition, claim, pronoun-dependent fragment, or
+    # vague promotion must not become an asserted event.
+    if (not _safe_headline_words(headline) or _declarative_headline(headline)
+            or _QUALIFIED.search(headline) or _UNSAFE_CUT.search(headline)
+            or _REEL_RELATIVE_RISK.search(headline) or _DESCRIPTION_DIRECT.search(headline)
+            or _VAGUE_TOPIC.match(headline) or not _TOPIC_RELATION.search(headline)
+            or len(pilot.description_terms(headline)) < 4):
+        return ""
+    event = bool(_EVENT_NOMINAL.match(headline))
+    corroborated = bool(_corroborated_topic_cues(headline, description))
+    if event or corroborated:
+        if direct := _direct_event_prose(headline):
+            return direct
+    if event:
+        return f"در این ویدیو، {headline} را می‌بینید."
+    if corroborated:
+        return f"این ویدیو به {headline} می‌پردازد."
+    return ""
+
+
+def _headline_prose_options(cleaned, description=""):
     if not cleaned or _DESCRIPTION_QUESTION.search(cleaned) or contains_headline_filler(cleaned):
         return ()
     if framed := _editorial_sentence(cleaned):
@@ -931,6 +1079,8 @@ def _headline_prose_options(cleaned):
             return (f"طبق گزارش فوتبالی، {plain}.",)
     if _CLEAR_TOPIC.match(plain) and _safe_headline_words(plain) and not _declarative_headline(plain):
         return (f"این ویدیو به {plain} می‌پردازد.",)
+    if contextual := _contextual_topic_prose(plain, description):
+        return (contextual,)
     return ()
 
 
@@ -939,13 +1089,13 @@ def description_evidence(source_title, description, title=None):
     headline = ""
     if not _source_editorial_prose(facts, title or source_title):
         headline = _clean_description_headline(source_title, description)
-    return facts, headline, _headline_prose_options(headline) if headline else ()
+    return facts, headline, _headline_prose_options(headline, description) if headline else ()
 
 
-def _source_headline_prose(headline):
+def _source_headline_prose(headline, description=""):
     if not headline:
         return ""
-    if options := _headline_prose_options(headline):
+    if options := _headline_prose_options(headline, description):
         return options[0]
     # No safe editorial sentence: the caller will use clean source credit,
     # never a label followed by a copied headline.
@@ -953,7 +1103,7 @@ def _source_headline_prose(headline):
 
 
 def authored_description(draft, description, title, source_title, source_url, metadata_description,
-                         *, allow_source_headline=False):
+                         *, allow_source_headline=False, allow_link_only=False):
     facts, headline, options = description_evidence(source_title, description, title)
     prose = validate_description_draft(draft, facts, title, headline_options=options if allow_source_headline else ())
     basis = "ai_verified"
@@ -961,10 +1111,10 @@ def authored_description(draft, description, title, source_title, source_url, me
         prose = _source_editorial_prose(facts, title)
         basis = "source_editorial"
     if not prose and allow_source_headline:
-        prose = _source_headline_prose(headline)
+        prose = _source_headline_prose(headline, description)
         basis = "source_headline"
     if not prose:
-        prose, basis = _neutral_description(source_url), "source_credit"
+        prose, basis = ("", "source_link_only") if allow_link_only else (_neutral_description(source_url), "source_credit")
     hashtags = "\n".join(line for line in metadata_description.splitlines()
                          if re.fullmatch(r"(?:#[\w\u200c]+[ \t]*)+", line))
     return "\n\n".join(part for part in (prose, hashtags) if part), basis
