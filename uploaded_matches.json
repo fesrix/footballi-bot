@@ -1059,7 +1059,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1081448,
+      "published_at": null,
+      "discovered_at": 1797057081.1351135,
+      "url": "https://footballi.net/video/1081448/%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-1958-%D9%88-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D9%87",
+      "title": "فینال جام جهانی 1958 و قهرمانی برزیل به روایت پله",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | پله,جام جهانی,مستند,جام جهانی 1958",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-4f9baff8-5409-48c0-8eca-379220a77265.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/HqlyyCUEWpJwVTWcFR2Rk5IUF99NLTxGJYNrhmYd.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081448/%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-1958-%D9%88-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D9%87",
+      "source_published_at": null,
+      "source_first_seen_at": 1797057080.9133303,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797057081.1351557,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 277.711,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 277.711,
+        "packaging_prompt_version": "extractive-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "treatment",
+        "packaging_outcome": "selected",
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3010,7 +3058,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081448,
+  "max_seen_video_id": 1081452,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -63084,7 +63132,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T10:02:05.987411+03:30",
+    "finished_at": "2026-12-12T07:01:33.838920+00:00",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -63105,24 +63153,6 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 3,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 169,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 325,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 3,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797026876.797538,
@@ -83970,6 +84000,8 @@
   },
   "last_successful_run_slot": 998365,
   "footballi_recent_publications": {
+    "1081452": 1797058892.9024842,
+    "1081449": 1797058892.9024842,
     "1081448": 1797057080.9133303,
     "1081446": 1797057080.9133303,
     "1081443": 1797053476.6918383,
@@ -84067,9 +84099,7 @@
     "1081176": 1796947307.4036036,
     "1081171": 1796945478.9095273,
     "1081170": 1796945478.9095273,
-    "1081169": 1796945478.9095273,
-    "1081168": 1796943682.5943532,
-    "1081167": 1796943682.5943532
+    "1081169": 1796945478.9095273
   },
   "live_fixtures": {
     "fixtures": [
@@ -84081,7 +84111,7 @@
         "kickoff_at": "2026-12-12T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T10:00:50.614760+03:30",
+        "fetched_at": "2026-12-12T10:31:03.672295+03:30",
         "parser_version": 1
       },
       {
@@ -84092,7 +84122,7 @@
         "kickoff_at": "2026-12-12T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T10:00:50.614760+03:30",
+        "fetched_at": "2026-12-12T10:31:03.672295+03:30",
         "parser_version": 1
       },
       {
@@ -84101,9 +84131,9 @@
         "away_team": "شمس آذر قزوین",
         "competition": "",
         "kickoff_at": "2026-12-12T16:15:00+03:30",
-        "status": "live",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T10:00:50.614760+03:30",
+        "fetched_at": "2026-12-12T10:31:03.672295+03:30",
         "parser_version": 1
       },
       {
@@ -84114,40 +84144,68 @@
         "kickoff_at": "2026-12-12T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T10:00:50.614760+03:30",
+        "fetched_at": "2026-12-12T10:31:03.672295+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-12T10:00:50.614760+03:30",
+    "fetched_at": "2026-12-12T10:31:03.672295+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1081448,
+      "video_id": 1081452,
       "published_at": null,
-      "discovered_at": 1797057081.1351135,
-      "url": "https://footballi.net/video/1081448/%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-1958-%D9%88-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D9%87",
-      "title": "فینال جام جهانی 1958 و قهرمانی برزیل به روایت پله",
-      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | پله,جام جهانی,مستند,جام جهانی 1958",
+      "discovered_at": 1797058893.2465777,
+      "url": "https://footballi.net/video/1081452/%D8%B5%D8%AF%D8%A7%D9%82%D8%AA-%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A7%D8%B1%D8%AF%D9%88%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%D8%B3%D8%AA",
+      "title": "صداقت مربی تیم ملی امید: اردوها برای دیده شدن تمام استعدادهاست",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | فدراسیون فوتبال,تیم ملی امید,مصطفی صداقت",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
         "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-4f9baff8-5409-48c0-8eca-379220a77265.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-6dca378f-a306-44ce-b101-9c8bf02dc7aa.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/HqlyyCUEWpJwVTWcFR2Rk5IUF99NLTxGJYNrhmYd.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/w9sunjfDp9rJzzukWnsultKlPOPwzd43AKe9BynH.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1081448/%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-1958-%D9%88-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%BE%D9%84%D9%87",
+      "source_url": "https://footballi.net/video/1081452/%D8%B5%D8%AF%D8%A7%D9%82%D8%AA-%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A7%D8%B1%D8%AF%D9%88%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%AA%D9%85%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%D8%B3%D8%AA",
       "source_published_at": null,
-      "source_first_seen_at": 1797057080.9133303,
+      "source_first_seen_at": 1797058892.9024842,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797057081.1351557,
+      "discovery_timestamp": 1797058893.2466054,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1081449,
+      "published_at": null,
+      "discovered_at": 1797058893.8388495,
+      "url": "https://footballi.net/video/1081449/%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%BE%D9%84%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%86%D8%AA%D9%88%D8%B3-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84",
+      "title": "روزهای درخشان پله در سانتوس برزیل",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | پله,باشگاه سانتوس,مستند",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-1846f4af-be89-45ac-b025-7752183d7a9f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ZGomp552MdaMGmBtwBvzDnWo1wjaRJ8Lo5E5ZTIo.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081449/%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%BE%D9%84%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%86%D8%AA%D9%88%D8%B3-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84",
+      "source_published_at": null,
+      "source_first_seen_at": 1797058892.9024842,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797058893.8388884,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -84178,7 +84236,7 @@
       "discovery_timestamp": 1797057081.9188428,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081442,
@@ -84206,7 +84264,7 @@
       "discovery_timestamp": 1797051695.2753108,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 2,
       "next_media_attempt": 1797055986.104043
     },
@@ -104385,7 +104443,7 @@
         "notice": "رد شد."
       },
       "footballi:1081448": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "33ea0558ab42d008b82f6e09efee161c",
         "generation": 1,
@@ -104401,8 +104459,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1081446": {
         "status": "rejected",
@@ -104424,11 +104482,7 @@
       "33EA0558AB42",
       "715F3075D2DA"
     ],
-    "receipts": {
-      "1447": "رد شد.",
-      "1448": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "1449": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3
   },
