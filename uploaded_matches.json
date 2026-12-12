@@ -656,7 +656,8 @@
     "https://footballi.net/video/1081573/%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D8%B3%D8%AD%D8%B1%D8%AE%DB%8C%D8%B2%D8%A7%D9%86-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA",
     "https://footballi.net/video/1081583/%D9%82%D9%84%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D9%82%D8%AF%DB%8C%D9%85-%D9%85%DB%8C-%DA%A9%D9%86%D9%85",
     "https://footballi.net/video/1081586/%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D8%A7%D9%86-%D8%AF%D9%86%DB%8C%D8%A7-%D9%87%D9%85-%D9%85%D9%88%D9%82%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B1%D8%A7%D8%A8-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF",
-    "https://www.instagram.com/p/Dg2fC3otlHf/"
+    "https://www.instagram.com/p/Dg2fC3otlHf/",
+    "https://www.instagram.com/p/Dg2VG1wN_o4/"
   ],
   "uploaded_titles": [
     "خلاصه و حواشی بازی استقلال 5-1 آلومینیوم اراک",
@@ -1061,7 +1062,8 @@
     "بیزاتی: سحرخیزان مهاجم فوق‌ العاده‌ای است",
     "قلی‌زاده: این برد را به هواداران تقدیم می‌کنم",
     "آسانی: بزرگترین مهاجمان دنیا هم موقعیت خراب می‌کنند",
-    "موضوع ویدیو: شمس‌آذر و استقلال"
+    "موضوع ویدیو: شمس‌آذر و استقلال",
+    "هوادار نوجوان استقلال: به عشقِ آقا صالح"
   ],
   "last_apify_run": 1794461460.4437513,
   "unblocked_v2": true,
@@ -1124,12 +1126,26 @@
       "discovery_timestamp": 1797093078.8348033,
       "attempt_count": 7,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1797094811.8930042
+      "verified_is_short": false,
+      "duration_seconds": 302.536,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 302.536,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "control",
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1081587,
@@ -1163,71 +1179,6 @@
       "learning_factor": 1,
       "download_failures": 1,
       "next_media_attempt": 1797094949.8883529
-    },
-    {
-      "video_id": 0,
-      "published_at": 1797079430.0,
-      "discovered_at": 1797094477.1126897,
-      "url": "https://www.instagram.com/p/Dg2VG1wN_o4/",
-      "title": "هوادار نوجوان استقلال: به عشقِ آقا صالح",
-      "description": ".\nهوادار نوجوان استقلال: به عشقِ آقا صالح\n اومدیم، امیدواریم که لباسش را بگیریم\n\n#صالح_حردانی #استقلال",
-      "source_metadata": {
-        "alt": "Video by فوتبالی || footballiapp on December 12, 2026. May be an image of football, soccer, poster, stadium and text.",
-        "hashtags": [
-          "صالح_حردانی",
-          "استقلال"
-        ],
-        "ownerUsername": "footballiapp",
-        "ownerFullName": "فوتبالی || footballiapp",
-        "musicInfo": {
-          "artist_name": "footballiapp",
-          "song_name": "Original audio",
-          "uses_original_audio": true,
-          "should_mute_audio": false,
-          "should_mute_audio_reason": "",
-          "audio_id": "29169123312769682"
-        }
-      },
-      "mp4_url": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_G8Njq7ATkdWHzQxl-Bq2PQFSx4x4PvrYEttoheKkwtYA4SBMZvatXAoexgIqtUWMgS-f13Qq6CasQjzcZL_80CIu9CFJf5-G9pA.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=dDXkbpccY9EQ7kNvwHUWtgM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYyMDIxMTkxODI2MDAxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo5MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f1f5a40a28b39642&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85OTc2NjE1NkE2NzU0RUY4ODBFNzU3N0ExNzE5Njc0N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOUE2RkQ3OUExNTRBRTU4QkJFQzJENkY5NkUxOUU2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbinOai3YO1EBUCKAJDMywXQFd90vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=TWwo2uMUgH1nQXj4TuZgvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1gLToimv1ShkIAeX11726HV4ahWh03jAktjv9ZPG2AvomVUjSajDcppTJgHJ6Of5uhyG8u0uRcwjXHQdqVGeCxwpZai9bzOkR3AlhV5Of-tIiFglEloYjwjYtw&oh=00_AQWdOE3NJ50IsBvzJEHGcVzPjXhxpz4hBG7I5gwo4buiVw&oe=6B1F4F9B",
-      "poster_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958778730_980339774942564_7006038146281695188_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MDUxNzc0Mzg3NzIyNTAxNjQ2MjAyMTI0MzE1OTMyOTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=JzP1m79tyyoQ7kNvwHR5eOS&_nc_oc=AdqsfTtY5stTMbpJSpPT61-ADQWzl770QAJdQWAnKcnh9GFJ3S6Yn_ZfeTRbeZhlWh342DhgHkKROI0V7nNBl5Xb&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=TWwo2uMUgH1nQXj4TuZgvw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWhG_dqUgS9e8dIj-zpQBieQVjGq4gA5F0R9BpsilQlvQ&oe=6B2339E9",
-      "site_views": 145499,
-      "source": "instagram",
-      "source_url": "https://www.instagram.com/p/Dg2VG1wN_o4/",
-      "source_published_at": 1797079430.0,
-      "rights_status": "internal_authorized",
-      "content_type": "instagram_reel",
-      "discovery_timestamp": 1797094477.1126914,
-      "attempt_count": 3,
-      "is_short": true,
-      "originals_decision": "approved",
-      "ai_score": 6,
-      "category": "SHORTS",
-      "learning_factor": 1,
-      "verified_is_short": true,
-      "priority_class": "match_day",
-      "priority_reason": "fan:هوادار",
-      "fixture_id": "1958ef9d6b17a9f8",
-      "fixture_relation": "home_team",
-      "priority_until": "2026-12-13T01:45:00+03:30",
-      "home_team": "استقلال",
-      "away_team": "شمس آذر قزوین",
-      "competition": "لیگ برتر خلیج فارس",
-      "kickoff_at": "2026-12-12T19:45:00+03:30",
-      "duration_seconds": 93.967,
-      "pending_publication_measurement": {
-        "category": "SHORTS",
-        "format": "short",
-        "source_published_at": "2026-12-12T12:43:50+00:00",
-        "duration_seconds": 93.967,
-        "packaging_prompt_version": "legacy-v1",
-        "packaging_experiment": null,
-        "packaging_arm": null,
-        "packaging_outcome": null,
-        "thumbnail": {
-          "source": "not_applicable",
-          "outcome": "not_applicable"
-        }
-      }
     }
   ],
   "organized_playlist_vids": [
@@ -1880,11 +1831,12 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-0b06f105-6a4f-45e1-923e-b42f8711d69c.mp4",
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-485e6c88-2c60-4982-9f74-8fbaa061e332.mp4",
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-b39dc83a-b002-4b1a-89c3-a844229d1007.mp4",
-    "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPUwQ1ADH1yTzTuQFNCQPGn05TYlKbBh4MpaAye4w9CzAApO_vZi6E8ZBinEvAs9B1xKxo2kOKXmbML6SpNgpXqejh6cfDQwh3o6tw.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=EeF8HJNssxAQ7kNvwGKrDAy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgzNDc5Njg3MTA5NTg0OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f73310a929e45c58&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNjMwOUIzREJERTM0QUIzOTE0NjMxMTJCOUJFMEFCNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCRTcwNUZCM0REMzQ5MkY5RTc2QTBCQkI5NDA3RTdBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbS2OT7na_CBhUCKAJDMywXQEfZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=NcrSrFwroYsPg5DkneUvyg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4KFTJW-hVGo_8Ao1nIYcj_0ZnqL1HHMK1-79QIEMpZrxP_UaImWCTZ_BAsadQ0f8T9UTSllJrdWOkARLTwy3G3rwIg4VxVjkKYuTng20XONUu0XUmOrbTjEPGs&oh=00_AQUbcnADK3bmrlqicYT3JialwMUyZuVLk5eEElc3cEOmuQ&oe=6B1F6AAC"
+    "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPUwQ1ADH1yTzTuQFNCQPGn05TYlKbBh4MpaAye4w9CzAApO_vZi6E8ZBinEvAs9B1xKxo2kOKXmbML6SpNgpXqejh6cfDQwh3o6tw.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=EeF8HJNssxAQ7kNvwGKrDAy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgzNDc5Njg3MTA5NTg0OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f73310a929e45c58&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNjMwOUIzREJERTM0QUIzOTE0NjMxMTJCOUJFMEFCNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCRTcwNUZCM0REMzQ5MkY5RTc2QTBCQkI5NDA3RTdBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbS2OT7na_CBhUCKAJDMywXQEfZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=NcrSrFwroYsPg5DkneUvyg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4KFTJW-hVGo_8Ao1nIYcj_0ZnqL1HHMK1-79QIEMpZrxP_UaImWCTZ_BAsadQ0f8T9UTSllJrdWOkARLTwy3G3rwIg4VxVjkKYuTng20XONUu0XUmOrbTjEPGs&oh=00_AQUbcnADK3bmrlqicYT3JialwMUyZuVLk5eEElc3cEOmuQ&oe=6B1F6AAC",
+    "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM_G8Njq7ATkdWHzQxl-Bq2PQFSx4x4PvrYEttoheKkwtYA4SBMZvatXAoexgIqtUWMgS-f13Qq6CasQjzcZL_80CIu9CFJf5-G9pA.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=dDXkbpccY9EQ7kNvwHUWtgM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYyMDIxMTkxODI2MDAxNywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo5MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f1f5a40a28b39642&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85OTc2NjE1NkE2NzU0RUY4ODBFNzU3N0ExNzE5Njc0N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOUE2RkQ3OUExNTRBRTU4QkJFQzJENkY5NkUxOUU2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbinOai3YO1EBUCKAJDMywXQFd90vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=TWwo2uMUgH1nQXj4TuZgvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1gLToimv1ShkIAeX11726HV4ahWh03jAktjv9ZPG2AvomVUjSajDcppTJgHJ6Of5uhyG8u0uRcwjXHQdqVGeCxwpZai9bzOkR3AlhV5Of-tIiFglEloYjwjYtw&oh=00_AQWdOE3NJ50IsBvzJEHGcVzPjXhxpz4hBG7I5gwo4buiVw&oe=6B1F4F9B"
   ],
   "daily_uploads": {
     "date": "2026-12-12",
-    "count": 27
+    "count": 28
   },
   "last_upload_timestamp": 1797094807.382623,
   "last_apify_check": 1797094476.9461515,
@@ -3230,6 +3182,11 @@
       "ESTEGHLAL",
       "INTERVIEW",
       "SHORTS"
+    ],
+    "bNrqIe0yMss": [
+      "ESTEGHLAL",
+      "INTERVIEW",
+      "SHORTS"
     ]
   },
   "upload_limit_cooldown_until": 0,
@@ -4027,7 +3984,8 @@
     "بیزاتی: سحرخیزان مهاجم فوق‌ العاده‌ای است",
     "قلی‌زاده: این برد را به هواداران تقدیم می‌کنم",
     "آسانی: بزرگترین مهاجمان دنیا هم موقعیت خراب می‌کنند",
-    "سعید سحرخیزان در بازی با شمس‌آذر موفق شد گلزنی کند تا حداقل برای هواداران استقلال آن موقعیت بسیار عجیبی که در بازی با نفتچی در لیگ نخبگان هدر داده بود را جبران کند!"
+    "سعید سحرخیزان در بازی با شمس‌آذر موفق شد گلزنی کند تا حداقل برای هواداران استقلال آن موقعیت بسیار عجیبی که در بازی با نفتچی در لیگ نخبگان هدر داده بود را جبران کند!",
+    "هوادار نوجوان استقلال: به عشقِ آقا صالح"
   ],
   "analytics": {
     "videos": {
@@ -66866,11 +66824,48 @@
       "learning_revision": "eb43184a62c04441",
       "topic": "استقلال",
       "source_title": "سعید سحرخیزان در بازی با شمس‌آذر موفق شد گلزنی کند تا حداقل برای هواداران استقلال آن موقعیت بسیار عجیبی که در بازی با نفتچی در لیگ نخبگان هدر داده بود را جبران کند!"
+    },
+    "bNrqIe0yMss": {
+      "category": "SHORTS",
+      "format": "short",
+      "source_published_at": "2026-12-12T12:43:50+00:00",
+      "duration_seconds": 93.967,
+      "packaging_prompt_version": "legacy-v1",
+      "packaging_experiment": null,
+      "packaging_arm": null,
+      "packaging_outcome": null,
+      "thumbnail": {
+        "source": "not_applicable",
+        "outcome": "not_applicable"
+      },
+      "title": "هوادار نوجوان استقلال: به عشقِ آقا صالح",
+      "priority_summary": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هوادار",
+      "fixture_id": "1958ef9d6b17a9f8",
+      "fixture_relation": "home_team",
+      "priority_until": "2026-12-13T01:45:00+03:30",
+      "home_team": "استقلال",
+      "away_team": "شمس آذر قزوین",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-12T19:45:00+03:30",
+      "rights_audit": "approved",
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/Dg2VG1wN_o4/",
+      "rights_status": "internal_authorized",
+      "originals_decision": "approved",
+      "publication_route": "telegram_review",
+      "published_at": "2026-12-12T17:00:29Z",
+      "title_style": "direct",
+      "title_experiment": false,
+      "learning_revision": "eb43184a62c04441",
+      "topic": "استقلال",
+      "source_title": "هوادار نوجوان استقلال: به عشقِ آقا صالح"
     }
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T16:58:21.111552+00:00",
+    "finished_at": "2026-12-12T20:30:37.347973+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -66880,7 +66875,7 @@
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 1
+      "priority_match_day": 2
     },
     "live_scores": {
       "status": "ok",
@@ -66897,13 +66892,31 @@
     },
     "publication_routes": {
       "manual_link": 3,
-      "telegram_review": 1
+      "telegram_review": 2
     },
     "end_screen_video_ids": [
       "bZkdzaSW8sw",
       "o2_hKXtvtew",
       "31rAz8NJzgs"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 0,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 178,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 357,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 2,
+    "daily_uploads": {
+      "main": 15,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
+    }
   },
   "last_short_upload_timestamp": 1797081233.402919,
   "learning": {
@@ -88308,34 +88321,34 @@
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 200,
+      "read": 206,
       "write": 400,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 200,
+      "read_units": 206,
       "write_units": 400,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1cVZUUk5WR2N6VFhwRk0wMTZaM05OVkdNMVRtcHJNazVVWjNoUFJHTjZUVlJqZWs5RGQybFdWMlEyWkd4a1MxbHFSbHBWYlVwS1pHdzRlV0pyU25OaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd01sWXdjR2xOVm14VFdXdHNNbGg2U25WUmJYaHZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998385,
   "footballi_recent_publications": {
@@ -110235,7 +110248,7 @@
         "video_id": "HDW-JvZZnUk"
       },
       "footballi:1081594": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "ec441797e60dec84110630d6f4b7887f",
         "generation": 1,
@@ -110251,7 +110264,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1081590": {
         "status": "published",
@@ -110335,7 +110349,6 @@
           }
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=bZkdzaSW8sw",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=bZkdzaSW8sw",
         "video_id": "bZkdzaSW8sw"
       },
       "footballi:1081583": {
@@ -110361,7 +110374,6 @@
           }
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=o2_hKXtvtew",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=o2_hKXtvtew",
         "video_id": "o2_hKXtvtew"
       },
       "footballi:1081586": {
@@ -110387,7 +110399,6 @@
           }
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=31rAz8NJzgs",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=31rAz8NJzgs",
         "video_id": "31rAz8NJzgs"
       },
       "instagram:Dg2fC3otlHf": {
@@ -110408,11 +110419,10 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=Q_6GgjoeDOs",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=Q_6GgjoeDOs",
         "video_id": "Q_6GgjoeDOs"
       },
       "instagram:Dg2VG1wN_o4": {
-        "status": "upload_uncertain",
+        "status": "published",
         "preview": false,
         "button_id": "811437dd7b00344a5fba5916e389ce95",
         "generation": 1,
@@ -110428,18 +110438,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
-        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
+        "result": "منتشر شد: https://www.youtube.com/watch?v=bNrqIe0yMss",
+        "video_id": "bNrqIe0yMss"
       }
     },
     "updated_at": 1797094672.6981878,
-    "keyboard_codes": [
-      "811437DD7B00",
-      "708AB68BC82C"
-    ],
+    "keyboard_codes": [],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -111953,7 +111960,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 26
+      "classified_attempts": 31
     },
     "weekly": {
       "since": "2026-12-07",
@@ -111963,9 +111970,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-12",
-      "status": "ready",
-      "scanned": 283,
-      "unclassified": 5,
+      "status": "invalid_classifications",
+      "scanned": 288,
+      "unclassified": 7,
       "ambiguous": 26,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -115689,6 +115696,55 @@
         "signature": "23a6d63d11fe889a389756cf6e53d2713fbae57fd1acdf0a454aca0be8a18a3b",
         "checked_day": "2026-12-12",
         "invalid_attempts": 1
+      },
+      "bNrqIe0yMss": {
+        "title": "هوادار نوجوان استقلال: به عشقِ آقا صالح",
+        "published_at": "2026-12-12T17:00:29Z",
+        "generation": 2,
+        "signature": "768d6513ef24100888c6305b2df2c06266bbf317f7d06b2063e53531c68435a8",
+        "checked_day": "2026-12-12",
+        "invalid_attempts": 1
+      },
+      "Q_6GgjoeDOs": {
+        "title": "موضوع ویدیو: شمس‌آذر و استقلال",
+        "published_at": "2026-12-12T17:00:22Z",
+        "generation": 2,
+        "signature": "07e61bb4d94e7399f08c6eab387d81d394acca092bf0adef18cce098c2c121ab",
+        "checked_day": "2026-12-12",
+        "invalid_attempts": 1
+      },
+      "31rAz8NJzgs": {
+        "title": "آسانی: بزرگترین مهاجمان دنیا هم موقعیت خراب می‌کنند",
+        "published_at": "2026-12-12T17:00:34Z",
+        "generation": 2,
+        "signature": "d977426f7b9ea0a927fb9cb17153a41ccc80cf72f1ca034628649f0f064e9a99",
+        "checked_day": "2026-12-12",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "o2_hKXtvtew": {
+        "title": "قلی‌زاده: این برد را به هواداران تقدیم می‌کنم",
+        "published_at": "2026-12-12T17:00:00Z",
+        "generation": 2,
+        "signature": "f64357894896b7b196cf92753537852b7a50a87ef073183a915c06d305ab0542",
+        "checked_day": "2026-12-12",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "bZkdzaSW8sw": {
+        "title": "بیزاتی: سحرخیزان مهاجم فوق‌ العاده‌ای است",
+        "published_at": "2026-12-12T16:59:51Z",
+        "generation": 2,
+        "signature": "a81169f21476abc1c199d2619da804d5c9f0a0090fc9b41655542a0e7fd34d3c",
+        "checked_day": "2026-12-12",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
