@@ -65824,7 +65824,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T12:31:34.483243+00:00",
+    "finished_at": "2026-12-12T16:02:07.632264+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -65845,6 +65845,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 177,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 338,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797071850.136845,
@@ -87021,20 +87039,44 @@
         "reviewed_at": 1797076929,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxolxyNh8-wc_kwPXB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "e17280431bcd4d6d2a353c1cfc0f752e74546ab6e66455e4552743c69b3e793f",
+        "reviewed_at": 1797078737,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwh6aT2CQTr5F61wWB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6dae51d0b393cd86c9d6694c3f1cad5343d82eae8fe681fc45412f7448707efa",
+        "reviewed_at": 1797078737,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyZbACbwl0yjG7375d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8946903198da072d6fbab0bef2ac542b33f0eea0589fd509dfde2913e73f52ce",
+        "reviewed_at": 1797078738,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 95,
+      "read": 103,
       "write": 250,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -87046,16 +87088,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 95,
+      "read_units": 103,
       "write_units": 250,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVdUVlBWRVUwVGtSak1rMUVSWE5OVkdNMVRtcHJNRTVxYXpWTlZHY3dUbnBaZDAxVGQybFdWMlEyWTFaWk1tTkZTazlXUlZweFQxWTVlRkpETVVKaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VGWnFXbmRSYXpWVlVtMXZOVmd6UmtWTVZVWnZUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNlkzcE5lbGw1VFhwVmVrNVVhM05OVkdNMVRtcG5lazU2VFhwT2FrbDZUbFJOTVU5VGQybFdWMlEwVlVWck0xcEhTbmhOYkZaWFZHNXdlRTVxVWtKUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VWTlVaR3RaYmtWNVZsWmFUMlZ1UlRKT1JVVTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998376,
+  "last_successful_run_slot": 998377,
   "footballi_recent_publications": {
     "1081519": 1797078693.099784,
     "1081518": 1797078693.099784,
@@ -108179,14 +108221,17 @@
         "generation": 1,
         "sha256": "0665669d81572361592b15933368b57dfd8ef37dd11963de298886d46e97ccfd",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nفجری‌ها به ورزشگاه پارس رسیدند\nhttps://footballi.net/video/1081513/%D9%81%D8%AC%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nفجری‌ها به ورزشگاه پارس رسیدند\nhttps://footballi.net/video/1081513/%D9%81%D8%AC%D8%B1%DB%8C-%D9%87%D8%A7-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1487
       }
     },
     "updated_at": 1797076861.6817417,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "A4A85128F0F8"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
