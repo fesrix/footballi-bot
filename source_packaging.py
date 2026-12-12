@@ -33,7 +33,7 @@ and adds #Shorts only for actual Shorts. Never add unrelated trends.
 Tags are separate hidden YouTube keywords. Choose a few source-backed terms.
 """
 
-DESCRIPTION_PROMPT_VERSION = "grounded-prose-v6"
+DESCRIPTION_PROMPT_VERSION = "grounded-prose-v7"
 PROSE_PROMPT = """
 Also return a "prose" string for the opening of the YouTube description.
 Write one or two short sentences in plain, conversational Persian, like a
@@ -43,7 +43,8 @@ Begin with
 the verified person, team or concrete topic so the viewer knows why the video
 is relevant. Keep official names for search. Use description_facts in their
 supplied order and add useful context beyond the title when supported.
-If description_prose_options are present, prefer the independently verified
+Retain the central attributed claim or event even when editorial context is available.
+Never replace it with background. If description_prose_options are present, prefer the independently verified
 combined prose (context plus attributed claim or event) or a safe equivalent.
 When only description_headline is available, write one short statement from it,
 with who said it when named. Do not invent a topic to fill space.
@@ -187,7 +188,7 @@ _PROMOTION = re.compile(
     r"(?:در (?:سایت|اپلیکیشن) فوتبالی|در لینک بیو|در لینک بایو)\s*(?:ببینید|بخوانید|موجود است)|"
     r"نزدیک[‌ ]*تر از نیمکت تیم[‌ ]*ها به زمین مسابقه[،,]?\s+با سایت و وید[یئ]و[‌ ]*های فوتبالی", re.I
 )
-_DESCRIPTION_PROMOTION = re.compile(r"(?:پیگیر|همراه)\s*باشید")
+_DESCRIPTION_PROMOTION = re.compile(r"(?:پیگیر|همراه)\s*باشید|(?:هر روز همینجا|به خانه بیاورید|در وب[‌ ]*سایت فوتبالی دنبال کنید)")
 
 
 def _description_promotion(text):
@@ -202,7 +203,7 @@ _PROSE_INSTRUCTION = re.compile(
 _PROSE_UNSAFE = re.compile(r"""[<>{}\[\]#@:/\\؛;=«»"'“”!?؟…]|\.\.|(?<=[a-z0-9])\.(?=[a-z])|[\u202a-\u202e\u2066-\u2069]""", re.I)
 _SEGMENT = re.compile(r"^بخش (?:اول|دوم|سوم|چهارم|نخست|پایانی) (?:نشست|کنفرانس|مصاحبه|گفت)")
 _EDITORIAL_LEAD = re.compile(
-    r"^(?:صحبت[ ‌]های|اظهارات|گفته[ ‌]های|مصاحبه(?:[ ‌]ی)?|گفت[‌ ]?و[‌ ]?گو(?:ی)?|"
+    r"^(?:صحبت[ ‌]*های|اظهارات|گفته[ ‌]های|مصاحبه(?:[ ‌]ی)?|گفت[‌ ]?و[‌ ]?گو(?:ی)?|"
     r"نشست خبری|کنفرانس خبری|واکنش|گزارش|حواشی)\s+\S"
 )
 _CREDIT_ONLY = re.compile(
@@ -355,7 +356,7 @@ def recover_source_headline(title, caption, *, instagram=False):
         return title
     for heading in dict.fromkeys((title, caption_title)):
         if heading:
-            recovered = complete_source_headline(heading) or (instagram_compact_headline(heading) if instagram else "")
+            recovered = complete_source_headline(heading) or ((independent_event_title(heading) or instagram_compact_headline(heading)) if instagram else "")
             if recovered:
                 return recovered
     # A standalone marked editorial paragraph can carry another verified topic
@@ -509,6 +510,28 @@ def _short_topic_phrase(value):
             and not _TITLE_COMPLETE_END.search(value))
 
 
+def independent_event_title(passage):
+    """Only detach an explicit purpose adjunct from an already complete event.
+
+    Never detach a condition, correction, alternative, or quoted claim.
+    The original passage remains available intact for the description.
+    """
+    if (not passage or contains_source_instruction(passage)
+            or _PROSE_INSTRUCTION.search(passage) or _PROSE_UNSAFE.search(passage.rstrip(".!"))):
+        return ""
+    first, sep, purpose = passage.rstrip(".!").partition(" تا ")
+    predicate = re.search(r"\b(?:موفق شد|توانست) .+ (?:کند|شود|گیرد|دهد|زند|برد)$", first)
+    if (not predicate or _SHORT_SCOPE_RISK.search(first[:predicate.start()])
+            or re.search(r"\b(?:نه|گویا|گفته می‌شود|به گفته|از قول|به نقل|احتمال)\b", first)
+            or not sep or not purpose or not readable_headline(first)
+            or _TITLE_FOLLOWUP_RISK.search(first)
+            or re.search(r"\b(?:اما|ولی|بلکه|اگر|شاید|ادعا|تکذیب|در واقع|به شرط)\b", purpose)
+            or _DESCRIPTION_DIRECT.search(first)
+            or not _declarative_headline(first)):
+        return ""
+    return first
+
+
 def short_caption_title_evidence(title, caption):
     """Return complete editorial evidence and independent, safe title choices.
 
@@ -525,7 +548,7 @@ def short_caption_title_evidence(title, caption):
     actor = entities[0][1] if entities and entities[0][0] == 0 else ""
     # A source-verified start anchor is needed; an arbitrary hashtag elsewhere
     # in the sentence is not evidence of a speaker or agent.
-    candidates = []
+    candidates = [event] if (event := independent_event_title(passage)) else []
     if actor and narrative and passage.startswith(actor + " "):
         tail = passage[len(actor):].strip().rstrip(".!")
         if claim := re.match(r"مدعی (?:است|شد) که (?P<claim>.+)$", tail):
@@ -761,6 +784,10 @@ def _editorial_sentence(fact):
     if _SEGMENT.match(fact):
         return f"این ویدیو {fact} است."
     if _EDITORIAL_LEAD.match(fact):
+        if match := re.fullmatch(r"صحبت[‌ ]*های (?P<actor>.+?) (?P<context>در پایان بازی|پس از بازی|بعد از بازی|پیش از بازی|قبل از بازی) (?P<detail>با .+)", fact):
+            if not _UNSAFE_CUT.search(fact) and not _QUALIFIED.search(fact):
+                if re.match(r"^(?:بازیکنان|هواداران|مربیان|ملی‌پوشان) ", match["actor"]):
+                    return f"{match['actor']} {match['context']} {match['detail']} صحبت کردند."
         return f"این ویدیو شامل {fact} است."
     return ""
 
@@ -866,6 +893,8 @@ def validate_description_draft(draft, facts, title, *, headline_options=()):
     # independently constructed safe headline options, not free-form drafts.
     if any(_prose_key(draft) == _prose_key(option) for option in headline_options):
         return draft
+    if headline_options:
+        return ""
     if _PROSE_UNSAFE.search(draft):
         return ""
     sentences = _SENTENCE.split(draft)
@@ -910,7 +939,7 @@ def _source_editorial_prose(facts, title):
 
 
 def _clean_description_headline(headline, description):
-    if (_conflicting_scores(headline, description) or contains_source_instruction(headline)
+    if ((_SCORE.search(headline) and _conflicting_scores(headline, description)) or contains_source_instruction(headline)
             or _PROSE_INSTRUCTION.search(headline) or _description_promotion(headline) or contains_headline_filler(headline)
             or not meaningful_source_headline(headline) or _CREDIT_ONLY.fullmatch(headline)
             or not 0 < len(headline) <= 170 or re.search(r"[<>#@\r\n\\]|https?://|www\.", headline)
@@ -951,7 +980,8 @@ _CLEAR_TOPIC = re.compile(
 def _declarative_headline(text):
     return bool(text and not _DESCRIPTION_QUESTION.search(text)
                 and (_TITLE_COMPLETE_END.search(text) or _SENTENCE_END.search(text)
-                     or _DESCRIPTION_FINITE.search(text)))
+                     or _DESCRIPTION_FINITE.search(text)
+                     or re.search(r"(?:(?:ن?می)[‌ ]?[آ-ی‌]+(?:یم|م|ند)|[بن](?:گیر|کن|شو|ده|آور|بر|رو|مان|خواه|خوان|بین|ساز|زن|باز|رس)(?:یم|ند|م))$", text)))
 
 
 def _safe_headline_words(text):
@@ -1139,6 +1169,7 @@ def _headline_prose_options(cleaned, description=""):
             return ()
         claim = claim.rstrip(".!")
         if (_declarative_headline(claim) and _safe_headline_words(claim)
+                and not re.search(r"^من ", claim)
                 and len(words(claim)) >= 3 and not _DESCRIPTION_QUESTION.search(claim)):
             if _DESCRIPTION_DIRECT.search(claim):
                 return (f"{name} می‌گوید: {claim}.",)
@@ -1161,20 +1192,99 @@ def _headline_prose_options(cleaned, description=""):
     return ()
 
 
+def attributed_caption_prose(headline, caption):
+    """A contiguous explicitly attributed speech passage, including line wraps."""
+    if (not caption or len(caption) > 4000 or contains_source_instruction(caption)
+            or _PROSE_INSTRUCTION.search(caption)):
+        return ""
+    lines = list(description_lines(caption))
+    # The continuation must immediately follow the attributed headline in the
+    # same paragraph; a second marked voice is not the speaker's statement.
+    raw_lines = [line.strip() for line in caption.splitlines()]
+    if not lines or not any(_prose_key(line) == _prose_key(lines[0]) and index + 1 < len(raw_lines)
+                            and raw_lines[index + 1] and not raw_lines[index + 1].startswith(_DIALOGUE_MARKERS)
+                            for index, line in enumerate(raw_lines)):
+        return ""
+    if len(lines) != 2 or _prose_key(lines[0]) != _prose_key(headline):
+        return ""
+    speaker = _DESCRIPTION_SPEAKER.fullmatch(lines[0])
+    continuation = lines[1].rstrip(".!")
+    if (not speaker or _DESCRIPTION_NON_SPEAKER.match(speaker["name"])
+            or _PROSE_UNSAFE.search(continuation) or _description_promotion(continuation)
+            or not (_DESCRIPTION_DIRECT.search(continuation) or re.search(r"\b(?:آمدیم|اومدیم|امیدواریم|گفتیم|خواستیم|می[‌ ]خواهیم)\b", continuation))
+            or not _declarative_headline(continuation)
+            or re.search(r"[:：]|(?:^| )*(?:او گفت|وی گفت|گفتند)", continuation)):
+        return ""
+    claim = speaker["claim"] + " " + continuation
+    if len(claim) > 230 or not _safe_headline_words(claim):
+        return ""
+    return f"{speaker['name']} می‌گوید: {claim}."
+
+
+def _claim_context(facts, headline):
+    """Only explicitly connected editorial leads can accompany the claim.
+
+    A matching name is not enough to attach a different score/result or
+    infer which match the statement concerns.
+    """
+    speaker = _DESCRIPTION_SPEAKER.fullmatch(headline)
+    if not speaker:
+        return ""
+    name = speaker["name"]
+    for fact in facts:
+        if (_SCORE.search(fact) or _DESCRIPTION_FINITE.search(fact)
+                or _SENTENCE_END.search(fact) or _PROSE_UNSAFE.search(fact)
+                or re.search(r"\b(?:امروز|دیروز|فردا)\b", fact)):
+            continue
+        if not re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", fact):
+            continue
+        if re.fullmatch(r".+ درباره(?:ٔ|‌ی)? .+ صحبت می[‌ ]کند\.", fact):
+            return fact
+        if not (_EDITORIAL_LEAD.match(fact) or _SEGMENT.match(fact)
+                or re.match(r"^بخش .{1,35} صحبت[‌ ]*های ", fact)):
+            continue
+        if prose := _editorial_sentence(fact):
+            return prose
+        # Explicit segment labels with literal speaker and context.
+        if re.match(r"^بخش .{1,35} صحبت[‌ ]*های ", fact):
+            return f"این ویدیو {fact} است."
+    return ""
+
+
+def primary_description_statement(headline, options):
+    """A supported claim or concrete event deserves priority over background."""
+    if not headline or not options:
+        return False
+    if _DESCRIPTION_SPEAKER.fullmatch(headline) or _request_prose(headline):
+        return True
+    plain = headline.rstrip(".!")
+    return (_declarative_headline(plain) and _safe_headline_words(plain)
+            and not _DESCRIPTION_DIRECT.search(plain)
+            and not _EDITORIAL_LEAD.match(plain)
+            and not re.search(r"(?:صحبت کرد|توضیح داد|گفت‌وگو کرد|اظهار نظر کرد|واکنش نشان داد)$", plain))
+
+
 def description_evidence(source_title, description, title=None):
     facts = description_facts(description, source_title)
+    if len(source_title) > YOUTUBE_TITLE_LIMIT:
+        narrative = short_caption_narrative(source_title, description)
+        if narrative:
+            return [], source_title, (narrative,)
     editorial = _source_editorial_prose(facts, title or source_title)
     headline = _clean_description_headline(source_title, description)
     options = _headline_prose_options(headline, description) if headline else ()
-    # Combine independently supported, distinct facts: an explicit interview
-    # context plus the attributed quote/request, or an identified source page
-    # plus a complete event. No inferred match result, speaker, venue or alias.
+    if caption := attributed_caption_prose(source_title, description):
+        return [], source_title, (caption,)
+    if not options and headline and _EDITORIAL_LEAD.match(headline) and _safe_headline_words(headline):
+        options = (f"این ویدیو شامل {headline} است.",)
+    # Treat an actual attributed claim as primary; never discard it because an
+    # editorial body happened to parse. Only add context linked to the speaker.
+    primary = primary_description_statement(headline, options)
     if editorial and len(facts) == 1 and _structured_editorial_sentence(facts[0]) == editorial:
         combined = []
-        if _EDITORIAL_INTERVIEW.fullmatch(facts[0]) and (
+        if _EDITORIAL_INTERVIEW.fullmatch(facts[0]) and primary and (
                 _DESCRIPTION_SPEAKER.fullmatch(headline) or _request_prose(headline)):
-            combined = [editorial + " " + option for option in options
-                        if _new_detail(option, editorial)]
+            combined = [editorial + " " + option for option in options if _new_detail(option, editorial)]
         elif _EDITORIAL_OFFICIAL_PAGE.fullmatch(facts[0]) and headline:
             plain = headline.rstrip(".!")
             if (_declarative_headline(plain) and _safe_headline_words(plain)
@@ -1183,14 +1293,15 @@ def description_evidence(source_title, description, title=None):
         combined = [value for value in combined if len(value) <= 320 and len(_SENTENCE.split(value)) <= 2]
         if combined:
             return facts, headline, tuple(combined)
-        # A page attribution alone is not an editorial topic. Preserve
-        # link-only when no event or other meaningful source prose exists.
         if _EDITORIAL_OFFICIAL_PAGE.fullmatch(facts[0]):
             return [], headline, options
+    if primary:
+        context = _claim_context(facts, headline)
+        combined = [option + " " + context for option in options if context and len(option + context) < 319]
+        return [], headline, tuple(combined) + options
     if editorial:
         return facts, "", ()
     return facts, headline, options
-
 
 def _source_headline_prose(headline, description=""):
     if not headline:
@@ -1214,7 +1325,7 @@ def authored_description(draft, description, title, source_title, source_url, me
         else:
             prose, basis = editorial, "source_editorial"
     if not prose and allow_source_headline:
-        prose = _source_headline_prose(headline, description)
+        prose = options[0] if options else _source_headline_prose(headline, description)
         basis = "source_headline"
     if not prose:
         prose, basis = ("", "source_link_only") if allow_link_only else (_neutral_description(source_url), "source_credit")
@@ -1286,6 +1397,7 @@ def caption_hashtags(description, source_title, editorial, is_short):
     recipient = request["recipient"] if request and _request_prose(valid_title) else ""
     proposals = [*existing, person, recipient, *club_hits, *_CAPTION_TOPICS]
     specific = []
+    seen_aliases = set()
     for tag in source_phrases(proposals, evidence, hashtags=True):
         phrase = " ".join(words(tag))
         if (phrase in _CAPTION_GENERIC_TAGS
@@ -1294,7 +1406,10 @@ def caption_hashtags(description, source_title, editorial, is_short):
                 or (phrase == "تیم ملی" and any(term in source_words for term in
                                                 (" تیم ملی امید ", " تیم ملی جوانان ")))):
             continue
-        specific.append(tag)
+        alias = "".join(words(unicodedata.normalize("NFKC", tag)))
+        if alias not in seen_aliases:
+            specific.append(tag)
+            seen_aliases.add(alias)
     visible = ["#فوتبالی", *specific[:3], *(["#Shorts"] if is_short else [])]
     prose = "\n".join(line for line in lines
                       if not re.fullmatch(r"(?:#[\w\u200c]+[ \t]*)+", line.strip())).strip()

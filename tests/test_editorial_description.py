@@ -23,7 +23,7 @@ NEUTRAL = "منبع این ویدیو، وب‌سایت فوتبالی است."
 
 def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file=False, short=False,
                      route="telegram_review", force=False, exact=True, programme=None, trial=False,
-                     supplied_metadata=None, instagram=False):
+                     supplied_metadata=None, instagram=False, source_tags=None):
     youtube = Mock()
     insert = youtube.videos.return_value.insert
     insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
@@ -35,6 +35,8 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
     item = {"url": SOURCE, "title": title, "description": caption or title, "mp4_url": "fixture.mp4",
             "source_editorial_description": editorial, "poster_url": POSTER,
             "source": "footballi_web", "exact_mp4": exact, "learning_factor": 1}
+    if source_tags is not None:
+        item["source_tags"] = source_tags
     if instagram:
         item.update(url="https://www.instagram.com/reel/LongDemo001/", source="instagram",
                     source_metadata={"ownerUsername": "footballiapp"}, exact_mp4=False)
@@ -184,12 +186,12 @@ class EditorialDescriptionTests(unittest.TestCase):
         received, basis = packaging.authored_description(filler+".", filler, title, title, SOURCE,
                                                          "#فوتبالی", allow_source_headline=True)
         self.assertEqual((received.splitlines()[0], basis), (expected, "source_headline"))
-        # A real source fact with an editorial label must not be discarded;
-        # only the label is removed from the public description.
+        # A separately described training session is not established as
+        # the context of the attributed headline; retain the actual claim.
         detail = "تیم سپیدار در سالن شهر یک جلسه تمرین برگزار کرد."
         received, basis = packaging.authored_description("", "توضیح منبع: "+detail, title, title, SOURCE,
                                                          "#فوتبالی", allow_source_headline=True)
-        self.assertEqual((received.splitlines()[0], basis), (detail, "source_editorial"))
+        self.assertEqual((received.splitlines()[0], basis), (expected, "source_headline"))
         # A trial must not reintroduce the prohibited filler at the last boundary.
         trial = (uploader.packaging_pilot.DESCRIPTION_PILOT_VERSION, ("footballi:123456",), "treatment")
         with patch.object(uploader.packaging_pilot, "source_description_variant", return_value=(filler, "eligible")):
