@@ -352,7 +352,7 @@ class CommentReviewTests(unittest.TestCase):
         worker.apply_decisions()
         self.assertEqual(youtube.insert_calls, 1)
         self.assertEqual(youtube.replies[-1]["snippet"]["textDisplay"],
-                         "نتیجهٔ ثبت‌شده: پرسپولیس ۳، سپاهان ۱.")
+                         "بازی با این نتیجه تموم شد: پرسپولیس ۳، سپاهان ۱.")
         self.assertEqual(worker.records["0"]["reply_basis"], "result")
 
     def test_reporting_feedback_gets_a_grounded_local_draft_through_the_write_path(self):
