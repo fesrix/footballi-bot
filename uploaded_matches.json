@@ -65824,7 +65824,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T11:31:29.206300+00:00",
+    "finished_at": "2026-12-12T15:02:04.498954+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -65845,6 +65845,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 175,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 330,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797071850.136845,
@@ -87018,36 +87036,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 82,
+      "read": 87,
       "write": 250,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 82,
+      "read_units": 87,
       "write_units": 250,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1NlRUVlBWRmt3VFhwQk1rNUVZM05OVkdNMVRsUmpNMDE2YXpWT2FsRjZUVVJaTUU1NWQybFdWMlF6VlZWamRFNVZWakpYU0c5NlkwaGFURTE2UmxoWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VsSjVNREZTV0ZwWlpXcE9kMlJyYzNwTlZtUmhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998374,
+  "last_successful_run_slot": 998375,
   "footballi_recent_publications": {
     "1081504": 1797075086.2190452,
     "1081499": 1797075086.2190452,
@@ -107889,14 +107907,18 @@
         "generation": 1,
         "sha256": "166d00bc6de18496593d9c93176edb38ae5c9ff1ac87b47d4d39e5ce3393ea5a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاعلام اسامی داوران بین المللی سال 2027 فوتبال ایران\nhttps://footballi.net/video/1081498/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B3%D8%A7%D9%84-2027-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 433 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاعلام اسامی داوران بین المللی سال 2027 فوتبال ایران\nhttps://footballi.net/video/1081498/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B3%D8%A7%D9%84-2027-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 433 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1480
       }
     },
     "updated_at": 1797071756.4198139,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "AA8E7D9C9D04",
+      "8009F5F366A2"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
