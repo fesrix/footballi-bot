@@ -67267,7 +67267,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T18:31:32.770420+00:00",
+    "finished_at": "2026-12-12T22:02:34.706154+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -67297,7 +67297,25 @@
     },
     "end_screen_video_ids": [
       "ylDmaem1ZPo"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 179,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 359,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 18,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 9
+    }
   },
   "last_short_upload_timestamp": 1797099257.234414,
   "learning": {
@@ -88809,22 +88827,54 @@
         "reviewed_at": 1797099283,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwh2SeHvKhlZ4INXjZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8f1f18ccf4745a7d56548ebb8b23d2bcf28aa47329e5aa5b2f88682dac5ad81f",
+        "reviewed_at": 1797100359,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzpqSjcv6uiO4cxh2p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d0b00a422429fd0f3857c700398bba3bce05371f45d8db1cd565d6f590c05c90",
+        "reviewed_at": 1797100359,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy74I3jSV5imX90OOF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e98944e41d2bfabe0a21df118a7ca26c7bcea1611476695b9344a3831db5c0fe",
+        "reviewed_at": 1797100360,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz-QEk-QCsO1dqQhdd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "55a993e41f7cbd1fc9691cecfb392fc02a857576ba0cc2724cf7b9a14d356ef8",
+        "reviewed_at": 1797100360,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 254,
+      "read": 262,
       "write": 450,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -88834,16 +88884,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 254,
+      "read_units": 262,
       "write_units": 450,
       "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1NlZUUlBWRkV3VFVSSk5FOVVXWE5OVkdNMVRtcHJNMDVVWnpWT1JGRjNUV3BuTlU1cGQybFdWMlExWkZVMVdXSlZSalpWYm14SVZGWnNRazVIYUd4VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc01WUnNhSFJSV0hCVFpWVmtUbGRWUlRCaFIxWlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998388,
+  "last_successful_run_slot": 998389,
   "footballi_recent_publications": {
     "1081629": 1797099249.9452503,
     "1081628": 1797098884.4573598,
@@ -111167,14 +111217,17 @@
         "generation": 1,
         "sha256": "9287f8806ec50507c0cb4338c3a482a21e654748b769e07a673038c5c802d37b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبیزاتی: سعید بازیکن خیلی خوبی است و یک مهاجم فوق العاده است\nhttps://www.instagram.com/p/Dg22vkPNT1D/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797097077.0\nشورت | 35 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبیزاتی: سعید بازیکن خیلی خوبی است و یک مهاجم فوق العاده است\nhttps://www.instagram.com/p/Dg22vkPNT1D/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797097077.0\nشورت | 35 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1597
       }
     },
     "updated_at": 1797099219.2551296,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "BBBE6FD7599A"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -112697,7 +112750,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 37
+      "classified_attempts": 38
     },
     "weekly": {
       "since": "2026-12-07",
@@ -112707,8 +112760,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-12",
-      "status": "invalid_classifications",
-      "scanned": 294,
+      "status": "ready",
+      "scanned": 295,
       "unclassified": 10,
       "ambiguous": 26,
       "ambiguous_examples": [
@@ -112837,7 +112890,7 @@
         {
           "id": "PLQv9XAlsEx8o",
           "title": "باشگاه تراکتور",
-          "related": 8
+          "related": 9
         },
         {
           "id": "PLR0tpppGNZKg",
@@ -112877,7 +112930,7 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 15
+          "related": 16
         }
       ],
       "queued": 0,
@@ -116512,7 +116565,7 @@
       },
       "92E6pAchUBg": {
         "title": "قلی‌زاده: این برد را به هواداران تقدیم می‌کنم",
-        "published_at": "2026-12-12T18:14:32Z",
+        "published_at": "2026-12-12T18:14:58Z",
         "generation": 2,
         "signature": "8c250a4eeb8a28da4badfbbd3847b82399cc63b8c8320a6e57b18a06dedace7c",
         "checked_day": "2026-12-12",
@@ -116520,7 +116573,7 @@
       },
       "N8Vk-1c2Vic": {
         "title": "گفت‌وگو با هواداران استقلال پس از پیروزی مقابل شمس آذر قزوین",
-        "published_at": "2026-12-12T18:14:25Z",
+        "published_at": "2026-12-12T18:14:51Z",
         "generation": 2,
         "signature": "71bdf9a2b6c8aa62a06451d5f6db2d108e3f5fbbdc63f67d57a8f4421ca4b326",
         "checked_day": "2026-12-12",
@@ -116540,6 +116593,19 @@
         "classification": {
           "clubs": [],
           "topic": "other"
+        }
+      },
+      "ylDmaem1ZPo": {
+        "title": "مصاحبه جنجالی شجاع خلیل زاده پس از تساوی تراکتور مقابل فجر",
+        "published_at": "2026-12-12T18:32:04Z",
+        "generation": 2,
+        "signature": "3c600c57bfffe788efbae434379debe6a9adbcfb11a116be29c3ef7256c6c012",
+        "checked_day": "2026-12-12",
+        "classification": {
+          "clubs": [
+            "تراکتور"
+          ],
+          "topic": "interview"
         }
       }
     },
@@ -116737,7 +116803,8 @@
         "ZBhclMGMwkA": true,
         "mBLGx-0SqSY": true,
         "2K25sESygww": true,
-        "zvPbpIIt7-Y": true
+        "zvPbpIIt7-Y": true,
+        "ylDmaem1ZPo": true
       },
       "PLTXsLYfXedMU": {
         "URucfHuv2YE": true,
@@ -116786,7 +116853,8 @@
         "NhVLb_lqlFc": true,
         "y6hWxDNKLpw": true,
         "2gq7Y5412_w": true,
-        "dsgcFgNLa-8": true
+        "dsgcFgNLa-8": true,
+        "ylDmaem1ZPo": true
       },
       "PLMAF5r2SrEFU": {
         "ZBhclMGMwkA": true,
