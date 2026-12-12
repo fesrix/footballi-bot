@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-11 → 2026-12-09
 - Tracked videos: 316
 - Queue size: 0
-- Uploads today: 11
+- Uploads today: 15
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 7 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 4 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 341 videos: The file did not pass the video quality or format checks.
+- Telegram review, 342 videos: The file did not pass the video quality or format checks.
 - Telegram review, 177 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 1 comments, and kept 0 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,10 +41,18 @@
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 5; Shorts: 6; priority uploads: 0.
+- Regular long videos: 5; Shorts: 7; priority uploads: 3.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open _AU6tMCDSKM in Studio](https://studio.youtube.com/video/_AU6tMCDSKM/editor)
+- [Open yTRdQEsOZIw in Studio](https://studio.youtube.com/video/yTRdQEsOZIw/editor)
+- [Open F1dzg34q1TI in Studio](https://studio.youtube.com/video/F1dzg34q1TI/editor)
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
+- Fixture source: ok | Iranian fixtures: 3
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
@@ -53,10 +61,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 117 mature samples, preferred Tehran times: 17:00
 - short: 76 mature samples, preferred Tehran times: 19:00
+- Published at 16:43 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-12
-- Public uploads indexed: 271 | Awaiting classification: 4 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 275 | Awaiting classification: 4 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new
@@ -66,7 +75,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 7 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 3 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 29 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
