@@ -67098,11 +67098,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T18:09:29.229203+00:00",
+    "finished_at": "2026-12-12T21:40:13.268258+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 4,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -67119,6 +67121,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 179,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 359,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 18,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1797081233.402919,
@@ -88615,12 +88635,20 @@
         "reviewed_at": 1797098901,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyeE4g74TW-65-2PSl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "082bfe16a05a9ae7216f15fd5c2e4c32b16499ae6bc74d55177f7411f88eb6e9",
+        "reviewed_at": 1797099018,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 237,
+      "read": 245,
       "write": 400,
       "moderation_write": 250
     },
@@ -88640,14 +88668,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 237,
+      "read_units": 245,
       "write_units": 400,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxcVFURk5hbU14VFhwVk1FMXFRWE5OVkdNMVRtcFJlVTFFVlhsT2VsVjZUbFJSZVUxRGQybFdWMlF6VDBVME1sTlVXbFprVXpGMVpWUmpNVmRXV2xWWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak5GUnFXa3BPYkZZeFRGYzFOVTU2VmxwV2JGSmhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkU5VVJURk9ha1UxVG5wQmQwMUVaM05OVkdNMVRsUm5OVTFVVlRKTlZHc3pUVVJCZDA5RGQybFdWMlExVW1zMU0xSlZjRWRsYkU1TlZWaFdWbUV3YkVSUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1IxUnVaRVpUYTFvMlZUQjRVbVJXVm5KVFZVMDFUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998388,
   "footballi_recent_publications": {
@@ -88894,7 +88922,9 @@
       "discovery_timestamp": 1797098990.094024,
       "attempt_count": 1,
       "is_short": true,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797100208.4273288
     },
     {
       "video_id": 0,
@@ -111042,7 +111072,8 @@
         "generation": 1,
         "sha256": "238a07474638e084562f298c2332638696585b8f1ef069dc14b157ba1364fa72",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدرخواست عجیب نکونام از زکی پور در دقیقه 95 برای آرام کردن بازی مقابل فجر!\nhttps://www.instagram.com/p/Dg21JLbNfUv/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797096208.0\nشورت | 19 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدرخواست عجیب نکونام از زکی پور در دقیقه 95 برای آرام کردن بازی مقابل فجر!\nhttps://www.instagram.com/p/Dg21JLbNfUv/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797096208.0\nشورت | 19 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1588
       }
     },
     "updated_at": 1797098462.0479202,
