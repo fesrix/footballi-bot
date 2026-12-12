@@ -65645,7 +65645,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T08:01:25.883160+00:00",
+    "finished_at": "2026-12-12T11:33:00.384221+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -65669,6 +65669,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 172,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 325,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797026876.797538,
@@ -65876,17 +65894,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgwmV7eYxz9BL2dxnod4AaABAg": {
-        "parent": "UgwmV7eYxz9BL2dxnod4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "a23ed1be30328b516e0d0e84147508014ebab21a4bb01564648bff5e850728f9",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797062531.2906222
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -86545,43 +86553,89 @@
         "reviewed_at": 1797060731,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwmV7eYxz9BL2dxnod4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "a23ed1be30328b516e0d0e84147508014ebab21a4bb01564648bff5e850728f9",
+        "reviewed_at": 1797062585,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxqc6seaPs5nMj21rZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "170e9eb93b0862cbac6654f93a96a4c11fc1ebcef1bdc19f386820bea30793fe",
+        "reviewed_at": 1797062586,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyx_BcksMq-HHFbKpd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "170e9eb93b0862cbac6654f93a96a4c11fc1ebcef1bdc19f386820bea30793fe",
+        "reviewed_at": 1797062586,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwgTOjFt6oWuTwXucR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "14391f29810c4d3adf5186e0b5c42930e5f66ed010d4a0ad686a448405f3e986",
+        "reviewed_at": 1797062586,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgycI2vI8dC0Kg_ARFZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "bbb5cac12951e42d6994173c38735a52f2a687947c3ea73de34ad7a90c17e584",
+        "reviewed_at": 1797062586,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyuMNIBXA71VZZPbR54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "350d90621d2df37616f0fb0d6e03347af62e346a4ee8998533280f5b242c2378",
+        "reviewed_at": 1797062586,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-11",
-      "read": 520,
-      "write": 1750,
-      "moderation_write": 1050
+      "date": "2026-12-12",
+      "read": 8,
+      "write": 0,
+      "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 2,
+      "discovered": 5,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 1,
-      "ai_retries": 1,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 1,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 520,
-      "write_units": 1750,
-      "moderation_write_units": 1050
+      "read_units": 8,
+      "write_units": 0,
+      "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVVYZE9WR3Q2VFVScmVVOVVTWE5OVkdNMVRtcFZlRTVFUVRGUFZFMTNUMVJKTlUxcGQybFdWMlEwWld0bmRGTXlPVFJhYTJSTFVrVjRTbUo2Um5wT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05sTkRNVXhpTTJodFVqQndSVlJGYkhaTldFMHhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWs5VVRUTk9la1V4VGtSUmVrNTZaM05OVkdNMVRtcE5OVTE2WXpOTlZGVXdUa1JOTTA5RGQybFdWMlF6WkZkT1JVMHlaREpPV0hCUlltdDBjV0V4V2pWUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa01Wa3dVWHBhTTFreFpXeENkVk15Y0hKV2JteERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998367,
+  "last_successful_run_slot": 998368,
   "footballi_recent_publications": {
     "1081454": 1797062485.634147,
     "1081452": 1797058892.9024842,
@@ -107095,14 +107149,17 @@
         "generation": 1,
         "sha256": "4c6093ca31de8a8b49af41bd3849d33efcffdb925d5d8fd8eb5faa69d6c67e4c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبرترین سیوهای هوگو لوریس در تاتنهام\nhttps://footballi.net/video/1081454/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%DB%8C%D9%88%D9%87%D8%A7%DB%8C-%D9%87%D9%88%DA%AF%D9%88-%D9%84%D9%88%D8%B1%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%AA%D9%86%D9%87%D8%A7%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 498 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبرترین سیوهای هوگو لوریس در تاتنهام\nhttps://footballi.net/video/1081454/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%DB%8C%D9%88%D9%87%D8%A7%DB%8C-%D9%87%D9%88%DA%AF%D9%88-%D9%84%D9%88%D8%B1%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%AA%D9%86%D9%87%D8%A7%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 498 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1461
       }
     },
     "updated_at": 1797059392.8738432,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "A72AC9A87C17"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
