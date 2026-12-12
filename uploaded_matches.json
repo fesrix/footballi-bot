@@ -66066,7 +66066,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T15:31:30.633637+00:00",
+    "finished_at": "2026-12-12T19:03:47.543874+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -66087,6 +66087,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 178,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 351,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797081233.402919,
@@ -87375,22 +87393,46 @@
         "reviewed_at": 1797087724,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyFx9v4NYZYoabg1hV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5bf709b63e25c451b509a2e8167d5bae989820b5c2691511748b5d064d622cc8",
+        "reviewed_at": 1797089632,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzWTLXVt92yaRe2Jsx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5f7f18555079878c4835e2ec4a93fbddcd4a0d5a5111eaae0236e25a83c5ab59",
+        "reviewed_at": 1797089632,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwMciqgOkF0x8-H8Fh4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "004398f3cb4344bc6785d77c8336f95eb4329d4fba9f0e13b93ca1c2cd2f1516",
+        "reviewed_at": 1797089633,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 152,
-      "write": 300,
-      "moderation_write": 150
+      "read": 161,
+      "write": 350,
+      "moderation_write": 200
     },
     "last_run": {
       "discovered": 3,
       "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 2,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -87400,16 +87442,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 152,
-      "write_units": 300,
-      "moderation_write_units": 150
+      "read_units": 161,
+      "write_units": 350,
+      "moderation_write_units": 200
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1VVZYbE5SRWwzVFVSSk5VMTZUWE5OVkdNMVRtcHJNVTVVU1hkTmFrRjNUV3ByZWsxNWQybFdWMlEyVW0xR2IyTnJhSFJTVnpGV1RVUmFSbEpZVFhwVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1IxbFhhSGxUUnpGR1lsWlZkMDVyVmtaamVrNVRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNmF6Tk5WRWw0VFhwSmVrMXFhM05OVkdNMVRtcG5lazlVWTNoTmFrVjZUV3BOZVU5VGQybFdWMlEyVmxWbk1VMVlXakZUYVRBMVpHcE5lVnBHV25OaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZsTkVWWGhrYmxaTFRGUnNNazE2U210V2JYaHZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998382,
+  "last_successful_run_slot": 998383,
   "footballi_recent_publications": {
     "1081568": 1797089487.3661046,
     "1081566": 1797089487.3661046,
@@ -109021,12 +109063,13 @@
         "generation": 1,
         "sha256": "2bb14695843291d1defce179bc4dec3131615a3650afe06181e558c8f1985ce9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری استقلال - شمس آذر با غلامرضا جباری\nhttps://footballi.net/video/1081562/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 379 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری استقلال - شمس آذر با غلامرضا جباری\nhttps://footballi.net/video/1081562/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 379 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1506
       }
     },
     "updated_at": 1797089451.3671615,
     "keyboard_codes": [
-      "769918F00FD6"
+      "D6E145D35F62"
     ],
     "receipts": {},
     "link_requests": {},
