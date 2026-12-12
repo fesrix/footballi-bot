@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-11 → 2026-12-09
-- Tracked videos: 328
-- Queue size: 1
-- Uploads today: 29
+- Tracked videos: 334
+- Queue size: 0
+- Uploads today: 31
 
 ## This run at a glance
 
@@ -15,8 +15,8 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 6 videos.
-- 2 videos in the publishing queue at the end of the regular pass.
+- Published 2 videos.
+- 1 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
@@ -32,8 +32,8 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 94 | 847624 | 313032.0 | 911 |
-| VIDEO | 198 | 247495 | 433907.0 | 519 |
+| SHORTS | 96 | 847624 | 313032.0 | 911 |
+| VIDEO | 202 | 247495 | 433907.0 | 519 |
 | SUMMARY | 19 | 43857 | 157433.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3814 | 10509.0 | 12 |
@@ -41,16 +41,14 @@
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 15; Shorts: 7; priority uploads: 6.
+- Regular long videos: 17; Shorts: 7; priority uploads: 6.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open bZkdzaSW8sw in Studio](https://studio.youtube.com/video/bZkdzaSW8sw/editor)
-- [Open o2_hKXtvtew in Studio](https://studio.youtube.com/video/o2_hKXtvtew/editor)
-- [Open 31rAz8NJzgs in Studio](https://studio.youtube.com/video/31rAz8NJzgs/editor)
-- [Open 3l5pLsJwwVI in Studio](https://studio.youtube.com/video/3l5pLsJwwVI/editor)
+- [Open EV9keqgGWvE in Studio](https://studio.youtube.com/video/EV9keqgGWvE/editor)
+- [Open QbdXiO7RAS0 in Studio](https://studio.youtube.com/video/QbdXiO7RAS0/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
@@ -62,11 +60,11 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 117 mature samples, preferred Tehran times: 17:00
 - short: 76 mature samples, preferred Tehran times: 19:00
-- Published at 20:31 Tehran | Title style: direct | Queue factor: 1
+- Published at 20:33 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-12
-- Public uploads indexed: 288 | Awaiting classification: 7 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 290 | Awaiting classification: 8 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new
