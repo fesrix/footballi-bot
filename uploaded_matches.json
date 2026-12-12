@@ -66293,7 +66293,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T16:31:22.586259+00:00",
+    "finished_at": "2026-12-12T20:04:39.876802+03:30",
     "new_web_candidates": 10,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -66323,7 +66323,25 @@
     },
     "end_screen_video_ids": [
       "TzE7jp-EQrA"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 6,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 178,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 360,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 8,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
+    }
   },
   "last_short_upload_timestamp": 1797081233.402919,
   "learning": {
@@ -87667,20 +87685,36 @@
         "reviewed_at": 1797091152,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwahh8KIM5koXbPAoh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "57d092df82fa1427900f11f50c67c9684aca79a68bc58a144fddda3465ee94e2",
+        "reviewed_at": 1797093285,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzMcJGvgwaMctRbmed4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f2cb5ece4c7eb9cb055cedc731260d000a601c2405f30621ee377c5fee8750fd",
+        "reviewed_at": 1797093285,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 177,
+      "read": 185,
       "write": 400,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -87692,16 +87726,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 177,
+      "read_units": 185,
       "write_units": 400,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1RVdUTk9WRWsxVFdwUk5FNUVRWE5OVkdNMVRtcFZNRTVxWXpGTmFtdDVUa1JuTUUxRGQybFdWMlEyVW1zd05WTkhPV3hYUmtwUlpIcG9VbHBWVWxSYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1IxUlViRWxpTWxaWlZXeENNMDlHUm14U1JrNXJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVdUQk5SR00wVFZSTk1VMTZaM05OVkdNMVRtcFJlRTVxVVhkT2VtZDRUWHBWZWs5RGQybFdWMlExVWtSU2MwMHlWVEpqUlhSbVZsaENORTB3YXpOYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JVNUhkM3BhVkZwM1V6RTVWbU5JWjNwVFZHUnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998384,
+  "last_successful_run_slot": 998385,
   "footballi_recent_publications": {
     "1081598": 1797093076.9115398,
     "1081597": 1797093076.9115398,
@@ -88031,7 +88065,9 @@
       "discovery_timestamp": 1797093080.8734221,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081585,
@@ -88087,7 +88123,9 @@
       "discovery_timestamp": 1797093082.586209,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081583,
@@ -109849,14 +109887,22 @@
         "generation": 1,
         "sha256": "1c243d956799abeca7d4b80bb09bff4a25f0cc69621e7d0dab1ed951d6442abe",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nصحبتهای بازیکنان فجرسپاسی در پایان بازی با تراکتور\nhttps://footballi.net/video/1081587/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 229 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nصحبتهای بازیکنان فجرسپاسی در پایان بازی با تراکتور\nhttps://footballi.net/video/1081587/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 229 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1529
       }
     },
     "updated_at": 1797093044.0941498,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "9E6774B94212",
+      "26DC1B3B167F",
+      "EC441797E60D",
+      "5D003880AA5E",
+      "1AF5C5ED91C8",
+      "C526C4223C78"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 6
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -111364,7 +111410,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 21
+      "classified_attempts": 22
     },
     "weekly": {
       "since": "2026-12-07",
@@ -111375,7 +111421,7 @@
       "mode": "auto",
       "date": "2026-12-12",
       "status": "ready",
-      "scanned": 278,
+      "scanned": 279,
       "unclassified": 4,
       "ambiguous": 26,
       "ambiguous_examples": [
@@ -111499,7 +111545,7 @@
         {
           "id": "PLMAF5r2SrEFU",
           "title": "کارشناسی داوری و صحنه‌های مشکوک",
-          "related": 6
+          "related": 7
         },
         {
           "id": "PLQv9XAlsEx8o",
@@ -115027,7 +115073,7 @@
       },
       "tDZ0dyJCIWs": {
         "title": "بیزاتی: چهار روز یکبار بازی می‌کنیم و این کمی کار را سخت می‌کند",
-        "published_at": "2026-12-12T16:03:03Z",
+        "published_at": "2026-12-12T16:03:48Z",
         "generation": 2,
         "signature": "7f09a3e8f5568f6fe03bf1a9cc2f4c837d9c04ca6e69f8df9f7aa3f923d55507",
         "checked_day": "2026-12-12",
@@ -115044,6 +115090,19 @@
         "checked_day": "2026-12-12",
         "classification": {
           "clubs": [],
+          "topic": "other"
+        }
+      },
+      "TzE7jp-EQrA": {
+        "title": "کارشناسی داوری استقلال - شمس آذر با غلامرضا جباری",
+        "published_at": "2026-12-12T16:32:54Z",
+        "generation": 2,
+        "signature": "27787b56328d49148b86baa013be1402059d8417b163a99b918e8137863e9636",
+        "checked_day": "2026-12-12",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
           "topic": "other"
         }
       }
@@ -115227,7 +115286,8 @@
         "_AU6tMCDSKM": true,
         "yTRdQEsOZIw": true,
         "F1dzg34q1TI": true,
-        "dsgcFgNLa-8": true
+        "dsgcFgNLa-8": true,
+        "TzE7jp-EQrA": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -115296,7 +115356,8 @@
         "P6e2uWnSC-w": true,
         "s47qdjHq3nU": true,
         "exukp_MCi7s": true,
-        "nJAfZjQklGg": true
+        "nJAfZjQklGg": true,
+        "TzE7jp-EQrA": true
       },
       "PLc20gneNt7W0": {
         "DgUAHIJ9KOY": true,
