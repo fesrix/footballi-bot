@@ -65824,7 +65824,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T13:01:39.724265+00:00",
+    "finished_at": "2026-12-12T16:32:58.502300+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -65845,6 +65845,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 177,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 341,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797071850.136845,
@@ -87045,22 +87063,30 @@
         "reviewed_at": 1797078738,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyhLMEBXAwi5zYfypR4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "8df88ee2db3915b9dc0bdc1e4125577315a145c0aa9bb39e8e0522e8330f57da",
+        "reviewed_at": 1797080583,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 103,
-      "write": 250,
-      "moderation_write": 100
+      "read": 113,
+      "write": 300,
+      "moderation_write": 150
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -87070,16 +87096,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 103,
-      "write_units": 250,
-      "moderation_write_units": 100
+      "read_units": 113,
+      "write_units": 300,
+      "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNlkzcE5lbGw1VFhwVmVrNVVhM05OVkdNMVRtcG5lazU2VFhwT2FrbDZUbFJOTVU5VGQybFdWMlEwVlVWck0xcEhTbmhOYkZaWFZHNXdlRTVxVWtKUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VWTlVaR3RaYmtWNVZsWmFUMlZ1UlRKT1JVVTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1VVRYcE5lbGsxVG5wbk1FMVVRWE5OVkdNMVRtcGpNVTE2VFhwT2Ftc3pUMFJSZUUxRGQybFdWMlExVkVVNGRHVklRbUZrVlZwT1UwWm9WbGxYT1RWT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RWUjVNVFJqUm5BeFVtc3hTVmRHVm1oaU0yc3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998377,
+  "last_successful_run_slot": 998378,
   "footballi_recent_publications": {
     "1081534": 1797080496.7331488,
     "1081533": 1797080496.7331488,
@@ -87261,7 +87287,9 @@
       "discovery_timestamp": 1797080497.0033367,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081532,
@@ -87375,7 +87403,9 @@
       "discovery_timestamp": 1797080499.0817015,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1081521,
@@ -108403,16 +108433,20 @@
         "generation": 1,
         "sha256": "04f37834f982716f51fc73045b84a158c6abdb4a7273600372d2aa55883a7667",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nهوادار استقلال: موسی جنپو بدترین خرید خارجی استقلال بود\nhttps://footballi.net/video/1081521/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%85%D9%88%D8%B3%DB%8C-%D8%AC%D9%86%D9%BE%D9%88-%D8%A8%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 477 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهوادار استقلال: موسی جنپو بدترین خرید خارجی استقلال بود\nhttps://footballi.net/video/1081521/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%85%D9%88%D8%B3%DB%8C-%D8%AC%D9%86%D9%BE%D9%88-%D8%A8%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 477 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1491
       }
     },
     "updated_at": 1797076861.6817417,
     "keyboard_codes": [
+      "E1A03CF7F18C",
+      "68371DF2CA83",
+      "76129CB97CE3",
       "A4A85128F0F8"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
