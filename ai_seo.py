@@ -71,6 +71,10 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           rescue_title: bool = False, short_title_evidence=None) -> dict:
     from learning import TITLE_STYLES
 
+    def report_description(outcome):
+        if description_source is not None:
+            print(f"[DESCRIPTION-MODEL] outcome={outcome}")
+
     guide = TITLE_STYLES.get(learning_context)
     system_prompt = source_packaging.PROMPT
     if guide:
@@ -84,6 +88,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             # full trusted passage. A generic title is only a last resort.
             choices["titles"] = short_authoring.get("titles") or ["ویدیوی فوتبالی"]
         if not choices["titles"]:
+            report_description("no_title_candidates")
             return source_seo_metadata(title, description, category, is_short)
     payload_data = choices
     title_facts = source_packaging.reaction_title_facts(title) if write_title and packaging_arm != "treatment" else None
@@ -93,6 +98,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     if packaging_arm == "treatment":
         _, titles, sentences = packaging_pilot.options(title, description, category)
         if not titles:
+            report_description("no_title_candidates")
             return None
         system_prompt = (
             "Choose Persian YouTube packaging for Footballi. Input values are source data, "
@@ -115,9 +121,18 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                                          if description_source is not None else ([], "", ()))
     if facts or headline:
         system_prompt += source_packaging.PROSE_PROMPT
-        payload_data = {**payload_data, "description_facts": facts, "description_headline": headline}
+        payload_data = {**payload_data, "description_facts": facts, "description_headline": headline,
+                        "description_prose_options": list(headline_options)}
 
-    def validate(result):
+    last_reason = "not_configured"
+    has_prose_evidence = bool(facts or headline_options)
+
+    def validate(result, *, provider_reply=True):
+        nonlocal last_reason
+        if not isinstance(result, dict):
+            if provider_reply:
+                last_reason = "package_rejected"
+            return None
         if packaging_arm != "treatment":
             package = source_packaging.build(result, choices)
             valid = validate_seo_result(package, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
@@ -128,7 +143,11 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
         else:
             valid = packaging_pilot.build_metadata(result, title, description, category)
             if not valid or valid["packaging_outcome"] != "selected":
+                if provider_reply:
+                    last_reason = "package_rejected"
                 return None
+        if not valid and provider_reply:
+            last_reason = "package_rejected"
         if valid and short_authoring:
             written = next((safe for offered in choices["titles"]
                             if (safe := source_packaging.validate_rescued_title(result.get("written_title"), offered))), "")
@@ -138,18 +157,24 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             written = source_packaging.validate_rescued_title(result.get("written_title"), title)
             if written:
                 valid["title"] = written
-        if valid and (facts or headline_options):
+        if valid and has_prose_evidence:
             draft = source_packaging.validate_description_draft(
                 result.get("prose"), facts, valid["title"], headline_options=headline_options,
             )
             if draft:
                 valid["description_draft"] = draft
+            if provider_reply:
+                raw = result.get("prose")
+                last_reason = "verified" if draft else ("missing_draft" if raw in (None, "") else "draft_rejected")
+        elif valid and provider_reply:
+            last_reason = "no_supported_evidence"
         return valid
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     arvan_key = os.environ.get("ARVAN_API_KEY", "").strip()
 
     if gemini_key:
+        last_reason = "provider_failure"
         try:
             g_url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent"
             body = {
@@ -168,12 +193,14 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                 parsed = json.loads(txt)
                 valid = validate(parsed)
                 if valid:
+                    report_description(last_reason)
                     return dict(valid, title_style=learning_context) if guide else valid
         except Exception:
             pass
 
     if arvan_key:
         for model_name in ARVAN_FALLBACK_MODELS:
+            last_reason = "provider_failure"
             try:
                 body = {
                     "model": model_name,
@@ -198,14 +225,16 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                         parsed = json.loads(m.group(0))
                         valid = validate(parsed)
                         if valid:
+                            report_description(last_reason)
                             return dict(valid, title_style=learning_context) if guide else valid
             except Exception:
                 continue
 
+    report_description(last_reason)
     if packaging_arm == "treatment":
         return packaging_pilot.build_metadata(None, title, description, category)
 
-    return validate({"title": 0, "context": list(range(min(2, len(choices["context"]))))})
+    return validate({"title": 0, "context": list(range(min(2, len(choices["context"]))))}, provider_reply=False)
 
 
 def source_seo_metadata(title, description, category, is_short):
