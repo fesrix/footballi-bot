@@ -2,30 +2,20 @@
 
 - Analytics window: 2026-09-11 → 2026-12-09
 - Tracked videos: 336
-- Queue size: 0
+- Queue size: 1
 - Uploads today: 31
 
 ## This run at a glance
 
 - **Sync YouTube Analytics:** Finished. Details are below or in the step log.
-- **Process video queue:** Finished. Details are below or in the step log.
+- **Process video queue:** Failed. Open the Process video queue step log for the error.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Finished. Details are below or in the step log.
-
-### Videos
-- Found 6 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 0 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
-- Telegram review, 7 videos: Missing audio.
-- Telegram review, 358 videos: The file did not pass the video quality or format checks.
-- Telegram review, 178 videos: Declined during Telegram review.
+- **Process one approved large-video retry:** Not run in this execution.
 
 ### Comments
-- Found 4 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 7 new comments; reviewed 7.
+- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -40,13 +30,6 @@
 | POSHTE_KHAT | 8 | 3413 | 8470.0 | 10 |
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
-## Uploads today
-- Regular long videos: 18; Shorts: 7; priority uploads: 6.
-
-## Live match priority
-- Fixture source: ok | Iranian fixtures: 2
-- Match-day candidates: 0 | Priority approved: 0
-
 ## Publishing decisions from Analytics
 - Data through: 2026-12-09 | Revision: eb43184a62c04441
 - Updated profiles: none
@@ -55,7 +38,7 @@
 - short: 76 mature samples, preferred Tehran times: 19:00
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-12
+- Mode: auto | Status: ready | Tehran date: 2026-12-12
 - Public uploads indexed: 291 | Awaiting classification: 9 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
