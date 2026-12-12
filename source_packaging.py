@@ -4,6 +4,7 @@ import re
 import html
 import unicodedata
 
+from config import IRANIAN_DOMESTIC_CLUBS
 import packaging_pilot as pilot
 from config import VIDEOCAST_KEYWORDS, YOUTUBE_TITLE_LIMIT
 
@@ -25,16 +26,20 @@ selected headline. Use [] if nothing adds context. Keep related sentences in
 source order. Avoid repeating the title or calling for clicks.
 
 Hashtags are visible in the description. Choose only relevant source phrases
-such as a named person or team; use underscores between words. Choose at most
-two topics for long videos or one for Shorts. The bot adds its brand hashtag
+such as a named person, team or concrete topic; use underscores between words.
+Prefer phrases from the title or editorial facts over broad football labels.
+Choose at most two topics. The bot adds its brand hashtag
 and adds #Shorts only for actual Shorts. Never add unrelated trends.
 Tags are separate hidden YouTube keywords. Choose a few source-backed terms.
 """
 
-DESCRIPTION_PROMPT_VERSION = "grounded-prose-v5"
+DESCRIPTION_PROMPT_VERSION = "grounded-prose-v6"
 PROSE_PROMPT = """
 Also return a "prose" string for the opening of the YouTube description.
-Write one or two natural, complete Persian sentences with periods. Begin with
+Write one or two short sentences in plain, conversational Persian, like a
+sports-channel caption. Prefer «گفت» and «قبل از بازی» over formal wording
+like «اظهار داشت» or «به انجام رسید». Keep spellings standard and avoid slang.
+Begin with
 the verified person, team or concrete topic so the viewer knows why the video
 is relevant. Keep official names for search. Use description_facts in their
 supplied order and add useful context beyond the title when supported.
@@ -57,7 +62,7 @@ event when the subject and action are clear, not a wrapper around the title.
 Source tag lists are only corroborating cues, never facts to add to the description. If no safe factual prose is supported, use "".
 The app adds the existing credits
 and hashtags.
-Safe wording changes include پیش از for قبل از and توضیحاتی ارائه کرد for توضیح داد.
+Keep direct quotes verbatim. Safe wording includes قبل از for پیش از outside quotes.
 
 Examples (illustrative only):
 description_facts: ["نشست خبری مربی سپیدار قبل از دیدار با تیم نمونه"]
@@ -1218,6 +1223,84 @@ def authored_description(draft, description, title, source_title, source_url, me
     return "\n\n".join(part for part in (prose, hashtags) if part), basis
 
 
+_CAPTION_STYLE = (
+    ("گفت‌وگوی اختصاصی انجام داده است", "گفت‌وگوی اختصاصی داشته"),
+    ("گفت‌وگو کرده است", "گفت‌وگو کرده"),
+    ("توضیحاتی ارائه کرد", "توضیح داد"),
+    ("اظهار داشت", "گفت"),
+)
+_CAPTION_GENERIC_TAGS = {
+    "فوتبال", "فوتبال ایران", "فوتبال جهان", "لیگ برتر", "لیگ برتر ایران",
+    "ویدیو", "ویدئو", "ویدیوی داخلی", "خبر ورزشی", "اخبار ورزشی", "حواشی فوتبال",
+}
+_CAPTION_TOPICS = ("کارشناسی داوری", "نقل و انتقالات", "نشست خبری", "لیگ نخبگان آسیا",
+                   "تیم ملی امید", "تیم ملی جوانان", "تیم ملی")
+
+
+def plain_caption_style(description):
+    # Do not rewrite quotations, hashtag lines, or retained source links.
+    lines = []
+    for line in description.splitlines():
+        if not re.search(r'[«»"“”#]|https?://', line):
+            bits = re.split(r"(?<=[.!؟])\s+", line)
+            for i, sentence in enumerate(bits):
+                if ":" not in sentence:
+                    interview = ("گفت‌وگوی اختصاصی انجام داده است" in sentence
+                                 or "گفت‌وگو کرده است" in sentence)
+                    for formal, plain in _CAPTION_STYLE:
+                        sentence = re.sub(rf"(?<!\w){re.escape(formal)}(?!\w)", plain, sentence)
+                    if interview:
+                        sentence = re.sub(r"\bپیش از\b", "قبل از", sentence)
+                        sentence = re.sub(r"\bپس از\b", "بعد از", sentence)
+                    bits[i] = sentence
+            line = " ".join(bits)
+        lines.append(line)
+    return "\n".join(lines)
+
+
+def caption_hashtags(description, source_title, editorial, is_short):
+    """Keep up to three distinct verified topics even when the model returns none."""
+    lines = description.splitlines()
+    existing = [tag for line in lines if re.fullmatch(r"(?:#[\w\u200c]+[ \t]*)+", line.strip())
+                for tag in line.split()]
+    # No raw tag list or site-wide promotion is evidence for an entity.
+    valid_title = source_title if not contains_source_instruction(source_title) else ""
+    editorial = editorial or ""
+    facts = description_facts(editorial, valid_title)
+    evidence = " CAPTION_BOUNDARY ".join(part for part in [valid_title, *facts] if part)
+    source_words = " " + " ".join(words(evidence)) + " "
+    clubs = sorted(set(IRANIAN_DOMESTIC_CLUBS), key=lambda x: (-len(words(x)), -len(x), x))
+    # Match the most specific club name first, without also adding its prefix.
+    club_hits = []
+    for club in clubs:
+        phrase = " " + " ".join(words(club)) + " "
+        if phrase.strip() and phrase in source_words and not any(
+                phrase in " " + " ".join(words(found)) + " " for found in club_hits):
+            club_hits.append(club)
+    actor = _DESCRIPTION_SPEAKER.fullmatch(valid_title)
+    person = actor["name"] if actor and not _DESCRIPTION_NON_SPEAKER.match(actor["name"]) else ""
+    if not 2 <= len(words(person)) <= 4 or re.search(
+            r"\b(?:هوادار|هواداران|مربی|بازیکن|سرمربی|مدیر|داور|تیم|باشگاه)\b", person):
+        person = ""
+    request = _ATTRIBUTED_REQUEST.fullmatch(valid_title)
+    recipient = request["recipient"] if request and _request_prose(valid_title) else ""
+    proposals = [*existing, person, recipient, *club_hits, *_CAPTION_TOPICS]
+    specific = []
+    for tag in source_phrases(proposals, evidence, hashtags=True):
+        phrase = " ".join(words(tag))
+        if (phrase in _CAPTION_GENERIC_TAGS
+                or any(phrase != " ".join(words(found)) and
+                       f" {phrase} " in " " + " ".join(words(found)) + " " for found in club_hits)
+                or (phrase == "تیم ملی" and any(term in source_words for term in
+                                                (" تیم ملی امید ", " تیم ملی جوانان ")))):
+            continue
+        specific.append(tag)
+    visible = ["#فوتبالی", *specific[:3], *(["#Shorts"] if is_short else [])]
+    prose = "\n".join(line for line in lines
+                      if not re.fullmatch(r"(?:#[\w\u200c]+[ \t]*)+", line.strip())).strip()
+    return "\n\n".join(part for part in (prose, " ".join(visible)) if part)
+
+
 def programme_label(headline, category):
     if category == "POSHTE_KHAT" or POSHTE_KHAT_TITLE_RE.search(headline):
         return POSHTE_KHAT_TITLE
@@ -1331,7 +1414,7 @@ def source_phrases(proposals, source, *, hashtags=False):
         yield ("#" + "_".join(parts)) if hashtags else phrase
 
 
-def build(selection, choices):
+def build(selection, choices, *, hashtag_facts=()):
     """Reject invented index selections and validate visible/hidden keywords separately."""
     if not isinstance(selection, dict):
         return None
@@ -1346,7 +1429,8 @@ def build(selection, choices):
     context = " ".join(available[i] for i in sorted(set(context_indexes)))
     context, _ = pilot.source_description_variant(title, titles[0], context)
     source = " ".join((title, titles[0], context or ""))
-    topic_hashtags = list(source_phrases(selection.get("hashtags"), source, hashtags=True))
+    hashtag_source = " CAPTION_BOUNDARY ".join((source, *hashtag_facts))
+    topic_hashtags = list(source_phrases(selection.get("hashtags"), hashtag_source, hashtags=True))
     visible = ["#فوتبالی", *topic_hashtags[:1 if choices["is_short"] else 2]]
     if choices["is_short"]:
         visible.append("#Shorts")
