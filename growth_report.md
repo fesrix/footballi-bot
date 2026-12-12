@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-11 → 2026-12-09
 - Tracked videos: 328
-- Queue size: 2
-- Uploads today: 23
+- Queue size: 1
+- Uploads today: 29
 
 ## This run at a glance
 
@@ -14,19 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 4 new Instagram candidates.
-- Published 0 videos.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 6 videos.
 - 2 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 357 videos: The file did not pass the video quality or format checks.
 - Telegram review, 178 videos: Declined during Telegram review.
-- Not selected, 4 events: Horizontal under three minutes.
 
 ### Comments
-- Found 3 new comments; reviewed 3.
-- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -42,7 +41,16 @@
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 12; Shorts: 7; priority uploads: 4.
+- Regular long videos: 15; Shorts: 7; priority uploads: 6.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open bZkdzaSW8sw in Studio](https://studio.youtube.com/video/bZkdzaSW8sw/editor)
+- [Open o2_hKXtvtew in Studio](https://studio.youtube.com/video/o2_hKXtvtew/editor)
+- [Open 31rAz8NJzgs in Studio](https://studio.youtube.com/video/31rAz8NJzgs/editor)
+- [Open 3l5pLsJwwVI in Studio](https://studio.youtube.com/video/3l5pLsJwwVI/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
@@ -54,10 +62,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 117 mature samples, preferred Tehran times: 17:00
 - short: 76 mature samples, preferred Tehran times: 19:00
+- Published at 20:31 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-12
-- Public uploads indexed: 283 | Awaiting classification: 5 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-12
+- Public uploads indexed: 288 | Awaiting classification: 7 | Reviewed against archive decisions: 147 | Ambiguous: 26 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new
