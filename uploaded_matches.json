@@ -3025,7 +3025,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081504,
+  "max_seen_video_id": 1081512,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -65824,8 +65824,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T15:02:04.498954+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-12T15:32:04.514317+03:30",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -65847,12 +65847,12 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 175,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 330,
+        "telegram_rejected": 177,
+        "editorial_approval_missing": 6,
+        "quality_or_format_rejected": 334,
         "missing_audio": 7
       }
     },
@@ -87031,42 +87031,54 @@
         "reviewed_at": 1797073331,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwy99m53AflMdjvx0J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "78c948bdd59b99a985ea97ff2738264be7cdad871a0f032161e542bb4bfead87",
+        "reviewed_at": 1797076929,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 87,
+      "read": 95,
       "write": 250,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 87,
+      "read_units": 95,
       "write_units": 250,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVdUVlBWRVUwVGtSak1rMUVSWE5OVkdNMVRtcHJNRTVxYXpWTlZHY3dUbnBaZDAxVGQybFdWMlEyWTFaWk1tTkZTazlXUlZweFQxWTVlRkpETVVKaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VGWnFXbmRSYXpWVlVtMXZOVmd6UmtWTVZVWnZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998375,
+  "last_successful_run_slot": 998376,
   "footballi_recent_publications": {
+    "1081512": 1797076892.435905,
+    "1081511": 1797076892.435905,
+    "1081510": 1797076892.435905,
+    "1081508": 1797076892.435905,
     "1081504": 1797075086.2190452,
     "1081499": 1797075086.2190452,
     "1081498": 1797075086.2190452,
@@ -87162,11 +87174,7 @@
     "1081227": 1796985081.650728,
     "1081212": 1796983312.608628,
     "1081211": 1796981476.145322,
-    "1081199": 1796979684.5656238,
-    "1081198": 1796979684.5656238,
-    "1081197": 1796977884.7023907,
-    "1081195": 1796977884.7023907,
-    "1081194": 1796976098.7112076
+    "1081199": 1796979684.5656238
   },
   "live_fixtures": {
     "fixtures": [
@@ -87178,7 +87186,7 @@
         "kickoff_at": "2026-12-12T19:45:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T15:00:54.553570+03:30",
+        "fetched_at": "2026-12-12T15:31:08.204875+03:30",
         "parser_version": 1
       },
       {
@@ -87189,7 +87197,7 @@
         "kickoff_at": "2026-12-12T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T15:00:54.553570+03:30",
+        "fetched_at": "2026-12-12T15:31:08.204875+03:30",
         "parser_version": 1
       },
       {
@@ -87200,7 +87208,7 @@
         "kickoff_at": "2026-12-12T16:15:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T15:00:54.553570+03:30",
+        "fetched_at": "2026-12-12T15:31:08.204875+03:30",
         "parser_version": 1
       },
       {
@@ -87211,16 +87219,136 @@
         "kickoff_at": "2026-12-12T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-12T15:00:54.553570+03:30",
+        "fetched_at": "2026-12-12T15:31:08.204875+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-12T15:00:54.553570+03:30",
+    "fetched_at": "2026-12-12T15:31:08.204875+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1081512,
+      "published_at": null,
+      "discovered_at": 1797076893.2442281,
+      "url": "https://footballi.net/video/1081512/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C%DB%8C-%D9%86%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
+      "title": "هوادار استقلال: شکایت پرسپولیس از آسانی به جایی نمی‌رسد!",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,هواداران,شمس آذر قزوین",
+      "source_editorial_description": "گفت و گوی اختصاصی فوتبالی با هواداران پیش از بازی استقلال \">استقلال و شمس آذر",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-ff955ea7-8965-4cc3-a777-1aaeb7674a19.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/iB3vYh54wiGAtHZnFnXd23y6iKzlPH059I8Ao0iX.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081512/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C%DB%8C-%D9%86%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1797076892.435905,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797076893.2442665,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1081511,
+      "published_at": null,
+      "discovered_at": 1797076893.5228107,
+      "url": "https://footballi.net/video/1081511/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D9%88-%D8%B3%D8%AD%D8%B1%D8%AE%DB%8C%D8%B2%D8%A7%D9%86-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%B1%D9%88%D9%86%D8%AF",
+      "title": "هوادار استقلال: آزادی و سحرخیزان باید از استقلال بروند!",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,استقلال,شمس آذر قزوین",
+      "source_editorial_description": "گفت و گوی اختصاصی فوتبالی با هواداران پیش از بازی استقلال \">استقلال و شمس آذر",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-f0827795-8d39-4248-a398-c2e3e78d0cbc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/1N3RA9lnx31LNjlBKqBAjRlEWQM9oyczhjAWFxvx.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081511/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D9%88-%D8%B3%D8%AD%D8%B1%D8%AE%DB%8C%D8%B2%D8%A7%D9%86-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%B1%D9%88%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1797076892.435905,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797076893.5228443,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1081510,
+      "published_at": null,
+      "discovered_at": 1797076893.7977648,
+      "url": "https://footballi.net/video/1081510/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A2%D9%82%D8%A7%DB%8C-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2%D8%AA-%D8%B1%D9%88%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A2%D9%82%D8%A7%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B4%D8%AF",
+      "title": "هوادار استقلال: آقای تاجرنیا تمرکزت روی فوتبال آقایان استقلال باشد!",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | اختصاصی,استقلال,هواداران,شمس آذر قزوین",
+      "source_editorial_description": "گفت و گوی اختصاصی فوتبالی با هواداران پیش از بازی استقلال و شمس آذر",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-69aeba5f-6539-4fd0-81a4-333b73875846.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/vkN2p2QOBS7roZTgcE0D7HxJkdJQyuwQohTK84aj.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081510/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A2%D9%82%D8%A7%DB%8C-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D8%AA%D9%85%D8%B1%DA%A9%D8%B2%D8%AA-%D8%B1%D9%88%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A2%D9%82%D8%A7%DB%8C%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B4%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1797076892.435905,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797076893.7977977,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1081508,
+      "published_at": null,
+      "discovered_at": 1797076894.2259471,
+      "url": "https://footballi.net/video/1081508/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%B4%D8%B1%D9%88%D8%B9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "title": "حال و هوای ورزشگاه پارس پیش از شروع بازی فجر سپاسی و تراکتور",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,فجر سپاسی,تراکتور,ورزشگاه پارس شیراز,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-3fb047d2-1019-4bbd-816e-9873ae1acd3a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ScEKguGQwtjHzwn3TPZX76M0Q2v0VEeoZNDlCayT.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081508/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%D8%B1%D8%B3-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%B4%D8%B1%D9%88%D8%B9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "source_published_at": null,
+      "source_first_seen_at": 1797076892.435905,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797076894.2259805,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1081504,
       "published_at": null,
@@ -87247,7 +87375,7 @@
       "discovery_timestamp": 1797075088.1123679,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081499,
@@ -87305,7 +87433,7 @@
       "discovery_timestamp": 1797075089.2062683,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1081496,
@@ -107900,8 +108028,7 @@
         "card": "پیشنهاد انتشار\nچلسی آماده تقابل با سیتیزن‌ها در اتحاد\nhttps://footballi.net/video/1081504/%DA%86%D9%84%D8%B3%DB%8C-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%DB%8C%D8%AA%DB%8C%D8%B2%D9%86-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 53 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1479,
         "decided_at": "2026-12-12T12:01:01.681731+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1081498": {
         "status": "rejected",
@@ -107913,21 +108040,14 @@
         "card": "پیشنهاد انتشار\nاعلام اسامی داوران بین المللی سال 2027 فوتبال ایران\nhttps://footballi.net/video/1081498/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D8%B3%D8%A7%D9%85%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B3%D8%A7%D9%84-2027-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 433 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1480,
         "decided_at": "2026-12-12T12:01:01.681631+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797076861.6817417,
-    "keyboard_codes": [
-      "AA8E7D9C9D04",
-      "8009F5F366A2"
-    ],
-    "receipts": {
-      "1482": "رد شد.",
-      "1483": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
