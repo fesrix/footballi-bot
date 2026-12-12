@@ -23,7 +23,7 @@ NEUTRAL = "منبع این ویدیو، وب‌سایت فوتبالی است."
 
 def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file=False, short=False,
                      route="telegram_review", force=False, exact=True, programme=None, trial=False,
-                     supplied_metadata=None, instagram=False, source_tags=None):
+                     supplied_metadata=None, instagram=False, source_tags=None, raw_caption=...):
     youtube = Mock()
     insert = youtube.videos.return_value.insert
     insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
@@ -40,6 +40,10 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
     if instagram:
         item.update(url="https://www.instagram.com/reel/LongDemo001/", source="instagram",
                     source_metadata={"ownerUsername": "footballiapp"}, exact_mp4=False)
+        if raw_caption is ...:
+            item["instagram_raw_caption"] = caption if caption is not None else title
+        elif raw_caption is not None:
+            item["instagram_raw_caption"] = raw_caption
     response = Mock(status_code=200)
     response.json.return_value = {"candidates": [
         {"content": {"parts": [{"text": json.dumps(reply, ensure_ascii=False)}]}}]}

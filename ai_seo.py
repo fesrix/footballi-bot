@@ -68,7 +68,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           is_short: bool = False, learning_context: str | None = None,
                           match_context: dict | None = None, packaging_arm: str | None = None,
                           description_source: str | None = None, write_title: bool = False,
-                          rescue_title: bool = False, short_title_evidence=None, description_title: str | None = None) -> dict:
+                          rescue_title: bool = False, short_title_evidence=None, description_title: str | None = None,
+                          preserve_description: bool = False) -> dict:
     from learning import TITLE_STYLES
 
     def report_description(outcome):
@@ -117,6 +118,11 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     elif rescue_title:
         system_prompt += source_packaging.RESCUED_TITLE_PROMPT
         payload_data = {**payload_data, "title_source_fact": title}
+    if preserve_description:
+        system_prompt += ("\nThe public description is the exact original Instagram caption. "
+                          "Do not draft prose or suggest visible hashtags; return hashtags: []. "
+                          "Use context choices only as evidence for the title and hidden keyword tags.")
+        description_source = None
     facts, headline, headline_options = (source_packaging.description_evidence(description_title or title, description_source)
                                          if description_source is not None else ([], "", ()))
     if facts or headline:

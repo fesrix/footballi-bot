@@ -989,7 +989,8 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             if not refresh_url and is_video_too_old("", published_at=published_at):
                 continue
             video_url = item.get("videoUrl")
-            caption = (item.get("caption") or "").strip()
+            raw_caption = item.get("caption")
+            caption = raw_caption.strip() if isinstance(raw_caption, str) else ""
             if not video_url or (not refresh_url and (
                 reel_url in uploaded_urls
                 or reel_url in rejected_urls
@@ -1008,6 +1009,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 "url": reel_url,
                 "title": first_line,
                 "description": caption,
+                **({"instagram_raw_caption": raw_caption} if isinstance(raw_caption, str) else {}),
                 "source_metadata": {key: item[key] for key in (
                     "title", "alt", "hashtags", "tags", "ownerUsername", "ownerFullName",
                     "audioName", "musicInfo", "fileName",
