@@ -67523,7 +67523,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T23:01:38.447664+00:00",
+    "finished_at": "2026-12-13T02:32:48.649976+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -67544,6 +67544,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 179,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 362,
+        "missing_audio": 8
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797104333.573325,
@@ -67748,62 +67766,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgxYOBvILEPI3aoSD4l4AaABAg": {
-        "parent": "UgxYOBvILEPI3aoSD4l4AaABAg",
-        "video": "2gq7Y5412_w",
-        "hash": "5a78d799167171b80843eb36ce1e17fe0a2a4569745cd47c9db97b9cf8a54628",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797114717.7121203
-      },
-      "UgxMTWk-gx7nxPTdixh4AaABAg": {
-        "parent": "UgxMTWk-gx7nxPTdixh4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "9eb5b3c57f0122ae7aa14f04c4d8ecd4506ef27848946dc9ba23c38d797eb054",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797114717.7121313
-      },
-      "Ugzhk7lb_g3ELJn4TiN4AaABAg": {
-        "parent": "Ugzhk7lb_g3ELJn4TiN4AaABAg",
-        "video": "GZsxp3J7wWw",
-        "hash": "4c2fe6848aa1c79764888687c0274fcc488f1270c7f334d881f78afc4174e5d0",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797114717.712137
-      },
-      "Ugwf8BMophtdVagIY_p4AaABAg": {
-        "parent": "Ugwf8BMophtdVagIY_p4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "eb49ed168c4348aa9a4972b85616120c058bc207ff24bfeab1b6c3d439f17085",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797114717.712141
-      },
-      "UgxBnCXTLN1nAvz7_e54AaABAg": {
-        "parent": "UgxBnCXTLN1nAvz7_e54AaABAg",
-        "video": "N8Vk-1c2Vic",
-        "hash": "ef4d036da22d1ff73cf0e8dbe6a525f1b83d71e5c0503b9020ec9f8a601a0d0c",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797114717.834227
-      },
-      "UgzSa5_gWE8akgoSMIN4AaABAg": {
-        "parent": "UgzSa5_gWE8akgoSMIN4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "a0887b1ef06c716b21362a66f58b821b12c37a09fa0f2494ea10ff6e6cf37712",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797114717.8342347
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -89717,41 +89680,137 @@
         "reviewed_at": 1797114713,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxYOBvILEPI3aoSD4l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5a78d799167171b80843eb36ce1e17fe0a2a4569745cd47c9db97b9cf8a54628",
+        "reviewed_at": 1797116574,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzhk7lb_g3ELJn4TiN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4c2fe6848aa1c79764888687c0274fcc488f1270c7f334d881f78afc4174e5d0",
+        "reviewed_at": 1797116574,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwf8BMophtdVagIY_p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "eb49ed168c4348aa9a4972b85616120c058bc207ff24bfeab1b6c3d439f17085",
+        "reviewed_at": 1797116574,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxBnCXTLN1nAvz7_e54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ef4d036da22d1ff73cf0e8dbe6a525f1b83d71e5c0503b9020ec9f8a601a0d0c",
+        "reviewed_at": 1797116574,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzSa5_gWE8akgoSMIN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a0887b1ef06c716b21362a66f58b821b12c37a09fa0f2494ea10ff6e6cf37712",
+        "reviewed_at": 1797116574,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_rZAo8YIONvWDx4B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "589ac79643949b40e24123f21e86b2a1f55e815943b7e743042835b3de811ea9",
+        "reviewed_at": 1797116574,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyBW0hIwJM6nlUO00R4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "79a0390bcff9e1650962bd51143b391353a7745a361c87c241bbeb816bc117be",
+        "reviewed_at": 1797116575,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyB5qjA77wrYKE2J6h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "498ddbdcec9666052bb3dbbc24404aea5d90d847cb6c1473418a055b46297c14",
+        "reviewed_at": 1797116576,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzESFJmGqFR2Jn7Rut4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "abfd594143dde37aa4cd3254d3dc24bf9b5a8e76a14189c00c0f7d0783d5b432",
+        "reviewed_at": 1797116576,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyNdeq7Yhk-23Grgbt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6231c071f41ab77ee3cee608cff9214afc16fc2f4d524ab3e4c194e5d76845f8",
+        "reviewed_at": 1797116576,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxMTWk-gx7nxPTdixh4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "9eb5b3c57f0122ae7aa14f04c4d8ecd4506ef27848946dc9ba23c38d797eb054",
+        "reviewed_at": 1797116578,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyt3Yaepl12AGXzkpN4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "e17daaed453e39e9e30eab492d0402c5069fbdcc6c5d5866700d69aad0f3bfd6",
+        "reviewed_at": 1797116578,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 398,
-      "write": 1250,
-      "moderation_write": 1000
+      "read": 410,
+      "write": 1350,
+      "moderation_write": 1100
     },
     "last_run": {
-      "discovered": 10,
-      "reviewed": 10,
+      "discovered": 6,
+      "reviewed": 12,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
+      "reviewed_no_reply": 10,
       "replied": 0,
       "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 6,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 398,
-      "write_units": 1250,
-      "moderation_write_units": 1000
+      "read_units": 410,
+      "write_units": 1350,
+      "moderation_write_units": 1100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5VVdUSk9lbU4zVFVSSk1rOUVXWE5OVkdNMVRtcHJOVTVxV1ROT2VrRjNUV3BaTkU1cGQybFdWMlEwWTBVMWJWcHNXazVSYTJ4TVVWZFZNMDVFUWpWVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2QxUnRXbTFXYXpGRFUxVjBRbHBVWXpCTlNHeFRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1NlRURk5SRVV3VGtScmVFOVVaM05OVkdNMVRtcG5NMDE2VlhkTlZGRXdUMVJGTlU5RGQybFdWMlExV2tWa1JGRXhTbE5oV0ZKRFRrVXhhVTE1TVhCa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2ExSXdUa1JWYkVwd1pFVkpNRlJYU1hwTVYyd3dUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998397,
+  "last_successful_run_slot": 998398,
   "footballi_recent_publications": {
     "1081699": 1797116496.8760574,
     "1081698": 1797116496.8760574,
@@ -112411,14 +112470,21 @@
         "generation": 1,
         "sha256": "9fcf14b69f1626254f1f0952d4820d29b36f60d77216f14c98b19e56e22f8a86",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتوضیحات امیر قلعه نویی درباره جوان‌گرایی و اردوهای آینده تیم ملی\nhttps://footballi.net/video/1081691/%D8%AA%D9%88%D8%B6%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A7%D9%85%DB%8C%D8%B1-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AC%D9%88%D8%A7%D9%86-%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B1%D8%AF%D9%88%D9%87%D8%A7%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 226 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتوضیحات امیر قلعه نویی درباره جوان‌گرایی و اردوهای آینده تیم ملی\nhttps://footballi.net/video/1081691/%D8%AA%D9%88%D8%B6%DB%8C%D8%AD%D8%A7%D8%AA-%D8%A7%D9%85%DB%8C%D8%B1-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AC%D9%88%D8%A7%D9%86-%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A7%D8%B1%D8%AF%D9%88%D9%87%D8%A7%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 226 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1619
       }
     },
     "updated_at": 1797104618.1060345,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "69D8AF9D79D0",
+      "65B0A0F2F75E",
+      "157C33862A9F",
+      "72F633749F73",
+      "DBAFF770AF9A"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 5
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
