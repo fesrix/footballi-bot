@@ -545,13 +545,79 @@ def format_source_description(description, source_url):
     return f"{description.rstrip()}\n\n{link}".lstrip()
 
 
+INSTAGRAM_TAG_RECONCILIATION = "instagram_caption_tag_v1"
+
+
+def official_instagram_short(candidate, is_short, route):
+    return (is_short and route == "telegram_review" and candidate.get("source") == "instagram"
+            and telegram.source_id(candidate).startswith("instagram:")
+            and str((candidate.get("source_metadata") or {}).get("ownerUsername") or "").casefold() == "footballiapp")
+
+
+def instagram_caption_error(candidate):
+    caption = candidate.get("instagram_raw_caption")
+    if not isinstance(caption, str):
+        return "raw_caption_missing"
+    if len(caption) > 5000:
+        return "raw_caption_over_5000_characters"
+    if "<" in caption or ">" in caption:
+        return "raw_caption_forbidden_angle_bracket"
+    try:
+        caption.encode("utf-8")
+    except UnicodeEncodeError:
+        return "raw_caption_invalid_utf8"
+    if "\x00" in caption:
+        return "raw_caption_nul"
+    return ""
+
+
+def hold_instagram_caption(state, candidate, record, reason):
+    candidate["instagram_caption_hold"] = reason
+    if reason == "raw_caption_missing":
+        candidate["instagram_caption_retry_at"] = time.time() + 1800
+    message = {
+        "raw_caption_missing": "نسخهٔ خام کپشن اینستاگرام هنوز در دسترس نیست.",
+        "raw_caption_over_5000_characters": "کپشن اصلی بیش از ۵۰۰۰ کاراکتر است.",
+        "raw_caption_forbidden_angle_bracket": "کپشن اصلی علامت غیرمجاز < یا > دارد.",
+        "raw_caption_invalid_utf8": "کپشن اصلی UTF-8 معتبر ندارد.",
+        "raw_caption_nul": "کپشن اصلی نویسهٔ NUL غیرمجاز دارد.",
+    }[reason]
+    telegram.set_notice(record, "انتشار با کپشن عین منبع به تعویق افتاد. " + message)
+    print(f"[DESCRIPTION] Exact Instagram caption deferred | reason={reason}")
+    save_state(state)
+
+
+def instagram_reconciliation_tag(record):
+    return "FootballiUpload" + record["button_id"]
+
+
+def tags_with_reconciliation(tags, marker):
+    # Keep a reserved, exact tag within YouTube's 500-character total;
+    # existing SEO metadata normally uses a smaller 340-character budget.
+    output = []
+    used = len(marker)
+    for tag in tags if isinstance(tags, list) else []:
+        if not isinstance(tag, str) or tag == marker:
+            continue
+        cost = 1 + len(tag) + (2 if " " in tag else 0)
+        if used + cost <= 500:
+            output.append(tag)
+            used += cost
+    return [*output, marker]
+
+
 def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
                             long_source_fallback=False, description_trace=None, short_topic="", short_narrative="",
-                            allow_link_only=False, visible_short=None):
+                            allow_link_only=False, visible_short=None, exact_caption=None, reconciliation_tag=""):
     source_title = publication_source_title(candidate)
     title = format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
+    if exact_caption is not None:
+        if description_trace is not None:
+            description_trace["basis"] = "instagram_raw_caption"
+        return {"title": title, "description": exact_caption,
+                "tags": tags_with_reconciliation(tags, reconciliation_tag)}
     if description_trace is not None:
         description_trace["basis"] = "existing"
     source_id = telegram.source_id(candidate)
@@ -803,6 +869,8 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
         if not items:
             return []
         uploads_pl = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        channel_id = items[0].get("id")
+        tags_complete = bool(channel_id)
 
         next_page = None
         while len(videos) < max_items:
@@ -820,17 +888,29 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
                 if vid_id and title:
                     videos.append({"video_id": vid_id, "title": title, "description": desc,
                                    "published_at": it.get("contentDetails", {}).get("videoPublishedAt")})
+                else:
+                    tags_complete = False
             next_page = pl_res.get("nextPageToken")
             if not next_page:
                 break
         videos = videos[:max_items]
         for start in range(0, len(videos), 50):
             group = videos[start:start + 50]
-            details = youtube.videos().list(part="status", id=",".join(row["video_id"] for row in group)).execute()
-            public_ids = {item["id"] for item in details.get("items", [])
-                          if item["status"].get("privacyStatus") == "public"}
+            details = youtube.videos().list(part="snippet,status", id=",".join(row["video_id"] for row in group)).execute()
+            by_id = {item["id"]: item for item in details.get("items", [])}
             for row in group:
-                row["public"] = row["video_id"] in public_ids
+                detail = by_id.get(row["video_id"], {})
+                row["public"] = detail.get("status", {}).get("privacyStatus") == "public"
+                snippet = detail.get("snippet")
+                if (not isinstance(snippet, dict) or snippet.get("channelId") != channel_id
+                        or not isinstance(snippet.get("tags", []), list)
+                        or not detail.get("status", {}).get("privacyStatus")):
+                    tags_complete = False
+                    continue
+                row["reconciliation_tags"] = snippet.get("tags", [])
+        if tags_complete:
+            for row in videos:
+                row["owner_tag_scan_complete"] = True
     except HttpError as e:
         if "quotaExceeded" in str(e):
             state["quota_exhausted_date"] = get_quota_reset_key()
@@ -1125,7 +1205,7 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
                       match_context: dict | None = None, *, description_source: str | None = None,
                       write_title: bool = False, rescue_title: bool = False, short_title_evidence=None,
-                      description_title: str | None = None) -> dict:
+                      description_title: str | None = None, preserve_description: bool = False) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1139,6 +1219,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                         kwargs["description_source"] = description_source
                     if "description_title" in sig.parameters:
                         kwargs["description_title"] = description_title
+                    if "preserve_description" in sig.parameters:
+                        kwargs["preserve_description"] = preserve_description
                     if "write_title" in sig.parameters:
                         kwargs["write_title"] = write_title
                     if "rescue_title" in sig.parameters:
@@ -1198,6 +1280,8 @@ def approved_large_media_retry(item, state):
 def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exception_url=""):
     source_url = top.get("source_url") or top["url"]
     attempts = safe_int(top.get("download_failures"))
+    needs_exact_raw = (official_instagram_short(top, top.get("is_short"), telegram.approval_route(state, top))
+                       and instagram_caption_error(top) == "raw_caption_missing")
     candidates = ([exact_exception_url] if exact_exception_url else [top["mp4_url"], top.get("alternate_mp4_url")])
     if (not exact_exception_url and attempts and top.get("source") == "footballi_web" and is_trusted_source_url(source_url)
             and extract_numeric_id(source_url) and deadline - time.monotonic() > 120):
@@ -1218,7 +1302,9 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                 print(f"[PROGRAMME-HOLD] {programme}: refreshed source for candidate {top.get('video_id')}")
                 return ""
             candidates = [fresh["mp4_url"], fresh.get("alternate_mp4_url"), *candidates]
-    elif not exact_exception_url and attempts and telegram.source_id(top).startswith("instagram:") and deadline - time.monotonic() > 210:
+    elif (not exact_exception_url and telegram.source_id(top).startswith("instagram:")
+          and (attempts or needs_exact_raw)
+          and deadline - time.monotonic() > 210):
         key = telegram.source_id(top)
         reel_url = f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/"
         for fresh in fetch_instagram_reels(state, originals_review=True, refresh_url=reel_url):
@@ -1226,8 +1312,12 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
             if telegram.source_id(fresh) != key or str(owner).casefold() != "footballiapp":
                 continue
             if originals.originals_only() and originals.prohibited(fresh):
+                if needs_exact_raw:
+                    continue  # Keep the original approval/media; report missing raw text at publication.
                 return ""
             top["source_metadata"] = fresh["source_metadata"]
+            if "instagram_raw_caption" in fresh and not isinstance(top.get("instagram_raw_caption"), str):
+                top["instagram_raw_caption"] = fresh["instagram_raw_caption"]
             candidates.insert(0, fresh["mp4_url"])
             break
     for url in dict.fromkeys(filter(None, candidates)):
@@ -1407,6 +1497,14 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         if duplicate_kind:
             skip_queue_duplicate(state, top, review_item, duplicate_kind)
             continue
+        if official_instagram_short(top, top.get("verified_is_short") is True, route):
+            reason = instagram_caption_error(top)
+            if reason and reason != "raw_caption_missing":
+                if top.get("instagram_caption_hold") != reason:
+                    hold_instagram_caption(state, top, review_item, reason)
+                continue
+            if reason == "raw_caption_missing" and time.time() < float(top.get("instagram_caption_retry_at") or 0):
+                continue
         tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
         cat_check = "SHORTS" if top.get("is_short") else top.get("category", "VIDEO")
         priority_context = priority_item_context(top, state, tehran_now)
@@ -1571,7 +1669,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             priority_only and not strict, video_file, thumb_file, tehran_now, deadline
         )
         if not published:
-            if top.get("programme_hold") or (strict and top.get("originals_decision") != "approved"):
+            if top.get("instagram_caption_hold") or top.get("programme_hold") or (strict and top.get("originals_decision") != "approved"):
                 continue
             break  # The platform-wide limit applies to every candidate.
         uploaded_urls.add(top["url"])
@@ -1601,6 +1699,13 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     priority_class = candidate.get("priority_class") or ("summary" if priority_summary else "")
     route = telegram.approval_route(state, candidate)
     approved_instagram = bool(approval_card and route == "telegram_review" and source_id.startswith("instagram:"))
+    exact_instagram = bool(approved_instagram and official_instagram_short(candidate, is_short, route))
+    if exact_instagram:
+        if reason := instagram_caption_error(candidate):
+            hold_instagram_caption(state, candidate, approval_card, reason)
+            return False
+        candidate.pop("instagram_caption_hold", None)
+        candidate.pop("instagram_caption_retry_at", None)
     title_category = approval_card.get("programme", cat) if approval_card else cat
     trial_category = cat if cat == title_category and not footballi_show(candidate) else ""
     trial, roster, trial_arm = packaging_pilot.trial_assignment(
@@ -1656,7 +1761,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         _, primary_headline, primary_options = source_packaging.description_evidence(
             publication_source_title(candidate), editorial_description or source_description)
         manual_primary = source_packaging.primary_description_statement(primary_headline, primary_options)
-    if not trial_arm and (route != "manual_link" or manual_primary):
+    if not exact_instagram and not trial_arm and (route != "manual_link" or manual_primary):
         if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
             description_source = editorial_description or source_description
         elif approved_instagram:
@@ -1679,7 +1784,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                 learning_context=style, match_context=match_context,
                                 description_source=description_source, write_title=approved_instagram,
                                 rescue_title=repaired_headline, short_title_evidence=short_title_evidence,
-                                description_title=publication_source_title(candidate))
+                                description_title=publication_source_title(candidate),
+                                preserve_description=exact_instagram)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
@@ -1690,6 +1796,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                            and candidate.get("exact_mp4") and source_id.startswith("footballi:")
                            and source_url and description_source is not None)
     description_options = {"description_source": description_source} if description_source is not None else {}
+    if exact_instagram:
+        description_options.update(exact_caption=candidate["instagram_raw_caption"],
+                                   reconciliation_tag=instagram_reconciliation_tag(approval_card))
     if allow_link_only:
         description_options["allow_link_only"] = True
     if short_topic:
@@ -1702,7 +1811,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         description_trace=description_trace, visible_short=is_short,
         **description_options,
     )
-    if description_options and seo.get("description_draft") and (
+    if not exact_instagram and description_options and seo.get("description_draft") and (
             originals.prohibited(candidate, metadata)
             or blocked_candidate_programme(candidate, metadata["description"])):
         # Keep the existing title and keyword choices when a draft fails policy.
@@ -1727,6 +1836,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     description_trace=description_trace, short_topic=short_topic,
                     short_narrative="" if source_conflict else short_narrative,
                     allow_link_only=allow_link_only and not source_conflict, visible_short=is_short,
+                    **({"exact_caption": candidate["instagram_raw_caption"],
+                        "reconciliation_tag": instagram_reconciliation_tag(approval_card)} if exact_instagram else {}),
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
@@ -1777,7 +1888,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     final_title = proposed
                     trial_outcome = "applied"
 
-    if trial == packaging_pilot.DESCRIPTION_PILOT_VERSION and trial_arm == "treatment":
+    if not exact_instagram and trial == packaging_pilot.DESCRIPTION_PILOT_VERSION and trial_arm == "treatment":
         context, trial_outcome = packaging_pilot.source_description_variant(final_title, source_title, source_description)
         if context and source_packaging.contains_headline_filler(context):
             context, trial_outcome = "", "safety_fallback"
@@ -1802,7 +1913,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                  and final_desc.splitlines()[-1:] == [format_source_description("", source_url)])
     if (not source_packaging.readable_headline(final_title)
             or source_packaging.clipped_source_prefix(final_title, source_title)
-            or (not link_only and not source_packaging.has_description_prose(final_desc))):
+            or (not exact_instagram and not link_only and not source_packaging.has_description_prose(final_desc))
+            or (exact_instagram and (final_desc != candidate["instagram_raw_caption"]
+                                     or instagram_reconciliation_tag(approval_card) not in final_tags))):
         print(f"[UPLOAD] Deferred {source_id}: incomplete metadata.")
         if approval_card:
             telegram.set_notice(approval_card, "انتشار تا آماده شدن عنوان و توضیح کامل به تعویق افتاد.")
@@ -1864,6 +1977,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         if approval_card:
             candidate["pending_publication_measurement"] = measurement
             approval_card["status"] = "upload_uncertain"
+            if exact_instagram:
+                approval_card["upload_reconciliation"] = INSTAGRAM_TAG_RECONCILIATION
+            else:
+                approval_card.pop("upload_reconciliation", None)
             telegram.set_notice(approval_card, "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.")
             telegram.checkpoint(state, save_state)
         req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
@@ -2002,10 +2119,21 @@ def reconcile_telegram_uploads(state, channel_videos):
     for key, record in items.items():
         if record["status"] != "upload_uncertain":
             continue
-        marker = f"Footballi ID: {record['button_id']}"
-        matches = [row for row in channel_videos if row.get("public")
-                   and marker in row.get("description", "").splitlines()]
-        if len(matches) != 1:
+        mode = record.get("upload_reconciliation")
+        if mode == INSTAGRAM_TAG_RECONCILIATION:
+            marker = instagram_reconciliation_tag(record)
+            # Never infer from the title or public caption; do not reconcile
+            # when the authenticated channel tag index is incomplete.
+            matches = ([row for row in channel_videos
+                        if marker in row.get("reconciliation_tags", [])]
+                       if channel_videos and all(row.get("owner_tag_scan_complete") for row in channel_videos) else [])
+        elif mode is None:
+            marker = f"Footballi ID: {record['button_id']}"
+            matches = [row for row in channel_videos if row.get("public")
+                       and marker in row.get("description", "").splitlines()]
+        else:
+            matches = []
+        if len(matches) != 1 or not matches[0].get("public"):
             telegram.set_notice(record, "نتیجهٔ آپلود هنوز مشخص نیست. برای جلوگیری از تکرار، آپلود دوباره انجام نمی‌شود.")
             continue
         row = matches[0]
