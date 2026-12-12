@@ -30,7 +30,7 @@ and adds #Shorts only for actual Shorts. Never add unrelated trends.
 Tags are separate hidden YouTube keywords. Choose a few source-backed terms.
 """
 
-DESCRIPTION_PROMPT_VERSION = "grounded-prose-v2"
+DESCRIPTION_PROMPT_VERSION = "grounded-prose-v3"
 PROSE_PROMPT = """
 Also return a "prose" string for the opening of the YouTube description.
 Write one or two natural, complete Persian sentences with periods. Begin with
@@ -44,7 +44,13 @@ slogans, promotional text, calls to watch or subscribe, hashtags and tag lists.
 Preserve attribution, negation and uncertainty. Never infer dates, scores,
 locations, roles, quotations, interview topics or outcomes. Do not include
 labels, a platform-only introduction, generic engagement filler, links or
-hashtags. The app adds the existing credits and hashtags. Use "" if unsure.
+hashtags. Never say the outlet published the video "with this title", restate
+a headline as a label, or use تیتر/عنوان ویدیو or توضیح منبع as filler.
+For attributed declarative headlines, retain the full claim, including its
+speaker, negation, uncertainty, score and quotation status. A question is not
+an assertion. A clear topic can be framed as what the video covers. If no
+safe factual prose is supported, use "". The app adds the existing credits
+and hashtags.
 Safe wording changes include پیش از for قبل از and توضیحاتی ارائه کرد for توضیح داد.
 
 Examples (illustrative only):
@@ -151,6 +157,18 @@ _TAGS_LINKS_MENTIONS = re.compile(r"https?://\S+|www\.\S+|[#@][\w\u200c]+", re.I
 _SOURCE_LABEL = re.compile(
     r"^[ \t]*(?:توضیح(?:ات)?\s+منبع|توضیح(?:ات)?|منبع|کپشن|description|source)\s*[:：][ \t]*", re.I | re.M,
 )
+_HEADLINE_FILLER = re.compile(
+    r"(?:(?:با|تحت)\s+(?:این\s+|همین\s+)?عنوان(?:\s+(?:زیر|فوق|ذیل))?\s+"
+    r"(?:[^.!؟?\n]{0,120}?\s+)?(?:منتشر|انتشار|معرفی|ارائه)|"
+    r"(?:عنوان|تیتر)\s+(?:این\s+)?وید[یئ]و\b|"
+    r"توضیح(?:ات)?\s+منبع\s*[:：])", re.I,
+)
+
+
+def contains_headline_filler(text):
+    return bool(_HEADLINE_FILLER.search(text or ""))
+
+
 _PROMOTION = re.compile(
     r"تماشا\s*(?:کنید|بفرمایید)|مشاهده\s*(?:کنید|می\s*کنید|می‌کنید)|"
     r"(?:کلیک|دنبال|سابسکرایب)\s*کنید|^(?:ویدیو(?:یی)?|گزارش(?:ی)?|کلیپ(?:ی)?)\s+"
@@ -177,10 +195,6 @@ _SENTENCE_END = re.compile(
     r"دارد|ندارد|گفت|نگفت|گوید|نگوید|گرفت|نگرفت|گیرد|یافت|رسید|نرسید)$"
 )
 _HEADLINE_SPEAKER = re.compile(r"(?P<name>[آ-ی‌]+(?: [آ-ی‌]+){0,4})[:：]\s+(?P<claim>.+)")
-_THIRD_PERSON_SUBJECT = re.compile(
-    r"^(?:به[‌ ]مرور زمان |هنوز )?(?:بازیکنان|اعضای|مربیان|هواداران|تیم|باشگاه|تمرین|مسابقه|برنامه)\s"
-)
-_THIRD_PERSON_END = re.compile(r"\b(?:است|نیست|بود|شد|نشد|شدند|می[‌ ]شوند|نمی[‌ ]شوند|می[‌ ]شود|نمی[‌ ]شود)$")
 _DEPENDENT = re.compile(
     r"^(?:او|وی|ایشان|آن‌ها|آنها|اما|ولی|البته|همچنین)(?:\s|،)|"
     r"به گفته|به نقل|به ادعا|شایع|گمانه|احتمال|اگر|مشروط|هنوز|تأیید نشد|تایید نشد|"
@@ -642,8 +656,9 @@ def has_distinct_description(description, title, source_title):
     """Keep substantive copy, including existing trial or creator wording."""
     titles = {_prose_key(title), _prose_key(source_title)}
     for line in description_lines(description):
-        for sentence in _SENTENCE.split(_SOURCE_LABEL.sub("", line)):
-            if (len(words(sentence)) >= 2 and _prose_key(sentence) not in titles
+        clean = _SOURCE_LABEL.sub("", line)
+        for sentence in _SENTENCE.split(clean):
+            if (len(words(sentence)) >= 2 and not contains_headline_filler(clean) and _prose_key(sentence) not in titles
                     and not _CREDIT_ONLY.fullmatch(sentence) and not _PROMOTION.search(sentence)):
                 return True
     return False
@@ -658,14 +673,19 @@ def _neutral_description(source_url):
 
 
 def description_prose(description, title, source_description, source_url):
-    description = _SOURCE_LABEL.sub("", description)
+    lines = []
+    for original in description.splitlines():
+        line = _SOURCE_LABEL.sub("", original)
+        if not contains_headline_filler(line) and not (line != original and _prose_key(line) == _prose_key(title)):
+            lines.append(line)
+    description = "\n".join(lines)
     if has_description_prose(description):
         return description
     if not contains_source_instruction(source_description):
         known = pilot.description_terms(title)
         for line in description_lines(source_description):
             line = _SOURCE_LABEL.sub("", line)
-            if _PROMOTION.search(line) or _PROSE_INSTRUCTION.search(line):
+            if _PROMOTION.search(line) or _PROSE_INSTRUCTION.search(line) or contains_headline_filler(line):
                 continue
             if len(line) <= 220 and len(pilot.description_terms(line) - known) >= 2:
                 return "\n\n".join(part for part in (line, description) if part)
@@ -753,6 +773,7 @@ def description_facts(description, source_title):
     if _conflicting_scores(source_title, description):
         return []
     lines = [_clean_editorial_line(line) for line in description_lines(description)]
+    lines = [line for line in lines if not contains_headline_filler(line)]
     text = " ".join(lines)
     text = " ".join(text.split())
     if not text:
@@ -771,13 +792,17 @@ def description_facts(description, source_title):
 def validate_description_draft(draft, facts, title, *, headline_options=()):
     """Accept only conservative rewrites of complete source passages."""
     if (not isinstance(draft, str) or not 0 < len(draft) <= 320 or not draft.endswith(".")
-            or _PROSE_UNSAFE.search(draft) or _SOURCE_LABEL.match(draft)
+            or _SOURCE_LABEL.match(draft) or contains_headline_filler(draft)
             or _PROMOTION.search(draft) or contains_source_instruction(draft)
             or _PROSE_INSTRUCTION.search(draft)
             or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in draft)):
         return ""
+    # Quotation punctuation and score colons are permitted only for exact,
+    # independently constructed safe headline options, not free-form drafts.
     if any(_prose_key(draft) == _prose_key(option) for option in headline_options):
         return draft
+    if _PROSE_UNSAFE.search(draft):
+        return ""
     sentences = _SENTENCE.split(draft)
     if not 1 <= len(sentences) <= 2:
         return ""
@@ -821,7 +846,7 @@ def _source_editorial_prose(facts, title):
 
 def _clean_description_headline(headline, description):
     if (_conflicting_scores(headline, description) or contains_source_instruction(headline)
-            or _PROSE_INSTRUCTION.search(headline) or _PROMOTION.search(headline)
+            or _PROSE_INSTRUCTION.search(headline) or _PROMOTION.search(headline) or contains_headline_filler(headline)
             or not meaningful_source_headline(headline) or _CREDIT_ONLY.fullmatch(headline)
             or not 0 < len(headline) <= 170 or re.search(r"[<>#@\r\n\\]|https?://|www\.", headline)
             or any(unicodedata.category(char) in {"Cc", "Cf"} and char != "\u200c" for char in headline)
@@ -830,16 +855,82 @@ def _clean_description_headline(headline, description):
     return re.sub(r"\bگفت(?:[‌ ]+و[‌ ]+)?گو\b", "گفت‌وگو", pilot.clean(headline))
 
 
+_DESCRIPTION_SPEAKER = re.compile(
+    r"(?P<name>[آ-ی‌]+(?:[ ،]+[آ-ی‌]+){0,8})[:：]\s+(?P<claim>.+)"
+)
+_DESCRIPTION_NON_SPEAKER = re.compile(
+    r"^(?:خلاصه|فینال|نتیجه|امتیاز|گزارش|خبر|ویدیو|فیلم|کلیپ|عنوان|تیتر|حواشی|بررسی|"
+    r"مصاحبه|نشست|گفت[‌ ]وگو|برنامه|موضوع|مرحله|جدول|آمار|تیم|باشگاه|مسابقه|دیدار|"
+    r"واکنش|اظهارات|صحبت|گفته|تصاویر|لحظات|مرور|آرشیو|جدیدترین|آخرین)(?:\s|$)"
+)
+_DESCRIPTION_QUESTION = re.compile(r"[؟?]|^(?:آیا|چرا|چگونه|چطور|کدام|چه کسی|چه زمانی|چقدر)(?:\s|$)")
+_DESCRIPTION_FINITE = re.compile(
+    r"(?:\b(?:بیفتد|افتاد|شود|شوند|نشود|نشوند|باشد|نباشد|کند|کنند|نکند|نکنند|"
+    r"برسد|نرسد|بماند|نماند|تواند|نتواند|شده‌اند|نشده‌اند|هستند|نیستند|"
+    r"داریم|نداریم|هستیم|نیستیم|خواهیم|نخواهیم)\b|[آ-ی‌]+(?:هاست|یست|ماست|شانست|تانست)|"
+    r"(?:کرده|گفته|شده|بوده|گرفته|داده|خواسته|رفته|آمده)[‌ ]?(?:ام|ایم|اید|اند))$"
+)
+_DESCRIPTION_DIRECT = re.compile(
+    r"\b(?:من|ما|تو|شما)\b|(?:کرده|گفته|شده|بوده|گرفته|داده|خواسته|رفته|آمده)[‌ ]?(?:ام|ایم|اید)$|"
+    r"\b(?:داریم|نداریم|هستیم|نیستیم|خواهیم|نخواهیم)\b|(?:من|ما|تو|شما)ست$|"
+    r"\bن?می[‌ ][آ-ی‌]+(?:یم|م)(?:\s|$)"
+)
+_NARRATED_TOPIC = re.compile(r"(?P<topic>.+?) به روایت (?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){0,5})$")
+_CLEAR_TOPIC = re.compile(
+    r"^(?:فینال|مرحله|تمرین(?:ات)?|مرور|آرشیو|خلاصه|آماده[‌ ]سازی|گزارش|"
+    r"مراسم|اهدای|تاریخچه|حواشی|تصاویر|لحظات|دیدار|مسابقه|رقابت[‌ ]های)\s+\S"
+)
+
+
+def _declarative_headline(text):
+    return bool(text and not _DESCRIPTION_QUESTION.search(text)
+                and (_TITLE_COMPLETE_END.search(text) or _SENTENCE_END.search(text)
+                     or _DESCRIPTION_FINITE.search(text)))
+
+
+def _safe_headline_words(text):
+    # Only recognized score punctuation is exempt; retain original score text.
+    return bool(text and len(_SENTENCE.split(text)) == 1
+                and not _PROSE_UNSAFE.search(_SCORE.sub("نتیجه", text))
+                and text.split()[-1] not in _INCOMPLETE_END)
+
+
 def _headline_prose_options(cleaned):
+    if not cleaned or _DESCRIPTION_QUESTION.search(cleaned) or contains_headline_filler(cleaned):
+        return ()
     if framed := _editorial_sentence(cleaned):
         return (framed,)
-    match = _HEADLINE_SPEAKER.fullmatch(cleaned)
-    if match:
-        name, claim = match["name"], match["claim"].rstrip(".")
-        # Use indirect speech only for clearly third-person statements.
-        if (_THIRD_PERSON_SUBJECT.search(claim) and _THIRD_PERSON_END.search(claim)
-                and not _PROSE_UNSAFE.search(claim) and not re.search(r"\b(?:من|ما|تو|شما)\b", claim)):
+    match = _DESCRIPTION_SPEAKER.fullmatch(cleaned)
+    if match and not _DESCRIPTION_NON_SPEAKER.match(match["name"]):
+        name, claim = match["name"], match["claim"].strip()
+        # Retain explicit quotes exactly; never invent a quotation or turn a
+        # question into a statement. Unquoted first-person claims retain their
+        # wording after explicit speaker attribution.
+        if any(claim.startswith(left) and claim.endswith(right) for left, right in (("«", "»"), ("“", "”"), ('"', '"'))):
+            quoted = claim[1:-1].strip()
+            if (not quoted.endswith(("...", "…"))
+                    and _declarative_headline(quoted.rstrip(".!")) and _safe_headline_words(quoted.rstrip(".!"))):
+                return (f"{name} می‌گوید: {claim}.",)
+            return ()
+        claim = claim.rstrip(".!")
+        if (_declarative_headline(claim) and _safe_headline_words(claim)
+                and len(words(claim)) >= 3 and not _DESCRIPTION_QUESTION.search(claim)):
+            if _DESCRIPTION_DIRECT.search(claim):
+                return (f"{name} می‌گوید: {claim}.",)
             return (f"{name} می‌گوید {claim}.", f"به گفتهٔ {name}، {claim}.")
+        return ()
+    # Exact attribution of a narrative topic (archive, retrospective, etc.).
+    plain = cleaned.rstrip(".!")
+    if narrative := _NARRATED_TOPIC.fullmatch(plain):
+        topic = narrative["topic"]
+        if _safe_headline_words(topic) and not _declarative_headline(topic):
+            return (f"این ویدیو روایت {narrative['speaker']} از {topic} است.",)
+    if _declarative_headline(plain) and _safe_headline_words(plain) and not _DESCRIPTION_DIRECT.search(plain):
+        # Explicit source facts remain attributed rather than asserted by us.
+        if len(words(plain)) >= 4:
+            return (f"طبق گزارش فوتبالی، {plain}.",)
+    if _CLEAR_TOPIC.match(plain) and _safe_headline_words(plain) and not _declarative_headline(plain):
+        return (f"این ویدیو به {plain} می‌پردازد.",)
     return ()
 
 
@@ -856,9 +947,9 @@ def _source_headline_prose(headline):
         return ""
     if options := _headline_prose_options(headline):
         return options[0]
-    # Keep quoted statements and questions attributed to the official headline.
-    # Do not convert them into claims made by the bot.
-    return f"فوتبالی این ویدیو را با این عنوان منتشر کرده است: {headline}"
+    # No safe editorial sentence: the caller will use clean source credit,
+    # never a label followed by a copied headline.
+    return ""
 
 
 def authored_description(draft, description, title, source_title, source_url, metadata_description,

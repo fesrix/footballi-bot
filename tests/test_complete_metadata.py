@@ -539,7 +539,7 @@ class CompleteMetadataTests(unittest.TestCase):
         snippet = insert.call_args.kwargs["body"]["snippet"]
         self.assertEqual(snippet["title"], title)
         self.assertEqual(snippet["description"].splitlines()[0],
-                         f"فوتبالی این ویدیو را با این عنوان منتشر کرده است: {title}")
+                         "مربی سپیدار می‌گوید: هنوز زمان بازگشت بازیکن را اعلام نکرده‌ایم.")
         self.assertIn(SOURCE, snippet["description"])
         self.assertIn("#Shorts", snippet["description"])
         self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
