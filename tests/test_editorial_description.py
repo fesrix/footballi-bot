@@ -283,7 +283,8 @@ class EditorialDescriptionTests(unittest.TestCase):
             for reply in (None,{"refusal":"fixture"},{"title":0,"context":[],"prose":"تیم دیگری قهرمان شد."},
                           {"title":0,"context":[],"prose":expected}):
                 with self.subTest(title=title,reply=reply):
-                    result=self.assert_upload(title,context,expected,reply=reply,
+                    result=self.assert_upload(title,context,expected.replace("پیش از", "قبل از").replace(
+                        "گفت‌وگوی اختصاصی انجام داده است", "گفت‌وگوی اختصاصی داشته"),reply=reply,
                                               caption="ویدئوهای مشابه را تماشا کنید | تیم بی‌ارتباط")
                     self.assertNotIn('">',result["description"])
                     self.assertNotIn("تیم بی‌ارتباط",result["description"])
@@ -337,7 +338,9 @@ class EditorialDescriptionTests(unittest.TestCase):
                         published, insert, _, post, verify, _=editorial_upload(title,editorial,reply=reply)
                     self.assertTrue(published)
                     verify.assert_called_once()
-                    self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["description"].splitlines()[0],expected)
+                    self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["description"].splitlines()[0],
+                                     expected.replace("پیش از", "قبل از").replace(
+                                         "گفت‌وگوی اختصاصی انجام داده است", "گفت‌وگوی اختصاصی داشته"))
                     self.assertIn("[DESCRIPTION-MODEL] outcome="+mode,log.getvalue())
                     if post.called:
                         payload=json.loads(post.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])

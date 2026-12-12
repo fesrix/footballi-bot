@@ -189,7 +189,7 @@ class ActiveUploadPackagingTests(unittest.TestCase):
         verify.assert_called_once()
         self.assertEqual(verify.call_args.args[2], {key: snippet[key] for key in ("title", "description", "tags")})
         self.assertTrue(snippet["title"].startswith("افشین قطبی"))
-        self.assertEqual(snippet["description"].splitlines()[0], draft)
+        self.assertEqual(snippet["description"].splitlines()[0], draft.replace("توضیحاتی ارائه کرد", "توضیح داد"))
         self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
         self.assertIn("#افشین_قطبی #پرسپولیس", snippet["description"])
         self.assertIn(SOURCE, snippet["description"])

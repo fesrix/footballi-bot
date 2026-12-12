@@ -134,7 +134,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                 last_reason = "package_rejected"
             return None
         if packaging_arm != "treatment":
-            package = source_packaging.build(result, choices)
+            package = source_packaging.build(result, choices, hashtag_facts=facts)
             valid = validate_seo_result(package, title, description, is_short, title_limit=YOUTUBE_TITLE_LIMIT)
             if valid and title_facts:
                 written = source_packaging.validate_reaction_title(result.get("written_title"), title_facts)

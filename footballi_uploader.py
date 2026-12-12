@@ -547,7 +547,7 @@ def format_source_description(description, source_url):
 
 def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
                             long_source_fallback=False, description_trace=None, short_topic="", short_narrative="",
-                            allow_link_only=False):
+                            allow_link_only=False, visible_short=None):
     source_title = publication_source_title(candidate)
     title = format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
     description = seo.get("description") or ""
@@ -593,12 +593,21 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
                 description, basis = recovered, "source_editorial"
         if description_trace is not None:
             description_trace["basis"] = basis
+        if visible_short is not None and (exact_website or instagram):
+            description = source_packaging.plain_caption_style(description)
+            description = source_packaging.caption_hashtags(
+                description, source_title, description_source, visible_short,
+            )
         if marker:
             description += "\n\n" + marker
         return {"title": title, "description": format_source_description(description, source_url), "tags": tags}
     description = source_packaging.description_prose(
         description, title, source_description, source_url or "",
     )
+    if visible_short is not None and (exact_website or instagram):
+        description = source_packaging.caption_hashtags(
+            description, source_title, source_description, visible_short,
+        )
     if marker:
         # Reserve space for the source credit and approval marker before adding them.
         credit = format_source_description("", source_url)
@@ -1675,7 +1684,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     description_trace = {}
     metadata = format_publish_metadata(
         seo, candidate, title_category, source_url, marker, long_source_fallback=long_source_fallback,
-        description_trace=description_trace,
+        description_trace=description_trace, visible_short=is_short,
         **description_options,
     )
     if description_options and seo.get("description_draft") and (
@@ -1702,7 +1711,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     long_source_fallback=long_source_fallback and not source_conflict,
                     description_trace=description_trace, short_topic=short_topic,
                     short_narrative="" if source_conflict else short_narrative,
-                    allow_link_only=allow_link_only and not source_conflict,
+                    allow_link_only=allow_link_only and not source_conflict, visible_short=is_short,
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
