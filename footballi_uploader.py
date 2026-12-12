@@ -971,7 +971,8 @@ def deduplicate_and_balance_queue(
                 q_urls.add(u)
             continue
         item.pop("programme_hold", None)
-        if (is_duplicate_title(item.get("title", ""), known_norm_titles | q_titles,
+        if (not has_exact_owner_review(priority_state or {}, item)
+                and is_duplicate_title(item.get("title", ""), known_norm_titles | q_titles,
                             defer_ambiguous=True)
                 and not (priority_state and is_priority_item(item, priority_state, now))):
             continue
@@ -1305,6 +1306,26 @@ def queued_programme_hold(item, route):
     return (hold and (hold != "excluded_content" or route != "telegram_review")) or blocked_candidate_programme(item)
 
 
+def has_exact_owner_review(state, candidate):
+    source = telegram.source_id(candidate)
+    review = state.get("telegram_review", {}).get("items", {}).get(source, {})
+    return review.get("status") == "approved" and bool(telegram.owner_approval(source, review))
+
+
+def skip_queue_duplicate(state, candidate, review, kind):
+    print(f"♻️ [SKIP-DUPLICATE] {kind}: {candidate['title']}")
+    if review and review["status"] == "approved":
+        review.update(status="duplicate", duplicate_kind=kind)
+        notices = {
+            "source": "انتشار انجام نشد: همین منبع قبلاً منتشر شده است.",
+            "file": "انتشار انجام نشد: لینک فایل قبلاً در ربات ثبت شده است.",
+            "hash": "انتشار انجام نشد: همین فایل قبلاً منتشر شده یا نتیجهٔ آپلود آن هنوز مشخص نیست.",
+            "title": "انتشار انجام نشد: عنوان مشابه پیدا شد و تفاوت مسابقه احراز نشد.",
+        }
+        telegram.set_notice(review, notices[kind])
+    state["pending_queue"].remove(candidate)
+
+
 def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls, seen_mp4s,
                   media_directory, deadline, *, priority_only, trusted_only=False, prefetched=None):
     if telegram.preview_only() or platform_upload_block(state, quota_key):
@@ -1340,6 +1361,11 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         queue.sort(key=format_order)
 
     for top in queue:
+        source = telegram.source_id(top)
+        review_items = state.get("telegram_review", {}).get("items", {})
+        review_item = review_items.get(source)
+        if review_item and review_item.get("status") in {"published", "upload_uncertain"}:
+            continue
         route = telegram.approval_route(state, top)
         if queued_programme_hold(top, route):
             continue
@@ -1349,28 +1375,21 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
 
         priority_context = priority_item_context(top, state, datetime.now(ZoneInfo("Asia/Tehran")))
         priority_item = bool(priority_context)
-        review_item = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
+        exact_owner_review = has_exact_owner_review(state, top)
         exception_url = telegram.force_approved_url(state, top)
         duplicate_kind = None
-        if telegram.source_id(top) in uploaded_sources or top["url"] in uploaded_urls:
+        if source in uploaded_sources or top["url"] in uploaded_urls:
             duplicate_kind = "source"
-        elif top["mp4_url"] in seen_mp4s and not exception_url:
+        elif (top["mp4_url"] in state.get("uploaded_mp4s", [])
+              or (top["mp4_url"] in seen_mp4s and not exception_url)):
             duplicate_kind = "file"
-        elif (not exception_url and route != "trusted_show" and (not priority_item or route == "manual_link")
+        elif (not exact_owner_review and not exception_url and route != "trusted_show"
+              and (not priority_item or route == "manual_link")
               and is_duplicate_title(top["title"], known_norm_titles,
                                      review_fixture=match_title_review.ai_confirms_different_fixture)):
             duplicate_kind = "title"
         if duplicate_kind:
-            print(f"♻️ [SKIP-DUPLICATE] {duplicate_kind}: {top['title']}")
-            if review_item and review_item["status"] == "approved":
-                review_item.update(status="duplicate", duplicate_kind=duplicate_kind)
-                notices = {
-                    "source": "انتشار انجام نشد: همین منبع قبلاً منتشر شده است.",
-                    "file": "انتشار انجام نشد: لینک فایل قبلاً در ربات ثبت شده است.",
-                    "title": "انتشار انجام نشد: عنوان مشابه پیدا شد و تفاوت مسابقه احراز نشد.",
-                }
-                telegram.set_notice(review_item, notices[duplicate_kind])
-            state["pending_queue"].remove(top)
+            skip_queue_duplicate(state, top, review_item, duplicate_kind)
             continue
         tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
         cat_check = "SHORTS" if top.get("is_short") else top.get("category", "VIDEO")
@@ -1443,6 +1462,21 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
                 telegram.set_notice(review_item, "فایل منبع تغییر کرده است. نسخهٔ تازه دوباره بررسی می‌شود.")
                 save_state(state)
                 continue
+
+            if exact_owner_review:
+                # The verified file, not its title, is the identity here.
+                # Also guard against a source refresh resolving to a known file.
+                if (downloaded_url in state.get("uploaded_mp4s", [])
+                        or (downloaded_url in seen_mp4s and downloaded_url != exception_url)):
+                    skip_queue_duplicate(state, top, review_item, "file")
+                    continue
+                if any(key != source and previous.get("status") in {"published", "upload_uncertain"}
+                       and str(previous.get("sha256") or "").lower() == digest
+                       for key, previous in review_items.items()):
+                    skip_queue_duplicate(state, top, review_item, "hash")
+                    continue
+                if not exception_url and known_norm_titles and is_duplicate_title(top["title"], known_norm_titles):
+                    print(f"[DUPLICATE-CHECK] {source}: title similarity alone did not block the verified owner-reviewed file.")
 
         w, h, dur = get_exact_video_dimensions(video_file)
         if w <= 0 or h <= 0 or not math.isfinite(dur) or dur <= 0:
