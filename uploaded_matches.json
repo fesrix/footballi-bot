@@ -63084,7 +63084,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T06:31:21.918882+00:00",
+    "finished_at": "2026-12-12T10:02:05.987411+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -63105,6 +63105,24 @@
     "learning": {
       "revision": "90fa4ceedb6389ad",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 169,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 325,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797026876.797538,
@@ -83900,41 +83918,57 @@
         "reviewed_at": 1797055326,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwykBdKSOtAlMEcWzN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e4156d196ac49ca1ef23910d74cfc73eb92b1898354d93b01ae8b8310daf9829",
+        "reviewed_at": 1797057130,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx7FbkDbzLjNFpUmil4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "0e638fad67a6ef5a3ab39085a1e40e2c5e06eb2ca82b5c2275376490b89cc700",
+        "reviewed_at": 1797057130,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-11",
-      "read": 487,
+      "read": 495,
       "write": 1750,
       "moderation_write": 1050
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 487,
+      "read_units": 495,
       "write_units": 1750,
       "moderation_write_units": 1050
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxNlZURlBSRWw2VDFSQk5VNXFhM05OVkdNMVRtcHJlazVVVlRSTmFrMDFUVVJyTWs5VGQybFdWMlExVlZWSk5WTlVWbmRrV0d4aFdqQlZlbFJIYkd4VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VsRnFiRXBPV0VJeFpWWndibEpVVGsxaFYxWlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998364,
+  "last_successful_run_slot": 998365,
   "footballi_recent_publications": {
     "1081448": 1797057080.9133303,
     "1081446": 1797057080.9133303,
@@ -104364,14 +104398,19 @@
         "generation": 1,
         "sha256": "a1cb9c04886f119c21e01ec11d358e96e029a36eaeb7a4ff0bac67f664ae9375",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nویدیوی باشگاه شمس آذر برای بازی با استقلال\nhttps://footballi.net/video/1081446/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 7 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nویدیوی باشگاه شمس آذر برای بازی با استقلال\nhttps://footballi.net/video/1081446/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 7 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1445
       }
     },
     "updated_at": 1797026817.8100572,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "6E855752D28F",
+      "33EA0558AB42",
+      "715F3075D2DA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
