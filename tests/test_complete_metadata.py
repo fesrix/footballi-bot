@@ -583,7 +583,11 @@ class CompleteMetadataTests(unittest.TestCase):
                     verify.assert_called_once()
                     snippet = insert.call_args.kwargs["body"]["snippet"]
                     self.assertEqual(snippet["title"], title)
-                    self.assertEqual(snippet["description"].splitlines()[0], expected)
+                    if title.endswith("نگرفته‌ایم"):
+                        self.assertEqual(snippet["description"].splitlines()[0],
+                                         "نمونه می‌گوید: هنوز درباره بازگشت بازیکن تصمیم نگرفته‌ایم. " + fallback)
+                    else:
+                        self.assertEqual(snippet["description"].splitlines()[0], expected)
                     self.assertNotIn("اگر او آماده نباشد", snippet["description"])
                     self.assertNotIn("قطعاً", snippet["description"])
                     self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
@@ -595,8 +599,12 @@ class CompleteMetadataTests(unittest.TestCase):
                     if provider:
                         request.assert_called_once()
                         offered = json.loads(request.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])
-                        self.assertEqual(offered["description_facts"], [fallback])
-                        self.assertEqual(offered["description_headline"], "")
+                        if title.endswith("نگرفته‌ایم"):
+                            self.assertIn("تصمیم نگرفته‌ایم", offered["description_headline"])
+                            self.assertTrue(any(fallback in option for option in offered["description_prose_options"]))
+                        else:
+                            self.assertEqual(offered["description_facts"], [fallback])
+                            self.assertEqual(offered["description_headline"], "")
                         prompt = request.call_args.kwargs["json"]["systemInstruction"]["parts"][0]["text"]
                         self.assertIn("opening of the YouTube description", prompt)
                     else:

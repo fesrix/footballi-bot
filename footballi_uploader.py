@@ -561,6 +561,10 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
     source_description = official_editorial or candidate.get("description") or ""
     draft = seo.get("description_draft")
     if description_source is None and long_source_fallback:
+        _, primary_headline, primary_options = source_packaging.description_evidence(source_title, source_description, title)
+        if source_packaging.primary_description_statement(primary_headline, primary_options):
+            description_source = source_description
+    if description_source is None and long_source_fallback:
         editorial = source_packaging.instagram_editorial_context(source_title, source_description) if instagram else ""
         pasted_dialogue = editorial and any(mark in description for mark in ("💬", "🗣", "✍"))
         if pasted_dialogue or not source_packaging.has_distinct_description(description, title, source_title):
@@ -1120,7 +1124,8 @@ def repair_official_thumbnail(video_id):
 def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
                       match_context: dict | None = None, *, description_source: str | None = None,
-                      write_title: bool = False, rescue_title: bool = False, short_title_evidence=None) -> dict:
+                      write_title: bool = False, rescue_title: bool = False, short_title_evidence=None,
+                      description_title: str | None = None) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1132,6 +1137,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                         kwargs["match_context"] = match_context
                     if "description_source" in sig.parameters:
                         kwargs["description_source"] = description_source
+                    if "description_title" in sig.parameters:
+                        kwargs["description_title"] = description_title
                     if "write_title" in sig.parameters:
                         kwargs["write_title"] = write_title
                     if "rescue_title" in sig.parameters:
@@ -1644,19 +1651,26 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     editorial_description = (candidate.get("source_editorial_description")
                              if candidate.get("exact_mp4") and source_id.startswith("footballi:") else None)
     description_source = None
-    if not trial_arm and route != "manual_link":
+    manual_primary = False
+    if route == "manual_link" and candidate.get("exact_mp4") and source_id.startswith("footballi:"):
+        _, primary_headline, primary_options = source_packaging.description_evidence(
+            publication_source_title(candidate), editorial_description or source_description)
+        manual_primary = source_packaging.primary_description_statement(primary_headline, primary_options)
+    if not trial_arm and (route != "manual_link" or manual_primary):
         if candidate.get("exact_mp4") and source_id.startswith("footballi:"):
             description_source = editorial_description or source_description
         elif approved_instagram:
             reaction_context = (source_packaging.instagram_reaction_context(source_title, source_description)
                                 if repaired_headline else "")
-            description_source = ((short_narrative if short_rescue else "") or reaction_context
+            description_source = (source_description if source_packaging.attributed_caption_prose(publication_source_title(candidate), source_description) else
+                                  (source_description if short_rescue and short_narrative else "") or reaction_context
                                   or source_packaging.instagram_editorial_context(source_title, source_description)
                                   or source_description)
     if arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
                                            packaging_arm=arm, description_source=description_source,
-                                           rescue_title=repaired_headline) or fallback
+                                           rescue_title=repaired_headline,
+                                           description_title=publication_source_title(candidate)) or fallback
     else:
         seo_category = title_category
         if seo_category != "POSHTE_KHAT" and footballi_show(candidate) == "POSHTE_KHAT":
@@ -1664,7 +1678,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         seo = call_generate_seo(source_title, editorial_description or source_description, seo_category, is_short,
                                 learning_context=style, match_context=match_context,
                                 description_source=description_source, write_title=approved_instagram,
-                                rescue_title=repaired_headline, short_title_evidence=short_title_evidence)
+                                rescue_title=repaired_headline, short_title_evidence=short_title_evidence,
+                                description_title=publication_source_title(candidate))
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))

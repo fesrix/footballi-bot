@@ -68,7 +68,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           is_short: bool = False, learning_context: str | None = None,
                           match_context: dict | None = None, packaging_arm: str | None = None,
                           description_source: str | None = None, write_title: bool = False,
-                          rescue_title: bool = False, short_title_evidence=None) -> dict:
+                          rescue_title: bool = False, short_title_evidence=None, description_title: str | None = None) -> dict:
     from learning import TITLE_STYLES
 
     def report_description(outcome):
@@ -117,7 +117,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     elif rescue_title:
         system_prompt += source_packaging.RESCUED_TITLE_PROMPT
         payload_data = {**payload_data, "title_source_fact": title}
-    facts, headline, headline_options = (source_packaging.description_evidence(title, description_source)
+    facts, headline, headline_options = (source_packaging.description_evidence(description_title or title, description_source)
                                          if description_source is not None else ([], "", ()))
     if facts or headline:
         system_prompt += source_packaging.PROSE_PROMPT
@@ -127,8 +127,17 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
     last_reason = "not_configured"
     has_prose_evidence = bool(facts or headline_options)
 
+    accepted_prose = ""
     def validate(result, *, provider_reply=True):
-        nonlocal last_reason
+        nonlocal last_reason, accepted_prose
+        # The prose contract uses its own source evidence. A valid sentence
+        # must survive unrelated invalid SEO choices.
+        if provider_reply and isinstance(result, dict) and has_prose_evidence:
+            draft = source_packaging.validate_description_draft(
+                result.get("prose"), facts, title, headline_options=headline_options,
+            )
+            if draft:
+                accepted_prose = draft
         if not isinstance(result, dict):
             if provider_reply:
                 last_reason = "package_rejected"
@@ -194,6 +203,9 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                 valid = validate(parsed)
                 if valid:
                     report_description(last_reason)
+                    if accepted_prose and not valid.get("description_draft"):
+                        valid["description_draft"] = accepted_prose
+                        print("[DESCRIPTION-MODEL] independent_prose_retained=true")
                     return dict(valid, title_style=learning_context) if guide else valid
         except Exception:
             pass
@@ -226,15 +238,22 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                         valid = validate(parsed)
                         if valid:
                             report_description(last_reason)
+                            if accepted_prose and not valid.get("description_draft"):
+                                valid["description_draft"] = accepted_prose
+                                print("[DESCRIPTION-MODEL] independent_prose_retained=true")
                             return dict(valid, title_style=learning_context) if guide else valid
             except Exception:
                 continue
 
     report_description(last_reason)
     if packaging_arm == "treatment":
-        return packaging_pilot.build_metadata(None, title, description, category)
-
-    return validate({"title": 0, "context": list(range(min(2, len(choices["context"]))))}, provider_reply=False)
+        fallback = packaging_pilot.build_metadata(None, title, description, category)
+    else:
+        fallback = validate({"title": 0, "context": list(range(min(2, len(choices["context"]))))}, provider_reply=False)
+    if accepted_prose and fallback:
+        print("[DESCRIPTION-MODEL] independent_prose_retained=true")
+        fallback = {**fallback, "description_draft": accepted_prose}
+    return fallback
 
 
 def source_seo_metadata(title, description, category, is_short):
