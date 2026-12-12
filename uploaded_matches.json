@@ -65765,7 +65765,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-12T09:31:14.851518+00:00",
+    "finished_at": "2026-12-12T13:01:31.404477+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -65788,6 +65788,24 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 173,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 328,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 5,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797026876.797538,
@@ -86776,41 +86794,95 @@
         "reviewed_at": 1797066113,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxvNuVEjAu4Hg8LHvZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "2368dcc2da5257babcb4e60521c72e88c2c3883c1b9237381967f66a37a10403",
+        "reviewed_at": 1797067901,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwRibJyMn-L0Q9mnyN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "0e7329b14a7ccc882dfdcaa0d40444c3084feb3911eca2c20a66f58dab562b86",
+        "reviewed_at": 1797067902,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxNWycNGqdkqkXKQE94AaABAg.AeHB20xYOBfAeJTUiMgVlk": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "64bb3b53e55f3bff7a586ca33e9cdf0ed9afb087320a4f8aebf033eb1b4fccb1",
+        "reviewed_at": 1797067902,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzeOe7P5_knxB4HwbJ4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "2fc6bdf0c823d2c5f5e4a910ae7c00282119506e4a9f99109d4cff83200481e7",
+        "reviewed_at": 1797067903,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzeOe7P5_knxB4HwbJ4AaABAg.AeJV1Y-0oQcAeJV6jWqrH3",
+        "video": "f0Xppw6trME",
+        "reply_basis": "conversation"
+      },
+      "UgxFCSEnhMBREH51WsB4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "df2998dc1797aba74549b63718ff8504b4fbaea4b00f7c8ed8db878ac2478e45",
+        "reviewed_at": 1797067904,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxFCSEnhMBREH51WsB4AaABAg.AeJTExJfDfOAeJV6rSJf7X",
+        "video": "MfX5R0KoYYw",
+        "reply_basis": "conversation"
+      },
+      "UgxvFulfAI_giFet2UZ4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "7affed437d900aee0c28692571af2db748731107e3b61279a8c7a3bc931a0c00",
+        "reviewed_at": 1797067904,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 26,
-      "write": 100,
-      "moderation_write": 50
+      "read": 39,
+      "write": 250,
+      "moderation_write": 100
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
-      "replied": 0,
-      "deleted": 0,
+      "reviewed_no_reply": 3,
+      "replied": 2,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 26,
-      "write_units": 100,
-      "moderation_write_units": 50
+      "read_units": 39,
+      "write_units": 250,
+      "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVJUUlBSR00wVGxSWk1rNUVTWE5OVkdNMVRtcHJNRTFVWnpST2VtY3hUbXBaTUUxcGQybFdWMlExVDBaQ1dGZFlaREpoVmpsUFl6QjRSMlZHUWt4U2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOck5GVkdaRnBrTTFwd1dEQTFlbFJGV2pSVlJYUkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998370,
+  "last_successful_run_slot": 998371,
   "footballi_recent_publications": {
     "1081476": 1797067874.4121213,
     "1081475": 1797067874.4121213,
@@ -107454,14 +107526,17 @@
         "generation": 1,
         "sha256": "a2e9aa209149d5c15f406524678fddc59c5c0c0291eb9d20d8c22723b42e09bc",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nخوش و بش اعضای تیم پرسپولیس با یحیی گل‌محمدی پیش از دیدار تدارکاتی\nhttps://footballi.net/video/1081475/%D8%AE%D9%88%D8%B4-%D9%88-%D8%A8%D8%B4-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AA%DB%8C%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%DB%8C%D8%AD%DB%8C%DB%8C-%DA%AF%D9%84-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AF%D8%A7%D8%B1%DA%A9%D8%A7%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 35 ثانیه | 1080×1920\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nخوش و بش اعضای تیم پرسپولیس با یحیی گل‌محمدی پیش از دیدار تدارکاتی\nhttps://footballi.net/video/1081475/%D8%AE%D9%88%D8%B4-%D9%88-%D8%A8%D8%B4-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AA%DB%8C%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%DB%8C%D8%AD%DB%8C%DB%8C-%DA%AF%D9%84-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AA%D8%AF%D8%A7%D8%B1%DA%A9%D8%A7%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 35 ثانیه | 1080×1920\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1466
       }
     },
     "updated_at": 1797064249.9066803,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "8ABB2582B78E"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
