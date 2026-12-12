@@ -49,7 +49,7 @@ class CommentContextTests(unittest.TestCase):
         evidence = cc.matching_facts(facts(), "نتیجه این بازی چند شد؟", TITLE, NOW, NOW, NOW)
         decision = {"reply": "", "fact_id": "match-197331"}
         self.assertEqual(cm.grounded_reply(decision, parsed("نتیجه این بازی چند شد؟", evidence=evidence))[0],
-                         "نتیجهٔ ثبت‌شده: پرسپولیس ۳، سپاهان ۱.")
+                         "بازی با این نتیجه تموم شد: پرسپولیس ۳، سپاهان ۱.")
         wrong = [
             ("نتیجه بازی دیروز پرسپولیس چند شد؟", TITLE, NOW, NOW),
             ("نتیجه بازی امروز استقلال چند شد؟", TITLE, NOW, NOW),
@@ -77,7 +77,7 @@ class CommentContextTests(unittest.TestCase):
         hits = cc.matching_facts(facts(), question, TITLE, NOW, NOW, NOW)
         self.assertEqual([f["id"] for f in hits], ["news-90011"])
         self.assertTrue(cm.grounded_reply({"reply": "", "fact_id": "news-90011"},
-                                           parsed(question, evidence=hits))[0].startswith("به گزارش فوتبالی:"))
+                                           parsed(question, evidence=hits))[0].startswith("فوتبالی این خبر رو منتشر کرده:"))
         self.assertEqual(cc.matching_facts(facts(), "خبر از وضعیت سرمربی استقلال داری؟", TITLE, NOW, NOW, NOW), [])
 
     def test_natural_reply_requires_comment_anchor_and_no_invented_fact(self):
