@@ -162,14 +162,14 @@ class LargeMediaQueueTests(unittest.TestCase):
         verified = "به گفتهٔ نوید نمونه، به مرور زمان بازیکنان سپیدار باتجربه‌تر می‌شوند."
         safe_fallback = "نوید نمونه می‌گوید به مرور زمان بازیکنان سپیدار باتجربه‌تر می‌شوند."
         for source_title, arm, context, selection, expected, basis in (
-            (title, "treatment", "", {"title": title, "description": ""}, plain, "source_headline"),
+            (title, "treatment", "", {"title": 0, "context": []}, plain, "source_headline"),
             (title, "treatment", "", None, plain, "source_headline"),
             (title, None, "", {"title": 0, "context": [], "prose": promo + "."}, plain, "source_headline"),
-            (title, None, official, {"title": 0, "context": [], "prose": authored}, authored, "ai_verified"),
-            (title, "treatment", official, {"title": title, "description": "", "prose": authored}, authored, "ai_verified"),
-            (attributed, "treatment", "", {"title": attributed, "description": "", "prose": verified},
+            (title, None, official, {"title": 0, "context": [], "prose": authored}, official, "website_source_copy"),
+            (title, "treatment", official, {"title": 0, "context": [], "prose": authored}, official, "website_source_copy"),
+            (attributed, "treatment", "", {"title": 0, "context": [], "prose": verified},
              verified, "ai_verified"),
-            (attributed, "treatment", "", {"title": attributed, "description": "",
+            (attributed, "treatment", "", {"title": 0, "context": [],
                                           "prose": verified.replace("به مرور زمان", "هفته آینده")},
              safe_fallback, "source_headline"),
             (attributed, None, "", {"title": 0, "context": [], "prose": verified}, verified, "ai_verified"),
@@ -211,18 +211,19 @@ class LargeMediaQueueTests(unittest.TestCase):
                     uploader.process_large_media()
                 ordinary.assert_not_called()
                 insert.assert_called_once()
-                self.assertEqual(post.call_count, int(selection is not None))
+                self.assertEqual(post.call_count, int(selection is not None and not context))
                 snippet = insert.call_args.kwargs["body"]["snippet"]
                 self.assertEqual(snippet["title"], source_title)
                 self.assertEqual(snippet["description"].splitlines()[0], expected.replace("توضیحاتی ارائه کرد", "توضیح داد"))
                 self.assertIn("#فوتبالی", snippet["description"])
                 self.assertNotIn("نیمکت", snippet["description"])
-                self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+                self.assertNotIn("Footballi ID:", snippet["description"])
+                self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
                 self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + source)
                 self.assertEqual(card["status"], "published")
                 lines = [line for line in log.getvalue().splitlines() if line.startswith("[DESCRIPTION]")]
                 self.assertEqual(lines, [f"[DESCRIPTION] basis={basis} contract=grounded-prose-v8"])
-                if selection is not None:
+                if selection is not None and not context:
                     request = post.call_args.kwargs["json"]
                     payload = json.loads(request["contents"][0]["parts"][0]["text"])
                     prompt = request["systemInstruction"]["parts"][0]["text"]

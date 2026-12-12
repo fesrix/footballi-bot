@@ -145,7 +145,7 @@ class SourcePackagingTests(unittest.TestCase):
 
 
 class ActiveUploadPackagingTests(unittest.TestCase):
-    def test_ordinary_publisher_applies_grounded_ai_packaging_before_insert(self):
+    def test_ordinary_publisher_copies_website_title_and_editorial_before_insert(self):
         youtube = Mock()
         insert = youtube.videos.return_value.insert
         insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
@@ -178,21 +178,16 @@ class ActiveUploadPackagingTests(unittest.TestCase):
         insert.assert_called_once()
         youtube.videos.return_value.update.assert_not_called()
         self.assertEqual(thumbnail.call_args.args[1], POSTER)
-        body = post.call_args.kwargs["json"]
-        post.assert_called_once()
-        choices = json.loads(body["contents"][0]["parts"][0]["text"])
-        self.assertEqual(choices["context"], [CONTEXT])
-        self.assertEqual(choices["description_facts"], [CONTEXT])
-        for measurement in ("283,102", "2.136", "5.3%", "305k"):
-            self.assertNotIn(measurement, json.dumps(body))
+        post.assert_not_called()
         snippet = insert.call_args.kwargs["body"]["snippet"]
         verify.assert_called_once()
         self.assertEqual(verify.call_args.args[2], {key: snippet[key] for key in ("title", "description", "tags")})
-        self.assertTrue(snippet["title"].startswith("افشین قطبی"))
-        self.assertEqual(snippet["description"].splitlines()[0], draft.replace("توضیحاتی ارائه کرد", "توضیح داد"))
+        self.assertEqual(snippet["title"], TITLE)
+        self.assertEqual(snippet["description"].splitlines()[0], CONTEXT)
         self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
-        self.assertIn("#افشین_قطبی #پرسپولیس", snippet["description"])
+        self.assertIn("#پرسپولیس", snippet["description"])
         self.assertIn(SOURCE, snippet["description"])
-        self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+        self.assertNotIn("Footballi ID:", snippet["description"])
+        self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
         self.assertNotIn("متن عمومی", snippet["description"])
-        self.assertEqual(snippet["tags"], ["فوتبالی", "Footballi", "نشست خبری", "افشین قطبی"])
+        self.assertEqual(snippet["tags"], ["فوتبالی", "Footballi", uploader.instagram_reconciliation_tag(card)])

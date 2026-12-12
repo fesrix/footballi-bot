@@ -23,7 +23,7 @@ NEUTRAL = "منبع این ویدیو، وب‌سایت فوتبالی است."
 
 def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file=False, short=False,
                      route="telegram_review", force=False, exact=True, programme=None, trial=False,
-                     supplied_metadata=None, instagram=False, source_tags=None, raw_caption=...):
+                     supplied_metadata=None, instagram=False, source_tags=None, raw_caption=..., website_fields=None):
     youtube = Mock()
     insert = youtube.videos.return_value.insert
     insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
@@ -35,6 +35,8 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
     item = {"url": SOURCE, "title": title, "description": caption or title, "mp4_url": "fixture.mp4",
             "source_editorial_description": editorial, "poster_url": POSTER,
             "source": "footballi_web", "exact_mp4": exact, "learning_factor": 1}
+    if website_fields is not None:
+        item.update(website_fields)
     if source_tags is not None:
         item["source_tags"] = source_tags
     if instagram:
@@ -56,19 +58,21 @@ def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file
         video = Path(tmp) / "video.mp4"
         video.write_bytes(payload + b"changed" if changed_file else payload)
         digest = hashlib.sha256(payload).hexdigest()
-        card = owner_card(item, digest, route=route)
+        card = owner_card(item, digest, route=route) if route else None
         if route == "trusted_show":
             card["approval"]["route"] = route
         if programme:
             card["programme"] = programme
         if force:
             card["approval"]["force"] = {"url": item["mp4_url"], "sha256": digest}
-        state = {"telegram_review": {"items": {uploader.telegram.source_id(item): card}}, "pending_queue": [item],
+        state = {"telegram_review": {"items": {uploader.telegram.source_id(item): card} if card else {}}, "pending_queue": [item],
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
         if force:
             assert uploader.telegram.force_approved_url(state, item) == item["mp4_url"]
         with ExitStack() as stack:
+            if not route:
+                stack.enter_context(patch.dict(os.environ, {"FOOTBALLI_ORIGINALS_ONLY": "false"}))
             if trial:
                 stack.enter_context(patch.object(uploader.packaging_pilot, "trial_assignment", return_value=trial))
             if supplied_metadata is not None:
@@ -87,25 +91,30 @@ class EditorialDescriptionTests(unittest.TestCase):
         post.assert_not_called()
         snippet = insert.call_args.kwargs["body"]["snippet"]
         self.assertEqual(snippet["title"], official)
-        self.assertEqual(snippet["description"].splitlines()[0], f"این ویدیو شامل {official} است.")
-        self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+        self.assertEqual(snippet["description"].splitlines()[0], official)
+        self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
+        self.assertNotIn("Footballi ID:", snippet["description"])
         self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
         self.assertEqual(thumbnail.call_args.args[1], POSTER)
         verify.assert_called_once()
 
-    def assert_upload(self, title, context, expected, *, reply=None, short=False, caption=None):
+    def assert_upload(self, title, context, expected, *, reply=None, short=False, caption=None, source_copy=False):
         published, insert, card, post, verify, thumbnail = editorial_upload(
             title, context, reply=reply, short=short, caption=caption,
         )
         self.assertTrue(published)
         insert.assert_called_once()
         verify.assert_called_once()
-        self.assertEqual(post.call_count, int(reply is not None))
+        self.assertEqual(post.call_count, int(reply is not None and not source_copy))
         snippet = insert.call_args.kwargs["body"]["snippet"]
         self.assertEqual(snippet["title"], title)
         self.assertEqual(snippet["description"].splitlines()[0], expected)
         self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
-        self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+        if short:
+            self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
+        else:
+            self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
+            self.assertNotIn("Footballi ID:", snippet["description"])
         self.assertEqual(snippet["description"].count("#Shorts"), int(short))
         if not short:
             self.assertEqual(thumbnail.call_args.args[1], POSTER)
@@ -113,11 +122,11 @@ class EditorialDescriptionTests(unittest.TestCase):
         return snippet
 
     def test_official_sports_comments_are_meaningful_without_model_or_after_rejection(self):
-        expected = f"این ویدیو شامل {LEAD} است."
+        expected = LEAD
         for reply in (None, {"refusal": "fixture"},
                       {"title": 0, "context": [], "prose": "بازیکن سپیدار قهرمان مسابقه شد."}):
             with self.subTest(reply=reply):
-                self.assert_upload(TITLE, LEAD, expected, reply=reply)
+                self.assert_upload(TITLE, LEAD, expected, reply=reply, source_copy=True)
 
     def test_press_conference_can_use_the_model_or_clean_source_on_a_short(self):
         context = "نشست خبری مربی سپیدار قبل از بازی با تیم نمونه"
@@ -132,7 +141,7 @@ class EditorialDescriptionTests(unittest.TestCase):
         body = "نوید نمونه درباره شرایط آمادگی توضیح داد. مسابقه در سالن شهر برگزار شد."
         self.assert_upload(TITLE, body, body)
         interview = "مصاحبه با مربی سپیدار درباره برنامه هفتگی تمرین تیم"
-        self.assert_upload(TITLE, "", f"این ویدیو شامل {interview} است.", caption=interview)
+        self.assert_upload(TITLE, "", interview, caption=interview, source_copy=True)
 
     def test_unsafe_or_sparse_editorial_falls_back_to_the_headline_or_neutral_credit(self):
         question = "چرا احتمال تغییر زمان بازی سپیدار مطرح شد؟"
@@ -334,7 +343,7 @@ class EditorialDescriptionTests(unittest.TestCase):
         for arm in (None,"treatment"):
             for mode in ("not_configured","package_rejected","missing_draft","draft_rejected","verified"):
                 with self.subTest(arm=arm,mode=mode):
-                    reply=({"title":title,"description":""} if arm else {"title":0,"context":[]})
+                    reply={"title":0,"context":[]}
                     if mode=="not_configured":reply=None
                     elif mode=="package_rejected":reply={"refusal":"fixture"}
                     elif mode=="draft_rejected":reply["prose"]="تیم دیگری قهرمان شد."
@@ -371,18 +380,22 @@ class LongDescriptionFallbackTests(unittest.TestCase):
     title = "نشست خبری مربی سپیدار پیش از دیدار با تیم نمونه"
     interview = "گفت و گو با مربی سپیدار در حاشیه تمرین تیم نمونه"
 
-    def assert_long_payload(self, expected, *, editorial="", reply=None, description_variant=False, **options):
+    def assert_long_payload(self, expected, *, editorial="", reply=None, description_variant=False, source_copy=False, **options):
         published, insert, card, post, verify, thumbnail = editorial_upload(
             self.title, editorial, reply=reply, **options,
         )
         self.assertTrue(published)
         insert.assert_called_once()
         verify.assert_called_once()
-        self.assertEqual(post.call_count, int(reply is not None))
+        self.assertEqual(post.call_count, int(reply is not None and not source_copy))
         snippet = insert.call_args.kwargs["body"]["snippet"]
         self.assertEqual(snippet["title"], self.title)
         self.assertEqual(snippet["description"].splitlines()[0], expected)
-        self.assertEqual(snippet["description"].count("Footballi ID: " + card["button_id"]), 1)
+        if options.get("instagram"):
+            self.assertEqual(snippet["description"].count("Footballi ID: " + card["button_id"]), 1)
+        else:
+            self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
+            self.assertNotIn("Footballi ID:", snippet["description"])
         self.assertNotIn("#Shorts", snippet["description"])
         self.assertEqual(thumbnail.call_args.args[1], "" if options.get("instagram") else POSTER)
         verified = verify.call_args.args[2]
@@ -408,7 +421,7 @@ class LongDescriptionFallbackTests(unittest.TestCase):
                              (pilot.DESCRIPTION_PILOT_VERSION, "control"),
                              (pilot.DESCRIPTION_PILOT_VERSION, "treatment")):
             with self.subTest(version=version, arm=arm):
-                self.assert_long_payload(f"این ویدیو شامل {self.interview} است.", editorial=self.interview,
+                self.assert_long_payload(self.interview, editorial=self.interview, source_copy=True,
                                          reply={"refusal": "fixture"}, trial=(version, roster, arm))
         copy = "مربی سپیدار در پایان تمرین درباره برنامه تیم توضیح داد."
         snippet = self.assert_long_payload(copy, caption=copy, description_variant=True,
@@ -417,14 +430,13 @@ class LongDescriptionFallbackTests(unittest.TestCase):
 
     def test_legacy_treatment_fills_duplicated_title_without_replacing_substantive_copy(self):
         with patch.object(uploader.packaging_pilot, "assignment", return_value="treatment"):
-            snippet = self.assert_long_payload(f"این ویدیو شامل {self.interview} است.", editorial=self.interview)
+            snippet = self.assert_long_payload(self.interview, editorial=self.interview, source_copy=True)
         self.assertEqual(snippet["description"].count(self.interview), 1)
         approved_copy = "این نسخه بخشی از آرشیو تمرین‌های باشگاه سپیدار است."
         locked = {"title": self.title, "description": approved_copy + "\n\n#سپیدار", "tags": ["سپیدار"]}
-        snippet = self.assert_long_payload(approved_copy, editorial=self.interview,
-                                           route="manual_link", supplied_metadata=locked)
-        self.assertIn("#سپیدار", snippet["description"])
-        self.assertEqual(snippet["tags"], ["سپیدار"])
+        snippet = self.assert_long_payload(self.interview, editorial=self.interview,
+                                           route="manual_link", supplied_metadata=locked, source_copy=True)
+        self.assertNotIn(approved_copy, snippet["description"])
 
     def test_trusted_instagram_long_keeps_editorial_lead_and_last_source_link(self):
         lead = "صحبت‌های نوید نمونه مربی سپیدار پس از تمرین تیم"
@@ -451,5 +463,6 @@ class LongDescriptionFallbackTests(unittest.TestCase):
         verify.assert_called_once()
         description = insert.call_args.kwargs["body"]["snippet"]["description"]
         self.assertEqual(description.splitlines()[0], NEUTRAL)
-        self.assertIn("Footballi ID: " + card["button_id"], description)
+        self.assertIn(uploader.instagram_reconciliation_tag(card), insert.call_args.kwargs["body"]["snippet"]["tags"])
+        self.assertNotIn("Footballi ID:", description)
         self.assertTrue(description.endswith(SOURCE))

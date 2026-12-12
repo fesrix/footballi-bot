@@ -4,7 +4,7 @@ from test_editorial_description import editorial_upload
 
 
 class GroundedEventMetadataTests(unittest.TestCase):
-    def test_claim_survives_context_in_all_model_paths(self):
+    def test_website_title_claim_and_official_context_survive_in_all_model_paths(self):
         for route in ("telegram_review", "manual_link"):
             for reply in (None, {"refusal": "fixture"}, {"title": 0, "context": [],
                     "prose": "این ویدیو شامل نشست خبری مربی سپیدار است."}):
@@ -14,8 +14,8 @@ class GroundedEventMetadataTests(unittest.TestCase):
                         title, "نشست خبری مربی سپیدار پس از مسابقه", route=route, reply=reply)
                     self.assertTrue(published)
                     body = insert.call_args.kwargs["body"]["snippet"]["description"].splitlines()[0]
-                    self.assertIn("شاید", body)
-                    self.assertIn("بازیکن دیگری بگیریم", body)
+                    self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], title)
+                    self.assertEqual(body, "نشست خبری مربی سپیدار پس از مسابقه")
 
     def test_no_other_match_score_in_claim(self):
         title = "نوید نمونه: بازی سختی مقابل تیم سپیدار خواهیم داشت"

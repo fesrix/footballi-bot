@@ -546,6 +546,7 @@ def format_source_description(description, source_url):
 
 
 INSTAGRAM_TAG_RECONCILIATION = "instagram_caption_tag_v1"
+WEBSITE_TAG_RECONCILIATION = "website_source_tag_v1"
 
 
 def official_instagram_short(candidate, is_short, route):
@@ -606,13 +607,57 @@ def tags_with_reconciliation(tags, marker):
     return [*output, marker]
 
 
+def is_website_long(candidate, is_short):
+    return (not is_short and candidate.get("source") == "footballi_web"
+            and telegram.source_id(candidate).startswith("footballi:"))
+
+
+def website_canonical_link(candidate):
+    return "https://footballi.net/video/" + telegram.source_id(candidate).split(":", 1)[1]
+
+
+def website_copy(candidate, title, original_title=None):
+    # Prefer the same-ID editorial body, retaining paragraphs when available.
+    fields = (
+        "source_website_description" if "source_website_description" in candidate else "source_editorial_description",
+        "source_website_og_description" if "source_website_og_description" in candidate else "description",
+    )
+    for field in fields:
+        source = candidate.get(field)
+        if field in {"description", "source_website_og_description"}:
+            source = source_packaging.website_og_prose(source)
+        prose = source_packaging.substantive_website_description(source, original_title or title)
+        if not prose:
+            continue
+        # Build hashtags separately so the source prose is never normalized
+        # or reconstructed by the hashtag formatter.
+        existing = {"".join(source_packaging.words(tag)) for tag in re.findall(r"#[\w‌]+", prose)}
+        hashtags = source_packaging.caption_hashtags("", title, prose, False).split()
+        suffix = " ".join(tag for tag in hashtags if "".join(source_packaging.words(tag)) not in existing)
+        result = format_source_description("\n\n".join(p for p in (prose, suffix) if p),
+                                           website_canonical_link(candidate))
+        if len(result) <= 5000:
+            return result
+    return ""
+
+
 def format_publish_metadata(seo, candidate, category, source_url, marker, *, description_source=None,
                             long_source_fallback=False, description_trace=None, short_topic="", short_narrative="",
-                            allow_link_only=False, visible_short=None, exact_caption=None, reconciliation_tag=""):
-    source_title = publication_source_title(candidate)
-    title = format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
+                            allow_link_only=False, visible_short=None, exact_caption=None, reconciliation_tag="",
+                            website_long=False, website_title="", website_description=""):
+    source_title = (candidate.get("source_website_title") or publication_source_title(candidate)) if website_long else publication_source_title(candidate)
+    title = website_title if website_long else format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
+    if website_long:
+        source_url = website_canonical_link(candidate)
+        marker = ""
+        if reconciliation_tag:
+            tags = tags_with_reconciliation(tags, reconciliation_tag)
+        if website_description:
+            if description_trace is not None:
+                description_trace["basis"] = "website_source_copy"
+            return {"title": title, "description": website_description, "tags": tags}
     if exact_caption is not None:
         if description_trace is not None:
             description_trace["basis"] = "instagram_raw_caption"
@@ -650,7 +695,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
             description_title = original_fit or source_packaging.programme_label(source_title, category) or "ویدیوی فوتبالی"
         description, basis = source_packaging.authored_description(
             draft, description_source, description_title, source_title, source_url or "", description,
-            allow_source_headline=instagram or exact_website or long_source_fallback,
+            allow_source_headline=website_long or instagram or exact_website or long_source_fallback,
             allow_link_only=allow_link_only,
         )
         if short_narrative and basis in {"source_credit", "source_headline"}:
@@ -663,7 +708,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
                 description, basis = recovered, "source_editorial"
         if description_trace is not None:
             description_trace["basis"] = basis
-        if visible_short is not None and (exact_website or instagram):
+        if visible_short is not None and (website_long or exact_website or instagram):
             description = source_packaging.plain_caption_style(description)
             description = source_packaging.caption_hashtags(
                 description, source_title, description_source, visible_short,
@@ -674,7 +719,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
     description = source_packaging.description_prose(
         description, title, source_description, source_url or "",
     )
-    if visible_short is not None and (exact_website or instagram):
+    if visible_short is not None and (website_long or exact_website or instagram):
         description = source_packaging.caption_hashtags(
             description, source_title, source_description, visible_short,
         )
@@ -1205,7 +1250,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                       learning_context: str | None = None,
                       match_context: dict | None = None, *, description_source: str | None = None,
                       write_title: bool = False, rescue_title: bool = False, short_title_evidence=None,
-                      description_title: str | None = None, preserve_description: bool = False) -> dict:
+                      description_title: str | None = None, preserve_description: bool = False,
+                      fixed_title: str | None = None) -> dict:
     for fn_name in ["generate_seo_metadata", "ai_generate_seo_metadata", "build_seo_package"]:
         fn = getattr(ai_seo, fn_name, None)
         if fn:
@@ -1221,6 +1267,8 @@ def call_generate_seo(title: str, desc: str, category: str, is_short: bool,
                         kwargs["description_title"] = description_title
                     if "preserve_description" in sig.parameters:
                         kwargs["preserve_description"] = preserve_description
+                    if "fixed_title" in sig.parameters:
+                        kwargs["fixed_title"] = fixed_title
                     if "write_title" in sig.parameters:
                         kwargs["write_title"] = write_title
                     if "rescue_title" in sig.parameters:
@@ -1301,6 +1349,10 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                 top["programme_hold"] = programme
                 print(f"[PROGRAMME-HOLD] {programme}: refreshed source for candidate {top.get('video_id')}")
                 return ""
+            if fresh.get("exact_mp4") and telegram.source_id(fresh) == telegram.source_id(top):
+                for field in ("source_website_title", "source_website_description", "source_website_og_description"):
+                    if field in fresh and field not in top:
+                        top[field] = fresh[field]
             candidates = [fresh["mp4_url"], fresh.get("alternate_mp4_url"), *candidates]
     elif (not exact_exception_url and telegram.source_id(top).startswith("instagram:")
           and (attempts or needs_exact_raw)
@@ -1669,7 +1721,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             priority_only and not strict, video_file, thumb_file, tehran_now, deadline
         )
         if not published:
-            if top.get("instagram_caption_hold") or top.get("programme_hold") or (strict and top.get("originals_decision") != "approved"):
+            if top.get("instagram_caption_hold") or top.get("website_title_hold") or top.get("programme_hold") or (strict and top.get("originals_decision") != "approved"):
                 continue
             break  # The platform-wide limit applies to every candidate.
         uploaded_urls.add(top["url"])
@@ -1707,14 +1759,34 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         candidate.pop("instagram_caption_hold", None)
         candidate.pop("instagram_caption_retry_at", None)
     title_category = approval_card.get("programme", cat) if approval_card else cat
-    trial_category = cat if cat == title_category and not footballi_show(candidate) else ""
-    trial, roster, trial_arm = packaging_pilot.trial_assignment(
-        state, source_id, is_short=is_short, priority_class=priority_class,
-        route=route, category=trial_category,
-    )
-    arm = None if trial_arm else packaging_pilot.assignment(
-        source_id, is_short=is_short, priority_class=priority_class, route=route, today=tehran_now.date(),
-    )
+    website_long = is_website_long(candidate, is_short)
+    website_title = website_description = ""
+    if website_long:
+        original_title = candidate.get("source_website_title") or publication_source_title(candidate)
+        editorial = candidate.get("source_website_description") or candidate.get("source_editorial_description") or ""
+        website_title = source_packaging.website_source_title(original_title, editorial, title_category)
+        if not website_title:
+            candidate["website_title_hold"] = True
+            print("[TITLE] Website title deferred: no safe specific source title.")
+            if approval_card:
+                telegram.set_notice(approval_card, "عنوان اصلی برای یوتیوب معتبر نیست و عنوان کوتاهِ مستند در دسترس نیست.")
+            save_state(state)
+            return False
+        candidate.pop("website_title_hold", None)
+        website_description = website_copy(candidate, website_title, original_title)
+    if website_long:
+        # Owner-selected source copy supersedes both packaging pilots on this route only.
+        trial = trial_arm = arm = None
+        roster = ()
+    else:
+        trial_category = cat if cat == title_category and not footballi_show(candidate) else ""
+        trial, roster, trial_arm = packaging_pilot.trial_assignment(
+            state, source_id, is_short=is_short, priority_class=priority_class,
+            route=route, category=trial_category,
+        )
+        arm = None if trial_arm else packaging_pilot.assignment(
+            source_id, is_short=is_short, priority_class=priority_class, route=route, today=tehran_now.date(),
+        )
     if priority_summary or originals.originals_only():
         style, explore = "direct", False
     else:
@@ -1730,7 +1802,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         }
     source_title, source_description = publication_source_title(candidate), candidate.get("description") or ""
     repaired_headline = False
-    if approved_instagram or route == "trusted_show" or source_id.startswith("footballi:"):
+    if website_long:
+        source_title = website_title
+    elif approved_instagram or route == "trusted_show" or source_id.startswith("footballi:"):
         clean_headline = recovered_publication_title(candidate)
         repaired_headline = clean_headline != source_title
         source_title = clean_headline
@@ -1771,7 +1845,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                   (source_description if short_rescue and short_narrative else "") or reaction_context
                                   or source_packaging.instagram_editorial_context(source_title, source_description)
                                   or source_description)
-    if arm == "treatment":
+    if website_long:
+        description_source = None if website_description else (editorial_description or source_packaging.website_og_prose(source_description))
+    if website_description:
+        seo = {"title": website_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
+    elif arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
                                            packaging_arm=arm, description_source=description_source,
                                            rescue_title=repaired_headline,
@@ -1784,8 +1862,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                 learning_context=style, match_context=match_context,
                                 description_source=description_source, write_title=approved_instagram,
                                 rescue_title=repaired_headline, short_title_evidence=short_title_evidence,
-                                description_title=publication_source_title(candidate),
-                                preserve_description=exact_instagram)
+                                description_title=(candidate.get("source_website_title") or publication_source_title(candidate)) if website_long else publication_source_title(candidate),
+                                preserve_description=exact_instagram,
+                                fixed_title=website_title if website_long else None)
     source_url = candidate.get("source_url") or candidate.get("url")
     marker = f"Footballi ID: {approval_card['button_id']}" if approval_card else ""
     long_source_fallback = (not is_short and source_id.startswith(("footballi:", "instagram:"))
@@ -1796,6 +1875,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                            and candidate.get("exact_mp4") and source_id.startswith("footballi:")
                            and source_url and description_source is not None)
     description_options = {"description_source": description_source} if description_source is not None else {}
+    if website_long:
+        description_options.update(website_long=True, website_title=website_title,
+                                   website_description=website_description,
+                                   reconciliation_tag=instagram_reconciliation_tag(approval_card) if approval_card else "")
     if exact_instagram:
         description_options.update(exact_caption=candidate["instagram_raw_caption"],
                                    reconciliation_tag=instagram_reconciliation_tag(approval_card))
@@ -1831,11 +1914,13 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                 source_conflict = originals.prohibited(candidate)
                 metadata = format_publish_metadata(
                     seo, candidate, title_category, source_url, marker,
-                    description_source=None if source_conflict else description_source,
+                    description_source=description_source if website_long else None if source_conflict else description_source,
                     long_source_fallback=long_source_fallback and not source_conflict,
                     description_trace=description_trace, short_topic=short_topic,
                     short_narrative="" if source_conflict else short_narrative,
                     allow_link_only=allow_link_only and not source_conflict, visible_short=is_short,
+                    **({"website_long": True, "website_title": website_title, "website_description": website_description,
+                        "reconciliation_tag": instagram_reconciliation_tag(approval_card)} if website_long else {}),
                     **({"exact_caption": candidate["instagram_raw_caption"],
                         "reconciliation_tag": instagram_reconciliation_tag(approval_card)} if exact_instagram else {}),
                 )
@@ -1911,8 +1996,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     link_only = (allow_link_only and description_trace.get("basis") == "source_link_only"
                  and marker in final_desc.splitlines()
                  and final_desc.splitlines()[-1:] == [format_source_description("", source_url)])
-    if (not source_packaging.readable_headline(final_title)
-            or source_packaging.clipped_source_prefix(final_title, source_title)
+    if ((not website_long and (not source_packaging.readable_headline(final_title)
+            or source_packaging.clipped_source_prefix(final_title, source_title)))
+            or (website_long and (final_title != website_title or not source_packaging.website_title_valid(final_title)
+                                 or (website_description and final_desc != website_description)
+                                 or (approval_card and instagram_reconciliation_tag(approval_card) not in final_tags)))
             or (not exact_instagram and not link_only and not source_packaging.has_description_prose(final_desc))
             or (exact_instagram and (final_desc != candidate["instagram_raw_caption"]
                                      or instagram_reconciliation_tag(approval_card) not in final_tags))):
@@ -1951,7 +2039,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
     print(f"[DESCRIPTION] basis={description_trace.get('basis', 'existing')} "
           f"contract={source_packaging.DESCRIPTION_PROMPT_VERSION}")
-    if not source_packaging.usable_source_headline(final_title):
+    if website_long:
+        reason = "preserved" if final_title == original_title else "source_safe_fallback"
+        print(f"[TITLE] basis=website_source_title reason={reason}")
+    elif not source_packaging.usable_source_headline(final_title):
         print("[TITLE] basis=generic_fallback reason=no_safe_complete_source_title")
     elif short_topic:
         print(f"[TITLE] basis=source_{short_title_evidence.get('tier', 'topic')} reason=no_safe_complete_headline")
@@ -1979,6 +2070,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             approval_card["status"] = "upload_uncertain"
             if exact_instagram:
                 approval_card["upload_reconciliation"] = INSTAGRAM_TAG_RECONCILIATION
+            elif website_long:
+                approval_card["upload_reconciliation"] = WEBSITE_TAG_RECONCILIATION
             else:
                 approval_card.pop("upload_reconciliation", None)
             telegram.set_notice(approval_card, "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.")
@@ -2120,7 +2213,7 @@ def reconcile_telegram_uploads(state, channel_videos):
         if record["status"] != "upload_uncertain":
             continue
         mode = record.get("upload_reconciliation")
-        if mode == INSTAGRAM_TAG_RECONCILIATION:
+        if mode in {INSTAGRAM_TAG_RECONCILIATION, WEBSITE_TAG_RECONCILIATION}:
             marker = instagram_reconciliation_tag(record)
             # Never infer from the title or public caption; do not reconcile
             # when the authenticated channel tag index is incomplete.

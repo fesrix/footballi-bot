@@ -654,6 +654,22 @@ def exact_footballi_mp4(soup, video_id: int) -> str:
     return ""
 
 
+def website_editorial_text(body):
+    """Render same-record HTML without flattening its editorial paragraphs."""
+    if not isinstance(body, str):
+        return ""
+    parsed = BeautifulSoup(body, "html.parser")
+    for element in parsed.find_all(["script", "style"]):
+        element.decompose()
+    for element in parsed.find_all("br"):
+        element.replace_with("\n")
+    for element in parsed.find_all(["p", "div", "blockquote", "li"]):
+        element.insert_after("\n\n")
+    # Only remove whitespace at the document boundary; inline text and
+    # intentional paragraph breaks remain as received.
+    return parsed.get_text().strip()
+
+
 def extract_video_page_details(page_url: str, max_site_id: int = 0, session: requests.Session = None,
                                *, allow_existing: bool = False) -> dict:
     video_id = extract_numeric_id(page_url)
@@ -794,6 +810,9 @@ def extract_video_page_details(page_url: str, max_site_id: int = 0, session: req
         "title": title,
         "description": description or title,
         "source_editorial_description": editorial_description,
+        "source_website_title": title,
+        "source_website_description": website_editorial_text(body),
+        "source_website_og_description": og_desc.get("content", "") if og_desc else "",
         "source_tags": source_tags,
         "mp4_url": mp4_url,
         "alternate_mp4_url": pick_highest_quality_mp4([url for url in variants if url != mp4_url]),
