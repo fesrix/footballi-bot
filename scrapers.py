@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlsplit
-from originals_policy import source_key
+from originals_policy import source_key, official_reel, prohibited, review_prohibited
 from source_packaging import instagram_caption_headline
 
 from config import (
@@ -1002,6 +1002,12 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
 
         raw_reels = []
         exclusions = state.get("originals_exclusions", {}) if originals_review else {}
+        # Only reconsider recently returned official items with a demonstrated
+        # difference between the old broad rule and the new private review gate.
+        historical_review = state.get("telegram_review", {}).get("items", {})
+        archived_retry = 0
+        blocked_keys = {source_key(url) for url in uploaded_urls | rejected_urls | queued_urls}
+        returned_keys = set()
         for item in client.dataset(dataset_id).iterate_items():
             reel_url = item.get("url") or f"https://www.instagram.com/p/{item.get('shortCode')}/"
             published_at = parse_published_timestamp(item.get("timestamp"))
@@ -1010,18 +1016,20 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             video_url = item.get("videoUrl")
             raw_caption = item.get("caption")
             caption = raw_caption.strip() if isinstance(raw_caption, str) else ""
+            key = source_key(reel_url)
             if not video_url or (not refresh_url and (
                 reel_url in uploaded_urls
                 or reel_url in rejected_urls
                 or reel_url in queued_urls
                 or video_url in seen_mp4s
-                or source_key(reel_url) in exclusions
+                or key in blocked_keys
+                or key in returned_keys
             )):
                 continue
 
             first_line = instagram_caption_headline(caption) or "ویدیوی کوتاه فوتبالی"
 
-            raw_reels.append({
+            candidate = {
                 "video_id": 0,
                 "published_at": published_at,
                 "discovered_at": time.time(),
@@ -1044,7 +1052,20 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 "discovery_timestamp": time.time(),
                 "attempt_count": 1,
                 "is_short": True,
-            })
+            }
+            if not refresh_url and key in exclusions:
+                if (archived_retry >= 1 or exclusions[key] != "excluded_content"
+                        or key in historical_review or not published_at
+                        or not 0 <= time.time() - published_at <= 48 * 3600
+                        or not official_reel(candidate)
+                        or prohibited(candidate) != "excluded_content"
+                        or review_prohibited(candidate)):
+                    continue
+                exclusions.pop(key)
+                archived_retry += 1
+                print("[APIFY] Reconsidered recent official Reel, incidental metadata only; private review required.")
+            raw_reels.append(candidate)
+            returned_keys.add(key)
 
         verified_reels = raw_reels if originals_review else ai_judge_videos(raw_reels, state=state)
         print(f"[APIFY] AI Curator approved {len(verified_reels)} high-potential HD Reels from Instagram!")

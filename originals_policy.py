@@ -172,6 +172,77 @@ def prohibited(candidate, *extra):
     return ""
 
 
+def official_reel(candidate):
+    metadata = candidate.get("source_metadata") or {}
+    return (candidate.get("source") == "instagram"
+            and source_key(candidate.get("source_url") or candidate.get("url")).startswith("instagram:")
+            and isinstance(metadata, dict)
+            and str(metadata.get("ownerUsername", "")).casefold() == "footballiapp")
+
+
+def review_prohibited(candidate, *extra):
+    """Private review only: generic tags are not proof of retransmitted footage."""
+    from scrapers import normalize_persian, is_match_broadcast_footage
+
+    reason = prohibited(candidate, *extra)
+    if reason != "excluded_content" or not official_reel(candidate):
+        return reason
+    # Preserve all explicit programme, footage and mixed-footage signals.
+    if owner_programme_hold(candidate, *extra):
+        return "excluded_programme"
+    def clean(value):
+        return re.sub(r"[-_/]", " ", normalize_persian(unquote(value)).casefold())
+    if any(EXPLICIT_BROADCAST.search(clean(value)) for value in _text_values((candidate, extra))):
+        return reason
+    metadata = candidate.get("source_metadata") or {}
+    # Source title/alt and prose, as opposed to incidental tags or music labels.
+    primary = [candidate.get("title"), candidate.get("source_title"), metadata.get("title"),
+               metadata.get("alt")]
+    for entry in extra:
+        if isinstance(entry, dict):
+            primary.append(entry.get("title"))
+        elif isinstance(entry, str):
+            primary.append(entry)
+    editorial_signal = re.compile(r"مصاحبه|گفت\s*و?\s*گو|صحبت[\s‌]*(?:های|ها)|واکنش|درباره|نشست خبری|کنفرانس خبری|تحلیل|کارشناسی|نظر")
+    for value in _text_values(primary):
+        text = clean(value)
+        editorial = editorial_signal.search(text)
+        clip = CLIP_TITLE.search(text)
+        if (clip and (not editorial or clip.start() < editorial.start())
+                or is_match_broadcast_footage(text) and not editorial):
+            return reason
+    captions = [candidate.get("description"), candidate.get("instagram_raw_caption"),
+                candidate.get("source_editorial_description")]
+    # An interview lead can contextualize a quotation on a later line,
+    # but never excuse a standalone highlights/clip heading or disclosure.
+    context = any(editorial_signal.search(clean(value)) for value in _text_values(captions))
+    for value in _text_values(captions):
+        prose = re.sub(r"#[^\s#]+", "", value)
+        for line in prose.splitlines():
+            text = clean(line).strip(" .:📌🎥")
+            heading = CLIP_TITLE.match(text)
+            # A bare "goal" can begin a speaker's first-person recollection,
+            # e.g. "گل‌های حساس می‌زدیم". A specific clip heading still blocks.
+            quoted_recollection = (context and heading and heading.group(0).strip() == "گل"
+                                    and re.search(r"\bمی\s+\w+(?:یم|م)\b", text))
+            if text and ((heading and not quoted_recollection) or (
+                    is_match_broadcast_footage(text) and not context and not editorial_signal.search(text))):
+                return reason
+    if candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"}:
+        return reason
+    return ""
+
+
+def review_exclusion_channel(candidate, reason):
+    if reason == "excluded_programme":
+        return "programme"
+    if not official_reel(candidate):
+        return "source"
+    if review_prohibited(candidate):
+        return "explicit_or_primary_source"
+    return "incidental_metadata"
+
+
 def owner_review(record):
     return record.get("_owner_review") is OWNER_REVIEW
 
@@ -204,7 +275,7 @@ def admission(candidate, approvals):
         return record, ""
     if record and owner_review(record):
         return record, "excluded_programme" if owner_programme_hold(candidate) else ""
-    reason = prohibited(candidate)
+    reason = prohibited(candidate) if record else review_prohibited(candidate)
     if reason:
         return None, reason
     return (record, "") if record else (None, "editorial_approval_missing")
@@ -331,6 +402,7 @@ def repartition_queue(state, candidates=(), *, approvals=None, rejected=()):
         _, reason = admission(item, approvals)
         if key and reason in ARCHIVED_REASONS and not manual:
             exclusions[key] = reason
+            print(f"[ORIGINALS] Archived source kind={key.split(':', 1)[0]} reason={reason} evidence={review_exclusion_channel(item, reason)}")
             continue
         if identity in rejected:
             reason = "telegram_rejected"
