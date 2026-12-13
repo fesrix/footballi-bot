@@ -69,7 +69,7 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           match_context: dict | None = None, packaging_arm: str | None = None,
                           description_source: str | None = None, write_title: bool = False,
                           rescue_title: bool = False, short_title_evidence=None, description_title: str | None = None,
-                          preserve_description: bool = False) -> dict:
+                          preserve_description: bool = False, fixed_title: str | None = None) -> dict:
     from learning import TITLE_STYLES
 
     def report_description(outcome):
@@ -88,6 +88,9 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             # Do not let a too-long offer prevent the model receiving the
             # full trusted passage. A generic title is only a last resort.
             choices["titles"] = short_authoring.get("titles") or ["ویدیوی فوتبالی"]
+        if fixed_title is not None:
+            choices["titles"] = [fixed_title]
+            system_prompt += "\nThe website title is fixed. Do not rewrite it; choose title index 0."
         if not choices["titles"]:
             report_description("no_title_candidates")
             return source_seo_metadata(title, description, category, is_short)
@@ -123,7 +126,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           "Do not draft prose or suggest visible hashtags; return hashtags: []. "
                           "Use context choices only as evidence for the title and hidden keyword tags.")
         description_source = None
-    facts, headline, headline_options = (source_packaging.description_evidence(description_title or title, description_source)
+    facts, headline, headline_options = (source_packaging.description_evidence(description_title or title, description_source,
+                                                                            website_long=fixed_title is not None)
                                          if description_source is not None else ([], "", ()))
     if facts or headline:
         system_prompt += source_packaging.PROSE_PROMPT

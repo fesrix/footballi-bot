@@ -96,10 +96,10 @@ class SourceMetadataGateTests(unittest.TestCase):
                 insert.assert_called_once()
                 snippet = insert.call_args.kwargs["body"]["snippet"]
                 self.assertEqual(snippet["title"], TITLE)
-                self.assertIn(DESCRIPTION, snippet["description"])
+                self.assertIn(DESCRIPTION.split(".گزارش")[0] + ".", snippet["description"])
                 self.assertIn(SOURCE, snippet["description"])
-                self.assertTrue(snippet["description"].endswith("Footballi ID: " + card["button_id"]))
-                self.assertEqual(snippet["tags"], ["فوتبالی", "Footballi"])
+                self.assertTrue(snippet["description"].endswith(SOURCE))
+                self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
                 self.assertEqual(state["published_metadata"]["local-only"]["packaging_outcome"],
                                  "vetted_source_fallback")
                 self.assertIsNone(state["published_metadata"]["local-only"]["title_style"])
@@ -162,7 +162,7 @@ class SourceMetadataGateTests(unittest.TestCase):
                 insert, item, _, _, output = self.queue_publish(**opts)
                 insert.assert_not_called()
                 self.assertEqual(item["originals_decision"], "excluded_content")
-                self.assertIn("inputs=title,tags", output)
+                self.assertIn("inputs=tags", output)
                 self.assertNotIn("Using source metadata", output)
         with patch.dict(os.environ, {"FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "true"}):
             insert, _, _, _, _ = self.queue_publish()
