@@ -2194,7 +2194,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
         vid_id = response["id"]
         if approval_card:
-            telegram.mark_published(approval_card, vid_id)
+            telegram.mark_published(approval_card, vid_id, is_short=is_short)
         if route:
             counters = state["last_run"].setdefault("publication_routes", {})
             counters[route] = counters.get(route, 0) + 1
@@ -2341,7 +2341,13 @@ def reconcile_telegram_uploads(state, channel_videos):
             telegram.set_notice(record, "نتیجهٔ آپلود هنوز مشخص نیست. برای جلوگیری از تکرار، آپلود دوباره انجام نمی‌شود.")
             continue
         row = matches[0]
-        telegram.mark_published(record, row["video_id"])
+        # Only an actual format measured before insert authorizes the long
+        # video receipt. Do not infer from the source URL or an old card.
+        pending_item = next((item for item in state["pending_queue"]
+                             if telegram.source_id(item) == key), None)
+        pending_format = ((pending_item or {}).get("pending_publication_measurement") or {}).get("format")
+        is_short = False if pending_format == "main" else True if pending_format == "short" else None
+        telegram.mark_published(record, row["video_id"], is_short=is_short)
         for item in state["pending_queue"]:
             if telegram.source_id(item) == key:
                 state["uploaded_urls"].append(item["url"])
