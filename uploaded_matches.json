@@ -71441,7 +71441,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "پاشازاده: سحرخیزان باید توی ضربات آخر دقیق‌تر باشه",
       "priority_summary": false,
@@ -71470,7 +71470,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T21:01:17.237604+00:00",
+    "finished_at": "2026-12-14T00:31:31.247640+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -71501,6 +71501,14 @@
         "quality_or_format_rejected": 378,
         "missing_audio": 7
       }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797193881.045206,
@@ -71839,6 +71847,16 @@
         "policy_version": 2,
         "action": "DELETE",
         "reason": "FAMILY_ABUSE",
+        "reply": ""
+      },
+      "UgwdB2dtW3HhLn84TMB4AaABAg": {
+        "parent": "UgwdB2dtW3HhLn84TMB4AaABAg",
+        "video": "hE4IZs6HLDQ",
+        "hash": "a1b4e06527126f10aec84ef4f4a0eac190f2ba1f9fecef5495a8e23aea81754a",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "SEXUAL_ABUSE",
         "reply": ""
       }
     },
@@ -96793,43 +96811,123 @@
         "reviewed_at": 1797193896,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy-B21MH1GNkc9Uxwh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "cbf132879fdb1c771e5d41db7ac399c95b3a3a57393be852716108d60fbc776a",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgytPtHdjvRq95AcamJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "aa80c06cbc6f9808e161233636a7c6a678e08c9deb9b1092b7b3a04cfa1a62fc",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxvheguN9ne0HgYbM14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e906510aefb0df39f49fc85b564bcbc59cbad540ccad3ada91f8988af38df69f",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzUlcpzXcfTokjSNcx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8e66d4fc98fb68ecf5340dd405864a5254f7311d8fa8cc51d36e5ec80948ea15",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwgwFrhTBmT3dnYDIN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "722b6d21653935aa1aa10c91d2044716c42cf88ad33bb0752a493a470bc81ef8",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz99oubi9KPCS-C7XV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8eccd5da5d526768f2e3ac3184d08ad7f7c96c735e9917cebe6fc8eec27d5853",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwCvFUMSwMJvtTINbJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6c0e31cebcb83511d590dab9ff669be6ebbe29683e428bf3765824d95188414a",
+        "reviewed_at": 1797195704,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgygT-dqMNdf0bdJKYt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4da7f0e44557279aa0d0df5a0af0cb8c9e64fce453fc42c045e00fd66c4ebe47",
+        "reviewed_at": 1797195706,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz0HJLQvGXU8ojB6wp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2d623806365ca4a25c1ffa674fcb1818a4d111cdaa1835038118436bf5eec2a1",
+        "reviewed_at": 1797195706,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxccTGTTziFlXJbn2x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "67592401940975db45ed4a6eae970679704cb06f68472cc82eb84f061d9ed337",
+        "reviewed_at": 1797195706,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-13",
-      "read": 342,
+      "read": 352,
       "write": 2050,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 11,
+      "reviewed": 11,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 10,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 13,
+      "remaining": 14,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 342,
+      "read_units": 352,
       "write_units": 2050,
       "moderation_write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1NmEzaE5hbFV5VGxSamVFNXFaM05OVkdNMVRtcFZNMDlVUlhsT1ZGa3hUbnBGTWs5RGQybFdWMlF6VjBWek0wMVZiR0ZaVmtKVFUxVlZlbUZHUW05alJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1dWTjZZM2hUVm5Cb1ZVWktTbEpVVG05VlIyaDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1RVRUTk5lazB3VG1wUk1FMVVTWE5OVkdNMVRtcFJNRTE2WTNwTmVsRXlUa1JSZUUxcGQybFdWMlExVVRCYWFWcHNVa1ZWUlhCeVVsUk9TRTVFV25wV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JGSnRTbTFXUlZKUlUyMTBSazB3WXpCT2JrNVhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998441,
+  "last_successful_run_slot": 998442,
   "footballi_recent_publications": {
     "1081927": 1797195675.3706431,
     "1081926": 1797195675.3706431,
@@ -122166,21 +122264,21 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-14",
-      "attempts": 0,
-      "added": 0,
-      "new_added": 0,
+      "attempts": 6,
+      "added": 6,
+      "new_added": 6,
       "archive_added": 0,
       "classified_attempts": 11
     },
     "weekly": {
       "since": "2026-12-14",
-      "new_added": 0,
+      "new_added": 6,
       "archive_added": 0
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-14",
-      "status": "deferred (YouTube HTTP 404)",
+      "status": "ready",
       "scanned": 323,
       "unclassified": 1,
       "ambiguous": 41,
@@ -122196,18 +122294,6 @@
       "unknown_format": 52,
       "proposed": [
         {
-          "title": "مصاحبه | باشگاه استقلال",
-          "videos": 8,
-          "required": 6,
-          "reason": "recent_demand",
-          "demand_signals": 4,
-          "examples": [
-            "2gq7Y5412_w",
-            "MS_Tao1N07g",
-            "NhVLb_lqlFc"
-          ]
-        },
-        {
           "title": "باشگاه صنعت نفت",
           "videos": 8,
           "required": 5,
@@ -122217,6 +122303,18 @@
             "4zgErPxvMmE",
             "BNS2ZzR-vGw",
             "Gw5Ivd1e5r8"
+          ]
+        },
+        {
+          "title": "مصاحبه | باشگاه استقلال",
+          "videos": 8,
+          "required": 0,
+          "reason": "existing_private_or_ambiguous",
+          "demand_signals": 4,
+          "examples": [
+            "2gq7Y5412_w",
+            "MS_Tao1N07g",
+            "NhVLb_lqlFc"
           ]
         },
         {
@@ -122353,12 +122451,15 @@
           "related": 16
         }
       ],
-      "added_today": 0,
+      "queued": 5,
+      "verified_missing": 0,
+      "missing_examples": [],
+      "added_today": 6,
       "archive_added_today": 0,
-      "new_added_today": 0,
+      "new_added_today": 6,
       "weekly": {
         "since": "2026-12-14",
-        "new_added": 0,
+        "new_added": 6,
         "archive_added": 0
       }
     },
@@ -126394,7 +126495,7 @@
       },
       "DI7ESC2_iGM": {
         "title": "پاشازاده: سحرخیزان باید توی ضربات آخر دقیق‌تر باشه",
-        "published_at": "2026-12-13T20:31:19Z",
+        "published_at": "2026-12-13T20:31:43Z",
         "generation": 2,
         "signature": "acf86c68f90e05765e0855c35bb0bf7da50f3a0f84a33efca90bdec0fb4d953f",
         "checked_day": "2026-12-14",
@@ -126737,15 +126838,5 @@
       "id": "PLVFhsEwnUYY4"
     }
   },
-  "instagram_cover_pending": {
-    "DI7ESC2_iGM": {
-      "source_id": "instagram:Dg5imu_T6rZ",
-      "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/958127433_18643425520016922_1648037794088887178_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQyMTUzNTE3MjI3NDkwNTE4NjQzNDI1NTE3MDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=u8df_ZM4op4Q7kNvwFkivvF&_nc_oc=AdpnLhdfWV_DosMYLgdKVuTyeSVh7Q0pjYp7U2nSaHDkkbSvjhHjPGX3olyXgcXHgrfm6ttwhi4ObK5ZYxyapucN&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Y7LE7j-u0_zCjUjfuXiVhw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQVCMnvZj-Q4O9kZajZbtsZH3hNcl9vntBzjkz7wk99dBw&oe=6B24D74F",
-      "sha256": "68a31746d482a1b75b75f708896aaeb2fe5cf17b90090576c9e79c18d13c5490",
-      "created_at": 1797193881.0452003,
-      "checks": 2,
-      "next_check": 1797196886.2940607,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
