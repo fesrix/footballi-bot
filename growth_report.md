@@ -24,8 +24,8 @@
 - Telegram review, 186 videos: Declined during Telegram review.
 
 ### Comments
-- Found 8 new comments; reviewed 8.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 6 new comments; reviewed 6.
+- Sent 0 replies, removed 0 comments, and kept 6 without a reply.
 - 22 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
@@ -33,12 +33,12 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 114 | 922115 | 356284.0 | 1045 |
-| VIDEO | 217 | 250116 | 435693.0 | 520 |
+| SHORTS | 114 | 922055 | 356352.0 | 1044 |
+| VIDEO | 217 | 250115 | 435694.0 | 520 |
 | SUMMARY | 19 | 43987 | 158022.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3817 | 10520.0 | 12 |
-| POSHTE_KHAT | 9 | 3756 | 9216.0 | 10 |
+| POSHTE_KHAT | 9 | 3753 | 9224.0 | 10 |
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
