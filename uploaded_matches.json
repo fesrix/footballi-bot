@@ -70742,14 +70742,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T13:32:04.058756+03:30",
+    "finished_at": "2026-12-13T10:31:17.240447+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -70762,31 +70762,7 @@
     },
     "learning": {
       "revision": "6cd4051a6b604179",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "13:31"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 180,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 369,
-        "missing_audio": 9
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 6,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1797156114.659791,
@@ -94455,7 +94431,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-13T13:31:11.463237+03:30",
+    "fetched_at": "2026-12-13T14:00:52.454478+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -94769,7 +94745,9 @@
       "attempt_count": 1,
       "is_short": true,
       "originals_decision": "editorial_approval_missing",
-      "telegram_screening": "missing_audio"
+      "telegram_screening": "missing_audio",
+      "instagram_audio_refresh_attempts": 1,
+      "instagram_audio_refresh_at": 1797186679.718261
     },
     {
       "video_id": 1081696,
@@ -117394,10 +117372,7 @@
     },
     "updated_at": 1797157845.2386425,
     "keyboard_codes": [],
-    "receipts": {
-      "1669": "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی با https بفرست.",
-      "1670": "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی با https بفرست."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
@@ -118942,7 +118917,8 @@
     "footballi:1081704": "excluded_content",
     "footballi:1081707": "excluded_content",
     "footballi:1081714": "excluded_content",
-    "instagram:Dg4SwMfN9hz": "excluded_content"
+    "instagram:Dg4SwMfN9hz": "excluded_content",
+    "footballi:1081716": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
