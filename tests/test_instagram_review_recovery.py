@@ -1,0 +1,147 @@
+import hashlib
+import os
+import tempfile
+import time
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+import footballi_uploader as uploader
+import originals_policy as policy
+import scrapers
+import telegram_review as telegram
+
+
+def reel(code="TestDemo001", **extra):
+    url = f"https://www.instagram.com/reel/{code}/"
+    return dict({"source":"instagram", "url":url, "source_url":url,
+                 "title":"صحبت‌های مدیر تیم نمونه پس از دیدار",
+                 "description":"مصاحبه با مدیر تیم نمونه پس از دیدار",
+                 "source_metadata":{"ownerUsername":"footballiapp"},
+                 "source_published_at":time.time()-3600, "discovered_at":time.time()-300,
+                 "mp4_url":"https://example.invalid/old.mp4",
+                 "originals_decision":"editorial_approval_missing", "is_short":True}, **extra)
+
+
+class ReelRecoveryTests(unittest.TestCase):
+    def test_missing_audio_legacy_can_get_fresh_exact_card(self):
+        item = reel(telegram_screening="missing_audio")
+        fresh = reel(mp4_url="https://example.invalid/fresh.mp4", instagram_raw_caption="  متن اصلی\n#نمونه ")
+        key = telegram.source_id(item)
+        state = {"pending_queue":[], "originals_waiting":[item], "seen_mp4s":[],
+                 "telegram_review":{"items":{}}}
+        reviewer = Mock()
+        reviewer.send_card.return_value = True
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)/"review.mp4"
+            def download(candidate, destination, *args, **kwargs):
+                self.assertEqual(candidate["mp4_url"], fresh["mp4_url"])
+                Path(destination).write_bytes(b"fresh synthetic media")
+                return fresh["mp4_url"]
+            with patch.object(uploader,"fetch_instagram_reels",return_value=[reel("WrongDemo001"), fresh]) as fetch, \
+                 patch.object(uploader,"download_candidate",side_effect=download), \
+                 patch.object(uploader,"get_exact_video_dimensions",return_value=(1080,1920,20)), \
+                 patch.object(uploader.media_utils,"inspect_audio_file",return_value=(None,-4)), \
+                 patch.object(policy,"audit_with_ai",return_value="ai_unavailable"), \
+                 patch.object(telegram,"checkpoint"), patch.dict(os.environ,{"FOOTBALLI_TELEGRAM_PREVIEW_ONLY":""}):
+                uploader.propose_telegram_reviews(reviewer,state,directory,time.monotonic()+400)
+                self.assertEqual(fetch.call_args.kwargs["refresh_url"],item["source_url"])
+                self.assertEqual(state["telegram_review"]["items"][key]["status"],"waiting")
+                self.assertEqual(state["telegram_review"]["items"][key]["sha256"],hashlib.sha256(path.read_bytes()).hexdigest())
+                self.assertEqual(item["instagram_raw_caption"],fresh["instagram_raw_caption"])
+                self.assertNotIn("telegram_screening",item)
+                reviewer.send_card.assert_called_once()
+
+    def test_incidental_tags_can_enter_review_but_explicit_clips_cannot(self):
+        candidate = reel(title="نظر مدیر درباره تصمیم باشگاه", description="نظر مدیر درباره اتفاقات دیدار",
+                         source_metadata={"ownerUsername":"footballiapp","hashtags":["گل_اول","خلاصه_بازی"]})
+        self.assertEqual(policy.prohibited(candidate),"excluded_content")
+        state={"pending_queue":[],"originals_waiting":[]}
+        policy.repartition_queue(state,[candidate],approvals={})
+        self.assertEqual(state["originals_waiting"],[candidate])
+        self.assertFalse(state["pending_queue"])
+        for bad in (
+            dict(candidate,title="خلاصه بازی سپیدار و باران"),
+            dict(candidate,description="مصاحبه همراه با تصاویر مسابقه"),
+            dict(candidate,source_metadata={"ownerUsername":"other","hashtags":["گل_اول"]}),
+            dict(candidate,source_metadata={"ownerUsername":"footballiapp","alt":"match footage"}),
+            dict(candidate,title="فوتبال برتر"),
+        ):
+            self.assertIn(policy.admission(bad,{})[1], policy.ARCHIVED_REASONS)
+
+    def test_explicit_reel_link_only_stages_private_card_and_never_authorizes_upload(self):
+        item = reel()
+        key = telegram.source_id(item)
+        state = {"pending_queue": [], "originals_waiting":[], "originals_exclusions":{key:"excluded_content"},
+                 "telegram_review":{"items":{}}, "seen_mp4s":[]}
+        reviewer = telegram.TelegramReview("fixture", 123)
+        with patch.dict(os.environ,{"FOOTBALLI_TELEGRAM_PREVIEW_ONLY":""}), \
+             patch.object(telegram,"checkpoint"), \
+             patch.object(uploader,"fetch_instagram_reels",return_value=[reel("OtherDemo001"),item]) as fetch:
+            self.assertIn("کارت", reviewer.register_link(state,item["url"],1))
+            with tempfile.TemporaryDirectory() as directory:
+                staged = uploader.prepare_telegram_link_requests(reviewer,state,directory,time.monotonic()+400)
+                self.assertEqual(len(staged),1)
+                fetch.assert_called_once()
+                policy.repartition_queue(state,staged,approvals={})
+                self.assertEqual(state["pending_queue"],[])
+                self.assertNotIn(key,state["originals_exclusions"])
+                self.assertEqual(state["originals_waiting"],staged)
+                self.assertEqual(telegram.approvals_for(state),{})
+                with patch.object(uploader,"download_candidate",return_value=item["mp4_url"]), \
+                     patch.object(uploader,"get_exact_video_dimensions",return_value=(1080,1920,20)), \
+                     patch.object(uploader.media_utils,"inspect_audio_file",return_value=(None,-4)), \
+                     patch.object(policy,"audit_with_ai",return_value="ai_unavailable"), \
+                     patch.object(policy,"file_sha256",return_value="a"*64), \
+                     patch.object(reviewer,"send_card",return_value=True):
+                    uploader.propose_telegram_reviews(reviewer,state,directory,time.monotonic()+400)
+                card = state["telegram_review"]["items"][key]
+                self.assertEqual(card["status"],"waiting")
+                self.assertNotIn("request_message_id",card)
+                self.assertFalse(telegram.approvals_for(state))
+                self.assertIn("قبلاً",reviewer.register_link(state,item["url"],2))
+                self.assertNotIn("force",state["telegram_review"].get("link_requests",{}))
+
+    def test_audio_refresh_limit_recent_only_and_previous_reviews_protected(self):
+        item = reel(telegram_screening="missing_audio")
+        key=telegram.source_id(item)
+        state={"originals_exclusions":{}}
+        self.assertTrue(uploader.can_refresh_reel_audio(item,None,state,time.time()))
+        for changed in ({"instagram_audio_refresh_attempts":2},
+                        {"instagram_audio_refresh_at":time.time()+100},
+                        {"source_published_at":time.time()-49*3600},
+                        {"source_metadata":{"ownerUsername":"other"}}):
+            self.assertFalse(uploader.can_refresh_reel_audio(dict(item,**changed),None,state,time.time()))
+        self.assertFalse(uploader.can_refresh_reel_audio(item,{"status":"rejected"},state,time.time()))
+        self.assertFalse(uploader.can_refresh_reel_audio(item,None,{"uploaded_urls":[key.replace("instagram:","https://www.instagram.com/p/")]},time.time()))
+
+    def test_interview_recollection_not_a_clip_heading(self):
+        raw = ("مربی نمونه: کاپیتان تیم را دوست داشت\n"
+               "صحبت‌های مربی نمونه پس از اکران مستند\n"
+               "گل‌های مهم می‌زدیم اما کاپیتان آرام بود\n#تیم_نمونه")
+        item = reel(title="مربی نمونه: کاپیتان تیم را دوست داشت", description=raw, instagram_raw_caption=raw)
+        self.assertEqual(policy.prohibited(item),"excluded_content")
+        self.assertEqual(policy.review_prohibited(item),"")
+        for suffix in ("\n گل اول تیم نمونه", "\n خلاصه بازی تیم نمونه", "\nمصاحبه حاوی تصاویر بازی"):
+            self.assertEqual(policy.review_prohibited(dict(item,description=raw+suffix,
+                                                            instagram_raw_caption=raw+suffix)), "excluded_content")
+
+    def test_normal_paid_scan_only_reopens_one_demonstrably_soft_recent_exclusion(self):
+        cases = [("Example111", "مدیر تیم نمونه درباره تصمیم باشگاه", ["گل_اول"]),
+                 ("Example222", "مربی نمونه درباره تصمیم باشگاه", ["گل_اول"]),
+                 ("Example333", "خلاصه بازی تیم نمونه", []),
+                 ("Example444", "مدیر تیم نمونه درباره تصمیم باشگاه", ["گل_اول"])]
+        rows = [{"url":f"https://www.instagram.com/reel/{code}/", "caption":caption,
+                 "videoUrl":f"https://example.invalid/{code}.mp4", "ownerUsername":"footballiapp",
+                 "hashtags":tags,"timestamp":datetime.now(timezone.utc).isoformat()} for code,caption,tags in cases]
+        exclusions = {f"instagram:{code}":"excluded_content" for code,_,_ in cases}
+        state={"originals_exclusions":exclusions,"rejected_urls":[rows[3]["url"]]}
+        client=Mock()
+        client.actor.return_value.call.return_value={"defaultDatasetId":"mock"}
+        client.dataset.return_value.iterate_items.return_value=rows
+        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}), patch("apify_client.ApifyClient",return_value=client):
+            candidates=scrapers.fetch_instagram_reels(state,originals_review=True)
+        self.assertEqual([telegram.source_id(c) for c in candidates],["instagram:Example111"])
+        self.assertEqual(set(exclusions),{"instagram:Example222","instagram:Example333","instagram:Example444"})
+        client.actor.return_value.call.assert_called_once()

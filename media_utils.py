@@ -18,19 +18,34 @@ def inspect_audio_file(filepath):
              "-show_entries", "stream=codec_name", "-of", "json", filepath],
             capture_output=True, text=True, timeout=15, check=True,
         )
-        if not json.loads(probe.stdout).get("streams"):
+        data = json.loads(probe.stdout)
+        streams = data.get("streams") if isinstance(data, dict) else None
+        if not isinstance(streams, list):
+            raise ValueError("invalid stream metadata")
+        if not streams:
+            print("[AUDIO-PROBE] no_audio_stream.")
             return "missing_audio", None
+    except (OSError, subprocess.SubprocessError, ValueError):
+        print("[AUDIO-PROBE] stream_probe_failed.")
+        return "audio_probe_failed", None
+    try:
         scan = subprocess.run(
             ["ffmpeg", "-nostdin", "-hide_banner", "-v", "info", "-xerror", "-i", filepath,
              "-map", "0:a:0", "-af", "volumedetect", "-f", "null", "-"],
             capture_output=True, text=True, timeout=30, check=True,
         )
         match = re.search(r"max_volume:\s+(-?\d+(?:\.\d+)?)\s+dB", scan.stderr)
-        if not match:
+        samples = re.findall(r"n_samples:\s*(\d+)", scan.stderr)
+        if not match or (samples and not any(int(count) > 0 for count in samples)):
+            print("[AUDIO-PROBE] decoded_signal_unavailable.")
             return "audio_probe_failed", None
         peak = float(match.group(1))
-        return ("silent_audio" if peak < -65 else None), peak
+        if peak < -65:
+            print("[AUDIO-PROBE] decoded_audio_silent.")
+            return "silent_audio", peak
+        return None, peak
     except (OSError, subprocess.SubprocessError, ValueError):
+        print("[AUDIO-PROBE] audio_decode_failed.")
         return "audio_probe_failed", None
 
 

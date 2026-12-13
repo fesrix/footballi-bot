@@ -1363,7 +1363,9 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
             owner = (fresh.get("source_metadata") or {}).get("ownerUsername")
             if telegram.source_id(fresh) != key or str(owner).casefold() != "footballiapp":
                 continue
-            if originals.originals_only() and originals.prohibited(fresh):
+            approved_owner = telegram.owner_approval(key, state.get("telegram_review", {}).get("items", {}).get(key, {}))
+            hold = originals.review_prohibited(fresh) or (approved_owner and originals.owner_programme_hold(fresh))
+            if originals.originals_only() and hold:
                 if needs_exact_raw:
                     continue  # Keep the original approval/media; report missing raw text at publication.
                 return ""
@@ -2256,6 +2258,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     requests = review.get("link_requests", {})
     prepared = []
     extended_used = False
+    instagram_used = False
     path = os.path.join(media_directory, "telegram-request.mp4")
     for key, request in list(requests.items()):
         if telegram.preview_only() or deadline - time.monotonic() < 210:
@@ -2263,6 +2266,40 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
         if request.get("retry_at", 0) > time.time():
             continue
         old = review["items"].get(key)
+        if request.get("instagram_review") is True and key.startswith("instagram:"):
+            if instagram_used:
+                continue
+            instagram_used = True
+            # Exactly one authenticated explicit request per run. Consume it
+            # before making any call so a crash cannot keep paying for it.
+            requests.pop(key)
+            receipt = str(request["message_id"])
+            review.setdefault("receipts", {})[receipt] = "دریافت ریل انجام نشد. در صورت نیاز لینک مستقیم را دوباره بفرست."
+            telegram.checkpoint(state, save_state)
+            blocked = {originals.source_key(url) for url in (
+                state.get("uploaded_urls", []) + state.get("rejected_urls", []))}
+            if (old or key in blocked or state.get("originals_exclusions", {}).get(key) == "excluded_programme"):
+                continue
+            for fresh in fetch_instagram_reels(state, originals_review=True, refresh_url=request["url"]):
+                if (telegram.source_id(fresh) != key or not originals.official_reel(fresh)
+                        or originals.review_prohibited(fresh) or not fresh.get("mp4_url")
+                        or fresh["mp4_url"] in state.get("seen_mp4s", [])):
+                    continue
+                published = timestamp(fresh.get("source_published_at") or fresh.get("published_at"))
+                if not published or not 0 <= time.time() - published.timestamp() <= 48 * 3600:
+                    continue
+                existing = next((item for item in state.get("originals_waiting", [])
+                                 if telegram.source_id(item) == key), {})
+                # Do not reset the autonomous audio attempt counter.
+                fresh["instagram_audio_refresh_attempts"] = safe_int(existing.get("instagram_audio_refresh_attempts"))
+                fresh["instagram_private_review_required"] = True
+                fresh["originals_decision"] = "editorial_approval_missing"
+                if state.get("originals_exclusions", {}).get(key) == "excluded_content":
+                    state["originals_exclusions"].pop(key)
+                prepared.append(fresh)
+                review["receipts"][receipt] = "ریل رسمی در صف بررسی فایل قرار گرفت؛ انتشار خودکار انجام نمی‌شود."
+                break
+            continue
         force = request.get("force") is True
         requested_digest = request.get("force_sha256") if force else None
         if force and any(originals.source_key(url) == key for url in state.get("uploaded_urls", [])):
@@ -2367,6 +2404,7 @@ def can_recheck_exact_review(candidate, record, now):
     """Retry recent ambiguous website reviews without reopening real decisions."""
     if (record or candidate.get("source") != "footballi_web"
             or candidate.get("originals_decision") != "editorial_approval_missing"
+            or originals.review_prohibited(candidate)
             or candidate.get("telegram_screening") not in {"quality_or_format_rejected", "exact_media_recheck"}
             or candidate.get("telegram_screening_version") == 3
             or not candidate.get("alternate_mp4_url")
@@ -2377,11 +2415,54 @@ def can_recheck_exact_review(candidate, record, now):
     return bool(seen and 0 <= now - seen.timestamp() <= 48 * 3600)
 
 
+INSTAGRAM_AUDIO_RETRY_REASONS = {"missing_audio", "silent_audio", "audio_probe_failed"}
+INSTAGRAM_AUDIO_REFRESH_LIMIT = 2
+INSTAGRAM_AUDIO_REFRESH_DELAY = 8 * 3600
+
+
+def can_refresh_reel_audio(candidate, record, state, now):
+    key = telegram.source_id(candidate)
+    if (record or not originals.official_reel(candidate)
+            or candidate.get("originals_decision") != "editorial_approval_missing"
+            or candidate.get("telegram_screening") not in INSTAGRAM_AUDIO_RETRY_REASONS
+            or safe_int(candidate.get("instagram_audio_refresh_attempts")) >= INSTAGRAM_AUDIO_REFRESH_LIMIT
+            or float(candidate.get("instagram_audio_refresh_at") or 0) > now
+            or key in state.get("originals_exclusions", {})):
+        return False
+    seen = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
+    blocked = {originals.source_key(url) for url in (
+        state.get("uploaded_urls", []) + state.get("rejected_urls", []))}
+    return bool(seen and 0 <= now - seen.timestamp() <= 48 * 3600 and key not in blocked)
+
+
+def refresh_reel_audio(candidate, state, path, deadline):
+    """One same-ID source retrieval, never manufacture or borrow an audio track."""
+    key = telegram.source_id(candidate)
+    candidate["instagram_audio_refresh_attempts"] = safe_int(candidate.get("instagram_audio_refresh_attempts")) + 1
+    candidate["instagram_audio_refresh_at"] = time.time() + INSTAGRAM_AUDIO_REFRESH_DELAY
+    telegram.checkpoint(state, save_state)
+    reel_url = f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/"
+    for fresh in fetch_instagram_reels(state, originals_review=True, refresh_url=reel_url):
+        if (telegram.source_id(fresh) != key or not originals.official_reel(fresh)
+                or originals.review_prohibited(fresh) or not fresh.get("mp4_url")
+                or fresh["mp4_url"] in state.get("seen_mp4s", [])):
+            continue
+        # Start with the fresh rendition only; never fall back to the known bad bytes.
+        current = {**fresh, "download_failures": 0, "alternate_mp4_url": ""}
+        downloaded = download_candidate(current, path, state, deadline)
+        if not downloaded:
+            print("[TELEGRAM-AUDIO] instagram refresh download_failed.")
+            return "", None
+        return downloaded, current
+    print("[TELEGRAM-AUDIO] instagram refresh source_unavailable_or_ineligible.")
+    return "", None
+
 def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False):
     items = telegram.review_state(state)["items"]
     sent = 0
     trusted_staged = 0
     extended_used = False
+    audio_refresh_used = False
     def review_order(item):
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
         record = items.get(telegram.source_id(item), {})
@@ -2397,6 +2478,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         key = telegram.source_id(candidate)
         record = items.get(key)
         exact_recheck = can_recheck_exact_review(candidate, record, time.time())
+        audio_refresh = can_refresh_reel_audio(candidate, record, state, time.time())
         manual_revision = bool(record and record.get("request_message_id")
                                and record["status"] in {"file_changed", "waiting"}
                                and key.startswith("footballi:"))
@@ -2405,18 +2487,22 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                                 and candidate.get("source") == "footballi_web")
         revision_screened = (changed_revision and
                              candidate.get("telegram_screening_generation") == record["generation"])
-        if (not key or (not manual_revision and (originals.prohibited(candidate)
+        if (not key or (not manual_revision and (originals.review_prohibited(candidate)
                 or candidate.get("originals_decision") != "editorial_approval_missing"))
                 or (((not exact_recheck and not changed_revision) or revision_screened)
-                    and candidate.get("telegram_screening") in {
+                    and not audio_refresh and candidate.get("telegram_screening") in {
                     "quality_or_format_rejected", "exact_media_recheck", "missing_audio", "silent_audio"})
+                or (not audio_refresh and originals.official_reel(candidate)
+                    and candidate.get("telegram_screening") == "audio_probe_failed")
                 or float(candidate.get("next_media_attempt") or 0) > time.time()):
             continue
         if key.startswith("instagram:"):
             owner = (candidate.get("source_metadata") or {}).get("ownerUsername")
             if not isinstance(owner, str) or owner.casefold() != "footballiapp":
                 continue
-        episode = "" if manual_revision or telegram.preview_only() else trusted_episode(candidate, datetime.now(timezone.utc))
+        episode = "" if (manual_revision or telegram.preview_only() or audio_refresh
+                         or candidate.get("instagram_private_review_required")
+                         or (originals.official_reel(candidate) and originals.prohibited(candidate))) else trusted_episode(candidate, datetime.now(timezone.utc))
         if trusted_only and not episode:
             continue
         if not episode and sent >= MAX_TELEGRAM_PROPOSALS_PER_RUN:
@@ -2430,7 +2516,15 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         exact_retry = (candidate.get("exact_mp4") and candidate.get("source") == "footballi_web"
                        and safe_int(candidate.get("download_failures"))
                        and originals.editorial_review_topic(candidate))
-        if exact_recheck or exact_retry or changed_revision:
+        fresh_reel = None
+        if audio_refresh:
+            if audio_refresh_used or deadline - time.monotonic() < 255:
+                continue
+            audio_refresh_used = True
+            downloaded, fresh_reel = refresh_reel_audio(candidate, state, path, deadline)
+            if not downloaded:
+                continue
+        elif exact_recheck or exact_retry or changed_revision:
             if extended_used:
                 continue
             extended_used = True
@@ -2473,16 +2567,31 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             continue
         audio_issue, _ = media_utils.inspect_audio_file(path)
         if audio_issue:
-            if audio_issue == "audio_probe_failed":
+            print(f"[TELEGRAM-AUDIO] source={'instagram' if originals.official_reel(candidate) else 'other'} result={audio_issue}.")
+            if originals.official_reel(candidate):
+                candidate["telegram_screening"] = audio_issue
+                candidate.setdefault("instagram_audio_refresh_at", time.time() + 30 * 60)
+                telegram.checkpoint(state, save_state)
+            elif audio_issue == "audio_probe_failed":
                 retain_media_retry(candidate, state, audio_issue, priority=False)
             else:
                 candidate["telegram_screening"] = audio_issue
                 if changed_revision:
                     candidate["telegram_screening_generation"] = record["generation"]
             continue
+        if fresh_reel is not None:
+            # Recovered media and its authoritative caption travel together.
+            for field in ("mp4_url", "title", "description", "source_metadata", "poster_url", "instagram_raw_caption"):
+                if field in fresh_reel:
+                    candidate[field] = fresh_reel[field]
+                elif field == "instagram_raw_caption":
+                    candidate.pop(field, None)
+            print("[TELEGRAM-AUDIO] instagram refresh decoded_signal_ok.")
         topic = short_caption_packaging(candidate)[0] if short and not episode and not manual_revision else ""
         title = format_upload_title(candidate["title"], candidate, episode, short_topic=topic)
-        if not manual_revision and originals.prohibited(candidate, downloaded, title):
+        hold = (originals.review_prohibited(candidate, downloaded, {"title": title})
+                if originals.official_reel(candidate) else originals.prohibited(candidate, downloaded, title))
+        if not manual_revision and hold:
             continue
         if episode:
             evidence = "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد."
