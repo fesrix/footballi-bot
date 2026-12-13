@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import comment_manager as cm
 from test_comment_manager import YouTube
+from test_comment_recovery import payload
 
 
 def decision(reply="", *, anchor="", tone="LITERAL", fact_id="", action="REPLY"):
@@ -49,15 +50,16 @@ class ConversationalCommentStyleTests(unittest.TestCase):
                     prompts = []
                     def fake_post(url, **kwargs):
                         body = kwargs["json"]
+                        index = payload(kwargs)[0]["index"]
                         if "systemInstruction" in body:
                             prompts.append(body["systemInstruction"]["parts"][0]["text"])
                             if fallback:
                                 return SimpleNamespace(status_code=503)
                             return SimpleNamespace(status_code=200, json=lambda: {"candidates":[
-                                {"content":{"parts":[{"text":json.dumps({"0":response}, ensure_ascii=False)}]}}]})
+                                {"content":{"parts":[{"text":json.dumps({index:response}, ensure_ascii=False)}]}}]})
                         prompts.append(body["messages"][0]["content"])
                         return SimpleNamespace(status_code=200, json=lambda: {"choices":[
-                            {"message":{"content":json.dumps({"0":response}, ensure_ascii=False)}}]})
+                            {"message":{"content":json.dumps({index:response}, ensure_ascii=False)}}]})
                     with patch.object(cm, "save_history"), \
                          patch.dict("os.environ", {"GEMINI_API_KEY":"fixture","ARVAN_API_KEY":"fixture"}), \
                          patch.object(cm.requests, "post", side_effect=fake_post), \
