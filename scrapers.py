@@ -6,6 +6,7 @@ import time
 import shutil
 import inspect
 import hashlib
+import instagram_cover
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 import requests
@@ -1043,6 +1044,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 ) if key in item},
                 "mp4_url": video_url,
                 "poster_url": item.get("displayUrl", ""),
+                **({"instagram_cover": cover} if (cover := instagram_cover.capture(item, reel_url)) else {}),
                 "site_views": int(item.get("videoPlayCount") or item.get("likesCount") or 0),
                 "source": "instagram",
                 "source_url": reel_url,
