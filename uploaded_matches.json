@@ -71380,7 +71380,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "خلیل زاده: مقصر کمیته انضباطی است!",
       "priority_summary": false,
@@ -71409,7 +71409,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T19:54:03.843124+00:00",
+    "finished_at": "2026-12-13T23:24:37.104915+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -71440,6 +71440,14 @@
         "quality_or_format_rejected": 376,
         "missing_audio": 7
       }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 11,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797190292.227381,
@@ -71730,23 +71738,15 @@
         "reason": "FAMILY_ABUSE",
         "reply": ""
       },
-      "UgznpkaWggJbmgwbodF4AaABAg": {
-        "parent": "UgznpkaWggJbmgwbodF4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "abd7cb4ecc88cb8e928eb0615b4c9dcfe73bc9db83869838be44465241a40eee",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797191521.15862
-      },
-      "UgwUdJ1juXbPUx2joZt4AaABAg.AeLFMo7J6PSAeMmhmr9fDs": {
-        "parent": "UgwUdJ1juXbPUx2joZt4AaABAg",
-        "video": "92E6pAchUBg",
-        "hash": "5d40c219a4b936c1a3e5eac3e94dc16b8eea6bbd6ff2dec14ae18d1a7fe03286",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797191521.4893365
+      "Ugz4YqU7IvBw81r5u9B4AaABAg": {
+        "parent": "Ugz4YqU7IvBw81r5u9B4AaABAg",
+        "video": "hE4IZs6HLDQ",
+        "hash": "9864cba76ad788b872c4642a677ba25abea727b565dc6463844463bb72ba64b1",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "SEXUAL_ABUSE",
+        "reply": ""
       }
     },
     "records": {
@@ -96564,42 +96564,105 @@
         "reviewed_at": 1797190321,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgznpkaWggJbmgwbodF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "abd7cb4ecc88cb8e928eb0615b4c9dcfe73bc9db83869838be44465241a40eee",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwUdJ1juXbPUx2joZt4AaABAg.AeLFMo7J6PSAeMmhmr9fDs": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5d40c219a4b936c1a3e5eac3e94dc16b8eea6bbd6ff2dec14ae18d1a7fe03286",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzfVPmB1Z5Ac7rO-t94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c90ef01181053bd1e65652b105fb8d322f6ba993235f78ec77bb666210150d30",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgygOov88hB6ALRQi_p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ec90aac77bfe3b95ebb71add8d781cd60f791a1afc72c82addc20b4ab192fdaa",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyuW9Nyjdh2R9APMGp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a283afad85f156237df2ec09719e25e8ab10b839926cbd27e4b90c3a0dd0e419",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgztuhnyNrrGX3hwbAd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "3b44161adf974f6c6f114a1516af6c32b2f69ae2c45f3519e13e20420596a702",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyylqdV-h6XSjKaNLV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ea9151a3493dbc4ee5943a1ee9f0643345fe04c1672632ea1fcc5e15219c7486",
+        "reviewed_at": 1797191689,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw3u2RoLJO4O69RF2l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3e8328ed7b815a9e94194fef90704ecade12c5e24d88869481d956f4eb7c4f5b",
+        "reviewed_at": 1797191690,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-13",
-      "read": 306,
+      "read": 316,
       "write": 2050,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 3,
+      "discovered": 7,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 2,
-      "ai_retries": 2,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 10,
+      "remaining": 9,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
-        "ai_unavailable",
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 306,
+      "read_units": 316,
       "write_units": 2050,
       "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxRVozcE5SRWw1VFZSQk1VNTZaM05OVkdNMVRucEZkMDlFVFhkTmFrbDRUVVJWTTA5RGQybFdWMlExWWtkT2VHUnFhSE5QUmxaclYwUk9ORk16YXpOTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2Mxa3pSakpQUjNjMFZsZFNXVTB6YUV4bFZHTjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5RVdYaFBWRVV4VG1wVk5VNTZVWE5OVkdNMVRtcHJORTVxUlRWTlZGVXlUbFJyTTA1RGQybFdWMlEwWW1zNE1rOUlTakphUjNCM1l6Qk9jbFJGZUUxaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RWUjZXVFJqYmxwcllXNUNlbEV5ZEUxVVJYaHZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998439,
   "footballi_recent_publications": {
@@ -126395,15 +126458,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "eBekwcNgoic": {
-      "source_id": "instagram:Dg3CpwhtfGc",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958291588_18643045855016922_390581360598560083_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MDcxODA1NTUzOTc5ODQyODE4NjQzMDQ1ODUyMDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=i6zz5C-2UJAQ7kNvwHphMJd&_nc_oc=Adrerm89CQpx3dmBkdYbEfEmlA_YNM6hfDICMPiJEDRS4XtdEHNqLwc3V3Nq2b7_5sRbWypSOZknsqs2MZMhnhig&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=2hl2-XLJM9glhtXsAg9OKw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQVjObYdlVFyVzBTR4xi8tcSuygexcBI8RstejyqeRwP0w&oe=6B24A471",
-      "sha256": "61c248b4d023ebd9ef884aba34276a3a04b7908ecbaf28eebd96f59c7f3f5692",
-      "created_at": 1797190292.2273743,
-      "checks": 2,
-      "next_check": 1797192872.3399432,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
