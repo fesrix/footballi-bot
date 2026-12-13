@@ -1141,7 +1141,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1081699,
+      "published_at": null,
+      "discovered_at": 1797116497.0689602,
+      "url": "https://footballi.net/video/1081699/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AA%D8%A7%D8%AC-%D8%B3%D8%B1-%D8%A8%D8%A7-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%BE%D9%88%D8%B1%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C",
+      "title": "گفت و گو با کارگردان مستند تاج سر با روایتی متفاوت از زنده یاد منصور پورحیدری",
+      "description": "حواشی اکران فیلم تاج سر با حضور ستارگان سرشناس فوتبال ایران را به صورت اختصاصی در فوتبالی مشاهده کنید",
+      "source_editorial_description": "حواشی اکران فیلم تاج سر با حضور ستارگان سرشناس فوتبال ایران را به صورت اختصاصی در فوتبالی مشاهده کنید",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-b330aa7e-3fe1-4256-847c-fe6e81782f3d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/aDCleaE4OZTiJO1KrQhldyAILgK6ngG9Bna2ZHiQ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081699/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AA%D8%A7%D8%AC-%D8%B3%D8%B1-%D8%A8%D8%A7-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%BE%D9%88%D8%B1%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C",
+      "source_published_at": null,
+      "source_first_seen_at": 1797116496.8760574,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797116497.0689905,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 317.94,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 317.94,
+        "packaging_prompt_version": "extractive-v1",
+        "packaging_experiment": "persian-packaging-v1",
+        "packaging_arm": "treatment",
+        "packaging_outcome": "source_fallback",
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3288,7 +3336,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081708,
+  "max_seen_video_id": 1081709,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -68129,14 +68177,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T08:34:28.744732+03:30",
+    "finished_at": "2026-12-13T05:31:26.461682+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 5,
-      "short": 5,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -68149,38 +68197,7 @@
     },
     "learning": {
       "revision": "eb43184a62c04441",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "08:34"
-    },
-    "publication_routes": {
-      "telegram_review": 10
-    },
-    "end_screen_video_ids": [
-      "kzsiAy5J1lA",
-      "aNor4Qh5uSU",
-      "WIyi-pkcnkQ",
-      "Wo-OX5BeOMs",
-      "XxX9nx2X_GY"
-    ],
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 179,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 363,
-        "missing_audio": 9
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 5,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1797138126.271827,
@@ -90994,6 +91011,7 @@
   },
   "last_successful_run_slot": 998410,
   "footballi_recent_publications": {
+    "1081709": 1797139885.6831784,
     "1081708": 1797138083.9551427,
     "1081707": 1797129085.2092383,
     "1081706": 1797127285.4134197,
@@ -91092,17 +91110,44 @@
     "1081540": 1797082285.9369571,
     "1081538": 1797082285.9369571,
     "1081537": 1797082285.9369571,
-    "1081536": 1797081133.9377139,
-    "1081535": 1797081133.9377139
+    "1081536": 1797081133.9377139
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-13T08:31:02.306620+03:30",
+    "fetched_at": "2026-12-13T09:00:53.302861+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1081709,
+      "published_at": null,
+      "discovered_at": 1797139886.461619,
+      "url": "https://footballi.net/video/1081709/تقدیر-از-تیاگو-سیلوا-در-ابتدای-دیدار-دیشب-پاری-سن-ژرمن",
+      "title": "تقدیر از تیاگو سیلوا در ابتدای دیدار دیشب پاری سن ژرمن",
+      "description": "تیاگو سیلوا، کاپیتان و مدافع پرافتخار پیشین پاری سن ژرمن، پیش از آغاز دیدار این تیم مقابل پاریس اف‌سی در ورزشگاه پارک دو پرنس مورد تقدیر قرار گرفت. این مدافع برزیلی پس از شش سال بار دیگر به خانه سابق خود بازگشت و در مراسمی احساسی، با استقبال هواداران، نمایش موزاییکی از تصویرش و دریافت یادبودی ویژه روبه‌رو شد؛ ادای احترامی به یکی از چهره‌های ماندگار تاریخ باشگاه.",
+      "source_editorial_description": "تیاگو سیلوا، کاپیتان و مدافع پرافتخار پیشین پاری سن ژرمن ، پیش از آغاز دیدار این تیم مقابل پاریس اف‌سی در ورزشگاه پارک دو پرنس مورد تقدیر قرار گرفت. این مدافع برزیلی پس از شش سال بار دیگر به خانه سابق خود بازگشت و در مراسمی احساسی، با استقبال هواداران، نمایش موزاییکی از تصویرش و دریافت یادبودی ویژه روبه‌رو شد؛ ادای احترامی به یکی از چهره‌های ماندگار تاریخ باشگاه.",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/13/tus-d45c0f18-12b1-4a1c-94e1-24275e3a0984.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/ao18AWfRwFi1k4lPCZLGgTzAtaztAlUUQfixsBrI.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081709/تقدیر-از-تیاگو-سیلوا-در-ابتدای-دیدار-دیشب-پاری-سن-ژرمن",
+      "source_published_at": null,
+      "source_first_seen_at": 1797139885.6831784,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797139886.461654,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1081708,
       "published_at": null,
@@ -91171,34 +91216,6 @@
       "is_short": true,
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "missing_audio"
-    },
-    {
-      "video_id": 1081699,
-      "published_at": null,
-      "discovered_at": 1797116497.0689602,
-      "url": "https://footballi.net/video/1081699/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AA%D8%A7%D8%AC-%D8%B3%D8%B1-%D8%A8%D8%A7-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%BE%D9%88%D8%B1%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C",
-      "title": "گفت و گو با کارگردان مستند تاج سر با روایتی متفاوت از زنده یاد منصور پورحیدری",
-      "description": "حواشی اکران فیلم تاج سر با حضور ستارگان سرشناس فوتبال ایران را به صورت اختصاصی در فوتبالی مشاهده کنید",
-      "source_editorial_description": "حواشی اکران فیلم تاج سر با حضور ستارگان سرشناس فوتبال ایران را به صورت اختصاصی در فوتبالی مشاهده کنید",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/12/tus-b330aa7e-3fe1-4256-847c-fe6e81782f3d.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/aDCleaE4OZTiJO1KrQhldyAILgK6ngG9Bna2ZHiQ.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1081699/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D8%AA%D8%A7%D8%AC-%D8%B3%D8%B1-%D8%A8%D8%A7-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D8%A7%D8%B2-%D8%B2%D9%86%D8%AF%D9%87-%DB%8C%D8%A7%D8%AF-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%BE%D9%88%D8%B1%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C",
-      "source_published_at": null,
-      "source_first_seen_at": 1797116496.8760574,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797116497.0689905,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1081696,
@@ -113563,7 +113580,7 @@
         "video_id": "vBzZnPWpSeQ"
       },
       "footballi:1081699": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "dbaff770af9a57f3ca0509944440d189",
         "generation": 1,
@@ -113579,8 +113596,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1081698": {
         "status": "published",
@@ -113792,10 +113809,7 @@
     "keyboard_codes": [
       "DBAFF770AF9A"
     ],
-    "receipts": {
-      "1639": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "1651": "تصمیم این پیشنهاد قبلاً ثبت شده است. تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
