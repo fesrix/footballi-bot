@@ -571,7 +571,15 @@ def prepare_card(item, title, media, digest, evidence, *, previous=None):
             "sha256": digest, "evidence": evidence, "card": card}
 
 
-def mark_published(item, video_id):
+def mark_published(item, video_id, *, is_short=None):
     item["status"] = "published"
     item["video_id"] = video_id
-    set_notice(item, f"منتشر شد: https://www.youtube.com/watch?v={video_id}")
+    notice = f"منتشر شد: https://www.youtube.com/watch?v={video_id}"
+    # The standard YouTube Data API cannot verify or set VOD monetization.
+    # Add only an owner action to the existing success receipt for a known
+    # long video; never claim that ads are enabled or disabled.
+    if is_short is False and isinstance(video_id, str) and re.fullmatch(r"[A-Za-z0-9_-]{1,64}", video_id):
+        notice += ("\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ "
+                   "در صورت واجد شرایط بودن، تبلیغات را فعال کن:\n"
+                   f"https://studio.youtube.com/video/{video_id}/monetization")
+    set_notice(item, notice)
