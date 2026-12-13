@@ -61,6 +61,7 @@ from source_packaging import POSHTE_KHAT_TITLE, POSHTE_KHAT_TITLE_RE
 import match_title_review
 import large_media
 import media_utils
+import instagram_cover
 import packaging_pilot
 import scrapers
 import originals_policy as originals
@@ -1368,6 +1369,9 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                     continue  # Keep the original approval/media; report missing raw text at publication.
                 return ""
             top["source_metadata"] = fresh["source_metadata"]
+            if instagram_cover.verified(fresh):
+                top["instagram_cover"] = fresh["instagram_cover"]
+                top["poster_url"] = fresh["poster_url"]
             if "instagram_raw_caption" in fresh and not isinstance(top.get("instagram_raw_caption"), str):
                 top["instagram_raw_caption"] = fresh["instagram_raw_caption"]
             candidates.insert(0, fresh["mp4_url"])
@@ -2013,6 +2017,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     source_published = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
     thumb_measurement = {"source": "not_applicable" if is_short else "unknown",
                          "outcome": "not_applicable" if is_short else "pending"}
+    cover_requested = exact_instagram and bool(instagram_cover.verified(candidate))
+    if exact_instagram:
+        thumb_measurement.update(source="instagram_original" if cover_requested else "youtube_default",
+                                 outcome="pending" if cover_requested else "missing_or_unverified_cover")
     measurement = {
         "category": cat,
         "format": fmt,
@@ -2123,6 +2131,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "topic": topic_for(candidate["title"]),
             "source_title": candidate["title"],
         }
+        if cover_requested and not instagram_cover.schedule(state, vid_id, candidate, approval_card):
+            thumb_measurement.update(source="youtube_default", outcome="cover_not_scheduled")
         tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
         day = tehran_now.date().isoformat()
         if state["daily_uploads"].get("date") != day:
@@ -2246,6 +2256,11 @@ def reconcile_telegram_uploads(state, channel_videos):
                     **item.get("pending_publication_measurement", {}),
                     "published_at": row.get("published_at"),
                 })
+                measurement = item.get("pending_publication_measurement", {}).get("thumbnail", {})
+                if (mode == INSTAGRAM_TAG_RECONCILIATION and measurement.get("source") == "instagram_original"
+                        and measurement.get("outcome") == "pending" and instagram_cover.verified(item)):
+                    state["published_metadata"][row["video_id"]]["publication_route"] = "telegram_review"
+                    instagram_cover.schedule(state, row["video_id"], item, record)
                 break
         state["pending_queue"] = [item for item in state["pending_queue"] if telegram.source_id(item) != key]
 
@@ -2798,6 +2813,12 @@ def main():
                           seen_mp4s, media_directory, deadline, priority_only=False)
             if deadline - time.monotonic() >= 60 and not platform_upload_block(state, quota_key):
                 curate_channel_playlists(youtube, state, channel_videos)
+        if youtube and not telegram.preview_only() and not platform_upload_block(state, quota_key):
+            try:
+                instagram_cover.process(youtube, state, media_directory, deadline, save_state,
+                                        lambda current: telegram.checkpoint(current, save_state))
+            except Exception as exc:
+                print(f"[IG-COVER] deferred ({type(exc).__name__}).")
 
     finished = datetime.now(ZoneInfo("Asia/Tehran"))
     if strict:
