@@ -62,6 +62,21 @@ def verified(candidate):
     return info
 
 
+def replace_from_refresh(candidate, fresh):
+    """Replace provenance as a unit; a missing or mismatched refresh clears it."""
+    same_source = telegram.source_id(candidate) == telegram.source_id(fresh)
+    info = verified(fresh) if same_source else None
+    candidate.pop("instagram_cover", None)
+    if info:
+        candidate["instagram_cover"] = dict(info)
+        candidate["poster_url"] = info["url"]
+    elif candidate.get("is_short"):
+        # No appropriate image for this Short. Never carry a prior cover
+        # forward after the source response has changed or omitted it.
+        candidate["poster_url"] = ""
+    return bool(info)
+
+
 def schedule(state, video_id, candidate, card):
     cover = verified(candidate)
     meta = state.get("published_metadata", {}).get(video_id, {})

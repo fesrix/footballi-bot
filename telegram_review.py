@@ -248,6 +248,22 @@ class TelegramReview:
 
     def register_link(self, state, link, message_id, *, force=False):
         key = originals.source_key(link) if not re.search(r"\s", link) else ""
+        if key.startswith("instagram:") and not force:
+            if preview_only():
+                return "در حالت آزمایشی دریافت لینک غیرفعال است."
+            review = review_state(state)
+            blocked = {originals.source_key(url) for url in (
+                state.get("uploaded_urls", []) + state.get("rejected_urls", []))}
+            if key in blocked or key in review["items"]:
+                return "این ویدیو قبلاً ثبت یا بررسی شده است؛ تصمیم قبلی تغییر نمی‌کند."
+            if state.get("originals_exclusions", {}).get(key) == "excluded_programme":
+                return "این برنامه قابل انتشار نیست."
+            requests = review.setdefault("link_requests", {})
+            if key in requests:
+                return "این لینک از قبل در صف بررسی است."
+            requests[key] = {"url": f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/",
+                             "message_id": message_id, "instagram_review": True}
+            return "درخواست بررسی ریل ثبت شد؛ بعد از بررسی فایل باید کارت حقوق تصویر و صدا را تأیید کنی."
         if not key.startswith("footballi:"):
             return "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی با https بفرست."
         if preview_only():
