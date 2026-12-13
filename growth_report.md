@@ -20,13 +20,13 @@
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 9 videos: Missing audio.
-- Telegram review, 365 videos: The file did not pass the video quality or format checks.
+- Telegram review, 366 videos: The file did not pass the video quality or format checks.
 - Telegram review, 180 videos: Declined during Telegram review.
 
 ### Comments
-- Found 12 new comments; reviewed 12.
+- Found 9 new comments; reviewed 12.
 - Sent 0 replies, removed 2 comments, and kept 10 without a reply.
-- 3 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
