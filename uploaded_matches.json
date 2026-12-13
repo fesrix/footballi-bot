@@ -70866,7 +70866,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T13:31:17.203286+00:00",
+    "finished_at": "2026-12-13T17:01:32.507879+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -70887,6 +70887,24 @@
     "learning": {
       "revision": "6cd4051a6b604179",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 182,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 370,
+        "missing_audio": 8
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 6,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797161488.5115,
@@ -95184,22 +95202,54 @@
         "reviewed_at": 1797166925,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyVIG4pSohYltJqSQh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "d6f0290b32dc730837503a60caa1802c069d5b4dabad9bbc9e460bbd3a2f8dcd",
+        "reviewed_at": 1797168699,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwCg4ZVVC-1arJNlq54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9b558c7e0d5d0c55d357fba929d62b266b154f4f1deda98808582f4c209640f6",
+        "reviewed_at": 1797168699,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxGBCMlt-L-5iFpOnx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a16e8c9950a55ce614fcb2ff5224527d01c6bd59b937b3a366fb9d98320337ff",
+        "reviewed_at": 1797168699,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzZShQ9-MgjaeSIP2F4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "3beb1c6309c1393b2d39c2c4e220839ed447b12b8af49c7e0ca7cc5b0f8ba9e3",
+        "reviewed_at": 1797168700,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-13",
-      "read": 188,
-      "write": 1800,
-      "moderation_write": 1750
+      "read": 197,
+      "write": 1850,
+      "moderation_write": 1800
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -95209,16 +95259,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 188,
-      "write_units": 1800,
-      "moderation_write_units": 1750
+      "read_units": 197,
+      "write_units": 1850,
+      "moderation_write_units": 1800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1RVJYcE9WRlV3VDBSSmVFOUVZM05OVkdNMVRtcGpNRTFVVFRGT1ZGRTBUV3BGTkU1NWQybFdWMlEyV2taV1ZreFRNWHBPYVRFeVpGaEdWMVpxV1hoVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2ExWldWWFJNV0UweVRGaGFNV05XV2xkT2FrWlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVFUUk5WR2N6VG5wSk0wNTZVWE5OVkdNMVRtcFZlRTFFWjNoUFJHTXpUV3BqTTA1RGQybFdWMlEyVVZkU1NGSjVNWHBoUlVwdVRVWkthRXhZU2sxTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1FscEZaRWhNV0U1dlVXMWpkMVZ0UlhSamEzZDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998426,
+  "last_successful_run_slot": 998427,
   "footballi_recent_publications": {
     "1081803": 1797168676.162223,
     "1081797": 1797168676.162223,
@@ -118457,17 +118507,19 @@
         "generation": 1,
         "sha256": "f998b1f750e6247c873d894a8c6ee56b21ed435212a683a196b99d0f341cce9c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\n34 سال از هت‌تریک توپ‌ طلا مارکو فان باستن گذشت\nhttps://footballi.net/video/1081803/34-%D8%B3%D8%A7%D9%84-%D8%A7%D8%B2-%D9%87%D8%AA-%D8%AA%D8%B1%DB%8C%DA%A9-%D8%AA%D9%88%D9%BE-%D8%B7%D9%84%D8%A7-%D9%85%D8%A7%D8%B1%DA%A9%D9%88-%D9%81%D8%A7%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%86-%DA%AF%D8%B0%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\n34 سال از هت‌تریک توپ‌ طلا مارکو فان باستن گذشت\nhttps://footballi.net/video/1081803/34-%D8%B3%D8%A7%D9%84-%D8%A7%D8%B2-%D9%87%D8%AA-%D8%AA%D8%B1%DB%8C%DA%A9-%D8%AA%D9%88%D9%BE-%D8%B7%D9%84%D8%A7-%D9%85%D8%A7%D8%B1%DA%A9%D9%88-%D9%81%D8%A7%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%86-%DA%AF%D8%B0%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 23 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1703
       }
     },
     "updated_at": 1797165051.7400866,
     "keyboard_codes": [
+      "DDF0D651A3C2",
       "B717D8BBC97B",
       "70AF2E45E4E7"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
