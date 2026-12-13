@@ -71168,7 +71168,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T17:31:19.766574+00:00",
+    "finished_at": "2026-12-13T21:02:25.134330+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -71189,6 +71189,24 @@
     "learning": {
       "revision": "6cd4051a6b604179",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 186,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 374,
+        "missing_audio": 8
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 9,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797181293.401185,
@@ -96015,20 +96033,60 @@
         "reviewed_at": 1797181309,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwZ_z0VCqekWsW9dYV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b286f9a60ccff89a2c6fc5b8b8caf833a4dd98b5c1189117c9bd6ff1d682d5bd",
+        "reviewed_at": 1797183156,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy2wInlQ4rHvLpLF9V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d5dddb60fb99af7716d0e6e15f01c031121828f3b52f7c2db01010ba43c9ccd8",
+        "reviewed_at": 1797183156,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwiosshGk7fuzNRQWt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6e0f63b6789bb2a6d5b4f7b7b056004d934360d98826b16469a3bd720357c412",
+        "reviewed_at": 1797183157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxpvdShkgAIuZQo9JJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f3705e3691cce8294a8b04daaf19da61f6751b52309b38e1329e307fa24c6515",
+        "reviewed_at": 1797183157,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyYT7FlN6Y_sCxoesF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7fcf960108cc0592112bc4911d7eeab97dcbd4eb602a9c542342a3e1e2882655",
+        "reviewed_at": 1797183157,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-13",
-      "read": 262,
+      "read": 270,
       "write": 2050,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -96042,16 +96100,16 @@
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 262,
+      "read_units": 270,
       "write_units": 2050,
       "moderation_write_units": 2000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1VVozaE5lbFV4VGtSRk0wMUVRWE5OVkdNMVRtcGpNVTlFUlhwT1ZGVXdUVlJqZDAxRGQybFdWMlExWkhreGQxUnNRWGxSVjJzeFYyeHdObU16UVhoVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc00weFlRazlWUkVwQ1lWUldZVmR1Y0hwalJFWkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1RWF6Qk5SRWt4VGxSWmVrNXFhM05OVkdNMVRtcFZNRTlVVVhkTmFsVXhUbXBOTWs5VGQybFdWMlF6V1c1V2EyUnRSbkJXU0ZKbVVYcG9NMk5zT1U5a1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2FXUlhVakpaVjJ4VlpFWTVSRTlJWkhsWU1EVXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998434,
+  "last_successful_run_slot": 998435,
   "footballi_recent_publications": {
     "1081870": 1797183078.8632104,
     "1081869": 1797183078.8632104,
@@ -119634,14 +119692,17 @@
         "generation": 1,
         "sha256": "27cde254c978ec7471009df44e7af0fa91926b874873921e686f191e0e23d8e9",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nرحمتی: تجربه آسیایی بازیکنان در بازی فردا به ما کمک می‌کند\nhttps://footballi.net/video/1081868/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%87-%D9%85%D8%A7-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 416 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nرحمتی: تجربه آسیایی بازیکنان در بازی فردا به ما کمک می‌کند\nhttps://footballi.net/video/1081868/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%87-%D9%85%D8%A7-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 416 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1731
       }
     },
     "updated_at": 1797181253.4830043,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B8E739B4A25B"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -121238,7 +121299,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-13",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 318,
       "unclassified": 8,
       "ambiguous": 36,
@@ -125367,7 +125428,7 @@
       },
       "wdKJgPLHEI4": {
         "title": "بازی فجرسپاسی شیراز و تراکتور از دریچه دوربین باشگاه فجرسپاسی",
-        "published_at": "2026-12-13T17:01:31Z",
+        "published_at": "2026-12-13T17:01:52Z",
         "generation": 2,
         "signature": "8422c0cbbf439767cabfc8cd6b0282f9c180ab1072c4b3ca0b618c241894c7f5",
         "checked_day": "2026-12-13",
