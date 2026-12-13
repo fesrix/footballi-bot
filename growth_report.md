@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-12 → 2026-12-10
-- Tracked videos: 358
+- Tracked videos: 359
 - Queue size: 0
-- Uploads today: 15
+- Uploads today: 18
 
 ## This run at a glance
 
@@ -15,17 +15,17 @@
 
 ### Videos
 - Found 7 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 3 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 4 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 8 videos: Missing audio.
-- Telegram review, 371 videos: The file did not pass the video quality or format checks.
-- Telegram review, 185 videos: Declined during Telegram review.
+- Telegram review, 372 videos: The file did not pass the video quality or format checks.
+- Telegram review, 186 videos: Declined during Telegram review.
 
 ### Comments
-- Found 14 new comments; reviewed 14.
-- Sent 0 replies, removed 1 comments, and kept 13 without a reply.
+- Found 8 new comments; reviewed 8.
+- Sent 0 replies, removed 2 comments, and kept 6 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -37,17 +37,19 @@
 | SUMMARY | 19 | 43987 | 158022.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3817 | 10520.0 | 12 |
-| POSHTE_KHAT | 8 | 3756 | 9216.0 | 10 |
+| POSHTE_KHAT | 9 | 3756 | 9216.0 | 10 |
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 6; Shorts: 8; priority uploads: 1.
+- Regular long videos: 9; Shorts: 8; priority uploads: 1.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open YvGYbu1rKUI in Studio](https://studio.youtube.com/video/YvGYbu1rKUI/editor)
+- [Open qG3QF-uO8Qo in Studio](https://studio.youtube.com/video/qG3QF-uO8Qo/editor)
+- [Open C2MzAm-i7Ok in Studio](https://studio.youtube.com/video/C2MzAm-i7Ok/editor)
+- [Open VDqJrH8IKjE in Studio](https://studio.youtube.com/video/VDqJrH8IKjE/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -59,11 +61,11 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 118 mature samples, preferred Tehran times: 17:00
 - short: 82 mature samples, preferred Tehran times: 11:30, 19:00
-- Published at 18:33 Tehran | Title style: default | Queue factor: 1
+- Published at 19:02 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-13
-- Public uploads indexed: 314 | Awaiting classification: 7 | Reviewed against archive decisions: 147 | Ambiguous: 36 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-13
+- Public uploads indexed: 317 | Awaiting classification: 7 | Reviewed against archive decisions: 147 | Ambiguous: 36 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 6 archive, 5 new

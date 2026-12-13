@@ -71062,7 +71062,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T15:31:32.459364+00:00",
+    "finished_at": "2026-12-13T19:03:24.322626+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -71094,7 +71094,25 @@
       "qG3QF-uO8Qo",
       "C2MzAm-i7Ok",
       "VDqJrH8IKjE"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 186,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 372,
+        "missing_audio": 8
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 9,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1797161488.5115,
   "learning": {
@@ -95679,41 +95697,105 @@
         "reviewed_at": 1797174285,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz4ovkEM0f9aD5LufV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "6a6085a0cf658b7956a1d7fcb8a27f9e8510f9e6d4fc26fbdf59a1d4ababfc5c",
+        "reviewed_at": 1797176009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwRoiBineLpeeuPipp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "41da567987570935c117f95866e2cba2a8852f8869d641125e989201d338fd4f",
+        "reviewed_at": 1797176009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxCZzH31GAwivefXTB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7bdcfae3d1c04641f39389062c373e4383441e2272394b7ec871cdd3ad3691d4",
+        "reviewed_at": 1797176009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxJWHUmH0sb410srAN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "29114ee8c036cff31a4c62d409986167aa6e22b520f677b75ecda7d15783c5d2",
+        "reviewed_at": 1797176009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgweNg5CNdLH8UXIL494AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4de04ae0a64e92ed1e1ee28b967b26a8e364a2b8e55d62ccae6e2baaa4e250b8",
+        "reviewed_at": 1797176009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw8w5mky0IQaKFJZjh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "16a86fe0581ea8eaa8b610bde3c06785a5c6fa572245b66a546a10e027e38b59",
+        "reviewed_at": 1797176009,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx7QsFKF8USmu-s1BN4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "d568953dc2595d223b66b6ce1898b93e0f0cfa7f108b0037e47dfd77cb4c498a",
+        "reviewed_at": 1797176010,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgznQZdCKUJtnLgyrDZ4AaABAg": {
+        "status": "deleted",
+        "reason": "POLITICAL_SLOGAN",
+        "hash": "4bcdd3da33ba48661dcba5aba2f5103ea5a8b694cd29b713a11a74ada8bb40ea",
+        "reviewed_at": 1797176011,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-13",
-      "read": 226,
-      "write": 1950,
-      "moderation_write": 1900
+      "read": 236,
+      "write": 2050,
+      "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 14,
-      "reviewed": 14,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 13,
+      "reviewed_no_reply": 6,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 226,
-      "write_units": 1950,
-      "moderation_write_units": 1900
+      "read_units": 236,
+      "write_units": 2050,
+      "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5VVRUTk5hbU42VDBSck1FMUVZM05OVkdNMVRucEJOVTE2WTNsT2VrMDBUMVJSZDA1NWQybFdWMlExVkZWck1GcEZOWFJPVmxaMVlsZHZORlo2UVhsalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RsTlVVbXRVYlRBeFZsYzFkR0ZxYUZoTlJFcDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998430,
+  "last_successful_run_slot": 998431,
   "footballi_recent_publications": {
     "1081839": 1797175889.5491817,
     "1081838": 1797175889.5491817,
@@ -119179,19 +119261,17 @@
         "generation": 1,
         "sha256": "77643582cfe545ca09dba07a00666040d3bb688dd8651267472cb2bfcca4e0b2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبازی فجرسپاسی شیراز و تراکتور از دریچه دوربین باشگاه فجرسپاسی\nhttps://footballi.net/video/1081833/%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%DA%86%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 73 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبازی فجرسپاسی شیراز و تراکتور از دریچه دوربین باشگاه فجرسپاسی\nhttps://footballi.net/video/1081833/%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%DA%86%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 73 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1726
       }
     },
     "updated_at": 1797175850.2508535,
     "keyboard_codes": [
-      "A553065629C1",
-      "8F382C6E4C58",
-      "9B814ECDB3AB",
-      "26078848B910"
+      "FF311D8418A8"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -120771,7 +120851,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 27
+      "classified_attempts": 30
     },
     "weekly": {
       "since": "2026-12-07",
@@ -120781,8 +120861,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-13",
-      "status": "invalid_classifications",
-      "scanned": 314,
+      "status": "ready",
+      "scanned": 317,
       "unclassified": 7,
       "ambiguous": 36,
       "ambiguous_examples": [
@@ -124868,12 +124948,45 @@
         "invalid_attempts": 1
       },
       "YvGYbu1rKUI": {
-        "title": "پشت خط/ پرسپولیس محروم می‌شود؟ براتی پاسخ می‌دهد",
+        "title": "پُشتِ خَط/ پرسپولیس محروم می‌شود؟ براتی پاسخ می‌دهد",
         "published_at": "2026-12-13T15:04:07Z",
         "generation": 2,
         "signature": "42afb4c92f1d1204c1b9ea27c3b9f0d561044ae5404c77cf78f8d0d9575d5afc",
         "checked_day": "2026-12-13",
         "invalid_attempts": 1
+      },
+      "VDqJrH8IKjE": {
+        "title": "جعفری: مجری تلویزیون چطور توانست چنین حرف‌هایی را بزند؟",
+        "published_at": "2026-12-13T15:33:20Z",
+        "generation": 2,
+        "signature": "944a8b58a3eed4438760930495d65f39289b609600984c8819bf6a1f3fcf4cf0",
+        "checked_day": "2026-12-13",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "C2MzAm-i7Ok": {
+        "title": "مومنی: تعطیلات نیم‌ فصل در تقویم فیفا نیست",
+        "published_at": "2026-12-13T15:32:53Z",
+        "generation": 2,
+        "signature": "3b4b0dcc73d20fef1d4a7ad66d952e74f80f92711707b6851ba22de0fc2af75f",
+        "checked_day": "2026-12-13",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "qG3QF-uO8Qo": {
+        "title": "گفت‌و‌گو با کارگردان مستند خاتون، روایت‌گر زندگی مرضیه جعفری",
+        "published_at": "2026-12-13T15:32:24Z",
+        "generation": 2,
+        "signature": "fe480893c17fb23cae6ab5c89c514512a4d4262d067a957ce4f9b5b0b755acce",
+        "checked_day": "2026-12-13",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
