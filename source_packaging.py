@@ -532,6 +532,58 @@ def independent_event_title(passage):
     return first
 
 
+# Literal structures in editorial captions, independent of clubs or people.
+_SHORT_EXPLICIT_CLAIM = re.compile(
+    r"(?P<actor>[آ-ی‌]+(?: [آ-ی‌]+){0,3}) در (?:نشست خبری|کنفرانس خبری|مصاحبه|گفت[‌ ]?و[‌ ]?گو) "
+    r"[^،.!؟?]{1,70}? مدعی (?:شد|است) که (?P<claim>[^.!؟?]+)[.!]?$"
+)
+_SHORT_FIXTURE_PLAN = re.compile(
+    r"تیمش با (?:(?:یک )?برنامه(?: [آ-ی‌]+){0,2}) به مصاف (?P<team>[آ-ی‌]+(?: [آ-ی‌]+){0,4}) خواهد رفت"
+)
+_SHORT_EDITORIAL_PRAISE = re.compile(
+    r"(?P<actor>[آ-ی‌]+(?: [آ-ی‌]+){0,3}) در (?:مصاحبه|گفت[‌ ]?و[‌ ]?گو)[‌ ]?ای "
+    r"که با [آ-ی‌ ]{1,35} داشت[،,] پشت (?P<person>[آ-ی‌]+(?: [آ-ی‌]+){1,3}) درآمد "
+    r"و (?:(?:حسابی|بسیار|زیاد) )?از او تمجید کرد"
+)
+_SHORT_SHARED_IMAGE = re.compile(
+    r"(?:تصویر|عکس|تصویری|عکسی) منتشر شد که (?P<frame>(?:قاب|تصویر|عکس|نمای) (?:مشترک|دسته[‌ ]جمعی) [آ-ی‌]+(?: [آ-ی‌]+){1,5}) بود"
+)
+_SHORT_HARD_CORRECTION = re.compile(
+    r"تکذیب|تصحیح|منظور|شوخی|طنز|نادرست|اشتباه(?: بود| است)|برخلاف|دروغ|شایع|گمانه|ت[أا]یید نشد"
+)
+
+
+def _short_editorial_events(passage, caption):
+    # Derive only complete, bounded events from a plain editorial segment.
+    # Do not interpret dialogue, an unsupported tag, ambiguity or a correction.
+    if _SHORT_HARD_CORRECTION.search(caption) or re.search(r"[«»\"“”؟?]", passage):
+        return []
+    output = []
+    if claim := _SHORT_EXPLICIT_CLAIM.fullmatch(passage):
+        if plan := _SHORT_FIXTURE_PLAN.fullmatch(claim["claim"].rstrip(".!")):
+            actor, team = claim["actor"], plan["team"]
+            if not _short_scope_risk(actor) and _short_topic_phrase(team):
+                output.append(f"ادعای {actor} درباره برنامه تیمش برای بازی با {team}")
+    for sentence in _SENTENCE.split(passage):
+        if praise := _SHORT_EDITORIAL_PRAISE.fullmatch(sentence.rstrip(".!")):
+            actor, person = praise["actor"], praise["person"]
+            if not _short_scope_risk(actor + " " + person) and " و " not in actor + " " + person:
+                output.append(f"تمجید {actor} از {person}")
+    # Another editorial paragraph can explicitly describe a separate visual
+    # moment. Name that image without adopting or shortening any quoted claim.
+    for block in re.split(r"\r?\n[ \t]*\r?\n", caption):
+        for line in description_lines(block):
+            for sentence in _SENTENCE.split(line):
+                if image := _SHORT_SHARED_IMAGE.search(sentence.rstrip(".!")):
+                    prefix = sentence[:image.start()]
+                    frame = image["frame"]
+                    if (not re.search(r"[«»\"“”؟?]|به نقل|ادعا|مدعی|احتمال|شاید|اگر|نمی[‌ ]|\b(?:من|ما|تو|شما|گفت|گوید)\b", sentence)
+                            and (not prefix or re.fullmatch(r"(?:اما )?(?:در حاشیه|پس از|بعد از|پیش از|در پایان) [آ-ی‌ ]{1,55}[،,] ", prefix))
+                            and _short_topic_phrase(frame)):
+                        output.append(frame)
+    return output
+
+
 def short_caption_title_evidence(title, caption):
     """Return complete editorial evidence and independent, safe title choices.
 
@@ -549,6 +601,7 @@ def short_caption_title_evidence(title, caption):
     # A source-verified start anchor is needed; an arbitrary hashtag elsewhere
     # in the sentence is not evidence of a speaker or agent.
     candidates = [event] if (event := independent_event_title(passage)) else []
+    candidates.extend(_short_editorial_events(passage, caption))
     if actor and narrative and passage.startswith(actor + " "):
         tail = passage[len(actor):].strip().rstrip(".!")
         if claim := re.match(r"مدعی (?:است|شد) که (?P<claim>.+)$", tail):

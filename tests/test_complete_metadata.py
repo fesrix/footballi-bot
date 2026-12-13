@@ -107,12 +107,12 @@ class CompleteMetadataTests(unittest.TestCase):
                          "نوید نمونه درباره برنامه آماده‌سازی تیم سپیدار توضیح داد")
 
     def upload(self, title, description, *, malformed=None, provider=True, draft=None, reply=None, written=None,
-               review_title=None):
+               review_title=None, source_url=SOURCE):
         youtube = Mock()
         insert = youtube.videos.return_value.insert
         insert.return_value.next_chunk.return_value = None, {"id": "local-fixture"}
         payload = b"exact instagram fixture"
-        item = {"url": SOURCE, "title": title, "description": description, "mp4_url": "local.mp4",
+        item = {"url": source_url, "title": title, "description": description, "mp4_url": "local.mp4",
                 "source": "instagram", "source_metadata": {"ownerUsername": "footballiapp"},
                 "instagram_raw_caption": description, "learning_factor": 1}
         card = owner_card(item, hashlib.sha256(payload).hexdigest())
@@ -120,7 +120,7 @@ class CompleteMetadataTests(unittest.TestCase):
             lines = card["card"].splitlines()
             lines[1] = review_title
             card["card"] = "\n".join(lines)
-        state = {"telegram_review": {"items": {"instagram:DemoReel001": card}}, "pending_queue": [item],
+        state = {"telegram_review": {"items": {uploader.telegram.source_id(item): card}}, "pending_queue": [item],
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
         response = Mock(status_code=200)
@@ -331,6 +331,71 @@ class CompleteMetadataTests(unittest.TestCase):
                         self.assertEqual(offered["title_source_fact"], raw)
                         self.assertEqual(offered["titles"][0], expected)
                     verify.assert_called_once()
+
+    def test_actual_approved_instagram_short_titles_recover_concrete_events(self):
+        # Exact source title/captions from run 49069431189; the YouTube
+        # transport and model calls are mocked, not the packaging gate.
+        cases = (('Dg3UlXpTwBV',
+          'یکی از نکات قابل توجه در دیدار استقلال و شمس آذر، رویارویی خانوادگی بود که طی آن '
+          'برادران حردانی برابر هم به میدان رفتند. صالح که بازوبند استقلال را بر بازو بسته بود، '
+          'مقابل برادرش، صابر، بازی کرد که به عنوان مدافع شمس آذر بازی کرد.',
+          '.\n'
+          '✍️یکی از نکات قابل توجه در دیدار استقلال و شمس آذر، رویارویی خانوادگی بود که طی آن '
+          'برادران حردانی برابر هم به میدان رفتند. صالح که بازوبند استقلال را بر بازو بسته بود، '
+          'مقابل برادرش، صابر، بازی کرد که به عنوان مدافع شمس آذر بازی کرد.\n'
+          '\n'
+          '💬اما در حاشیه این بازی، تصویری منتشر شد که قاب مشترک سه برادر حردانی بود. سامین '
+          'حردانی برادر سوم این خانواده، در کنار دو برادر فوتبالی\u200cاش حضور داشت تا این قاب '
+          'زیبا در ورزشگاه شهدای شهر قدس شکل بگیرد.\n'
+          '\n'
+          '#صالح_حردانی #صابر_حردانی #استقلال',
+          'قاب مشترک سه برادر حردانی'),
+         ('Dg3E6nlt1cr',
+          'سرمربی فجر در نشست خبری بعد از بازی با تراکتور مدعی شد که تیمش با یک برنامه خوب به '
+          'مصاف استقلال خواهد رفت.',
+          '.\n'
+          '✍️سرمربی فجر در نشست خبری بعد از بازی با تراکتور مدعی شد که تیمش با یک برنامه خوب به '
+          'مصاف استقلال خواهد رفت. \n'
+          '\n'
+          '#استقلال #فجر_شهید_سپاسی',
+          'ادعای سرمربی فجر درباره برنامه تیمش برای بازی با استقلال'),
+         ('Dg3Udwfz3BW',
+          'آسانی در مصاحبه\u200cای که با خبرنگاران داشت، پشت سعید سحرخیزان درآمد و حسابی از او '
+          'تمجید کرد. در پایانن بازی هم سحرخیزان و آسانی جلسه سرپایی گذاشتند.',
+          '.\n'
+          '📝آسانی در مصاحبه\u200cای که با خبرنگاران داشت، پشت سعید سحرخیزان درآمد و حسابی از او '
+          'تمجید کرد. در پایانن بازی هم سحرخیزان و آسانی جلسه سرپایی گذاشتند. \n'
+          '\n'
+          '#استقلال#یاسر_آسانی',
+          'تمجید آسانی از سعید سحرخیزان'))
+        for shortcode, source_title, caption, expected in cases:
+            for provider, reply in ((True, None), (True, {"refusal": "malformed fixture"}), (False, None)):
+                with self.subTest(expected=expected, provider=provider, reply=reply):
+                    published, insert, card, request, verify = self.upload(
+                        source_title, caption, provider=provider, reply=reply,
+                        review_title="ویدیوی فوتبالی", source_url=f"https://www.instagram.com/p/{shortcode}/",
+                    )
+                    self.assertTrue(published)
+                    snippet = insert.call_args.kwargs["body"]["snippet"]
+                    self.assertEqual(snippet["title"], expected)
+                    self.assertLessEqual(len(snippet["title"]), 100)
+                    self.assertEqual(snippet["description"], caption)
+                    self.assertIn(uploader.instagram_reconciliation_tag(card), snippet["tags"])
+                    verify.assert_called_once()
+                    if provider:
+                        parsed = json.loads(request.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])
+                        self.assertEqual(parsed["titles"][0], expected)
+
+    def test_new_visual_extraction_refuses_conditional_corrected_or_quoted_events(self):
+        for suffix in (
+            "اگر او می‌آمد، تصویری منتشر شد که قاب مشترک سه برادر نمونه بود.",
+            "او گفت: «تصویری منتشر شد که قاب مشترک سه برادر نمونه بود.»",
+            "تصویری منتشر شد که قاب مشترک سه برادر نمونه بود. بعداً خبر را تکذیب کرد.",
+        ):
+            with self.subTest(suffix=suffix):
+                lead = "در جریان دیدار استقلال با تیم منطقه، بازیکنان حاضر در سالن مرکزی برای برنامه آماده‌سازی تیم به میدان رفتند."
+                evidence = packaging.short_caption_title_evidence(lead, lead + "\n\n" + suffix)
+                self.assertNotEqual(evidence.get("tier"), "event")
 
     def test_event_tier_does_not_guess_agent_or_convert_qualified_claim(self):
         cases = (
