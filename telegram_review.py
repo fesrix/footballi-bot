@@ -6,13 +6,67 @@ import re
 import subprocess
 import time
 from datetime import datetime, timezone
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin
 
 import requests
 
 import originals_policy as originals
 
 KEYBOARD_REVIEW_ROWS = 12
+
+
+INSTAGRAM_HOSTS = {"instagram.com", "www.instagram.com"}
+SHARE_PATH = re.compile(r"/share/(?:(?:reel|p)/)?[A-Za-z0-9_-]{1,128}/?")
+SHARE_REDIRECTS = 3
+SHARE_REQUESTS_PER_POLL = 2
+
+
+def instagram_link_kind(link):
+    if not isinstance(link, str) or len(link) > 2048 or re.search(r"[\s\x00-\x1f\x7f\\]", link):
+        return ""
+    try:
+        parsed = urlsplit(link)
+    except ValueError:
+        return ""
+    if parsed.scheme != "https" or parsed.netloc not in INSTAGRAM_HOSTS:
+        return ""
+    if originals.source_key(link).startswith("instagram:"):
+        return "canonical"
+    return "share" if SHARE_PATH.fullmatch(parsed.path) else ""
+
+
+def resolve_instagram_share(link):
+    """Resolve only public, same-host HTTPS Share redirects, with no cookie or credential reuse."""
+    if instagram_link_kind(link) != "share":
+        return ""
+    current = urlsplit(link)._replace(query="", fragment="").geturl()
+    visited = set()
+    for _ in range(SHARE_REDIRECTS):
+        if current in visited:
+            break
+        visited.add(current)
+        try:
+            # A new session for each hop prevents forwarding Set-Cookie values
+            # and disabling trust_env avoids netrc or proxy credentials.
+            with requests.Session() as session:
+                session.trust_env = False
+                with session.get(current, stream=True, allow_redirects=False, timeout=(2, 3)) as response:
+                    if response.status_code not in {301, 302, 303, 307, 308}:
+                        break
+                    target = response.headers.get("Location")
+            if not isinstance(target, str) or re.search(r"[\s\x00-\x1f\x7f\\]", target):
+                break
+            target = urljoin(current, target)
+            kind = instagram_link_kind(target)
+            if kind == "canonical":
+                key = originals.source_key(target)
+                return f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/"
+            if kind != "share":
+                break
+            current = urlsplit(target)._replace(query="", fragment="").geturl()
+        except (requests.RequestException, ValueError):
+            break
+    return ""
 
 
 def preview_only():
@@ -203,6 +257,7 @@ class TelegramReview:
         waiting_before = {key for key, item in review["items"].items()
                           if item["status"] == "waiting"}
         callbacks = []
+        share_requests = 0
         for update in sorted(updates, key=lambda value: value["update_id"]):
             callback = update.get("callback_query")
             if callback:
@@ -219,13 +274,20 @@ class TelegramReview:
                               if len(items) == 1 and items[0].get("message_id")
                               else "این پیشنهاد پیدا نشد یا منقضی شده است.")
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
-                elif content.startswith("/force "):
-                    link = content.removeprefix("/force ").strip()
+                elif content == "/force" or content.startswith("/force "):
+                    link = content.removeprefix("/force").strip()
                     result = self.register_link(state, link, message["message_id"], force=True)
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
                 elif content.startswith(("/upload", "https://", "http://")):
-                    link = content.removeprefix("/upload ").strip()
-                    result = self.register_link(state, link, message["message_id"])
+                    link = content.removeprefix("/upload").strip()
+                    if instagram_link_kind(link) == "share":
+                        if share_requests >= SHARE_REQUESTS_PER_POLL:
+                            result = "برای بررسی لینک‌های بیشتر، هر بار یک لینک مستقیم ریل بفرست."
+                        else:
+                            share_requests += 1
+                            result = self.register_link(state, link, message["message_id"])
+                    else:
+                        result = self.register_link(state, link, message["message_id"])
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
         decided_count = sum(review["items"].get(key, {}).get("status") in {"approved", "rejected"}
                             for key in waiting_before)
@@ -247,8 +309,19 @@ class TelegramReview:
         return sender.get("id") == self.owner and chat.get("id") == self.owner and chat.get("type") == "private"
 
     def register_link(self, state, link, message_id, *, force=False):
-        key = originals.source_key(link) if not re.search(r"\s", link) else ""
-        if key.startswith("instagram:") and not force:
+        if not link or re.search(r"\s", link):
+            return "در هر پیام فقط یک لینک مستقیم با https بفرست."
+        kind = instagram_link_kind(link)
+        if force and kind:
+            return "فرمان /force برای اینستاگرام مجاز نیست؛ لینک ریل را بدون این فرمان بفرست تا کارت بررسی صادر شود."
+        if kind == "share":
+            if preview_only():
+                return "در حالت آزمایشی دریافت لینک غیرفعال است."
+            link = resolve_instagram_share(link)
+            if not link:
+                return "لینک Share باز نشد؛ خود ریل را باز کن و لینک مستقیم instagram.com/reel/... را بفرست."
+        key = originals.source_key(link)
+        if key.startswith("instagram:") and not force and instagram_link_kind(link) == "canonical":
             if preview_only():
                 return "در حالت آزمایشی دریافت لینک غیرفعال است."
             review = review_state(state)
@@ -265,7 +338,7 @@ class TelegramReview:
                              "message_id": message_id, "instagram_review": True}
             return "درخواست بررسی ریل ثبت شد؛ بعد از بررسی فایل باید کارت حقوق تصویر و صدا را تأیید کنی."
         if not key.startswith("footballi:"):
-            return "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی با https بفرست."
+            return "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی یا لینک reel/p/share اینستاگرام با https بفرست."
         if preview_only():
             return "انتشار در حالت آزمایشی غیرفعال است. پس از فعال شدن، لینک را دوباره بفرست."
         review = review_state(state)

@@ -10,13 +10,21 @@ from config import HEADERS
 from ai_seo import sanitize_url
 
 
-def inspect_audio_file(filepath):
+def inspect_audio_file(filepath, *, deadline=None):
     """Return an issue code (or None) and measured peak dBFS for decoded audio."""
+    def timeout(limit):
+        if deadline is None:
+            return limit
+        remaining = deadline - time.monotonic()
+        if remaining <= 1:
+            raise ValueError("audio deadline reached")
+        return min(limit, remaining)
+
     try:
         probe = subprocess.run(
             ["ffprobe", "-v", "error", "-select_streams", "a:0",
              "-show_entries", "stream=codec_name", "-of", "json", filepath],
-            capture_output=True, text=True, timeout=15, check=True,
+            capture_output=True, text=True, timeout=timeout(15), check=True,
         )
         data = json.loads(probe.stdout)
         streams = data.get("streams") if isinstance(data, dict) else None
@@ -32,7 +40,7 @@ def inspect_audio_file(filepath):
         scan = subprocess.run(
             ["ffmpeg", "-nostdin", "-hide_banner", "-v", "info", "-xerror", "-i", filepath,
              "-map", "0:a:0", "-af", "volumedetect", "-f", "null", "-"],
-            capture_output=True, text=True, timeout=30, check=True,
+            capture_output=True, text=True, timeout=timeout(30), check=True,
         )
         match = re.search(r"max_volume:\s+(-?\d+(?:\.\d+)?)\s+dB", scan.stderr)
         samples = re.findall(r"n_samples:\s*(\d+)", scan.stderr)

@@ -62,6 +62,7 @@ import match_title_review
 import large_media
 import media_utils
 import instagram_cover
+import instagram_audio
 import packaging_pilot
 import scrapers
 import originals_policy as originals
@@ -1332,6 +1333,11 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
     needs_exact_raw = (official_instagram_short(top, top.get("is_short"), telegram.approval_route(state, top))
                        and instagram_caption_error(top) == "raw_caption_missing")
     candidates = ([exact_exception_url] if exact_exception_url else [top["mp4_url"], top.get("alternate_mp4_url")])
+    pairs = {}
+    was_muxed = originals.official_reel(top) and top.get("instagram_audio_muxed") is True
+    if not exact_exception_url and originals.originals_only():
+        if pair := instagram_audio.verified(top):
+            pairs[pair["video_url"]] = pair
     if (not exact_exception_url and attempts and top.get("source") == "footballi_web" and is_trusted_source_url(source_url)
             and extract_numeric_id(source_url) and deadline - time.monotonic() > 120):
         review = state.get("telegram_review", {}).get("items", {}).get(telegram.source_id(top))
@@ -1371,6 +1377,12 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                     continue  # Keep the original approval/media; report missing raw text at publication.
                 return ""
             top["source_metadata"] = fresh["source_metadata"]
+            # Pair provenance is from the actual rendition row, not the
+            # last URL seen. Retain an older pair only if its source/audio
+            # identity still agrees with the selected candidate metadata.
+            pairs.pop(fresh["mp4_url"], None)
+            if originals.originals_only() and (pair := instagram_audio.verified(fresh)):
+                pairs[pair["video_url"]] = pair
             instagram_cover.replace_from_refresh(top, fresh)
             if "instagram_raw_caption" in fresh and not isinstance(top.get("instagram_raw_caption"), str):
                 top["instagram_raw_caption"] = fresh["instagram_raw_caption"]
@@ -1382,7 +1394,28 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
             break
         if url in state["seen_mp4s"] and url != exact_exception_url:
             continue
+        pair = pairs.get(url)
+        if pair and instagram_audio.verified({**top, "instagram_audio_pair":pair}, url):
+            end = time.monotonic() + min(max_seconds, remaining)
+            if not instagram_audio.download_track(url, path, end, instagram_audio.MAX_VIDEO):
+                continue
+            outcome = instagram_audio.recover_picture(path, pair, end)
+            print(f"[IG-AUDIO-PAIR] {outcome}.")
+            if outcome == "muxed":
+                top["instagram_audio_pair"] = pair
+                top["instagram_audio_muxed"] = True
+            else:
+                if was_muxed and outcome != "existing_audio":
+                    continue  # Retry; do not terminally reject an approved muxed file.
+                top["instagram_audio_pair"] = pair
+                top.pop("instagram_audio_muxed", None)
+            return url
         if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining)):
+            if was_muxed and media_utils.inspect_audio_file(path)[0]:
+                continue
+            if originals.official_reel(top):
+                top.pop("instagram_audio_pair", None)
+                top.pop("instagram_audio_muxed", None)
             return url
     return ""
 
@@ -2307,6 +2340,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
                 fresh["instagram_audio_refresh_attempts"] = safe_int(existing.get("instagram_audio_refresh_attempts"))
                 instagram_cover.replace_from_refresh(fresh, fresh)
                 fresh["instagram_private_review_required"] = True
+                fresh["instagram_review_request_message_id"] = request["message_id"]
                 fresh["originals_decision"] = "editorial_approval_missing"
                 if state.get("originals_exclusions", {}).get(key) == "excluded_content":
                     state["originals_exclusions"].pop(key)
@@ -2585,6 +2619,14 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             if originals.official_reel(candidate):
                 candidate["telegram_screening"] = audio_issue
                 candidate.setdefault("instagram_audio_refresh_at", time.time() + 30 * 60)
+                if audio_issue == "missing_audio" and not instagram_audio.verified(fresh_reel or candidate):
+                    print("[IG-AUDIO-PAIR] no_verified_same_row_audio.")
+                request_message = candidate.get("instagram_review_request_message_id")
+                if type(request_message) is int and candidate.get("instagram_audio_notice_reason") != audio_issue:
+                    telegram.review_state(state).setdefault("receipts", {})[str(request_message)] = (
+                        "فایل دریافت‌شده صدای قابل‌تأیید ندارد و منتشر نمی‌شود. "
+                        "ربات بازیابی محدود از همان ریل را امتحان می‌کند؛ اگر صدای معتبر در دسترس نبود، فایل اصلی صدا‌دار لازم است.")
+                    candidate["instagram_audio_notice_reason"] = audio_issue
                 telegram.checkpoint(state, save_state)
             elif audio_issue == "audio_probe_failed":
                 retain_media_retry(candidate, state, audio_issue, priority=False)
@@ -2601,6 +2643,11 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 elif field == "instagram_raw_caption":
                     candidate.pop(field, None)
             instagram_cover.replace_from_refresh(candidate, fresh_reel)
+            for field in ("instagram_audio_pair", "instagram_audio_muxed"):
+                if field in fresh_reel:
+                    candidate[field] = fresh_reel[field]
+                else:
+                    candidate.pop(field, None)
             print("[TELEGRAM-AUDIO] instagram refresh decoded_signal_ok.")
         topic = short_caption_packaging(candidate)[0] if short and not episode and not manual_revision else ""
         title = format_upload_title(candidate["title"], candidate, episode, short_topic=topic)
