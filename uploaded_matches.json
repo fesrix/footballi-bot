@@ -1159,7 +1159,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1081868,
+      "published_at": null,
+      "discovered_at": 1797183079.5573049,
+      "url": "https://footballi.net/video/1081868/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%87-%D9%85%D8%A7-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "title": "رحمتی: تجربه آسیایی بازیکنان در بازی فردا به ما کمک می‌کند",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,صنعت نفت آبادان,گل‌گهر سیرجان,سیدمهدی رحمتی,گل گهر",
+      "source_editorial_description": "نشست خبری سیدمهدی رحمتی سرمربی گل گهر پیش از بازی با صنعت نفت آبادان",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/13/tus-d00c9ff2-4545-4ecc-8c78-cdf089e6fdd3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/i67zIrol5IQl37wKD7s9d0BZBCO6QFe8eotjCXaW.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081868/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%87-%D9%85%D8%A7-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1797183078.8632104,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797183079.5575597,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 415.815,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": null,
+        "duration_seconds": 415.815,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3353,7 +3401,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081870,
+  "max_seen_video_id": 1081877,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -71168,7 +71216,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T21:02:25.134330+03:30",
+    "finished_at": "2026-12-13T18:01:30.876758+00:00",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -71189,24 +71237,6 @@
     "learning": {
       "revision": "6cd4051a6b604179",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 186,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 374,
-        "missing_audio": 8
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 9,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797181293.401185,
@@ -96111,6 +96141,10 @@
   },
   "last_successful_run_slot": 998435,
   "footballi_recent_publications": {
+    "1081877": 1797184889.1686504,
+    "1081876": 1797184889.1686504,
+    "1081875": 1797184889.1686504,
+    "1081873": 1797184889.1686504,
     "1081870": 1797183078.8632104,
     "1081869": 1797183078.8632104,
     "1081868": 1797183078.8632104,
@@ -96206,15 +96240,11 @@
     "1081634": 1797101919.0344863,
     "1081629": 1797099249.9452503,
     "1081628": 1797098884.4573598,
-    "1081627": 1797098508.3150165,
-    "1081623": 1797098508.3150165,
-    "1081622": 1797098508.3150165,
-    "1081620": 1797098508.3150165,
-    "1081618": 1797098508.3150165
+    "1081627": 1797098508.3150165
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-13T21:00:51.693894+03:30",
+    "fetched_at": "2026-12-13T21:31:02.264678+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -96244,34 +96274,6 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797183079.1021156,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
-    {
-      "video_id": 1081868,
-      "published_at": null,
-      "discovered_at": 1797183079.5573049,
-      "url": "https://footballi.net/video/1081868/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%87-%D9%85%D8%A7-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
-      "title": "رحمتی: تجربه آسیایی بازیکنان در بازی فردا به ما کمک می‌کند",
-      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,صنعت نفت آبادان,گل‌گهر سیرجان,سیدمهدی رحمتی,گل گهر",
-      "source_editorial_description": "نشست خبری سیدمهدی رحمتی سرمربی گل گهر پیش از بازی با صنعت نفت آبادان",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/13/tus-d00c9ff2-4545-4ecc-8c78-cdf089e6fdd3.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/i67zIrol5IQl37wKD7s9d0BZBCO6QFe8eotjCXaW.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1081868/%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A8%D9%87-%D9%85%D8%A7-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
-      "source_published_at": null,
-      "source_first_seen_at": 1797183078.8632104,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797183079.5575597,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -119686,7 +119688,7 @@
         "card": "پیشنهاد انتشار\nپیروانی: اصلی‌ترین فاکتور موفقیت ما، حمایت هواداران بوده است\nhttps://footballi.net/video/1081870/%D9%BE%DB%8C%D8%B1%D9%88%D8%A7%D9%86%DB%8C-%D8%A7%D8%B5%D9%84%DB%8C-%D8%AA%D8%B1%DB%8C%D9%86-%D9%81%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D9%85%D8%A7%D8%8C-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D9%88%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 485 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       },
       "footballi:1081868": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "b8e739b4a25b875e4ba610b36bf13005",
         "generation": 1,
@@ -119702,17 +119704,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797184857.058299,
     "keyboard_codes": [
       "B8E739B4A25B"
     ],
-    "receipts": {
-      "1733": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -121290,7 +121291,11 @@
     "footballi:1081864": "excluded_content",
     "footballi:1081863": "excluded_content",
     "footballi:1081869": "excluded_content",
-    "footballi:1081867": "excluded_content"
+    "footballi:1081867": "excluded_content",
+    "footballi:1081877": "excluded_content",
+    "footballi:1081876": "excluded_content",
+    "footballi:1081875": "excluded_content",
+    "footballi:1081873": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
