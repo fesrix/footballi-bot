@@ -68190,7 +68190,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T06:01:19.490242+00:00",
+    "finished_at": "2026-12-13T09:31:35.611478+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -68211,6 +68211,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 179,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 364,
+        "missing_audio": 9
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 6,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797138126.271827,
@@ -68415,7 +68433,35 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgygSCptmqoM8HDiRtB4AaABAg": {
+        "parent": "UgygSCptmqoM8HDiRtB4AaABAg",
+        "video": "ylDmaem1ZPo",
+        "hash": "ad6bf60bfaffa406b987f5b8cc4887646f3ab5e0f86bd2ffbaad175fc56c2b10",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797143518.2880652
+      },
+      "Ugwyaw_wWtZcRJjLFtV4AaABAg": {
+        "parent": "Ugwyaw_wWtZcRJjLFtV4AaABAg",
+        "video": "NItr7oM02lU",
+        "hash": "f145015c2f17dfa0a79e707c5e8012d2e4d576b8ee920d5ab2cee8553361d17a",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797143518.288078
+      },
+      "UgyCzJvU7r31F9rLgKR4AaABAg.AeLNCBf6u4xAeLg6u3jh7o": {
+        "parent": "UgyCzJvU7r31F9rLgKR4AaABAg",
+        "video": "NItr7oM02lU",
+        "hash": "21af819fdea43f3f9da1220f31e4b3c25cff99562ad4c5500397b83f7a1441b9",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797143518.5479126
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -91004,41 +91050,75 @@
         "reviewed_at": 1797139937,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxSbg99scQR2kyBaLF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b5631c3950af7e2cb40b47b3b2f9ba688f6b8c2b0a074518a77345b68a731a81",
+        "reviewed_at": 1797141718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx0oLO_r9uoEmY3dDh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "acdc48b11e0738e7b24fa64c71635e0814d5dc88e2be415264819ecfeb75bb53",
+        "reviewed_at": 1797141718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxqHt6e7mi06w7Y_td4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "040892f3ea1bbfc1a9cafa8ca47952ced45d0b9fe3a4d3189ef054f239a897c3",
+        "reviewed_at": 1797141718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzNRY8hu2GIcK2ur5N4AaABAg.AeLG8J2U3Z6AeLf3pvPC65": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "fda4d146c1ec77ccd64f04502fea8377f0e36c6f4047e17f500d1438e5b82f48",
+        "reviewed_at": 1797141718,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 536,
+      "read": 544,
       "write": 2100,
       "moderation_write": 1800
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 7,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 2,
+      "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
-      "archive_pages": 1,
-      "remaining": 0,
+      "retries": 3,
+      "ai_retries": 3,
+      "archive_pages": 3,
+      "remaining": 3,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 536,
+      "read_units": 544,
       "write_units": 2100,
       "moderation_write_units": 1800
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVVVYaE5WRUV4VFVSRk5VNXFTWE5OVkdNMVRucEJlRTVFUlhoTlJGVjNUVlJyTWsxcGQybFdWMlEwWlZkS2VGVkdWbFJXVnprMVpFWTVjMlJWWTNwalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05WbHVSbEZXVms1V1lqTnNNRmd5ZURGU2VrNTNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998411,
+  "last_successful_run_slot": 998412,
   "footballi_recent_publications": {
     "1081710": 1797141678.7594647,
     "1081709": 1797139885.6831784,
@@ -113870,14 +113950,17 @@
         "generation": 1,
         "sha256": "2c9b106550582baf627a1dcb7151b560cdf68771940212620347c445caf436f2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nغیر ضروری ترین کارت قرمزهای دروازه بانان\nhttps://footballi.net/video/1081710/%D8%BA%DB%8C%D8%B1-%D8%B6%D8%B1%D9%88%D8%B1%DB%8C-%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 47 ثانیه | 1440×1440\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nغیر ضروری ترین کارت قرمزهای دروازه بانان\nhttps://footballi.net/video/1081710/%D8%BA%DB%8C%D8%B1-%D8%B6%D8%B1%D9%88%D8%B1%DB%8C-%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nشورت | 47 ثانیه | 1440×1440\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1655
       }
     },
     "updated_at": 1797139848.2439508,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "8A4E3542D395"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -119490,7 +119573,7 @@
       },
       "4I8R9WmAU6A": {
         "title": "گفت و گو با کارگردان مستند تاج سر با روایتی متفاوت از زنده یاد منصور پورحیدری",
-        "published_at": "2026-12-13T05:31:53Z",
+        "published_at": "2026-12-13T05:32:39Z",
         "generation": 2,
         "signature": "d3f6787e8750095a587df600bd0671d2982e3eda540a0c222be5257f89cf7f88",
         "checked_day": "2026-12-13",
