@@ -22,10 +22,10 @@ class OriginalShowPriorityTests(unittest.TestCase):
                          [queue[1], queue[3], queue[0], queue[2]])
 
     def test_title_keeps_exact_programme_spelling_for_main_and_shorts(self):
-        name = "پُشتِ‌ خَط"
+        name = "پُشتِ خَط"
         candidate = {"source_title": "مصاحبه مربی | پشت خط"}
         for category in ("VIDEO", "SHORTS", "POSHTE_KHAT"):
-            for variant in ("پشت خط", "پشت‌خط", "پشتخط", "پُشتِ خَط", name):
+            for variant in ("پشت خط", "پشت‌خط", "پشتخط", "پُشتِ‌ خَط", name):
                 title = uploader.format_upload_title(f"گفتگو | {variant}", candidate, category)
                 self.assertEqual(title, f"گفتگو | {name}")
             self.assertEqual(uploader.format_upload_title("گفتگو", candidate, category), f"{name} | گفتگو")

@@ -100,12 +100,41 @@ _TREND = {"وایرال", "اکسپلور", "ترند", "فوری", "viral", "tr
 _BRAND = ["فوتبالی", "Footballi"]
 
 
-POSHTE_KHAT_TITLE = "پُشتِ‌ خَط"
+POSHTE_KHAT_TITLE = "پُشتِ خَط"
 _PERSIAN_MARKS = r"[\u064B-\u065F\u0670]*"
 POSHTE_KHAT_TITLE_RE = re.compile(
     r"(?<!\w)" + _PERSIAN_MARKS.join("پشت") + _PERSIAN_MARKS
     + r"[\s\u200c\u200d_-]*" + _PERSIAN_MARKS.join("خط") + _PERSIAN_MARKS + r"(?!\w)"
 )
+
+# Canonicalize the name in prose without spanning lines, URLs or hashtags.
+_POSHTE_KHAT_PROSE_RE = re.compile(
+    r"(?<!\w)" + _PERSIAN_MARKS.join("پشت") + _PERSIAN_MARKS
+    + r"[ \t\u200c\u200d_-]*" + _PERSIAN_MARKS.join("خط") + _PERSIAN_MARKS + r"(?!\w)"
+)
+_POSHTE_KHAT_PROTECTED = re.compile(r"https?://[^\s]+|www\.[^\s]+|[#@][\w\u200c]+", re.I)
+_POSHTE_KHAT_LITERAL_SUFFIX = re.compile(
+    r"^\s+(?:دروازه|دفاع|کناری|عرضی|تلفن|مرز|مخابرات|جریمه|پنالتی|نیمه)\b"
+)
+
+
+def canonicalize_poshte_khat(text, *, programme=False):
+    """Change the spelling of this name only; never add words or edit links."""
+    if not isinstance(text, str) or not text:
+        return text
+    protected = [match.span() for match in _POSHTE_KHAT_PROTECTED.finditer(text)]
+    def replace(match):
+        if any(start < match.end() and match.start() < end for start, end in protected):
+            return match.group(0)
+        before, after = text[:match.start()], text[match.end():]
+        named = bool(re.search(r"برنامه(?:ٔ|‌ی| ی)?\s+$", before))
+        if not named and _POSHTE_KHAT_LITERAL_SUFFIX.match(after):
+            return match.group(0)
+        delimited = (not before.strip() and not after.strip()
+                     or bool(re.search(r"[/|؛:：«\"–—]\s*$", before))
+                     or bool(re.match(r"^\s*[/|؛:：»\"–—]", after)))
+        return POSHTE_KHAT_TITLE if programme or named or delimited else match.group(0)
+    return _POSHTE_KHAT_PROSE_RE.sub(replace, text)
 
 
 _UNSAFE_CUT = re.compile(
@@ -862,7 +891,9 @@ def website_title_valid(title):
             and not contains_source_instruction(title) and not _PROSE_INSTRUCTION.search(title))
 
 
-def website_source_title(original, editorial, category):
+def website_source_title(original, editorial, category, *, programme_brand=False):
+    programme_brand = programme_brand or category == "POSHTE_KHAT"
+    original = canonicalize_poshte_khat(original, programme=programme_brand)
     if website_title_valid(original) and meaningful_source_headline(original):
         return original
     # Newline boundary normalization does not change words. Do not remove
@@ -872,6 +903,7 @@ def website_source_title(original, editorial, category):
         return safe
     for option in (fit_headline(safe, category), complete_source_headline(safe),
                    recover_source_headline(safe, editorial), complete_source_headline(editorial)):
+        option = canonicalize_poshte_khat(option, programme=programme_brand)
         if (website_title_valid(option) and meaningful_source_headline(option)
                 and readable_headline(option)):
             return option
@@ -1742,9 +1774,13 @@ def fit_headline(headline, category):
         return ""
     brand = programme_label(headline, category)
     if brand == POSHTE_KHAT_TITLE:
-        headline = POSHTE_KHAT_TITLE_RE.sub(brand, headline)
+        had_name = bool(POSHTE_KHAT_TITLE_RE.search(headline))
+        headline = canonicalize_poshte_khat(headline, programme=category == "POSHTE_KHAT" or had_name)
         if brand not in headline:
-            headline = f"{brand} | {headline}"
+            if had_name:
+                brand = ""  # The occurrence was protected or an ordinary literal phrase.
+            else:
+                headline = f"{brand} | {headline}"
     if len(headline) <= YOUTUBE_TITLE_LIMIT:
         return headline if readable_headline(headline) else ""
     if _UNSAFE_CUT.search(headline) or _QUALIFIED.search(headline):
