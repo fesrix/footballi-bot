@@ -626,7 +626,7 @@ def website_canonical_link(candidate):
     return "https://footballi.net/video/" + telegram.source_id(candidate).split(":", 1)[1]
 
 
-def website_copy(candidate, title, original_title=None):
+def website_copy(candidate, title, original_title=None, *, programme_brand=False):
     # Prefer the same-ID editorial body, retaining paragraphs when available.
     fields = (
         "source_website_description" if "source_website_description" in candidate else "source_editorial_description",
@@ -639,6 +639,7 @@ def website_copy(candidate, title, original_title=None):
         prose = source_packaging.substantive_website_description(source, original_title or title)
         if not prose:
             continue
+        prose = source_packaging.canonicalize_poshte_khat(prose, programme=programme_brand or footballi_show(candidate) == "POSHTE_KHAT")
         # Build hashtags separately so the source prose is never normalized
         # or reconstructed by the hashtag formatter.
         existing = {"".join(source_packaging.words(tag)) for tag in re.findall(r"#[\w‌]+", prose)}
@@ -657,6 +658,10 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
                             website_long=False, website_title="", website_description=""):
     source_title = (candidate.get("source_website_title") or publication_source_title(candidate)) if website_long else publication_source_title(candidate)
     title = website_title if website_long else format_upload_title(seo.get("title", source_title), candidate, category, short_topic=short_topic)
+    programme_brand = category == "POSHTE_KHAT" or footballi_show(candidate) == "POSHTE_KHAT"
+    title = source_packaging.canonicalize_poshte_khat(title, programme=programme_brand)
+    def marked_prose(value):
+        return source_packaging.canonicalize_poshte_khat(value, programme=programme_brand)
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
     if website_long:
@@ -667,7 +672,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
         if website_description:
             if description_trace is not None:
                 description_trace["basis"] = "website_source_copy"
-            return {"title": title, "description": website_description, "tags": tags}
+            return {"title": title, "description": marked_prose(website_description), "tags": tags}
     if exact_caption is not None:
         if description_trace is not None:
             description_trace["basis"] = "instagram_raw_caption"
@@ -725,7 +730,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
             )
         if marker:
             description += "\n\n" + marker
-        return {"title": title, "description": format_source_description(description, source_url), "tags": tags}
+        return {"title": title, "description": marked_prose(format_source_description(description, source_url)), "tags": tags}
     description = source_packaging.description_prose(
         description, title, source_description, source_url or "",
     )
@@ -736,8 +741,13 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
     if marker:
         # Reserve space for the source credit and approval marker before adding them.
         credit = format_source_description("", source_url)
-        description = description[:max(0, 4900 - len(credit) - 2)].rstrip()
-    description = format_source_description(description, source_url)
+        cutoff = max(0, 4900 - len(credit) - 2)
+        for name in source_packaging.POSHTE_KHAT_TITLE_RE.finditer(description):
+            if name.start() < cutoff < name.end():
+                cutoff = name.start()
+                break
+        description = description[:cutoff].rstrip()
+    description = format_source_description(marked_prose(description), source_url)
     return {
         "title": title,
         "description": description + "\n\n" + marker if marker else description,
@@ -1812,7 +1822,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     if website_long:
         original_title = candidate.get("source_website_title") or publication_source_title(candidate)
         editorial = candidate.get("source_website_description") or candidate.get("source_editorial_description") or ""
-        website_title = source_packaging.website_source_title(original_title, editorial, title_category)
+        website_title = source_packaging.website_source_title(original_title, editorial, title_category,
+            programme_brand=footballi_show(candidate) == "POSHTE_KHAT")
         if not website_title:
             candidate["website_title_hold"] = True
             print("[TITLE] Website title deferred: no safe specific source title.")
@@ -1821,7 +1832,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             save_state(state)
             return False
         candidate.pop("website_title_hold", None)
-        website_description = website_copy(candidate, website_title, original_title)
+        website_description = website_copy(candidate, website_title, original_title,
+            programme_brand=title_category == "POSHTE_KHAT")
     if website_long:
         # Owner-selected source copy supersedes both packaging pilots on this route only.
         trial = trial_arm = arm = None
@@ -1994,11 +2006,13 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
         if owner_title:
-            metadata["title"] = owner_title
+            metadata["title"] = source_packaging.canonicalize_poshte_khat(owner_title,
+                programme=title_category == "POSHTE_KHAT")
         elif exact_instagram and not source_packaging.specific_instagram_title(metadata["title"]):
             for supported in (short_topic, source_title):
                 if source_packaging.specific_instagram_title(supported):
-                    metadata["title"] = supported
+                    metadata["title"] = source_packaging.canonicalize_poshte_khat(supported,
+                        programme=title_category == "POSHTE_KHAT")
                     break
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
         candidate["originals_decision"] = decision
@@ -2038,6 +2052,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         trial_outcome = "no_safe_source_title"
         if proposal:
             proposed, variant = proposal
+            proposed = source_packaging.canonicalize_poshte_khat(proposed, programme=title_category == "POSHTE_KHAT")
             trial_outcome = "same_as_control"
             if proposed != baseline_title:
                 proposed_metadata = {"title": proposed, "description": final_desc, "tags": final_tags}
@@ -2055,6 +2070,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         if context:
             variant = "source_context"
             proposed = format_source_description(context, source_url) + "\n\n" + marker
+            proposed = source_packaging.canonicalize_poshte_khat(proposed, programme=title_category == "POSHTE_KHAT")
             proposed_metadata = {"title": final_title, "description": proposed, "tags": final_tags}
             # A different position for the reconciliation marker is not an editorial variant.
             if ([line for line in proposed.splitlines() if line and line != marker]
@@ -2068,6 +2084,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                 trial_outcome = "applied"
                 description_trace["basis"] = "trial_source_context"
 
+    programme_brand = title_category == "POSHTE_KHAT" or footballi_show(candidate) == "POSHTE_KHAT"
+    final_title = source_packaging.canonicalize_poshte_khat(final_title, programme=programme_brand)
+    if not exact_instagram:
+        final_desc = source_packaging.canonicalize_poshte_khat(final_desc, programme=programme_brand)
     link_only = (allow_link_only and description_trace.get("basis") == "source_link_only"
                  and marker in final_desc.splitlines()
                  and final_desc.splitlines()[-1:] == [format_source_description("", source_url)])
@@ -2085,7 +2105,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             or (website_long and (final_title != website_title or not source_packaging.website_title_valid(final_title)
                                  or (website_description and final_desc != website_description)
                                  or (approval_card and instagram_reconciliation_tag(approval_card) not in final_tags)))
-            or (not exact_instagram and not link_only and not source_packaging.has_description_prose(final_desc))
+            or (not exact_instagram and ((POSHTE_KHAT_TITLE in final_desc and len(final_desc) > 5000) or
+                (not link_only and not source_packaging.has_description_prose(final_desc))))
             or (exact_instagram and (final_desc != candidate["instagram_raw_caption"]
                                      or instagram_reconciliation_tag(approval_card) not in final_tags))):
         print(f"[UPLOAD] Deferred {source_id}: incomplete metadata.")

@@ -165,7 +165,7 @@ class TelegramReviewTests(unittest.TestCase):
             uploader.propose_telegram_reviews(self.reviewer, self.state, str(self.path.parent),
                                               time.monotonic() + 180)
         proposal = telegram.review_state(self.state)["items"][self.key]
-        self.assertIn("پُشتِ‌ خَط", proposal["card"])
+        self.assertIn("پُشتِ خَط", proposal["card"])
         self.assertIn("233", proposal["card"])
 
     def test_fan_reaction_gets_telegram_slot_ahead_of_other_content(self):
@@ -266,7 +266,7 @@ class TelegramReviewTests(unittest.TestCase):
             self.assertTrue(self.publish(youtube, short=short))
             body = youtube.videos.return_value.insert.call_args.kwargs["body"]
             self.assertEqual(body["status"]["privacyStatus"], "public")
-            self.assertIn("پُشتِ‌ خَط", body["snippet"]["title"])
+            self.assertIn("پُشتِ خَط", body["snippet"]["title"])
             self.assertEqual(self.card["status"], "published")
 
     def test_approved_card_still_rejects_changed_file(self):
@@ -363,7 +363,7 @@ class TelegramReviewTests(unittest.TestCase):
         youtube.videos.return_value.insert.return_value.next_chunk.return_value = None, {"id": "video123"}
         self.assertTrue(self.publish(youtube))
         body = youtube.videos.return_value.insert.call_args.kwargs["body"]
-        self.assertIn("پُشتِ‌ خَط", body["snippet"]["title"])
+        self.assertIn("پُشتِ خَط", body["snippet"]["title"])
         self.assertIn(url, body["snippet"]["description"])
         with patch.object(self.reviewer, "call", return_value={}) as api:
             self.reviewer.flush_notices(self.state, time.monotonic() + 90)
