@@ -23,6 +23,12 @@ DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 STOP = set("این اون برای خیلی امروز دیروز امشب الان بود شده شده‌است میشه هست آیا باشه بگو بازی مسابقه تیم خبر نتیجه فوتبالی خوب داد گفت دیدگاه نظر میگه ولی چرا چی چیه چقدر چند مرسی همه معلوم باشگاه ممنون لطفا واقعاً واقعا شما ما فقط بعد قبل".split())
 _RESULT = re.compile(r"نتیجه|چند\s*چند|چند\s*(?:شد|زدن|زد)|چند\s*تا\s*زد|ک(?:ی|دوم تیم)\s+(?:برد|برنده شد)|کی\s+باخت|برنده\s+کی")
 _OTHER_MATCH_DETAIL = re.compile(r"چرا|گلزن|گل(?:\s+(?:اول|دوم|سوم|چهارم|آخر|تساوی|برتری))?\s*(?:رو|را)?\s*کی|کی\s+گل|ترکیب|داور|آفساید|پنالتی|بعدی|ساعت|کی\s+(?:بازی|شروع)")
+_UNSUPPORTED_DETAIL_QUESTION = re.compile(
+    r"(?:گل(?:\s+رو|\s+را)?\s+کی\s+زد|کی\s+گل\s+زد|گلزن\s+کی|"
+    r"(?:کی|چه کسی|کدوم بازیکن)\s+(?:مصدوم شد|اخراج شد|گل زد)|"
+    r"(?:چه ساعتی|ساعت چند|چه روزی)\s+(?:بازی|مسابقه)|"
+    r"(?:ترکیب|گلزن|داور)\s+(?:کی بود|چی بود|کیه|کیست))"
+)
 _NEWS_QUESTION = re.compile(r"خبر\s*(?:دار|چی)|آخرین\s+خبر|چه\s+خبری|چه\s+خبر|واقعیت\s+دار|راسته|درسته\s+که|تأیید\s+شد|تایید\s+شد|رسمی\s+شد")
 _FACT_LANGUAGE = re.compile(r"\d|ساعت|فردا|امروز|دیشب|دیروز|امشب|الان|هفته\s+(?:بعد|پیش)|نتیجه|بازی بعدی|(?:منتقل|مصدوم|اخراج|تمدید|رسمی|قطعی|کنسل|لغو)\s+شد|گل\s+زد|معرفی\s+شد|(?:برد|باخت)\s+(?:تیم|استقلال|پرسپولیس|سپاهان|تراکتور)")
 _UNSAFE_HEADLINE = re.compile(r"\?|؟|شنیده|شایع[هاهٔ]|گمانه|احتمال|ادعا|اتهام|رشوه|جنسی|درگذشت|کشته|توهین|هوش مصنوعی|https?:|@")
@@ -189,7 +195,8 @@ def reporting_feedback_topic(text):
     for clause in re.split(r"[.!؟?؛]", text):
         if _REPORTING.search(clause) and _REPORTING_STANDARD.search(clause) and _IMPARTIALITY.search(clause):
             return "impartiality"
-    if _REPORTING_STYLE.search(text) and (_STYLE_QUESTION.search(text) or _STYLE_REASON.search(text)):
+    if _REPORTING_STYLE.search(text) and (_STYLE_QUESTION.search(text) or _STYLE_REASON.search(text)
+                                         or _REPORTING_STANDARD.search(text)):
         return "style"
     return ""
 
@@ -206,6 +213,8 @@ def intent_of(text):
         return "news"
     if _REPORTING.search(text) and _REPORTING_FACT_QUESTION.search(text):
         return "reporting_fact"
+    if _UNSUPPORTED_DETAIL_QUESTION.search(text):
+        return "unverified_detail"
     if reporting_feedback_topic(text):
         return "reporting_feedback"
     return "conversation"
@@ -287,7 +296,8 @@ def conversational_reply(text, reply, anchor, tone):
     if tone == "SARCASM" and (_LITERAL_AGREEMENT.search(normalized) or _NEGATIVE.search(normalized)):
         return False
     if ("http" in normalized or "@" in normalized or _FACT_LANGUAGE.search(normalized)
-            or re.search(r"(?:همراه گرامی|نظر ارزشمند|درست می\s*گی|دقیقا|حق با شما|ممنون از نظرت|"
+            or _REPORTING_RISK.search(normalized)
+            or re.search(r"(?:گل رو زد|گل زدند|گل شد|داور اشتباه کرد|پنالتی بود|آفساید بود|من آدمم|من ادمینم|ما دیدیم|همراه گرامی|نظر ارزشمند|درست می\s*گی|دقیقا|حق با شما|ممنون از نظرت|"
                          r"خودم|دیدم|ما رفتیم|من اونجا|من انسان|من ربات نیستم|پیگیری می\s*کنیم)", normalized)):
         return False
     anchor = _norm(anchor)
@@ -295,11 +305,31 @@ def conversational_reply(text, reply, anchor, tone):
             and not (_DISCLOSURE.search(normalized) and intent_of(text) != "disclosure"))
 
 
-def reporting_feedback_reply(text, proposed, tone, used):
+def reporting_feedback_reply(text, proposed, tone, used, *, anchor=None):
     """Keep an approved engagement on the general topic and within the usual gate."""
     if tone != "LITERAL":
         return ""
-    drafts = _REPORTING_DRAFTS.get(reporting_feedback_topic(text), ())
+    topic = reporting_feedback_topic(text)
+    # A tailored reply must remain a viewer-attributed observation, or a
+    # general professional principle. Never endorse a specific allegation or
+    # claim a motive on the outlet's behalf.
+    normalized = _norm(proposed)
+    attributed = re.match(r"^(?:منظورت اینه که|میگی که|به نظرت|از دید تو)\s", normalized)
+    # New content words are limited to generic attribution and style
+    # vocabulary, so a new player/team/event cannot enter a paraphrase.
+    allowed = set("منظورت اینه میگی میگی‌که دید نظرت باید نباید بهتر باشه میداشت داشت داشته می‌داشت بشه پرهیجان هیجان بیشتری کمتر بیشتر انرژی پرانرژی لحن".split())
+    source_words = tokens(text)
+    if (topic and proposed not in used and attributed
+            and _REPORTING_STANDARD.search(normalized)
+            and len(source_words & tokens(proposed)) >= 2
+            and not (tokens(proposed) - source_words - allowed)
+            and not _REPORTING_RISK.search(normalized)
+            and not re.search(r"مدیر|سردبیر|کانال|فوتبالی|ما\s|من\s|چون|عمدا|عمدی", normalized)
+            and conversational_reply(text, proposed, anchor, tone)):
+        return proposed
+    if attributed:
+        return ""  # Do not replace a failed specific paraphrase with a stock summary.
+    drafts = _REPORTING_DRAFTS.get(topic, ())
     # Prefer the approved wording when supplied. Otherwise try the small local
     # set without another model request or bypassing batch deduplication.
     for reply, anchors in sorted(drafts, key=lambda draft: draft[0] != proposed):

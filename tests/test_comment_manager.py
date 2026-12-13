@@ -163,29 +163,34 @@ class CommentReviewTests(unittest.TestCase):
 
     def test_provider_fallback_only_receives_unresolved_indices(self):
         valid = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}
-        reply = {"action": "REPLY", "reason": "ENGAGE", "reply": "درست می‌گی"}
+        reply = {"action": "REPLY", "reason": "ENGAGE", "reply": "درست می‌گی",
+                 "anchor": "", "fact_id": "", "tone": "LITERAL"}
         batch = [{"video_title": "Footballi", "author": "Viewer", "text": "Test"}] * 4
-        gemini = {"candidates": [{"content": {"parts": [{"text": json.dumps({
-            "0": valid, "1": {"action": "REPLY", "reason": "ENGAGE", "reply": None}, "9": valid,
-        })}]}}]}
-        fallback = {"choices": [{"message": {"content": json.dumps({"0": reply, "2": reply})}}]}
-        last = {"choices": [{"message": {"content": json.dumps({"1": valid})}}]}
-        responses = [SimpleNamespace(status_code=200, json=lambda body=body: body)
-                     for body in (gemini, fallback, last)]
+        seen = []
+        def fake_post(url, **kwargs):
+            from test_comment_recovery import payload, response
+            ids = [item["index"] for item in payload(kwargs)]
+            seen.append(ids)
+            if len(seen) == 1:
+                return response(json.dumps({ids[0]: valid, ids[1]: {"action":"REPLY","reason":"ENGAGE","reply":None},
+                                            "9": valid}), gemini=True)
+            if len(seen) == 2:
+                return response(json.dumps({seen[0][0]: reply, seen[0][2]: reply, "0":reply}))
+            return response(json.dumps({seen[0][1]:valid}))
         with patch.dict(cm.os.environ, {"GEMINI_API_KEY": "test", "ARVAN_API_KEY": "test"}):
-            with patch.object(cm.requests, "post", side_effect=responses) as post:
+            with patch.object(cm.requests, "post", side_effect=fake_post):
                 actual = cm.ai_evaluate_comments(batch, time.monotonic() + 210)
         self.assertEqual(actual, {"0": valid, "1": valid, "2": reply})
-        inputs = [json.loads(call.kwargs["json"]["messages"][1]["content"]) for call in post.call_args_list[1:]]
-        self.assertEqual([[item["index"] for item in payload] for payload in inputs], [[1, 2, 3], [1, 3]])
+        self.assertEqual(seen[1:], [seen[0][1:], [seen[0][1], seen[0][3]]])
 
     def test_gemini_35_valid_response_does_not_call_fallback(self):
         batch = [{"video_title": "Footballi", "text": "Great report"}]
         decision = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}
-        body = {"candidates": [{"content": {"parts": [{"text": json.dumps({"0": decision})}]}}]}
-        response = SimpleNamespace(status_code=200, json=lambda: body)
+        from test_comment_recovery import payload, response
+        def fake_post(url, **kwargs):
+            return response(json.dumps({payload(kwargs)[0]["index"]: decision}), gemini=True)
         with patch.dict(cm.os.environ, {"GEMINI_API_KEY": "fake-gemini", "ARVAN_API_KEY": "fake-arvan"}):
-            with patch.object(cm.requests, "post", return_value=response) as post:
+            with patch.object(cm.requests, "post", side_effect=fake_post) as post:
                 self.assertEqual(cm.ai_evaluate_comments(batch, time.monotonic() + 210), {"0": decision})
         post.assert_called_once()
         self.assertEqual(post.call_args.args[0],
@@ -195,14 +200,18 @@ class CommentReviewTests(unittest.TestCase):
     def test_unavailable_providers_use_arvan_economy_models_at_the_configured_url(self):
         batch = [{"video_title": "Footballi", "author": "Viewer", "text": "Test"}]
         valid = {"action": "IGNORE", "reason": "NO_REPLY_NEEDED", "reply": ""}
-        arvan_result = {"choices": [{"message": {"content": json.dumps({"0": valid})}}]}
-        success = SimpleNamespace(status_code=200, json=lambda: arvan_result)
-        responses = [SimpleNamespace(status_code=404), SimpleNamespace(status_code=429), success, success]
+        from test_comment_recovery import payload, response
+        calls = []
+        def fake_post(url, **kwargs):
+            calls.append(url)
+            if len(calls) <= 2:
+                return SimpleNamespace(status_code=404 if len(calls) == 1 else 429)
+            return response(json.dumps({payload(kwargs)[0]["index"]: valid}))
         unavailable = set()
         with patch.dict(cm.os.environ, {
             "GEMINI_API_KEY": "fake-gemini", "ARVAN_API_KEY": "fake-arvan", "ARVAN_BASE_URL": "https://arvan.example/v1/",
         }):
-            with patch.object(cm.requests, "post", side_effect=responses) as post:
+            with patch.object(cm.requests, "post", side_effect=fake_post) as post:
                 for _ in range(2):
                     self.assertEqual(
                         cm.ai_evaluate_comments(batch, time.monotonic() + 210, unavailable), {"0": valid},

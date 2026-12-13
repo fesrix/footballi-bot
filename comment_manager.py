@@ -5,6 +5,8 @@ import os
 import re
 import json
 import time
+import secrets
+from collections import Counter
 import requests
 from datetime import datetime, timezone
 from googleapiclient.errors import HttpError
@@ -50,7 +52,8 @@ For a reply_only item, choose REPLY or IGNORE. If you would delete it
 during normal moderation, choose IGNORE with UNCERTAIN_KEEP instead.
 
 OUTPUT
-Return one JSON object mapping EVERY index, as a string, to exactly:
+Return one JSON object mapping EVERY opaque index string exactly as supplied to:
+Never renumber, shorten, repeat or guess IDs, even for a subset. Unknown IDs are invalid.
 {"action":"DELETE"|"REPLY"|"IGNORE","reply":string,"reason":string,
  "anchor":string,"fact_id":string,"tone":"LITERAL"|"SARCASM"|"BANTER"|"UNCERTAIN"}
 No extra fields, Markdown or explanations.
@@ -62,13 +65,16 @@ If sources disagree, the dates or teams differ, or the source answers a
 different question, choose IGNORE; don't guess or use model memory.
 For a direct question about whether AI writes replies (intent=disclosure),
 choose REPLY with empty reply/anchor/fact_id; the app answers truthfully.
-For intent=reporting_feedback, consider a specific respectful criticism of
-commentary standards or a direct question about commentary style for engagement.
-Address only the independent point about impartiality or style. Do not agree
+For intent=reporting_feedback, favor REPLY to a specific civil criticism or
+question when a worthwhile tailored response is possible. Address the exact
+point (e.g. the requested energy for the goal of a named team, if the viewer
+mentions it), as a preference or observation attributed to the viewer. Do not agree
 that an incident occurred, infer a commentator's feelings, or claim why the
 outlet covers someone. Use LITERAL for the clear, respectful cases. The app can
 use a short anchored topic reply if the draft is unusable. Use IGNORE for
 generic praise, mockery, abuse, or an accusation without an independent point.
+For intent=unverified_detail, IGNORE: the supplied evidence does not verify
+match details such as a goalscorer, lineup, injury or referee identity.
 For intent=reporting_fact, keep without replying because the reporting
 assignment, schedule or similar fact is not verified by the supplied evidence.
 For conversational REPLY, use a short Persian reply without factual claims
@@ -181,7 +187,17 @@ Favor a reply when a viewer asks a football question you can answer from
 the supplied information, gives specific feedback, offers a substantive
 opinion, or starts friendly banter. A short comment can qualify if it
 makes a specific point. Acknowledge the point without agreeing to
-unverified claims. Give a useful answer when you can.
+unverified claims. Give a useful answer when you can. CRITICISM_KEEP is not a reason by itself
+to stay silent: use REPLY with that reason when the actual critique can be
+addressed safely. Prefer an answer to the particular tactical observation,
+using general conditional football principles rather than claiming what
+happened in the match. Avoid empty summaries like "هر کسی نظری داره".
+For example, "چرا وقتی دفاع بسته‌ست از وسط بازی می‌کنن؟" ->
+"وقتی دفاع بسته‌ست، باز کردن بازی از کناره‌ها می‌تونه کمک کنه."
+Do not guess the coach’s intentions. For a specific goal-call criticism,
+"منظورت اینه که گزارش گل سپاهان باید هیجان بیشتری می‌داشت." is a possible
+reply only if those details are in the actual comment. Never infer events
+from the video title. If no useful, specific answer is safe, IGNORE.
 Emoji-only reactions, generic or repetitive praise, random text,
 ambiguous insults, political discussion, and questions that would
 require guessing -> IGNORE.
@@ -242,52 +258,118 @@ SKIPPED_REPLY_REASONS = VALID_REASONS - DELETE_REASONS
 
 
 
-def _normalise_ai_decisions(raw) -> dict:
-    """Accept strict JSON plus common model wrappers without losing comments."""
-    if isinstance(raw, dict) and isinstance(raw.get("decisions"), (dict, list)):
+class _DecisionObject(dict):
+    """Retain duplicate JSON keys so a later action cannot replace an earlier one."""
+    def __init__(self, pairs):
+        super().__init__()
+        self.duplicates = set()
+        for key, value in pairs:
+            if key in self:
+                self.duplicates.add(key)
+            self[key] = value
+
+
+def _normalise_ai_decisions(raw, counts=None) -> dict:
+    counts = counts if counts is not None else Counter()
+    if isinstance(raw, dict) and "decisions" in raw:
+        if len(raw) != 1 or getattr(raw, "duplicates", set()):
+            counts["schema_invalid"] += 1
+            return {}
         raw = raw["decisions"]
-
     if isinstance(raw, list):
-        # A partial, unindexed list cannot be safely matched to comment IDs.
-        raw = {str(value["index"]): value for value in raw
-               if isinstance(value, dict) and type(value.get("index")) in {int, str}}
+        pairs = []
+        for value in raw:
+            if "index" in getattr(value, "duplicates", set()):
+                counts["index_or_field_duplicate"] += 1
+                return {}  # Cannot identify which item the conflicting row describes.
+            if isinstance(value, dict) and type(value.get("index")) in {int, str}:
+                pairs.append((str(value["index"]), value))
+            else:
+                counts["schema_invalid"] += 1
+        raw = _DecisionObject(pairs)
     if not isinstance(raw, dict):
+        counts["schema_invalid"] += 1
         return {}
-
+    conflicts = set()
+    for value in raw.values():
+        if "index" in getattr(value, "duplicates", set()):
+            counts["index_or_field_duplicate"] += 1
+            return {}  # Multiple possible identities in one decision.
+    for key, value in raw.items():
+        if isinstance(value, dict) and "index" in value and value["index"] != key:
+            conflicts.add(key)
+            if isinstance(value["index"], str):
+                conflicts.add(value["index"])
     normalised = {}
     for key, value in raw.items():
-        if isinstance(value, dict):
-            normalised[str(key)] = value
+        if key in getattr(raw, "duplicates", set()) or getattr(value, "duplicates", set()):
+            counts["index_or_field_duplicate"] += 1
+        elif not isinstance(value, dict):
+            counts["schema_invalid"] += 1
+        elif key in conflicts:
+            counts["index_conflict"] += 1
+        else:
+            normalised[key] = {k: v for k, v in value.items() if k != "index"}
     return normalised
 
 
-def _parse_ai_json(text: str) -> dict:
-    """Parse provider output with optional Markdown fences or surrounding text."""
-    cleaned = (text or "").strip()
+def _parse_ai_json(text: str, counts=None) -> dict:
+    """Accept complete JSON (including fenced JSON); never guess a partial mapping."""
+    counts = counts if counts is not None else Counter()
+    if not isinstance(text, str) or not text.strip():
+        counts["provider_empty"] += 1
+        return {}
+    cleaned = text.strip()
     if cleaned.startswith("```"):
-        cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE | re.DOTALL).strip()
-    candidates = [cleaned]
-    match = re.search(r"\{.*\}", cleaned, re.DOTALL)
-    if match and match.group(0) != cleaned:
-        candidates.append(match.group(0))
-    for candidate in candidates:
-        try:
-            parsed = json.loads(candidate)
-        except (TypeError, ValueError):
-            continue
-        normalised = _normalise_ai_decisions(parsed)
-        if normalised:
-            return normalised
-    return {}
+        cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE).strip()
+    try:
+        parsed = json.loads(cleaned, object_pairs_hook=_DecisionObject)
+    except (TypeError, ValueError):
+        counts["json_invalid"] += 1
+        return {}
+    return _normalise_ai_decisions(parsed, counts)
+
+
+def _provider_decision_issue(value):
+    """Return only privacy-safe reason codes, not any model content."""
+    fields = {"action", "reason", "reply", "anchor", "fact_id", "tone"}
+    if set(value) - fields or not {"action", "reason", "reply"} <= value.keys():
+        return "schema_invalid"
+    if any(not isinstance(value[k], str) for k in fields & value.keys()):
+        return "schema_invalid"
+    decision = validated_decision(value)
+    if decision is None:
+        return "decision_invalid"
+    action, _, _ = decision
+    if "tone" in value and value["tone"] not in {"LITERAL", "SARCASM", "BANTER", "UNCERTAIN"}:
+        return "schema_invalid"
+    if action != "REPLY" and (value.get("anchor") or value.get("fact_id")):
+        return "decision_invalid"
+    if action in {"REPLY", "DELETE"} and set(value) != fields:
+        return "schema_invalid"
+    if action in {"REPLY", "DELETE"} and value["tone"] == "UNCERTAIN":
+        return "decision_invalid"
+    return ""
+
+
+def _provider_decision_valid(value):
+    return not _provider_decision_issue(value)
 
 
 def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set[str] | None = None) -> dict:
     if not comments_batch:
         return {}
 
+    # Ephemeral opaque IDs survive fallback subsets. Never expose YouTube IDs.
+    indices = {}
+    for idx in range(len(comments_batch)):
+        key = "c" + secrets.token_hex(12)
+        while key in indices:
+            key = "c" + secrets.token_hex(12)
+        indices[key] = str(idx)
     payload_items = [
         {
-            "index": idx,
+            "index": index,
             "video_title": context.public_text(c["video_title"], 160),
             "video_description": context.public_text(c.get("video_description"), 420),
             "video_published_at": c["video_at"].isoformat() if c.get("video_at") else None,
@@ -299,7 +381,7 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
             "possible_irony": context.possible_irony(c["text"]),
             "evidence": [context.evidence_prompt(f) for f in c.get("evidence", [])],
         }
-        for idx, c in enumerate(comments_batch)
+        for index, c in zip(indices, comments_batch)
     ]
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -310,14 +392,29 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
     pending = {str(item["index"]): item for item in payload_items}
     decisions = {}
 
-    def collect(text, provider):
+    def collect(text, provider, finish=None):
+        counts = Counter()
         accepted = 0
-        for index, value in _parse_ai_json(text).items():
-            if index in pending and validated_decision(value) is not None:
-                decisions[index] = value
+        parsed = _parse_ai_json(text, counts)
+        missing = len(pending.keys() - parsed.keys())
+        if missing:
+            counts["index_missing_or_rejected"] += missing
+        for index, value in parsed.items():
+            if index not in pending:
+                counts["index_unknown_or_resolved"] += 1
+            elif issue := _provider_decision_issue(value):
+                counts[issue] += 1
+            else:
+                decisions[indices[index]] = value
                 del pending[index]
                 accepted += 1
+        if finish in ("MAX_TOKENS", "length"):
+            counts["output_truncated"] += 1
+        if pending:
+            counts["unresolved"] = len(pending)
         print(f"[COMMENT-AI] {provider}: {accepted} valid decisions, {len(pending)} unresolved.")
+        if counts:
+            print("[COMMENT-AI-DIAGNOSTICS]", provider, json.dumps(counts, sort_keys=True))
 
     def post(url, **kwargs):
         remaining = deadline - time.monotonic() - 5
@@ -340,7 +437,13 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
             resp = post(g_url, headers={"x-goog-api-key": gemini_key}, json=body, allow_redirects=False)
             if resp is not None:
                 if resp.status_code == 200:
-                    collect(resp.json()["candidates"][0]["content"]["parts"][0]["text"], "Gemini")
+                    candidates = resp.json().get("candidates") or []
+                    candidate = candidates[0] if candidates else {}
+                    parts = (candidate.get("content") or {}).get("parts") or []
+                    # Do not concatenate reasoning or unrelated response parts.
+                    texts = [p["text"] for p in parts if isinstance(p, dict)
+                             and not p.get("thought") and isinstance(p.get("text"), str)]
+                    collect(texts[0] if len(texts) == 1 else "", "Gemini", candidate.get("finishReason"))
                 else:
                     print(f"[COMMENTS] Gemini could not review this batch (HTTP {resp.status_code}). Trying the next available model.")
                     if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
@@ -378,7 +481,9 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
                 if resp is None:
                     break
                 if resp.status_code == 200:
-                    collect(resp.json()["choices"][0]["message"]["content"], model_label)
+                    choices = resp.json().get("choices") or []
+                    choice = choices[0] if choices else {}
+                    collect((choice.get("message") or {}).get("content"), model_label, choice.get("finish_reason"))
                 else:
                     print(f"[COMMENTS] {model_label} could not review the batch (HTTP {resp.status_code}).")
                     if resp.status_code == 401:
@@ -436,7 +541,7 @@ def grounded_reply(decision, comment, used_replies=()):
     intent = context.intent_of(comment["text"])
     if intent == "disclosure":
         return context.DISCLOSURE_REPLY, "ENGAGE"
-    if intent == "reporting_fact":
+    if intent in {"reporting_fact", "unverified_detail"}:
         return "", "no_matching_evidence"
     fact_id = decision.get("fact_id")
     if intent in {"result", "news"}:
@@ -448,6 +553,7 @@ def grounded_reply(decision, comment, used_replies=()):
     if intent == "reporting_feedback" and not fact_id:
         reply = context.reporting_feedback_reply(
             comment["text"], decision["reply"].strip(), decision.get("tone"), used_replies,
+            anchor=decision.get("anchor"),
         )
         if reply:
             return reply, decision["reason"].strip().upper()
@@ -653,7 +759,8 @@ class CommentReview:
         entry = self.queue[cid]
         attempts = entry.get("attempts", 0) + 1
         entry.update(status="retry", error=reason, attempts=attempts,
-                     retry_at=time.time() + min(21600, 1800 * 2 ** min(attempts - 1, 4)))
+                     retry_at=time.time() + min(21600, (1200 if ai_deferred and not entry.get("action")
+                         and not entry.get("sent_at") else 1800) * 2 ** min(attempts - 1, 5)))
         self.stats["ai_retries" if ai_deferred else "errors"] += 1
         self.stats["retries"] += 1
 
@@ -685,6 +792,10 @@ class CommentReview:
             return
         eligible = [cid for cid, entry in self.queue.items()
                     if not entry.get("action") and entry.get("retry_at", 0) <= time.time()]
+        waiting = sum(not entry.get("action") and entry.get("retry_at", 0) > time.time()
+                      for entry in self.queue.values())
+        if waiting:
+            print("[COMMENT-AI-DIAGNOSTICS] retry_not_due:", waiting)
         for offset in range(0, min(len(eligible), batches * BATCH_SIZE), BATCH_SIZE):
             if self.deadline - time.monotonic() < 20:
                 self.deferred.add("time")
