@@ -1378,7 +1378,56 @@ def primary_description_statement(headline, options):
             and not re.search(r"(?:صحبت کرد|توضیح داد|گفت‌وگو کرد|اظهار نظر کرد|واکنش نشان داد)$", plain))
 
 
-def description_evidence(source_title, description, title=None):
+_WEBSITE_POSSESSION_END = re.compile(
+    r"\b(?:ن?دار(?:م|ی|د|یم|ید|ند)|ن?داشت(?:م|ی|یم|ید|ند)?|(?:ن?می)[‌ ]?[آ-ی‌]+ید)$"
+)
+_WEBSITE_DIRECT_END = re.compile(r"\b(?:ن?دار(?:م|ی|یم|ید)|ن?داشت(?:م|ی|یم|ید)|(?:ن?می)[‌ ]?[آ-ی‌]+ید)$")
+_WEBSITE_EXPLANATION_TOPIC = re.compile(
+    r"(?P<kind>توضیحات|توضیح[‌ ]های|صحبت[‌ ]های|اظهارات|گفته[‌ ]های) "
+    r"(?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){1,7}?) (?:درباره(?:ٔ|‌ی)?|در مورد) (?P<topic>.+)"
+)
+
+
+def website_title_only_prose(title):
+    """A literal source-title sentence for sparse official website longs.
+
+    Retain the entire attributed claim (including contrast, negation and
+    address), or frame a named speaker's explicit subject as discussion.
+    Never infer a person from tags or answer a question embedded in the title.
+    """
+    headline = _clean_description_headline(title, "")
+    if not headline or _DESCRIPTION_QUESTION.search(headline):
+        return ()
+    if match := _DESCRIPTION_SPEAKER.fullmatch(headline):
+        name, claim = match["name"], match["claim"].strip()
+        if (_DESCRIPTION_NON_SPEAKER.match(name)
+                or name in {"بیشتر", "اختصاصی", "توضیحات", "همه", "فوتبالی"}):
+            return ()
+        quote = any(claim.startswith(left) and claim.endswith(right)
+                    for left, right in (("«", "»"), ("“", "”"), ('"', '"')))
+        plain = (claim[1:-1] if quote else claim).rstrip(".!").strip()
+        if (not _safe_headline_words(plain) or not _WEBSITE_POSSESSION_END.search(plain)
+                or len(words(plain)) < 3 or _DESCRIPTION_QUESTION.search(plain)):
+            return ()
+        if quote:
+            return (f"{name} می‌گوید: {claim}.",)
+        if _DESCRIPTION_DIRECT.search(plain) or _WEBSITE_DIRECT_END.search(plain):
+            return (f"{name} می‌گوید: {plain}.",)
+        return (f"{name} می‌گوید {plain}.", f"به گفتهٔ {name}، {plain}.")
+    match = _WEBSITE_EXPLANATION_TOPIC.fullmatch(headline.rstrip(".!"))
+    if not match:
+        return ()
+    speaker, topic = match["speaker"], match["topic"]
+    if (not _safe_headline_words(topic) or len(words(topic)) < 2
+            or _DESCRIPTION_QUESTION.search(topic) or _DESCRIPTION_NON_SPEAKER.match(speaker)
+            or re.match(r"^(?:بیشتر|کامل|تکمیلی|این|آن|جدید|اختصاصی)(?: |$)", speaker)
+            or speaker.split()[-1] in _INCOMPLETE_END):
+        return ()
+    action = "توضیح می‌دهد" if match["kind"].startswith("توضیح") else "صحبت می‌کند"
+    return (f"{speaker} درباره {topic} {action}.",)
+
+
+def description_evidence(source_title, description, title=None, *, website_long=False):
     facts = description_facts(description, source_title)
     if len(source_title) > YOUTUBE_TITLE_LIMIT:
         narrative = short_caption_narrative(source_title, description)
@@ -1387,6 +1436,8 @@ def description_evidence(source_title, description, title=None):
     editorial = _source_editorial_prose(facts, title or source_title)
     headline = _clean_description_headline(source_title, description)
     options = _headline_prose_options(headline, description) if headline else ()
+    if website_long and headline and not options:
+        options = website_title_only_prose(headline)
     if caption := attributed_caption_prose(source_title, description):
         return [], source_title, (caption,)
     if not options and headline and _EDITORIAL_LEAD.match(headline) and _safe_headline_words(headline):
@@ -1428,8 +1479,8 @@ def _source_headline_prose(headline, description=""):
 
 
 def authored_description(draft, description, title, source_title, source_url, metadata_description,
-                         *, allow_source_headline=False, allow_link_only=False):
-    facts, headline, options = description_evidence(source_title, description, title)
+                         *, allow_source_headline=False, allow_link_only=False, website_long=False):
+    facts, headline, options = description_evidence(source_title, description, title, website_long=website_long)
     prose = validate_description_draft(draft, facts, title, headline_options=options if allow_source_headline else ())
     basis = "ai_verified"
     if not prose:

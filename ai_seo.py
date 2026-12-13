@@ -126,7 +126,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           "Do not draft prose or suggest visible hashtags; return hashtags: []. "
                           "Use context choices only as evidence for the title and hidden keyword tags.")
         description_source = None
-    facts, headline, headline_options = (source_packaging.description_evidence(description_title or title, description_source)
+    facts, headline, headline_options = (source_packaging.description_evidence(description_title or title, description_source,
+                                                                            website_long=fixed_title is not None)
                                          if description_source is not None else ([], "", ()))
     if facts or headline:
         system_prompt += source_packaging.PROSE_PROMPT

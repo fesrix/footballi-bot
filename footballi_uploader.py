@@ -696,7 +696,7 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
         description, basis = source_packaging.authored_description(
             draft, description_source, description_title, source_title, source_url or "", description,
             allow_source_headline=website_long or instagram or exact_website or long_source_fallback,
-            allow_link_only=allow_link_only,
+            allow_link_only=allow_link_only, website_long=website_long,
         )
         if short_narrative and basis in {"source_credit", "source_headline"}:
             # Prose recovery is independent of title recovery. Keep any already
