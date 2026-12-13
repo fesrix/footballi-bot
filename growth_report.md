@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
+- Found 6 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,9 +24,9 @@
 - Telegram review, 186 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 0 comments, and kept 5 without a reply.
-- 14 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 6 new comments; reviewed 6.
+- Sent 1 replies, removed 0 comments, and kept 3 without a reply.
+- 16 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
 ## Performance by category
@@ -58,7 +58,7 @@
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-14
 - Public uploads indexed: 323 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 41 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 5
+- Memberships still to check or add: 13
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=3GEG2-sQu6g)
@@ -71,17 +71,17 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 29 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 4 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 7 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 16 related videos
 - باشگاه صنعت نفت · 8 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw), [Video](https://www.youtube.com/watch?v=Gw5Ivd1e5r8)
-- مصاحبه | باشگاه استقلال · 8 related, 4 publication dates with demand · existing_private_or_ambiguous · [Video](https://www.youtube.com/watch?v=2gq7Y5412_w), [Video](https://www.youtube.com/watch?v=MS_Tao1N07g), [Video](https://www.youtube.com/watch?v=NhVLb_lqlFc)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه استقلال خوزستان · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
 - باشگاه فولاد · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=vMOuPdgcQlw)
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
+- باشگاه نساجی · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=3KS9sLHcHO0), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=R2Uy8OtsuQM)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
 - [New public playlist](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 2026-12-07
 - [New public playlist](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 2026-12-14
