@@ -14,30 +14,31 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 9 videos: Missing audio.
-- Telegram review, 367 videos: The file did not pass the video quality or format checks.
+- Telegram review, 368 videos: The file did not pass the video quality or format checks.
 - Telegram review, 180 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 3 comments, and kept 6 without a reply.
+- Found 5 new comments; reviewed 5.
+- Sent 0 replies, removed 2 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 107 | 922226 | 356258.0 | 1044 |
-| VIDEO | 212 | 250129 | 435701.0 | 520 |
+| SHORTS | 107 | 922115 | 356284.0 | 1045 |
+| VIDEO | 212 | 250116 | 435693.0 | 520 |
 | SUMMARY | 19 | 43987 | 158022.0 | 84 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3817 | 10520.0 | 12 |
-| POSHTE_KHAT | 8 | 3762 | 9218.0 | 10 |
+| POSHTE_KHAT | 8 | 3756 | 9216.0 | 10 |
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
@@ -49,7 +50,7 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-10 | Revision: 6cd4051a6b604179
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 118 mature samples, preferred Tehran times: 17:00
 - short: 82 mature samples, preferred Tehran times: 11:30, 19:00
