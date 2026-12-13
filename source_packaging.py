@@ -553,6 +553,98 @@ _SHORT_HARD_CORRECTION = re.compile(
 )
 
 
+_IG_GENERIC_TITLE = re.compile(
+    r"^(?:موضوع(?: این)? ویدیو|موضوع کلیپ)(?:\s*[:：]|\s+)|"
+    r"^(?:وید[یئ]و(?:یی?)?|کلیپ|فیلم|شورت|گزارش)(?:\s+(?:کوتاه|جالب|دیدنی|جدید|جذاب|اختصاصی|فوتبالی|فوتبال ایران|فوتبال))*[.!؟?]*$"
+)
+
+
+def generic_instagram_title(title):
+    return isinstance(title, str) and bool(_IG_GENERIC_TITLE.search(title.strip()))
+
+
+def specific_instagram_title(title):
+    return (isinstance(title, str) and readable_headline(title) and meaningful_source_headline(title)
+            and not generic_instagram_title(title) and not _PROMOTION.search(title)
+            and not contains_source_instruction(title) and not _PROSE_INSTRUCTIONS_FOR_TITLE.search(title)
+            and not any(unicodedata.category(c) in {"Cc","Cf","Cs"} and c != "\u200c" for c in title))
+
+
+_IG_EDITORIAL_LEAD = re.compile(
+    r"(?P<label>صحبت[‌ ]های|اظهارات|مصاحبه(?:‌ی)?|گفت[‌ ]?و[‌ ]?گو(?:ی)?|واکنش|توضیحات) "
+    r"(?:(?P<hype>جنجالی|شنیدنی|دیدنی|جالب|مفصل) )?"
+    r"(?P<subject>[^،؛;:.!?؟]{2,65}?) "
+    r"(?P<context>(?:قبل از|بعد از|پیش از|پس از|در حاشیه|در پایان|درباره|در جریان) [^،؛;:.!?؟]{2,60})"
+)
+_REPORTED_FEELING = re.compile(
+    r"^(?:او|وی|ایشان) (?:برای خودش )?ابراز (?P<feeling>تاسف|تأسف|نگرانی|رضایت|خوشحالی) کرد(?: که .+)?[.!]?$"
+)
+_EVENT_WITH_ADJUNCT = re.compile(
+    r"(?P<actor>[آ-ی‌]+(?: [آ-ی‌]+){0,7}) با حضور [^،؛;.!؟?]{2,65}? "
+    r"(?P<event>(?:برنامه|جلسه|تمرین|مراسم|رقابت|مسابقه|دیدار|نشست|فعالیت) [^،؛;.!؟?]{2,65}?) "
+    r"(?P<verb>اجرا کرد|برگزار کرد|انجام داد|آغاز کرد|به پایان رساند)[.!]?$"
+)
+
+
+_EVENT_WITH_TOPIC = re.compile(
+    r"(?P<actor>[آ-ی‌]+(?: [آ-ی‌]+){0,7}) درباره(?:ٔ|‌ی)? (?P<topic>[^،؛;.!؟?]{3,75}?) "
+    r"(?P<event>(?:جلسه|نشست|برنامه|مراسم|تمرین) [آ-ی‌]+?)ی? "
+    r"(?P<verb>برگزار کرد(?:ند)?|اجرا کرد(?:ند)?|انجام داد(?:ند)?)[.!]?$"
+)
+
+
+def editorial_event_headlines(passage, caption):
+    """Recover a complete independently sourced event label, never a partial quote."""
+    if (not passage or _SHORT_HARD_CORRECTION.search(caption)
+            or contains_source_instruction(passage) or _PROSE_INSTRUCTION.search(passage)
+            or re.search(r'[«»"“”؟?]', passage)):
+        return []
+    # Detached later passages may qualify an apparent event, or be speech.
+    if any(_TITLE_FOLLOWUP_RISK.search(line) or re.search(r'[«»"“”؟?]', line)
+           for line in list(description_lines(caption))[1:]):
+        return []
+    output = []
+    head, sep, tail = re.split(r"([؛;])", passage, maxsplit=1) if re.search(r"[؛;]",passage) else (passage,"","")
+    if sep and (lead := _IG_EDITORIAL_LEAD.fullmatch(head.strip())):
+        subject, context = lead["subject"], lead["context"]
+        if (_short_topic_phrase(subject) and _short_topic_phrase(context)
+                and not _short_scope_risk(subject) and not _UNSAFE_CUT.search(head)
+                and not _TITLE_FOLLOWUP_RISK.search(head)
+                and not re.match(r"^(?:اما|ولی|بلکه|اگر|شاید|به شرط|در واقع)\b", tail.strip())):
+            # The source's own editorial introduction is a complete headline.
+            # A direct attributed feeling may name the precise statement type
+            # without guessing any missing subject or interpreting criticism.
+            # A singular pronoun after a multiple-person or person-focused
+            # topic is not enough to attribute the following feeling.
+            single_speaker = not re.search(r"\b(?:و|یا|مربیان|بازیکنان|مدیران|هواداران|اعضا|اعضای|گروهی|جمعی)\b", subject)
+            temporal_event = re.match(r"^(?:قبل از|بعد از|پیش از|پس از|در پایان|در حاشیه|در جریان) (?:بازی|دیدار|مسابقه|مسابقات|رقابت|رقابت‌های|تمرین|نشست|کنفرانس)\b", context)
+            if single_speaker and temporal_event and (feeling := _REPORTED_FEELING.fullmatch(tail.strip())):
+                output.append(f"ابراز {feeling['feeling']} {subject} {context}")
+            output.append(f"{lead['label']} {subject} {context}")
+    # A stand-alone event clause after an explicit introductory setting can
+    # retain its predicate even if a participant adjunct makes it too long.
+    if (not _UNSAFE_CUT.search(passage) and not _QUALIFIED.search(passage)
+            and not _TITLE_FOLLOWUP_RISK.search(passage)):
+        match_context = re.fullmatch(r"(?:در جریان|در حاشیه|پیش از|پس از|بعد از|در پایان) [^،,؛;.!؟?]{2,70}[،,] (?P<event>.+)", passage)
+        if match_context:
+            event = match_context["event"].rstrip(".!")
+            if _complete_title_clause(event) and specific_instagram_title(event):
+                output.append(event)
+            if structured := _EVENT_WITH_ADJUNCT.fullmatch(event):
+                label = f"{structured['actor']} {structured['event']} {structured['verb']}"
+                if not _short_scope_risk(structured["actor"]) and _complete_title_clause(label):
+                    output.append(label)
+            if discussion := _EVENT_WITH_TOPIC.fullmatch(event):
+                actor = discussion["actor"]
+                # A locative adjunct can be omitted when the subject remains
+                # a literal plural role, not an inferred speaker or entity.
+                actor = re.sub(r" حاضر در [آ-ی‌ ]+$", "", actor)
+                topic = discussion["topic"]
+                if not _short_scope_risk(actor) and not _short_scope_risk(topic):
+                    output.append(f"{discussion['event']} {actor} درباره {topic}")
+    return list(dict.fromkeys(value for value in output if specific_instagram_title(value)))
+
+
 def _short_editorial_events(passage, caption):
     # Derive only complete, bounded events from a plain editorial segment.
     # Do not interpret dialogue, an unsupported tag, ambiguity or a correction.
@@ -600,7 +692,9 @@ def short_caption_title_evidence(title, caption):
     actor = entities[0][1] if entities and entities[0][0] == 0 else ""
     # A source-verified start anchor is needed; an arbitrary hashtag elsewhere
     # in the sentence is not evidence of a speaker or agent.
-    candidates = [event] if (event := independent_event_title(passage)) else []
+    candidates = editorial_event_headlines(passage, caption)
+    if event := independent_event_title(passage):
+        candidates.append(event)
     candidates.extend(_short_editorial_events(passage, caption))
     if actor and narrative and passage.startswith(actor + " "):
         tail = passage[len(actor):].strip().rstrip(".!")

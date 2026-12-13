@@ -506,7 +506,15 @@ def short_caption_packaging(candidate):
             or str((candidate.get("source_metadata") or {}).get("ownerUsername") or "").casefold() != "footballiapp"):
         return "", "", {}
     source = publication_source_title(candidate)
-    caption = candidate.get("description") or ""
+    raw = candidate.get("instagram_raw_caption")
+    caption = raw if isinstance(raw, str) else candidate.get("description") or ""
+    lead = source_packaging.instagram_caption_headline(caption)
+    if (not source_packaging.specific_instagram_title(source) and
+            (not source_packaging.meaningful_source_headline(source)
+             or source_packaging.generic_instagram_title(source))):
+        source = lead or source
+    elif len(source) == 95 and lead.startswith(source) and len(lead) > len(source):
+        source = lead
     evidence = source_packaging.short_caption_title_evidence(source, caption)
     titles = evidence.get("titles") or []
     return (titles[0] if titles else ""), source_packaging.short_caption_narrative(source, caption), evidence
@@ -1587,6 +1595,8 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             skip_queue_duplicate(state, top, review_item, duplicate_kind)
             continue
         if official_instagram_short(top, top.get("verified_is_short") is True, route):
+            if top.get("instagram_title_hold") and not telegram.approved_instagram_editorial_title(source, review_item or {}):
+                continue
             reason = instagram_caption_error(top)
             if reason and reason != "raw_caption_missing":
                 if top.get("instagram_caption_hold") != reason:
@@ -1758,7 +1768,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             priority_only and not strict, video_file, thumb_file, tehran_now, deadline
         )
         if not published:
-            if top.get("instagram_caption_hold") or top.get("website_title_hold") or top.get("programme_hold") or (strict and top.get("originals_decision") != "approved"):
+            if top.get("instagram_title_hold") or top.get("instagram_caption_hold") or top.get("website_title_hold") or top.get("programme_hold") or (strict and top.get("originals_decision") != "approved"):
                 continue
             break  # The platform-wide limit applies to every candidate.
         uploaded_urls.add(top["url"])
@@ -1789,6 +1799,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     route = telegram.approval_route(state, candidate)
     approved_instagram = bool(approval_card and route == "telegram_review" and source_id.startswith("instagram:"))
     exact_instagram = bool(approved_instagram and official_instagram_short(candidate, is_short, route))
+    owner_title = telegram.approved_instagram_editorial_title(source_id, approval_card or {}) if exact_instagram else ""
     if exact_instagram:
         if reason := instagram_caption_error(candidate):
             hold_instagram_caption(state, candidate, approval_card, reason)
@@ -1838,9 +1849,20 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "kickoff_at": candidate.get("kickoff_at"),
         }
     source_title, source_description = publication_source_title(candidate), candidate.get("description") or ""
+    if exact_instagram:
+        source_description = candidate["instagram_raw_caption"]
     repaired_headline = False
     if website_long:
         source_title = website_title
+    elif exact_instagram:
+        lead = source_packaging.instagram_caption_headline(source_description)
+        if (not source_packaging.meaningful_source_headline(source_title)
+                or source_packaging.generic_instagram_title(source_title)
+                or (len(source_title) == 95 and lead.startswith(source_title) and len(lead) > len(source_title))):
+            source_title = lead or source_title
+        clean_headline = source_packaging.recover_source_headline(source_title, source_description, instagram=True)
+        repaired_headline = clean_headline != source_title
+        source_title = clean_headline
     elif approved_instagram or route == "trusted_show" or source_id.startswith("footballi:"):
         clean_headline = recovered_publication_title(candidate)
         repaired_headline = clean_headline != source_title
@@ -1849,8 +1871,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     short_title_evidence = None
     short_editorial = (is_short and approved_instagram and not footballi_show(candidate)
                        and not source_packaging.programme_label(source_title, title_category))
-    short_rescue = (short_editorial and not source_packaging.usable_source_headline(
-        source_packaging.fit_headline(source_title, title_category)))
+    fitted_source = source_packaging.fit_headline(source_title, title_category)
+    short_rescue = (short_editorial and not (source_packaging.specific_instagram_title(fitted_source)
+                     if exact_instagram else source_packaging.usable_source_headline(fitted_source)))
     if short_editorial:
         evidence_topic, short_narrative, authoring = short_caption_packaging(candidate)
         if short_rescue:
@@ -1884,7 +1907,15 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                   or source_description)
     if website_long:
         description_source = None if website_description else (editorial_description or source_packaging.website_og_prose(source_description))
-    if website_description:
+    if owner_title:
+        seo = ai_seo.source_seo_metadata(owner_title, source_description, cat, is_short) or {
+            "title": owner_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
+    elif exact_instagram and short_rescue and not source_packaging.specific_instagram_title(short_topic):
+        # The model can only choose among verified alternatives; an artificial
+        # topic label provides no safe final title and does not warrant a call.
+        seo = ai_seo.source_seo_metadata(source_title, source_description, cat, is_short) or {
+            "title": source_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
+    elif website_description:
         seo = {"title": website_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
     elif arm == "treatment":
         seo = ai_seo.generate_seo_metadata(source_title, source_description, title_category, False,
@@ -1962,6 +1993,13 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                         "reconciliation_tag": instagram_reconciliation_tag(approval_card)} if exact_instagram else {}),
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
+        if owner_title:
+            metadata["title"] = owner_title
+        elif exact_instagram and not source_packaging.specific_instagram_title(metadata["title"]):
+            for supported in (short_topic, source_title):
+                if source_packaging.specific_instagram_title(supported):
+                    metadata["title"] = supported
+                    break
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
         candidate["originals_decision"] = decision
         if decision != "approved":
@@ -1995,7 +2033,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
     baseline_title = final_title
     variant = trial_outcome = "baseline"
-    if trial == packaging_pilot.TITLE_PILOT_VERSION and trial_arm == "treatment":
+    if not owner_title and trial == packaging_pilot.TITLE_PILOT_VERSION and trial_arm == "treatment":
         proposal = packaging_pilot.source_title_variant(source_title)
         trial_outcome = "no_safe_source_title"
         if proposal:
@@ -2033,6 +2071,15 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     link_only = (allow_link_only and description_trace.get("basis") == "source_link_only"
                  and marker in final_desc.splitlines()
                  and final_desc.splitlines()[-1:] == [format_source_description("", source_url)])
+    if exact_instagram and not source_packaging.specific_instagram_title(final_title):
+        candidate["instagram_title_hold"] = True
+        approval_card["instagram_title_required"] = True
+        code = approval_card["button_id"][:12].upper()
+        telegram.set_notice(approval_card, "عنوان مستند کافی نیست. فایل و تأیید حقوق حفظ شده‌اند. برای ثبت عنوان تحریریه بفرست:\n/title " + code + " عنوان پیشنهادی")
+        print("[TITLE] Exact Instagram Short deferred | reason=editorial_title_required")
+        save_state(state)
+        return False
+    candidate.pop("instagram_title_hold", None)
     if ((not website_long and (not source_packaging.readable_headline(final_title)
             or source_packaging.clipped_source_prefix(final_title, source_title)))
             or (website_long and (final_title != website_title or not source_packaging.website_title_valid(final_title)
