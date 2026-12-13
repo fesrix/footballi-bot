@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-12 → 2026-12-10
 - Tracked videos: 367
-- Queue size: 1
-- Uploads today: 23
+- Queue size: 0
+- Uploads today: 1
 
 ## This run at a glance
 
@@ -14,9 +14,9 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 1 videos in the publishing queue at the end of the regular pass.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
+- 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
@@ -24,8 +24,8 @@
 - Telegram review, 186 videos: Declined during Telegram review.
 
 ### Comments
-- Found 8 new comments; reviewed 8.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 13 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
@@ -42,7 +42,7 @@
 | UNKNOWN | 1 | 3211 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 11; Shorts: 11; priority uploads: 1.
+- Regular long videos: 0; Shorts: 1; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -50,23 +50,24 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-10 | Revision: 6cd4051a6b604179
-- Updated profiles: none
+- Updated profiles: short
 - Candidates with an Analytics adjustment: 0
 - main: 118 mature samples, preferred Tehran times: 17:00
-- short: 82 mature samples, preferred Tehran times: 11:30, 19:00
+- short: 82 mature samples, preferred Tehran times: 11:30, 18:30
+- Published at 00:01 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-13
-- Public uploads indexed: 322 | Awaiting classification: 10 | Reviewed against archive decisions: 147 | Ambiguous: 36 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 0
+- Mode: auto | Status: deferred (YouTube HTTP 404) | Tehran date: 2026-12-14
+- Public uploads indexed: 323 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 41 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: unknown
 - Additions today: 0 (0 archive, 0 new)
-- Additions this week: 6 archive, 5 new
+- Additions this week: 0 archive, 0 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=3GEG2-sQu6g)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 2 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 9 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 7 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 29 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
