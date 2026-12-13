@@ -168,6 +168,20 @@ def owner_approval(source, item):
     return approval if decided.tzinfo is not None else None
 
 
+def approved_instagram_editorial_title(source, record):
+    from source_packaging import specific_instagram_title
+
+    value = record.get("instagram_editorial_title")
+    approval = owner_approval(source, record)
+    if (source.startswith("instagram:") and record.get("status") == "approved"
+            and record.get("instagram_title_required") is True and approval
+            and approval.get("route") == "telegram_review" and isinstance(value, dict)
+            and value.get("sha256") == approval["sha256"]
+            and specific_instagram_title(value.get("title"))):
+        return value["title"]
+    return ""
+
+
 def approval_route(state, candidate):
     source = source_id(candidate)
     item = state.get("telegram_review", {}).get("items", {}).get(source, {})
@@ -274,6 +288,9 @@ class TelegramReview:
                               if len(items) == 1 and items[0].get("message_id")
                               else "این پیشنهاد پیدا نشد یا منقضی شده است.")
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
+                elif content == "/title" or content.startswith("/title "):
+                    result = self.register_instagram_title(review, content)
+                    review.setdefault("receipts", {})[str(message["message_id"])] = result
                 elif content == "/force" or content.startswith("/force "):
                     link = content.removeprefix("/force").strip()
                     result = self.register_link(state, link, message["message_id"], force=True)
@@ -307,6 +324,30 @@ class TelegramReview:
     def is_owner(self, sender, message):
         chat = message.get("chat") or {}
         return sender.get("id") == self.owner and chat.get("id") == self.owner and chat.get("type") == "private"
+
+    def register_instagram_title(self, review, command):
+        from source_packaging import specific_instagram_title
+
+        match = re.fullmatch(r"/title ([A-Fa-f0-9]{12}) ([^\r\n]+)", command)
+        if not match or preview_only():
+            return "برای عنوان تحریریه از فرمان /title کد عنوان استفاده کن."
+        code, title = match.groups()
+        title = title.strip()
+        if not specific_instagram_title(title):
+            return "عنوان کامل فارسی و حداکثر ۱۰۰ کاراکتر بفرست؛ عنوان کلی قابل قبول نیست."
+        matches = [(key, card) for key, card in review["items"].items()
+                   if card.get("button_id", "").startswith(code.lower())]
+        if len(matches) != 1:
+            return "این پیشنهاد پیدا نشد یا منقضی شده است."
+        key, card = matches[0]
+        approval = owner_approval(key, card)
+        if (not key.startswith("instagram:") or card.get("status") != "approved"
+                or card.get("instagram_title_required") is not True or not approval
+                or approval.get("route") != "telegram_review"):
+            return "فقط ریل تأییدشده‌ای که منتظر عنوان تحریریه است قابل ثبت است."
+        card["instagram_editorial_title"] = {"title": title, "sha256": approval["sha256"]}
+        set_notice(card, "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.")
+        return "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
 
     def register_link(self, state, link, message_id, *, force=False):
         if not link or re.search(r"\s", link):

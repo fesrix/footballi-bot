@@ -215,9 +215,9 @@ class CompleteMetadataTests(unittest.TestCase):
         log = io.StringIO()
         with contextlib.redirect_stdout(log):
             published, insert, _, _, _ = self.upload("ویدیوی فوتبالی", "#سپیدار", provider=False)
-        self.assertTrue(published)
-        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], "ویدیوی فوتبالی")
-        self.assertIn("[TITLE] basis=generic_fallback reason=no_safe_complete_source_title", log.getvalue())
+        self.assertFalse(published)
+        insert.assert_not_called()
+        self.assertIn("reason=editorial_title_required", log.getvalue())
 
     def test_title_recovery_rejects_conflicting_or_qualified_continuations(self):
         first = "نوید نمونه معتقد است که بازی مقابل آراد از رویارویی با کیان و بهرام سخت‌تر است!"
@@ -274,7 +274,7 @@ class CompleteMetadataTests(unittest.TestCase):
             ("در جریان مسابقات شنا در سالن مرکزی شهر، تیم سپیدار با حضور مربیان و اعضای تیم منطقه "
              "برنامه تمرینی مشترکی برای آماده‌سازی ورزشکاران اجرا کرد.",
              "#تیم_سپیدار #تیم_منطقه #شنا",
-             "موضوع ویدیو: شنا، تیم سپیدار و تیم منطقه"),
+             "تیم سپیدار با حضور مربیان و اعضای تیم منطقه برنامه تمرینی مشترکی برای آماده‌سازی ورزشکاران اجرا کرد"),
         )
         for raw, tags, expected in examples:
             caption = ".\n💬 " + raw + "\n\n" + tags
@@ -412,28 +412,26 @@ class CompleteMetadataTests(unittest.TestCase):
                 self.assertIn("source", offered)
         self.assertEqual(packaging.short_caption_title_evidence("ویدیوی فوتبالی", "#نوید_نمونه"), {})
 
-    def test_verified_prose_reaches_model_without_safe_title_and_sparse_input_stays_generic(self):
+    def test_verified_event_reaches_model_and_sparse_input_needs_editorial_title(self):
         raw = ("در جریان برنامه آموزشی طولانی امروز، مربیان حاضر در سالن اصلی درباره روش‌های آماده‌سازی "
                "ورزشکاران برای رقابت‌های محلی جلسه مشترکی برگزار کردند!")
         self.assertGreater(len(raw), 100)
         published, insert, _, request, verify = self.upload(raw, ".\n" + raw,
             provider=True, reply={"refusal":"fixture"}, review_title="ویدیوی فوتبالی")
         self.assertTrue(published)
-        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], "ویدیوی فوتبالی")
+        expected = "جلسه مشترک مربیان درباره روش‌های آماده‌سازی ورزشکاران برای رقابت‌های محلی"
+        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], expected)
         self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["description"], ".\n" + raw)
         request.assert_called_once()
         offered = json.loads(request.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])
         self.assertEqual(offered["title_source_fact"], raw)
-        self.assertEqual(offered["titles"], ["ویدیوی فوتبالی"])
+        self.assertEqual(offered["titles"], [expected])
         verify.assert_called_once()
-        published, insert, _, request, _ = self.upload("ویدیوی فوتبالی", "#سپیدار", provider=True)
-        self.assertTrue(published)
-        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], "ویدیوی فوتبالی")
-        # Existing sparse-title selection may run, but cannot receive or
-        # fabricate a nonexistent trusted editorial passage.
-        if request.called:
-            offered = json.loads(request.call_args.kwargs["json"]["contents"][0]["parts"][0]["text"])
-            self.assertNotIn("title_source_fact", offered)
+        published, insert, card, request, _ = self.upload("ویدیوی فوتبالی", "#سپیدار", provider=True)
+        self.assertFalse(published)
+        insert.assert_not_called()
+        request.assert_not_called()
+        self.assertTrue(card["instagram_title_required"])
 
     def test_topic_fallback_uses_only_corroborated_source_entities_and_safe_prose(self):
         raw = ("نوید نمونه در گفت و گوی امروز خود درباره برنامه‌های آماده‌سازی قبل از مسابقه "
@@ -534,7 +532,7 @@ class CompleteMetadataTests(unittest.TestCase):
                 self.assertEqual(snippet["title"], expected)
                 self.assertEqual(snippet["description"], REACTION_CAPTION)
 
-    def test_sparse_approved_caption_publishes_and_placeholder_yields_to_a_specific_caption(self):
+    def test_sparse_approved_caption_holds_and_placeholder_yields_to_a_specific_caption(self):
         for title, caption, expected_title, expected_prose in (
             ("ویدیوی فوتبالی", "#فوتبالی", "ویدیوی فوتبالی", "منبع این ویدیو، صفحهٔ فوتبالی در اینستاگرام است."),
             (REACTION_TITLE + ":", REACTION_TITLE + ":\n\n#کشتی", REACTION_TITLE,
@@ -543,9 +541,15 @@ class CompleteMetadataTests(unittest.TestCase):
         ):
             with self.subTest(title=title, caption=caption):
                 published, insert, card, request, verify = self.upload(title, caption, provider=False)
-                self.assertTrue(published)
                 request.assert_not_called()
                 verify.assert_called_once()
+                if expected_title == "ویدیوی فوتبالی":
+                    self.assertFalse(published)
+                    insert.assert_not_called()
+                    self.assertEqual(card["status"], "approved")
+                    self.assertTrue(card["instagram_title_required"])
+                    continue
+                self.assertTrue(published)
                 snippet = insert.call_args.kwargs["body"]["snippet"]
                 self.assertEqual(snippet["title"], expected_title)
                 self.assertEqual(snippet["description"], caption)
