@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,9 +24,9 @@
 - Telegram review, 186 videos: Declined during Telegram review.
 
 ### Comments
-- Found 10 new comments; reviewed 10.
-- Sent 0 replies, removed 0 comments, and kept 8 without a reply.
-- 18 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 8 new comments; reviewed 8.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- 22 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
 ## Performance by category
