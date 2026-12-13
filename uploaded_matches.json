@@ -67523,7 +67523,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-13T04:01:47.210941+00:00",
+    "finished_at": "2026-12-13T07:32:53.891452+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 6,
     "rejected_by_reason": {},
@@ -67544,6 +67544,24 @@
     "learning": {
       "revision": "eb43184a62c04441",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 179,
+        "editorial_approval_missing": 17,
+        "quality_or_format_rejected": 362,
+        "missing_audio": 9
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797104333.573325,
@@ -90209,22 +90227,46 @@
         "reviewed_at": 1797132693,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgycOL555caHOCtCtWZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "1d3e1d9f1db68c5d5ae0667d6c3028479f5ebcd7f4c9f3d846613ef626da457f",
+        "reviewed_at": 1797134577,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwg4UKBmMuPD6aQozl4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "24d2d300171f77c598d2247589389d43420ca59e174b7ec5ae051d0b750262d7",
+        "reviewed_at": 1797134578,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgynWtUUdIk_485fved4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "76ea1cd0ea09eba8641a46c997f0752829d2e322a2582176a88e8046ff0e8973",
+        "reviewed_at": 1797134579,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-12",
-      "read": 500,
-      "write": 1800,
-      "moderation_write": 1500
+      "read": 510,
+      "write": 1900,
+      "moderation_write": 1600
     },
     "last_run": {
-      "discovered": 14,
-      "reviewed": 14,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 14,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -90234,16 +90276,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 500,
-      "write_units": 1800,
-      "moderation_write_units": 1500
+      "read_units": 510,
+      "write_units": 1900,
+      "moderation_write_units": 1600
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWs1RVJYZE9la1V5VG1wSmVVNVVVWE5OVkdNMVRtcFpNRTFVUVROTlZGa3lUV3BKTVU1RGQybFdWMlExWkdwS00xZFViR0ZpUkZJMFZHdG5NMVl3U2twYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc01rMXVaRnBQVm5CelRraG9UMU5FWkZoUmEyeHJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1cWEzcE9la2t5VG5wRmVrMVVUWE5OVkdNMVRtcFJNazlVVFROTmFsa3pUVlJOZUUxNWQybFdWMlEwVjBad2RGUlhXVE5WVjA1TlRsZFNkVnBXVmtsU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1dWZHRNVTVhYW1SU1dUQjNNVnBITld4V1ZXaEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998407,
+  "last_successful_run_slot": 998408,
   "footballi_recent_publications": {
     "1081707": 1797129085.2092383,
     "1081706": 1797127285.4134197,
@@ -113225,11 +113267,17 @@
         "generation": 1,
         "sha256": "d40c776690c33af5649c709fe5309418664d6f22b5e6cb1c817345e646f10a49",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nخلیل‌زاده: بغض کردم و خسته شدم این‌قدر فحش ناموس خوردم؛ دیگر برای تراکتور بازی نمی‌کنم!\nhttps://www.instagram.com/p/Dg3FGwmtHc-/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797104840.0\nشورت | 142 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nخلیل‌زاده: بغض کردم و خسته شدم این‌قدر فحش ناموس خوردم؛ دیگر برای تراکتور بازی نمی‌کنم!\nhttps://www.instagram.com/p/Dg3FGwmtHc-/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797104840.0\nشورت | 142 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1627
       }
     },
     "updated_at": 1797104618.1060345,
     "keyboard_codes": [
+      "EF4363226C61",
+      "E162C8F95376",
+      "76D149BD5F89",
+      "5367808E94EC",
+      "648D9FD2AD30",
       "4D9EB7E5AB6C",
       "69D8AF9D79D0",
       "65B0A0F2F75E",
@@ -113239,7 +113287,7 @@
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 6
+    "keyboard_waiting": 11
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
