@@ -74104,7 +74104,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T08:31:07.587657+00:00",
+    "finished_at": "2026-12-14T12:01:26.693182+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74125,6 +74125,24 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 186,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 383,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797193881.045206,
@@ -100282,22 +100300,38 @@
         "reviewed_at": 1797235379,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwh8QWY4WEB8XCQfZx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e935bed4281d43a476e1fa87797b41cd8a2c6f91c3f20e4df23a093fb9e2d7de",
+        "reviewed_at": 1797237090,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzrQ7IsY3lu7-KwJ_p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "47f528e1449b1f2cf15174dd2172dee12631b10c882b3ff53f500ee3047fe043",
+        "reviewed_at": 1797237090,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 48,
+      "read": 56,
       "write": 2000,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 2,
       "replied": 0,
-      "deleted": 40,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -100309,16 +100343,16 @@
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 48,
+      "read_units": 56,
       "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxcVNUQk9SRVUwVG1wRk5VNTZUWE5OVkdNMVRucEJlVTFxVVRCTlZHY3lUVlJyTTAxNWQybFdWMlEwWkRGdmQwOUZkRnBXYW1oUVZqQkdlbGRJVG1Ga1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb00xZHFRVFJUTVd4WFQwVTVXRkZZVGxsak1YQXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRWF6Tk9hbU16VGxSRk0wNXFZM05OVkdNMVRtcHJkMDlVWXpKT2VtTXhUVlJqTWs1NWQybFdWMlEwV1ZoT1JGUkZUalZSYlVveFRraHdTbGd3Y0doVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FHTXdUazFSTTJ4RFdXNVZNR1ZyYkdaVGJVWlBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998464,
+  "last_successful_run_slot": 998465,
   "footballi_recent_publications": {
     "1081992": 1797237066.8799567,
     "1081991": 1797237066.8799567,
@@ -124262,16 +124296,18 @@
         "generation": 1,
         "sha256": "e51f0e4bd4b110ecef92942b9ae04d04b5b24ffe02df73b2be4fd551d24bf698",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگفتگو با حیدری رئیس کمیته امور استان و عضو هیات رئیسه فدراسیون فوتبال\nhttps://footballi.net/video/1081992/%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D8%A7%D9%85%D9%88%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D8%B1%D8%A6%DB%8C%D8%B3%D9%87-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 199 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفتگو با حیدری رئیس کمیته امور استان و عضو هیات رئیسه فدراسیون فوتبال\nhttps://footballi.net/video/1081992/%DA%AF%D9%81%D8%AA%DA%AF%D9%88-%D8%A8%D8%A7-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D8%A7%D9%85%D9%88%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D8%B1%D8%A6%DB%8C%D8%B3%D9%87-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 199 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1757
       }
     },
     "updated_at": 1797193844.782232,
     "keyboard_codes": [
+      "B3CF53974587",
       "D56C376C7AE9"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
