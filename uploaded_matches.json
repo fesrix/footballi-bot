@@ -1169,7 +1169,55 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1081993,
+      "published_at": null,
+      "discovered_at": 1797238910.205286,
+      "url": "https://footballi.net/video/1081993/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%DA%AF%D8%A7%D8%AA%D8%B3%D8%A7%D9%84%D9%88%D9%81-%D8%A7%D8%B2-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%DA%A9%D9%85-%D9%86%D8%B8%DB%8C%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "title": "بازدید گاتسالوف از امکانات کم‌ نظیر کشتی ایران",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | کشتی,فدراسیون کشتی,گاتسالوف",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-ad7dd8cc-d882-4d46-9dc6-2af0eb5e845a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/eOAqdpP8eXrou3vKrMr9JCgtAvjpO8SKBn5Rorut.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1081993/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%DA%AF%D8%A7%D8%AA%D8%B3%D8%A7%D9%84%D9%88%D9%81-%D8%A7%D8%B2-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%DA%A9%D9%85-%D9%86%D8%B8%DB%8C%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1797238909.1475613,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797238910.2054577,
+      "attempt_count": 2,
+      "is_short": true,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": true,
+      "duration_seconds": 44.6,
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": null,
+        "duration_seconds": 44.6,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "not_applicable",
+          "outcome": "not_applicable"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3388,7 +3436,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1081998,
+  "max_seen_video_id": 1082005,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -74104,8 +74152,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T12:32:09.122631+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-14T09:31:27.181343+00:00",
+    "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -74125,24 +74173,6 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 188,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 384,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797193881.045206,
@@ -100370,6 +100400,11 @@
   },
   "last_successful_run_slot": 998466,
   "footballi_recent_publications": {
+    "1082005": 1797240685.4524539,
+    "1082004": 1797240685.4524539,
+    "1082003": 1797240685.4524539,
+    "1082001": 1797240685.4524539,
+    "1082000": 1797240685.4524539,
     "1081998": 1797238909.1475613,
     "1081993": 1797238909.1475613,
     "1081992": 1797237066.8799567,
@@ -100464,12 +100499,7 @@
     "1081809": 1797170500.8734188,
     "1081808": 1797170500.8734188,
     "1081806": 1797170500.8734188,
-    "1081805": 1797170500.8734188,
-    "1081803": 1797168676.162223,
-    "1081797": 1797168676.162223,
-    "1081793": 1797166894.5856442,
-    "1081792": 1797166894.5856442,
-    "1081781": 1797166894.5856442
+    "1081805": 1797170500.8734188
   },
   "live_fixtures": {
     "fixtures": [
@@ -100481,7 +100511,7 @@
         "kickoff_at": "2026-12-14T20:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-14T12:31:15.760077+03:30",
+        "fetched_at": "2026-12-14T13:00:59.523263+03:30",
         "parser_version": 1
       },
       {
@@ -100492,16 +100522,100 @@
         "kickoff_at": "2026-12-14T16:30:00+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-14T12:31:15.760077+03:30",
+        "fetched_at": "2026-12-14T13:00:59.523263+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-14T12:31:15.760077+03:30",
+    "fetched_at": "2026-12-14T13:00:59.523263+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082003,
+      "published_at": null,
+      "discovered_at": 1797240686.4475834,
+      "url": "https://footballi.net/video/1082003/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%84%DB%8C%DA%AF-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%AC%D8%B1-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "title": "صحبتهای سخنگوی سازمان لیگ درباره حواشی جنجالی بازی فجر - تراکتور",
+      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | فجر سپاسی,تراکتور,سازمان لیگ,حجت الله بهمنی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-85ebada8-5520-49e6-b780-ae5e85905730.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/wch4hozWXXokglFw7SvGqpSXkIA5gstHNz7n91Zi.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082003/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%84%DB%8C%DA%AF-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%AC%D8%B1-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "source_published_at": null,
+      "source_first_seen_at": 1797240685.4524539,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797240686.4477265,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082001,
+      "published_at": null,
+      "discovered_at": 1797240686.6892605,
+      "url": "https://footballi.net/video/1082001/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AD%D8%B0%D9%81%DB%8C-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A8%D9%87%D9%85%D9%86%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%84%DB%8C%DA%AF",
+      "title": "آخرین وضعیت برگزاری جام حذفی از زبان بهمنی سخنگوی سازمان لیگ",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | سازمان لیگ,حجت الله بهمنی,جام حذفی ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-414ae212-85a9-4da7-aae6-cf7c5f315564.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/Q4Kta6qMKF1ghnjo3fvaPqPMAGscOhNnaUyqP2oC.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082001/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AD%D8%B0%D9%81%DB%8C-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%A8%D9%87%D9%85%D9%86%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%84%DB%8C%DA%AF",
+      "source_published_at": null,
+      "source_first_seen_at": 1797240685.4524539,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797240686.689401,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082000,
+      "published_at": null,
+      "discovered_at": 1797240686.9367747,
+      "url": "https://footballi.net/video/1082000/%D8%A8%D9%87%D9%85%D9%86%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%84%DB%8C%DA%AF-%D9%85%D9%86%D8%AA%D8%B8%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%DB%8C-%D9%87%D8%B3%D8%AA%DB%8C%D9%85",
+      "title": "بهمنی سخنگوی سازمان لیگ: منتظر شرایط استادیوم آزادی برای برگزاری دربی هستیم",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | ورزشگاه آزادی,استادیوم آزادی,دربی,شهرآورد",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-cd41ad27-648c-4356-81c8-a4a70cfdb5fc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/FzrF0YW62CesHc3sNz1hqcZYWovpZxgUZ1HuwtIs.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082000/%D8%A8%D9%87%D9%85%D9%86%DB%8C-%D8%B3%D8%AE%D9%86%DA%AF%D9%88%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%84%DB%8C%DA%AF-%D9%85%D9%86%D8%AA%D8%B8%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%A7%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%88%D9%85-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%DB%8C-%D9%87%D8%B3%D8%AA%DB%8C%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1797240685.4524539,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797240686.9369333,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1081998,
       "published_at": null,
@@ -100531,34 +100645,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1081993,
-      "published_at": null,
-      "discovered_at": 1797238910.205286,
-      "url": "https://footballi.net/video/1081993/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%DA%AF%D8%A7%D8%AA%D8%B3%D8%A7%D9%84%D9%88%D9%81-%D8%A7%D8%B2-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%DA%A9%D9%85-%D9%86%D8%B8%DB%8C%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-      "title": "بازدید گاتسالوف از امکانات کم‌ نظیر کشتی ایران",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | کشتی,فدراسیون کشتی,گاتسالوف",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
-        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-ad7dd8cc-d882-4d46-9dc6-2af0eb5e845a.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1000/images/eOAqdpP8eXrou3vKrMr9JCgtAvjpO8SKBn5Rorut.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1081993/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%DA%AF%D8%A7%D8%AA%D8%B3%D8%A7%D9%84%D9%88%D9%81-%D8%A7%D8%B2-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%DA%A9%D9%85-%D9%86%D8%B8%DB%8C%D8%B1-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
-      "source_published_at": null,
-      "source_first_seen_at": 1797238909.1475613,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797238910.2054577,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1081992,
@@ -124378,7 +124464,7 @@
         "result": "رد شد."
       },
       "footballi:1081993": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "b560249a5d5b9fdaee096125bbcb3311",
         "generation": 1,
@@ -124394,17 +124480,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797240652.215368,
     "keyboard_codes": [
       "B560249A5D5B"
     ],
-    "receipts": {
-      "1765": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -126027,7 +126111,10 @@
     "footballi:1081963": "excluded_content",
     "footballi:1081962": "excluded_content",
     "footballi:1081966": "excluded_content",
-    "footballi:1081991": "excluded_content"
+    "footballi:1081991": "excluded_content",
+    "footballi:1082005": "excluded_content",
+    "footballi:1082004": "excluded_content",
+    "footballi:1081989": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
