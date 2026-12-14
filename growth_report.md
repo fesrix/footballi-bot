@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-13 → 2026-12-11
 - Tracked videos: 371
 - Queue size: 0
-- Uploads today: 5
+- Uploads today: 6
 
 ## This run at a glance
 
@@ -15,10 +15,10 @@
 
 ### Videos
 - Found 2 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Published 1 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 2 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Telegram review, 9 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 389 videos: The file did not pass the video quality or format checks.
 - Telegram review, 196 videos: Declined during Telegram review.
@@ -42,7 +42,13 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 3; priority uploads: 2.
+- Regular long videos: 1; Shorts: 3; priority uploads: 2.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open ikBXLfgqT1s in Studio](https://studio.youtube.com/video/ikBXLfgqT1s/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
@@ -54,10 +60,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 120 mature samples, preferred Tehran times: 17:00
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:30
+- Published at 18:17 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-14
-- Public uploads indexed: 327 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 41 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-14
+- Public uploads indexed: 328 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 41 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 16
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new

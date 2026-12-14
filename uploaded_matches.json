@@ -74366,7 +74366,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T14:47:18.100404+00:00",
+    "finished_at": "2026-12-14T18:18:07.004692+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74396,7 +74396,25 @@
     },
     "end_screen_video_ids": [
       "ikBXLfgqT1s"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 196,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 389,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
+    }
   },
   "last_short_upload_timestamp": 1797251505.532731,
   "learning": {
@@ -100892,7 +100910,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 174,
+      "read": 180,
       "write": 2000,
       "moderation_write": 2000
     },
@@ -100914,14 +100932,14 @@
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 174,
+      "read_units": 180,
       "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVp6Tk9ha0Y1VG1wamVVNVVUWE5OVkdNMVRucEZNRTlFWXpKTlJFa3lUbnBKTVUxNWQybFdWMlF6VWtVeFUyTkZPSGROYW14WVVUQmthMWRUTVVwU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1JWUldTbmRVZWtGNVQxWmtSRkl5VWxwTVZXeEhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxcVNYaE9WR2Q0VGtSWk5VOVVaM05OVkdNMVRucEJlVTFxUlRGUFJFVXdUbXByTlU5RGQybFdWMlF6VTJ0c2NtSXhhR3RPYTAwMFRtNWFVMkl6VWtoYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MxTlhkSFpYUjFFeVVYcG5NbVJzU25aa1JXUnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998477,
   "footballi_recent_publications": {
@@ -125579,17 +125597,19 @@
         "generation": 1,
         "sha256": "e395c8a1ba7635a8faf9a21328d34846caedb36500ce503082cc9a001d78eae9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nورود امیر قلعه‌نویی و برخی بازیکنان تیم ملی برای تماشای مستند مثلث سبز\nhttps://footballi.net/video/1082105/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D9%85%DB%8C%D8%B1-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%88-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%85%D8%AB%D9%84%D8%AB-%D8%B3%D8%A8%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797259426.0\nویدیوی اصلی | 198 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nورود امیر قلعه‌نویی و برخی بازیکنان تیم ملی برای تماشای مستند مثلث سبز\nhttps://footballi.net/video/1082105/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D9%85%DB%8C%D8%B1-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%88-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%85%D8%AB%D9%84%D8%AB-%D8%B3%D8%A8%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797259426.0\nویدیوی اصلی | 198 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1819
       }
     },
     "updated_at": 1797259615.5127504,
     "keyboard_codes": [
-      "04EB1DA47E23",
+      "C90A251A9F29",
+      "2061613A4DB1",
       "C9421B1FB54A"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -127236,7 +127256,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 15
+      "classified_attempts": 16
     },
     "weekly": {
       "since": "2026-12-14",
@@ -127246,9 +127266,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-14",
-      "status": "ready",
-      "scanned": 327,
-      "unclassified": 1,
+      "status": "invalid_classifications",
+      "scanned": 328,
+      "unclassified": 2,
       "ambiguous": 41,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -131516,6 +131536,14 @@
           ],
           "topic": "other"
         }
+      },
+      "ikBXLfgqT1s": {
+        "title": "بخش اول گفت و گوی خبرنگاران با محمدعلی قدوسی",
+        "published_at": "2026-12-14T14:48:03Z",
+        "generation": 2,
+        "signature": "1c0383d86f8e6b835b6c2fb78150ebe08d4a56efda9ab584a249091e59eb2d0e",
+        "checked_day": "2026-12-14",
+        "invalid_attempts": 1
       }
     },
     "scan": {
