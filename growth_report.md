@@ -14,19 +14,19 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 1 new Instagram candidates.
-- Published 1 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 388 videos: The file did not pass the video quality or format checks.
-- Telegram review, 192 videos: Declined during Telegram review.
+- Telegram review, 193 videos: Declined during Telegram review.
 
 ### Comments
 - Found 2 new comments; reviewed 2.
 - Sent 0 replies, removed 0 comments, and kept 1 without a reply.
-- 8 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- 9 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
 ## Performance by category
@@ -54,7 +54,6 @@
 - Candidates with an Analytics adjustment: 0
 - main: 120 mature samples, preferred Tehran times: 17:00
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:30
-- Published at 16:01 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-14

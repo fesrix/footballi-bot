@@ -74207,7 +74207,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T12:50:31.043963+00:00",
+    "finished_at": "2026-12-14T16:21:13.899451+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74228,6 +74228,24 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 193,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 388,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -74520,6 +74538,16 @@
         "policy_version": 2,
         "action": "DELETE",
         "reason": "POLITICAL_SLOGAN",
+        "reply": ""
+      },
+      "UgxpBG8Nxw4FfYxoLWh4AaABAg": {
+        "parent": "UgxpBG8Nxw4FfYxoLWh4AaABAg",
+        "video": "Y5-gyGIVq7Q",
+        "hash": "ccd1715db655900249dcc84579f6abdbdbe8bb7e354dd1e6dd1fa8d77f1f12f6",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "HATE_OR_THREAT",
         "reply": ""
       }
     },
@@ -100661,12 +100689,20 @@
         "reviewed_at": 1797251558,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx8cJWMsKlBOKzdZTp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "473c758ed3cfb10617c4507db57413d84a50bc12b5fdc7801f922440f9ea8a56",
+        "reviewed_at": 1797252682,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 118,
+      "read": 126,
       "write": 2000,
       "moderation_write": 2000
     },
@@ -100681,21 +100717,21 @@
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 8,
+      "remaining": 9,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 118,
+      "read_units": 126,
       "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVWEzbE5lbU4zVDBScmQwNXFRWE5OVkdNMVRucEJlRTlVU1hwT2VrRTBUMVJCTWsxRGQybFdWMlEwVVd0b2NscEVUbTFYVkZaSlQwVTVRMUp1Vms5UFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1ExTkhkR3ROTWxwYVRsVm5ORlF3U2tka1ZUUTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVdUUk5hbEY0VGxSVk1VOUVRWE5OVkdNMVRtcHJkMDVxWjNsT1JFVXhUbFJWTkUxRGQybFdWMlEyVEZoU01XSXpjRTVOYld3eVpVWkNjVlJIUm5OUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOdmRHUklWblpsYXpCNVlWaGFORlZIY0UxWlYzaERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998473,
   "footballi_recent_publications": {
@@ -125067,12 +125103,13 @@
         "generation": 1,
         "sha256": "5747239699d71e1dc7e2a0a6901a6b8ec1fad5ac0c61d84b273976142beec88d",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت آبادان پیش از بازی با گل گهر\nhttps://footballi.net/video/1082062/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797252613.0\nویدیوی اصلی | 335 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت آبادان پیش از بازی با گل گهر\nhttps://footballi.net/video/1082062/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797252613.0\nویدیوی اصلی | 335 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1792
       }
     },
     "updated_at": 1797252598.2468154,
     "keyboard_codes": [
-      "82F23329CFC0"
+      "B582B7CEDCB1"
     ],
     "receipts": {},
     "link_requests": {},
