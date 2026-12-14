@@ -1869,7 +1869,7 @@
     "count": 3
   },
   "last_upload_timestamp": 1797186750.742654,
-  "last_apify_check": 1797251522.1407669,
+  "last_apify_check": 1797252647.08318,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -3400,7 +3400,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082051,
+  "max_seen_video_id": 1082062,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -74207,14 +74207,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T16:02:32.742590+03:30",
+    "finished_at": "2026-12-14T12:50:31.043963+00:00",
     "new_web_candidates": 1,
-    "new_instagram_candidates": 1,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -74227,31 +74227,7 @@
     },
     "learning": {
       "revision": "649b35c115669374",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "16:01"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 192,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 388,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -100723,6 +100699,7 @@
   },
   "last_successful_run_slot": 998473,
   "footballi_recent_publications": {
+    "1082062": 1797252630.3166661,
     "1082051": 1797249682.76646,
     "1082050": 1797247876.4935973,
     "1082045": 1797246103.4313784,
@@ -100821,8 +100798,7 @@
     "1081825": 1797174095.493512,
     "1081824": 1797174095.493512,
     "1081820": 1797172273.867204,
-    "1081818": 1797172273.867204,
-    "1081817": 1797172273.867204
+    "1081818": 1797172273.867204
   },
   "live_fixtures": {
     "fixtures": [
@@ -100834,16 +100810,44 @@
         "kickoff_at": "2026-12-14T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-14T16:01:02.951079+03:30",
+        "fetched_at": "2026-12-14T16:20:03.603967+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-14T16:01:02.951079+03:30",
+    "fetched_at": "2026-12-14T16:20:03.603967+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082062,
+      "published_at": 1797252613.0,
+      "discovered_at": 1797252631.0437787,
+      "url": "https://footballi.net/video/1082062/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1",
+      "title": "گفت‌و‌گو با هواداران صنعت نفت آبادان پیش از بازی با گل گهر",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,صنعت نفت آبادان,گل‌گهر سیرجان,گل گهر,هواداران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال",
+        "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-0f7dce8a-57bc-4dc7-9e95-6245a48dce3f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1000/images/smAXXFSoQ2yKSuQoUVJ6GQjewTt0NcjyEwxOgHRa.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082062/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1",
+      "source_published_at": 1797252613.0,
+      "source_first_seen_at": 1797252630.3166661,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797252631.043929,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082042,
       "published_at": 1797251400.0,
@@ -100870,7 +100874,7 @@
       "discovery_timestamp": 1797251489.8707774,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082051,
@@ -125054,18 +125058,23 @@
         "card": "پیشنهاد انتشار\nوقتی فوتبال به کمدی تبدیل می‌شود؛ لحظات تاریخی!\nhttps://footballi.net/video/1082042/%D9%88%D9%82%D8%AA%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D9%87-%DA%A9%D9%85%D8%AF%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797251400.0\nویدیوی اصلی | 399 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1786,
         "decided_at": "2026-12-14T12:49:58.244430+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1082062": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "b582b7cedcb15d52b2918ea0cf7a0e96",
+        "generation": 1,
+        "sha256": "5747239699d71e1dc7e2a0a6901a6b8ec1fad5ac0c61d84b273976142beec88d",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت آبادان پیش از بازی با گل گهر\nhttps://footballi.net/video/1082062/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797252613.0\nویدیوی اصلی | 335 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797252598.2468154,
     "keyboard_codes": [
       "82F23329CFC0"
     ],
-    "receipts": {
-      "1788": "رد شد.",
-      "1789": "این ویدیو قبلاً منتشر شده است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
