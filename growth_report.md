@@ -25,8 +25,8 @@
 
 ### Comments
 - Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
-- 24 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- 25 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
 ## Performance by category
