@@ -74163,7 +74163,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T11:31:17.532023+00:00",
+    "finished_at": "2026-12-14T15:03:59.250880+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74186,6 +74186,24 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 188,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 388,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797240702.208643,
@@ -74448,6 +74466,26 @@
         "policy_version": 2,
         "action": "DELETE",
         "reason": "SEXUAL_ABUSE",
+        "reply": ""
+      },
+      "Ugwc_ris5W9gNa1xHIl4AaABAg": {
+        "parent": "Ugwc_ris5W9gNa1xHIl4AaABAg",
+        "video": "hE4IZs6HLDQ",
+        "hash": "4edfa091e813aa9d9ead070cefe8ab09af462f38e8438cec1be8aaffbf9f5b14",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "FAMILY_ABUSE",
+        "reply": ""
+      },
+      "UgxQQINrDRqbIZrhP5d4AaABAg": {
+        "parent": "UgxQQINrDRqbIZrhP5d4AaABAg",
+        "video": "ylDmaem1ZPo",
+        "hash": "2e79c8a1d244f03650a2d0bcd05e22d842e4686f4de3be6dd4e80c9cb4b98d8e",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "POLITICAL_SLOGAN",
         "reply": ""
       }
     },
@@ -100533,18 +100571,66 @@
         "reviewed_at": 1797246161,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzvJqC8Eqx9Iz6JRQB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2d869c3b83a10776302f52752d532258661358825dd9480976dab660c2968f15",
+        "reviewed_at": 1797248044,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzMMux4kOzIQ4ovXh94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "96172f6f6d51541456a8dbf7676e7aab793a291802d564295ef5f6fae5bbd2f7",
+        "reviewed_at": 1797248044,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw7NFiQCHerdFf5szJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6f9274f2ccc170f2441c1e10dd7448db3d4d61f069040c067e67ded99634f0c0",
+        "reviewed_at": 1797248044,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyWcw_VgcGzUsHP15l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d21df87ba036e7493fcfc221c16cbf9ba7136b59efc5303b42c0f0f253cc1fd2",
+        "reviewed_at": 1797248044,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwt1aARpgGnaA_cQRp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "824d362691dd46125cf1ee6acfaef91f37cf06a361332d28c13abe72143f3b19",
+        "reviewed_at": 1797248044,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy2hdIVojucaw3xALV4AaABAg.AeMjZdOULAOAeOrWDqdSzo": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6edb07e0350e73386d951ada52a70f648a557efcf1d1f33d06c32b6056d254d6",
+        "reviewed_at": 1797248044,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 98,
+      "read": 104,
       "write": 2000,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
       "reviewed_no_reply": 6,
       "replied": 0,
@@ -100552,24 +100638,24 @@
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
-      "remaining": 5,
+      "archive_pages": 1,
+      "remaining": 7,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 98,
+      "read_units": 104,
       "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDA5VVdYcE9SRlY0VFdwVmVrNUVRWE5OVkdNMVRsUkJOVTVxVFRCT1ZFVjVUbFJOTUUxRGQybFdWMlEyWkRCT1YwNXNZek5hUkdRMlpXNU9XR0V5TVZsbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd00xRXhXVEpXZW1SclRqTndObU14WkhKaVZtZzBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998470,
+  "last_successful_run_slot": 998471,
   "footballi_recent_publications": {
     "1082050": 1797247876.4935973,
     "1082045": 1797246103.4313784,
@@ -124820,17 +124906,19 @@
         "generation": 1,
         "sha256": "93d48a484270847666b6862310872f85f9aad17b595dbeb13cd72579f3254d98",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nلحظات جنون‌آمیز و خشونت‌‌بار بازیکنان در مستطیل سبز!\nhttps://footballi.net/video/1082037/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D9%86%D9%88%D9%86-%D8%A2%D9%85%DB%8C%D8%B2-%D9%88-%D8%AE%D8%B4%D9%88%D9%86%D8%AA-%D8%A8%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D8%B3%D8%AA%D8%B7%DB%8C%D9%84-%D8%B3%D8%A8%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797247800.0\nویدیوی اصلی | 696 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nلحظات جنون‌آمیز و خشونت‌‌بار بازیکنان در مستطیل سبز!\nhttps://footballi.net/video/1082037/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D9%86%D9%88%D9%86-%D8%A2%D9%85%DB%8C%D8%B2-%D9%88-%D8%AE%D8%B4%D9%88%D9%86%D8%AA-%D8%A8%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D8%B3%D8%AA%D8%B7%DB%8C%D9%84-%D8%B3%D8%A8%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797247800.0\nویدیوی اصلی | 696 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1771
       }
     },
     "updated_at": 1797240652.215368,
     "keyboard_codes": [
+      "0392F9921266",
       "9800E34E2BF3",
       "0C41B9EC0CE3"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
