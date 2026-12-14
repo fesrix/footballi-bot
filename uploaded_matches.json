@@ -74975,7 +74975,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T17:31:08.387067+00:00",
+    "finished_at": "2026-12-14T21:01:32.262841+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74996,6 +74996,24 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 197,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 393,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 9,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -75298,6 +75316,16 @@
         "policy_version": 2,
         "action": "DELETE",
         "reason": "HATE_OR_THREAT",
+        "reply": ""
+      },
+      "UgxaHLIbILi8N2nW82N4AaABAg": {
+        "parent": "UgxaHLIbILi8N2nW82N4AaABAg",
+        "video": "ylDmaem1ZPo",
+        "hash": "265c40523a293ecec9ab4d8dda08a3ff3ded8a238c4779108a3185099ee38f5a",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "SEXUAL_ABUSE",
         "reply": ""
       }
     },
@@ -101575,43 +101603,70 @@
         "reviewed_at": 1797267824,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyF6vwEQXG93plFxN54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "6e0dd46d48db52f3e66e2e768ce1ee893ad50c971dd3017e218d43ba2d3f904a",
+        "reviewed_at": 1797269504,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw_clqJ4t5K025OCWt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "c292561abbcf7dd841e34c22da3798fbe0d3eb19e3b60a793dd5ef3fe405f215",
+        "reviewed_at": 1797269504,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyTeUZiBraCKJwp7TJ4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "3171720ec268a8a5a218fee6f6a2db5a2794fc5599f6886caaca1aab3773ef5c",
+        "reviewed_at": 1797269505,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyTeUZiBraCKJwp7TJ4AaABAg.AePToaewmYsAePVdPM2Zd2",
+        "video": "Y5-gyGIVq7Q",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 246,
-      "write": 2000,
+      "read": 256,
+      "write": 2050,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 2,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 9,
+      "remaining": 10,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 246,
-      "write_units": 2000,
+      "read_units": 256,
+      "write_units": 2050,
       "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxcVdURlBSRkY2VG5wbk5FNXFZM05OVkdNMVRucEJlVTVxVlRST1JFMHpUMFJuTWs1NWQybFdWMlF6WTBoT2RsVkdhelJVZVRGSlZXeFNXVmx0YUZkalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2QyTXlPVkZYVkdoUVRGVm9VMVpHYUdsaFJscDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxVVNUUk9la1YzVDBSVmVVOUVSWE5OVkdNMVRtcHJlRTFxWnpOTlZFRTBUbFJKTkUxVGQybFdWMlExVDFSU1NVNHlSa1JSTUc5MFRsWndkV0ZUTVZObFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOck5VNUZaek5aVlU1RVUya3dNVmR0TlhCTVZrbzBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998482,
+  "last_successful_run_slot": 998483,
   "footballi_recent_publications": {
     "1082134": 1797269467.2421114,
     "1082133": 1797267699.3862162,
@@ -126558,19 +126613,17 @@
         "generation": 1,
         "sha256": "17ff893477eddb0d73e555d4208cc5914155adae54e4bfe9a956c2243f0cf492",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمدیرعامل صنعت نفت: هدف ما ماندن در لیگ است ولی باید واقعیت ها را بپذیریم\nhttps://footballi.net/video/1082134/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797268918.0\nویدیوی اصلی | 211 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمدیرعامل صنعت نفت: هدف ما ماندن در لیگ است ولی باید واقعیت ها را بپذیریم\nhttps://footballi.net/video/1082134/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797268918.0\nویدیوی اصلی | 211 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1860
       }
     },
     "updated_at": 1797267868.4877093,
     "keyboard_codes": [
-      "88D28DB6DC97",
-      "5FDA2EDE3EEB",
-      "9EF090BC88C6",
-      "FD24E18417DC"
+      "E35FF2CDFADD"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -128232,7 +128285,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-14",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 338,
       "unclassified": 3,
       "ambiguous": 41,
@@ -132592,7 +132645,7 @@
       },
       "U2E4DggOrVk": {
         "title": "بیرانوند: امیدوارم آقای زنوزی به فکر تراکتوری باشد که یکی از تیم‌های مدعی است",
-        "published_at": "2026-12-14T17:06:36Z",
+        "published_at": "2026-12-14T17:07:22Z",
         "generation": 2,
         "signature": "dfafea254c792f5720c09cabb7b76aedff23daea1c4f17b7b70b62545215f7ef",
         "checked_day": "2026-12-14",
