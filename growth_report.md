@@ -18,10 +18,10 @@
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 383 videos: The file did not pass the video quality or format checks.
-- Telegram review, 186 videos: Declined during Telegram review.
+- Telegram review, 384 videos: The file did not pass the video quality or format checks.
+- Telegram review, 188 videos: Declined during Telegram review.
 
 ### Comments
 - Found 2 new comments; reviewed 2.
