@@ -1185,7 +1185,63 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082121,
+      "published_at": 1797263296.0,
+      "discovered_at": 1797264130.8093994,
+      "url": "https://footballi.net/video/1082121/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1",
+      "title": "گفت‌و‌گو با هواداران صنعت نفت بعد از شکست برابر گل گهر",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,صنعت نفت آبادان,گل‌گهر سیرجان,گل گهر,هواداران,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-0a92d16b-7418-4e66-aca8-6937bbc4a712.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1Kr8NmpqmlFQ8CkBthNkR282WQtllumLObAKenYV.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082121/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1",
+      "source_published_at": 1797263296.0,
+      "source_first_seen_at": 1797264130.2183123,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797264130.8096297,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هواداران",
+      "fixture_id": "60fd3b38ed38c8a8",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-15T01:41:04.740197+03:30",
+      "home_team": "صنعت نفت آبادان",
+      "away_team": "گل گهر سیرجان",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-14T19:41:04.740197+03:30",
+      "duration_seconds": 226.059,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-14T15:48:16+00:00",
+        "duration_seconds": 226.059,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -74555,8 +74611,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T19:32:42.830367+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-14T16:11:36.076207+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -74576,24 +74632,6 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 197,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 391,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 4,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -101283,50 +101321,23 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "111c54ed7deb3943",
+        "fixture_id": "60fd3b38ed38c8a8",
         "home_team": "صنعت نفت آبادان",
         "away_team": "گل گهر سیرجان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-14T19:31:07.741992+03:30",
+        "kickoff_at": "2026-12-14T19:41:04.740197+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-14T19:31:07.741992+03:30",
+        "fetched_at": "2026-12-14T19:41:04.740197+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-14T19:31:07.741992+03:30",
+    "fetched_at": "2026-12-14T19:41:04.740197+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1082121,
-      "published_at": 1797263296.0,
-      "discovered_at": 1797264130.8093994,
-      "url": "https://footballi.net/video/1082121/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1",
-      "title": "گفت‌و‌گو با هواداران صنعت نفت بعد از شکست برابر گل گهر",
-      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,صنعت نفت آبادان,گل‌گهر سیرجان,گل گهر,هواداران,لیگ برتر ایران",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-0a92d16b-7418-4e66-aca8-6937bbc4a712.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1Kr8NmpqmlFQ8CkBthNkR282WQtllumLObAKenYV.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082121/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1",
-      "source_published_at": 1797263296.0,
-      "source_first_seen_at": 1797264130.2183123,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797264130.8096297,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 1082120,
       "published_at": 1797262648.0,
@@ -125913,7 +125924,7 @@
         "result": "رد شد."
       },
       "footballi:1082121": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "396de876e7fca32540ef1a79b5c380d5",
         "generation": 1,
@@ -125929,17 +125940,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797264660.2059357,
     "keyboard_codes": [
       "396DE876E7FC"
     ],
-    "receipts": {
-      "1836": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
