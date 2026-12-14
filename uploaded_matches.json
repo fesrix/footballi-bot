@@ -74555,7 +74555,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T16:02:11.360718+00:00",
+    "finished_at": "2026-12-14T19:32:42.830367+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74576,6 +74576,24 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 197,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 391,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 4,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -101115,20 +101133,28 @@
         "reviewed_at": 1797262312,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxqErLV_LFcQ5euk4J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "afd3d8d267cf4faa03c3140acc454d2cefc7091da0c0b686e3e9e493f7beebb2",
+        "reviewed_at": 1797264168,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 206,
+      "read": 214,
       "write": 2000,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 5,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -101142,16 +101168,16 @@
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 206,
+      "read_units": 214,
       "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxcVNYZE9SRTEzVFhwamQwMTZSWE5OVkdNMVRtcGplVTFxUVRCTmVrRjZUbnBCZWsxVGQybFdWMlEyVkZka05tTlZjR2xaTURFd1YwVkZNRlJ0Y0RGaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1Rsb3pjSGhUYlVwcVZGaFNXVkZVVWs5aGJsWnZUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5VVJYcE5lbGw1VFVSRk1FNXFhM05OVkdNMVRtcFJOVTFVVFhwT2FrbDNUVlJSTWs5VGQybFdWMlEwV21wQ2RGVkZkRTFhYmtwSFlWVldTVk5JYUZsVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JVMUhNVkZUTUhodFkydGFjRkpWYUVsbFJtaFBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998479,
+  "last_successful_run_slot": 998480,
   "footballi_recent_publications": {
     "1082121": 1797264130.2183123,
     "1082120": 1797264130.2183123,
@@ -101326,7 +101352,9 @@
       "discovery_timestamp": 1797264131.3606844,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1082113,
@@ -125891,12 +125919,13 @@
         "generation": 1,
         "sha256": "d30dca73a8509045497d5ba58dae1274cbfe6735a2921e6a5dcfd4ef27d99ceb",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت بعد از شکست برابر گل گهر\nhttps://footballi.net/video/1082121/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797263296.0\nویدیوی اصلی | 226 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت‌و‌گو با هواداران صنعت نفت بعد از شکست برابر گل گهر\nhttps://footballi.net/video/1082121/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797263296.0\nویدیوی اصلی | 226 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1834
       }
     },
     "updated_at": 1797264062.77116,
     "keyboard_codes": [
-      "07395C7D93AD"
+      "396DE876E7FC"
     ],
     "receipts": {},
     "link_requests": {},
