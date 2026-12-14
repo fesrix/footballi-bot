@@ -1177,7 +1177,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082102,
+      "published_at": 1797259123.0,
+      "discovered_at": 1797259412.313906,
+      "url": "https://footballi.net/video/1082102/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D9%85%D8%AD%D9%85%D8%AF%D8%B9%D9%84%DB%8C-%D9%82%D8%AF%D9%88%D8%B3%DB%8C",
+      "title": "بخش اول گفت و گوی خبرنگاران با محمدعلی قدوسی",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | فدراسیون فوتبال,دپارتمان حقوقی,محمدعلی قدوسی,رییس دپارتمان حقوقی فدراسیون فوتبال",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-4fb92b06-24e1-4f89-b067-82ba4cace47b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/T6GlpyxqigusGsEUqxYuCDr6kIGzsqKNagUc6zxx.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082102/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D9%85%D8%AD%D9%85%D8%AF%D8%B9%D9%84%DB%8C-%D9%82%D8%AF%D9%88%D8%B3%DB%8C",
+      "source_published_at": 1797259123.0,
+      "source_first_seen_at": 1797259411.6210594,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797259412.3140452,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 252.043,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-14T14:38:43+00:00",
+        "duration_seconds": 252.043,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3409,7 +3456,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082104,
+  "max_seen_video_id": 1082106,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -74324,7 +74371,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T18:14:29.981801+03:30",
+    "finished_at": "2026-12-14T14:47:18.100404+00:00",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74345,24 +74392,6 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 196,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 389,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -100892,6 +100921,8 @@
   },
   "last_successful_run_slot": 998477,
   "footballi_recent_publications": {
+    "1082106": 1797259637.19727,
+    "1082105": 1797259637.19727,
     "1082104": 1797259411.6210594,
     "1082102": 1797259411.6210594,
     "1082096": 1797258700.9379525,
@@ -100989,30 +101020,82 @@
     "1081839": 1797175889.5491817,
     "1081838": 1797175889.5491817,
     "1081837": 1797175889.5491817,
-    "1081836": 1797175889.5491817,
-    "1081835": 1797175889.5491817,
-    "1081834": 1797175889.5491817
+    "1081836": 1797175889.5491817
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "4232112de4eb6eb4",
+        "fixture_id": "32345edeb4936575",
         "home_team": "صنعت نفت آبادان",
         "away_team": "گل گهر سیرجان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-14T18:12:58.021190+03:30",
+        "kickoff_at": "2026-12-14T18:17:00.171736+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-14T18:12:58.021190+03:30",
+        "fetched_at": "2026-12-14T18:17:00.171736+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-14T18:12:58.021190+03:30",
+    "fetched_at": "2026-12-14T18:17:00.171736+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082106,
+      "published_at": 1797259588.0,
+      "discovered_at": 1797259637.9008813,
+      "url": "https://footballi.net/video/1082106/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%85%D8%AB%D9%84%D8%AB-%D8%B3%D8%A8%D8%B2",
+      "title": "لحظاتی از مستند مثلث سبز",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | تیم ملی ایران,جام جهانی 2026,مستند,اماده سازی",
+      "source_editorial_description": "لحظاتی از مستند مثلث سبز که درباره مسیر آماده‌سازی تیم ملی قبل از جام جهانی 2026 است",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-28a81cd3-d1e1-4080-8bec-6f7f10796954.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/oiMt2FOQMxT7YCSWs4pNUa4aDkpTEAMGrmQkJiq9.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082106/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%85%D8%AB%D9%84%D8%AB-%D8%B3%D8%A8%D8%B2",
+      "source_published_at": 1797259588.0,
+      "source_first_seen_at": 1797259637.19727,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797259637.9010677,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082105,
+      "published_at": 1797259426.0,
+      "discovered_at": 1797259638.100238,
+      "url": "https://footballi.net/video/1082105/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D9%85%DB%8C%D8%B1-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%88-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%85%D8%AB%D9%84%D8%AB-%D8%B3%D8%A8%D8%B2",
+      "title": "ورود امیر قلعه‌نویی و برخی بازیکنان تیم ملی برای تماشای مستند مثلث سبز",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | علیرضا بیرانوند,مستند,امیر قلعه‌نویی,صالح حردانی",
+      "source_editorial_description": "ورود امیر قلعه‌نویی و برخی بازیکنان تیم ملی به پردیس سینمایی ملت برای تماشای مستند مثلث سبز",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-f7d24e3b-20df-4b28-9c84-788f0a650afb.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/d9XVWb5KNHaF2i2TPUMiUo2YvGW6pBeZtUV5LOKg.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082105/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D9%85%DB%8C%D8%B1-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%88-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%85%D8%AB%D9%84%D8%AB-%D8%B3%D8%A8%D8%B2",
+      "source_published_at": 1797259426.0,
+      "source_first_seen_at": 1797259637.19727,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797259638.1003878,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082104,
       "published_at": 1797259222.0,
@@ -101036,33 +101119,6 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797259411.876627,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
-    {
-      "video_id": 1082102,
-      "published_at": 1797259123.0,
-      "discovered_at": 1797259412.313906,
-      "url": "https://footballi.net/video/1082102/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D9%85%D8%AD%D9%85%D8%AF%D8%B9%D9%84%DB%8C-%D9%82%D8%AF%D9%88%D8%B3%DB%8C",
-      "title": "بخش اول گفت و گوی خبرنگاران با محمدعلی قدوسی",
-      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | فدراسیون فوتبال,دپارتمان حقوقی,محمدعلی قدوسی,رییس دپارتمان حقوقی فدراسیون فوتبال",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-4fb92b06-24e1-4f89-b067-82ba4cace47b.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/T6GlpyxqigusGsEUqxYuCDr6kIGzsqKNagUc6zxx.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082102/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D9%85%D8%AD%D9%85%D8%AF%D8%B9%D9%84%DB%8C-%D9%82%D8%AF%D9%88%D8%B3%DB%8C",
-      "source_published_at": 1797259123.0,
-      "source_first_seen_at": 1797259411.6210594,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797259412.3140452,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -125482,7 +125538,7 @@
         "message_id": 1813
       },
       "footballi:1082102": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "04eb1da47e2336289f8c9405f95ddcae",
         "generation": 1,
@@ -125498,8 +125554,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797259615.5127504,
@@ -125507,9 +125564,7 @@
       "04EB1DA47E23",
       "C9421B1FB54A"
     ],
-    "receipts": {
-      "1816": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
