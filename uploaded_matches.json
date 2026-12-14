@@ -74104,7 +74104,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T08:01:51.228149+00:00",
+    "finished_at": "2026-12-14T11:32:21.210194+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74128,6 +74128,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 186,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 383,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797193881.045206,
@@ -74345,400 +74363,20 @@
   "comment_manager": {
     "version": 1,
     "queue": {
-      "UgzJzlRICXZsZym3ee94AaABAg": {
-        "parent": "UgzJzlRICXZsZym3ee94AaABAg",
-        "video": "Y5-gyGIVq7Q",
-        "hash": "869750de8f8f467697825d286afa88bd0025c83362d8758adf35e9fcafe54b80",
+      "UgznX1KY6cc6a6LmxJJ4AaABAg": {
+        "parent": "UgznX1KY6cc6a6LmxJJ4AaABAg",
+        "video": "ylDmaem1ZPo",
+        "hash": "a47362fe1e5cd433aaf9814fe348ba842e59f930cae448ff29d7e3980c225a35",
         "status": "pending",
         "policy_version": 2,
         "action": "DELETE",
         "reason": "HATE_OR_THREAT",
         "reply": ""
       },
-      "UgyKOWRHrtewxuZn2Ul4AaABAg": {
-        "parent": "UgyKOWRHrtewxuZn2Ul4AaABAg",
+      "Ugx2FLPnXg6Az5MP6wZ4AaABAg.AeLsqH5wkyrAeOEH_Ek9qL": {
+        "parent": "Ugx2FLPnXg6Az5MP6wZ4AaABAg",
         "video": "hE4IZs6HLDQ",
-        "hash": "b8e47d779b4a3c8aeafc2f7251b76b0ea16b5f0f95b9c1a28be0523fc16fb398",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugxd2RbNno_SjrhqGqR4AaABAg": {
-        "parent": "Ugxd2RbNno_SjrhqGqR4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "0f8d17bbc0532f2254a76e0152fb77ee16d0dfa3356b7b970b38f8409be2ee06",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgzoHWCrr5b4O3e7N694AaABAg": {
-        "parent": "UgzoHWCrr5b4O3e7N694AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "884364ee5ea15728715891d6a2a3c20cecf461e35fb73933d6aac843eb49343b",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "HATE_OR_THREAT",
-        "reply": ""
-      },
-      "UgxX1-ZaL0Dg41S5op14AaABAg": {
-        "parent": "UgxX1-ZaL0Dg41S5op14AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "e3e0e08d2b5ca43b10000a0f7d828d3ab1915e5946ce9bb7816b46ab5a9f6922",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgzS-5487bOlOO_0QfB4AaABAg": {
-        "parent": "UgzS-5487bOlOO_0QfB4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "debec7292f80f6bf8b158af02f771379f15c0f1e647b785aa1010dbf5f04e30b",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgwOETSak7WB23kB7PB4AaABAg": {
-        "parent": "UgwOETSak7WB23kB7PB4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "508e960f9305c4049165fa3ceba738c02b70ed656997d04170292f12718d568a",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgzLEDZomxDe_3Z42oB4AaABAg": {
-        "parent": "UgzLEDZomxDe_3Z42oB4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "f7a5fa3806735a1e44d0cfce87f7cadc89eb8e594a77f2321dfcfb7acc25780e",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "Ugz4YqU7IvBw81r5u9B4AaABAg": {
-        "parent": "Ugz4YqU7IvBw81r5u9B4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "9864cba76ad788b872c4642a677ba25abea727b565dc6463844463bb72ba64b1",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgwKsd_a0RYLC7BjCi14AaABAg": {
-        "parent": "UgwKsd_a0RYLC7BjCi14AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "10487d978b23153a61fb1bba2428a3d83abec9fbc12c5d3ccb8d2da506de200b",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugzy7dvMbrnEPtW6LSx4AaABAg": {
-        "parent": "Ugzy7dvMbrnEPtW6LSx4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "a02712f3bd7ad6048ff2cd5604fcde2b937acdd8fe3ec8f846b9164b7a4cb5d4",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugy8mA3Lpl9DWB4qFMx4AaABAg": {
-        "parent": "Ugy8mA3Lpl9DWB4qFMx4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "da36756fd1d92e4450ae791731c5883317c0e6f8d12ec3383822d636e96fdd9c",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgzBjQ7-fttToj9Z5_F4AaABAg": {
-        "parent": "UgzBjQ7-fttToj9Z5_F4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "2e12bf05f08a6c0b082ed440c63df7d902377c04c45ea6f26ad9b865c5af5ccb",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgwdB2dtW3HhLn84TMB4AaABAg": {
-        "parent": "UgwdB2dtW3HhLn84TMB4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "a1b4e06527126f10aec84ef4f4a0eac190f2ba1f9fecef5495a8e23aea81754a",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgwRUnCDENk10dBFpRZ4AaABAg": {
-        "parent": "UgwRUnCDENk10dBFpRZ4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "ed4d6810ff229643800194464364e63ab5bdb0c7ef54097983df4ba29bb2e74e",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgzlwAtFu2yqDGNwDhx4AaABAg": {
-        "parent": "UgzlwAtFu2yqDGNwDhx4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "532501a8617814b0ba791a850f249eb2f82b33fcc6a73a56eec1f23408bfc818",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgxEyvFvOOyurwPJ4O54AaABAg": {
-        "parent": "UgxEyvFvOOyurwPJ4O54AaABAg",
-        "video": "NItr7oM02lU",
-        "hash": "f72641b991818deb873c8869d34cdd32263929da77bf581b07ffe0193beaa846",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgxnUxF8sSk1aEMDRHR4AaABAg": {
-        "parent": "UgxnUxF8sSk1aEMDRHR4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "2d00cd997197f43ce479f2966656502e40c54fe9613e2f1cad62ca557734f907",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgxHnbAIQOGnVP0TqN14AaABAg": {
-        "parent": "UgxHnbAIQOGnVP0TqN14AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "12602ee20a24dbfbca98b37ab9a44d76558ac0cfc9a65d68bd89484e3df09403",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugz_NGhfxU6OCfNs7UF4AaABAg": {
-        "parent": "Ugz_NGhfxU6OCfNs7UF4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "b2dd575cda18f8eed64a55a1fb0fd2fde4aef3665edfdca0b0d31b72bdf5e781",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugz_pA9IX4h8KF7CxP14AaABAg": {
-        "parent": "Ugz_pA9IX4h8KF7CxP14AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "0612b90b03a07f32a93c57b584aa4565c74f1174686114cce825bb99867acda2",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgytBIh7ULlxPj5NGu54AaABAg": {
-        "parent": "UgytBIh7ULlxPj5NGu54AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "4135cc7fa6d55095729aba229072b39283dca5afa9faf0700081bcb4a680d982",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgyOHRmj2fD-_ecbHw54AaABAg": {
-        "parent": "UgyOHRmj2fD-_ecbHw54AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "5e436a86239ffac2b2c47aec6343b20ba6376aeae39c279e2a8e8867cef3ff77",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgzavUN1pnToYW9ngDt4AaABAg": {
-        "parent": "UgzavUN1pnToYW9ngDt4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "8e3975db6a894b452de23291497c23aa42537e5870fc5670e168939432b0ca9e",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugzm7fQ-zXUlH1GvWvZ4AaABAg": {
-        "parent": "Ugzm7fQ-zXUlH1GvWvZ4AaABAg",
-        "video": "s27MsMI3b0s",
-        "hash": "102bc7f3ae3454d041a17b3d958f413d6c83f75322cd9d594cc5375c58fab9f2",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugwf-TQaxLRnEU7M28t4AaABAg": {
-        "parent": "Ugwf-TQaxLRnEU7M28t4AaABAg",
-        "video": "f0Xppw6trME",
-        "hash": "8a5089812d4a09c0b78ab4c01f7153d8d8f9cec2abd2fcc0867a1904fb5334ff",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "Ugxfys4wOYY55_4Wbvp4AaABAg": {
-        "parent": "Ugxfys4wOYY55_4Wbvp4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "90240e2bb722a0ff42d53cee8a868223cfff0a71db70acce258094620697f664",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgzYqcfabAeTdN0rZrt4AaABAg": {
-        "parent": "UgzYqcfabAeTdN0rZrt4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "b8da79554610e90634b9670062b5bab7cccd8dde7cb8110df3c3adea00feec9a",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "Ugz9Yl_rzVBNjuzMyMt4AaABAg": {
-        "parent": "Ugz9Yl_rzVBNjuzMyMt4AaABAg",
-        "video": "GZsxp3J7wWw",
-        "hash": "72689a3b039be45741aee3e2e7bd2b4ca954e7826a87388d83be02f9d68c0bfe",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgwSISuHUVhHPTgiYH54AaABAg": {
-        "parent": "UgwSISuHUVhHPTgiYH54AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "358130c08a8706122c7694924247b0655bfe4e6ff9745b86959010392fe4e745",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgwTII0Z_ve6BEGhTW14AaABAg": {
-        "parent": "UgwTII0Z_ve6BEGhTW14AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "28090bfc55c0bb24fdf40627645ad2d7870ac7e03aaccac09e930d33eb0a5083",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgyjBlQK62sDVKunFxR4AaABAg": {
-        "parent": "UgyjBlQK62sDVKunFxR4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "c9d1837fc7e132ff6aaf94b7c10fe18f51e1df8dc6f14dfdd98277904761c27a",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgxLRo_vtEtEdd3xhVF4AaABAg": {
-        "parent": "UgxLRo_vtEtEdd3xhVF4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "5e3f35a3ca7edc01ef3c4fc6511de7c0675b2b71e579dac71522d24de340b366",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "POLITICAL_SLOGAN",
-        "reply": ""
-      },
-      "Ugzlwj_PjVg6UTWoOJF4AaABAg": {
-        "parent": "Ugzlwj_PjVg6UTWoOJF4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "3f82bb62cce76d8b46c60f815d58a310aa6707f3878bb3be4ad3c603cb83d249",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "Ugz1xlP3-ygfl2bcE7l4AaABAg": {
-        "parent": "Ugz1xlP3-ygfl2bcE7l4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "4046da03719dbdab2315e9336d9ed9e59446c8ab1abcde9a3e68604b78de5d35",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgygdPI0qX9T729iMht4AaABAg": {
-        "parent": "UgygdPI0qX9T729iMht4AaABAg",
-        "video": "ylDmaem1ZPo",
-        "hash": "e5613ca6714949d9db629d770b5d0ea82f8e2c5290c7071e22123d1583ec81fc",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgzLnLdGbM0kIdLUNXF4AaABAg": {
-        "parent": "UgzLnLdGbM0kIdLUNXF4AaABAg",
-        "video": "Y5-gyGIVq7Q",
-        "hash": "dd82e0c09c2364840a69459e60c1d22c0e5f5cba22bf9c2e5150c06492056fcc",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "HATE_OR_THREAT",
-        "reply": ""
-      },
-      "UgwYcSqmK8L1_0vaoJx4AaABAg": {
-        "parent": "UgwYcSqmK8L1_0vaoJx4AaABAg",
-        "video": "tWtPrDIPJk8",
-        "hash": "51c1599b93bf9a634516f9e8b8047dba81b3b348267409656603b8644ccecfac",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "FAMILY_ABUSE",
-        "reply": ""
-      },
-      "UgyM3Q-AygblSrUElDd4AaABAg.AeN5Y9EDjwNAeOQ7j0EnI-": {
-        "parent": "UgyM3Q-AygblSrUElDd4AaABAg",
-        "video": "Y5-gyGIVq7Q",
-        "hash": "c7e46b71460c2fd88c4caa0776a18630bb2d5fd893f0c538a86536214ded612e",
-        "status": "pending",
-        "policy_version": 2,
-        "action": "DELETE",
-        "reason": "SEXUAL_ABUSE",
-        "reply": ""
-      },
-      "UgycpMCcDTgri0BjVuh4AaABAg.AeMBs-iKVoVAeOEAeta3nX": {
-        "parent": "UgycpMCcDTgri0BjVuh4AaABAg",
-        "video": "hE4IZs6HLDQ",
-        "hash": "7acc1a30fbb3bfa48ef7241aee26211e508f8f9cf8cb059bb343249bd813011b",
+        "hash": "226ab2eb99131c0ceafbacc87aad5dba8a964c68cdea9049c058a3f3eaf16740",
         "status": "pending",
         "policy_version": 2,
         "action": "DELETE",
@@ -100340,43 +99978,371 @@
         "reviewed_at": 1797233472,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzJzlRICXZsZym3ee94AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "869750de8f8f467697825d286afa88bd0025c83362d8758adf35e9fcafe54b80",
+        "reviewed_at": 1797235342,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyKOWRHrtewxuZn2Ul4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "b8e47d779b4a3c8aeafc2f7251b76b0ea16b5f0f95b9c1a28be0523fc16fb398",
+        "reviewed_at": 1797235343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxd2RbNno_SjrhqGqR4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "0f8d17bbc0532f2254a76e0152fb77ee16d0dfa3356b7b970b38f8409be2ee06",
+        "reviewed_at": 1797235344,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzoHWCrr5b4O3e7N694AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "884364ee5ea15728715891d6a2a3c20cecf461e35fb73933d6aac843eb49343b",
+        "reviewed_at": 1797235345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxX1-ZaL0Dg41S5op14AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "e3e0e08d2b5ca43b10000a0f7d828d3ab1915e5946ce9bb7816b46ab5a9f6922",
+        "reviewed_at": 1797235345,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzS-5487bOlOO_0QfB4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "debec7292f80f6bf8b158af02f771379f15c0f1e647b785aa1010dbf5f04e30b",
+        "reviewed_at": 1797235346,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwOETSak7WB23kB7PB4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "508e960f9305c4049165fa3ceba738c02b70ed656997d04170292f12718d568a",
+        "reviewed_at": 1797235347,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzLEDZomxDe_3Z42oB4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "f7a5fa3806735a1e44d0cfce87f7cadc89eb8e594a77f2321dfcfb7acc25780e",
+        "reviewed_at": 1797235348,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz4YqU7IvBw81r5u9B4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "9864cba76ad788b872c4642a677ba25abea727b565dc6463844463bb72ba64b1",
+        "reviewed_at": 1797235349,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwKsd_a0RYLC7BjCi14AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "10487d978b23153a61fb1bba2428a3d83abec9fbc12c5d3ccb8d2da506de200b",
+        "reviewed_at": 1797235350,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzy7dvMbrnEPtW6LSx4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "a02712f3bd7ad6048ff2cd5604fcde2b937acdd8fe3ec8f846b9164b7a4cb5d4",
+        "reviewed_at": 1797235351,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy8mA3Lpl9DWB4qFMx4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "da36756fd1d92e4450ae791731c5883317c0e6f8d12ec3383822d636e96fdd9c",
+        "reviewed_at": 1797235351,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzBjQ7-fttToj9Z5_F4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "2e12bf05f08a6c0b082ed440c63df7d902377c04c45ea6f26ad9b865c5af5ccb",
+        "reviewed_at": 1797235352,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwdB2dtW3HhLn84TMB4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "a1b4e06527126f10aec84ef4f4a0eac190f2ba1f9fecef5495a8e23aea81754a",
+        "reviewed_at": 1797235353,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwRUnCDENk10dBFpRZ4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "ed4d6810ff229643800194464364e63ab5bdb0c7ef54097983df4ba29bb2e74e",
+        "reviewed_at": 1797235354,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzlwAtFu2yqDGNwDhx4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "532501a8617814b0ba791a850f249eb2f82b33fcc6a73a56eec1f23408bfc818",
+        "reviewed_at": 1797235355,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxEyvFvOOyurwPJ4O54AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "f72641b991818deb873c8869d34cdd32263929da77bf581b07ffe0193beaa846",
+        "reviewed_at": 1797235355,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxnUxF8sSk1aEMDRHR4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "2d00cd997197f43ce479f2966656502e40c54fe9613e2f1cad62ca557734f907",
+        "reviewed_at": 1797235356,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxHnbAIQOGnVP0TqN14AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "12602ee20a24dbfbca98b37ab9a44d76558ac0cfc9a65d68bd89484e3df09403",
+        "reviewed_at": 1797235357,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_NGhfxU6OCfNs7UF4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "b2dd575cda18f8eed64a55a1fb0fd2fde4aef3665edfdca0b0d31b72bdf5e781",
+        "reviewed_at": 1797235358,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_pA9IX4h8KF7CxP14AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "0612b90b03a07f32a93c57b584aa4565c74f1174686114cce825bb99867acda2",
+        "reviewed_at": 1797235359,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgytBIh7ULlxPj5NGu54AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "4135cc7fa6d55095729aba229072b39283dca5afa9faf0700081bcb4a680d982",
+        "reviewed_at": 1797235360,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyOHRmj2fD-_ecbHw54AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "5e436a86239ffac2b2c47aec6343b20ba6376aeae39c279e2a8e8867cef3ff77",
+        "reviewed_at": 1797235361,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzavUN1pnToYW9ngDt4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "8e3975db6a894b452de23291497c23aa42537e5870fc5670e168939432b0ca9e",
+        "reviewed_at": 1797235361,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzm7fQ-zXUlH1GvWvZ4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "102bc7f3ae3454d041a17b3d958f413d6c83f75322cd9d594cc5375c58fab9f2",
+        "reviewed_at": 1797235362,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwf-TQaxLRnEU7M28t4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "8a5089812d4a09c0b78ab4c01f7153d8d8f9cec2abd2fcc0867a1904fb5334ff",
+        "reviewed_at": 1797235363,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxfys4wOYY55_4Wbvp4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "90240e2bb722a0ff42d53cee8a868223cfff0a71db70acce258094620697f664",
+        "reviewed_at": 1797235364,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzYqcfabAeTdN0rZrt4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "b8da79554610e90634b9670062b5bab7cccd8dde7cb8110df3c3adea00feec9a",
+        "reviewed_at": 1797235365,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz9Yl_rzVBNjuzMyMt4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "72689a3b039be45741aee3e2e7bd2b4ca954e7826a87388d83be02f9d68c0bfe",
+        "reviewed_at": 1797235366,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwSISuHUVhHPTgiYH54AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "358130c08a8706122c7694924247b0655bfe4e6ff9745b86959010392fe4e745",
+        "reviewed_at": 1797235366,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwTII0Z_ve6BEGhTW14AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "28090bfc55c0bb24fdf40627645ad2d7870ac7e03aaccac09e930d33eb0a5083",
+        "reviewed_at": 1797235367,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyjBlQK62sDVKunFxR4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "c9d1837fc7e132ff6aaf94b7c10fe18f51e1df8dc6f14dfdd98277904761c27a",
+        "reviewed_at": 1797235368,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxLRo_vtEtEdd3xhVF4AaABAg": {
+        "status": "deleted",
+        "reason": "POLITICAL_SLOGAN",
+        "hash": "5e3f35a3ca7edc01ef3c4fc6511de7c0675b2b71e579dac71522d24de340b366",
+        "reviewed_at": 1797235369,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzlwj_PjVg6UTWoOJF4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "3f82bb62cce76d8b46c60f815d58a310aa6707f3878bb3be4ad3c603cb83d249",
+        "reviewed_at": 1797235369,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz1xlP3-ygfl2bcE7l4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "4046da03719dbdab2315e9336d9ed9e59446c8ab1abcde9a3e68604b78de5d35",
+        "reviewed_at": 1797235370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgygdPI0qX9T729iMht4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "e5613ca6714949d9db629d770b5d0ea82f8e2c5290c7071e22123d1583ec81fc",
+        "reviewed_at": 1797235371,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzLnLdGbM0kIdLUNXF4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "dd82e0c09c2364840a69459e60c1d22c0e5f5cba22bf9c2e5150c06492056fcc",
+        "reviewed_at": 1797235372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwYcSqmK8L1_0vaoJx4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "51c1599b93bf9a634516f9e8b8047dba81b3b348267409656603b8644ccecfac",
+        "reviewed_at": 1797235373,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyM3Q-AygblSrUElDd4AaABAg.AeN5Y9EDjwNAeOQ7j0EnI-": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "c7e46b71460c2fd88c4caa0776a18630bb2d5fd893f0c538a86536214ded612e",
+        "reviewed_at": 1797235374,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgycpMCcDTgri0BjVuh4AaABAg.AeMBs-iKVoVAeOEAeta3nX": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "7acc1a30fbb3bfa48ef7241aee26211e508f8f9cf8cb059bb343249bd813011b",
+        "reviewed_at": 1797235374,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxgLDHde7AnIhThMwV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d9081b8b03f6ab57894288d4f97cc562d6c3b69b838c4c6ce6bbebb93538146c",
+        "reviewed_at": 1797235379,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-13",
-      "read": 526,
-      "write": 2100,
+      "date": "2026-12-14",
+      "read": 48,
+      "write": 2000,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 40,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 40,
+      "remaining": 2,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 526,
-      "write_units": 2100,
+      "read_units": 48,
+      "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVp6Uk9hbGw1VFhwbmVFMXFSWE5OVkdNMVRucEZNRTlFWnpKT2FrbDZUMFJGZVUxVGQybFdWMlF6V20wNWIxbHJPVnBUTTJ4V1kwaE9URll6VW5SYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JXSXlhR2xVTVd4TVpWWldkMk13ZEZoa1J6RnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxcVNUQk9SRVUwVG1wRk5VNTZUWE5OVkdNMVRucEJlVTFxVVRCTlZHY3lUVlJyTTAxNWQybFdWMlEwWkRGdmQwOUZkRnBXYW1oUVZqQkdlbGRJVG1Ga1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb00xZHFRVFJUTVd4WFQwVTVXRkZZVGxsak1YQXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998463,
+  "last_successful_run_slot": 998464,
   "footballi_recent_publications": {
     "1081980": 1797235310.034749,
     "1081976": 1797235310.034749,
@@ -124282,14 +124248,17 @@
         "generation": 1,
         "sha256": "6ae8274d46b856c66542ce763fd21ee3667a9b5bf35217700cf7a2c107e858c5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nانتقاد خبیری از عملکرد مدیریت باشگاه پرسپولیس در رابطه با شکایت AFC\nhttps://footballi.net/video/1081973/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AE%D8%A8%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B1%D8%A7%D8%A8%D8%B7%D9%87-%D8%A8%D8%A7-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 207 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nانتقاد خبیری از عملکرد مدیریت باشگاه پرسپولیس در رابطه با شکایت AFC\nhttps://footballi.net/video/1081973/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AE%D8%A8%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B1%D8%A7%D8%A8%D8%B7%D9%87-%D8%A8%D8%A7-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 207 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1755
       }
     },
     "updated_at": 1797193844.782232,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "D56C376C7AE9"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
