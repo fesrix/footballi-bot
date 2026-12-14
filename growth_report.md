@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-13 → 2026-12-11
-- Tracked videos: 371
+- Tracked videos: 372
 - Queue size: 0
-- Uploads today: 6
+- Uploads today: 9
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 3 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 389 videos: The file did not pass the video quality or format checks.
+- Telegram review, 390 videos: The file did not pass the video quality or format checks.
 - Telegram review, 196 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 9 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
@@ -34,7 +34,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 115 | 1016630 | 410247.0 | 1201 |
-| VIDEO | 219 | 256197 | 447171.0 | 528 |
+| VIDEO | 220 | 256197 | 447171.0 | 528 |
 | SUMMARY | 19 | 44090 | 158318.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 9 | 3866 | 9379.0 | 11 |
@@ -42,13 +42,15 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 1; Shorts: 3; priority uploads: 2.
+- Regular long videos: 4; Shorts: 3; priority uploads: 2.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open ikBXLfgqT1s in Studio](https://studio.youtube.com/video/ikBXLfgqT1s/editor)
+- [Open bIbBK6tRe_g in Studio](https://studio.youtube.com/video/bIbBK6tRe_g/editor)
+- [Open lwRSf8IDY6A in Studio](https://studio.youtube.com/video/lwRSf8IDY6A/editor)
+- [Open xhFBmKnRFDU in Studio](https://studio.youtube.com/video/xhFBmKnRFDU/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 1
@@ -60,17 +62,17 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 120 mature samples, preferred Tehran times: 17:00
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:30
-- Published at 18:17 Tehran | Title style: direct | Queue factor: 1
+- Published at 18:21 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-14
-- Public uploads indexed: 328 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 41 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 16
+- Mode: auto | Status: ready | Tehran date: 2026-12-14
+- Public uploads indexed: 331 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 41 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 17
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=3GEG2-sQu6g)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 2 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 3 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 8 related videos
