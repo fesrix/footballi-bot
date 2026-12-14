@@ -74267,7 +74267,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T13:01:36.960205+00:00",
+    "finished_at": "2026-12-14T16:31:57.862059+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -74288,6 +74288,24 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 193,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 389,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -100739,20 +100757,44 @@
         "reviewed_at": 1797252682,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxMfr-jUKJqdxM8o8x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "4f68af0dbebbbeb10c4df915f82cdae10cb8bf5dfc80229e565d857ae5a65676",
+        "reviewed_at": 1797253336,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwNracLyo31kdk1IjF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "cb2081093c93aa0c3f63ccfc9dfde3171d3856ff3430755ad0a6617ba6274d68",
+        "reviewed_at": 1797253336,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyN-DO1RMQzHa_Js3V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "92fbe998350a1183d8e29d580d3921c92b4fec6e3e2b999645aeab4a43f26a1f",
+        "reviewed_at": 1797253336,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 132,
+      "read": 142,
       "write": 2000,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -100766,16 +100808,16 @@
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 132,
+      "read_units": 142,
       "write_units": 2000,
       "moderation_write_units": 2000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxVVJYcE9WRTB3VFhwQmVVNUVUWE5OVkdNMVRtcG5lRTFVVFRGTmVsRjZUVVJKTUUxNWQybFdWMlEyVTJzMGQySXdTbFppYm14Q1dqSTVkVmxzT1ZCTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1MxUnFRblpSYkZaMVpWVkdibUl5TldsWU1EaDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxVWEzaE5WR00xVDBSQk1FNXFZM05OVkdNMVRtcGplRTlVUlhoT2VtczBUVVJSTWs1NWQybFdWMlExWkZWS1ZtRnJUWGhWZWxwdFkyMHhSVlZIU20xalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc01WRnNWbkZSZWtaVVRtMWFlV0pWVWxGWmJWcDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998473,
+  "last_successful_run_slot": 998474,
   "footballi_recent_publications": {
     "1082069": 1797253295.354217,
     "1082067": 1797253295.354217,
@@ -125196,14 +125238,17 @@
         "generation": 1,
         "sha256": "8205a3a32b1b5da2c7b4871fc78b370e9958a37bd949a044c5a79d88713a8626",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتمرینات سپاهان پیش از تقابل با آلومینیوم اراک\nhttps://footballi.net/video/1082069/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797253217.0\nشورت | 60 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتمرینات سپاهان پیش از تقابل با آلومینیوم اراک\nhttps://footballi.net/video/1082069/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797253217.0\nشورت | 60 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1797
       }
     },
     "updated_at": 1797252822.4203477,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B0D984C94DBA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -131102,7 +131147,7 @@
       },
       "6-6pDj7r-Fg": {
         "title": "گفت‌و‌گو با هواداران صنعت نفت آبادان پیش از بازی با گل گهر",
-        "published_at": "2026-12-14T12:54:35Z",
+        "published_at": "2026-12-14T12:55:04Z",
         "generation": 2,
         "signature": "5a0aa57bf4de41a5831f5a2f8a9c3fee38dfc414c77a848e15a736c57c08a073",
         "checked_day": "2026-12-14",
