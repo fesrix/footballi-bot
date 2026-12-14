@@ -1199,7 +1199,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082134,
+      "published_at": 1797268918.0,
+      "discovered_at": 1797269468.386883,
+      "url": "https://footballi.net/video/1082134/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C%D9%85",
+      "title": "مدیرعامل صنعت نفت: هدف ما ماندن در لیگ است ولی باید واقعیت ها را بپذیریم",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | سید سیروس پور موسوی,صنعت نفت آبادان,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-37a7eb14-c57d-4974-8aeb-3d81e22d599d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/TdJnfyef6hRgftUb504bmPWA5yzU29BxXyYpZEQu.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082134/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C%D9%85",
+      "source_published_at": 1797268918.0,
+      "source_first_seen_at": 1797269467.2421114,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797269468.3870425,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 210.98,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-14T17:21:58+00:00",
+        "duration_seconds": 210.98,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3466,7 +3513,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082134,
+  "max_seen_video_id": 1082137,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -74975,8 +75022,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-14T21:01:32.262841+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-14T17:52:28.717954+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -74996,24 +75043,6 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 197,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 393,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 9,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1797251505.532731,
@@ -101668,6 +101697,8 @@
   },
   "last_successful_run_slot": 998483,
   "footballi_recent_publications": {
+    "1082137": 1797270748.146814,
+    "1082135": 1797270748.146814,
     "1082134": 1797269467.2421114,
     "1082133": 1797267699.3862162,
     "1082132": 1797267699.3862162,
@@ -101765,53 +101796,78 @@
     "1081882": 1797186694.9357212,
     "1081881": 1797186694.9357212,
     "1081880": 1797186694.9357212,
-    "1081877": 1797184889.1686504,
-    "1081876": 1797184889.1686504,
-    "1081875": 1797184889.1686504
+    "1081877": 1797184889.1686504
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "7cd3db059bc1e410",
+        "fixture_id": "c0852c489f8d9579",
         "home_team": "صنعت نفت آبادان",
         "away_team": "گل گهر سیرجان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-14T21:00:49.317258+03:30",
+        "kickoff_at": "2026-12-14T21:22:08.090981+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-14T21:00:49.317258+03:30",
+        "fetched_at": "2026-12-14T21:22:08.090981+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-14T21:00:49.317258+03:30",
+    "fetched_at": "2026-12-14T21:22:08.090981+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1082134,
-      "published_at": 1797268918.0,
-      "discovered_at": 1797269468.386883,
-      "url": "https://footballi.net/video/1082134/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C%D9%85",
-      "title": "مدیرعامل صنعت نفت: هدف ما ماندن در لیگ است ولی باید واقعیت ها را بپذیریم",
-      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | سید سیروس پور موسوی,صنعت نفت آبادان,لیگ برتر ایران",
+      "video_id": 1082137,
+      "published_at": 1797270645.0,
+      "discovered_at": 1797270748.4325495,
+      "url": "https://footballi.net/video/1082137/%D8%B9%D9%84%D9%88%DB%8C-%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%D8%A7-%D8%AA%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "title": "علوی: رای دیدار فجرسپاسی و تراکتور احتمالا تا فردا اعلام می شود",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | فجر سپاسی,تراکتور,امیر مهدی علوی",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-37a7eb14-c57d-4974-8aeb-3d81e22d599d.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-c390341c-9a78-422a-a568-d158f04c8460.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/TdJnfyef6hRgftUb504bmPWA5yzU29BxXyYpZEQu.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/2BAfrchgtHRapnaZsmO9wD0YJ1ijp6zslArdEjVn.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082134/%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%85%D8%A7%D9%86%D8%AF%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%D8%AA-%D9%88%D9%84%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D9%82%D8%B9%DB%8C%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1%DB%8C%D9%85",
-      "source_published_at": 1797268918.0,
-      "source_first_seen_at": 1797269467.2421114,
+      "source_url": "https://footballi.net/video/1082137/%D8%B9%D9%84%D9%88%DB%8C-%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%D8%A7-%D8%AA%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1797270645.0,
+      "source_first_seen_at": 1797270748.146814,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797269468.3870425,
+      "discovery_timestamp": 1797270748.4327383,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082135,
+      "published_at": 1797269650.0,
+      "discovered_at": 1797270748.7177067,
+      "url": "https://footballi.net/video/1082135/%D8%A7%D9%85%DB%8C%D8%B1%D9%85%D9%87%D8%AF%DB%8C-%D8%B9%D9%84%D9%88%DB%8C-%D8%AA%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B1%D8%AF%D9%88-%D9%88-%D8%AD%D8%B1%DB%8C%D9%81-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%D8%B4%D8%AE%D8%B5-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "title": "امیرمهدی علوی: تا فردا وضعیت اردو و حریف تیم ملی مشخص می شود",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | تیم ملی ایران,امیر مهدی علوی,امیر قلعه‌نویی",
+      "source_editorial_description": "امیرمهدی علوی، سخنگوی فدراسیون فوتبال: تا فردا وضعیت اردو و حریف تیم ملی مشخص می شود",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-77a91c8e-ebe5-4304-a57a-5182de747adc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/y5wO50Twa345zy012rFMp9903EAJntTwQ6cNN2cl.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082135/%D8%A7%D9%85%DB%8C%D8%B1%D9%85%D9%87%D8%AF%DB%8C-%D8%B9%D9%84%D9%88%DB%8C-%D8%AA%D8%A7-%D9%81%D8%B1%D8%AF%D8%A7-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B1%D8%AF%D9%88-%D9%88-%D8%AD%D8%B1%DB%8C%D9%81-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%D8%B4%D8%AE%D8%B5-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1797269650.0,
+      "source_first_seen_at": 1797270748.146814,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797270748.7179203,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -126607,7 +126663,7 @@
         "video_id": "U2E4DggOrVk"
       },
       "footballi:1082134": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e35ff2cdfadd470f99393f6b30ddd213",
         "generation": 1,
@@ -126623,17 +126679,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797270723.450353,
     "keyboard_codes": [
       "E35FF2CDFADD"
     ],
-    "receipts": {
-      "1862": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
