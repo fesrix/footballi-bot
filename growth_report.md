@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-13 → 2026-12-11
 - Tracked videos: 383
-- Queue size: 0
-- Uploads today: 0
+- Queue size: 4
+- Uploads today: 1
 
 ## This run at a glance
 
@@ -14,11 +14,11 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 5 new Instagram candidates.
-- Published 0 videos.
-- 0 videos in the publishing queue at the end of the regular pass.
-- Sent 5 Telegram review cards.
-- Telegram review, 11 videos: Waiting for editorial approval.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 395 videos: The file did not pass the video quality or format checks.
 - Telegram review, 197 videos: Declined during Telegram review.
@@ -42,7 +42,7 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 0; priority uploads: 0.
+- Regular long videos: 0; Shorts: 1; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -54,10 +54,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 120 mature samples, preferred Tehran times: 16:30
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 01:20 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-15
-- Public uploads indexed: 339 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 44 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-15
+- Public uploads indexed: 340 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 44 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 1
 - Additions today: 3 (2 archive, 1 new)
 - Additions this week: 2 archive, 7 new
