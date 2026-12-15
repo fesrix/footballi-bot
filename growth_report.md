@@ -8,14 +8,24 @@
 ## This run at a glance
 
 - **Sync YouTube Analytics:** Finished. Details are below or in the step log.
-- **Process video queue:** Failed. Open the Process video queue step log for the error.
+- **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Not run in this execution.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
+
+### Videos
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
+- 0 videos in the publishing queue at the end of the regular pass.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Missing audio.
+- Telegram review, 401 videos: The file did not pass the video quality or format checks.
+- Telegram review, 212 videos: Declined during Telegram review.
 
 ### Comments
-- Found 3 new comments; reviewed 3.
-- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 1 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -30,9 +40,16 @@
 | VIDEOCAST | 5 | 3841 | 10571.0 | 13 |
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
+## Uploads today
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
+
+## Live match priority
+- Fixture source: ok | Iranian fixtures: 7
+- Match-day candidates: 0 | Priority approved: 0
+
 ## Publishing decisions from Analytics
 - Data through: 2026-12-12 | Revision: 404ede840d842ed9
-- Updated profiles: main
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 124 mature samples, preferred Tehran times: 17:00
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:00
