@@ -1219,7 +1219,40 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082291,
+      "published_at": 1797326393.0,
+      "discovered_at": 1797327087.6908314,
+      "url": "https://footballi.net/video/1082291/%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%AF%D8%A8%DB%8C%D8%B1-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "title": "جمشیدی دبیر فدراسیون گلف: انتخابات فدراسیون گلف بهمن‌ ماه برگزار می‌شود",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,گلف,فدراسیون گلف",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-f089c5e8-f2b5-46f3-a67d-351bdce3edeb.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/XP5mfHkxnOJeqa8mgBllmJBJ1JvHGBmgTLjzIP4a.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082291/%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%AF%D8%A8%DB%8C%D8%B1-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1797326393.0,
+      "source_first_seen_at": 1797327087.4408996,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797327087.69104,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "download_failures": 1,
+      "next_media_attempt": 1797330106.5109081
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -78389,11 +78422,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T13:01:50.482068+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-15T13:31:51.994152+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -78412,16 +78447,16 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 202,
-        "editorial_approval_missing": 7,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 398,
         "missing_audio": 7
       }
     },
-    "queue_size": 0,
+    "queue_size": 1,
     "daily_uploads": {
       "main": 0,
       "short": 9,
@@ -105618,22 +105653,78 @@
         "reviewed_at": 1797327118,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz47VEb3hs2ZHrW79d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "75caae26259351cf384ea04a428a76f22464e25d6bc4626d08453ed1ce5bf7d2",
+        "reviewed_at": 1797328923,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzQOFbN1KC3KiG8eyJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "b06e580304739b8d3c785ba456dddee5107216524ce8394856f78a4cf60b4956",
+        "reviewed_at": 1797328924,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwbX8mNMb-vHFk-0ud4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "a9b3e6c1ac2567bc1bf84b9557703e17c95ea50df912940b6ab61b91f4158fa4",
+        "reviewed_at": 1797328924,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzQwS1JKehchDKGDRZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9aca7792531c85e7e98e4c809e4e6d617eb05956383ca604e9a89e2b956f1f52",
+        "reviewed_at": 1797328924,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxzlJvdECxa6LkJeVt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "352be90b1e4de38252cf6dc034ff1bcc7db735e7e7486f24f1b42cfa95c71e90",
+        "reviewed_at": 1797328924,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzjt8y6_rcNbb5z5Ox4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8c4e2c22d91a2ff569e3f541926cc6026a78c265cf080f8b397dc28834342386",
+        "reviewed_at": 1797328924,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyalVXvmx_iCxGymch4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "682aa8e7ee18bd6b9c38f5c4d273247b6f759c4d21443adeed194b687a7d9889",
+        "reviewed_at": 1797328924,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 53,
+      "read": 61,
       "write": 1200,
       "moderation_write": 1200
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 7,
       "replied": 0,
-      "deleted": 2,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -105643,16 +105734,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 53,
+      "read_units": 61,
       "write_units": 1200,
       "moderation_write_units": 1200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxcVVYbE9la1UwVGxSWk0wNUVVWE5OVkdNMVRtcHJlVTVFU1ROTlZHY3hUbXBqTUU1RGQybFdWMlEyWkhwb1NsRnNUWGhZTWpBeVYyc3dkMUl5TUhSUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd00wOUZiRU5WZWtabVlsUmFZVlJVUWtoaVV6QTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxcVRUUk5WRmwzVDFSWk1VOVVSWE5OVkdNMVRtcG5lVTE2WjNoT2FrRTFUbXBWTlUxVGQybFdWMlF6WkRCMFdrNXVTblJOTWxwclYxWnNkMWxZYkd4a1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOa00xTXhhekpqYlRCNldtMVNXbGRZUW1obFYxWXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998515,
+  "last_successful_run_slot": 998516,
   "footballi_recent_publications": {
     "1082291": 1797327087.4408996,
     "1082288": 1797327087.4408996,
@@ -105757,39 +105848,12 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T13:00:50.223018+03:30",
+    "fetched_at": "2026-12-15T13:30:49.943794+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1082291,
-      "published_at": 1797326393.0,
-      "discovered_at": 1797327087.6908314,
-      "url": "https://footballi.net/video/1082291/%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%AF%D8%A8%DB%8C%D8%B1-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-      "title": "جمشیدی دبیر فدراسیون گلف: انتخابات فدراسیون گلف بهمن‌ ماه برگزار می‌شود",
-      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,گلف,فدراسیون گلف",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-f089c5e8-f2b5-46f3-a67d-351bdce3edeb.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/XP5mfHkxnOJeqa8mgBllmJBJ1JvHGBmgTLjzIP4a.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082291/%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%AF%D8%A8%DB%8C%D8%B1-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
-      "source_published_at": 1797326393.0,
-      "source_first_seen_at": 1797327087.4408996,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797327087.69104,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 1082275,
       "published_at": 1797322021.0,
@@ -131167,20 +131231,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
     "updated_at": 1797328845.2392087,
-    "keyboard_codes": [
-      "63044D404045"
-    ],
-    "receipts": {
-      "1927": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
