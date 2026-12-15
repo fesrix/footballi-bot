@@ -75577,7 +75577,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T10:01:50.676137+03:30",
+    "finished_at": "2026-12-15T07:01:36.579980+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -75598,24 +75598,6 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 198,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 395,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 0,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797312731.900019,
@@ -102860,12 +102842,39 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T10:00:50.569830+03:30",
+    "fetched_at": "2026-12-15T10:31:06.844917+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082152,
+      "published_at": 1797316670.0,
+      "discovered_at": 1797318096.579799,
+      "url": "https://footballi.net/video/1082152/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D8%B0%D8%A7%D8%A8-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C%D9%87%D8%A7%DB%8C-%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%AF%D8%B1-11-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C",
+      "title": "لحظات جذاب از بازیهای کیلیان امباپه در 11 سالگی",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | رئال مادرید,موناکو,کیلیان امباپه,بازیکنان آینده دار,نوجوانی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/14/tus-a2b89c9e-38a4-470c-a1e5-44bade64aeea.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/qVtCJwE5bxolDAmK63CBJYgurPXb2019fAKunKqt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082152/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D8%B0%D8%A7%D8%A8-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C%D9%87%D8%A7%DB%8C-%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%AF%D8%B1-11-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C",
+      "source_published_at": 1797316670.0,
+      "source_first_seen_at": 1797318096.1611664,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797318096.5799594,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082151,
       "published_at": 1797314762.0,
@@ -102891,7 +102900,7 @@
       "discovery_timestamp": 1797316271.1511369,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082147,
@@ -128020,17 +128029,23 @@
         "card": "پیشنهاد انتشار\nتمام گلهای مارتین اودگارد برای آرسنال\nhttps://footballi.net/video/1082151/%D8%AA%D9%85%D8%A7%D9%85-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D8%B1%D8%AA%DB%8C%D9%86-%D8%A7%D9%88%D8%AF%DA%AF%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797314762.0\nویدیوی اصلی | 784 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1908,
         "decided_at": "2026-12-15T07:00:59.843875+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1082152": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "b4f6aeb39d8b239ae69bb9b66bb32ee9",
+        "generation": 1,
+        "sha256": "9131b6377eeb2b7b68556dac7ab257eeb4a52396e80a34d3e171c42a816df010",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nلحظات جذاب از بازیهای کیلیان امباپه در 11 سالگی\nhttps://footballi.net/video/1082152/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D8%B0%D8%A7%D8%A8-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C%D9%87%D8%A7%DB%8C-%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%AF%D8%B1-11-%D8%B3%D8%A7%D9%84%DA%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797316670.0\nویدیوی اصلی | 348 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797318059.843901,
     "keyboard_codes": [
       "25EA6D8F7C6A"
     ],
-    "receipts": {
-      "1910": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
