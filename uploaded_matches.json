@@ -3581,7 +3581,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082355,
+  "max_seen_video_id": 1082371,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -78806,7 +78806,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T16:32:48.044555+03:30",
+    "finished_at": "2026-12-15T13:31:13.425264+00:00",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -78827,24 +78827,6 @@
     "learning": {
       "revision": "404ede840d842ed9",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 3,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 206,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 400,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 14,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797334265.541938,
@@ -106271,6 +106253,8 @@
   },
   "last_successful_run_slot": 998522,
   "footballi_recent_publications": {
+    "1082371": 1797341471.8336773,
+    "1082366": 1797341471.8336773,
     "1082355": 1797339678.0459027,
     "1082354": 1797339678.0459027,
     "1082327": 1797339678.0459027,
@@ -106368,18 +106352,43 @@
     "1082120": 1797264130.2183123,
     "1082118": 1797262285.492777,
     "1082115": 1797260494.5354393,
-    "1082112": 1797260494.5354393,
-    "1082111": 1797260494.5354393,
-    "1082108": 1797259865.9417205
+    "1082112": 1797260494.5354393
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T16:30:47.976652+03:30",
+    "fetched_at": "2026-12-15T17:00:42.737194+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082366,
+      "published_at": 1797339919.0,
+      "discovered_at": 1797341472.9303799,
+      "url": "https://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "title": "تمرینات آماده‌سازی تیم آلومینیوم اراک برای تقابل با سپاهان",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | سپاهان,آلومینیوم اراک,لیگ برتر ایران,تمرینات آلومینیوم",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-d9539753-b4e7-4ad6-881b-f2aeb4e6f55e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xjluAeCq6fG4Wu2pr5t3pWmbPJQMu3g0CeEoe90N.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source_published_at": 1797339919.0,
+      "source_first_seen_at": 1797341471.8336773,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797341472.9304936,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082355,
       "published_at": 1797338853.0,
@@ -106405,7 +106414,7 @@
       "discovery_timestamp": 1797339678.2929056,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082354,
@@ -106432,7 +106441,7 @@
       "discovery_timestamp": 1797339678.833266,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082327,
@@ -106459,7 +106468,7 @@
       "discovery_timestamp": 1797339679.0773423,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082325,
@@ -132193,8 +132202,7 @@
         "card": "پیشنهاد انتشار\nفوتبال مرغ و خروسی ترند این روزهای فضای مجازی!\nhttps://footballi.net/video/1082355/%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%85%D8%B1%D8%BA-%D9%88-%D8%AE%D8%B1%D9%88%D8%B3%DB%8C-%D8%AA%D8%B1%D9%86%D8%AF-%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D9%81%D8%B6%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797338853.0\nشورت | 50 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1965,
         "decided_at": "2026-12-15T13:30:35.711108+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1082354": {
         "status": "rejected",
@@ -132206,8 +132214,7 @@
         "card": "پیشنهاد انتشار\nسه اسطوره، یک تاریخ پرافتخار!\nhttps://footballi.net/video/1082354/%D8%B3%D9%87-%D8%A7%D8%B3%D8%B7%D9%88%D8%B1%D9%87%D8%8C-%DB%8C%DA%A9-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%BE%D8%B1%D8%A7%D9%81%D8%AA%D8%AE%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797338686.0\nشورت | 60 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1966,
         "decided_at": "2026-12-15T13:30:35.711068+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1082327": {
         "status": "rejected",
@@ -132219,8 +132226,16 @@
         "card": "پیشنهاد انتشار\nگلها و تکنیک های چشم نواز از کیلیان امباپه\nhttps://footballi.net/video/1082327/%DA%AF%D9%84%D9%87%D8%A7-%D9%88-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9-%D9%87%D8%A7%DB%8C-%DA%86%D8%B4%D9%85-%D9%86%D9%88%D8%A7%D8%B2-%D8%A7%D8%B2-%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797339002.0\nویدیوی اصلی | 679 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1967,
         "decided_at": "2026-12-15T13:30:35.711006+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1082366": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "e3aa5931e18d717468514faadd31244e",
+        "generation": 1,
+        "sha256": "f923097cc527782c804a4f031390de1e25fe0de42e94315749bbb22012089e19",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nتمرینات آماده‌سازی تیم آلومینیوم اراک برای تقابل با سپاهان\nhttps://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797339919.0\nشورت | 45 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797341435.711117,
@@ -132229,11 +132244,7 @@
       "A5115FB5B727",
       "7A7BD9359A3D"
     ],
-    "receipts": {
-      "1969": "رد شد.",
-      "1970": "رد شد.",
-      "1971": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
@@ -133944,7 +133955,9 @@
     "footballi:1082278": "excluded_content",
     "footballi:1082288": "excluded_content",
     "instagram:Dg9twYSNHaS": "excluded_programme",
-    "footballi:1082324": "excluded_content"
+    "footballi:1082324": "excluded_content",
+    "footballi:1082371": "excluded_content",
+    "footballi:1082329": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
