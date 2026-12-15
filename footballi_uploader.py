@@ -520,6 +520,36 @@ def short_caption_packaging(candidate):
     return (titles[0] if titles else ""), source_packaging.short_caption_narrative(source, caption), evidence
 
 
+def automatic_instagram_title(candidate, record, *, held=False):
+    """Recompute from saved official text, without a provider or queue edits."""
+    source = telegram.source_id(candidate)
+    approval = telegram.owner_approval(source, record or {})
+    if (not approval or record.get("status") != "approved"
+            or not official_instagram_short(candidate, candidate.get("verified_is_short") is True,
+                                            approval.get("route"))
+            or instagram_caption_error(candidate)
+            or footballi_show(candidate)
+            or (held and record.get("instagram_title_required") is not True)):
+        return ""
+    caption = candidate["instagram_raw_caption"]
+    title = publication_source_title(candidate)
+    lead = source_packaging.instagram_caption_headline(caption)
+    if (not source_packaging.meaningful_source_headline(title)
+            or source_packaging.generic_instagram_title(title)
+            or (len(title) == 95 and lead.startswith(title) and len(lead) > len(title))):
+        title = lead
+    if held or not source_packaging.specific_instagram_title(title):
+        if compact := source_packaging.compact_instagram_caption(title, caption):
+            return compact
+    # The existing event extractor can already resolve some older holds.
+    # Do not repeat AI calls or promote its generic topic labels.
+    if held:
+        evidence = source_packaging.short_caption_title_evidence(title, caption)
+        return next((t for t in evidence.get("titles", ())
+                     if source_packaging.specific_instagram_title(t)), "")
+    return ""
+
+
 def format_upload_title(title, candidate, category, *, short_topic=""):
     if footballi_show(candidate) == "POSHTE_KHAT":
         category = "POSHTE_KHAT"
@@ -1618,9 +1648,11 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         if duplicate_kind:
             skip_queue_duplicate(state, top, review_item, duplicate_kind)
             continue
-        if official_instagram_short(top, top.get("verified_is_short") is True, route):
-            if top.get("instagram_title_hold") and not telegram.approved_instagram_editorial_title(source, review_item or {}):
+        if top.get("instagram_title_hold") and source.startswith("instagram:"):
+            if (not telegram.approved_instagram_editorial_title(source, review_item or {})
+                    and not automatic_instagram_title(top, review_item, held=True)):
                 continue
+        if official_instagram_short(top, top.get("verified_is_short") is True, route):
             reason = instagram_caption_error(top)
             if reason and reason != "raw_caption_missing":
                 if top.get("instagram_caption_hold") != reason:
@@ -1824,12 +1856,18 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     approved_instagram = bool(approval_card and route == "telegram_review" and source_id.startswith("instagram:"))
     exact_instagram = bool(approved_instagram and official_instagram_short(candidate, is_short, route))
     owner_title = telegram.approved_instagram_editorial_title(source_id, approval_card or {}) if exact_instagram else ""
+    recovered_title = (automatic_instagram_title(candidate, approval_card, held=bool(candidate.get("instagram_title_hold")))
+                       if exact_instagram and not owner_title else "")
     if exact_instagram:
         if reason := instagram_caption_error(candidate):
             hold_instagram_caption(state, candidate, approval_card, reason)
             return False
         candidate.pop("instagram_caption_hold", None)
         candidate.pop("instagram_caption_retry_at", None)
+        if candidate.get("instagram_title_hold") and not (owner_title or recovered_title):
+            # Download/refresh may change the saved evidence. Retain the hold
+            # without asking a model or repeating the existing owner notice.
+            return False
     title_category = approval_card.get("programme", cat) if approval_card else cat
     website_long = is_website_long(candidate, is_short)
     website_title = website_description = ""
@@ -1933,9 +1971,10 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                                   or source_description)
     if website_long:
         description_source = None if website_description else (editorial_description or source_packaging.website_og_prose(source_description))
-    if owner_title:
-        seo = ai_seo.source_seo_metadata(owner_title, source_description, cat, is_short) or {
-            "title": owner_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
+    if owner_title or recovered_title:
+        selected_title = owner_title or recovered_title
+        seo = ai_seo.source_seo_metadata(selected_title, source_description, cat, is_short) or {
+            "title": selected_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
     elif exact_instagram and short_rescue and not source_packaging.specific_instagram_title(short_topic):
         # The model can only choose among verified alternatives; an artificial
         # topic label provides no safe final title and does not warrant a call.
@@ -2019,8 +2058,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                         "reconciliation_tag": instagram_reconciliation_tag(approval_card)} if exact_instagram else {}),
                 )
                 print("[ORIGINALS] Using source metadata for an explicit owner-approved upload.")
-        if owner_title:
-            metadata["title"] = source_packaging.canonicalize_poshte_khat(owner_title,
+        if owner_title or recovered_title:
+            metadata["title"] = source_packaging.canonicalize_poshte_khat(owner_title or recovered_title,
                 programme=title_category == "POSHTE_KHAT")
         elif exact_instagram and not source_packaging.specific_instagram_title(metadata["title"]):
             for supported in (short_topic, source_title):
@@ -2061,7 +2100,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
     baseline_title = final_title
     variant = trial_outcome = "baseline"
-    if not owner_title and trial == packaging_pilot.TITLE_PILOT_VERSION and trial_arm == "treatment":
+    if not (owner_title or recovered_title) and trial == packaging_pilot.TITLE_PILOT_VERSION and trial_arm == "treatment":
         proposal = packaging_pilot.source_title_variant(source_title)
         trial_outcome = "no_safe_source_title"
         if proposal:
@@ -2165,6 +2204,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     if website_long:
         reason = "preserved" if final_title == original_title else "source_safe_fallback"
         print(f"[TITLE] basis=website_source_title reason={reason}")
+    elif recovered_title:
+        print("[TITLE] basis=official_caption_recovery")
     elif not source_packaging.usable_source_headline(final_title):
         print("[TITLE] basis=generic_fallback reason=no_safe_complete_source_title")
     elif short_topic:

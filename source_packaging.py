@@ -423,6 +423,45 @@ def _short_caption_lead(title, caption):
     return passage
 
 
+# Convert ordinals only in unambiguous event/time labels. Never remove claim
+# words, names, an addressee, a qualification or the scope of a negation.
+_CAPTION_ORDINALS = {"اول": "۱", "دوم": "۲", "سوم": "۳", "چهارم": "۴",
+                     "پنجم": "۵", "ششم": "۶", "هفتم": "۷", "هشتم": "۸",
+                     "نهم": "۹", "دهم": "۱۰"}
+_CAPTION_ORDINAL = re.compile(
+    r"\b(?P<label>هفته|دقیقه|ست|راند|نیمه|روز) (?P<number>"
+    + "|".join(_CAPTION_ORDINALS) + r")(?![\w‌])"
+)
+
+
+def compact_instagram_caption(title, caption):
+    """Fit a complete, literal official caption without shortening its claim.
+
+    Reject detached context/corrections and inline markup; only normalize
+    redundant whitespace, terminal punctuation and explicit event ordinals.
+    This also handles second-person speech without inferring a speaker.
+    """
+    passage = _short_caption_lead(title, caption)
+    if (not passage or len(list(description_lines(caption))) != 1
+            or _SHORT_HARD_CORRECTION.search(caption)
+            or not any(line.strip() == passage for line in caption.splitlines())
+            or any(unicodedata.category(c) in {"Cc", "Cf", "Cs"} and c != "\u200c" for c in passage)
+            or re.search(r"[<>#@{}\[\]\\]|https?://|www\.|\.\.|…", passage)
+            or not (_complete_title_clause(passage) or passage.endswith((".", "!", "؟", "?")))
+            or passage.endswith(("...", "…", "!!", "?!", "؟!"))):
+        return ""
+    if specific_instagram_title(passage):
+        return passage
+    if len(passage) <= YOUTUBE_TITLE_LIMIT:
+        return ""
+    compact = re.sub(r"‌(?= )", "", passage).rstrip(".!")
+    compact = " ".join(compact.split())
+    if not specific_instagram_title(compact):
+        compact = _CAPTION_ORDINAL.sub(
+            lambda m: m["label"] + " " + _CAPTION_ORDINALS[m["number"]], compact)
+    return compact if specific_instagram_title(compact) else ""
+
+
 def short_caption_narrative(title, caption):
     """A whole official editorial passage, not an extracted or guessed claim."""
     passage = _short_caption_lead(title, caption)
