@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-13 → 2026-12-11
-- Tracked videos: 384
+- Tracked videos: 388
 - Queue size: 0
 - Uploads today: 5
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 4 new Instagram candidates.
-- Published 4 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 4 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 11 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 395 videos: The file did not pass the video quality or format checks.
 - Telegram review, 197 videos: Declined during Telegram review.
 
 ### Comments
 - Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 20 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
@@ -33,7 +33,7 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 116 | 1016594 | 410344.0 | 1201 |
+| SHORTS | 120 | 1016594 | 410344.0 | 1201 |
 | VIDEO | 231 | 256195 | 447171.0 | 528 |
 | SUMMARY | 19 | 44090 | 158318.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -54,10 +54,9 @@
 - Candidates with an Analytics adjustment: 0
 - main: 120 mature samples, preferred Tehran times: 16:30
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 08:09 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-15
+- Mode: auto | Status: ready | Tehran date: 2026-12-15
 - Public uploads indexed: 344 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 44 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 1
 - Additions today: 3 (2 archive, 1 new)
