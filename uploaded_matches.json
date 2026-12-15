@@ -3588,7 +3588,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082393,
+  "max_seen_video_id": 1082409,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -78866,8 +78866,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T19:31:53.629880+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-15T16:31:40.806493+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -78887,24 +78887,6 @@
     "learning": {
       "revision": "404ede840d842ed9",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 210,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 401,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 15,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797346883.165513,
@@ -106403,6 +106385,8 @@
   },
   "last_successful_run_slot": 998528,
   "footballi_recent_publications": {
+    "1082409": 1797352298.5005455,
+    "1082403": 1797352298.5005455,
     "1082393": 1797350474.972558,
     "1082392": 1797350474.972558,
     "1082391": 1797350474.972558,
@@ -106500,18 +106484,43 @@
     "1082133": 1797267699.3862162,
     "1082132": 1797267699.3862162,
     "1082131": 1797267699.3862162,
-    "1082130": 1797267699.3862162,
-    "1082128": 1797267699.3862162,
-    "1082127": 1797267699.3862162
+    "1082130": 1797267699.3862162
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T19:30:47.833066+03:30",
+    "fetched_at": "2026-12-15T20:01:01.651552+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082403,
+      "published_at": 1797350560.0,
+      "discovered_at": 1797352300.0646095,
+      "url": "https://footballi.net/video/1082403/%D9%87%D8%AF%DB%8C%D9%87-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7",
+      "title": "هدیه کریسمس فوتبالیست‌ها!",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | کریسمس,ویدیوی خارجی,هوش مصنوعی,ویدیو کوتاه",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-214fab03-4186-441c-bc54-bce81fe955ae.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/JOV5NGSfBANLPYvbWhMLNdLHVpxPcNsbDRkvJtZA.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082403/%D9%87%D8%AF%DB%8C%D9%87-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7",
+      "source_published_at": 1797350560.0,
+      "source_first_seen_at": 1797352298.5005455,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797352300.0647519,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082388,
       "published_at": 1797349192.0,
@@ -106537,7 +106546,7 @@
       "discovery_timestamp": 1797350477.352427,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082381,
@@ -132476,17 +132485,23 @@
         "card": "پیشنهاد انتشار\nنمایش تکنیک ناب؛ تحقیر حریفان با دریبل‌های یامال!\nhttps://footballi.net/video/1082388/%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9-%D9%86%D8%A7%D8%A8-%D8%AA%D8%AD%D9%82%DB%8C%D8%B1-%D8%AD%D8%B1%DB%8C%D9%81%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AF%D8%B1%DB%8C%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%DB%8C%D8%A7%D9%85%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797349192.0\nویدیوی اصلی | 559 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1984,
         "decided_at": "2026-12-15T16:30:55.502341+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1082403": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "5000785104b730daa7b9394d56b241f8",
+        "generation": 1,
+        "sha256": "125d46d547fbbce5011501559770dc4fbae0a15c9133299a48c5c118193e67f8",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nهدیه کریسمس فوتبالیست‌ها!\nhttps://footballi.net/video/1082403/%D9%87%D8%AF%DB%8C%D9%87-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797350560.0\nشورت | 46 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797352255.5023665,
     "keyboard_codes": [
       "D2EB68521055"
     ],
-    "receipts": {
-      "1986": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -134205,7 +134220,9 @@
     "footballi:1082393": "excluded_content",
     "footballi:1082392": "excluded_content",
     "footballi:1082391": "excluded_content",
-    "footballi:1082389": "excluded_content"
+    "footballi:1082389": "excluded_content",
+    "footballi:1082409": "excluded_content",
+    "footballi:1082390": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
