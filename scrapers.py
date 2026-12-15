@@ -1027,7 +1027,9 @@ def _apify_status(exc):
     return status if isinstance(status, int) else getattr(getattr(exc, "response", None), "status_code", None)
 
 
-def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url="") -> list:
+def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url="", fetch_status=None) -> list:
+    if fetch_status is not None:
+        fetch_status["outcome"] = "unavailable"
     apify_token = os.environ.get("APIFY_TOKEN", "").strip()
     if not apify_token:
         return []
@@ -1036,6 +1038,8 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
     if ((not refresh_url or health.get("provider_block"))
             and time.time() < health.get("retry_at", 0)):
         print("[APIFY] Instagram scan deferred by provider backoff.")
+        if fetch_status is not None:
+            fetch_status["outcome"] = "provider_backoff"
         return []
     last_check = float(state.get("last_apify_check", 0))
     elapsed_hours = (time.time() - last_check) / 3600.0
@@ -1076,7 +1080,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
         if "logger" in call_parameters:
             call_kwargs["logger"] = None
         if "timeout" in call_parameters:
-            call_kwargs["timeout"] = 100
+            call_kwargs["timeout"] = timedelta(seconds=100)
         run = actor.call(**call_kwargs)
         status = _apify_run_field(run, "status", "status")
         status = getattr(status, "value", status)
@@ -1098,7 +1102,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
         rows = []
         if not issue:
             try:
-                for item in client.dataset(dataset_id).iterate_items(limit=21, timeout=8):
+                for item in client.dataset(dataset_id).iterate_items(limit=21, timeout=timedelta(seconds=8)):
                     if len(rows) == 20:
                         issue = "dataset exceeds expected size"
                         break
@@ -1111,7 +1115,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
         if (not blocked and isinstance(run_id, str)
                 and status in {"SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED"}):
             try:
-                counters, blocked = _apify_crawler_result(client.log(run_id).get(timeout=8))
+                counters, blocked = _apify_crawler_result(client.log(run_id).get(timeout=timedelta(seconds=8)))
             except Exception as exc:
                 retry_after = transport.retry_after
                 blocked = _apify_status(exc) in {401, 403, 429} or retry_after > 0
@@ -1214,6 +1218,14 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             raw_reels.append(candidate)
             returned_keys.add(key)
 
+        if fetch_status is not None:
+            if blocked:
+                fetch_status["outcome"] = "provider_backoff"
+            elif status == "SUCCEEDED" and counters and counters[0] > 0 and not counters[1] and not (
+                    issue or invalid_rows or failed_rows):
+                fetch_status["outcome"] = "complete"
+            else:
+                fetch_status["outcome"] = "incomplete"
         if not refresh_url:
             # A clean empty dataset needs positive evidence the feed work
             # completed. One successful profile request alone cannot prove it.
@@ -1243,11 +1255,13 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
     except Exception as exc:
         retry_after = transport.retry_after if transport is not None else 0
         blocked = _apify_status(exc) in {401, 403, 429} or retry_after > 0
+        if fetch_status is not None and blocked:
+            fetch_status["outcome"] = "provider_backoff"
         if not refresh_url or blocked:
             _record_instagram_scan_failure(state, "provider blocked" if blocked else "unavailable",
                                            provider_block=blocked, retry_after=retry_after)
         else:
-            print("[APIFY] Exact Instagram fetch unavailable.")
+            print(f"[APIFY] Exact Instagram fetch unavailable ({type(exc).__name__}).")
         return []
 
     if originals_review:
