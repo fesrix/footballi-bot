@@ -78703,7 +78703,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "میثاقی: هلدینگ خلیج فارس خواست شکایت از مسئولان به‌خدمت گرفتن بازیکنان بوسنیایی پس گرفته شود!",
       "priority_summary": false,
@@ -78806,7 +78806,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T12:01:12.235430+00:00",
+    "finished_at": "2026-12-15T15:31:24.257611+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -78837,6 +78837,14 @@
         "quality_or_format_rejected": 400,
         "missing_audio": 7
       }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 14,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797334265.541938,
@@ -106131,41 +106139,65 @@
         "reviewed_at": 1797332262,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzFqj03ZHsH7XKNh1t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d4666d5971d779e63a3f77df4ade6c0c0ccd4387827f7550c735ffd3097a86ea",
+        "reviewed_at": 1797336088,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugycg7AhITPGY-gySxR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5f636fa430231a1a8991c6d3e25a3d33122fb17f816fd84d19e74e73d2024de8",
+        "reviewed_at": 1797336088,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyxdT5DVaqzqi0A8p94AaABAg.AeRK_EHVWwlAeRRbo1r_Ef": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4fc8a0df9fc8504a23eb586f379b034747b7395d35d8c418af54c2ce73c4043b",
+        "reviewed_at": 1797336088,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 92,
+      "read": 99,
       "write": 1250,
       "moderation_write": 1250
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 92,
+      "read_units": 99,
       "write_units": 1250,
       "moderation_write_units": 1250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVUxVVVUSlBSRUV5VFZSQk1VMVVSWE5OVkdNMVRsUkplRTVFV1RSTlJGbDRUVVJWZUUxVGQybFdWMlEwVEZWS1drMVRNRFZOZWxKbVYxZGthMDF1Wkc5UFZGSkNXVlZHUTFGWFkybEZhSEJXV2pObmRGRnNhM2hNVkd0NlRrWTVXbG95VVhsa01tYzFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998519,
+  "last_successful_run_slot": 998520,
   "footballi_recent_publications": {
     "1082324": 1797336072.0090115,
     "1082323": 1797334259.045154,
@@ -138661,15 +138693,6 @@
     }
   },
   "instagram_cover_pending": {
-    "Od7k_68dUrI": {
-      "source_id": "instagram:Dg9or7JN2St",
-      "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.71878-15/961464875_1481221370805626_5781363721382701131_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjU3NDE4MDAwNjY1MTA1MzExMjUwMjA0MTM5MjY3OTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=vPOE6TGA4aUQ7kNvwFncXlI&_nc_oc=Adow0P6mKOT7uvUDie339XF5a1HqiaE-mPGDuHR0sSuk8bMMUHThKt4TNbm9tbwTouU&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=B6T0nfOA6QsqEDb3E0UR6w&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXb0BM_gXirMto0kUBBlfOde3xm5QLjM1QqgVrXA63PXg&oe=6B26E17E",
-      "sha256": "1d3698ee14ad83ca66ef10256c2bb4d1fca224f0b77d36092220768da70cf2b8",
-      "created_at": 1797332500.5107682,
-      "checks": 2,
-      "next_check": 1797337278.115579,
-      "sending": true
-    },
     "_z11-9qJB_U": {
       "source_id": "instagram:Dg9o1RktcHg",
       "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/966320751_1178888764854837_7161805001194500501_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MjU3NDgyMjU2NTUyODAzMjI2MDkxMjMxNTk1ODg2NTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=F_bG3icyKkkQ7kNvwFcA2Mm&_nc_oc=Adoe-Ju0iQvxf69vwutLIU9TQritvFmI4V4WmuyiMsXldYze-rhg3OR-nonB-B96bF8&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=RVazZcUCKd1vjUrwCcTlew&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWen_1p1u5K7WiJoIY1cJUcBpgJcnUQt73btTHPPiPNxA&oe=6B270877",
