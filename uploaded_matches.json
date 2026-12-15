@@ -78389,7 +78389,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T09:31:27.943174+00:00",
+    "finished_at": "2026-12-15T13:01:50.482068+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -78410,6 +78410,24 @@
     "learning": {
       "revision": "404ede840d842ed9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 202,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 398,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797312731.900019,
@@ -105515,9 +105533,9 @@
       },
       "Ugx_vAVkDfy3kbnxvgl4AaABAg": {
         "status": "reviewed_no_reply",
-        "reason": "NO_REPLY_NEEDED",
-        "hash": "fb2bf142b73ab14402999e8163f5e0114fa2077fd0c0019f70244796434076b4",
-        "reviewed_at": 1797325295,
+        "reason": "BANTER_KEEP",
+        "hash": "f27124b8236b19032be3b2cd7d83d27a272cf8bbd77c14bcff858406372d2539",
+        "reviewed_at": 1797327117,
         "has_replied": false,
         "policy_version": 2
       },
@@ -105544,22 +105562,78 @@
         "reviewed_at": 1797325295,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw-9Bm2ZnQMj5ZLyL94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7e50d465273aa92e376e905a3173484c8ac7108a6e717c34d91a37458b730bf3",
+        "reviewed_at": 1797327116,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzunqVmo63wxhwax414AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "56d779cdbe0e8f93bc51f4c0ac0a7b16cec09608285ea568c025b016347f3e90",
+        "reviewed_at": 1797327116,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzBHQ-T1ps4FyEFVZ14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4971b11b2eb69b656f4e7042ae4080f88db1baebd09ae8641d2b953eabd5463d",
+        "reviewed_at": 1797327116,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxPDT3_o2q9n8sG7al4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6cf0625ee31548b8aaa2d118c8fe845a928fe079c8e186c8577f18067e8e8050",
+        "reviewed_at": 1797327116,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyW_QTyVhEF3zHyUMZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e629eaa5192626aca8d9080330cd3b0e3ffc488b34ad3a103a678e1be668f2cb",
+        "reviewed_at": 1797327117,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwwdSss2ADG59VfVYV4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "a51166c3831a9e928c5ae820c4f97e950a63c85a530daaa9383fce5eac3e8c93",
+        "reviewed_at": 1797327118,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyirvzjWm3e2b2-v2p4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "7cafcf0e3f1eb7853f11c9c7c4c0236f8b185ca859201c72f7321870c163161b",
+        "reviewed_at": 1797327118,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 43,
-      "write": 1100,
-      "moderation_write": 1100
+      "read": 53,
+      "write": 1200,
+      "moderation_write": 1200
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 6,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -105569,16 +105643,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 43,
-      "write_units": 1100,
-      "moderation_write_units": 1100
+      "read_units": 53,
+      "write_units": 1200,
+      "moderation_write_units": 1200
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1RVFYaFBSR3N3VGxSVmVVOVVaM05OVkdNMVRucEJNRTFFUlRSUFZGRXhUbFJKTlU5RGQybFdWMlExV2tZNU5VOUhTa05YVlZsNVltMTRVbUZZVlhSaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2ExZ3phelJaYTBwYVVtcEtkV0pHUm5Ca1V6RnpUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxcVVYbE9la1UwVGxSWk0wNUVVWE5OVkdNMVRtcHJlVTVFU1ROTlZHY3hUbXBqTUU1RGQybFdWMlEyWkhwb1NsRnNUWGhZTWpBeVYyc3dkMUl5TUhSUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd00wOUZiRU5WZWtabVlsUmFZVlJVUWtoaVV6QTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998514,
+  "last_successful_run_slot": 998515,
   "footballi_recent_publications": {
     "1082291": 1797327087.4408996,
     "1082288": 1797327087.4408996,
@@ -131083,14 +131157,17 @@
         "generation": 1,
         "sha256": "f3ccad78b6fc75ae33042a6d150d5ef034d6805b700aec5bddc2c120611d5ae2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجمشیدی دبیر فدراسیون گلف: انتخابات فدراسیون گلف بهمن‌ ماه برگزار می‌شود\nhttps://footballi.net/video/1082291/%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%AF%D8%A8%DB%8C%D8%B1-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797326393.0\nویدیوی اصلی | 185 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجمشیدی دبیر فدراسیون گلف: انتخابات فدراسیون گلف بهمن‌ ماه برگزار می‌شود\nhttps://footballi.net/video/1082291/%D8%AC%D9%85%D8%B4%DB%8C%D8%AF%DB%8C-%D8%AF%D8%A8%DB%8C%D8%B1-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%DA%AF%D9%84%D9%81-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797326393.0\nویدیوی اصلی | 185 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1925
       }
     },
     "updated_at": 1797323461.8411798,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "63044D404045"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
