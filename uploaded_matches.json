@@ -79060,7 +79060,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سیروس دین‌محمدی CORE",
       "priority_summary": false,
@@ -79163,7 +79163,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T21:31:26.580611+00:00",
+    "finished_at": "2026-12-16T01:01:36.750762+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -79194,6 +79194,14 @@
         "quality_or_format_rejected": 401,
         "missing_audio": 7
       }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797368210.91157,
@@ -106843,36 +106851,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 308,
+      "read": 313,
       "write": 1500,
       "moderation_write": 1400
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 308,
+      "read_units": 313,
       "write_units": 1500,
       "moderation_write_units": 1400
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1Nlp6Uk5SR3Q1VFZSSmVrOUVXWE5OVkdNMVRsUmpNMDlFWjNkUFZFbDRUV3BOTkU1cGQybFdWMlExVWtWWmVWVnJTbE5UVjBvMlUxUmtUR0pYYUhOalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JWSnFTbE5SYkVwS1dXNXdTazR3ZEhSaFIzaDNUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998538,
+  "last_successful_run_slot": 998539,
   "footballi_recent_publications": {
     "1082464": 1797370284.066742,
     "1082463": 1797370284.066742,
@@ -140029,15 +140037,6 @@
     }
   },
   "instagram_cover_pending": {
-    "OHYaw_K-Xy4": {
-      "source_id": "instagram:Dg-m9bxtxpO",
-      "url": "https://instagram.fwbw1-1.fna.fbcdn.net/v/t51.71878-15/966320354_2102491793801284_1578261364536540036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1Mjg0ODA2MjE2MDY0MDU5MDM0Mzk5Mjc1MTI4ODQxNTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=aQRh-eNylIoQ7kNvwE4obrv&_nc_oc=AdpncqzADWE8nqrgCe6385GE5wMomnaj-IKRGd2R91FlKT6vScb2ZsQ1pMDj3G2weTU&_nc_zt=23&_nc_ht=instagram.fwbw1-1.fna&_nc_gid=tuKDKptynTTbLWlM9YZzMg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWi-WhGcKuNyN3VkXEFjMZ8sxZYc0DuKjqlMCigLvs7bQ&oe=6B27701B",
-      "sha256": "f291cf47257cdf976b73753fb368d4f030fefb6d1e3865fe765e77e0565c84ac",
-      "created_at": 1797367968.284916,
-      "checks": 2,
-      "next_check": 1797371491.4838612,
-      "sending": true
-    },
     "f9_51YXpxRA": {
       "source_id": "instagram:Dg-HZ1iteY3",
       "url": "https://scontent-det1-1.cdninstagram.com/v/t51.82787-15/958107595_1803262957406244_2519168339189272546_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjcwOTI3NjQ4MzE4NDE4MzE4MDMyNjI5NTA3Mzk1Nzg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=YNli96lM5bcQ7kNvwEISMAD&_nc_oc=AdoLjbIrkVs_9hAT6lJnksWByJ5Zadaj2OZ9eTMnDjPGRLo8GPRuTPAtLPzQrIMTeUI&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=4eINZ94cccxijSoiagUSig&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQWV8yuY5fPgSteJO2hySQvfKTmMN7b696TS5bemZY8ULA&oe=6B2760FB",
