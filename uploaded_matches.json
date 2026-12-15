@@ -75137,7 +75137,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "از ادعای رضا شاهرودی درباره جوان‌های پرسپولیس تا گل ولی‌پور",
       "priority_summary": false,
@@ -75277,7 +75277,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T04:39:07.888668+00:00",
+    "finished_at": "2026-12-15T08:10:31.437163+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 4,
     "rejected_by_reason": {},
@@ -75314,6 +75314,14 @@
         "quality_or_format_rejected": 395,
         "missing_audio": 7
       }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797309579.516914,
@@ -75712,6 +75720,16 @@
         "parent": "UgyVBY49-kfeyl9Li6B4AaABAg",
         "video": "YsM23hvBWMo",
         "hash": "c175709dcf3011dc6ee7ff08e5b032476a2c70e187eaa48d0a3dffff3c3e7230",
+        "status": "pending",
+        "policy_version": 2,
+        "action": "DELETE",
+        "reason": "SEXUAL_ABUSE",
+        "reply": ""
+      },
+      "UgyCzJvU7r31F9rLgKR4AaABAg.AeLNCBf6u4xAeQGDElBLk1": {
+        "parent": "UgyCzJvU7r31F9rLgKR4AaABAg",
+        "video": "NItr7oM02lU",
+        "hash": "ad62d52d1fbb2377e59772b8d810786d91865eee1cd7950967ea0e9aa6a9c908",
         "status": "pending",
         "policy_version": 2,
         "action": "DELETE",
@@ -102388,36 +102406,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-14",
-      "read": 449,
+      "read": 457,
       "write": 2100,
       "moderation_write": 2000
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 19,
+      "remaining": 20,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "daily_moderation_budget"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 449,
+      "read_units": 457,
       "write_units": 2100,
       "moderation_write_units": 2000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1cVFUTk5WRkV6VGxSUk1FMXFWWE5OVkdNMVRucEZNazFFWTNoT1JHTXhUa1JSZVU1VGQybFdWMlF6WkZST1ZrNURNVVpOVkZaMFkxaGtNbE15TVc1WGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa01VMHhWVEJNVlZWNFRsY3hlR1F6V2t4aVYyUmhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1RVdYaE9WRkY0VG1wbmVFNUVZM05OVkdNMVRucEJNRTVxUlRGT1JFVXlUMFJGTUU1NWQybFdWMlEyWkZWT2JXUlZWbTlrVm5BMVZVWktZVk5yYUZkaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd01WRXlXakZTVjJneFYyNXNVVlZzY0V0VFJscHpUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998505,
   "footballi_recent_publications": {
@@ -129484,7 +129502,7 @@
       "added": 3,
       "new_added": 1,
       "archive_added": 2,
-      "classified_attempts": 4
+      "classified_attempts": 8
     },
     "weekly": {
       "since": "2026-12-14",
@@ -129494,9 +129512,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-15",
-      "status": "ready",
-      "scanned": 340,
-      "unclassified": 1,
+      "status": "invalid_classifications",
+      "scanned": 344,
+      "unclassified": 2,
       "ambiguous": 44,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -129624,7 +129642,7 @@
         {
           "id": "PLQv9XAlsEx8o",
           "title": "باشگاه تراکتور",
-          "related": 9
+          "related": 10
         },
         {
           "id": "PLR0tpppGNZKg",
@@ -129639,7 +129657,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 29
+          "related": 31
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -133915,6 +133933,53 @@
         "signature": "c822b3b0de35552d1ff2557260189c7c846c1ff973be30029f163d2111c6c7d5",
         "checked_day": "2026-12-15",
         "invalid_attempts": 1
+      },
+      "Vcf_qnjh2qo": {
+        "title": "توهین به شجاع خلیل‌زاده در شیراز؛ واکنش او بعد از بازی",
+        "published_at": "2026-12-15T04:39:58Z",
+        "generation": 2,
+        "signature": "66b496f6876c57448ddd95893e8ed9f7134390d91b43a49ba56b3fd84183ab2a",
+        "checked_day": "2026-12-15",
+        "classification": {
+          "clubs": [
+            "تراکتور"
+          ],
+          "topic": "other"
+        }
+      },
+      "3Gi5HLheiOo": {
+        "title": "بیرانوند از وضعیت تراکتور و شرایط بازگشتش می‌گه",
+        "published_at": "2026-12-15T04:39:56Z",
+        "generation": 2,
+        "signature": "b91d5280313e2bc78fbab9dc5c17e03181c396cc07fa2208ba7a567b08595474",
+        "checked_day": "2026-12-15",
+        "invalid_attempts": 1
+      },
+      "cSZi9Gy9fAc": {
+        "title": "کنایه میثاقی به سفر باکیچ به سوئیس بعد از سرماخوردگی",
+        "published_at": "2026-12-15T04:39:49Z",
+        "generation": 2,
+        "signature": "1cb345d123ca4984809dc816d3a212a7ec300c7f9bb0fe9c5343eb4c429e300d",
+        "checked_day": "2026-12-15",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "yyshNSIQfl0": {
+        "title": "از ادعای رضا شاهرودی درباره جوان‌های پرسپولیس تا گل ولی‌پور",
+        "published_at": "2026-12-15T04:39:39Z",
+        "generation": 2,
+        "signature": "0f3a51d27d8ec8fad638637deb4a80ab301d00ba0c4a6ee266b1f8a160a65587",
+        "checked_day": "2026-12-15",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "interview"
+        }
       }
     },
     "scan": {
@@ -134027,7 +134092,10 @@
         "k1OgEiOXD3k": true,
         "Y5-gyGIVq7Q": true,
         "wdKJgPLHEI4": true,
-        "LBC_AAVpDIY": true
+        "LBC_AAVpDIY": true,
+        "yyshNSIQfl0": true,
+        "cSZi9Gy9fAc": true,
+        "Vcf_qnjh2qo": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -134068,7 +134136,9 @@
         "khMr6udS9uA": true,
         "O2cEtcwrc8k": true,
         "gsuhsC3vo-c": true,
-        "OKYI7NyD9io": true
+        "OKYI7NyD9io": true,
+        "yyshNSIQfl0": true,
+        "cSZi9Gy9fAc": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -134131,7 +134201,8 @@
         "mBLGx-0SqSY": true,
         "2K25sESygww": true,
         "zvPbpIIt7-Y": true,
-        "ylDmaem1ZPo": true
+        "ylDmaem1ZPo": true,
+        "Vcf_qnjh2qo": true
       },
       "PLTXsLYfXedMU": {
         "URucfHuv2YE": true,
@@ -134215,7 +134286,8 @@
         "XQRNWSOeS2M": true,
         "StzD14OjQYo": true,
         "pW4P7vTimeQ": true,
-        "URTuA2FyEU0": true
+        "URTuA2FyEU0": true,
+        "cSZi9Gy9fAc": true
       },
       "PLVTpmU9t8LYo": {
         "2wR4RF-hok4": true,
@@ -134273,15 +134345,6 @@
     }
   },
   "instagram_cover_pending": {
-    "yyshNSIQfl0": {
-      "source_id": "instagram:Dg8YX_PTgpN",
-      "url": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/958289078_2757182844739616_5976665630103812402_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MjIyMDk2NjI5MzM0Mjc5NzE0NzI3NTQwMTkyNTk1Nzk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=PYq--h8eFooQ7kNvwHzeNch&_nc_oc=Adpbz7_N8pA8rgDY3B6pCBhmYtlhudtBdmjw9e5v_2_KChwtMkidXRMZwOyyMQHXNGY&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=kovm694Ex5iIPA3Udz6GnQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVxa51Op9Dfg2t1rn_uMU0HGWWBn-KQVgAoJ754Cg-jRQ&oe=6B2629EA",
-      "sha256": "bf51d1aa301321663b1c416ae764d88c445ec9d2ca328315fd62cae3de1de2e6",
-      "created_at": 1797309555.497944,
-      "checks": 1,
-      "next_check": 1797310826.1572278,
-      "sending": true
-    },
     "cSZi9Gy9fAc": {
       "source_id": "instagram:Dg8OB4nzqOM",
       "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.82787-15/957933962_18643852477016922_6636711463905795008_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjE3NTQ2Njg5NDYzMTgyMDE4NjQzODUyNDcxMDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=uydAgOzf8agQ7kNvwEm4zoI&_nc_oc=AdpUSdoIdT6iZwQinEyhxWealzpFB40TfOZn-q5S8KhGu2Y6cv-Y5zykRwxSWwUHRyA&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=ixSDu_jcQj4FcBt8s95shg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQU-W9Z-IEaA1fRvjVt_pV7Z3pngFpOwCQW1I-osYFZ8xQ&oe=6B264A2B",
