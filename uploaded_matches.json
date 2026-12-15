@@ -3588,7 +3588,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082409,
+  "max_seen_video_id": 1082412,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -78866,8 +78866,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T20:02:07.589992+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-15T20:31:50.607418+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -78889,11 +78889,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 211,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 212,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 401,
         "missing_audio": 7
       }
@@ -106391,42 +106391,52 @@
         "reviewed_at": 1797352335,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyLitcIUo-El57UKPR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b0a9b46b804021f0a4b2c2ca0246b024c8b56aa4869b421eb04c9934baaa9fe5",
+        "reviewed_at": 1797354121,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 170,
+      "read": 178,
       "write": 1250,
       "moderation_write": 1250
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 170,
+      "read_units": 178,
       "write_units": 1250,
       "moderation_write_units": 1250
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1cVdYaE9SRmw1VDFSUk5FOVVTWE5OVkdNMVRucEZNazVxUlRCT2FrazFUa1JuTlUxcGQybFdWMlEyWW01WmVXUklTbGxVV0VaT1QxaEpNRlJ1WkZCT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2RXUnFTakJqYkdoT1kxVXdOV05xVWs5a01EZ3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998529,
+  "last_successful_run_slot": 998530,
   "footballi_recent_publications": {
+    "1082412": 1797354102.856225,
+    "1082411": 1797354102.856225,
     "1082409": 1797352298.5005455,
     "1082403": 1797352298.5005455,
     "1082393": 1797350474.972558,
@@ -106524,13 +106534,11 @@
     "1082135": 1797270748.146814,
     "1082134": 1797269467.2421114,
     "1082133": 1797267699.3862162,
-    "1082132": 1797267699.3862162,
-    "1082131": 1797267699.3862162,
-    "1082130": 1797267699.3862162
+    "1082132": 1797267699.3862162
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T20:01:01.651552+03:30",
+    "fetched_at": "2026-12-15T20:31:02.157050+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -106561,7 +106569,7 @@
       "discovery_timestamp": 1797352300.0647519,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082388,
@@ -132539,20 +132547,14 @@
         "card": "پیشنهاد انتشار\nهدیه کریسمس فوتبالیست‌ها!\nhttps://footballi.net/video/1082403/%D9%87%D8%AF%DB%8C%D9%87-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797350560.0\nشورت | 46 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 1988,
         "decided_at": "2026-12-15T17:00:57.170964+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797354057.170989,
-    "keyboard_codes": [
-      "5000785104B7"
-    ],
-    "receipts": {
-      "1990": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -134270,7 +134272,9 @@
     "footballi:1082391": "excluded_content",
     "footballi:1082389": "excluded_content",
     "footballi:1082409": "excluded_content",
-    "footballi:1082390": "excluded_content"
+    "footballi:1082390": "excluded_content",
+    "footballi:1082412": "excluded_content",
+    "footballi:1082411": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
