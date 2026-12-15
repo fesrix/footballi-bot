@@ -1,0 +1,161 @@
+import contextlib
+import io
+import json
+import os
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import Mock, patch
+
+import footballi_uploader as uploader
+import scrapers
+
+URL = "https://www.instagram.com/reel/FixtureReel01/"
+ROW = {"url": URL, "ownerUsername": "footballiapp", "timestamp": "2026-12-15T20:00:00Z",
+       "videoUrl": "https://example.invalid/video.mp4", "caption": "کپشن دقیق\n #نمونه "}
+RUN = {"id": "fixture", "status": "SUCCEEDED", "defaultDatasetId": "fixture-data"}
+NOW = 1797365700
+
+
+def run_log(finished=2, failed=0, *, block=False):
+    error = "Request failed and reached maximum retries. Error: Request got blocked\n" if block else ""
+    return error + f'INFO Final request statistics: {{"requestsFinished":{finished},"requestsFailed":{failed}}}'
+
+
+class InstagramDiscoveryHealthTests(unittest.TestCase):
+    def scan(self, state, rows=(), log=None, *, run=None, force=False, exact="", error=None, review=True):
+        client = Mock()
+        client.actor.return_value.call.return_value = RUN if run is None else run
+        client.actor.return_value.call.side_effect = error
+        client.log.return_value.get.return_value = log
+        client.dataset.return_value.iterate_items.return_value = rows
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output), patch.dict("os.environ", {
+            "APIFY_TOKEN": "fixture", "APIFY_FORCE_CHECK": str(force)
+        }), patch("apify_client.ApifyClient.with_custom_http_client", return_value=client), patch.object(scrapers.time, "time", return_value=NOW):
+            result = scrapers.fetch_instagram_reels(state, originals_review=review, refresh_url=exact)
+        return result, client, output.getvalue()
+
+    def test_terminal_failure_overrides_succeeded_and_force_cannot_bypass_block(self):
+        state = {"last_apify_check": NOW - 3600}
+        items, client, log = self.scan(state, [], run_log(1, 1, block=True), force=True)
+        self.assertFalse(items)
+        client.log.assert_called_once_with("fixture")
+        self.assertIn("source failed", log)
+        self.assertEqual(state["last_apify_check"], NOW - 3600)
+        self.assertEqual(state["instagram_discovery"]["retry_at"], NOW + 7200)
+        for exact in ("", URL):
+            _, client, log = self.scan(state, [ROW], run_log(), force=True, exact=exact)
+            client.actor.assert_not_called()
+            self.assertIn("backoff", log)
+
+    def test_partial_official_rows_preserved_and_errors_and_foreign_rows_filtered(self):
+        state = {}
+        items, _, log = self.scan(state, [ROW, {"error": "no_items", "requestErrorMessages": ["blocked"]},
+                                         {**ROW, "url": URL.replace("01", "02"), "ownerUsername": "other"}],
+                                  run_log(1, 1, block=True))
+        self.assertEqual([item["instagram_raw_caption"] for item in items], [ROW["caption"]])
+        self.assertIn("scan partial", log)
+        self.assertNotIn("last_apify_check", state)
+
+    def test_indeterminate_and_definite_empty_are_different(self):
+        for rows, log in (([], None), ([], run_log(1, 0)),
+                          ([{"error": "no_items"}], run_log()), (["malformed"], run_log())):
+            with self.subTest(rows=rows, log=log):
+                state = {}
+                self.assertIn("indeterminate", self.scan(state, rows, log)[2])
+                self.assertNotIn("last_apify_check", state)
+        state = {}
+        items, _, log = self.scan(state, [ROW], None)
+        self.assertEqual(len(items), 1)
+        self.assertIn("scan indeterminate", log)
+        self.assertNotIn("last_apify_check", state)
+        state = {}
+        self.assertIn("scan complete", self.scan(state, [], run_log())[2])
+        self.assertEqual(state["last_apify_check"], NOW)
+
+    def test_success_is_independent_of_known_rows_or_curator_and_clears_outage(self):
+        for state in ({"uploaded_urls": [URL]}, {"instagram_discovery": {
+            "failures": 2, "retry_at": NOW - 1, "notice_pending": True}}):
+            with self.subTest(state=state):
+                with patch.object(scrapers, "ai_judge_videos", return_value=[]):
+                    items, _, log = self.scan(state, [ROW], run_log(), review=False)
+                self.assertFalse(items)
+                self.assertIn("scan complete", log)
+                self.assertNotIn("instagram_discovery", state)
+                self.assertEqual(state["last_apify_check"], NOW)
+                _, client, log = self.scan(state, [ROW], run_log())
+                client.actor.assert_not_called()
+                self.assertIn("Cooldown active", log)
+
+    def test_read_interruption_preserves_authentic_rows(self):
+        def broken_dataset():
+            yield ROW
+            raise OSError("synthetic dataset read error")
+        state = {}
+        items, _, log = self.scan(state, broken_dataset(), run_log())
+        self.assertEqual(len(items), 1)
+        self.assertIn("scan partial", log)
+        self.assertNotIn("last_apify_check", state)
+
+    def test_actor_exhaustion_and_retry_after_and_notice_transition(self):
+        from apify_client.http_clients import ImpitHttpClient
+
+        class Limited(Exception):
+            status_code = 429
+
+        def limited(*, token, http_client):
+            client = Mock()
+
+            def call(**kwargs):
+                http_client.send_request(method="POST", url="https://api.apify.com/test")
+                raise Limited()
+
+            client.actor.return_value.call.side_effect = call
+            return client
+
+        state = {}
+        with patch("apify_client.ApifyClient.with_custom_http_client", side_effect=limited), \
+             patch.object(ImpitHttpClient, "send_request",
+                          return_value=Mock(status_code=429, headers={"Retry-After": "90000"})), \
+             patch.dict("os.environ", {"APIFY_TOKEN": "fixture"}), \
+             patch.object(scrapers.time, "time", return_value=NOW):
+            self.assertFalse(scrapers.fetch_instagram_reels(state, originals_review=True))
+        self.assertEqual(state["instagram_discovery"]["retry_at"], NOW + 90000)
+        self.assertTrue(state["instagram_discovery"]["notice_pending"])
+        state["instagram_discovery"].update(retry_at=NOW - 1, notice_pending=False)
+        self.scan(state, log=None, run={**RUN, "status": "FAILED"})
+        self.assertFalse(state["instagram_discovery"]["notice_pending"])
+        self.assertEqual(state["instagram_discovery"]["failures"], 2)
+        self.assertNotIn("last_apify_check", state)
+
+
+    def test_uploader_main_persists_outage_and_alerts_private_owner_once(self):
+        client, reviewer = Mock(), Mock(owner=17)
+        client.actor.return_value.call.return_value = RUN
+        client.dataset.return_value.iterate_items.return_value = []
+        client.log.return_value.get.return_value = run_log(1, 1, block=True)
+
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(uploader, "STATE_FILE", str(Path(directory) / "state.json")), \
+             patch.object(uploader, "get_youtube_client", return_value=None), \
+             patch.object(uploader.telegram.TelegramReview, "from_env", return_value=reviewer), \
+             patch.object(uploader, "fetch_live_fixtures", return_value=[]), \
+             patch.object(uploader, "crawl_footballi_videos", return_value=[]), \
+             patch.object(uploader, "propose_telegram_reviews", return_value=0), \
+             patch("apify_client.ApifyClient.with_custom_http_client", return_value=client), \
+             patch.dict(os.environ, {"APIFY_TOKEN": "fixture", "APIFY_FORCE_CHECK": "true",
+                                    "FOOTBALLI_ORIGINALS_ONLY": "true",
+                                    "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false"}), \
+             contextlib.redirect_stdout(io.StringIO()):
+            uploader.main()
+            uploader.main()
+            state = json.loads(Path(uploader.STATE_FILE).read_text(encoding="utf-8"))
+
+        client.actor.return_value.call.assert_called_once()
+        reviewer.call.assert_called_once()
+        self.assertEqual(reviewer.call.call_args.args, ("sendMessage",))
+        self.assertEqual(reviewer.call.call_args.kwargs["chat_id"], 17)
+        self.assertEqual(state["last_apify_check"], 0)
+        self.assertTrue(state["instagram_discovery"]["provider_block"])
+        self.assertFalse(state["instagram_discovery"]["notice_pending"])

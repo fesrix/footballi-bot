@@ -106,7 +106,7 @@ class ExactPairTests(unittest.TestCase):
         client=Mock()
         client.actor.return_value.call.return_value={"defaultDatasetId":"fixture"}
         client.dataset.return_value.iterate_items.return_value=[row(),dict(row(),shortCode="wrong",url=SOURCE+"other")]
-        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}),patch("apify_client.ApifyClient",return_value=client):
+        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}),patch("apify_client.ApifyClient.with_custom_http_client",return_value=client):
             items=scrapers.fetch_instagram_reels({},originals_review=True)
         self.assertEqual(tracks.verified(items[0]),tracks.capture(row(),SOURCE))
         args=client.actor.return_value.call.call_args.kwargs["run_input"]

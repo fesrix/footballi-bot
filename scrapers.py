@@ -9,6 +9,7 @@ import hashlib
 import instagram_cover
 import instagram_audio
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
@@ -943,11 +944,99 @@ def crawl_footballi_videos(state: dict, max_new_candidates: int = 20, *, origina
     return results
 
 
+def _apify_run_field(run, api_name, sdk_name):
+    return run.get(api_name, run.get(sdk_name)) if isinstance(run, dict) else getattr(run, sdk_name, None)
+
+
+def _apify_crawler_result(log):
+    """Read terminal Crawlee counters, not status messages or intermediate retries."""
+    if not isinstance(log, str):
+        return None, False
+    summary = re.findall(r"Final request statistics:\s*(\{[^\r\n]+\})", log)
+    if not summary:
+        return None, False
+    try:
+        stats = json.loads(summary[-1])
+        finished, failed = stats["requestsFinished"], stats["requestsFailed"]
+    except (ValueError, TypeError, KeyError):
+        return None, False
+    if any(type(n) is not int or n < 0 for n in (finished, failed)):
+        return None, False
+    blocked = failed > 0 and bool(re.search(
+        r"(?:maximum retries|Error analysis):?[^\r\n]*(?:request got blocked|rate.limit|\b429\b)",
+        log, re.IGNORECASE,
+    ))
+    return (finished, failed), blocked
+
+
+def _apify_retry_after(headers, now):
+    value = headers.get("Retry-After") or headers.get("retry-after")
+    if isinstance(value, str):
+        if re.fullmatch(r"[0-9]{1,12}", value.strip()):
+            return int(value)
+        try:
+            when = parsedate_to_datetime(value)
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+            return max(0, when.timestamp() - now)
+        except (TypeError, ValueError, OverflowError):
+            pass
+    return 0
+
+
+def _instagram_apify_client(token):
+    from apify_client import ApifyClient
+    from apify_client.http_clients import ImpitHttpClient
+
+    class InstagramTransport(ImpitHttpClient):
+        retry_after = 0
+
+        def send_request(self, **request):
+            response = super().send_request(**request)
+            if response.status_code >= 400:
+                # ApifyApiError does not retain headers in the pinned SDK.
+                self.retry_after = _apify_retry_after(response.headers, time.time())
+            return response
+
+    transport = InstagramTransport(max_retries=0)
+    return ApifyClient.with_custom_http_client(token=token, http_client=transport), transport
+
+
+def _record_instagram_scan_failure(state, outcome, *, provider_block=False, retry_after=0):
+    previous = state.get("instagram_discovery", {})
+    failures = min(4, int(previous.get("failures", 0)) + 1)
+    interval = max(2 if provider_block else 1, 2 ** (failures - 1)) * 3600
+    state["instagram_discovery"] = {
+        "failures": failures,
+        "retry_at": time.time() + max(interval, retry_after),
+        "provider_block": provider_block,
+        "notice_pending": bool(previous.get("notice_pending") or not previous.get("failures")),
+    }
+    print(f"[APIFY] Instagram scan {outcome}; retry in {max(interval, retry_after) / 3600:.1f}h.")
+
+
+def _instagram_views(item):
+    try:
+        return int(item.get("videoPlayCount") or item.get("likesCount") or 0)
+    except (TypeError, ValueError, OverflowError):
+        return 0
+
+
+def _apify_status(exc):
+    status = getattr(exc, "status_code", None)
+    return status if isinstance(status, int) else getattr(getattr(exc, "response", None), "status_code", None)
+
+
 def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url="") -> list:
     apify_token = os.environ.get("APIFY_TOKEN", "").strip()
     if not apify_token:
         return []
 
+    health = state.get("instagram_discovery", {})
+    if ((not refresh_url or health.get("provider_block"))
+            and time.time() < health.get("retry_at", 0)):
+        print("[APIFY] Instagram scan deferred by provider backoff.")
+        return []
     last_check = float(state.get("last_apify_check", 0))
     elapsed_hours = (time.time() - last_check) / 3600.0
     force_check = os.environ.get("APIFY_FORCE_CHECK", "").strip().lower() in {"1", "true", "yes"}
@@ -955,12 +1044,12 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
         rem = APIFY_COOLDOWN_HOURS - elapsed_hours
         print(f"[APIFY] Cooldown active ({rem:.1f}h remaining before next Instagram check).")
         return []
-    if force_check:
-        print("[APIFY] Cooldown override enabled for this manual verification run.")
+    if force_check and not refresh_url and elapsed_hours < APIFY_COOLDOWN_HOURS:
+        print("[APIFY] Manual scan bypassed the successful-scan cooldown.")
 
+    transport = None
     try:
-        from apify_client import ApifyClient
-        client = ApifyClient(apify_token)
+        client, transport = _instagram_apify_client(apify_token)
         run_input = {
             "username": [refresh_url or "footballiapp"],
             "resultsLimit": 1 if refresh_url else 6,
@@ -984,23 +1073,48 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             call_kwargs["timeout_secs"] = 90
         elif "run_timeout" in call_parameters:
             call_kwargs["run_timeout"] = timedelta(seconds=90)
+        if "logger" in call_parameters:
+            call_kwargs["logger"] = None
+        if "timeout" in call_parameters:
+            call_kwargs["timeout"] = 100
         run = actor.call(**call_kwargs)
-        if not refresh_url:
-            state["last_apify_check"] = time.time()
+        status = _apify_run_field(run, "status", "status")
+        status = getattr(status, "value", status)
+        dataset_id = _apify_run_field(run, "defaultDatasetId", "default_dataset_id")
+        run_id = _apify_run_field(run, "id", "id")
+        counters, blocked = None, False
+        issue, retry_after = "", 0
+
+        if status not in {"SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED", None}:
+            issue = "incomplete actor run"
+        elif not isinstance(dataset_id, str) or not dataset_id:
+            issue = "missing dataset"
 
         uploaded_urls = set(state.get("uploaded_urls", []))
         rejected_urls = set(state.get("rejected_urls", []))
         seen_mp4s = set(state.get("seen_mp4s", []))
         queued_urls = {item["url"] for item in state.get("pending_queue", []) + state.get("originals_waiting", [])
                        if item.get("url")}
+        rows = []
+        if not issue:
+            try:
+                for item in client.dataset(dataset_id).iterate_items(limit=21, timeout=8):
+                    if len(rows) == 20:
+                        issue = "dataset exceeds expected size"
+                        break
+                    rows.append(item)
+            except Exception as exc:
+                issue = "dataset read failed"
+                retry_after = transport.retry_after
+                blocked = _apify_status(exc) in {401, 403, 429} or retry_after > 0
 
-        dataset_id = None
-        if isinstance(run, dict):
-            dataset_id = run.get("defaultDatasetId") or run.get("default_dataset_id")
-        else:
-            dataset_id = getattr(run, "default_dataset_id", None) or getattr(run, "defaultDatasetId", None)
-        if not dataset_id:
-            raise RuntimeError("Apify run completed without a default dataset ID")
+        if (not blocked and isinstance(run_id, str)
+                and status in {"SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED"}):
+            try:
+                counters, blocked = _apify_crawler_result(client.log(run_id).get(timeout=8))
+            except Exception as exc:
+                retry_after = transport.retry_after
+                blocked = _apify_status(exc) in {401, 403, 429} or retry_after > 0
 
         raw_reels = []
         exclusions = state.get("originals_exclusions", {}) if originals_review else {}
@@ -1010,23 +1124,51 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
         archived_retry = 0
         blocked_keys = {source_key(url) for url in uploaded_urls | rejected_urls | queued_urls}
         returned_keys = set()
-        for item in client.dataset(dataset_id).iterate_items():
-            reel_url = item.get("url") or f"https://www.instagram.com/p/{item.get('shortCode')}/"
+        source_rows, invalid_rows, failed_rows = 0, 0, 0
+        for item in rows:
+            if not isinstance(item, dict):
+                invalid_rows += 1
+                continue
+            if item.get("error") or item.get("requestErrorMessages"):
+                hints = [item.get("error"), item.get("errorDescription")]
+                messages = item.get("requestErrorMessages")
+                # The actor's no_items code can mean empty OR private data.
+                if item.get("error") == "no_items" and not messages:
+                    invalid_rows += 1
+                else:
+                    failed_rows += 1
+                if isinstance(messages, list):
+                    hints.extend(messages)
+                blocked |= any(isinstance(hint, str) and re.search(
+                    r"blocked|rate.limit|\b429\b", hint, re.IGNORECASE) for hint in hints)
+                continue
+            reel_url = item.get("url")
+            shortcode = item.get("shortCode")
+            if not reel_url and isinstance(shortcode, str) and re.fullmatch(r"[A-Za-z0-9_-]+", shortcode):
+                reel_url = f"https://www.instagram.com/p/{shortcode}/"
+            key = source_key(reel_url) if isinstance(reel_url, str) else ""
+            video_url = item.get("videoUrl")
+            try:
+                media_url = urlsplit(video_url) if isinstance(video_url, str) else None
+                valid_media = media_url and media_url.scheme == "https" and media_url.hostname
+            except ValueError:
+                valid_media = False
+            owner = item.get("ownerUsername")
+            if (not key.startswith("instagram:") or not valid_media or not isinstance(owner, str) or not owner
+                    or (shortcode and shortcode != key.split(":", 1)[1])):
+                invalid_rows += 1
+                continue
+            if owner.casefold() != "footballiapp" or (refresh_url and key != source_key(refresh_url)):
+                invalid_rows += 1
+                continue
+            source_rows += 1
             published_at = parse_published_timestamp(item.get("timestamp"))
             if not refresh_url and is_video_too_old("", published_at=published_at):
                 continue
-            video_url = item.get("videoUrl")
             raw_caption = item.get("caption")
             caption = raw_caption.strip() if isinstance(raw_caption, str) else ""
-            key = source_key(reel_url)
-            if not video_url or (not refresh_url and (
-                reel_url in uploaded_urls
-                or reel_url in rejected_urls
-                or reel_url in queued_urls
-                or video_url in seen_mp4s
-                or key in blocked_keys
-                or key in returned_keys
-            )):
+            if not refresh_url and (reel_url in uploaded_urls or reel_url in rejected_urls or reel_url in queued_urls
+                    or video_url in seen_mp4s or key in blocked_keys or key in returned_keys):
                 continue
 
             first_line = instagram_caption_headline(caption) or "ویدیوی کوتاه فوتبالی"
@@ -1048,7 +1190,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 **({"instagram_cover": cover} if (cover := instagram_cover.capture(item, reel_url)) else {}),
                 **({"instagram_audio_pair": pair} if originals_review and
                     (pair := instagram_audio.capture(item, reel_url)) else {}),
-                "site_views": int(item.get("videoPlayCount") or item.get("likesCount") or 0),
+                "site_views": _instagram_views(item),
                 "source": "instagram",
                 "source_url": reel_url,
                 "source_published_at": published_at,
@@ -1072,10 +1214,49 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             raw_reels.append(candidate)
             returned_keys.add(key)
 
-        verified_reels = raw_reels if originals_review else ai_judge_videos(raw_reels, state=state)
-        print(f"[APIFY] AI Curator approved {len(verified_reels)} high-potential HD Reels from Instagram!")
-        return verified_reels
-    except Exception as e:
-        print(f"[APIFY-WARN] Instagram check skipped ({type(e).__name__}).")
+        if not refresh_url:
+            # A clean empty dataset needs positive evidence the feed work
+            # completed. One successful profile request alone cannot prove it.
+            enough_finished = counters and counters[0] >= (1 if source_rows else 2)
+            complete = (status == "SUCCEEDED" and enough_finished and counters[1] == 0
+                        and not (issue or invalid_rows or failed_rows or blocked))
+            if complete:
+                if health.get("failures"):
+                    print("[APIFY] Instagram scan recovered.")
+                state["last_apify_check"] = time.time()
+                state.pop("instagram_discovery", None)
+                print(f"[APIFY] Instagram scan complete; source records={source_rows}, new candidates={len(raw_reels)}.")
+            else:
+                source_failed = bool(failed_rows or (counters and counters[1]))
+                actor_failed = status in {"FAILED", "TIMED-OUT", "ABORTED"}
+                if source_rows and (source_failed or actor_failed or issue or invalid_rows):
+                    outcome = "partial"
+                elif source_failed or (blocked and not source_rows):
+                    outcome = "source failed"
+                elif actor_failed:
+                    outcome = "actor failed"
+                else:
+                    outcome = "indeterminate"
+                _record_instagram_scan_failure(state, outcome, provider_block=blocked, retry_after=retry_after)
+        elif blocked:
+            _record_instagram_scan_failure(state, "source blocked", provider_block=True, retry_after=retry_after)
+    except Exception as exc:
+        retry_after = transport.retry_after if transport is not None else 0
+        blocked = _apify_status(exc) in {401, 403, 429} or retry_after > 0
+        if not refresh_url or blocked:
+            _record_instagram_scan_failure(state, "provider blocked" if blocked else "unavailable",
+                                           provider_block=blocked, retry_after=retry_after)
+        else:
+            print("[APIFY] Exact Instagram fetch unavailable.")
         return []
 
+    if originals_review:
+        print(f"[APIFY] Instagram candidates for screening={len(raw_reels)}.")
+        return raw_reels
+    try:
+        screened = ai_judge_videos(raw_reels, state=state) if raw_reels else []
+    except Exception:
+        print("[APIFY] Instagram curator unavailable.")
+        return []
+    print(f"[APIFY] Instagram candidates after curator={len(screened)}.")
+    return screened
