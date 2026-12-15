@@ -226,3 +226,69 @@ class WebsiteLongSourceCopyTests(unittest.TestCase):
         _, _, website = packaging.description_evidence(title, "", website_long=True)
         self.assertFalse(ordinary)
         self.assertEqual(website[0], "نمونه می‌گوید: اگر آماده باشید فرصت اشتباه ندارید.")
+
+    def test_sparse_website_long_direct_fact_sentences(self):
+        cases = (
+            ("آرش نمونه: قدم تیم‌های سپیدار و آذر در کشتی روی چشم ماست", "",
+             "آرش نمونه می‌گوید: قدم تیم‌های سپیدار و آذر در کشتی روی چشم ماست."),
+            ("گفتگو با دکتر نمونه رئیس فدراسیون شمشیربازی", "",
+             "گفت‌وگویی با دکتر نمونه رئیس فدراسیون شمشیربازی انجام شده است."),
+            ("تقابل سپیدار و آذر از زاویه دوربین باشگاه سپیدار",
+             "ویدیوی جدید صفحه رسمی باشگاه سپیدار",
+             "تصاویری از تقابل سپیدار و آذر با دوربین باشگاه سپیدار ثبت شده است."),
+        )
+        promo = "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | سپیدار,ورزش"
+        for title, editorial, prose in cases:
+            for route in ("telegram_review", "manual_link", "trusted_show", ""):
+                for reply in (None, {"refusal": "fixture"}, {"title": 0, "context": [], "prose": prose}):
+                    with self.subTest(title=title, route=route, reply=reply):
+                        ok, insert, _, post, verify, _ = editorial_upload(
+                            title, editorial, caption=promo, route=route, reply=reply,
+                            website_fields={"source_website_title": title, "source_website_description": editorial,
+                                            "source_website_og_description": promo})
+                        self.assertTrue(ok)
+                        snippet = insert.call_args.kwargs["body"]["snippet"]
+                        self.assertEqual(snippet["title"], title)
+                        self.assertEqual(snippet["description"].splitlines()[0], prose)
+                        self.assertNotIn("پیگیر باشید", snippet["description"])
+                        self.assertTrue(snippet["description"].endswith("https://footballi.net/video/123456"))
+
+    def test_full_clean_same_id_source_link(self):
+        title = "گفتگو با دکتر نمونه رئیس فدراسیون شمشیربازی"
+        for editorial in ("", "او درباره مسابقات آینده تیم توضیح داد."):
+            for source_url, expected in (
+                ("https://footballi.net/video/123456/fixture-title", "https://footballi.net/video/123456/fixture-title"),
+                ("https://www.footballi.net/video/123456/fixture?tracking=1", "https://footballi.net/video/123456"),
+            ):
+                with self.subTest(editorial=editorial, source_url=source_url):
+                    ok, insert, *_ = editorial_upload(title, editorial, website_fields={
+                        "source_url": source_url, "url": source_url})
+                    self.assertTrue(ok)
+                    self.assertTrue(insert.call_args.kwargs["body"]["snippet"]["description"].endswith(expected))
+
+    def test_rich_editorial_preserved_and_credit_only_not_substituted(self):
+        title = "آرش نمونه: قدم تیم‌های سپیدار و آذر در کشتی روی چشم ماست"
+        editorial = "صحبت های آرش نمونه در حاشیه رقابت های نیمه نهایی لیگ برتر کشتی فرنگی"
+        ok, insert, _, post, *_ = editorial_upload(title, editorial, caption="با فوتبالی همراه باشید",
+            reply={"title": 0, "context": [], "prose": "متن ناشناس."})
+        self.assertTrue(ok)
+        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["description"].splitlines()[0], editorial)
+        post.assert_not_called()
+        for filler in ("منبع این ویدیو، وب‌سایت فوتبالی است.", "توضیح منبع: " + title):
+            ok, insert, *_ = editorial_upload(title, filler, caption="با فوتبالی همراه باشید")
+            self.assertTrue(ok)
+            self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["description"].splitlines()[0],
+                "آرش نمونه می‌گوید: قدم تیم‌های سپیدار و آذر در کشتی روی چشم ماست.")
+
+    def test_no_unverified_source_link_or_event(self):
+        import source_packaging as packaging
+        self.assertEqual(uploader.website_canonical_link({
+            "source_url": "https://footballi.net/video/123456",
+            "url": "https://footballi.net/video/999999/another"}), "https://footballi.net/video/123456")
+        self.assertEqual(uploader.website_canonical_link({
+            "source_url": "https://footballi.net/video/123456",
+            "url": "https://example.invalid/video/123456/another"}), "https://footballi.net/video/123456")
+        for title in ("آیا گفتگو با رئیس فدراسیون نمونه انجام می‌شود؟", "مصاحبه با رئیس فدراسیون نمونه شاید فردا",
+                      "تقابل سپیدار و آذر از زاویه دوربین باشگاه", "گفتگو با رئیس فدراسیون نمونه اگر فرصت باشد"):
+            with self.subTest(title=title):
+                self.assertFalse(packaging._website_direct_event_prose(title))

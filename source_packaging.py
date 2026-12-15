@@ -944,7 +944,8 @@ def substantive_website_description(text, title):
     # including quotes, uncertainty, and multiple paragraphs.
     for line in description_lines(text):
         clean = _SOURCE_LABEL.sub("", line)
-        if (_CREDIT_ONLY.fullmatch(clean) or _prose_key(clean.rstrip("!؟?")) == _prose_key(title.rstrip("!؟?"))
+        if (_CREDIT_ONLY.fullmatch(clean) or _EDITORIAL_OFFICIAL_PAGE.fullmatch(clean.rstrip(".!"))
+                or _prose_key(clean.rstrip("!؟?")) == _prose_key(title.rstrip("!؟?"))
                 or re.match(r"^(?:منبع|لینک (?:رسمی|منبع)|کد ویدیو|حق انتشار)\b", clean)
                 or _prose_key(re.sub(r"^این ویدیو (?:شامل|به موضوع|درباره|با عنوان) ", "", clean)
                               .removesuffix(" است.").removesuffix(" می‌پردازد.").rstrip("!؟?"))
@@ -1567,6 +1568,30 @@ _WEBSITE_EXPLANATION_TOPIC = re.compile(
 )
 
 
+def _website_direct_event_prose(headline):
+    """Turn a source-specified event into a sentence without adding a topic."""
+    plain = headline.rstrip(".!")
+    if (not _safe_headline_words(plain) or _DESCRIPTION_QUESTION.search(plain)
+            or _QUALIFIED.search(plain) or _UNSAFE_CUT.search(plain)
+            or _TITLE_FOLLOWUP_RISK.search(plain) or _DESCRIPTION_DIRECT.search(plain)
+            or _DEPENDENT.search(plain) or re.search(r"\b(?:شاید|ممکن است|عدم|بدون)\b", plain)
+            or _declarative_headline(plain)):
+        return ""
+
+    def complete(value):
+        return (len(words(value)) >= 2 and value.split()[-1] not in _INCOMPLETE_END
+                and not _DESCRIPTION_QUESTION.search(value))
+
+    interview = re.fullmatch(r"(?:گفت‌وگو|مصاحبه) با (?P<people>[آ-ی‌ ]{4,125})", plain)
+    if interview and complete(interview["people"]):
+        return f"گفت‌وگویی با {interview['people']} انجام شده است."
+    camera = re.fullmatch(
+        r"(?P<event>[آ-ی‌0-9۰-۹ ]{4,110}) از زاویه دوربین (?P<owner>[آ-ی‌ ]{3,70})", plain)
+    if camera and complete(camera["event"]) and complete(camera["owner"]):
+        return f"تصاویری از {camera['event']} با دوربین {camera['owner']} ثبت شده است."
+    return ""
+
+
 def website_title_only_prose(title):
     """A literal source-title sentence for sparse official website longs.
 
@@ -1577,6 +1602,8 @@ def website_title_only_prose(title):
     headline = _clean_description_headline(title, "")
     if not headline or _DESCRIPTION_QUESTION.search(headline):
         return ()
+    if direct := _website_direct_event_prose(headline):
+        return (direct,)
     if match := _DESCRIPTION_SPEAKER.fullmatch(headline):
         name, claim = match["name"], match["claim"].strip()
         if (_DESCRIPTION_NON_SPEAKER.match(name)
@@ -1585,12 +1612,14 @@ def website_title_only_prose(title):
         quote = any(claim.startswith(left) and claim.endswith(right)
                     for left, right in (("«", "»"), ("“", "”"), ('"', '"')))
         plain = (claim[1:-1] if quote else claim).rstrip(".!").strip()
-        if (not _safe_headline_words(plain) or not _WEBSITE_POSSESSION_END.search(plain)
+        if (not _safe_headline_words(plain) or not (_WEBSITE_POSSESSION_END.search(plain)
+                        or re.search(r"\b(?:ماست|شماست|اوست|آن‌هاست)$", plain))
                 or len(words(plain)) < 3 or _DESCRIPTION_QUESTION.search(plain)):
             return ()
         if quote:
             return (f"{name} می‌گوید: {claim}.",)
-        if _DESCRIPTION_DIRECT.search(plain) or _WEBSITE_DIRECT_END.search(plain):
+        if (_DESCRIPTION_DIRECT.search(plain) or _WEBSITE_DIRECT_END.search(plain)
+                or re.search(r"\b(?:ماست|شماست|اوست|آن‌هاست)$", plain)):
             return (f"{name} می‌گوید: {plain}.",)
         return (f"{name} می‌گوید {plain}.", f"به گفتهٔ {name}، {plain}.")
     match = _WEBSITE_EXPLANATION_TOPIC.fullmatch(headline.rstrip(".!"))
@@ -1612,11 +1641,20 @@ def description_evidence(source_title, description, title=None, *, website_long=
         narrative = short_caption_narrative(source_title, description)
         if narrative:
             return [], source_title, (narrative,)
+    if website_long:
+        # A source-page credit identifies provenance, not the video's subject.
+        facts = [fact for fact in facts if not _EDITORIAL_OFFICIAL_PAGE.fullmatch(fact.rstrip(".!"))]
     editorial = _source_editorial_prose(facts, title or source_title)
     headline = _clean_description_headline(source_title, description)
     options = _headline_prose_options(headline, description) if headline else ()
-    if website_long and headline and not options:
-        options = website_title_only_prose(headline)
+    if website_long and headline:
+        if direct := _website_direct_event_prose(headline):
+            # Prefer the existing non-wrapper conversion if it already has
+            # explicit time or other structure.
+            if not options or options[0].startswith("این ویدیو شامل "):
+                options = (direct,)
+        elif not options:
+            options = website_title_only_prose(headline)
     if caption := attributed_caption_prose(source_title, description):
         return [], source_title, (caption,)
     if not options and headline and _EDITORIAL_LEAD.match(headline) and _safe_headline_words(headline):
