@@ -1233,7 +1233,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082366,
+      "published_at": 1797339919.0,
+      "discovered_at": 1797341472.9303799,
+      "url": "https://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "title": "تمرینات آماده‌سازی تیم آلومینیوم اراک برای تقابل با سپاهان",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | سپاهان,آلومینیوم اراک,لیگ برتر ایران,تمرینات آلومینیوم",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-d9539753-b4e7-4ad6-881b-f2aeb4e6f55e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xjluAeCq6fG4Wu2pr5t3pWmbPJQMu3g0CeEoe90N.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source_published_at": 1797339919.0,
+      "source_first_seen_at": 1797341471.8336773,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797341472.9304936,
+      "attempt_count": 2,
+      "is_short": true,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": true,
+      "duration_seconds": 45.4,
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-15T13:05:19+00:00",
+        "duration_seconds": 45.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "not_applicable",
+          "outcome": "not_applicable"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3581,7 +3628,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082381,
+  "max_seen_video_id": 1082382,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -78806,7 +78853,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T18:01:51.177655+03:30",
+    "finished_at": "2026-12-15T15:01:14.728023+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -78827,24 +78874,6 @@
     "learning": {
       "revision": "404ede840d842ed9",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 209,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 401,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 14,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797334265.541938,
@@ -106319,6 +106348,7 @@
   },
   "last_successful_run_slot": 998525,
   "footballi_recent_publications": {
+    "1082382": 1797346874.538399,
     "1082381": 1797345069.4607983,
     "1082378": 1797343286.8098269,
     "1082371": 1797341471.8336773,
@@ -106417,12 +106447,11 @@
     "1082125": 1797265888.0571184,
     "1082123": 1797265888.0571184,
     "1082121": 1797264130.2183123,
-    "1082120": 1797264130.2183123,
-    "1082118": 1797262285.492777
+    "1082120": 1797264130.2183123
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T18:00:47.184384+03:30",
+    "fetched_at": "2026-12-15T18:30:48.140285+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -106453,7 +106482,7 @@
       "discovery_timestamp": 1797345070.6245441,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082339,
@@ -106483,33 +106512,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1082366,
-      "published_at": 1797339919.0,
-      "discovered_at": 1797341472.9303799,
-      "url": "https://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
-      "title": "تمرینات آماده‌سازی تیم آلومینیوم اراک برای تقابل با سپاهان",
-      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | سپاهان,آلومینیوم اراک,لیگ برتر ایران,تمرینات آلومینیوم",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-d9539753-b4e7-4ad6-881b-f2aeb4e6f55e.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xjluAeCq6fG4Wu2pr5t3pWmbPJQMu3g0CeEoe90N.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082366/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D8%A7%D8%B1%D8%A7%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
-      "source_published_at": 1797339919.0,
-      "source_first_seen_at": 1797341471.8336773,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797341472.9304936,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1082355,
@@ -132351,7 +132353,7 @@
         "result": "رد شد."
       },
       "footballi:1082366": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e3aa5931e18d717468514faadd31244e",
         "generation": 1,
@@ -132367,8 +132369,8 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1082381": {
         "status": "rejected",
@@ -132389,10 +132391,7 @@
       "C7EFAEDD1190",
       "E3AA5931E18D"
     ],
-    "receipts": {
-      "1979": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "1980": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
@@ -134106,7 +134105,8 @@
     "footballi:1082324": "excluded_content",
     "footballi:1082371": "excluded_content",
     "footballi:1082329": "excluded_content",
-    "footballi:1082378": "excluded_content"
+    "footballi:1082378": "excluded_content",
+    "footballi:1082382": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
