@@ -78866,7 +78866,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T18:31:41.095502+00:00",
+    "finished_at": "2026-12-15T22:02:04.933188+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -78887,6 +78887,24 @@
     "learning": {
       "revision": "404ede840d842ed9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 212,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 401,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 2,
+      "short": 15,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797346883.165513,
@@ -106432,22 +106450,30 @@
         "reviewed_at": 1797357706,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxYWi_s-Y1uSDsbiIF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6ede946a39af97a12640075277fb1acc3f52f6c62176426a606692a224a218ac",
+        "reviewed_at": 1797359529,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 197,
+      "read": 205,
       "write": 1350,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 1,
-      "deleted": 1,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -106457,16 +106483,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 197,
+      "read_units": 205,
       "write_units": 1350,
       "moderation_write_units": 1300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxNmF6Vk5hazB4VFhwcmVFOVVZM05OVkdNMVRtcHJlazlVYTNsTmVsVjZUMVJGTlU1NWQybFdWMlExWTFoc1VXUlhTbk5TV0VKNVZETlNTbE42UmxSVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2VHVldRakZaYlhoR1kwaEtVR1JGYkV4TlZrNVBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNlNUQk9la2t6VG1wck5FMXFSWE5OVkdNMVRtcG5lazFxVVROTmFtTXlUMVJuZVUxVGQybFdWMlEyVVZka1MwOUhNV3RPTTJSdFpHcFZNMVF3YkhSa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1Fsb3dielJpVjFFelpESmFNazVVWkZCVFZ6RXdUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998532,
+  "last_successful_run_slot": 998533,
   "footballi_recent_publications": {
     "1082429": 1797359499.2785141,
     "1082428": 1797359499.2785141,
@@ -132653,14 +132679,18 @@
         "generation": 1,
         "sha256": "fb6ac18c54e360a25300c6a446e6babd694c4590cc8b8823d557c5ec95f35367",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nچالش فوتبالی بازیکنان خیبر خرم‌آباد\nhttps://footballi.net/video/1082427/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797358503.0\nشورت | 135 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nچالش فوتبالی بازیکنان خیبر خرم‌آباد\nhttps://footballi.net/video/1082427/%DA%86%D8%A7%D9%84%D8%B4-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797358503.0\nشورت | 135 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 1994
       }
     },
     "updated_at": 1797354057.170989,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "D8AEC5655FAE",
+      "A70C7FA4B86E"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
