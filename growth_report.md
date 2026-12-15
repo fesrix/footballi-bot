@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-14 → 2026-12-12
-- Tracked videos: 402
+- Tracked videos: 403
 - Queue size: 0
-- Uploads today: 1
+- Uploads today: 2
 
 ## This run at a glance
 
@@ -32,7 +32,7 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 132 | 1106315 | 458180.0 | 1305 |
+| SHORTS | 133 | 1106315 | 458180.0 | 1305 |
 | VIDEO | 233 | 273097 | 479688.0 | 563 |
 | SUMMARY | 19 | 44191 | 158647.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 1; priority uploads: 0.
+- Regular long videos: 0; Shorts: 2; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 7
@@ -53,11 +53,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 124 mature samples, preferred Tehran times: 17:00
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 00:22 Tehran | Title style: direct | Queue factor: 1
+- Published at 00:25 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-16
-- Public uploads indexed: 359 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 360 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 1
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 9 new
@@ -68,7 +68,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 4 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 32 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 33 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 8 related videos
