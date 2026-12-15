@@ -1221,7 +1221,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082307,
+      "published_at": 1797329199.0,
+      "discovered_at": 1797330692.4205728,
+      "url": "https://footballi.net/video/1082307/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%DA%AF%D9%84%D9%81-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D9%88-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA",
+      "title": "صحبتهای نژاد اسدی بازیکن گلف در مورد رقابتها و امکانات مسابقات",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,گلف,فدراسیون گلف",
+      "source_editorial_description": "نژاد اسدی  بازیکن گلف در راه انتخابی تیم ملی از استان تهران",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-46d056b8-c2da-49f4-aa29-9b9bdfea30b6.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xcvaGacfYkRRmzH1DJ4bRlFzhLoLfPfuEx5yuA6Y.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082307/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%DA%AF%D9%84%D9%81-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D9%88-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA",
+      "source_published_at": 1797329199.0,
+      "source_first_seen_at": 1797330690.7740972,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797330692.4208157,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 191.324,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-15T10:06:39+00:00",
+        "duration_seconds": 191.324,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -78449,13 +78496,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T14:02:22.437826+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-15T10:56:11.471931+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -78469,35 +78516,8 @@
     },
     "learning": {
       "revision": "404ede840d842ed9",
-      "changes": [],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "14:02"
-    },
-    "telegram_proposals": {
-      "sent": 3,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 202,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 400,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 0,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "xoC53GG7ftA"
-    ]
+      "changes": []
+    }
   },
   "last_short_upload_timestamp": 1797312731.900019,
   "learning": {
@@ -105914,7 +105934,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T14:00:58.000027+03:30",
+    "fetched_at": "2026-12-15T14:25:36.819497+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -105945,7 +105965,7 @@
       "discovery_timestamp": 1797330691.2011743,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082316,
@@ -105972,7 +105992,7 @@
       "discovery_timestamp": 1797330691.462066,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082311,
@@ -106002,33 +106022,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1082307,
-      "published_at": 1797329199.0,
-      "discovered_at": 1797330692.4205728,
-      "url": "https://footballi.net/video/1082307/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%DA%AF%D9%84%D9%81-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D9%88-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA",
-      "title": "صحبتهای نژاد اسدی بازیکن گلف در مورد رقابتها و امکانات مسابقات",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,گلف,فدراسیون گلف",
-      "source_editorial_description": "نژاد اسدی  بازیکن گلف در راه انتخابی تیم ملی از استان تهران",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/15/tus-46d056b8-c2da-49f4-aa29-9b9bdfea30b6.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xcvaGacfYkRRmzH1DJ4bRlFzhLoLfPfuEx5yuA6Y.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082307/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%DA%AF%D9%84%D9%81-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA%D9%87%D8%A7-%D9%88-%D8%A7%D9%85%DA%A9%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA",
-      "source_published_at": 1797329199.0,
-      "source_first_seen_at": 1797330690.7740972,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797330692.4208157,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1082304,
@@ -131468,7 +131461,7 @@
         "notice": "رد شد."
       },
       "footballi:1082307": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "ff65f2cb648ddaabb1078f241e8e0ce6",
         "generation": 1,
@@ -131484,8 +131477,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797332131.4956913,
@@ -131494,11 +131488,7 @@
       "4E8178B2FCAE",
       "E7471D02AE22"
     ],
-    "receipts": {
-      "1934": "رد شد.",
-      "1935": "رد شد.",
-      "1936": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
