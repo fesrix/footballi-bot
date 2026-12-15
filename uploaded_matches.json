@@ -78984,7 +78984,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T20:50:17.292089+00:00",
+    "finished_at": "2026-12-16T00:20:41.121866+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -79005,6 +79005,24 @@
     "learning": {
       "revision": "404ede840d842ed9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 214,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 401,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797360532.569193,
@@ -106646,15 +106664,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-15",
-      "read": 274,
+      "read": 280,
       "write": 1500,
       "moderation_write": 1400
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -106666,14 +106684,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 274,
+      "read_units": 280,
       "write_units": 1500,
       "moderation_write_units": 1400
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVNUVk5SRmw0VFVSSk5FNTZXWE5OVkdNMVRtcHJNRTFxYTNkT2FrVjNUV3BuTTA1cGQybFdWMlEyVW10TmVGWkdjRTFoTTFKS1ZESk5NRTVYTkRSUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1IxRjZSbFZYYTNoeVpFVnNVRmw2VVRGaWFtaERUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNlZYZE9SR3N3VDBSak1FMUVUWE5OVkdNMVRtcG5lazVVUVRCUFZGRTBUbnBSZDAxNWQybFdWMlEyVVZaa1VsVXhUbWhpZW14TFZraEtiRlpyTVRGbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1FsWXhSbFJWTWtaMlQxVndWV050VmxkVVdGWTBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998537,
   "footballi_recent_publications": {
@@ -133039,12 +133057,13 @@
         "generation": 1,
         "sha256": "f291cf47257cdf976b73753fb368d4f030fefb6d1e3865fe765e77e0565c84ac",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nسیروس دین‌محمدی CORE\nhttps://www.instagram.com/p/Dg-m9bxtxpO/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797357226.0\nشورت | 28 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nسیروس دین‌محمدی CORE\nhttps://www.instagram.com/p/Dg-m9bxtxpO/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797357226.0\nشورت | 28 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2025
       }
     },
     "updated_at": 1797367789.01648,
     "keyboard_codes": [
-      "5273538ED8A8"
+      "996D4225F881"
     ],
     "receipts": {},
     "link_requests": {
@@ -137018,7 +137037,7 @@
       "kIEhnmM3Y6Y": {
         "title": "ربیعی: در صحنه ماشاریپوف، اگر جای تیمها عوض میشد تصمیمات همینطور گرفته میشد؟",
         "published_at": "2026-12-03T16:36:40Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "d61eef37a0f77242f459379fbc76619dae7a83147e82e44b697fe37734ae011d",
         "checked_day": "2026-12-03",
         "classification": {
@@ -137029,7 +137048,7 @@
       "0sPu0YzwFZ8": {
         "title": "پوشش جالب سحرخیزان برای جلوگیری از سرماخوردگی",
         "published_at": "2026-12-03T20:09:19Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "316c0fb011d9073475eeada680595600faaa90d2570a832bda1fefb618d7c73d",
         "checked_day": "2026-12-03",
         "classification": {
@@ -137040,7 +137059,7 @@
       "Sp9e9xxXH58": {
         "title": "محمدحسین اسلامی: آسانی برگردد بهتر هم می‌شویم",
         "published_at": "2026-12-03T20:08:55Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "e6ebe9c83a63b95b02553bdaac01574832b60839ea3c83ba467c4998c066355e",
         "checked_day": "2026-12-03",
         "classification": {
@@ -137051,7 +137070,7 @@
       "LHBdiwGtG74": {
         "title": "واکنش سهراب به اخراج نشدن ماشاریپوف",
         "published_at": "2026-12-03T20:08:35Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "81b3d606293d8097eebd53c3ff28feda1cccd6c51e9be47d1ef16c8f8ad7f7bd",
         "checked_day": "2026-12-03",
         "classification": {
@@ -137062,7 +137081,7 @@
       "no0QLRN06SU": {
         "title": "زمینی که برای هر کاری جز فوتبال مناسب است",
         "published_at": "2026-12-04T07:32:08Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "fca307b719958ff118ce3b9ed1695b54cb9bab4dc2e129f924e1cf0366b3eafd",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137073,7 +137092,7 @@
       "3KS9sLHcHO0": {
         "title": "ویدیو باشگاه نساجی در آستانه بازی با چادرملو",
         "published_at": "2026-12-04T07:32:07Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "2474b6271a0703111b0bc8d91394262d195753b788dcf5fbf2e9ac37abcd6b0e",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137086,7 +137105,7 @@
       "pbKMO6e7hL8": {
         "title": "انتقاد هواداران پرسپولیس از بازیکنان و سرمربی تیم",
         "published_at": "2026-12-04T13:07:56Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "78cef00c1966871eababe6b90218ae824a783ce0f0e752fbb80e70b259eb7f3c",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137099,7 +137118,7 @@
       "L0xoLOzlr80": {
         "title": "گرم کردن بازیکنان پرسپولیس پیش از تقابل با سپاهان",
         "published_at": "2026-12-04T13:07:19Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "a2a20a8bfef2d3e7db55651d0521901c4f1b20ec2e7ae441898c2f3c4eeeb19e",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137112,7 +137131,7 @@
       "5A8yyByGDhc": {
         "title": "مصاحبه با هواداران در حاشیه دیدار پرسپولیس و سپاهان",
         "published_at": "2026-12-04T13:08:03Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "dce290ebd2d985dad3e8d84182d48050c2239dca9f936b3bf6e00ee189a3b118",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137125,7 +137144,7 @@
       "-zc73CByBso": {
         "title": "پرسپولیس و سپاهان در لیگ برتر؛ صحبت‌های هوادار پرسپولیس",
         "published_at": "2026-12-04T13:12:34Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "c9507ebe236c1aad18dcba01fe1d8b4d8590f13f2c1b981bbf39a92a56012874",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137138,7 +137157,7 @@
       "rqKicoG1Tt0": {
         "title": "واکنش پیام نیازمند به انتخاب بیرانوند به عنوان مرد سال آسیا و شایعات جنجالی",
         "published_at": "2026-12-04T16:27:34Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "5a671e9be2e48a237fffc6e5ab095cce296dae6adbab83adc5a6b21432086e4e",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137149,7 +137168,7 @@
       "fh7-glg5Zig": {
         "title": "مدیرعامل پرسپولیس پاسخ می دهد؛ با اسکوچیچ و مورایس مذاکره کردند؟",
         "published_at": "2026-12-04T16:27:01Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "78e8bb2c8cf3cacba59047f388f778fb8cd18b70ed1040498c356e589758a09c",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137162,7 +137181,7 @@
       "Re2vYLoo6Cg": {
         "title": "ماجدی: امیدوارم سال دیگر بتوانیم از آزادی استفاده کنیم",
         "published_at": "2026-12-04T17:20:39Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "8f426c7189a5de5a799e11714b896b322b9f8c35c8e6539ab781c96fe81824bd",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137173,7 +137192,7 @@
       "aDUeGK0yEss": {
         "title": "کریمیان: پنالتی ما مقابل پرسپولیس سوخت، بازیکن حریف هم باید اخراج می شد",
         "published_at": "2026-12-04T17:20:31Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "b3b5e151ece0d27f1d97bc9ddb6f1af88dbe321efbf3214a8908553024920247",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137186,7 +137205,7 @@
       "W_BvHArMRME": {
         "title": "تاکید مهدی تارتار بر حمایت از مربیان ایرانی",
         "published_at": "2026-12-04T17:18:55Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "2da42e625b546dc81155d2770e120bd5bfd86f6ad1b4ad724a0365b0a76bdab4",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137197,7 +137216,7 @@
       "dWWjk0F_dOI": {
         "title": "توضیحات محسن خلیلی درباره وضعیت گرا و برتری پرسپولیس مقابل سپاهان",
         "published_at": "2026-12-04T17:18:44Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "6028a6ecac74aa7c391e2fae9dfe68f86d98a5f90e223ae86ce1b51b0849c474",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137210,7 +137229,7 @@
       "7TCZYRdMEIE": {
         "title": "واکنش مهدی تارتار به شایعه درخواست پنج سال زمان برای قهرمانی",
         "published_at": "2026-12-04T17:17:36Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "6b1f20f17b11f6ac6b8e3b9f78d050915a35c43e9ea08128d3e50a4693a3d942",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137221,7 +137240,7 @@
       "1LuQl_3gz2k": {
         "title": "صحبت‌های محرم نویدکیا پس از شکست تیمش",
         "published_at": "2026-12-04T17:17:05Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "3bbd6834de574e5a745df887e3ce4e4eedb0e6ddee09553258a6ef02ee44afb2",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137232,7 +137251,7 @@
       "6Ku2za1Gjdg": {
         "title": "علی علیپور: چیزی جز قهرمانی در لیگ برتر و جام حذفی پرسپولیس را قانع نمی کند",
         "published_at": "2026-12-04T17:37:07Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "10966286882e3f8022369937f87300e0d140829a81fc5a7455ddd63da8dca222",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137245,7 +137264,7 @@
       "0AyyStckIWA": {
         "title": "واکنش علی علیپور به شایعه ترک تمرین پرسپولیس",
         "published_at": "2026-12-04T17:36:05Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "574da2a9aa1e0832cfaf25a1fa153dc0a2bbeec9149112531844ad938aa7f3bc",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137258,7 +137277,7 @@
       "Q0Tlfte1G6s": {
         "title": "کریمیان: پرسپولیس مدیون پیام نیازمند و سیوهایش است",
         "published_at": "2026-12-04T17:35:23Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "273af6c63eb38408c94e5f4e41ea0f6458bc52f0488d5392fa135715241bc0ea",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137271,7 +137290,7 @@
       "8riIHTGIjMw": {
         "title": "حواشی و لحظات حساس بازی پرسپولیس و سپاهان",
         "published_at": "2026-12-04T17:39:40Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "6cf1f143fddb6dfd5202924ca9b595e93502ece6fface07a194f852d0f9b5cfc",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137285,7 +137304,7 @@
       "s47qdjHq3nU": {
         "title": "کارشناسی داوری دیدار پرسپولیس و سپاهان با حیدر سلیمانی",
         "published_at": "2026-12-04T18:04:35Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "5ff26c015b72b3ac3c2491b35e0d0bf9b9083d5d27ef6c3cd23faec4fc5b86f0",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137298,7 +137317,7 @@
       "qs595z9bIJk": {
         "title": "دقیقی: امیدوارم اگر روزی از اینجا جدا شدم ماندگار جدا شوم",
         "published_at": "2026-12-04T18:33:34Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "ecea12779228db82f254841006f7af96947d3e25fc634f00ebb35d3c54caa382",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137309,7 +137328,7 @@
       "MBCVvWSPkVk": {
         "title": "صحبتهای بازیکنان چادرملو و نساجی در پایان بازی",
         "published_at": "2026-12-04T18:32:46Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "8109683b601daa86913ef8605fc7973c75bda723266b20368ca8404c447d0b07",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137322,7 +137341,7 @@
       "In0TkfbdL1o": {
         "title": "پورموسوی: هنوز هم می‌گویم پنالتی ما را در بازی با استقلال نگرفتند!",
         "published_at": "2026-12-04T18:43:50Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "5dd5ab3948468b3ca763227f0d42003926dd1a1995fcd571a55323290a7e3664",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137335,7 +137354,7 @@
       "jltUxFdEeHw": {
         "title": "واکنش پیروز قربانی به نتیجه بازی آلومینیوم اراک",
         "published_at": "2026-12-04T18:43:09Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "3225a992c668838579459cfaff1a0bcdf6fc21b2c3fa412287e61f953a1376a8",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137346,7 +137365,7 @@
       "jVr6o49d46A": {
         "title": "غفوری: با انتخاب شمس‌آذر ریسک بزرگی کردم",
         "published_at": "2026-12-04T18:42:36Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "da20e0f9adab2cf9721f07cb939d81fa916c569e25441748ca59f3d5cf4715c6",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137359,7 +137378,7 @@
       "9WbS0V7JJJU": {
         "title": "حواشی بازی نساجی و چادرملو از زاویه دوربین فوتبالی",
         "published_at": "2026-12-04T18:41:58Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "0e54156c178ffe84e184cc331d76c4b546acd1dcb876dab337fef3c33c0904e7",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137372,7 +137391,7 @@
       "40E9FMxCkTs": {
         "title": "صحبت‌های بلدار کولا پس از دیدار گل‌گهر و مس شهربابک",
         "published_at": "2026-12-04T18:41:21Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "6b09a368278c847a7cceb489d22fa87ddfe2b55b5dd733e20c57609c2c4dee16",
         "checked_day": "2026-12-05",
         "invalid_attempts": 2,
@@ -137385,7 +137404,7 @@
       "4lVU-Hin6Bo": {
         "title": "پیام تبریک پیام نیازمند به علیرضا بیرانوند",
         "published_at": "2026-12-04T18:47:36Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "82d8943841f1cf28641836c7e02927bf39cb8e997084dabe1941cd08c1f0b0fd",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137396,7 +137415,7 @@
       "w5f5mJtCkXE": {
         "title": "واکنش حدادی به وضعیت بازی دنیل گرا",
         "published_at": "2026-12-04T18:47:31Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "2d7bfd447fb8d9c786fd16158d8a4d7ffd22352d62cee55d4fab5b06ef233346",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137407,7 +137426,7 @@
       "LwN23EeGv84": {
         "title": "علیپور: حسینی دوست خوب من است",
         "published_at": "2026-12-04T18:48:03Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "46b659245a19a5e2edb2518857a7fddab681bba57c16dc55e8599b1244342ac3",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137418,7 +137437,7 @@
       "PG7V5RX_aMA": {
         "title": "پیمان حدادی: باشگاه قاطعانه از تارتار حمایت می‌کند",
         "published_at": "2026-12-04T18:47:56Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "2ab3150c4f6902f1934fb4ef16dfbdc84d7bc02d3bcf9ba69a2834cba8d025f6",
         "checked_day": "2026-12-04",
         "classification": {
@@ -137429,7 +137448,7 @@
       "qh7j6uM8mKQ": {
         "title": "افشین قطبی: انتخاب هدایت ملوان از ته قلبم",
         "published_at": "2026-12-04T21:05:22Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "ad78f79cd71f91099b091b9a2f8cc7ac4daf1f9bed0cd4df98361c8a3d9a520e",
         "checked_day": "2026-12-06",
         "classification": {
@@ -137442,7 +137461,7 @@
       "pcqCyoOmtOA": {
         "title": "اشک های افشین قطبی در نشست خبری ملوان",
         "published_at": "2026-12-04T21:04:22Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "3f2099df6a1751f20835b7228a397bdd44e7b68131a683d44e59cc3d6b45897c",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137455,7 +137474,7 @@
       "khujq0JwxZg": {
         "title": "افشین قطبی: پدرم گفت به ایران برو و مربیگری کن",
         "published_at": "2026-12-04T21:03:26Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "3e40334414b157406525c822e3241e66a3d1fb1d4c018d48387e76866a4110a8",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137466,7 +137485,7 @@
       "2wR4RF-hok4": {
         "title": "افشین قطبی: از لیگ ایران و تیم ملوان شناخت خوبی دارم",
         "published_at": "2026-12-04T21:02:58Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "905a4e3d5ab89035af9c3f74e03e7f243c2f7e3667dba561929ea3a260d34aa0",
         "checked_day": "2026-12-06",
         "classification": {
@@ -137479,7 +137498,7 @@
       "NSEeK-oRszo": {
         "title": "محرم نویدکیا: پرسپولیس و سپاهان پسرعموهای بد هستند",
         "published_at": "2026-12-05T05:32:05Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "cb494a3f4898823d2992db27ffd65ff83ae6bd6f8b698ae4f2b37b871783c6fe",
         "checked_day": "2026-12-06",
         "invalid_attempts": 2,
@@ -137492,7 +137511,7 @@
       "lGldqEtaYu8": {
         "title": "حمایت هوادار پرسپولیس از محمد خدابنده‌لو پس از بازی با سپاهان",
         "published_at": "2026-12-05T05:32:19Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "a69fa8e8e814aad96fc75f4e7dd8746d1e7f1ef0f43509e88f4c8f12db6ed597",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137505,7 +137524,7 @@
       "MUAxJorHRDI": {
         "title": "صحبت‌های مهدی تارتار درباره تلاش شبانه‌روزی و پرسپولیس",
         "published_at": "2026-12-05T05:31:52Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "16ee5e74baaf39e3d196164b7d310e3e37bf33be59d7a967c5673eeeb5ed5304",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137516,7 +137535,7 @@
       "_5SHsEhEijI": {
         "title": "صحبت‌های تیکدری درباره جریمه و پاداش بازیکنان",
         "published_at": "2026-12-05T05:32:14Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "06f606924a4e02809147c18049dc7e5e4a264e2f809b0cdda951750761f7680f",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137527,7 +137546,7 @@
       "O2cEtcwrc8k": {
         "title": "صحبت‌های حاج‌صفی درباره شکست مقابل پرسپولیس و استقلال",
         "published_at": "2026-12-05T05:31:49Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "6cd0011f7969b991b6fb0469ec4b7d4e7fc4d52c246d5c2bc9664544dfc7df81",
         "checked_day": "2026-12-06",
         "classification": {
@@ -137540,7 +137559,7 @@
       "l-7bTbhUMEQ": {
         "title": "حمایت مهدی تارتار از کریم باقری",
         "published_at": "2026-12-05T05:32:26Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "cd6f5415c2ec33a3c48763edef7514dcb6df2793744d69a67274908616e968c6",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137551,7 +137570,7 @@
       "LAxBPbDLfQU": {
         "title": "گفت‌وگو با هواداران صنعت نفت و خیبر پیش از دیدار دو تیم",
         "published_at": "2026-12-05T12:35:06Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "405331f9f683642c7008e4e4f976af453d169316435e9156708b54489d010843",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137564,7 +137583,7 @@
       "SPzHR8U3EjA": {
         "title": "اظهارات هوادار ملوان درباره مازیار زارع پس از بازی با شمس آذر",
         "published_at": "2026-12-05T13:06:07Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "8445f5980c647c91a1ba11149700499a93fe7b85095c106494fbae49632d9d55",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137575,7 +137594,7 @@
       "Gw5Ivd1e5r8": {
         "title": "پیش‌بینی هواداران صنعت نفت از دیدار با خیبر خرم‌آباد",
         "published_at": "2026-12-05T13:05:03Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "fe40a7459ed98b6e13bf157c4a1ed27a825727702414d52a58e9f83c61169055",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137588,7 +137607,7 @@
       "khMr6udS9uA": {
         "title": "پُشتِ‌ خَط؛ صحبت‌های عباس آقایی درباره بازی پرسپولیس و سپاهان",
         "published_at": "2026-12-05T14:03:20Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "a505edc804775b330697536668aad484308f54070e21c83342e5ab8bfc316fdb",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137601,7 +137620,7 @@
       "GMC-8M9oxyk": {
         "title": "نظر هوادار ملوان درباره عملکرد تیم مقابل شمس آذر قزوین",
         "published_at": "2026-12-05T14:32:58Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "4dc4ce8743a65554e51333b563c87323371e349a65e6500d054d66dd4b0dcafe",
         "checked_day": "2026-12-05",
         "classification": {
@@ -137614,7 +137633,7 @@
       "Mj7K8pGPmbY": {
         "title": "انتقال داوران VAR به سکوها در بازی صنعت نفت و خیبر",
         "published_at": "2026-12-05T14:31:54Z",
-        "generation": 2,
+        "generation": 3,
         "signature": "352146f02435269e68224da0da6c3c56689fa02190eaf18ffe7361bc36c61095",
         "checked_day": "2026-12-06",
         "invalid_attempts": 2,
@@ -139462,7 +139481,7 @@
     "scan": {
       "generation": 3,
       "last_complete": "2026-12-09",
-      "cursor": "EAAaB1BUOkNKWUI"
+      "cursor": "EAAaB1BUOkNNZ0I"
     },
     "archive_evidence": {
       "day": "2026-12-16",
