@@ -1247,15 +1247,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797284865.2359154,
-      "attempt_count": 16,
+      "attempt_count": 17,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 103.167,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-14T21:08:20+00:00",
+        "duration_seconds": 103.167,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 0,
@@ -1302,7 +1315,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797284865.2361155,
-      "attempt_count": 16,
+      "attempt_count": 17,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1357,7 +1370,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797284865.2436495,
-      "attempt_count": 16,
+      "attempt_count": 17,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -1413,7 +1426,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797284865.2438347,
-      "attempt_count": 16,
+      "attempt_count": 17,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -75316,7 +75329,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-15T08:01:10.818668+03:30",
+    "finished_at": "2026-12-15T04:39:07.888668+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -75337,24 +75350,6 @@
     "learning": {
       "revision": "649b35c115669374",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 197,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 395,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797285047.79985,
@@ -102565,7 +102560,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-15T08:00:48.275189+03:30",
+    "fetched_at": "2026-12-15T08:08:33.501077+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -127441,7 +127436,7 @@
         "video_id": "Wqr_22jWTLM"
       },
       "instagram:Dg8YX_PTgpN": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "74ffc2c15ba5b86cd12c5d785f465014",
         "generation": 1,
@@ -127457,13 +127452,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "از ادعای رضا شاهرودی درباره جوان‌های پرسپولیس تا گل ولی‌پور",
           "sha256": "bf51d1aa301321663b1c416ae764d88c445ec9d2ca328315fd62cae3de1de2e6"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:Dg76yW_tU4I": {
         "status": "approved",
@@ -127564,12 +127560,7 @@
     },
     "updated_at": 1797309507.2421808,
     "keyboard_codes": [],
-    "receipts": {
-      "1882": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "1883": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "1884": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "1885": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
