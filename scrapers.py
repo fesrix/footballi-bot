@@ -1228,9 +1228,15 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 print(f"[APIFY] Instagram scan complete; source records={source_rows}, new candidates={len(raw_reels)}.")
             else:
                 source_failed = bool(failed_rows or (counters and counters[1]))
-                outcome = ("partial" if source_rows else "source failed" if source_failed or blocked
-                           else "actor failed" if status in {"FAILED", "TIMED-OUT", "ABORTED"}
-                           else "indeterminate")
+                actor_failed = status in {"FAILED", "TIMED-OUT", "ABORTED"}
+                if source_rows and (source_failed or actor_failed or issue or invalid_rows):
+                    outcome = "partial"
+                elif source_failed or (blocked and not source_rows):
+                    outcome = "source failed"
+                elif actor_failed:
+                    outcome = "actor failed"
+                else:
+                    outcome = "indeterminate"
                 _record_instagram_scan_failure(state, outcome, provider_block=blocked, retry_after=retry_after)
         elif blocked:
             _record_instagram_scan_failure(state, "source blocked", provider_block=True, retry_after=retry_after)

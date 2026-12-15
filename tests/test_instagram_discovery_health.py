@@ -66,6 +66,11 @@ class InstagramDiscoveryHealthTests(unittest.TestCase):
                 self.assertIn("indeterminate", self.scan(state, rows, log)[2])
                 self.assertNotIn("last_apify_check", state)
         state = {}
+        items, _, log = self.scan(state, [ROW], None)
+        self.assertEqual(len(items), 1)
+        self.assertIn("scan indeterminate", log)
+        self.assertNotIn("last_apify_check", state)
+        state = {}
         self.assertIn("scan complete", self.scan(state, [], run_log())[2])
         self.assertEqual(state["last_apify_check"], NOW)
 
