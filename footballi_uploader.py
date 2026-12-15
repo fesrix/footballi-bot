@@ -623,7 +623,21 @@ def is_website_long(candidate, is_short):
 
 
 def website_canonical_link(candidate):
-    return "https://footballi.net/video/" + telegram.source_id(candidate).split(":", 1)[1]
+    source = telegram.source_id(candidate)
+    canonical = "https://footballi.net/video/" + source.split(":", 1)[1]
+    # Retain a clean official same-ID full page URL when discovery provided
+    # one. Never attach a different ID, arbitrary host, or tracking parameters.
+    for url in (candidate.get("source_url"), candidate.get("url")):
+        if not isinstance(url, str) or originals.source_key(url) != source:
+            continue
+        parsed = urlsplit(url)
+        if (not parsed.query and not parsed.fragment
+                and not re.search(r"[<>\s\x00-\x1f\x7f]", url)
+                and not re.search(r"(?i)%(?:2f|5c|3f|23|2e|0[0-9a-f]|1[0-9a-f]|7f)", parsed.path)
+                and parsed.path.rstrip("/").split("/")[-1] not in {".", ".."}
+                and len(url) <= 1000 and parsed.path.rstrip("/").count("/") == 3):
+            return "https://footballi.net" + parsed.path
+    return canonical
 
 
 def website_copy(candidate, title, original_title=None, *, programme_brand=False):
