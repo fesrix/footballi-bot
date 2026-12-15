@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-13 → 2026-12-11
+- Analytics window: 2026-09-14 → 2026-12-12
 - Tracked videos: 392
 - Queue size: 0
 - Uploads today: 9
@@ -14,31 +14,30 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 3 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 395 videos: The file did not pass the video quality or format checks.
-- Telegram review, 200 videos: Declined during Telegram review.
+- Telegram review, 397 videos: The file did not pass the video quality or format checks.
+- Telegram review, 201 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 21 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
-- The bot reached its daily moderation budget. Pending moderation stays queued.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 21 comments, and kept 0 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 124 | 1016594 | 410344.0 | 1201 |
-| VIDEO | 231 | 256195 | 447171.0 | 528 |
-| SUMMARY | 19 | 44090 | 158318.0 | 85 |
+| SHORTS | 124 | 1106315 | 458180.0 | 1305 |
+| VIDEO | 231 | 273097 | 479688.0 | 563 |
+| SUMMARY | 19 | 44191 | 158647.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| POSHTE_KHAT | 9 | 3865 | 9385.0 | 11 |
-| VIDEOCAST | 5 | 3830 | 10542.0 | 12 |
+| POSHTE_KHAT | 9 | 3920 | 9419.0 | 11 |
+| VIDEOCAST | 5 | 3841 | 10571.0 | 13 |
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
@@ -49,10 +48,10 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-11 | Revision: 649b35c115669374
-- Updated profiles: none
+- Data through: 2026-12-12 | Revision: 404ede840d842ed9
+- Updated profiles: main
 - Candidates with an Analytics adjustment: 0
-- main: 120 mature samples, preferred Tehran times: 16:30
+- main: 124 mature samples, preferred Tehran times: 16:30
 - short: 83 mature samples, preferred Tehran times: 11:30, 18:00
 
 ## Smart playlists
