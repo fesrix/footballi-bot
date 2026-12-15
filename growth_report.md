@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 0 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,8 +24,8 @@
 - Telegram review, 197 videos: Declined during Telegram review.
 
 ### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 18 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 - The bot reached its daily moderation budget. Pending moderation stays queued.
 
@@ -33,11 +33,11 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 116 | 1016630 | 410247.0 | 1201 |
-| VIDEO | 231 | 256197 | 447171.0 | 528 |
+| SHORTS | 116 | 1016594 | 410344.0 | 1201 |
+| VIDEO | 231 | 256195 | 447171.0 | 528 |
 | SUMMARY | 19 | 44090 | 158318.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| POSHTE_KHAT | 9 | 3866 | 9379.0 | 11 |
+| POSHTE_KHAT | 9 | 3865 | 9385.0 | 11 |
 | VIDEOCAST | 5 | 3830 | 10542.0 | 12 |
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
