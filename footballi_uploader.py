@@ -2427,6 +2427,10 @@ def reconcile_telegram_uploads(state, channel_videos):
         state["pending_queue"] = [item for item in state["pending_queue"] if telegram.source_id(item) != key]
 
 
+INSTAGRAM_LINK_MAX_ATTEMPTS = 3
+INSTAGRAM_LINK_EXPIRY = 48 * 3600
+
+
 def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     """Bind authenticated publishing requests to the actual bytes before queue admission."""
     review = telegram.review_state(state)
@@ -2438,24 +2442,46 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     for key, request in list(requests.items()):
         if telegram.preview_only() or deadline - time.monotonic() < 210:
             break
-        if request.get("retry_at", 0) > time.time():
-            continue
         old = review["items"].get(key)
         if request.get("instagram_review") is True and key.startswith("instagram:"):
-            if instagram_used:
+            now = time.time()
+            received = request.setdefault("received_at", now)
+            attempts = safe_int(request.get("attempts"))
+            receipt = str(request["message_id"])
+            receipts = review.setdefault("receipts", {})
+            if (old or any(originals.source_key(url) == key for url in
+                           state.get("uploaded_urls", []) + state.get("rejected_urls", []))
+                    or any(telegram.source_id(item) == key and item.get("instagram_private_review_required")
+                           for item in state.get("originals_waiting", []) + state.get("pending_queue", []))):
+                requests.pop(key)
+                receipts[receipt] = "این ریل قبلاً ثبت یا بررسی شده است."
+                continue
+            if state.get("originals_exclusions", {}).get(key) == "excluded_programme":
+                requests.pop(key)
+                receipts[receipt] = "این برنامه برای بررسی انتشار در دسترس نیست."
+                continue
+            if now >= received + INSTAGRAM_LINK_EXPIRY or (
+                    attempts >= INSTAGRAM_LINK_MAX_ATTEMPTS and now >= request.get("retry_at", 0)):
+                requests.pop(key)
+                receipts[receipt] = "مهلت دریافت ریل تمام شد؛ اگر هنوز نیاز است، لینک را دوباره بفرست."
+                print("[INSTAGRAM] Direct review request expired or exhausted its attempts.")
+                continue
+            if instagram_used or request.get("retry_at", 0) > now:
+                continue
+            health = state.get("instagram_discovery", {})
+            if health.get("provider_block") and health.get("retry_at", 0) > now:
+                print("[INSTAGRAM] Direct review request retained during provider backoff.")
                 continue
             instagram_used = True
-            # Exactly one authenticated explicit request per run. Consume it
-            # before making any call so a crash cannot keep paying for it.
-            requests.pop(key)
-            receipt = str(request["message_id"])
-            review.setdefault("receipts", {})[receipt] = "دریافت ریل انجام نشد. در صورت نیاز لینک مستقیم را دوباره بفرست."
+            # Checkpoint the attempt before any paid request. Leave the original
+            # authenticated receipt in place until a result can be committed.
+            request["attempts"] = attempts + 1
+            request["retry_at"] = now + (2 ** attempts) * 3600
             telegram.checkpoint(state, save_state)
-            blocked = {originals.source_key(url) for url in (
-                state.get("uploaded_urls", []) + state.get("rejected_urls", []))}
-            if (old or key in blocked or state.get("originals_exclusions", {}).get(key) == "excluded_programme"):
-                continue
-            for fresh in fetch_instagram_reels(state, originals_review=True, refresh_url=request["url"]):
+            fetch_status = {}
+            results = fetch_instagram_reels(state, originals_review=True, refresh_url=request["url"],
+                                            fetch_status=fetch_status)
+            for fresh in results:
                 if (telegram.source_id(fresh) != key or not originals.official_reel(fresh)
                         or originals.review_prohibited(fresh) or not fresh.get("mp4_url")
                         or fresh["mp4_url"] in state.get("seen_mp4s", [])):
@@ -2474,8 +2500,23 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
                 if state.get("originals_exclusions", {}).get(key) == "excluded_content":
                     state["originals_exclusions"].pop(key)
                 prepared.append(fresh)
-                review["receipts"][receipt] = "ریل رسمی در صف بررسی فایل قرار گرفت؛ انتشار خودکار انجام نمی‌شود."
+                requests.pop(key)
+                receipts[receipt] = "ریل رسمی در صف بررسی فایل قرار گرفت؛ انتشار خودکار انجام نمی‌شود."
                 break
+            else:
+                outcome = fetch_status.get("outcome", "unavailable")
+                if results or outcome == "complete":
+                    requests.pop(key)
+                    receipts[receipt] = "ریل رسمی واجد شرایط برای بررسی پیدا نشد."
+                    print("[INSTAGRAM] Direct review fetch completed without an eligible Reel.")
+                elif request["attempts"] >= INSTAGRAM_LINK_MAX_ATTEMPTS:
+                    requests.pop(key)
+                    receipts[receipt] = "دریافت ریل پس از چند تلاش ممکن نشد؛ اگر هنوز نیاز است، لینک را دوباره بفرست."
+                    print(f"[INSTAGRAM] Direct review attempts exhausted: {outcome}.")
+                else:
+                    print(f"[INSTAGRAM] Direct review request retained: {outcome}.")
+            continue
+        if request.get("retry_at", 0) > time.time():
             continue
         force = request.get("force") is True
         requested_digest = request.get("force_sha256") if force else None

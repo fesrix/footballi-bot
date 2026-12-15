@@ -376,7 +376,8 @@ class TelegramReview:
             if key in requests:
                 return "این لینک از قبل در صف بررسی است."
             requests[key] = {"url": f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/",
-                             "message_id": message_id, "instagram_review": True}
+                             "message_id": message_id, "instagram_review": True,
+                             "received_at": time.time()}
             return "درخواست بررسی ریل ثبت شد؛ بعد از بررسی فایل باید کارت حقوق تصویر و صدا را تأیید کنی."
         if not key.startswith("footballi:"):
             return "یک لینک مستقیم ویدیوی وب‌سایت فوتبالی یا لینک reel/p/share اینستاگرام با https بفرست."
