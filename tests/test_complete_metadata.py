@@ -245,7 +245,7 @@ class CompleteMetadataTests(unittest.TestCase):
         client.actor.return_value.call.return_value = {"defaultDatasetId": "synthetic"}
         client.dataset.return_value.iterate_items.return_value = [reel]
         with patch.dict(os.environ, {"APIFY_TOKEN": "fixture"}), \
-             patch("apify_client.ApifyClient", return_value=client):
+             patch("apify_client.ApifyClient.with_custom_http_client", return_value=client):
             items = scrapers.fetch_instagram_reels({}, originals_review=True)
         self.assertEqual(len(items), 1)
         item = items[0]

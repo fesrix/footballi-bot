@@ -3075,6 +3075,15 @@ def main():
             print("[BUDGET] Instagram check deferred after priority work.")
 
         if reviewer:
+            scan_health = state.get("instagram_discovery", {})
+            if (scan_health.get("notice_pending") and not telegram.preview_only()
+                    and deadline - time.monotonic() >= 15):
+                # One notification attempt per outage, to the existing private owner.
+                scan_health["notice_pending"] = False
+                reviewer.call("sendMessage", chat_id=reviewer.owner, text=(
+                    "دریافت ریل‌های اینستاگرام کامل نشد. موارد معتبر وارد مسیر بررسی می‌شوند "
+                    "و اسکن بعدی پس از فاصلهٔ تعیین‌شده انجام خواهد شد."
+                ))
             reviewer.flush_notices(state, min(deadline, time.monotonic() + 35))
             reviewer.flush_receipts(state, min(deadline, time.monotonic() + 22))
             originals.repartition_queue(state, approvals=telegram.approvals_for(state),

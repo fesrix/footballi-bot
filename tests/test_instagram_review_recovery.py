@@ -140,7 +140,7 @@ class ReelRecoveryTests(unittest.TestCase):
         client=Mock()
         client.actor.return_value.call.return_value={"defaultDatasetId":"mock"}
         client.dataset.return_value.iterate_items.return_value=rows
-        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}), patch("apify_client.ApifyClient",return_value=client):
+        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}), patch("apify_client.ApifyClient.with_custom_http_client",return_value=client):
             candidates=scrapers.fetch_instagram_reels(state,originals_review=True)
         self.assertEqual([telegram.source_id(c) for c in candidates],["instagram:Example111"])
         self.assertEqual(set(exclusions),{"instagram:Example222","instagram:Example333","instagram:Example444"})

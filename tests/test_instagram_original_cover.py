@@ -163,10 +163,10 @@ class OriginalCoverTests(unittest.TestCase):
         client=Mock()
         client.actor.return_value.call.return_value={"defaultDatasetId":"fixture"}
         client.dataset.return_value.iterate_items.return_value=[row,dict(row,url="https://www.instagram.com/reel/OtherDemo001/")]
-        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}),patch("apify_client.ApifyClient",return_value=client):
+        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}),patch("apify_client.ApifyClient.with_custom_http_client",return_value=client):
             items=scrapers.fetch_instagram_reels({},originals_review=True)
         self.assertEqual(cover.verified(items[0]),candidate_cover()["instagram_cover"])
-        self.assertIsNone(cover.verified(items[1]))
+        self.assertEqual(len(items), 1)  # A URL/shortCode mismatch is not an authentic row.
 
     def test_reconciliation_only_stages_new_feature_marked_short(self):
         from telegram_fixtures import owner_card
