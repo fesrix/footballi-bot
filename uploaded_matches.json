@@ -83350,7 +83350,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "صحبتهای جنجالی جواد نکونام در واکنش به نتایج هفته های اخیر تراکتور",
       "priority_summary": false,
@@ -83417,7 +83417,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T17:31:31.279022+00:00",
+    "finished_at": "2026-12-16T21:02:24.959973+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83457,6 +83457,14 @@
         "quality_or_format_rejected": 411,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 16,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797439726.481212,
@@ -83728,24 +83736,6 @@
         "error": "ai_missing_or_invalid",
         "attempts": 3,
         "retry_at": 1797443196.1453097
-      },
-      "UgxunMV8hAZ_GNogUrF4AaABAg": {
-        "parent": "UgxunMV8hAZ_GNogUrF4AaABAg",
-        "video": "kG0gXgd6Le8",
-        "hash": "eb6e7742b6b843bc5c67d9aaf9134fa981e23e85a4dbd73bb59b69c210029ee8",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797442193.365521
-      },
-      "UgyJrsm6BClotMaPB9J4AaABAg.AeTnve29WYhAeUX3Wlri_5": {
-        "parent": "UgyJrsm6BClotMaPB9J4AaABAg",
-        "video": "kG0gXgd6Le8",
-        "hash": "55ae2c6f0756f1910cca1bb838462380d2eca8c66be46805079550799490ccbb",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797442193.3655355
       }
     },
     "records": {
@@ -111530,41 +111520,65 @@
         "reviewed_at": 1797427949,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxunMV8hAZ_GNogUrF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "eb6e7742b6b843bc5c67d9aaf9134fa981e23e85a4dbd73bb59b69c210029ee8",
+        "reviewed_at": 1797442358,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgybjuXfo0G-0s1cLDx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "3f52419b946414d5cd02a93c4d7231412ecca3dcdd55093809fa1fd084b860a4",
+        "reviewed_at": 1797442358,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyJrsm6BClotMaPB9J4AaABAg.AeTnve29WYhAeUX3Wlri_5": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "55ae2c6f0756f1910cca1bb838462380d2eca8c66be46805079550799490ccbb",
+        "reviewed_at": 1797442359,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 177,
-      "write": 100,
-      "moderation_write": 100
+      "read": 186,
+      "write": 150,
+      "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 8,
+      "remaining": 6,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 177,
-      "write_units": 100,
-      "moderation_write_units": 100
+      "read_units": 186,
+      "write_units": 150,
+      "moderation_write_units": 150
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxcVNUSk9WR2QzVG1wVmVrOVVSWE5OVkdNMVRtcFJlVTFxV1RGUFJFRXlUbFJOTlUxVGQybFdWMlF6VFVoa2NtSkZWa3BqUkdSUlltcG9RMlZyVGpGVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOamQyUXlkSE5TVld4M1RqRkNkVTlGU2paUk0xWkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkU5VVkzbE5SR3QzVG5wUmQwMTZVWE5OVkdNMVRsUm5OVTU2U1hkUFZFRXpUa1JCZWs1RGQybFdWMlEwWVZkYWNGVllTbWhaVldNd1ZGVmFlRlp1UWtaT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2NGcHRiRkpqYlVab1VucFNUbEp1UmxkalJWVXhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998578,
+  "last_successful_run_slot": 998579,
   "footballi_recent_publications": {
     "1082643": 1797440490.0005426,
     "1082642": 1797440490.0005426,
@@ -140797,7 +140811,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 27
+      "classified_attempts": 28
     },
     "weekly": {
       "since": "2026-12-14",
@@ -140808,7 +140822,7 @@
       "mode": "auto",
       "date": "2026-12-16",
       "status": "ready",
-      "scanned": 378,
+      "scanned": 379,
       "unclassified": 10,
       "ambiguous": 47,
       "ambiguous_examples": [
@@ -145651,6 +145665,17 @@
         "signature": "202b035cc10515224d17b2160eac1a485a7f17bac032095a4d7c240c22707896",
         "checked_day": "2026-12-16",
         "invalid_attempts": 1
+      },
+      "c0Nn0AZyPOw": {
+        "title": "نویدکیا: دستم برای خرید بازیکنان جدید باز نیست",
+        "published_at": "2026-12-16T17:32:01Z",
+        "generation": 3,
+        "signature": "ffe874e77fed29767da9c0f525b4a9b0517515c3b80f36bfaca7a8efcc74168c",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -146039,15 +146064,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "8mCKUk3HtNg": {
-      "source_id": "instagram:DhA25SaN33H",
-      "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958182916_1468889238185599_2878702771884466131_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ4MTA5NTkyMjQxNzA5NTExODI1NDY3MzA4MzIxMjc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=9Cg-aqt3DdQQ7kNvwE27Z9r&_nc_oc=AdoqydcX4WsTwdy1Z1t_KyHOSWufelMNO30fMphlPXSzHJT3CAwr2iwrE2RMZc0dNH4bk3av4PhcwfFi9jD6A_fs&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=8LMOPb4khUj6aNxKNsWrZA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUwJpgXMSOQsmjPHV3g3A40zeWA5dc3y_ck8fXACWcy2A&oe=6B289BD9",
-      "sha256": "3c15ff57f1895c7aa6af0eaad04c27fcd5adac65f278b6197c137498fc29a673",
-      "created_at": 1797439726.481206,
-      "checks": 2,
-      "next_check": 1797443539.3987527,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
