@@ -82077,7 +82077,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T10:31:19.622756+00:00",
+    "finished_at": "2026-12-16T14:01:51.312524+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -82098,6 +82098,24 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 217,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 406,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797368210.91157,
@@ -82315,7 +82333,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgxYDC1i2WxMuBZgt7l4AaABAg.AeS39YEYT5uAeTtVv4vhac": {
+        "parent": "UgxYDC1i2WxMuBZgt7l4AaABAg",
+        "video": "Vcf_qnjh2qo",
+        "hash": "49856423c9a1e5aa8e57d9bd84ce55b815f0bb1ac27f09ebb1c8f0fda0840c59",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797418333.5353916
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -110018,41 +110046,51 @@
         "reviewed_at": 1797415353,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzQM3S8BJJTzbTUuDZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "3920a5835bfd51ff0da5eae636b44a08e6b4f375a99ba462e9dde2d9cffba168",
+        "reviewed_at": 1797417133,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 41,
+      "read": 49,
       "write": 50,
       "moderation_write": 50
     },
     "last_run": {
       "discovered": 2,
-      "reviewed": 2,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 1,
+      "ai_retries": 1,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 41,
+      "read_units": 49,
       "write_units": 50,
       "moderation_write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVdYZE5hbEV3VFhwSk5VNUVZM05OVkdNMVRtcFJlRTVxUVhsT1JGRjZUV3ByTUU1NWQybFdWMlEyWTJwQ1MxTkhTVE5VYTNobVZVZGFNRTlWVGtoU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VVMUZjRWxaYW1SUFZFWTVVVnB1VVRWUk1HUkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkU1RVdYaE9SR2Q0VGxSQk0wNUVVWE5OVkdNMVRsUm5NRTVxUlRCUFJFVXhUVVJqTUU1RGQybFdWMlEyWlVaV2JWa3hRVEJQUmpnMVRWWldkbGd5ZUhwUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd05GWlhXbXBWUkZFMFdIcHJlRlpYT1daaVNFNURUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998564,
+  "last_successful_run_slot": 998565,
   "footballi_recent_publications": {
     "1082525": 1797417078.9199653,
     "1082524": 1797415289.1830108,
@@ -136723,12 +136761,13 @@
         "generation": 1,
         "sha256": "228e59b31acd5df44d58a96dbba48fc7ba98b9d827376587005a0e092e390a4c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگفت و گوی خبرنگاران با حامد کاویانپور در حاشیه تمرین پرسپولیس\nhttps://footballi.net/video/1082525/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%D8%A7%D9%85%D8%AF-%DA%A9%D8%A7%D9%88%DB%8C%D8%A7%D9%86%D9%BE%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797415383.0\nویدیوی اصلی | 346 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت و گوی خبرنگاران با حامد کاویانپور در حاشیه تمرین پرسپولیس\nhttps://footballi.net/video/1082525/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88%DB%8C-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%D8%A7%D9%85%D8%AF-%DA%A9%D8%A7%D9%88%DB%8C%D8%A7%D9%86%D9%BE%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797415383.0\nویدیوی اصلی | 346 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2053
       }
     },
     "updated_at": 1797417044.5655184,
     "keyboard_codes": [
-      "00AFEBA2222A"
+      "DADF103716BC"
     ],
     "receipts": {},
     "link_requests": {},
