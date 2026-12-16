@@ -82255,7 +82255,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T13:31:11.964925+00:00",
+    "finished_at": "2026-12-16T17:02:18.315965+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -82276,6 +82276,24 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 218,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 410,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797368210.91157,
@@ -82493,17 +82511,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgxYDC1i2WxMuBZgt7l4AaABAg.AeS39YEYT5uAeTtVv4vhac": {
-        "parent": "UgxYDC1i2WxMuBZgt7l4AaABAg",
-        "video": "Vcf_qnjh2qo",
-        "hash": "49856423c9a1e5aa8e57d9bd84ce55b815f0bb1ac27f09ebb1c8f0fda0840c59",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 3,
-        "retry_at": 1797427315.9079769
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -110254,41 +110262,73 @@
         "reviewed_at": 1797426100,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxYDC1i2WxMuBZgt7l4AaABAg.AeS39YEYT5uAeTtVv4vhac": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "49856423c9a1e5aa8e57d9bd84ce55b815f0bb1ac27f09ebb1c8f0fda0840c59",
+        "reviewed_at": 1797427949,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyGgtpCovH_st0bz7d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "73a248a19b348b600916efc17ca1609ddd1ca0ade52fc232a1673b45fff7eb96",
+        "reviewed_at": 1797427949,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyonX3PqqN0lXzMuI14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "0843fd0ad4b4f5336b24258eeb6109e4db6ce139fdee7feaee5f50c744092b7a",
+        "reviewed_at": 1797427949,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzd3ZkokWKYydqYDJZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
+        "reviewed_at": 1797427949,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 111,
+      "read": 119,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 1,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 111,
+      "read_units": 119,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVl6VlBWR3Q2VDBSbmVrNUVXWE5OVkdNMVRtcFJlRTU2YXpWUFZFMDBUMFJOTUU1cGQybFdWMlExV2tkc01WUXdNVWRTTWxKclRVZGFRbUZyYkhoU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2EyRllWbEJVVlZwSVdrZFJkMXByUm5GVFdFWkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkU1cWEzZE5hbEV3VG5wSk5FMXFSWE5OVkdNMVRsUm5NazlVUVhsT1JGRXpUV3BuZVUxVGQybFdWMlEwWlVoV2NXVkZOV1pqYTJONlpWVlNWVk42Vm5OUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb05HUlhjRFJVYkRsNVVucE9OVkpHVWt4T1YzaERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998570,
+  "last_successful_run_slot": 998571,
   "footballi_recent_publications": {
     "1082573": 1797427871.1119692,
     "1082572": 1797427871.1119692,
@@ -137262,14 +137302,19 @@
         "generation": 1,
         "sha256": "57a87c6355054db3e581218c5650543b81eb279de082e94fd866cd083b50def6",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدست به دست شدن دو هوادار سوار بر ماشین در جایگاه تماشاگران\nhttps://footballi.net/video/1082568/%D8%AF%D8%B3%D8%AA-%D8%A8%D9%87-%D8%AF%D8%B3%D8%AA-%D8%B4%D8%AF%D9%86-%D8%AF%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%B3%D9%88%D8%A7%D8%B1-%D8%A8%D8%B1-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AC%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DA%AF%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797426401.0\nشورت | 27 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدست به دست شدن دو هوادار سوار بر ماشین در جایگاه تماشاگران\nhttps://footballi.net/video/1082568/%D8%AF%D8%B3%D8%AA-%D8%A8%D9%87-%D8%AF%D8%B3%D8%AA-%D8%B4%D8%AF%D9%86-%D8%AF%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%B3%D9%88%D8%A7%D8%B1-%D8%A8%D8%B1-%D9%85%D8%A7%D8%B4%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AC%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DA%AF%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797426401.0\nشورت | 27 ثانیه | 1080×1920\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2074
       }
     },
     "updated_at": 1797425182.7549994,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "9771F405FE06",
+      "702C576D17A3",
+      "D18D470A04A6"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
