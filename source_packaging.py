@@ -1597,10 +1597,50 @@ def primary_description_statement(headline, options):
             and not re.search(r"(?:صحبت کرد|توضیح داد|گفت‌وگو کرد|اظهار نظر کرد|واکنش نشان داد)$", plain))
 
 
-_WEBSITE_POSSESSION_END = re.compile(
-    r"\b(?:ن?دار(?:م|ی|د|یم|ید|ند)|ن?داشت(?:م|ی|یم|ید|ند)?|(?:ن?می)[‌ ]?[آ-ی‌]+ید)$"
+# Recognize finite verbs only at the end of an attributed clause. Keep
+# the original words, including the speaker's person and the scope of negation.
+_WEBSITE_PAST_STEMS = r"برد|باخت|رسید|ماند|رفت|آمد|گرفت|داد|کرد|شد|گفت|دید|شنید|خواست|توانست|داشت|دانست|پذیرفت"
+_WEBSITE_PAST_END = re.compile(rf"\bن?(?:{_WEBSITE_PAST_STEMS})(?P<person>یم|ید|ند|م|ی)?$")
+_WEBSITE_AUX_END = re.compile(
+    r"\b(?:ن?دار(?:م|ی|یم|ید|د|ند)|ن?باش(?:م|ی|یم|ید|د|ند)|(?:ن?می)[‌ ]?[آ-ی‌]+ید|ماست|شماست|اوست|آن‌هاست)$"
 )
-_WEBSITE_DIRECT_END = re.compile(r"\b(?:ن?دار(?:م|ی|یم|ید)|ن?داشت(?:م|ی|یم|ید)|(?:ن?می)[‌ ]?[آ-ی‌]+ید)$")
+_WEBSITE_DIRECT_END = re.compile(
+    r"\b(?:ن?دار(?:م|ی|یم|ید)|ن?باش(?:م|ی|یم|ید)|(?:ن?می)[‌ ]?[آ-ی‌]+ید|ماست|شماست)$"
+)
+_WEBSITE_CONDITION = re.compile(r"(?<!\w)(?:(?:حتی )?اگر|در صورتی که|به شرط(?: این)? که)(?!\w)")
+_WEBSITE_UNNAMED_SPEAKER = re.compile(r"^(?:او|وی|ایشان|این|آن|بیشتر|اختصاصی|توضیحات|همه|فوتبالی|خبر فوری)(?: |$)")
+
+
+def _website_finite_clause(text):
+    text = text.strip(" ،,")
+    return (len(words(text)) >= 2 and _safe_headline_words(text)
+            and not re.match(r"^(?:که|تا|و|یا|اما|ولی)(?: |$)", text)
+            and bool(_declarative_headline(text) or _WEBSITE_PAST_END.search(text)
+                     or _WEBSITE_AUX_END.search(text)))
+
+
+def _website_complete_claim(claim):
+    if len(words(claim)) < 3 or not _safe_headline_words(claim):
+        return False
+    conditions = list(_WEBSITE_CONDITION.finditer(claim))
+    if not conditions:
+        return _website_finite_clause(claim)
+    if len(conditions) != 1:
+        return False
+    condition = conditions[0]
+    before, after = claim[:condition.start()].strip(" ،,"), claim[condition.end():].strip()
+    if before:
+        return _website_finite_clause(before) and _website_finite_clause(after)
+    # Fronted conditions must have a complete consequence. A comma is
+    # definitive; otherwise require a unique split into two finite clauses.
+    parts = re.split(r"[،,]", after, maxsplit=1)
+    if len(parts) == 2:
+        return all(_website_finite_clause(part) for part in parts)
+    return sum(_website_finite_clause(after[:space.start()])
+               and _website_finite_clause(after[space.end():])
+               for space in re.finditer(r" ", after)) == 1
+
+
 _WEBSITE_EXPLANATION_TOPIC = re.compile(
     r"(?P<kind>توضیحات|توضیح[‌ ]های|صحبت[‌ ]های|اظهارات|گفته[‌ ]های) "
     r"(?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){1,7}?) (?:درباره(?:ٔ|‌ی)?|در مورد) (?P<topic>.+)"
@@ -1645,20 +1685,18 @@ def website_title_only_prose(title):
         return (direct,)
     if match := _DESCRIPTION_SPEAKER.fullmatch(headline):
         name, claim = match["name"], match["claim"].strip()
-        if (_DESCRIPTION_NON_SPEAKER.match(name)
-                or name in {"بیشتر", "اختصاصی", "توضیحات", "همه", "فوتبالی"}):
+        if _DESCRIPTION_NON_SPEAKER.match(name) or _WEBSITE_UNNAMED_SPEAKER.match(name):
             return ()
         quote = any(claim.startswith(left) and claim.endswith(right)
                     for left, right in (("«", "»"), ("“", "”"), ('"', '"')))
         plain = (claim[1:-1] if quote else claim).rstrip(".!").strip()
-        if (not _safe_headline_words(plain) or not (_WEBSITE_POSSESSION_END.search(plain)
-                        or re.search(r"\b(?:ماست|شماست|اوست|آن‌هاست)$", plain))
-                or len(words(plain)) < 3 or _DESCRIPTION_QUESTION.search(plain)):
+        if not _website_complete_claim(plain):
             return ()
         if quote:
             return (f"{name} می‌گوید: {claim}.",)
+        past = _WEBSITE_PAST_END.search(plain)
         if (_DESCRIPTION_DIRECT.search(plain) or _WEBSITE_DIRECT_END.search(plain)
-                or re.search(r"\b(?:ماست|شماست|اوست|آن‌هاست)$", plain)):
+                or (past and past["person"] in {"م", "ی", "یم", "ید"})):
             return (f"{name} می‌گوید: {plain}.",)
         return (f"{name} می‌گوید {plain}.", f"به گفتهٔ {name}، {plain}.")
     match = _WEBSITE_EXPLANATION_TOPIC.fullmatch(headline.rstrip(".!"))
@@ -1687,7 +1725,13 @@ def description_evidence(source_title, description, title=None, *, website_long=
     headline = _clean_description_headline(source_title, description)
     options = _headline_prose_options(headline, description) if headline else ()
     if website_long and headline:
-        if direct := _website_direct_event_prose(headline):
+        if _DESCRIPTION_SPEAKER.fullmatch(headline) and not _request_prose(headline):
+            options = website_title_only_prose(headline)
+            if not options:
+                # The final fallback must not reinterpret an incomplete
+                # attributed claim as generic headline prose.
+                headline = ""
+        elif direct := _website_direct_event_prose(headline):
             # Prefer the existing non-wrapper conversion if it already has
             # explicit time or other structure.
             if not options or options[0].startswith("این ویدیو شامل "):
