@@ -32,8 +32,8 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 135 | 1106315 | 458180.0 | 1305 |
-| VIDEO | 233 | 273097 | 479688.0 | 563 |
+| SHORTS | 135 | 1106256 | 458207.0 | 1305 |
+| VIDEO | 233 | 273092 | 479682.0 | 563 |
 | SUMMARY | 19 | 44191 | 158647.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 9 | 3920 | 9419.0 | 11 |
