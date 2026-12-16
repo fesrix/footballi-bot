@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-14 → 2026-12-12
+- Analytics window: 2026-09-15 → 2026-12-13
 - Tracked videos: 405
 - Queue size: 0
 - Uploads today: 3
@@ -14,14 +14,14 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 404 videos: The file did not pass the video quality or format checks.
-- Telegram review, 214 videos: Declined during Telegram review.
+- Telegram review, 215 videos: Declined during Telegram review.
 
 ### Comments
 - Found 3 new comments; reviewed 3.
@@ -32,12 +32,12 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 135 | 1106256 | 458207.0 | 1305 |
-| VIDEO | 233 | 273092 | 479682.0 | 563 |
-| SUMMARY | 19 | 44191 | 158647.0 | 85 |
+| SHORTS | 135 | 1207414 | 504627.0 | 1402 |
+| VIDEO | 233 | 286170 | 496927.0 | 578 |
+| SUMMARY | 19 | 44255 | 158848.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| POSHTE_KHAT | 9 | 3920 | 9419.0 | 11 |
-| VIDEOCAST | 5 | 3841 | 10571.0 | 13 |
+| POSHTE_KHAT | 9 | 4510 | 10998.0 | 11 |
+| VIDEOCAST | 5 | 3850 | 10579.0 | 13 |
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-12 | Revision: 404ede840d842ed9
-- Updated profiles: none
+- Data through: 2026-12-13 | Revision: 77216bb32d150cef
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 124 mature samples, preferred Tehran times: 17:00
-- short: 83 mature samples, preferred Tehran times: 11:30, 18:00
+- main: 125 mature samples, preferred Tehran times: 17:00
+- short: 87 mature samples, preferred Tehran times: 11:30, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-16
