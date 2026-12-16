@@ -20,7 +20,7 @@
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 402 videos: The file did not pass the video quality or format checks.
+- Telegram review, 403 videos: The file did not pass the video quality or format checks.
 - Telegram review, 214 videos: Declined during Telegram review.
 
 ### Comments
@@ -44,7 +44,7 @@
 - Regular long videos: 0; Shorts: 3; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 0
+- Fixture source: ok | Iranian fixtures: 7
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
