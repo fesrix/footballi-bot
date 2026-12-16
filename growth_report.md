@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -44,7 +44,7 @@
 - Regular long videos: 0; Shorts: 3; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 7
+- Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
