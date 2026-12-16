@@ -1313,15 +1313,29 @@
       "discovery_timestamp": 1797435090.244288,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
-      "download_failures": 1,
-      "next_media_attempt": 1797437041.4642498,
+      "originals_decision": "approved",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
       "source_website_description": "",
       "source_website_og_description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | لیگ یک,وحید بیاتلو,آریو اسلامشهر",
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 459.4,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-16T15:15:45+00:00",
+        "duration_seconds": 459.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -83209,7 +83223,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "توصیه محمد ایران‌پوریان به شجاع خلیل‌زاده؛ بیشتر روی فوتبال تمرکز کن!",
       "priority_summary": false,
@@ -83313,7 +83327,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T16:47:43.959954+00:00",
+    "finished_at": "2026-12-16T20:19:22.955811+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83353,6 +83367,14 @@
         "quality_or_format_rejected": 411,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 15,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797439726.481212,
@@ -83631,8 +83653,8 @@
         "hash": "eb6e7742b6b843bc5c67d9aaf9134fa981e23e85a4dbd73bb59b69c210029ee8",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797439596.1453123
+        "attempts": 2,
+        "retry_at": 1797442193.365521
       },
       "UgyJrsm6BClotMaPB9J4AaABAg.AeTnve29WYhAeUX3Wlri_5": {
         "parent": "UgyJrsm6BClotMaPB9J4AaABAg",
@@ -83640,8 +83662,8 @@
         "hash": "55ae2c6f0756f1910cca1bb838462380d2eca8c66be46805079550799490ccbb",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797439596.1453156
+        "attempts": 2,
+        "retry_at": 1797442193.3655355
       }
     },
     "records": {
@@ -111431,7 +111453,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 163,
+      "read": 171,
       "write": 100,
       "moderation_write": 100
     },
@@ -111443,22 +111465,24 @@
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 2,
+      "ai_retries": 2,
       "archive_pages": 3,
       "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 163,
+      "read_units": 171,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1VWF6Uk5WR014VFhwRmVFNUVUWE5OVkdNMVRtcGpNVTlVWjNoT2VsVjZUVlJGTUUxNWQybFdWMlF6VFc1d2FsUkVWbWxYV0dScFYxVmtabE5yU25OVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOamVXVnRUazFPVjBwYVpESktXbEl4T1V0UmJYaExUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1VVJYaE9SRVV5VFZSbmVrMUVXWE5OVkdNMVRtcFZNVTFVUlRCTlZGbDRUMFJOZDA1cGQybFdWMlF6VjFWMFVHTlliRVJPU0c4MVUwVXhZVnA2V2xKT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1dsTXdPWGhsVlUwd1pXcHNTVlJXY0c1T2JFVXhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998577,
   "footballi_recent_publications": {
@@ -138815,7 +138839,7 @@
         "video_id": "8cZcmqhT0ek"
       },
       "footballi:1082603": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "ab856821d7ae70fedcfc7ad90e565ccc",
         "generation": 1,
@@ -138831,7 +138855,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhA25SaN33H": {
         "status": "published",
@@ -140669,7 +140695,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 23
+      "classified_attempts": 27
     },
     "weekly": {
       "since": "2026-12-14",
@@ -140680,8 +140706,8 @@
       "mode": "auto",
       "date": "2026-12-16",
       "status": "invalid_classifications",
-      "scanned": 374,
-      "unclassified": 8,
+      "scanned": 378,
+      "unclassified": 10,
       "ambiguous": 47,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -145485,6 +145511,44 @@
         "signature": "2f19e7e98091d49276b07e07903093e457b995c1c5a0787f0ebcca6675644dff",
         "checked_day": "2026-12-16",
         "invalid_attempts": 1
+      },
+      "_38tfipoX7s": {
+        "title": "قربانی: جدول لیگ بیانگر کیفیت آلومینیوم نیست",
+        "published_at": "2026-12-16T16:49:10Z",
+        "generation": 3,
+        "signature": "c2cb2a1ad40575e192f351823998a388af5df1594d30d8cb21db34607028ab42",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "8mCKUk3HtNg": {
+        "title": "صحبتهای جنجالی جواد نکونام در واکنش به نتایج هفته های اخیر تراکتور",
+        "published_at": "2026-12-16T16:49:02Z",
+        "generation": 3,
+        "signature": "aadc8ebb24dcd6bf5f518adc1f94dc20a1fca21d1fb6ba36f8305df2af0e2810",
+        "checked_day": "2026-12-16",
+        "invalid_attempts": 1
+      },
+      "N6HXBPLUSdc": {
+        "title": "توصیه محمد ایران‌پوریان به شجاع خلیل‌زاده؛ بیشتر روی فوتبال تمرکز کن!",
+        "published_at": "2026-12-16T16:48:15Z",
+        "generation": 3,
+        "signature": "2cd8cbaac458395b44039975edf6771353f02272cde32f4d36bcac83c406fa6c",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "6e9zqoZaBq4": {
+        "title": "دقیقی: بازی با تراکتور سخت است حتی اگر مشکلاتی داشته باشند",
+        "published_at": "2026-12-16T16:33:15Z",
+        "generation": 3,
+        "signature": "202b035cc10515224d17b2160eac1a485a7f17bac032095a4d7c240c22707896",
+        "checked_day": "2026-12-16",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -145614,7 +145678,8 @@
         "abHQoNKFruQ": true,
         "OHYaw_K-Xy4": true,
         "f9_51YXpxRA": true,
-        "uTXqWKflQZs": true
+        "uTXqWKflQZs": true,
+        "N6HXBPLUSdc": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -145873,15 +145938,6 @@
     }
   },
   "instagram_cover_pending": {
-    "N6HXBPLUSdc": {
-      "source_id": "instagram:DhA_ByGt8lQ",
-      "url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/966321537_4207809696186595_7654588761095001395_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzUxNjg2NDA4MjkyMTgwODQyMDc4MDk2ODk1MTk5Mjk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=d389w7v1LWcQ7kNvwEGgHBT&_nc_oc=Ado5Ffood4Wi_nUJVVA_VnSGe1kxeXj0UqmbhhFK0VUAbHW24uH6jlFZnuwjI340WHe-FxdqtAVgLnVyhXQH1U_l&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=XQ9A9yidPSQ0YeQ-DGIqHw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQWNkLIuBIob2ym0nC8HuExVf4wgLCO4QL6BRtz94qgTDw&oe=6B28A8D9",
-      "sha256": "5fd8ef64fb10b6dda5f37d31a4d8bc55624b92f578a747523cada5bfb5569028",
-      "created_at": 1797439671.6822634,
-      "checks": 1,
-      "next_check": 1797440958.6567168,
-      "sending": true
-    },
     "8mCKUk3HtNg": {
       "source_id": "instagram:DhA25SaN33H",
       "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958182916_1468889238185599_2878702771884466131_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzQ4MTA5NTkyMjQxNzA5NTExODI1NDY3MzA4MzIxMjc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=9Cg-aqt3DdQQ7kNvwE27Z9r&_nc_oc=AdoqydcX4WsTwdy1Z1t_KyHOSWufelMNO30fMphlPXSzHJT3CAwr2iwrE2RMZc0dNH4bk3av4PhcwfFi9jD6A_fs&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=8LMOPb4khUj6aNxKNsWrZA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUwJpgXMSOQsmjPHV3g3A40zeWA5dc3y_ck8fXACWcy2A&oe=6B289BD9",
