@@ -82137,7 +82137,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T11:31:16.328798+00:00",
+    "finished_at": "2026-12-16T15:01:37.129751+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -82158,6 +82158,24 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 217,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 406,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 1,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797368210.91157,
@@ -110104,12 +110122,20 @@
         "reviewed_at": 1797418894,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyB0kZicTae6pmUvU94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "39c4d4463e5e572519c4653e3d0a4eb1cf4d57616f70071c9f4a61489da66eaa",
+        "reviewed_at": 1797420704,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 62,
+      "read": 70,
       "write": 50,
       "moderation_write": 50
     },
@@ -110121,26 +110147,24 @@
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 1,
-      "ai_retries": 1,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 62,
+      "read_units": 70,
       "write_units": 50,
       "moderation_write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1NldUSk9hbU40VGtSQk5VMVVXWE5OVkdNMVRucEZNMDVxV1RKT2VrVXdUVVJyZUU1cGQybFdWMlExVFcxb2ExTldXblpoYmxacVdWaGplbVZGUmsxV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVXRkhVa3BXYlRseFpGZE9hR1I2VGpSUlZYaFhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5VVNYZE5SR3Q2VFdwbmVrNTZUWE5OVkdNMVRucEJOVTFxUVhkUFZFMTVUMFJOTTAxNWQybFdWMlF6V1Zkb2IwOUZkRXBVVkZaeVlqRm9hVlZGUm5aaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2FHRkhaelJUTUd4T1RsZDBkbGRIU2xGUlZ6bHZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998566,
+  "last_successful_run_slot": 998567,
   "footballi_recent_publications": {
     "1082540": 1797420676.075566,
     "1082525": 1797417078.9199653,
@@ -136843,14 +136867,17 @@
         "generation": 1,
         "sha256": "c9eeaa3580c8d749cff3a912c2eea40638e5ab6ab597ad1befae8f2a7ef997d5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nورود بازیکنان و گرم کردن دو تیم فولاد ب و مس کرمان\nhttps://footballi.net/video/1082540/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797419048.0\nویدیوی اصلی | 205 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nورود بازیکنان و گرم کردن دو تیم فولاد ب و مس کرمان\nhttps://footballi.net/video/1082540/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797419048.0\nویدیوی اصلی | 205 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2058
       }
     },
     "updated_at": 1797417250.4405015,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "6013D452B05D"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
