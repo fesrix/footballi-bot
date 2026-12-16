@@ -3629,7 +3629,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082545,
+  "max_seen_video_id": 1082556,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -82194,8 +82194,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T15:31:34.736483+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-16T12:31:12.827374+00:00",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -82215,24 +82215,6 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 217,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 408,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 2,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797368210.91157,
@@ -110233,6 +110215,11 @@
   },
   "last_successful_run_slot": 998568,
   "footballi_recent_publications": {
+    "1082556": 1797424270.6865323,
+    "1082555": 1797424270.6865323,
+    "1082552": 1797424270.6865323,
+    "1082549": 1797424270.6865323,
+    "1082547": 1797424270.6865323,
     "1082545": 1797422472.8119473,
     "1082544": 1797422472.8119473,
     "1082543": 1797422472.8119473,
@@ -110327,35 +110314,30 @@
     "1082232": 1797289295.5149648,
     "1082231": 1797289295.5149648,
     "1082230": 1797287489.67187,
-    "1082227": 1797287489.67187,
-    "1082220": 1797287489.67187,
-    "1082219": 1797287489.67187,
-    "1082218": 1797287489.67187,
-    "1082217": 1797287489.67187,
-    "1082214": 1797285678.343079
+    "1082227": 1797287489.67187
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "25148f324c4353e5",
+        "fixture_id": "7cce6a2a629fc60a",
         "home_team": "بعثت کرمانشاه",
         "away_team": "نفت مسجدسلیمان",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T15:30:53.957847+03:30",
+        "kickoff_at": "2026-12-16T16:00:49.181490+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "5157da665d4fb470",
+        "fixture_id": "1e77399ea6523d72",
         "home_team": "هوادار",
         "away_team": "نفت و گاز گچساران",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T15:30:53.957847+03:30",
+        "kickoff_at": "2026-12-16T16:00:49.181490+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
@@ -110366,18 +110348,18 @@
         "kickoff_at": "2026-12-16T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "be88296a93de1b61",
+        "fixture_id": "773f889a3ab40272",
         "home_team": "آریو اسلامشهر",
         "away_team": "شاهین بندر عامری",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T15:30:53.957847+03:30",
+        "kickoff_at": "2026-12-16T16:00:49.181490+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
@@ -110388,7 +110370,7 @@
         "kickoff_at": "2026-12-16T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
@@ -110399,7 +110381,7 @@
         "kickoff_at": "2026-12-16T16:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
@@ -110410,7 +110392,7 @@
         "kickoff_at": "2026-12-16T17:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       },
       {
@@ -110421,16 +110403,101 @@
         "kickoff_at": "2026-12-16T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+        "fetched_at": "2026-12-16T16:00:49.181490+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-16T15:30:53.957847+03:30",
+    "fetched_at": "2026-12-16T16:00:49.181490+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082556,
+      "published_at": 1797424226.0,
+      "discovered_at": 1797424271.604688,
+      "url": "https://footballi.net/video/1082556/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%88%DB%8C%DA%98%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%87%D9%86%D8%AF%D8%A8%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%B4-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "title": "دیدار ویژه بازیکن هندبال استقلال با فرزندش قبل از آغاز بازی",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | استقلال,هندبال,منهای فوتبالی",
+      "source_editorial_description": "بین هیاهوی سالن میثمی بازیکن هندبال استقلال صدای دختر بچه ی خود را شناخت",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-d34502a3-cb5e-475d-a6d7-55b5236a50f4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/HYU6libhOhTiqp38JoafoQ73CUS4g3qcWlWw4cIC.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082556/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%88%DB%8C%DA%98%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%87%D9%86%D8%AF%D8%A8%D8%A7%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D9%81%D8%B1%D8%B2%D9%86%D8%AF%D8%B4-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "source_published_at": 1797424226.0,
+      "source_first_seen_at": 1797424270.6865323,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797424271.6049964,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1082555,
+      "published_at": 1797423618.0,
+      "discovered_at": 1797424271.8311422,
+      "url": "https://footballi.net/video/1082555/%DA%A9%D8%A7%D9%88%D8%B1-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B2%D9%85%DB%8C%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C",
+      "title": "کاور کردن زمین ورزشگاه شهید سلیمانی تبریز قبل از بازی تراکتور و نساجی",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | تراکتور,نساجی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-a5af53d0-f0ac-4c79-9399-1f71c67e2626.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/SRkPDTbKQ6bwXk5OCF63xsJiELIfjPO4qyZLCr41.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082555/%DA%A9%D8%A7%D9%88%D8%B1-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B2%D9%85%DB%8C%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C",
+      "source_published_at": 1797423618.0,
+      "source_first_seen_at": 1797424270.6865323,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797424271.83139,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1082552,
+      "published_at": 1797423058.0,
+      "discovered_at": 1797424272.2454252,
+      "url": "https://footballi.net/video/1082552/%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA-%DB%8C%DA%A9-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D9%87-%D8%A7%D8%B4-%D8%A8%D8%B3%D8%AA%DA%AF%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "title": "قلعه نویی: پیشرفت یک کشور در فوتبال به تیم های پایه اش بستگی دارد",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | تیم ملی ایران,فوتبال پایه,امیر قلعه‌نویی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-f63283f4-8619-4118-93e7-cd1f340b485a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/cLitCwCDEl3ES4JlB2NS6NbyW1A1yGvzyorjhYSu.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082552/%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA-%DB%8C%DA%A9-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D9%87-%D8%A7%D8%B4-%D8%A8%D8%B3%D8%AA%DA%AF%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "source_published_at": 1797423058.0,
+      "source_first_seen_at": 1797424270.6865323,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797424272.2456098,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082545,
       "published_at": 1797421682.0,
@@ -110485,7 +110552,7 @@
       "discovery_timestamp": 1797422473.2233808,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082542,
@@ -137016,17 +137083,23 @@
         "card": "پیشنهاد انتشار\nحتی چشم چشم را نمی‌بیند!\nhttps://footballi.net/video/1082544/%D8%AD%D8%AA%DB%8C-%DA%86%D8%B4%D9%85-%DA%86%D8%B4%D9%85-%D8%B1%D8%A7-%D9%86%D9%85%DB%8C-%D8%A8%DB%8C%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797421348.0\nشورت | 16 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2063,
         "decided_at": "2026-12-16T12:30:41.036866+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1082552": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "2c12d77ddfecfe0366c34ed37d04d2c1",
+        "generation": 1,
+        "sha256": "2b117ec0026899107e5400bf165169e75c3b4cd265616e38e227dea548ef3d5c",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nقلعه نویی: پیشرفت یک کشور در فوتبال به تیم های پایه اش بستگی دارد\nhttps://footballi.net/video/1082552/%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA-%DB%8C%DA%A9-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D9%87-%D8%A7%D8%B4-%D8%A8%D8%B3%D8%AA%DA%AF%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797423058.0\nویدیوی اصلی | 269 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797424241.0368888,
     "keyboard_codes": [
       "F182FF8B9953"
     ],
-    "receipts": {
-      "2065": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -138774,7 +138847,9 @@
     "footballi:1082479": "excluded_content",
     "footballi:1081983": "excluded_content",
     "footballi:1081987": "excluded_content",
-    "footballi:1082543": "excluded_content"
+    "footballi:1082543": "excluded_content",
+    "footballi:1082549": "excluded_content",
+    "footballi:1082547": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
