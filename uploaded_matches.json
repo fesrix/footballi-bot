@@ -83436,7 +83436,9 @@
     "new_web_candidates": 0,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -111859,7 +111861,9 @@
       "discovery_timestamp": 1797444566.4627278,
       "attempt_count": 1,
       "is_short": true,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797445775.7850182
     },
     {
       "video_id": 0,
@@ -139186,7 +139190,17 @@
         "generation": 1,
         "sha256": "839ea8a2b91dcdb2542d7d9d9985c00709654333bcf29c8b8a9ad02d34065083",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجواد نکونام: از وضعیت بیرانوند خبر ندارم!\nhttps://www.instagram.com/p/DhBJ0yWNdb0/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797442688.0\nشورت | 62 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجواد نکونام: از وضعیت بیرانوند خبر ندارم!\nhttps://www.instagram.com/p/DhBJ0yWNdb0/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797442688.0\nشورت | 62 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2151
+      },
+      "instagram:DhBJFtVtixt": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "37c8a5771e493a70f5b11cdb7a9ce2dd",
+        "generation": 1,
+        "sha256": "eafb97fa435f99b995c84cf34caea6cdc4a3bc0f912318b81b46d39c6670bfa9",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nقربانی: در تمرین تیم ملی بازیکن ۱۸ ساله ما ۱۵۰ کیلو اسکات زده است؛ زیرشکمش را پاره کردند!\nhttps://www.instagram.com/p/DhBJFtVtixt/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797442232.0\nشورت | 50 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797442256.6581361,
