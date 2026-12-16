@@ -1247,7 +1247,54 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/11/10/tus-202a7cc8-a87c-4360-8df8-6323923ba95b.mp4"
   ],
   "unblocked_v3": true,
-  "pending_queue": [],
+  "pending_queue": [
+    {
+      "video_id": 1082540,
+      "published_at": 1797419048.0,
+      "discovered_at": 1797420676.328487,
+      "url": "https://footballi.net/video/1082540/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
+      "title": "ورود بازیکنان و گرم کردن دو تیم فولاد ب و مس کرمان",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,فولاد ب,مس کرمان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-bbb244d7-0513-4978-97ae-a0fc2cd024bb.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/YKZK0p1kznktQkk58bDMs7xTRG54uSIHh9aVEY3w.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082540/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
+      "source_published_at": 1797419048.0,
+      "source_first_seen_at": 1797420676.075566,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797420676.3287559,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 204.604,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-16T11:04:08+00:00",
+        "duration_seconds": 204.604,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    }
+  ],
   "organized_playlist_vids": [
     "XC6weIJrsjQ",
     "-FrmmxnlQEw",
@@ -3626,7 +3673,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082540,
+  "max_seen_video_id": 1082542,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -82137,7 +82184,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T15:01:37.129751+03:30",
+    "finished_at": "2026-12-16T11:39:06.288484+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -82158,24 +82205,6 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 217,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 406,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 0,
-    "daily_uploads": {
-      "main": 1,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797368210.91157,
@@ -110166,6 +110195,7 @@
   },
   "last_successful_run_slot": 998567,
   "footballi_recent_publications": {
+    "1082542": 1797421145.9079628,
     "1082540": 1797420676.075566,
     "1082525": 1797417078.9199653,
     "1082524": 1797415289.1830108,
@@ -110264,31 +110294,30 @@
     "1082214": 1797285678.343079,
     "1082213": 1797285678.343079,
     "1082212": 1797285678.343079,
-    "1082210": 1797285678.343079,
-    "1082209": 1797285035.4054408
+    "1082210": 1797285678.343079
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "d81f8fcfaa9139d1",
+        "fixture_id": "d608ae6b4656ed6c",
         "home_team": "بعثت کرمانشاه",
         "away_team": "نفت مسجدسلیمان",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T15:00:47.244429+03:30",
+        "kickoff_at": "2026-12-16T15:08:27.347663+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "a90bf9832d9a0b38",
+        "fixture_id": "f0dcb281f0f13794",
         "home_team": "هوادار",
         "away_team": "نفت و گاز گچساران",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T15:00:47.244429+03:30",
+        "kickoff_at": "2026-12-16T15:08:27.347663+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
@@ -110299,18 +110328,18 @@
         "kickoff_at": "2026-12-16T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "1e01ce8eae96250c",
+        "fixture_id": "71053edf50810456",
         "home_team": "آریو اسلامشهر",
         "away_team": "شاهین بندر عامری",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T15:00:00+03:30",
+        "kickoff_at": "2026-12-16T15:08:27.347663+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
@@ -110321,7 +110350,7 @@
         "kickoff_at": "2026-12-16T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
@@ -110332,7 +110361,7 @@
         "kickoff_at": "2026-12-16T16:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
@@ -110343,7 +110372,7 @@
         "kickoff_at": "2026-12-16T17:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       },
       {
@@ -110354,39 +110383,39 @@
         "kickoff_at": "2026-12-16T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+        "fetched_at": "2026-12-16T15:08:27.347663+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-16T15:00:47.244429+03:30",
+    "fetched_at": "2026-12-16T15:08:27.347663+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1082540,
-      "published_at": 1797419048.0,
-      "discovered_at": 1797420676.328487,
-      "url": "https://footballi.net/video/1082540/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
-      "title": "ورود بازیکنان و گرم کردن دو تیم فولاد ب و مس کرمان",
-      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,فولاد ب,مس کرمان",
-      "source_editorial_description": "",
+      "video_id": 1082542,
+      "published_at": 1797420755.0,
+      "discovered_at": 1797421146.287908,
+      "url": "https://footballi.net/video/1082542/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D8%A8%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D9%87%D8%A7-%D8%B9%D9%84%DB%8C%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-2026",
+      "title": "واکنش قلعه نویی به انتقاد ها علیه تیم ملی در زمان جام جهانی 2026",
+      "description": "قلعه نویی سرمربی تیم ملی:* برای انتقاد باید تخصص و انصاف داشت و شرایط را هم در نظر گرفت* در زمان جام جهانی برخی نه انصاف و معرفت داشتند و نه شرایط را درک کردند* باید نقد شود اما این رویه بد نقد کردن باید اصلاح شود* حتی اسپانیا به عنوان قهرمان جام جهانی هم قابل نقد بود",
+      "source_editorial_description": "قلعه نویی سرمربی تیم ملی: * برای انتقاد باید تخصص و انصاف داشت و شرایط را هم در نظر گرفت * در زمان جام جهانی برخی نه انصاف و معرفت داشتند و نه شرایط را درک کردند * باید نقد شود اما این رویه بد نقد کردن باید اصلاح شود * حتی اسپانیا به عنوان قهرمان جام جهانی هم قابل نقد بود",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-bbb244d7-0513-4978-97ae-a0fc2cd024bb.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-c66c42b4-769c-4ad5-bedb-653f72d2c91c.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/YKZK0p1kznktQkk58bDMs7xTRG54uSIHh9aVEY3w.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/FZGULrFrWVpADhkJTJMwPQ8lDDXsqPynfdI77Sm9.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082540/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
-      "source_published_at": 1797419048.0,
-      "source_first_seen_at": 1797420676.075566,
+      "source_url": "https://footballi.net/video/1082542/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C-%D8%A8%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D9%87%D8%A7-%D8%B9%D9%84%DB%8C%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B2%D9%85%D8%A7%D9%86-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-2026",
+      "source_published_at": 1797420755.0,
+      "source_first_seen_at": 1797421145.9079628,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797420676.3287559,
+      "discovery_timestamp": 1797421146.2884533,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -136861,7 +136890,7 @@
         "video_id": "v6wq4yesBAY"
       },
       "footballi:1082540": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "6013d452b05deb41cd1ce7dbd3a75f33",
         "generation": 1,
@@ -136877,17 +136906,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797421102.0652897,
     "keyboard_codes": [
       "6013D452B05D"
     ],
-    "receipts": {
-      "2060": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
