@@ -83612,7 +83612,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T23:31:27.824221+00:00",
+    "finished_at": "2026-12-17T03:02:02.217495+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83633,6 +83633,24 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 222,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 412,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797447720.183473,
@@ -111908,21 +111926,48 @@
         "reviewed_at": 1797462085,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxIiwgSC1DuVohfET14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "96f06b5dda0b0765d18835576dad5a6a50868f412c68743dbb16662276b6bd3d",
+        "reviewed_at": 1797463939,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyHIDfltYGB7nbN-2F4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "aa8c454709fffb86deea9681d940ff674d05a84b56c0c114eb3ae079e6f66567",
+        "reviewed_at": 1797463941,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyHIDfltYGB7nbN-2F4AaABAg.AeVHy52_U-WAeVIVEpSbaM",
+        "video": "f0Xppw6trME",
+        "reply_basis": "conversation"
+      },
+      "UgwGOGQXb_iWkw5eEUl4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "a1dfc2a53ab91f3d8cbb634c850f736fc75670538b8605e96acd1185e2ad23bb",
+        "reviewed_at": 1797463942,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 290,
-      "write": 500,
-      "moderation_write": 450
+      "read": 301,
+      "write": 600,
+      "moderation_write": 500
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 0,
+      "replied": 1,
       "deleted": 1,
       "errors": 0,
       "retries": 0,
@@ -111933,16 +111978,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 290,
-      "write_units": 500,
-      "moderation_write_units": 450
+      "read_units": 301,
+      "write_units": 600,
+      "moderation_write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxRVVYbE5la0V4VFdwQmVrMUVaM05OVkdNMVRucEZkMDVFU1hwTlJGVjVUVVJOZDA5RGQybFdWMlExVkd4d1NsSkZWa2RSYmxaWFpWWkNObFZVYURWaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1QxZHJiRVZTVlZwRFpGWmFOVlZJY0ZKUFNHeHpUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1Nlp6Tk9SRWswVG1wUk5VNTZhM05OVkdNMVRtcHJNMDlFWXpCTmFtY3lUa1JyTTA5VGQybFdWMlEyVmtoa01XUlZPWE5pYkVweVZEQk9jVmR0YkVOUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZXUXpWakZVTW5oMVZXMTBVRkV5Y0dGaFZVazFUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998590,
+  "last_successful_run_slot": 998591,
   "footballi_recent_publications": {
     "1082730": 1797463886.1917083,
     "1082728": 1797463886.1917083,
@@ -139482,14 +139527,17 @@
         "generation": 1,
         "sha256": "d04746822f8a5c3b11414e25380c08ed291d17701b9ad1d477add5459dd30828",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nضربات پنالتی فیورنتینا 5-4 ناپولی (درخشش دخیا)\nhttps://footballi.net/video/1082728/%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%81%DB%8C%D9%88%D8%B1%D9%86%D8%AA%DB%8C%D9%86%D8%A7-5-4-%D9%86%D8%A7%D9%BE%D9%88%D9%84%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%AF%D8%AE%DB%8C%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797462436.0\nویدیوی اصلی | 568 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nضربات پنالتی فیورنتینا 5-4 ناپولی (درخشش دخیا)\nhttps://footballi.net/video/1082728/%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%81%DB%8C%D9%88%D8%B1%D9%86%D8%AA%DB%8C%D9%86%D8%A7-5-4-%D9%86%D8%A7%D9%BE%D9%88%D9%84%DB%8C-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%AF%D8%AE%DB%8C%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797462436.0\nویدیوی اصلی | 568 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2163
       }
     },
     "updated_at": 1797447664.3578017,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "2E15F6753929"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
