@@ -83456,7 +83456,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "جواد نکونام: از وضعیت بیرانوند خبر ندارم!",
       "priority_summary": false,
@@ -83522,7 +83522,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T18:31:11.901233+00:00",
+    "finished_at": "2026-12-16T22:02:27.523556+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83559,6 +83559,14 @@
         "quality_or_format_rejected": 411,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 16,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797445888.370076,
@@ -111649,22 +111657,49 @@
         "reviewed_at": 1797444138,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgypLfPYHDpm7IMirMR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7ab01ee9c66579189d5f3e5c03c01c7adfba4954ca4133909e4cf021ba1ce46d",
+        "reviewed_at": 1797445959,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxYsAWN9zCTV-QcZpR4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "087796a5a41cb1609d738c306ea3edc3b907762d7e22eefe0ee542cacd037585",
+        "reviewed_at": 1797445961,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxYsAWN9zCTV-QcZpR4AaABAg.AeUkCwpHtcYAeUlCODkWnC",
+        "video": "keBZ0obzgBk",
+        "reply_basis": "conversation"
+      },
+      "UgygaOOB7sIXFBNX5YR4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "7d011fd0d1a5d3e12ed83247de8b2bea880a3d4d7b0698f519497e7cf48204d2",
+        "reviewed_at": 1797445962,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 202,
-      "write": 250,
-      "moderation_write": 250
+      "read": 213,
+      "write": 350,
+      "moderation_write": 300
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
-      "deleted": 0,
+      "reviewed_no_reply": 1,
+      "replied": 1,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -111674,16 +111709,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 202,
-      "write_units": 250,
-      "moderation_write_units": 250
+      "read_units": 213,
+      "write_units": 350,
+      "moderation_write_units": 300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5RVNYbE5lbGsxVDBSck1VNUVSWE5OVkdNMVRucEZORTFxU1hwT2FtczBUMVJWTUUxVGQybFdWMlEwWTBoYWExVXlhSEphTUVaS1pGWndVbUo2YkV0VGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2QyUnRVbFJoUjNSdVVWVnNNVmRzUm5aUFZYQkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5VVozZFBSRUY1VFhwbk5VNXFUWE5OVkdNMVRucEJOVTlFUVRSTlJFbDZUMFJyTWsxNWQybFdWMlEwVWpKR1JVMTZaR0ZYYWxKNlkxWTVRMXBIVm5OUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NGbFZVWHBPTVhCaFRraE9lRmd3U210YVYzYzFUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998580,
+  "last_successful_run_slot": 998581,
   "footballi_recent_publications": {
     "1082659": 1797445871.3232589,
     "1082656": 1797445871.3232589,
@@ -141027,7 +141062,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 28
+      "classified_attempts": 30
     },
     "weekly": {
       "since": "2026-12-14",
@@ -141037,9 +141072,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-16",
-      "status": "ready",
-      "scanned": 379,
-      "unclassified": 10,
+      "status": "invalid_classifications",
+      "scanned": 381,
+      "unclassified": 12,
       "ambiguous": 47,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -145892,6 +145927,22 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "26IW1d3IZj8": {
+        "title": "قربانی: در تمرین تیم ملی بازیکن ۱۸ ساله ما ۱۵۰ کیلو اسکات زده است؛ زیرشکمش را پاره کردند!",
+        "published_at": "2026-12-16T18:31:51Z",
+        "generation": 3,
+        "signature": "ec827d8c3825b1b62d5e5ce4b6cdc6bd7560e279ddc51c5339625d94145c551f",
+        "checked_day": "2026-12-16",
+        "invalid_attempts": 1
+      },
+      "c9uDvN447i4": {
+        "title": "جواد نکونام: از وضعیت بیرانوند خبر ندارم!",
+        "published_at": "2026-12-16T18:31:40Z",
+        "generation": 3,
+        "signature": "61348f70d828ff94fa306846c0ef5da968f3340a18824b29b242f5d492a37337",
+        "checked_day": "2026-12-16",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -146281,15 +146332,6 @@
     }
   },
   "instagram_cover_pending": {
-    "c9uDvN447i4": {
-      "source_id": "instagram:DhBJ0yWNdb0",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/955349327_1474422308174690_7280420151625304825_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MzU2NDM0OTUwMTI2NTY1MjQ1MDk1MDIyNDI2OTc0ODA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=WHEUrHejb0kQ7kNvwGh9ZwO&_nc_oc=AdqoqPGIs2zc9cA1438mhg3vckWtttZQS2z6hJtUWySTuKgbiJZZzx9cn8WNLqpCx68&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=dh2c_g1ew8JC1BwXCMKX4w&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQU0zjcoTy3NMub-y72_O3vYF7xHZ8vck57tz5zyqYR5WQ&oe=6B28BE24",
-      "sha256": "839ea8a2b91dcdb2542d7d9d9985c00709654333bcf29c8b8a9ad02d34065083",
-      "created_at": 1797445881.4991481,
-      "checks": 1,
-      "next_check": 1797447142.5994313,
-      "sending": true
-    },
     "26IW1d3IZj8": {
       "source_id": "instagram:DhBJFtVtixt",
       "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958608278_2237058830558090_2905547790150014169_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MzU2MTExNDMwODc4MzIxMzE5NjU5NDAyMTE0NTYzMjk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ojEtiyhp0W4Q7kNvwEHCaK1&_nc_oc=AdqAbWxDnPsmyShUFeMyKqPEf36eJujGasHFvPMTJ3iZlTumt87vWqqg4VNEhnrOJHj6bK2ZQfgYgMKimJWDGJJN&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=MkzHhCrZxu1hpi1XbVp7bQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVesUyzHvTMY6NokWzxzOYAjhBvEmzs9yG9_viff7folg&oe=6B28A742",
