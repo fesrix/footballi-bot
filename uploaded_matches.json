@@ -82390,7 +82390,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T15:04:59.078843+00:00",
+    "finished_at": "2026-12-16T18:41:05.655658+03:30",
     "new_web_candidates": 10,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -82423,7 +82423,25 @@
       "7qS7LNRT6uw",
       "cVJckl1yaM0",
       "st3QkJRw15Y"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 1,
+      "waiting_by_reason": {
+        "telegram_rejected": 219,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 410,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 0,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 2
+    }
   },
   "last_short_upload_timestamp": 1797368210.91157,
   "learning": {
@@ -82640,7 +82658,62 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "Ugw5iHwhxjMssZ62Icp4AaABAg": {
+        "parent": "Ugw5iHwhxjMssZ62Icp4AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "612dd03464561d47d4e9eef397216e3d78f4319f4450bc34bd0c3ebfd8698909",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797435094.7210736
+      },
+      "Ugy59hx937Mns5f7AvF4AaABAg": {
+        "parent": "Ugy59hx937Mns5f7AvF4AaABAg",
+        "video": "v6wq4yesBAY",
+        "hash": "53e5202200ddef85489392e45cda31b26a6e5cdba08873be7ceb2306ad62814b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797435094.7210844
+      },
+      "Ugy04M1i-eiUmY2X6BN4AaABAg": {
+        "parent": "Ugy04M1i-eiUmY2X6BN4AaABAg",
+        "video": "3Gi5HLheiOo",
+        "hash": "c99650b95401e488fc32382cf2e52b720980dc477bad49c0362568b13cac7518",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797435094.7210896
+      },
+      "Ugxvq3iTDQEC0QVlqNh4AaABAg": {
+        "parent": "Ugxvq3iTDQEC0QVlqNh4AaABAg",
+        "video": "kG0gXgd6Le8",
+        "hash": "2c340cdd078b640cb0ad43e94b5ddab911ef2861eab3911d9a58055bdfe43402",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797435094.7210932
+      },
+      "UgyayxkJP7mG56Y-_uJ4AaABAg": {
+        "parent": "UgyayxkJP7mG56Y-_uJ4AaABAg",
+        "video": "tWtPrDIPJk8",
+        "hash": "b7b36283684c2de04c114e2a382751848ec3760fbda49e498e6ce0b119bfa7cd",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797435094.7210965
+      },
+      "Ugyc1Gz69MmrNK1vGrB4AaABAg": {
+        "parent": "Ugyc1Gz69MmrNK1vGrB4AaABAg",
+        "video": "yyshNSIQfl0",
+        "hash": "f7fc5bdb4da2b7778dc9e878816dbf2622fd892bb06c0f004f668b0451400dbe",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797435094.7210994
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -110428,36 +110501,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 119,
+      "read": 127,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 4,
+      "discovered": 6,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 6,
+      "ai_retries": 6,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 6,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 119,
+      "read_units": 127,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkU1cWEzZE5hbEV3VG5wSk5FMXFSWE5OVkdNMVRsUm5NazlVUVhsT1JGRXpUV3BuZVUxVGQybFdWMlEwWlVoV2NXVkZOV1pqYTJONlpWVlNWVk42Vm5OUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb05HUlhjRFJVYkRsNVVucE9OVkpHVWt4T1YzaERUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998571,
+  "last_successful_run_slot": 998574,
   "footballi_recent_publications": {
     "1082601": 1797433494.9467988,
     "1082599": 1797433494.9467988,
@@ -137622,18 +137697,21 @@
         "generation": 1,
         "sha256": "e26691ace703686938ac259e5aec9ada48262ecd0c7d5333924977bab4ac6f48",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nصحبتهای مربیان فولاد ب و مس کرمان در پایان بازی\nhttps://footballi.net/video/1082587/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C%D8%A7%D9%86-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797431488.0\nویدیوی اصلی | 262 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nصحبتهای مربیان فولاد ب و مس کرمان در پایان بازی\nhttps://footballi.net/video/1082587/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C%D8%A7%D9%86-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8-%D9%88-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797431488.0\nویدیوی اصلی | 262 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2087
       }
     },
     "updated_at": 1797433469.1717038,
     "keyboard_codes": [
-      "9771F405FE06",
-      "702C576D17A3",
-      "D18D470A04A6"
+      "E50C1C23D15D",
+      "DD367F3F08BD",
+      "36E790B4A34D",
+      "CCEA030BD325",
+      "3B4BFEF364C5"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 5,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -139398,7 +139476,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 9
+      "classified_attempts": 12
     },
     "weekly": {
       "since": "2026-12-14",
@@ -139408,9 +139486,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-16",
-      "status": "ready",
-      "scanned": 360,
-      "unclassified": 2,
+      "status": "invalid_classifications",
+      "scanned": 363,
+      "unclassified": 4,
       "ambiguous": 47,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -139543,7 +139621,7 @@
         {
           "id": "PLR0tpppGNZKg",
           "title": "پُشتِ خَط (برنامه اختصاصی فوتبالی)",
-          "related": 8
+          "related": 9
         },
         {
           "id": "PLR2Lb5kN0V38",
@@ -144070,6 +144148,33 @@
         "signature": "e2d271e962acb72dca389a91fd541ea97d2bffecf87f16a2e63ab68585e3c24c",
         "checked_day": "2026-12-16",
         "invalid_attempts": 1
+      },
+      "st3QkJRw15Y": {
+        "title": "مربی نفت و گاز: صحبتهای زشتی از طرف سرپرست هوادار به صمد مرفاوی شنیدم",
+        "published_at": "2026-12-16T15:09:20Z",
+        "generation": 3,
+        "signature": "7ce176a07e9a9738927eef0bae9b4e518c59393ea4c76c407ed2de944fd155d6",
+        "checked_day": "2026-12-16",
+        "invalid_attempts": 1
+      },
+      "cVJckl1yaM0": {
+        "title": "سرمربی هوادار: دو تیم فیزیکی و بی تمرکز بازی کردند",
+        "published_at": "2026-12-16T15:09:11Z",
+        "generation": 3,
+        "signature": "b1a935ed7861fec1e64f837eba0270755123f31eeffb39f5fb36cbb9cf456f82",
+        "checked_day": "2026-12-16",
+        "invalid_attempts": 1
+      },
+      "7qS7LNRT6uw": {
+        "title": "پُشتِ خَط/ ایرانپوریان: فشار روی شجاع خلیل زاده زیاد است!",
+        "published_at": "2026-12-16T15:08:19Z",
+        "generation": 3,
+        "signature": "960f58cd50f647ee5d3dd203726684119d9820c64d31235063052762cb311bc6",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -144209,7 +144314,8 @@
         "eSG7qVEMvPA": true,
         "khMr6udS9uA": true,
         "_rWlanayFNE": true,
-        "YvGYbu1rKUI": true
+        "YvGYbu1rKUI": true,
+        "7qS7LNRT6uw": true
       },
       "PLSBYmn6QjpY0": {
         "_kfhPpKTxp0": true,

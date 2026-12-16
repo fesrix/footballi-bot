@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-15 → 2026-12-13
 - Tracked videos: 408
 - Queue size: 0
-- Uploads today: 6
+- Uploads today: 9
 
 ## This run at a glance
 
@@ -14,19 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 10 new website candidates and 0 new Instagram candidates.
+- Published 3 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Sent 5 Telegram review cards.
+- Telegram review, 12 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 410 videos: The file did not pass the video quality or format checks.
-- Telegram review, 218 videos: Declined during Telegram review.
+- Telegram review, 219 videos: Declined during Telegram review.
 
 ### Comments
-- Found 3 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 6 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- 6 still in the queue; 6 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
@@ -41,10 +42,18 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 3; Shorts: 3; priority uploads: 0.
+- Regular long videos: 3; Shorts: 3; priority uploads: 3.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open 7qS7LNRT6uw in Studio](https://studio.youtube.com/video/7qS7LNRT6uw/editor)
+- [Open cVJckl1yaM0 in Studio](https://studio.youtube.com/video/cVJckl1yaM0/editor)
+- [Open st3QkJRw15Y in Studio](https://studio.youtube.com/video/st3QkJRw15Y/editor)
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 8
+- Fixture source: ok | Iranian fixtures: 7
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
@@ -53,10 +62,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 133 mature samples, preferred Tehran times: 17:00
 - short: 90 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 18:38 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-16
-- Public uploads indexed: 360 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-16
+- Public uploads indexed: 363 | Awaiting classification: 4 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 9 new
@@ -65,7 +75,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 8 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 34 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
