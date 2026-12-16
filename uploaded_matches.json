@@ -1293,12 +1293,26 @@
       "discovery_timestamp": 1797433495.7785876,
       "attempt_count": 5,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1797436344.9741776
+      "verified_is_short": false,
+      "duration_seconds": 766.96,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-16T14:43:32+00:00",
+        "duration_seconds": 766.96,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1082587,
@@ -82766,7 +82780,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T16:01:19.127178+00:00",
+    "finished_at": "2026-12-16T19:34:45.912387+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -82797,7 +82811,25 @@
     "end_screen_video_ids": [
       "KksaAOS6aLA",
       "psTrG7YMZ0E"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 6,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 221,
+        "editorial_approval_missing": 14,
+        "quality_or_format_rejected": 410,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 2,
+    "daily_uploads": {
+      "main": 8,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 2
+    }
   },
   "last_short_upload_timestamp": 1797368210.91157,
   "learning": {
@@ -110857,7 +110889,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 141,
+      "read": 147,
       "write": 100,
       "moderation_write": 100
     },
@@ -110877,14 +110909,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 141,
+      "read_units": 147,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5VVl6Sk5hbEY0VGtSWmVrMVVWWE5OVkdNMVRucEJOVTU2V1hsT1JFVXdUbXBOZUU1VGQybFdWMlExVGtWS1YxUXlWalJTYTA1dFYwaHNSMUZZYUd4V2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOck1GRnNXbEJhV0doSFVUSmFXV1ZWV2tKbFIxWlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1cVp6RlBWRlY2VDBSWmVVMTZVWE5OVkdNMVRtcHJNazlFVlRWT1ZFMDBUbXBKZWs1RGQybFdWMlEyV1ZaT01XVnRPWFJrYlhoWFltNW9ObFpGU1hsa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2FGVXpWalppTWpFeVlrWmFkV1ZJY0ZWUmFrb3dUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998575,
   "footballi_recent_publications": {
@@ -138137,7 +138169,7 @@
         "video_id": "7qS7LNRT6uw"
       },
       "footballi:1082599": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "3b4bfef364c549f180b2df4de91cf66c",
         "generation": 1,
@@ -138153,7 +138185,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1082591": {
         "status": "published",
@@ -138360,19 +138394,22 @@
         "generation": 1,
         "sha256": "e398fbe0785d027b8f5092e2c15bcb08d3851e115482c2a8979c9227079769ae",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیوس: سایپا مقابل ما حرفی برای گفتن نداشت\nhttps://footballi.net/video/1082613/%D9%BE%DB%8C%D9%88%D8%B3-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%A7-%D8%AD%D8%B1%D9%81%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D9%81%D8%AA%D9%86-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797435900.0\nویدیوی اصلی | 378 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیوس: سایپا مقابل ما حرفی برای گفتن نداشت\nhttps://footballi.net/video/1082613/%D9%BE%DB%8C%D9%88%D8%B3-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%A7-%D8%AD%D8%B1%D9%81%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%AF%D9%81%D8%AA%D9%86-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797435900.0\nویدیوی اصلی | 378 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2118
       }
     },
     "updated_at": 1797436851.4303849,
     "keyboard_codes": [
-      "F1DE209E435B",
-      "4642B197FE37",
-      "59FF31D5D3D8",
-      "493D08BEE5B8"
+      "403372B28C36",
+      "C545871D153D",
+      "51284BFA3570",
+      "A72785302598",
+      "A426590D5390",
+      "013D2746AC1E"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4,
+    "keyboard_waiting": 6,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -140138,7 +140175,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 15
+      "classified_attempts": 17
     },
     "weekly": {
       "since": "2026-12-14",
@@ -140149,7 +140186,7 @@
       "mode": "auto",
       "date": "2026-12-16",
       "status": "ready",
-      "scanned": 366,
+      "scanned": 368,
       "unclassified": 4,
       "ambiguous": 47,
       "ambiguous_examples": [
@@ -144872,6 +144909,28 @@
           "clubs": [
             "سایپا"
           ],
+          "topic": "other"
+        }
+      },
+      "psTrG7YMZ0E": {
+        "title": "صادقی: داور با تصمیماتش ما را دیوانه می کرد!",
+        "published_at": "2026-12-16T16:03:14Z",
+        "generation": 3,
+        "signature": "3e1cc178814cf6a55cd27d06560d58861db9b56a3cf9c3d53a2a8035474e9830",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "KksaAOS6aLA": {
+        "title": "رضا ربیعی: از قضاوت تیم داوری لذت بردم",
+        "published_at": "2026-12-16T16:02:31Z",
+        "generation": 3,
+        "signature": "a8b25878befcaeb83629513fb61256d57ae68229225a038f634673c12f7eebce",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
           "topic": "other"
         }
       }
