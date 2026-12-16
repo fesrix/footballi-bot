@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-15 → 2026-12-13
 - Tracked videos: 406
 - Queue size: 0
-- Uploads today: 4
+- Uploads today: 5
 
 ## This run at a glance
 
@@ -15,12 +15,12 @@
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Published 1 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 406 videos: The file did not pass the video quality or format checks.
+- Telegram review, 407 videos: The file did not pass the video quality or format checks.
 - Telegram review, 217 videos: Declined during Telegram review.
 
 ### Comments
@@ -41,7 +41,13 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 1; Shorts: 3; priority uploads: 0.
+- Regular long videos: 2; Shorts: 3; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open R8GM_ysMCkU in Studio](https://studio.youtube.com/video/R8GM_ysMCkU/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 8
@@ -53,10 +59,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 133 mature samples, preferred Tehran times: 17:00
 - short: 90 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 15:09 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-16
-- Public uploads indexed: 358 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 359 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 9 new
@@ -77,8 +84,8 @@
 - باشگاه ذوب آهن · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
+- باشگاه فولاد · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=R8GM_ysMCkU)
 - باشگاه استقلال خوزستان · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
-- باشگاه فولاد · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=vMOuPdgcQlw)
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
 - باشگاه نساجی · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=3KS9sLHcHO0), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=R2Uy8OtsuQM)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
