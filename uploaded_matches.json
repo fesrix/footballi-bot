@@ -83583,7 +83583,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "قربانی: نمی‌دانم تکلیف خلیفه و گودرزی چه می‌شود؟",
       "priority_summary": false,
@@ -83612,7 +83612,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T19:32:13.786059+00:00",
+    "finished_at": "2026-12-16T23:02:23.190518+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83643,6 +83643,14 @@
         "quality_or_format_rejected": 412,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 16,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797447720.183473,
@@ -83869,24 +83877,6 @@
         "error": "ai_missing_or_invalid",
         "attempts": 4,
         "retry_at": 1797453735.9958925
-      },
-      "UgztL-gzXqdV7WUmlRJ4AaABAg": {
-        "parent": "UgztL-gzXqdV7WUmlRJ4AaABAg",
-        "video": "cSZi9Gy9fAc",
-        "hash": "d1b713da55b6ff44cd67351fab57840e17c4539a68e2233f8f28674e4dceb4ac",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797448969.6822069
-      },
-      "UgyS25qYITeyICrNjUR4AaABAg": {
-        "parent": "UgyS25qYITeyICrNjUR4AaABAg",
-        "video": "v6wq4yesBAY",
-        "hash": "7d4238fe2ceed20a3fd0c6944413a99d72acda7d92aaa1027d427162dc4e5835",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797448969.682219
       }
     },
     "records": {
@@ -111778,43 +111768,81 @@
         "reviewed_at": 1797445962,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgztL-gzXqdV7WUmlRJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d1b713da55b6ff44cd67351fab57840e17c4539a68e2233f8f28674e4dceb4ac",
+        "reviewed_at": 1797449548,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyS25qYITeyICrNjUR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7d4238fe2ceed20a3fd0c6944413a99d72acda7d92aaa1027d427162dc4e5835",
+        "reviewed_at": 1797449548,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwLVuq5sxkROJ5QbEt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "5f61177079ee813ac7a37d45c737d219797a1cee6bb787ff110a2b65d4beef79",
+        "reviewed_at": 1797449548,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxRx6r3m4ZbC59Q0Id4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6be11a7c5da52645484fe1666d7080b7176c01bf1f6000f57d08119399d05d67",
+        "reviewed_at": 1797449548,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzgFeDkGaac0IOLbkl4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "f1852cefa79c7c9050de5bb5ccc05af72bfb72ef47ac4816f00761cd69904041",
+        "reviewed_at": 1797449549,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 221,
-      "write": 350,
-      "moderation_write": 300
+      "read": 230,
+      "write": 400,
+      "moderation_write": 350
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
-      "retries": 2,
-      "ai_retries": 2,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 3,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 221,
-      "write_units": 350,
-      "moderation_write_units": 300
+      "read_units": 230,
+      "write_units": 400,
+      "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1NlFUQk9SRlUxVFhwTmVVOUVaM05OVkdNMVRtcHJNMDFFVVRCT1ZHdDZUWHBKTkU5RGQybFdWMlExVmtkNGNWSlZOV0ZPTUhCYVRVVnZlR05WZUVaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZXSkhjRVpVYkc4elUyeHJkMU5xUm5oVVJWWkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1RVVYbE9WRlV6VDFSRmQwOVVXWE5OVkdNMVRtcG5NRTVFU1RGT1ZHTTFUVlJCTlU1cGQybFdWMlExVTFadk1XTklVbFpPUjNSRlUyeE9kVkpWUm5CaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1NsZHFWbmRrUmxVd1lUQlNTMVV5TlVaUlYyeHZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998582,
+  "last_successful_run_slot": 998583,
   "footballi_recent_publications": {
     "1082664": 1797447702.832997,
     "1082662": 1797447702.832997,
@@ -146428,15 +146456,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "whPxqm-MJdw": {
-      "source_id": "instagram:DhBHweHNAo0",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958181982_1179882131169341_7470694209164826265_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MzU1NTI1NjgwMzcyMzgyODE0ODc5MDE3OTk0MjQyMDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ZMJqi7PGr0MQ7kNvwFiN14w&_nc_oc=AdqueS3WT3PEhtIpVrCSwgMsmd7nRTwsWhTrNRRQzzxYxjrLR1PPksBILY5jxDXJb2o&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=mNGfkXW3u6VbP2g9jeiwyA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQX9PRXOQNX5gP2QdyNgU1lHLi0XqtPV7pRW6r2xodSMeQ&oe=6B28A934",
-      "sha256": "7b3d758f3583c153cd1f96342cea60308b69a830a9e05c9b0e9a3fb8d6b4386d",
-      "created_at": 1797447720.1834676,
-      "checks": 2,
-      "next_check": 1797450737.9825528,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
