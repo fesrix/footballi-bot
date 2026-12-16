@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 0 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 0 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -48,10 +48,10 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-13 | Revision: 7340f9e351a18a4d
-- Updated profiles: main, short
+- Data through: 2026-12-13 | Revision: f072c00cfe27abb3
+- Updated profiles: main
 - Candidates with an Analytics adjustment: 0
-- main: 130 mature samples, preferred Tehran times: 17:00
+- main: 133 mature samples, preferred Tehran times: 17:00
 - short: 90 mature samples, preferred Tehran times: 11:30, 18:00
 
 ## Smart playlists
