@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-15 → 2026-12-13
 - Tracked videos: 414
-- Queue size: 2
-- Uploads today: 12
+- Queue size: 1
+- Uploads today: 15
 
 ## This run at a glance
 
@@ -14,15 +14,14 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 2 new Instagram candidates.
-- Published 0 videos.
+- Found 5 new website candidates and 0 new Instagram candidates.
+- Published 3 videos.
 - 2 videos in the publishing queue at the end of the regular pass.
-- Sent 4 Telegram review cards.
-- Telegram review, 13 videos: Waiting for editorial approval.
+- Sent 6 Telegram review cards.
+- Telegram review, 14 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 410 videos: The file did not pass the video quality or format checks.
-- Telegram review, 219 videos: Declined during Telegram review.
-- Retry, 3 events: The file could not be downloaded for review. The video stayed queued.
+- Telegram review, 221 videos: Declined during Telegram review.
 
 ### Comments
 - Found 0 new comments; reviewed 0.
@@ -42,7 +41,15 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 6; Shorts: 3; priority uploads: 3.
+- Regular long videos: 8; Shorts: 3; priority uploads: 3.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open KksaAOS6aLA in Studio](https://studio.youtube.com/video/KksaAOS6aLA/editor)
+- [Open psTrG7YMZ0E in Studio](https://studio.youtube.com/video/psTrG7YMZ0E/editor)
+- [Open 2byfSgtmPBY in Studio](https://studio.youtube.com/video/2byfSgtmPBY/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 7
@@ -54,10 +61,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 133 mature samples, preferred Tehran times: 17:00
 - short: 90 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 19:35 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-16
-- Public uploads indexed: 366 | Awaiting classification: 4 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 368 | Awaiting classification: 4 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 9 new
