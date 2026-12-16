@@ -83531,7 +83531,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "قربانی: در تمرین تیم ملی بازیکن ۱۸ ساله ما ۱۵۰ کیلو اسکات زده است؛ زیرشکمش را پاره کردند!",
       "priority_summary": false,
@@ -83597,7 +83597,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T19:01:43.728910+00:00",
+    "finished_at": "2026-12-16T22:32:27.876669+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83634,6 +83634,14 @@
         "quality_or_format_rejected": 412,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 16,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797447720.183473,
@@ -83860,6 +83868,24 @@
         "error": "ai_missing_or_invalid",
         "attempts": 4,
         "retry_at": 1797453735.9958925
+      },
+      "UgztL-gzXqdV7WUmlRJ4AaABAg": {
+        "parent": "UgztL-gzXqdV7WUmlRJ4AaABAg",
+        "video": "cSZi9Gy9fAc",
+        "hash": "d1b713da55b6ff44cd67351fab57840e17c4539a68e2233f8f28674e4dceb4ac",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797448969.6822069
+      },
+      "UgyS25qYITeyICrNjUR4AaABAg": {
+        "parent": "UgyS25qYITeyICrNjUR4AaABAg",
+        "video": "v6wq4yesBAY",
+        "hash": "7d4238fe2ceed20a3fd0c6944413a99d72acda7d92aaa1027d427162dc4e5835",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797448969.682219
       }
     },
     "records": {
@@ -111756,36 +111782,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 213,
+      "read": 221,
       "write": 350,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 2,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 0,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 2,
+      "ai_retries": 2,
       "archive_pages": 3,
-      "remaining": 1,
+      "remaining": 3,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 213,
+      "read_units": 221,
       "write_units": 350,
       "moderation_write_units": 300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5VVozZFBSRUY1VFhwbk5VNXFUWE5OVkdNMVRucEJOVTlFUVRSTlJFbDZUMFJyTWsxNWQybFdWMlEwVWpKR1JVMTZaR0ZYYWxKNlkxWTVRMXBIVm5OUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NGbFZVWHBPTVhCaFRraE9lRmd3U210YVYzYzFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1NlFUQk9SRlUxVFhwTmVVOUVaM05OVkdNMVRtcHJNMDFFVVRCT1ZHdDZUWHBKTkU5RGQybFdWMlExVmtkNGNWSlZOV0ZPTUhCYVRVVnZlR05WZUVaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZXSkhjRVpVYkc4elUyeHJkMU5xUm5oVVJWWkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998581,
+  "last_successful_run_slot": 998582,
   "footballi_recent_publications": {
     "1082664": 1797447702.832997,
     "1082662": 1797447702.832997,
@@ -141118,7 +141146,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 30
+      "classified_attempts": 31
     },
     "weekly": {
       "since": "2026-12-14",
@@ -141128,8 +141156,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-16",
-      "status": "invalid_classifications",
-      "scanned": 381,
+      "status": "ready",
+      "scanned": 382,
       "unclassified": 12,
       "ambiguous": 47,
       "ambiguous_examples": [
@@ -145999,6 +146027,17 @@
         "signature": "61348f70d828ff94fa306846c0ef5da968f3340a18824b29b242f5d492a37337",
         "checked_day": "2026-12-16",
         "invalid_attempts": 1
+      },
+      "whPxqm-MJdw": {
+        "title": "قربانی: نمی‌دانم تکلیف خلیفه و گودرزی چه می‌شود؟",
+        "published_at": "2026-12-16T19:02:22Z",
+        "generation": 3,
+        "signature": "922a3df996f85e23ed6bc2c085c16a5a661a435fb8adb1abd4d2117db3f3cc3e",
+        "checked_day": "2026-12-16",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -146129,7 +146168,8 @@
         "OHYaw_K-Xy4": true,
         "f9_51YXpxRA": true,
         "uTXqWKflQZs": true,
-        "N6HXBPLUSdc": true
+        "N6HXBPLUSdc": true,
+        "whPxqm-MJdw": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -146388,15 +146428,6 @@
     }
   },
   "instagram_cover_pending": {
-    "26IW1d3IZj8": {
-      "source_id": "instagram:DhBJFtVtixt",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958608278_2237058830558090_2905547790150014169_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MzU2MTExNDMwODc4MzIxMzE5NjU5NDAyMTE0NTYzMjk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ojEtiyhp0W4Q7kNvwEHCaK1&_nc_oc=AdqAbWxDnPsmyShUFeMyKqPEf36eJujGasHFvPMTJ3iZlTumt87vWqqg4VNEhnrOJHj6bK2ZQfgYgMKimJWDGJJN&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=MkzHhCrZxu1hpi1XbVp7bQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVesUyzHvTMY6NokWzxzOYAjhBvEmzs9yG9_viff7folg&oe=6B28A742",
-      "sha256": "eafb97fa435f99b995c84cf34caea6cdc4a3bc0f912318b81b46d39c6670bfa9",
-      "created_at": 1797445888.3700695,
-      "checks": 2,
-      "next_check": 1797448942.7583883,
-      "sending": true
-    },
     "whPxqm-MJdw": {
       "source_id": "instagram:DhBHweHNAo0",
       "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958181982_1179882131169341_7470694209164826265_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1MzU1NTI1NjgwMzcyMzgyODE0ODc5MDE3OTk0MjQyMDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=ZMJqi7PGr0MQ7kNvwFiN14w&_nc_oc=AdqueS3WT3PEhtIpVrCSwgMsmd7nRTwsWhTrNRRQzzxYxjrLR1PPksBILY5jxDXJb2o&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=mNGfkXW3u6VbP2g9jeiwyA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQX9PRXOQNX5gP2QdyNgU1lHLi0XqtPV7pRW6r2xodSMeQ&oe=6B28A934",

@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-15 → 2026-12-13
-- Tracked videos: 427
+- Tracked videos: 429
 - Queue size: 1
-- Uploads today: 27
+- Uploads today: 28
 
 ## This run at a glance
 
@@ -14,25 +14,26 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
+- Found 3 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 411 videos: The file did not pass the video quality or format checks.
+- Telegram review, 412 videos: The file did not pass the video quality or format checks.
 - Telegram review, 222 videos: Declined during Telegram review.
 
 ### Comments
-- Found 3 new comments; reviewed 3.
-- Sent 1 replies, removed 1 comments, and kept 1 without a reply.
-- 1 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 2 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- 3 still in the queue; 2 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 137 | 1207414 | 504627.0 | 1402 |
+| SHORTS | 139 | 1207414 | 504627.0 | 1402 |
 | VIDEO | 252 | 286170 | 496927.0 | 578 |
 | SUMMARY | 19 | 44255 | 158848.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -41,7 +42,7 @@
 | UNKNOWN | 1 | 3214 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 16; Shorts: 7; priority uploads: 4.
+- Regular long videos: 16; Shorts: 8; priority uploads: 4.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 7
@@ -53,11 +54,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 133 mature samples, preferred Tehran times: 17:00
 - short: 90 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 22:01 Tehran | Title style: direct | Queue factor: 1
+- Published at 22:32 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-16
-- Public uploads indexed: 381 | Awaiting classification: 12 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-16
+- Public uploads indexed: 382 | Awaiting classification: 12 | Reviewed against archive decisions: 147 | Ambiguous: 47 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 9 new
