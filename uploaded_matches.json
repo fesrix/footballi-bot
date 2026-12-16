@@ -1311,7 +1311,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1327,6 +1327,52 @@
         "format": "main",
         "source_published_at": "2026-12-16T15:15:45+00:00",
         "duration_seconds": 459.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1082642,
+      "published_at": 1797439762.0,
+      "discovered_at": 1797440490.9967337,
+      "url": "https://footballi.net/video/1082642/%D9%86%D9%88%DB%8C%D8%AF%DA%A9%DB%8C%D8%A7-%D8%AF%D8%B3%D8%AA%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2-%D9%86%DB%8C%D8%B3%D8%AA",
+      "title": "نویدکیا: دستم برای خرید بازیکنان جدید باز نیست",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | سپاهان,محرم نویدکیا,لیگ برتر ایران",
+      "source_editorial_description": "صحبت‌های محرم نویدکیا ، سرمربی سپاهان قبل از بازی با آلومینیوم",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-978d0c82-1580-42e5-81c9-c6e196a4a824.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/qNAtxnR7Hjqm9d1TwrPH6XoV72SKOsfH24HLURI8.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082642/%D9%86%D9%88%DB%8C%D8%AF%DA%A9%DB%8C%D8%A7-%D8%AF%D8%B3%D8%AA%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2-%D9%86%DB%8C%D8%B3%D8%AA",
+      "source_published_at": 1797439762.0,
+      "source_first_seen_at": 1797440490.0005426,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797440490.9971242,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 649.32,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-16T16:49:22+00:00",
+        "duration_seconds": 649.32,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -83372,8 +83418,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-16T20:32:37.699693+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-16T17:31:31.279022+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -83393,24 +83439,6 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 222,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 411,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 15,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1797439726.481212,
@@ -111624,116 +111652,89 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "4bb6fa35e5ae94ee",
+        "fixture_id": "2f8b1b161383ad9c",
         "home_team": "بعثت کرمانشاه",
         "away_team": "نفت مسجدسلیمان",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "83ad3fa3707cd5f4",
+        "fixture_id": "e51e1b88ff58c139",
         "home_team": "هوادار",
         "away_team": "نفت و گاز گچساران",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "044fbe800aa07550",
+        "fixture_id": "e99da6c3b50870f7",
         "home_team": "فولاد خوزستان ب",
         "away_team": "مس کرمان",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "28ad9eb8b54ab6e3",
+        "fixture_id": "9d29c050f74a6be0",
         "home_team": "مس رفسنجان",
         "away_team": "سایپا",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "1141d327f168bac3",
+        "fixture_id": "dfe6721d25fb3c2b",
         "home_team": "آریو اسلامشهر",
         "away_team": "شاهین بندر عامری",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "ae4c8904830016d3",
+        "fixture_id": "bbca6ad2ccbe17db",
         "home_team": "پارس جنوبی جم",
         "away_team": "نیروی زمینی",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "ce7c845bb4b9ef0b",
+        "fixture_id": "e814f8a99ad90162",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "جزیره قشم",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-16T20:31:03.192035+03:30",
+        "kickoff_at": "2026-12-16T21:01:03.143951+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+        "fetched_at": "2026-12-16T21:01:03.143951+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-16T20:31:03.192035+03:30",
+    "fetched_at": "2026-12-16T21:01:03.143951+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1082642,
-      "published_at": 1797439762.0,
-      "discovered_at": 1797440490.9967337,
-      "url": "https://footballi.net/video/1082642/%D9%86%D9%88%DB%8C%D8%AF%DA%A9%DB%8C%D8%A7-%D8%AF%D8%B3%D8%AA%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2-%D9%86%DB%8C%D8%B3%D8%AA",
-      "title": "نویدکیا: دستم برای خرید بازیکنان جدید باز نیست",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | سپاهان,محرم نویدکیا,لیگ برتر ایران",
-      "source_editorial_description": "صحبت‌های محرم نویدکیا ، سرمربی سپاهان قبل از بازی با آلومینیوم",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/16/tus-978d0c82-1580-42e5-81c9-c6e196a4a824.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/qNAtxnR7Hjqm9d1TwrPH6XoV72SKOsfH24HLURI8.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082642/%D9%86%D9%88%DB%8C%D8%AF%DA%A9%DB%8C%D8%A7-%D8%AF%D8%B3%D8%AA%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2-%D9%86%DB%8C%D8%B3%D8%AA",
-      "source_published_at": 1797439762.0,
-      "source_first_seen_at": 1797440490.0005426,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797440490.9971242,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 1082620,
       "published_at": 1797437432.0,
@@ -138983,7 +138984,7 @@
         "video_id": "N6HXBPLUSdc"
       },
       "footballi:1082642": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "5618abb3bd9cdea8906b487afe4183fc",
         "generation": 1,
@@ -138999,17 +139000,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797442256.6581361,
     "keyboard_codes": [
       "5618ABB3BD9C"
     ],
-    "receipts": {
-      "2148": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
