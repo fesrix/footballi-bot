@@ -292,3 +292,53 @@ class WebsiteLongSourceCopyTests(unittest.TestCase):
                       "تقابل سپیدار و آذر از زاویه دوربین باشگاه", "گفتگو با رئیس فدراسیون نمونه اگر فرصت باشد"):
             with self.subTest(title=title):
                 self.assertFalse(packaging._website_direct_event_prose(title))
+
+    def test_attributed_headline_retains_claim_scope_at_youtube_boundary(self):
+        cases = (
+            ("مربی نمونه: دیدار با سپیدار سخت است حتی اگر مشکلاتی داشته باشند",
+             "مربی نمونه می‌گوید دیدار با سپیدار سخت است حتی اگر مشکلاتی داشته باشند."),
+            ("سامان نمونه: از بازی بازیکنان جوان لذت بردم",
+             "سامان نمونه می‌گوید: از بازی بازیکنان جوان لذت بردم."),
+            ("فرهاد نمونه: اگر مصدومیت برطرف نشود، در مسابقه شنا شرکت نمی‌کنم",
+             "فرهاد نمونه می‌گوید: اگر مصدومیت برطرف نشود، در مسابقه شنا شرکت نمی‌کنم."),
+            ("کاوه نمونه: شاید فردا به مسابقه نرسند",
+             "کاوه نمونه می‌گوید شاید فردا به مسابقه نرسند."),
+            ("بازیکن نمونه: «هیچ قولی برای بازگشت ندادم»",
+             "بازیکن نمونه می‌گوید: «هیچ قولی برای بازگشت ندادم»."),
+        )
+        source = "https://footballi.net/video/123456/fixture"
+        promo = "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | سپیدار,ورزش"
+        for title, prose in cases:
+            for reply in (None, {"title": 0, "context": [], "prose": "بازیکنان قطعاً آماده هستند."},
+                          {"title": 0, "context": [], "prose": prose}):
+                with self.subTest(title=title, reply=reply):
+                    ok, insert, card, _, verify, _ = editorial_upload(
+                        title, "", caption=promo, reply=reply,
+                        website_fields={"url": source, "source_url": source,
+                                        "source_website_og_description": promo})
+                    self.assertTrue(ok)
+                    actual = insert.call_args.kwargs["body"]["snippet"]
+                    self.assertEqual(actual["title"], title)
+                    self.assertEqual(actual["description"].splitlines()[0], prose)
+                    self.assertTrue(actual["description"].endswith(source))
+                    self.assertEqual(verify.call_args.args[2], {k: actual[k] for k in ("title", "description", "tags")})
+                    self.assertEqual(card["status"], "published")
+
+    def test_unsafe_attributed_fragments_do_not_invent_prose_or_hold_publication(self):
+        titles = (
+            "سامان نمونه: اگر بازیکنان جوان آماده باشند",
+            "سامان نمونه: شرایط تیم مقابل اگر مشکلاتی داشته باشند",
+            "سامان نمونه: از قضاوت تیم داوری چه گفت؟",
+            "سامان نمونه: از عملکرد تیم لذت بردم اما…",
+            "او: از بازی بازیکنان جوان لذت بردم",
+            "خبر فوری: از بازی بازیکنان جوان لذت بردم",
+        )
+        for title in titles:
+            with self.subTest(title=title):
+                ok, insert, _, _, _, _ = editorial_upload(
+                    title, "", caption="با فوتبالی همراه باشید",
+                    reply={"title": 0, "context": [], "prose": "بازیکنان قطعاً آماده هستند."})
+                self.assertTrue(ok)
+                actual = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(actual["title"], title)
+                self.assertTrue(actual["description"].startswith("منبع این ویدیو، وب‌سایت فوتبالی است."))
