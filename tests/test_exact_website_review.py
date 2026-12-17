@@ -36,17 +36,52 @@ class ExactWebsiteReviewTests(unittest.TestCase):
             self.assertEqual(scrapers.exact_footballi_mp4(BeautifulSoup(page, "html.parser"), 1234), "")
 
     def test_quote_title_uses_same_id_body_to_offer_manual_review_only(self):
-        source_id = 1080271
-        url = "https://footballi.net/video/1080271/فدایی-از-یحیی-گل-محمدی-گله-دارم"
-        title = "فدایی: از یحیی گل‌محمدی گله دارم!"
-        body = "نشست خبری محمد فدایی سرمربی تیم نیروی زمینی بعد از بازی با بعثت کرمانشاه"
+        self.assert_quote_reaches_review(
+            1080271, "فدایی-از-یحیی-گل-محمدی-گله-دارم",
+            "فدایی: از یحیی گل‌محمدی گله دارم!",
+            "نشست خبری محمد فدایی سرمربی تیم نیروی زمینی بعد از بازی با بعثت کرمانشاه",
+        )
+
+    def test_navidkia_goal_recollection_reaches_review_not_upload(self):
+        self.assert_quote_reaches_review(
+            1082914, "نویدکیا-باورم-نمی-شود-که-اینقدر-بچگانه-گل-خوردیم",
+            "نویدکیا: باورم نمی‌شود که اینقدر بچگانه گل خوردیم",
+            "نشست خبری محرم نویدکیا سرمربی سپاهان بعد از بازی با آلومینیوم اراک",
+            "اختصاصی,سپاهان,محرم نویدکیا,آلومینیوم اراک,لیگ برتر ایران",
+        )
+
+    def test_goal_recollection_requires_attribution_and_verified_same_source(self):
+        candidate = {
+            "url": "https://footballi.net/video/1082914/press",
+            "source_editorial_description": "نشست خبری سرمربی بعد از بازی",
+            "exact_mp4": True,
+        }
+        for title in (
+            "سرمربی: خوشحالم که گل نزدیم اما موقعیت ساختیم",
+            "ربیعی: اگر این‌قدر راحت گل نمی‌خوردیم، بازی فرق می‌کرد",
+            "محرم نویدکیا: گل خوردیم ولی فرصت جبران داشتیم",
+        ):
+            with self.subTest(title=title):
+                variant = {**candidate, "title": title}
+                self.assertEqual(uploader.originals.admission(variant, {})[1],
+                                 "editorial_approval_missing")
+                self.assertEqual(uploader.originals.prohibited({**variant, "exact_mp4": False}),
+                                 "excluded_content")
+        for title in ("اینقدر بچگانه گل خوردیم", "نویدکیا: گل دوم را خوردیم"):
+            self.assertEqual(uploader.originals.prohibited({**candidate, "title": title}),
+                             "excluded_content")
+
+    def assert_quote_reaches_review(self, source_id, slug, title, body, keywords=None):
+        url = f"https://footballi.net/video/{source_id}/{slug}"
+        if keywords is None:
+            keywords = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
         def page(detail_id):
             data = {f"news/{source_id}/video/details": {"data": {"info": {
                 "news_id": detail_id, "source_url": PRIMARY, "body": "<p>" + body + "</p>",
             }}}}
             return (f'<meta property="og:title" content="{title}">'
                     '<meta property="og:description" content="با اپلیکیشن و سایت فوتبالی">'
-                    '<meta name="keywords" content="فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال">'
+                    f'<meta name="keywords" content="{keywords}">'
                     f'<meta property="og:video" content="{OTHER}">'
                     '<script id="footballi-state" type="application/json">'
                     + json.dumps(data) + '</script>')
@@ -57,7 +92,7 @@ class ExactWebsiteReviewTests(unittest.TestCase):
         session.get.return_value.text = page(source_id)
         now = time.time()
         key = f"footballi:{source_id}"
-        state = {"pending_queue": [], "editorial_review_migration": 2,
+        state = {"pending_queue": [], "editorial_review_migration": 3,
                  "originals_exclusions": {key: "excluded_content"},
                  "footballi_recent_publications": {str(source_id): now}}
         self.assertEqual(uploader.originals.reconsider_recent_exclusions(state, now), 1)
@@ -72,6 +107,11 @@ class ExactWebsiteReviewTests(unittest.TestCase):
         self.assertEqual(uploader.originals.editorial_review_topic(candidate), "interview")
         for changed in (
             {"title": "گل رضا به تیم حریف"},
+            {"title": title + " | گل اول سپاهان"},
+            {"title": title + " | گل رضا به تیم حریف"},
+            {"title": title + " | هایلایت"},
+            {"title": title + " + تصاویر بازی"},
+            {"source_editorial_description": "مصاحبه مربوط به ویدیوی دیگر"},
             {"source_editorial_description": body + " همراه با تصاویر مسابقه"},
             {"source_editorial_description": body + " | خلاصه بازی"},
             {"source_tags": ["خلاصه بازی"]},
@@ -100,6 +140,8 @@ class ExactWebsiteReviewTests(unittest.TestCase):
         card = state["telegram_review"]["items"][key]
         self.assertEqual(card["status"], "waiting")
         self.assertNotIn("approval", card)
+        self.assertEqual(state["pending_queue"], [])
+        self.assertNotIn(key, state["originals_exclusions"])
 
     def test_reopens_recent_review_using_only_exact_source(self):
         source = {"url": "https://footballi.net/video/1234/press", "video_id": 1234,

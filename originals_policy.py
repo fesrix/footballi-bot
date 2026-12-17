@@ -16,7 +16,7 @@ from programme_hold import blocked_programme, _text_values
 APPROVALS = Path(__file__).with_name("approved_originals.json")
 ARCHIVED_REASONS = {"excluded_content", "excluded_programme"}
 OWNER_REVIEW = object()
-EDITORIAL_REVIEW_MIGRATION = 3
+EDITORIAL_REVIEW_MIGRATION = 4
 FOOTBALLI_DEFAULT_KEYWORDS = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
 EDITORIAL_TOPICS = (
     ("fan", r"هوادار(?:ان|ی)?|تماشاگر(?:ان)?|روی سکوها|جو ورزشگاه|روی سکو"),
@@ -25,7 +25,7 @@ EDITORIAL_TOPICS = (
 )
 EXPLICIT_BROADCAST = re.compile(
     r"تصاویر پخش مسابقه|پخش کامل مسابقه|(?:حاوی|همراه با) تصاویر (?:بازی|مسابقه)|"
-    r"[|+＋]\s*(?:خلاصه (?:بازی|دیدار|مسابقه)|گل (?:اول|دوم|سوم|چهارم|پنجم))|"
+    r"[|+＋]\s*(?:خلاصه (?:بازی|دیدار|مسابقه)|گل (?:اول|دوم|سوم|چهارم|پنجم)|تصاویر (?:بازی|مسابقه))|"
     r"match footage|match broadcast|match highlights|goal clip"
 )
 CLIP_TITLE = re.compile(
@@ -36,6 +36,11 @@ CLIP_TITLE = re.compile(
 
 PRESS_DESCRIPTION = re.compile(r"^(?:ویدیو[:：]\s*)?(?:نشست خبری|کنفرانس خبری)(?!\w)")
 FLOWER_SURNAME = re.compile(r"(?<!\w)گل[\s-]*محمدی(?!\w)")
+ATTRIBUTED_TITLE = re.compile(r"^[^:：|+＋.!؟\d]{2,45}[:：]\s*(?=\S)")
+GOAL_RECOLLECTION = re.compile(
+    r"(?<!\w)گل\s+(?:می\s+)?ن?(?:خورد|زد)(?:یم|ید|ند|م|ی)?(?!\w)"
+)
+
 
 
 def source_press_conference(candidate):
@@ -149,7 +154,13 @@ def prohibited(candidate, *extra):
             # real footage indicators. Avoid treating Golmohammadi as a goal.
             title = normalize_persian(candidate.get("title") or candidate.get("source_title") or "").casefold()
             description = normalize_persian(candidate["source_editorial_description"]).casefold()
-            if (is_match_broadcast_footage(FLOWER_SURNAME.sub("گلمحمدی", title))
+            footage_title = FLOWER_SURNAME.sub("گلمحمدی", title)
+            if ATTRIBUTED_TITLE.match(footage_title):
+                # "گل خوردیم" is a statement, not a clip label. Consider this
+                # only with exact same-ID press-conference evidence above.
+                # All other clip/footage terms remain visible to the checks.
+                footage_title = GOAL_RECOLLECTION.sub(" ", footage_title)
+            if (is_match_broadcast_footage(footage_title)
                     or CLIP_TITLE.search(description)
                     or any(is_match_broadcast_footage(normalize_persian(value).casefold())
                            for value in _text_values(review_source_tags(candidate)))):
