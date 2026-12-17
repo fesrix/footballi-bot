@@ -1,4 +1,5 @@
 import hashlib
+import json
 import os
 import tempfile
 import time
@@ -145,3 +146,93 @@ class ReelRecoveryTests(unittest.TestCase):
         self.assertEqual([telegram.source_id(c) for c in candidates],["instagram:Example111"])
         self.assertEqual(set(exclusions),{"instagram:Example222","instagram:Example333","instagram:Example444"})
         client.actor.return_value.call.assert_called_once()
+
+
+class ProfileReelDownloadRecoveryTests(unittest.TestCase):
+    def test_official_profile_scan_recovers_transient_failure_through_normal_review(self):
+        with tempfile.TemporaryDirectory() as directory:
+            old_url = "https://example.invalid/old.mp4?fixture=redacted"
+            new_url = "https://example.invalid/new.mp4?fixture=redacted"
+            item = reel(mp4_url=old_url)
+            key = telegram.source_id(item)
+            raw = "  صحبت‌های مدیر تیم نمونه پس از دیدار\n#نمونه "
+            official = {"url": item["url"], "videoUrl": old_url, "ownerUsername": "footballiapp",
+                        "timestamp": datetime.now(timezone.utc).isoformat(), "caption": raw}
+            provider = Mock()
+            provider.actor.return_value.call.return_value = {"defaultDatasetId": "fixture"}
+            provider.dataset.return_value.iterate_items.return_value = [official]
+            reviewer = Mock()
+            reviewer.send_card.return_value = True
+            state = {"pending_queue": [], "originals_waiting": [], "seen_mp4s": [],
+                     "telegram_review": {"items": {}}, "last_run": {"media_retries": {}}}
+            checked = []
+
+            def download(url, **kwargs):
+                if url == old_url:
+                    raise scrapers.requests.ConnectionError("private query or token")
+                self.assertEqual(url, new_url)
+                response = Mock()
+                response.__enter__ = Mock(return_value=response)
+                response.__exit__ = Mock(return_value=False)
+                response.iter_content.return_value = [b"a" * 4096]
+                return response
+
+            def checkpoint(current, _save):
+                checked.append((current["originals_waiting"][0].get("instagram_review_media_refresh_attempted"),
+                                key in current["telegram_review"]["items"]))
+
+            with patch.dict(os.environ, {"APIFY_TOKEN": "fixture", "FOOTBALLI_ORIGINALS_ONLY": "true",
+                                        "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false"}), \
+                 patch("apify_client.ApifyClient.with_custom_http_client",return_value=provider), \
+                 patch.object(uploader.media_utils.requests, "get", side_effect=download), \
+                 patch.object(uploader, "get_exact_video_dimensions", return_value=(1080,1920,30)), \
+                 patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None,-4)), \
+                 patch.object(policy, "audit_with_ai", return_value="ai_unavailable"), \
+                 patch.object(uploader, "save_state"), patch.object(telegram, "checkpoint", side_effect=checkpoint):
+                candidates = scrapers.fetch_instagram_reels(state, originals_review=True)
+                self.assertEqual(len(candidates), 1)
+                policy.repartition_queue(state, candidates, approvals={})
+                candidate = state["originals_waiting"][0]
+                uploader.propose_telegram_reviews(reviewer, state, directory, time.monotonic()+400)
+                self.assertEqual(candidate["download_failures"], 1)
+                self.assertEqual(provider.actor.return_value.call.call_count, 1)
+                self.assertFalse(state["telegram_review"]["items"])
+                # A normal later run reloads the pending candidate; no new profile discovery is needed.
+                state = json.loads(json.dumps(state))
+                candidate = state["originals_waiting"][0]
+                candidate["next_media_attempt"] = 0
+                state["instagram_discovery"] = {"provider_block": True, "retry_at": time.time()+3600}
+                uploader.propose_telegram_reviews(reviewer, state, directory, time.monotonic()+400)
+                self.assertEqual(candidate["download_failures"], 2)
+                self.assertNotIn("instagram_review_media_refresh_attempted", candidate)
+                self.assertEqual(provider.actor.return_value.call.call_count, 1)
+                state["instagram_discovery"]["retry_at"] = 0
+                candidate["next_media_attempt"] = 0
+                provider.dataset.return_value.iterate_items.return_value = [{**official, "videoUrl": new_url}]
+                uploader.propose_telegram_reviews(reviewer, state, directory, time.monotonic()+400)
+                self.assertEqual(provider.actor.return_value.call.call_count, 2)
+                request = provider.actor.return_value.call.call_args.kwargs["run_input"]
+                self.assertEqual(request, {"username":[item["url"]], "resultsLimit":1})
+                self.assertEqual(checked, [(True, False), (True, True)])
+                self.assertEqual(candidate["mp4_url"], new_url)
+                self.assertEqual(candidate["instagram_raw_caption"], raw)
+                self.assertEqual(state["telegram_review"]["items"][key]["status"], "waiting")
+                self.assertEqual(state["telegram_review"]["items"][key]["sha256"], hashlib.sha256(b"a"*4096).hexdigest())
+                self.assertEqual(telegram.approvals_for(state), {})
+                reviewer.send_card.assert_called_once()
+
+    def test_protected_or_unknown_failure_does_not_trigger_provider_lookup(self):
+        item = reel(download_failures=1)
+        for error, eligible in (
+            (scrapers.requests.HTTPError(response=Mock(status_code=403, headers={})), False),
+            (scrapers.requests.HTTPError(response=Mock(status_code=429, headers={})), False),
+            (scrapers.requests.exceptions.SSLError("redacted"), False),
+            (scrapers.requests.Timeout("redacted"), True),
+        ):
+            with self.subTest(error=type(error).__name__):
+                reason, refreshable = uploader.media_utils.download_failure_reason(error)
+                self.assertEqual(refreshable, eligible)
+                self.assertNotIn("redacted", reason)
+        item["instagram_review_media_refresh_attempted"] = True
+        with patch.dict(os.environ, {"APIFY_TOKEN": "fixture"}):
+            self.assertFalse(uploader.can_refresh_review_reel_media(item, {}, time.time()))
