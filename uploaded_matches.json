@@ -86805,7 +86805,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "صحبت‌های اوزجان بیزاتی، مربی استقلال در نشست خبری پیش از دیدار با فجرسپاسی",
       "priority_summary": false,
@@ -86834,7 +86834,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T11:01:33.061739+00:00",
+    "finished_at": "2026-12-17T14:32:27.547942+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -86871,6 +86871,14 @@
         "quality_or_format_rejected": 427,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797505307.29648,
@@ -115413,20 +115421,36 @@
         "reviewed_at": 1797498157,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxAKNbqy8VmVw49FwF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "fba037695f9d42ee23be4b63a5ec614a28819573c737b9a7f5e0a3cfff7659bd",
+        "reviewed_at": 1797505353,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwajsepaFdrLU-KzHB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e5f9ce64e697a41566e1349e728bc374f7959804fa3f8abcfa7d9382ab8e4b14",
+        "reviewed_at": 1797505353,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 52,
+      "read": 60,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -115438,16 +115462,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 52,
+      "read_units": 60,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VVNUTk9WRVYzVG5wSmVVNTZSWE5OVkdNMVRucEZOVTFxWXpGTlZFRXpUV3BKTTAxVGQybFdWMlEyV0RGc2VsZFVhM2xhZVRBelRrVmFSbGR1UmpST1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1psZFlUbHBQVkVwdVRGUmpNRkpyVm1GaldHY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998613,
+  "last_successful_run_slot": 998614,
   "footballi_recent_publications": {
     "1082779": 1797505290.2569475,
     "1082776": 1797505290.2569475,
@@ -145453,7 +145477,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 14
+      "classified_attempts": 15
     },
     "weekly": {
       "since": "2026-12-14",
@@ -145463,9 +145487,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-17",
-      "status": "ready",
-      "scanned": 384,
-      "unclassified": 0,
+      "status": "invalid_classifications",
+      "scanned": 385,
+      "unclassified": 1,
       "ambiguous": 54,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -150421,6 +150445,14 @@
           ],
           "topic": "press"
         }
+      },
+      "2gSLFPRFUaQ": {
+        "title": "صحبت‌های اوزجان بیزاتی، مربی استقلال در نشست خبری پیش از دیدار با فجرسپاسی",
+        "published_at": "2026-12-17T11:02:11Z",
+        "generation": 3,
+        "signature": "e3c20e624f78da3597062d42e9200ed8d522091504873f413977b0e0baa851ce",
+        "checked_day": "2026-12-17",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -150816,15 +150848,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "2gSLFPRFUaQ": {
-      "source_id": "instagram:DhC5-ViNmL-",
-      "url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/958217958_1144515945050053_3058807478047921760_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NDA1NzU4Njk2ODEyNjIwNjEwMjUxMDk0NjQwMDA1NzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=U10cp8xooywQ7kNvwH9rQr3&_nc_oc=AdrEVoe4IxlnZRZdH5C6zgBbxW8QLYEOyomNC008UsGvUgXHWf3i5ZkeSNELEG4N1igM__0u9V1eSBK7RhMTpSS-&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=haOp6WBf7rozGv4SBFBV_Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUx2e1D3pFEBfYeO4htUXzBtrTKTY04KGMD1wATELZoig&oe=6B2983B3",
-      "sha256": "f2da95d3b2275e02cbef9b200efe5efa755d217d058290ce803303334fe8945d",
-      "created_at": 1797505307.2964745,
-      "checks": 1,
-      "next_check": 1797506541.6642268,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
