@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-16 → 2026-12-14
-- Tracked videos: 454
+- Tracked videos: 455
 - Queue size: 1
 - Uploads today: 25
 
@@ -14,18 +14,19 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 5 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 4 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 451 videos: The file did not pass the video quality or format checks.
-- Telegram review, 232 videos: Declined during Telegram review.
+- Telegram review, 236 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 1 comments, and kept 4 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +34,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 151 | 1251780 | 529188.0 | 1450 |
-| VIDEO | 265 | 292019 | 502975.0 | 583 |
+| VIDEO | 266 | 292019 | 502975.0 | 583 |
 | SUMMARY | 19 | 44312 | 159055.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 10 | 4888 | 11706.0 | 12 |
@@ -42,12 +43,6 @@
 
 ## Uploads today
 - Regular long videos: 13; Shorts: 11; priority uploads: 1.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open XVQCWwhy_wI in Studio](https://studio.youtube.com/video/XVQCWwhy_wI/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 3
@@ -59,7 +54,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 158 mature samples, preferred Tehran times: 17:00
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 23:02 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-17

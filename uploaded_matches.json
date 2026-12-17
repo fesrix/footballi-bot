@@ -1369,7 +1369,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 75,
+      "attempt_count": 76,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -3977,7 +3977,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082964,
+  "max_seen_video_id": 1082969,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -88173,13 +88173,15 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T23:03:40.764514+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-17T23:33:42.610458+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -88193,23 +88195,14 @@
     },
     "learning": {
       "revision": "8265e1789aa19769",
-      "changes": [],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "23:02"
+      "changes": []
     },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "XVQCWwhy_wI"
-    ],
     "telegram_proposals": {
-      "sent": 4,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 232,
-        "editorial_approval_missing": 10,
+        "telegram_rejected": 236,
+        "editorial_approval_missing": 7,
         "quality_or_format_rejected": 451,
         "missing_audio": 7
       }
@@ -117131,22 +117124,30 @@
         "reviewed_at": 1797536030,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzmN-nBkTlOW9xt_lh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d101125046a0d6b8c0e9024fd5bd9ff5663d353f84bf06689af2847577247dc5",
+        "reviewed_at": 1797537828,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 285,
+      "read": 293,
       "write": 550,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -117156,17 +117157,19 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 285,
+      "read_units": 293,
       "write_units": 550,
       "moderation_write_units": 550
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5VVZUQk9lbU14VGtSQmVVNTZRWE5OVkdNMVRtcHJOVTVVVVROT2VsVXdUVVJKTTAxRGQybFdWMlEyVmtWS1RscFZNVmxYV0ZwT1VsZEtjbE5yYUVOUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZWRnJNV3hVVm1oYVpHc3hSbGx0ZEV0VFJVcERUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1cVVURk5WRWt4VDBSVk1FNTZZM05OVkdNMVRtcG5NazVFVlhoTmFsVTBUbFJSTTA1NWQybFdWMlF6Vld4dk5XTkVVazVZTUU1SlRtNWpkRlZ1Vm10YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1UxZHFiSGRPUlRGbVVUQm5NbVI1TVZOa1YxSnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998631,
+  "last_successful_run_slot": 998632,
   "footballi_recent_publications": {
+    "1082969": 1797537706.8096073,
+    "1082967": 1797537706.8096073,
     "1082964": 1797535912.9714797,
     "1082963": 1797535912.9714797,
     "1082962": 1797535912.9714797,
@@ -117264,52 +117267,79 @@
     "1082726": 1797462071.544568,
     "1082724": 1797462071.544568,
     "1082721": 1797460273.1778827,
-    "1082719": 1797460273.1778827,
-    "1082717": 1797460273.1778827,
-    "1082715": 1797458499.3630362
+    "1082719": 1797460273.1778827
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "896d0fccb812d249",
+        "fixture_id": "4e5146d1e26bed56",
         "home_team": "شمس آذر قزوین",
         "away_team": "مس شهر بابک",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T23:01:17.620979+03:30",
+        "kickoff_at": "2026-12-17T23:31:16.432228+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T23:01:17.620979+03:30",
+        "fetched_at": "2026-12-17T23:31:16.432228+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "5241c42b4ff942aa",
+        "fixture_id": "6fdce4e35a45cfd8",
         "home_team": "تراکتور",
         "away_team": "نساجی مازندران",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T23:01:17.620979+03:30",
+        "kickoff_at": "2026-12-17T23:31:16.432228+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T23:01:17.620979+03:30",
+        "fetched_at": "2026-12-17T23:31:16.432228+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "52e8646e82549158",
+        "fixture_id": "e7d6c298a3f4d547",
         "home_team": "سپاهان",
         "away_team": "آلومینیوم اراک",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T23:01:17.620979+03:30",
+        "kickoff_at": "2026-12-17T23:31:16.432228+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T23:01:17.620979+03:30",
+        "fetched_at": "2026-12-17T23:31:16.432228+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-17T23:01:17.620979+03:30",
+    "fetched_at": "2026-12-17T23:31:16.432228+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082967,
+      "published_at": 1797536112.0,
+      "discovered_at": 1797537707.9924374,
+      "url": "https://footballi.net/video/1082967/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-26-%D8%A2%D8%B0%D8%B1",
+      "title": "عملکرد لژیونرها در هفته اخیر (26 آذر)",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | سردار آزمون,مهدی طارمی,لژیونر,فوتبال 120",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-b404885f-73c5-4747-9645-16692aa49dc0.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Dyfn2WOROgOL0wdzPtleUh9z8hLDlzIh7MNmanWJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082967/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-26-%D8%A2%D8%B0%D8%B1",
+      "source_published_at": 1797536112.0,
+      "source_first_seen_at": 1797537706.8096073,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797537707.992605,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797539020.890521
+    },
     {
       "video_id": 1082964,
       "published_at": 1797535844.0,
@@ -117335,7 +117365,7 @@
       "discovery_timestamp": 1797535913.25128,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082963,
@@ -117362,7 +117392,7 @@
       "discovery_timestamp": 1797535913.9731336,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082962,
@@ -117389,7 +117419,7 @@
       "discovery_timestamp": 1797535915.6813157,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082961,
@@ -117416,7 +117446,7 @@
       "discovery_timestamp": 1797535915.9586697,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082948,
@@ -146836,8 +146866,7 @@
         "card": "پیشنهاد انتشار\nرافینیا ستاره بارسلونا؛ رهبری، سرعت، انضباط و استمرار\nhttps://footballi.net/video/1082964/%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA%D8%8C-%D8%A7%D9%86%D8%B6%D8%A8%D8%A7%D8%B7-%D9%88-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797535844.0\nویدیوی اصلی | 312 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2298,
         "decided_at": "2026-12-17T20:01:09.850629+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1082963": {
         "status": "rejected",
@@ -146849,8 +146878,7 @@
         "card": "پیشنهاد انتشار\nخارج از دید (26 آذر)\nhttps://footballi.net/video/1082963/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-26-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797535695.0\nویدیوی اصلی | 355 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2299,
         "decided_at": "2026-12-17T20:01:09.850563+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1082962": {
         "status": "rejected",
@@ -146862,8 +146890,7 @@
         "card": "پیشنهاد انتشار\nدرباره بوسمن؛ فردی که دنیای فوتبال را تغییر داد\nhttps://footballi.net/video/1082962/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D9%88%D8%B3%D9%85%D9%86-%D9%81%D8%B1%D8%AF%DB%8C-%DA%A9%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B1%D8%A7-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797535481.0\nویدیوی اصلی | 365 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2300,
         "decided_at": "2026-12-17T20:01:09.850460+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1082961": {
         "status": "rejected",
@@ -146875,26 +146902,14 @@
         "card": "پیشنهاد انتشار\nداستان یک بازی؛ لاتزیو 2-1 رم\nhttps://footballi.net/video/1082961/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%D8%A7%D8%AA%D8%B2%DB%8C%D9%88-2-1-%D8%B1%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797535296.0\nویدیوی اصلی | 458 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2301,
         "decided_at": "2026-12-17T20:01:09.850375+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797537669.8506403,
-    "keyboard_codes": [
-      "544A536C791D",
-      "EC7A2194E6BA",
-      "09FD7CBE2305",
-      "60587CF9C795"
-    ],
-    "receipts": {
-      "2303": "رد شد.",
-      "2304": "رد شد.",
-      "2305": "رد شد.",
-      "2306": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -148712,7 +148727,8 @@
     "footballi:1082956": "excluded_content",
     "footballi:1082955": "excluded_content",
     "footballi:1082953": "excluded_content",
-    "footballi:1082959": "excluded_content"
+    "footballi:1082959": "excluded_content",
+    "footballi:1082969": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
