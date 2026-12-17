@@ -11,12 +11,32 @@ on:
     - cron: '43 */6 * * *'
 
 concurrency:
-  group: footballi-bot-runner
+  group: footballi-archive-playlists
   cancel-in-progress: false
 
 jobs:
-  archive:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'report' || vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'maintain')
+  report:
+    if: github.ref == 'refs/heads/main' && (inputs.mode == 'report' || github.event_name == 'schedule' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'report')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install --quiet --disable-pip-version-check -r requirements.txt
+      - name: Report archive playlists
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: timeout --kill-after=5s 180s python -u archive_playlist_worker.py --mode report --remote-checkpoint
+
+  apply:
+    if: github.ref == 'refs/heads/main' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES == 'true' && (inputs.mode == 'manifest' || inputs.mode == 'maintain' || github.event_name == 'schedule' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'maintain')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -30,7 +50,7 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install --quiet --disable-pip-version-check -r requirements.txt
-      - name: Review archive playlists
+      - name: Apply archive playlists
         env:
           ARCHIVE_MODE: ${{ inputs.mode || vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE }}
           FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES: ${{ vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES }}

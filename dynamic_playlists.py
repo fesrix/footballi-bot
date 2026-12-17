@@ -65,6 +65,39 @@ def contains(text, phrase):
     return f" {norm(phrase)} " in f" {text} "
 
 
+def archive_similar_title(key, title):
+    signals = {"abadan": ("صنعت نفت", "نفت آبادان"),
+               "memories": ("خاطرات", "چهره های فوتبال")}
+    return any(contains(norm(title), phrase) for phrase in signals.get(key, ()))
+
+
+def exclude_archive_destinations(dynamic, playlists, additions, candidates, save):
+    """Keep legacy smart writes on topics outside the archive manifest."""
+    path = Path(__file__).with_name("approved_archive_playlists.json")
+    manifest = json.loads(path.read_text(encoding="utf-8"))
+    titles = {norm(row["title"]) for row in manifest.values()}
+    reserved = {row["id"] for row in manifest.values() if "id" in row}
+    reserved.update(row["id"] for row in playlists if norm(row["snippet"]["title"]) in titles)
+
+    def reserved_title(title):
+        return norm(title) in titles or any(archive_similar_title(key, title) for key in manifest)
+
+    for playlist_id in reserved:
+        additions.pop(playlist_id, None)
+    # Report legacy near-title candidates, but exclude them from creation.
+    for row in candidates:
+        if reserved_title(row["title"]):
+            row.update(required=0, reason="managed_by_archive")
+    pending = dynamic.get("pending")
+    if pending:
+        group = tuple(pending["group"])
+        marker_ids = {row["id"] for row in playlists if row["snippet"].get("description") == marker(group)}
+        if pending.get("id") in reserved or marker_ids & reserved or reserved_title(definition(group)[0]):
+            parked = dynamic.setdefault("archive_reserved_pending", {})
+            parked[marker(group)] = dynamic.pop("pending")
+            save()
+
+
 def club_aliases():
     extra = ("فرد البرز", "نیروی زمینی", "چوکا تالش", "شاهین بندر عامری", "فولاد هرمزگان")
     clubs = {club: (club, *ALIASES.get(club, ())) for club in (*IRANIAN_DOMESTIC_CLUBS, *extra)}
@@ -770,6 +803,8 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
                 summary["archive_analytics"] = f"deferred ({type(exc).__name__})"
         archive_hits = set(archive_evidence.get("ids", [])) if archive_evidence.get("day") == date_key else set()
         groups, additions, candidates = proposed_changes(state, dynamic, playlists, today, archive_hits)
+        if auto and os.getenv("FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES") == "true":
+            exclude_archive_destinations(dynamic, playlists, additions, candidates, save)
         summary.update(proposed=[{**{key: value for key, value in row.items() if key != "group"},
                                   "examples": sorted(groups[row["group"]])[:3]}
                                  for row in candidates[:8]],

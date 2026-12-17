@@ -3,7 +3,6 @@ import argparse
 import hashlib
 import json
 import os
-import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path
@@ -13,10 +12,12 @@ from httplib2 import HttpLib2Error
 
 import dynamic_playlists as classifier
 from source_packaging import contains_source_instruction
+from archive_playlist_state import GitArchiveState
 
 
 MANIFEST = Path(__file__).with_name("approved_archive_playlists.json")
 PROGRESS = Path("archive_playlist_progress.json")
+LEGACY_STATE = Path("uploaded_matches.json")
 READ_CAP = 48
 WRITE_CAP = 3
 PAGE_SIZE = 20
@@ -43,10 +44,7 @@ def resolve_target(key, spec, inventory):
         return matches[0]["id"], "existing"
     if matches or "id" in spec:
         return None, "review: missing, ambiguous or non-public target"
-    near_signals = {"abadan": ("صنعت نفت", "نفت آبادان"),
-                    "memories": ("خاطرات", "چهره های فوتبال")}
-    if any(classifier.contains(classifier.norm(row["snippet"]["title"]), phrase)
-           for row in inventory for phrase in near_signals.get(key, ())):
+    if any(classifier.archive_similar_title(key, row["snippet"]["title"]) for row in inventory):
         return None, "review: similar playlist exists"
     return None, "approved_creation"
 
@@ -72,12 +70,17 @@ def topic_evidence(title):
 
 
 class Worker:
-    def __init__(self, youtube, state, persist, mode, manifest):
-        self.youtube, self.state, self.persist, self.mode = youtube, state, persist, mode
+    def __init__(self, youtube, state, persist, mode, manifest, *, legacy_ids=()):
+        self.youtube, self.state, self.mode = youtube, state, mode
+        self.persist = persist if mode != "report" else lambda _: None
         self.manifest = manifest
+        self.legacy_ids = set(legacy_ids)
+        self.legacy_titles = {classifier.norm(title) for spec in classifier.PLAYLIST_DEFINITIONS.values()
+                              for title in (spec["title"], *spec.get("legacy_titles", ()))}
+        self.rejected_playlists = set()
         self.reads = self.writes = 0
         self.summary = {"mode": mode, "targets": {}, "missing": [], "review": [], "added": 0}
-        self.ai_enabled = bool(os.getenv("GEMINI_API_KEY") or os.getenv("ARVAN_API_KEY"))
+        self.ai_enabled = mode != "report" and bool(os.getenv("GEMINI_API_KEY") or os.getenv("ARVAN_API_KEY"))
 
     def read(self, request):
         if self.reads >= READ_CAP:
@@ -127,12 +130,27 @@ class Worker:
 
     def write(self, intent, request):
         if self.mode == "report" or self.writes >= WRITE_CAP:
-            return False
+            return None
         self.state["pending_write"] = intent
         self.persist(self.state)
         self.writes += 1
         try:
             result = request.execute(num_retries=0)
+        except HttpError as exc:
+            status = exc.resp.status
+            reason = classifier.youtube_error_reason(exc)
+            definitive = intent["kind"] == "insert" and (status, reason) in {
+                (404, "videoNotFound"), (404, "playlistNotFound"),
+                (400, "playlistOperationUnsupported"), (400, "videoAlreadyInAnotherSeriesPlaylist"),
+            }
+            if definitive:
+                self.state.pop("pending_write")
+                self.persist(self.state)
+                self.summary["review"].append([intent["playlist"], intent["video"], reason])
+                if reason in {"playlistNotFound", "playlistOperationUnsupported"}:
+                    self.rejected_playlists.add(intent["playlist"])
+                return False
+            result = None
         except DATA_ERRORS:
             result = None
         if not isinstance(result, dict) or not result.get("id"):
@@ -150,6 +168,8 @@ class Worker:
         targets = {}
         for key, spec in self.manifest.items():
             playlist, status = resolve_target(key, spec, inventory)
+            if playlist in self.legacy_ids or classifier.norm(spec["title"]) in self.legacy_titles:
+                playlist, status = None, "review: owned by the existing upload playlist route"
             self.summary["targets"][key] = status
             if playlist:
                 targets[key] = playlist
@@ -162,18 +182,30 @@ class Worker:
                 self.summary["review"].append([key, video, "target unavailable"])
                 continue
             playlist = targets[key]
-            if [key, video] in self.summary["missing"] or self.present(playlist, video):
+            if playlist in self.rejected_playlists or [key, video] in self.summary["missing"]:
+                continue
+            try:
+                if self.present(playlist, video):
+                    continue
+            except HttpError as exc:
+                reason = classifier.youtube_error_reason(exc)
+                if exc.resp.status != 404 or reason not in {"playlistNotFound", "videoNotFound"}:
+                    raise
+                self.summary["review"].append([key, video, reason])
+                if reason == "playlistNotFound":
+                    self.rejected_playlists.add(playlist)
                 continue
             self.summary["missing"].append([key, video])
             if self.mode == "report":
                 continue
-            if not self.write({"kind": "insert", "playlist": playlist, "video": video},
-                              self.youtube.playlistItems().insert(part="snippet", body={"snippet": {
-                                  "playlistId": playlist,
-                                  "resourceId": {"kind": "youtube#video", "videoId": video}}})):
+            result = self.write({"kind": "insert", "playlist": playlist, "video": video},
+                                self.youtube.playlistItems().insert(part="snippet", body={"snippet": {
+                                    "playlistId": playlist,
+                                    "resourceId": {"kind": "youtube#video", "videoId": video}}}))
+            if result is None:
                 complete = False
                 break
-            self.summary["added"] += 1
+            self.summary["added"] += int(result)
         return complete
 
     def seed(self, targets):
@@ -285,24 +317,6 @@ class Worker:
         return self.summary
 
 
-def checkpoint(path, state, remote):
-    previous = path.read_text(encoding="utf-8") if path.exists() else ""
-    data = json.dumps(state, ensure_ascii=False, indent=2) + "\n"
-    if data != previous:
-        temp = path.with_suffix(".tmp")
-        temp.write_text(data, encoding="utf-8")
-        temp.replace(path)
-    if remote:
-        subprocess.run(["git", "add", "--", str(path)], check=True, timeout=10)
-        result = subprocess.run(["git", "diff", "--cached", "--quiet", "--", str(path)], timeout=10)
-        if result.returncode == 1:
-            subprocess.run(["git", "commit", "-m", "Checkpoint archive playlist worker [skip ci]", "--", str(path)],
-                           check=True, timeout=15)
-            subprocess.run(["git", "push", "origin", "HEAD:main"], check=True, timeout=25)
-        elif result.returncode:
-            raise RuntimeError("Could not inspect archive checkpoint")
-
-
 def main(argv=None):
     from footballi_uploader import get_youtube_client
 
@@ -312,12 +326,19 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.mode != "report" and os.getenv("FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES") != "true":
         parser.error("Playlist writes require FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES=true.")
-    state = json.loads(PROGRESS.read_text(encoding="utf-8")) if PROGRESS.exists() else {}
-    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    summary = Worker(get_youtube_client(), state,
-                     lambda value: checkpoint(PROGRESS, value, args.remote_checkpoint),
-                     args.mode, manifest).run()
-    print(json.dumps(summary, ensure_ascii=False))
+    if args.mode != "report" and not args.remote_checkpoint:
+        parser.error("Playlist writes require the isolated remote checkpoint.")
+    try:
+        store = GitArchiveState() if args.remote_checkpoint else None
+        state = store.data if store else (json.loads(PROGRESS.read_text(encoding="utf-8")) if PROGRESS.exists() else {})
+        manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        legacy = json.loads(LEGACY_STATE.read_text(encoding="utf-8")) if LEGACY_STATE.exists() else {}
+        summary = Worker(get_youtube_client(), state,
+                         store.save if store else lambda _: None,
+                         args.mode, manifest, legacy_ids=legacy.get("playlists", {}).values()).run()
+        print(json.dumps(summary, ensure_ascii=False))
+    except (RuntimeError, subprocess.SubprocessError) as exc:
+        raise SystemExit(f"Archive workflow stopped ({type(exc).__name__}).") from None
 
 
 if __name__ == "__main__":

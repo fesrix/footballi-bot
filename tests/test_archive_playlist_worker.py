@@ -3,11 +3,15 @@ import io
 import json
 import os
 import tempfile
+import subprocess
 import unittest
 from pathlib import Path
 from unittest.mock import Mock, patch
 
+from googleapiclient.errors import HttpError
+
 import archive_playlist_worker as worker
+import archive_playlist_state as checkpoints
 import footballi_uploader as uploader
 
 
@@ -46,17 +50,23 @@ class ArchiveWorkerTests(unittest.TestCase):
     def execute(self, service, *, mode="manifest", state=None, manifest=SPEC):
         return worker.Worker(service, {} if state is None else state, Mock(), mode, manifest).run()
 
-    def test_cli_report_is_read_only_and_persists_cursor(self):
+    def test_cli_report_uses_remote_checkpoint_without_saving_or_model_calls(self):
         playlist = record("playlist", SPEC["abadan"]["title"])
         video = record(SOURCE, "مصاحبه با مربی صنعت نفت آبادان")
         service = api(playlists=[playlist], videos=[video], archive=[SOURCE])
         with tempfile.TemporaryDirectory() as tmp, \
              patch.object(worker, "PROGRESS", Path(tmp) / "state.json"), \
+             patch.object(worker, "LEGACY_STATE", Path(tmp) / "missing-legacy.json"), \
              patch.object(worker, "MANIFEST", Path(tmp) / "manifest.json"), \
-             patch.object(uploader, "get_youtube_client", return_value=service), contextlib.redirect_stdout(io.StringIO()):
+             patch.object(uploader, "get_youtube_client", return_value=service), \
+             patch.object(worker, "GitArchiveState", return_value=Mock(data={})), \
+             patch.dict(os.environ, {"GEMINI_API_KEY": "fixture"}), \
+             patch.object(worker.classifier, "request_classification") as classify, contextlib.redirect_stdout(io.StringIO()):
             worker.MANIFEST.write_text(json.dumps(SPEC))
-            worker.main([])
-            self.assertEqual(json.loads(worker.PROGRESS.read_text())["report_cursor"], "page2")
+            worker.main(["--remote-checkpoint"])
+            self.assertFalse(worker.PROGRESS.exists())
+            worker.GitArchiveState.return_value.save.assert_not_called()
+            classify.assert_not_called()
         service.playlists.return_value.insert.assert_not_called()
         service.playlistItems.return_value.insert.assert_not_called()
 
@@ -118,15 +128,16 @@ class ArchiveWorkerTests(unittest.TestCase):
         valid = {"clubs": ["صنعت نفت"], "topic": "interview", "evidence": "مصاحبه با مربی صنعت نفت آبادان"}
         with patch.dict(os.environ, {"GEMINI_API_KEY": "fixture"}), \
              patch.object(worker.classifier, "request_classification", return_value={SOURCE: valid}) as classify:
-            result = self.execute(service, mode="report", state=state)
-            self.assertEqual(result["missing"], [["abadan", SOURCE]])
+            owned = {SOURCE: record(SOURCE, title), OTHER: record(OTHER, "نتیجه مسابقه دوستانه")}
+            runner = worker.Worker(service, state, Mock(), "maintain", SPEC)
+            self.assertEqual(runner.classifications(owned, {"abadan": "playlist"}), [("abadan", SOURCE)])
             self.assertTrue(state["classification"][SOURCE]["abadan"])
-            self.execute(service, mode="report", state=state)
+            runner.classifications(owned, {"abadan": "playlist"})
             classify.assert_called_once()
             self.assertEqual(classify.call_args.kwargs, {"max_calls": 1, "token_limit": 600})
             classify.return_value = {SOURCE: {**valid, "evidence": "invented"}}
-            self.assertFalse(self.execute(service, mode="report", state={})["proposed"])
-            self.assertEqual(self.execute(service, mode="maintain", state={})["missing"], [])
+            fresh = worker.Worker(service, {}, Mock(), "maintain", SPEC)
+            self.assertEqual(fresh.classifications(owned, {"abadan": "playlist"}), [])
         service.playlists.return_value.insert.assert_not_called()
         service.playlistItems.return_value.insert.assert_not_called()
 
@@ -163,16 +174,70 @@ class ArchiveWorkerTests(unittest.TestCase):
             return {"id": "inserted"}
 
         service.playlistItems.return_value.insert.return_value.execute.side_effect = insert
+        store = Mock(data={})
+        store.save.side_effect = lambda state: worker.PROGRESS.write_text(json.dumps(state))
         with tempfile.TemporaryDirectory() as tmp, \
              patch.object(worker, "PROGRESS", Path(tmp) / "state.json"), \
+             patch.object(worker, "LEGACY_STATE", Path(tmp) / "missing-legacy.json"), \
              patch.object(worker, "MANIFEST", Path(tmp) / "manifest.json"), \
              patch.dict(os.environ, {"FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES": "true"}), \
+             patch.object(worker, "GitArchiveState", return_value=store), \
              patch.object(uploader, "get_youtube_client", return_value=service), contextlib.redirect_stdout(io.StringIO()):
             worker.MANIFEST.write_text(json.dumps(SPEC))
-            worker.main(["--mode", "manifest"])
+            worker.main(["--mode", "manifest", "--remote-checkpoint"])
             self.assertNotIn("pending_write", json.loads(worker.PROGRESS.read_text()))
         service.playlistItems.return_value.insert.assert_called_once()
         service = api(videos=[video], archive=[SOURCE])
         self.execute(service, mode="maintain")
         service.playlists.return_value.insert.assert_not_called()
         service.playlistItems.return_value.insert.assert_not_called()
+
+
+    def test_definitive_missing_video_clears_intent_and_continues(self):
+        spec = {"abadan": {**SPEC["abadan"], "videos": [SOURCE, OTHER]}}
+        service = api(playlists=[record("playlist", SPEC["abadan"]["title"])],
+                      videos=[record(i, "مصاحبه صنعت نفت") for i in (SOURCE, OTHER)])
+        missing = HttpError(Mock(status=404, reason="not found"),
+                            b'{"error":{"errors":[{"reason":"videoNotFound"}]}}')
+        service.playlistItems.return_value.insert.return_value.execute.side_effect = [
+            missing, {"id": "inserted"}]
+        state = {}
+        result = self.execute(service, state=state, manifest=spec)
+        self.assertEqual(result["added"], 1)
+        self.assertEqual(result["review"], [["playlist", SOURCE, "videoNotFound"]])
+        self.assertNotIn("pending_write", state)
+
+    def test_static_owner_overlap_is_reported_and_unrelated_legacy_routing_survives(self):
+        target = record("playlist", SPEC["abadan"]["title"])
+        service = api(playlists=[target], videos=[record(SOURCE, "مصاحبه صنعت نفت")])
+        result = worker.Worker(service, {}, Mock(), "manifest", SPEC, legacy_ids=["playlist"]).run()
+        self.assertIn("existing upload playlist", result["targets"]["abadan"])
+        service.playlistItems.return_value.insert.assert_not_called()
+        additions = {"playlist": {"ids": {SOURCE}}, "other-playlist": {"ids": {OTHER}}}
+        candidates = [{"title": "باشگاه صنعت نفت آبادان", "required": 4},
+                      {"title": "گفتگوهای والیبال", "required": 4}]
+        worker.classifier.exclude_archive_destinations({}, [target], additions, candidates, Mock())
+        self.assertEqual(list(additions), ["other-playlist"])
+        self.assertEqual([c["required"] for c in candidates], [0, 4])
+
+    def test_state_head_uses_lease_and_never_changes_main(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo, remote = Path(tmp) / "repo", Path(tmp) / "remote.git"
+            subprocess.run(["git", "init", "--bare", "-q", str(remote)], check=True)
+            subprocess.run(["git", "init", "-q", str(repo)], check=True)
+            def git(*args, **kwargs):
+                return subprocess.run(["git", "-C", str(repo), *args], check=True,
+                                      capture_output=True, text=True, **kwargs).stdout.strip()
+            git("config", "user.name", "fixture")
+            git("config", "user.email", "fixture@example.invalid")
+            git("remote", "add", "origin", str(remote))
+            with patch.object(checkpoints, "git", side_effect=lambda *args, data=None: git(*args, input=data)):
+                first = checkpoints.GitArchiveState()
+                stale = checkpoints.GitArchiveState()
+                first.save({"pending_write": {"kind": "insert", "video": SOURCE, "playlist": "playlist"}})
+                self.assertTrue(checkpoints.GitArchiveState().data["pending_write"])
+                with self.assertRaises(subprocess.CalledProcessError):
+                    stale.save({"cursor": "stale"})
+                first.save({"cursor": "done"})
+                self.assertEqual(checkpoints.GitArchiveState().data, {"cursor": "done"})
+            self.assertEqual(git("ls-remote", "origin", "refs/heads/main"), "")
