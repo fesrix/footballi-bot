@@ -87542,7 +87542,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T16:14:57.545874+00:00",
+    "finished_at": "2026-12-17T19:46:57.104626+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -87573,7 +87573,25 @@
     "end_screen_video_ids": [
       "xD-qMW5mdt4",
       "ChM451nXOqw"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 228,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 448,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 9,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1797511256.861667,
   "learning": {
@@ -116227,12 +116245,20 @@
         "reviewed_at": 1797523502,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzpeSfD0vT4ow7O9nN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8db31abe9c9e7dd75d64268ed9158f2d4122db50a2586838ea63229b9043130a",
+        "reviewed_at": 1797524227,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 190,
+      "read": 198,
       "write": 100,
       "moderation_write": 100
     },
@@ -116252,14 +116278,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 190,
+      "read_units": 198,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VVZUSk5WRlUxVDBSbmQwNTZhM05OVkdNMVRucEZOVTVVV1hoT1ZHczBUMFJCTTA5VGQybFdWMlEwWkcxb2JGb3pWazlQVnpWc1RVVm9ibGRYU2s1TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb01tRkhWbTVrVlRRMVltMVZkMU5IWkZwWmF6QjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxVVJYbE5SR2Q2VFZSTmVVMVVWWE5OVkdNMVRucEZlRTFVU1hkUFJFMTRUWHBKZUU1VGQybFdWMlEyWVZZNVQxWkVhREJPZWxZeFpHeENjRkZxWkZsaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2NGZ3dOVlZQU0ZFelRsaFdNbFZIYkVOT01XaHZUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998624,
   "footballi_recent_publications": {
@@ -145463,18 +145489,18 @@
         "generation": 1,
         "sha256": "666f80a068374dabc6a3148103947b4819a8260077f3c2274f6977de3e4f3820",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nیامال دست امباپه را سوزاند!\nhttps://footballi.net/video/1082894/%DB%8C%D8%A7%D9%85%D8%A7%D9%84-%D8%AF%D8%B3%D8%AA-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%B1%D8%A7-%D8%B3%D9%88%D8%B2%D8%A7%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797523917.0\nشورت | 10 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nیامال دست امباپه را سوزاند!\nhttps://footballi.net/video/1082894/%DB%8C%D8%A7%D9%85%D8%A7%D9%84-%D8%AF%D8%B3%D8%AA-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%B1%D8%A7-%D8%B3%D9%88%D8%B2%D8%A7%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797523917.0\nشورت | 10 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2249
       }
     },
     "updated_at": 1797524054.5057547,
     "keyboard_codes": [
-      "0CC0341E3696",
-      "D01D1C30CD93",
-      "FE4FCBCAC711"
+      "D800AFC84CF9",
+      "3575187BD862"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -147287,7 +147313,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 28
+      "classified_attempts": 30
     },
     "weekly": {
       "since": "2026-12-14",
@@ -147297,9 +147323,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-17",
-      "status": "ready",
-      "scanned": 395,
-      "unclassified": 6,
+      "status": "invalid_classifications",
+      "scanned": 397,
+      "unclassified": 8,
       "ambiguous": 54,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -152360,6 +152386,22 @@
         "published_at": "2026-12-17T14:56:53Z",
         "generation": 3,
         "signature": "dd00c726bfa6edf82e11810df7e3713fc3999feff42201b1533cc4449e0252e2",
+        "checked_day": "2026-12-17",
+        "invalid_attempts": 1
+      },
+      "ChM451nXOqw": {
+        "title": "قطبی: لرستان بهترین بازیکن آسیا را دارد و افتخار همه ماست",
+        "published_at": "2026-12-17T16:16:50Z",
+        "generation": 3,
+        "signature": "66b363861d22480427a672d11cd1d8d59ac01c8858427a231b055f9945bb2b96",
+        "checked_day": "2026-12-17",
+        "invalid_attempts": 1
+      },
+      "xD-qMW5mdt4": {
+        "title": "حسینی: با بی‌توجهی مسئولین در یک زمین کاملا بی‌کیفیت بازی کردیم!",
+        "published_at": "2026-12-17T16:15:57Z",
+        "generation": 3,
+        "signature": "ade7d9845d5195500ee7e13e08cf3f0f99b9d1958fd974aa4875a91c7aa7ad39",
         "checked_day": "2026-12-17",
         "invalid_attempts": 1
       }
