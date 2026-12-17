@@ -1325,7 +1325,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 47,
+      "attempt_count": 48,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1348,6 +1348,52 @@
         "thumbnail": {
           "source": "unknown",
           "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1082790,
+      "published_at": 1797507159.0,
+      "discovered_at": 1797508904.361673,
+      "url": "https://footballi.net/video/1082790/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "title": "آخرین تمرین تیم ملوان پیش از تقابل با خیبر خرم آباد",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | ملوان بندرانزلی,خیبر خرم آباد,تمرین,ویدیوی داخلی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-4945c25b-0623-4a63-8e4a-f6f3c95a2cf9.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3drcMRKV9jSOVUnjPVMsUsd8uOfcQ1mQ1zF7YoQx.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082790/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "source_published_at": 1797507159.0,
+      "source_first_seen_at": 1797508901.66534,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797508904.3618627,
+      "attempt_count": 2,
+      "is_short": true,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": true,
+      "duration_seconds": 24.816,
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-17T11:32:39+00:00",
+        "duration_seconds": 24.816,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "not_applicable",
+          "outcome": "not_applicable"
         }
       }
     }
@@ -86850,8 +86896,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T16:01:40.205898+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-17T12:35:20.630575+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -86871,24 +86917,6 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 227,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 433,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 1,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797505307.29648,
@@ -115603,25 +115631,25 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "7a374f0d70bab90e",
+        "fixture_id": "9fe302ce9deeef17",
         "home_team": "شمس آذر قزوین",
         "away_team": "مس شهر بابک",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T16:01:00.126154+03:30",
+        "kickoff_at": "2026-12-17T16:04:52.956067+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T16:01:00.126154+03:30",
+        "fetched_at": "2026-12-17T16:04:52.956067+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "aca2fe84e4d01392",
+        "fixture_id": "4184d733fd66147a",
         "home_team": "تراکتور",
         "away_team": "نساجی مازندران",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T16:01:00.126154+03:30",
+        "kickoff_at": "2026-12-17T16:04:52.956067+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T16:01:00.126154+03:30",
+        "fetched_at": "2026-12-17T16:04:52.956067+03:30",
         "parser_version": 1
       },
       {
@@ -115632,7 +115660,7 @@
         "kickoff_at": "2026-12-17T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T16:01:00.126154+03:30",
+        "fetched_at": "2026-12-17T16:04:52.956067+03:30",
         "parser_version": 1
       },
       {
@@ -115643,11 +115671,11 @@
         "kickoff_at": "2026-12-17T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T16:01:00.126154+03:30",
+        "fetched_at": "2026-12-17T16:04:52.956067+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-17T16:01:00.126154+03:30",
+    "fetched_at": "2026-12-17T16:04:52.956067+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -115768,33 +115796,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1082790,
-      "published_at": 1797507159.0,
-      "discovered_at": 1797508904.361673,
-      "url": "https://footballi.net/video/1082790/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
-      "title": "آخرین تمرین تیم ملوان پیش از تقابل با خیبر خرم آباد",
-      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | ملوان بندرانزلی,خیبر خرم آباد,تمرین,ویدیوی داخلی",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-4945c25b-0623-4a63-8e4a-f6f3c95a2cf9.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3drcMRKV9jSOVUnjPVMsUsd8uOfcQ1mQ1zF7YoQx.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082790/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
-      "source_published_at": 1797507159.0,
-      "source_first_seen_at": 1797508901.66534,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797508904.3618627,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1082788,
@@ -143913,7 +143914,7 @@
         "result": "رد شد."
       },
       "footballi:1082790": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "b8ed43e7cd3b1d52764c620991ca8588",
         "generation": 1,
@@ -143929,17 +143930,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797510887.9431188,
     "keyboard_codes": [
       "B8ED43E7CD3B"
     ],
-    "receipts": {
-      "2198": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
