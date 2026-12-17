@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-16 → 2026-12-14
-- Tracked videos: 460
+- Tracked videos: 461
 - Queue size: 1
 - Uploads today: 6
 
@@ -14,13 +14,13 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 15 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 451 videos: The file did not pass the video quality or format checks.
+- Telegram review, 452 videos: The file did not pass the video quality or format checks.
 - Telegram review, 237 videos: Declined during Telegram review.
 
 ### Comments
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 156 | 1251780 | 529188.0 | 1450 |
-| VIDEO | 266 | 292019 | 502975.0 | 583 |
+| VIDEO | 267 | 292019 | 502975.0 | 583 |
 | SUMMARY | 19 | 44312 | 159055.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 10 | 4888 | 11706.0 | 12 |
@@ -42,12 +42,6 @@
 
 ## Uploads today
 - Regular long videos: 1; Shorts: 5; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open ZnAYVbAN4F4 in Studio](https://studio.youtube.com/video/ZnAYVbAN4F4/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
@@ -59,7 +53,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 158 mature samples, preferred Tehran times: 16:30
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 00:54 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-18
