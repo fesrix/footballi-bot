@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 from collections import defaultdict
 from pathlib import Path
@@ -22,6 +23,13 @@ READ_CAP = 48
 WRITE_CAP = 3
 PAGE_SIZE = 20
 CACHE_CAP = 500
+MANUAL_WORKFLOW = "fesrix/footballi-bot/.github/workflows/uploader.yml@refs/heads/main"
+# Pin the approved contents. A changed manifest needs its own reviewed authorization.
+MANUAL_MANIFEST_SHA256 = "405d39151e5c22f0ee5756d69dc9e41d39ea40f47141dae0d957554814fd154e"
+# Two creations and twelve memberships. Each write costs 50 YouTube quota units.
+MANUAL_MANIFEST_WRITES = 14
+MANUAL_READ_CAP = 80
+QUOTA_REJECTIONS = {"quotaExceeded", "dailyLimitExceeded", "rateLimitExceeded", "userRateLimitExceeded"}
 DATA_ERRORS = (HttpError, HttpLib2Error, OSError, ValueError)
 
 
@@ -79,11 +87,14 @@ class Worker:
                               for title in (spec["title"], *spec.get("legacy_titles", ()))}
         self.rejected_playlists = set()
         self.reads = self.writes = 0
-        self.summary = {"mode": mode, "targets": {}, "missing": [], "review": [], "added": 0}
+        self.read_cap = MANUAL_READ_CAP if mode == "manual" else READ_CAP
+        self.write_cap = MANUAL_MANIFEST_WRITES if mode == "manual" else WRITE_CAP
+        self.summary = {"mode": mode, "targets": {}, "missing": [], "review": [], "added": 0,
+                        "created": [], "already_present": 0, "playlist_ids": {}}
         self.ai_enabled = mode != "report" and bool(os.getenv("GEMINI_API_KEY") or os.getenv("ARVAN_API_KEY"))
 
     def read(self, request):
-        if self.reads >= READ_CAP:
+        if self.reads >= self.read_cap:
             raise ReviewRequired("read budget exhausted")
         self.reads += 1
         return request.execute(num_retries=0)
@@ -129,7 +140,7 @@ class Worker:
                 self.persist(self.state)
 
     def write(self, intent, request):
-        if self.mode == "report" or self.writes >= WRITE_CAP:
+        if self.mode == "report" or self.writes >= self.write_cap:
             return None
         self.state["pending_write"] = intent
         self.persist(self.state)
@@ -139,6 +150,10 @@ class Worker:
         except HttpError as exc:
             status = exc.resp.status
             reason = classifier.youtube_error_reason(exc)
+            if status in {403, 429} and reason in QUOTA_REJECTIONS:
+                self.state.pop("pending_write")
+                self.persist(self.state)
+                raise ReviewRequired("YouTube quota or rate limit reached; run again after it resets") from None
             definitive = intent["kind"] == "insert" and (status, reason) in {
                 (404, "videoNotFound"), (404, "playlistNotFound"),
                 (400, "playlistOperationUnsupported"), (400, "videoAlreadyInAnotherSeriesPlaylist"),
@@ -168,6 +183,8 @@ class Worker:
         targets = {}
         for key, spec in self.manifest.items():
             playlist, status = resolve_target(key, spec, inventory)
+            if playlist:
+                self.summary["playlist_ids"][key] = playlist
             if playlist in self.legacy_ids or classifier.norm(spec["title"]) in self.legacy_titles:
                 playlist, status = None, "review: owned by the existing upload playlist route"
             self.summary["targets"][key] = status
@@ -179,13 +196,15 @@ class Worker:
         complete = True
         for key, video in wanted:
             if key not in targets:
-                self.summary["review"].append([key, video, "target unavailable"])
+                reason = self.summary["targets"].get(key)
+                self.summary["review"].append([key, video, reason or "target unavailable"])
                 continue
             playlist = targets[key]
             if playlist in self.rejected_playlists or [key, video] in self.summary["missing"]:
                 continue
             try:
                 if self.present(playlist, video):
+                    self.summary["already_present"] += 1
                     continue
             except HttpError as exc:
                 reason = classifier.youtube_error_reason(exc)
@@ -203,6 +222,7 @@ class Worker:
                                     "playlistId": playlist,
                                     "resourceId": {"kind": "youtube#video", "videoId": video}}}))
             if result is None:
+                self.summary["review"].append([key, video, "write budget exhausted; run again"])
                 complete = False
                 break
             self.summary["added"] += int(result)
@@ -210,16 +230,18 @@ class Worker:
 
     def seed(self, targets):
         owned = self.videos(sorted({video for spec in self.manifest.values() for video in spec["videos"]}))
-        if self.mode == "manifest":
+        if self.mode in {"manifest", "manual"}:
             for key, spec in self.manifest.items():
                 if self.summary["targets"][key] != "approved_creation" or not set(spec["videos"]) <= owned.keys():
                     continue
-                if self.writes >= WRITE_CAP:
+                if self.writes >= self.write_cap:
                     break
-                self.write({"kind": "create", "target": key}, self.youtube.playlists().insert(
+                created = self.write({"kind": "create", "target": key}, self.youtube.playlists().insert(
                     part="snippet,status", body={"snippet": {"title": spec["title"]},
                                                  "status": {"privacyStatus": "public"}}))
                 targets.update(self.target_rows(self.inventory()))
+                if created:
+                    self.summary["created"].append(key)
         wanted = []
         for key, spec in self.manifest.items():
             for video in spec["videos"]:
@@ -304,9 +326,14 @@ class Worker:
                 raise ReviewRequired("wrong authenticated channel")
             self.settle()
             targets = self.target_rows(self.inventory())
-            if self.mode in {"report", "manifest"}:
+            if self.mode in {"report", "manifest", "manual"}:
                 self.seed(targets)
-            if self.mode != "manifest":
+            if self.mode == "manual":
+                # Finish approved manifest work first. Later clicks can organize one archive page.
+                if not self.writes and targets:
+                    self.write_cap = WRITE_CAP
+                    self.archive(rows[0]["contentDetails"]["relatedPlaylists"]["uploads"], targets)
+            elif self.mode != "manifest":
                 self.archive(rows[0]["contentDetails"]["relatedPlaylists"]["uploads"], targets)
             self.summary["status"] = "checked"
         except ReviewRequired as exc:
@@ -317,14 +344,41 @@ class Worker:
         return self.summary
 
 
+def manual_summary(summary, manifest):
+    lines = ["## Archive playlist updates", "",
+             f"Status: {summary['status']}",
+             f"Created: {len(summary['created'])} · Added: {summary['added']} · Already present: "
+             f"{summary['already_present']} · Skipped or proposed for review: {len(summary['review'])}",
+             f"YouTube requests: {summary['reads']} reads, {summary['writes']} write attempts", ""]
+    for key, status in summary["targets"].items():
+        name = manifest[key]["title"]
+        playlist = summary["playlist_ids"].get(key, "")
+        if re.fullmatch(r"[A-Za-z0-9_-]+", playlist):
+            name = f"[{name}](https://www.youtube.com/playlist?list={playlist})"
+        lines.append(f"- {name} — {'created' if key in summary['created'] else status}")
+    if summary["review"]:
+        lines.extend(["", "### Skipped or needs review", *(
+            "- " + " · ".join(row) for row in summary["review"])])
+    for proposal in summary.get("proposed", []):
+        lines.append(f"- Suggested playlist: {proposal['title']} ({len(proposal['examples'])} examples)")
+    return "\n".join(lines) + "\n"
+
+
 def main(argv=None):
     from footballi_uploader import get_youtube_client
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=("report", "manifest", "maintain"), default="report")
+    parser.add_argument("--mode", choices=("report", "manifest", "maintain", "manual"), default="report")
     parser.add_argument("--remote-checkpoint", action="store_true")
     args = parser.parse_args(argv)
-    if args.mode != "report" and os.getenv("FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES") != "true":
+    if args.mode == "manual":
+        if (os.getenv("GITHUB_EVENT_NAME") != "workflow_dispatch"
+                or os.getenv("GITHUB_REF") != "refs/heads/main"
+                or os.getenv("GITHUB_WORKFLOW_REF") != MANUAL_WORKFLOW):
+            parser.error("Manual writes require the archive checkbox in the main Footballi workflow.")
+        if hashlib.sha256(MANIFEST.read_bytes()).hexdigest() != MANUAL_MANIFEST_SHA256:
+            parser.error("Approved manifest changed; use the reviewed manifest before applying updates.")
+    elif args.mode != "report" and os.getenv("FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES") != "true":
         parser.error("Playlist writes require FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES=true.")
     if args.mode != "report" and not args.remote_checkpoint:
         parser.error("Playlist writes require the isolated remote checkpoint.")
@@ -337,6 +391,9 @@ def main(argv=None):
                          store.save if store else lambda _: None,
                          args.mode, manifest, legacy_ids=legacy.get("playlists", {}).values()).run()
         print(json.dumps(summary, ensure_ascii=False))
+        if args.mode == "manual" and (summary_path := os.getenv("GITHUB_STEP_SUMMARY")):
+            with open(summary_path, "a", encoding="utf-8") as output:
+                output.write(manual_summary(summary, manifest))
     except (RuntimeError, subprocess.SubprocessError) as exc:
         raise SystemExit(f"Archive workflow stopped ({type(exc).__name__}).") from None
 

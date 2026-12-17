@@ -35,14 +35,9 @@ on:
         type: boolean
         default: false
       archive_playlists_only:
-        description: "Only run archive playlists (no uploads, Telegram, or comments)"
+        description: "Apply approved playlist updates only (no uploads, Telegram, or comments)"
         type: boolean
         default: false
-      archive_playlist_mode:
-        description: "Archive playlist mode (report = read only, manifest = apply approved entries; Dry Run uses report)"
-        type: choice
-        options: [report, manifest]
-        default: report
 
 concurrency:
   # The reusable archive jobs acquire the same archive lock as the standalone workflow.
@@ -88,9 +83,11 @@ jobs:
     permissions:
       contents: write
     with:
-      mode: ${{ !inputs.dry_run && inputs.archive_playlist_mode || 'report' }}
+      mode: ${{ inputs.dry_run && 'report' || 'manual' }}
     secrets:
       YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
 
   audit-comments:
     if: github.event_name == 'workflow_dispatch' && inputs.comment_audit && !inputs.archive_playlists_only

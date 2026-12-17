@@ -47,6 +47,91 @@ def api(*, owned=OWNER, playlists=(), videos=(), archive=()):
 
 
 class ArchiveWorkerTests(unittest.TestCase):
+    def test_manual_entrypoint_completes_approved_manifest_and_is_idempotent(self):
+        manifest = json.loads(worker.MANIFEST.read_text())
+        stands = manifest["stands"]
+        inventory = [record(stands["id"], stands["title"])]
+        videos = [record(video, "Verified archive clip")
+                  for spec in manifest.values() for video in spec["videos"]]
+        service = api(playlists=inventory, videos=videos)
+        service.playlists.return_value.list.return_value.execute.side_effect = lambda **_: {"items": inventory}
+        memberships = set()
+
+        def create(**params):
+            title = params["body"]["snippet"]["title"]
+            playlist_id = f"approved-list-{len(inventory)}"
+            inventory.append(record(playlist_id, title))
+            return Mock(**{"execute.return_value": {"id": playlist_id}})
+
+        def insert(**params):
+            snippet = params["body"]["snippet"]
+            pair = (snippet["playlistId"], snippet["resourceId"]["videoId"])
+            self.assertNotIn(pair, memberships)
+            memberships.add(pair)
+            return Mock(**{"execute.return_value": {"id": "item"}})
+
+        def lookup(**params):
+            pair = (params["playlistId"], params.get("videoId"))
+            items = [{"id": "item"}] if pair in memberships else []
+            return Mock(**{"execute.return_value": {"items": items}})
+
+        service.playlists.return_value.insert.side_effect = create
+        service.playlistItems.return_value.insert.side_effect = insert
+        service.playlistItems.return_value.list.side_effect = lookup
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch.object(worker, "GitArchiveState", return_value=Mock(data={})), \
+             patch.object(worker, "LEGACY_STATE", Path(tmp) / "missing-legacy.json"), \
+             patch.object(uploader, "get_youtube_client", return_value=service), \
+             patch.dict(os.environ, {"GITHUB_EVENT_NAME": "workflow_dispatch",
+                                     "GITHUB_REF": "refs/heads/main",
+                                     "GITHUB_WORKFLOW_REF": worker.MANUAL_WORKFLOW,
+                                     "GITHUB_STEP_SUMMARY": str(Path(tmp) / "summary"),
+                                     "FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES": ""}):
+            results = []
+            for _ in range(2):
+                with contextlib.redirect_stdout(io.StringIO()) as output:
+                    worker.main(["--mode", "manual", "--remote-checkpoint"])
+                results.append(json.loads(output.getvalue()))
+            self.assertIn("https://www.youtube.com/playlist?list=approved-list-1",
+                          (Path(tmp) / "summary").read_text())
+        first, repeat = results
+        self.assertEqual((first["created"], first["added"], first["writes"]), (["abadan", "memories"], 12, 14))
+        self.assertEqual((repeat["already_present"], repeat["writes"]), (12, 0))
+        self.assertTrue(all(row[0] == "stands" and "existing upload" in row[-1] for row in first["review"]))
+        self.assertEqual({video for _, video in memberships},
+                         set(manifest["abadan"]["videos"] + manifest["memories"]["videos"]))
+        service.videos.return_value.update.assert_not_called()
+        service.commentThreads.assert_not_called()
+
+    def test_manual_guard_requires_dispatch_main_workflow_and_unchanged_manifest(self):
+        trusted = {"GITHUB_EVENT_NAME": "workflow_dispatch", "GITHUB_REF": "refs/heads/main",
+                   "GITHUB_WORKFLOW_REF": worker.MANUAL_WORKFLOW}
+        cases = [
+            ({**trusted, "GITHUB_EVENT_NAME": "schedule"}, worker.MANUAL_MANIFEST_SHA256),
+            ({**trusted, "GITHUB_REF": "refs/heads/feature"}, worker.MANUAL_MANIFEST_SHA256),
+            ({**trusted, "GITHUB_WORKFLOW_REF": "other"}, worker.MANUAL_MANIFEST_SHA256),
+            (trusted, "unexpected manifest"),
+        ]
+        for env, digest in cases:
+            with self.subTest(env=env, digest=digest), patch.dict(os.environ, env), \
+                 patch.object(worker, "MANUAL_MANIFEST_SHA256", digest), \
+                 patch.object(uploader, "get_youtube_client") as oauth, \
+                 contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+                worker.main(["--mode", "manual", "--remote-checkpoint"])
+            oauth.assert_not_called()
+
+    def test_manual_quota_rejection_clears_intent_without_retry(self):
+        target = record("playlist", SPEC["abadan"]["title"])
+        service = api(playlists=[target], videos=[record(SOURCE, "Interview")])
+        service.playlistItems.return_value.insert.return_value.execute.side_effect = HttpError(
+            Mock(status=403, reason="quota"),
+            b'{"error":{"errors":[{"reason":"quotaExceeded"}]}}')
+        state = {}
+        summary = self.execute(service, state=state, mode="manual")
+        self.assertIn("quota", summary["status"])
+        self.assertNotIn("pending_write", state)
+        service.playlistItems.return_value.insert.assert_called_once()
+
     def execute(self, service, *, mode="manifest", state=None, manifest=SPEC):
         return worker.Worker(service, {} if state is None else state, Mock(), mode, manifest).run()
 
