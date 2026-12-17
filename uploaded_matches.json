@@ -1367,7 +1367,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 74,
+      "attempt_count": 75,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1383,6 +1383,52 @@
         "format": "main",
         "source_published_at": "2026-12-16T15:15:45+00:00",
         "duration_seconds": 459.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1082946,
+      "published_at": 1797532704.0,
+      "discovered_at": 1797534138.4231856,
+      "url": "https://footballi.net/video/1082946/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%AF%D9%87%D8%AF",
+      "title": "افاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | تیم ملی ایران,هومن افاضلی,ویدیوی داخلی,امیر قلعه‌نویی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-5efd7fa7-a155-4460-a2a0-9d60e3f956e7.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Ik6Izw1XsUrQ3ljHlHlhry81iq2TZlZnDwKeCXrW.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082946/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%AF%D9%87%D8%AF",
+      "source_published_at": 1797532704.0,
+      "source_first_seen_at": 1797534137.1063862,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797534138.4233353,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 225.934,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-17T18:38:24+00:00",
+        "duration_seconds": 225.934,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -3971,7 +4017,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082956,
+  "max_seen_video_id": 1082964,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -88113,8 +88159,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T22:33:02.216249+03:30",
-    "new_web_candidates": 6,
+    "finished_at": "2026-12-17T19:31:57.598545+00:00",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -88134,24 +88180,6 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 231,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 451,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 12,
-      "short": 11,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1797529388.985231,
@@ -117058,6 +117086,11 @@
   },
   "last_successful_run_slot": 998630,
   "footballi_recent_publications": {
+    "1082964": 1797535912.9714797,
+    "1082963": 1797535912.9714797,
+    "1082962": 1797535912.9714797,
+    "1082961": 1797535912.9714797,
+    "1082959": 1797535912.9714797,
     "1082956": 1797534137.1063862,
     "1082955": 1797534137.1063862,
     "1082953": 1797534137.1063862,
@@ -117152,55 +117185,158 @@
     "1082721": 1797460273.1778827,
     "1082719": 1797460273.1778827,
     "1082717": 1797460273.1778827,
-    "1082715": 1797458499.3630362,
-    "1082714": 1797458499.3630362,
-    "1082713": 1797458499.3630362,
-    "1082712": 1797456690.0086675,
-    "1082711": 1797456690.0086675,
-    "1082710": 1797456690.0086675
+    "1082715": 1797458499.3630362
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "df18abcfdd5976c9",
+        "fixture_id": "896d0fccb812d249",
         "home_team": "شمس آذر قزوین",
         "away_team": "مس شهر بابک",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T22:31:35.297541+03:30",
+        "kickoff_at": "2026-12-17T23:01:17.620979+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T22:31:35.297541+03:30",
+        "fetched_at": "2026-12-17T23:01:17.620979+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "44876c0a14429ded",
+        "fixture_id": "5241c42b4ff942aa",
         "home_team": "تراکتور",
         "away_team": "نساجی مازندران",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T22:31:35.297541+03:30",
+        "kickoff_at": "2026-12-17T23:01:17.620979+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T22:31:35.297541+03:30",
+        "fetched_at": "2026-12-17T23:01:17.620979+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "f03ad8788d46be05",
+        "fixture_id": "52e8646e82549158",
         "home_team": "سپاهان",
         "away_team": "آلومینیوم اراک",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-17T22:31:35.297541+03:30",
+        "kickoff_at": "2026-12-17T23:01:17.620979+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T22:31:35.297541+03:30",
+        "fetched_at": "2026-12-17T23:01:17.620979+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-17T22:31:35.297541+03:30",
+    "fetched_at": "2026-12-17T23:01:17.620979+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1082964,
+      "published_at": 1797535844.0,
+      "discovered_at": 1797535913.2511175,
+      "url": "https://footballi.net/video/1082964/%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA%D8%8C-%D8%A7%D9%86%D8%B6%D8%A8%D8%A7%D8%B7-%D9%88-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1",
+      "title": "رافینیا ستاره بارسلونا؛ رهبری، سرعت، انضباط و استمرار",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | بارسلونا,رافینیا,فوتبال 120",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-a0759cf4-5cb4-40b3-8355-78e6b6b0112f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/HhkDJoNbii7j8FcdA9lPfFPw6GwFispM0N63Vkww.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082964/%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C%D8%8C-%D8%B3%D8%B1%D8%B9%D8%AA%D8%8C-%D8%A7%D9%86%D8%B6%D8%A8%D8%A7%D8%B7-%D9%88-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1",
+      "source_published_at": 1797535844.0,
+      "source_first_seen_at": 1797535912.9714797,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797535913.25128,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082963,
+      "published_at": 1797535695.0,
+      "discovered_at": 1797535913.9729567,
+      "url": "https://footballi.net/video/1082963/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-26-%D8%A2%D8%B0%D8%B1",
+      "title": "خارج از دید (26 آذر)",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | کریستیانو رونالدو,فوتبال 120,خارج از دید",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-d79341fa-63bd-4914-9ad4-662c8edead94.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/95uVJpdmhsVBOZDv47M2SK9312GdSlkrZ5x53rh5.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082963/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-26-%D8%A2%D8%B0%D8%B1",
+      "source_published_at": 1797535695.0,
+      "source_first_seen_at": 1797535912.9714797,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797535913.9731336,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082962,
+      "published_at": 1797535481.0,
+      "discovered_at": 1797535915.681154,
+      "url": "https://footballi.net/video/1082962/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D9%88%D8%B3%D9%85%D9%86-%D9%81%D8%B1%D8%AF%DB%8C-%DA%A9%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B1%D8%A7-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF",
+      "title": "درباره بوسمن؛ فردی که دنیای فوتبال را تغییر داد",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | جالب و سرگرمی,فوتبال 120,ژان مارک بوسمن",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-2777fe5a-ae99-4bde-a11c-8dae50a3a21b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/XPCfQo8dUDaihovx1Hn9riilrfcLt8e2KYFq3UbU.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082962/%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D9%88%D8%B3%D9%85%D9%86-%D9%81%D8%B1%D8%AF%DB%8C-%DA%A9%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B1%D8%A7-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%AF%D8%A7%D8%AF",
+      "source_published_at": 1797535481.0,
+      "source_first_seen_at": 1797535912.9714797,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797535915.6813157,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1082961,
+      "published_at": 1797535296.0,
+      "discovered_at": 1797535915.958524,
+      "url": "https://footballi.net/video/1082961/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%D8%A7%D8%AA%D8%B2%DB%8C%D9%88-2-1-%D8%B1%D9%85",
+      "title": "داستان یک بازی؛ لاتزیو 2-1 رم",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | لاتزیو,آ اس رم,فوتبال 120",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-0cf6528d-3693-4f86-ae3a-5b3b46c98094.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xnK7Ii7nQ6jGkpq9UoTBNnx0JTSlEcFXFnS1wOJm.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082961/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%D8%A7%D8%AA%D8%B2%DB%8C%D9%88-2-1-%D8%B1%D9%85",
+      "source_published_at": 1797535296.0,
+      "source_first_seen_at": 1797535912.9714797,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797535915.9586697,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1082948,
       "published_at": 1797532918.0,
@@ -117226,34 +117362,7 @@
       "discovery_timestamp": 1797534138.1581497,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
-    {
-      "video_id": 1082946,
-      "published_at": 1797532704.0,
-      "discovered_at": 1797534138.4231856,
-      "url": "https://footballi.net/video/1082946/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%AF%D9%87%D8%AF",
-      "title": "افاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد",
-      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | تیم ملی ایران,هومن افاضلی,ویدیوی داخلی,امیر قلعه‌نویی",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-5efd7fa7-a155-4460-a2a0-9d60e3f956e7.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Ik6Izw1XsUrQ3ljHlHlhry81iq2TZlZnDwKeCXrW.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082946/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%AF%D9%87%D8%AF",
-      "source_published_at": 1797532704.0,
-      "source_first_seen_at": 1797534137.1063862,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797534138.4233353,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082943,
@@ -146617,7 +146726,7 @@
         "notice": "رد شد."
       },
       "footballi:1082946": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e907db0a23a1f876b26976dd137d5448",
         "generation": 1,
@@ -146633,8 +146742,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797535872.6959841,
@@ -146642,10 +146752,7 @@
       "E907DB0A23A1",
       "FB4C2C500E52"
     ],
-    "receipts": {
-      "2294": "رد شد.",
-      "2295": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
@@ -148465,7 +148572,8 @@
     "footballi:1082934": "excluded_content",
     "footballi:1082956": "excluded_content",
     "footballi:1082955": "excluded_content",
-    "footballi:1082953": "excluded_content"
+    "footballi:1082953": "excluded_content",
+    "footballi:1082959": "excluded_content"
   },
   "editorial_review_migration": 3,
   "dynamic_playlists": {
