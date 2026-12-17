@@ -86322,7 +86322,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T08:01:40.489323+00:00",
+    "finished_at": "2026-12-17T11:32:06.644107+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -86346,6 +86346,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 222,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 416,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797447720.183473,
@@ -114879,18 +114897,18 @@
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-16",
-      "read": 433,
-      "write": 800,
-      "moderation_write": 700
+      "date": "2026-12-17",
+      "read": 6,
+      "write": 0,
+      "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -114900,16 +114918,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 433,
-      "write_units": 800,
-      "moderation_write_units": 700
+      "read_units": 6,
+      "write_units": 0,
+      "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VVNUTk9WRVYzVG5wSmVVNTZSWE5OVkdNMVRucEZOVTFxWXpGTlZFRXpUV3BKTTAxVGQybFdWMlEyV0RGc2VsZFVhM2xhZVRBelRrVmFSbGR1UmpST1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1psZFlUbHBQVkVwdVRGUmpNRkpyVm1GaldHY3hUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxRWEzaE5WRTE2VG1wWmVFOVVSWE5OVkdNMVRucEZkMDlVUlhoTmVrMHlUbXBGTlUxVGQybFdWMlF6WkVZNGVFNVlaek5qYkVFeFRsZHdZVkpyVm5Oa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOa01GaDZSVEZsUkdSNVZVUlZNV0ZzY0VkU1YzZ3dUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998607,
+  "last_successful_run_slot": 998608,
   "footballi_recent_publications": {
     "1082749": 1797494499.8077822,
     "1082744": 1797490885.3970015,
@@ -142676,18 +142694,20 @@
         "generation": 1,
         "sha256": "c4ac94dd9bacab8e301c90183441a947366548e103360cc081fc12b907fb71c1",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکلیپ باشگاه چادرملو به مناسبت چهلمین روز درگذشت مرحوم حمید علیدوستی\nhttps://footballi.net/video/1082749/%DA%A9%D9%84%DB%8C%D9%BE-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%DA%86%D9%87%D9%84%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D9%85%D8%B1%D8%AD%D9%88%D9%85-%D8%AD%D9%85%DB%8C%D8%AF-%D8%B9%D9%84%DB%8C%D8%AF%D9%88%D8%B3%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797494277.0\nشورت | 154 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکلیپ باشگاه چادرملو به مناسبت چهلمین روز درگذشت مرحوم حمید علیدوستی\nhttps://footballi.net/video/1082749/%DA%A9%D9%84%DB%8C%D9%BE-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%DA%86%D9%87%D9%84%D9%85%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%AF%D8%B1%DA%AF%D8%B0%D8%B4%D8%AA-%D9%85%D8%B1%D8%AD%D9%88%D9%85-%D8%AD%D9%85%DB%8C%D8%AF-%D8%B9%D9%84%DB%8C%D8%AF%D9%88%D8%B3%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797494277.0\nشورت | 154 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2169
       }
     },
     "updated_at": 1797447664.3578017,
     "keyboard_codes": [
+      "C60AF958B007",
       "16268DD076AF",
       "F368C8021C8D",
       "2E15F6753929"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
