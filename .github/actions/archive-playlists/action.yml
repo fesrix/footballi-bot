@@ -1,0 +1,26 @@
+name: Run archive playlist worker
+description: Install the pinned dependencies and run the selected archive mode.
+inputs:
+  mode:
+    description: Archive worker mode
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+    - shell: bash
+      run: pip install --quiet --disable-pip-version-check -r requirements.txt
+    - shell: bash
+      env:
+        ARCHIVE_MODE: ${{ inputs.mode }}
+      run: |
+        limit=180s
+        if [[ "$ARCHIVE_MODE" != report ]]; then
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        fi
+        if [[ "$ARCHIVE_MODE" == manual ]]; then limit=600s; fi
+        timeout --kill-after=5s "$limit" python -u archive_playlist_worker.py --mode "$ARCHIVE_MODE" --remote-checkpoint
