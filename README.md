@@ -342,3 +342,27 @@ moderation capacity can still be spent on replies. The per-run reply cap is
 12 and the ordinary AI review pass still evaluates up to 96 comments in
 batches. At the daily write cap, discovery and the queue are preserved but
 the bot does not spend model calls drafting replies it cannot send.
+
+### Controlled archive playlist review
+
+The **Archive playlist review** workflow is separate from publishing. Scheduled
+runs remain inactive until `FOOTBALLI_ARCHIVE_PLAYLISTS_MODE` is set to `report`
+or `maintain`. Dispatch `report` from main to see membership gaps, unresolved
+targets and a page of archive suggestions. Use the existing `YOUTUBE_TOKEN`
+for the official channel. No additional credential is required. With an
+existing AI key, the worker can make one classification request per run for
+ambiguous candidates that already have literal topical evidence.
+
+After reviewing the report, set `FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES=true`
+and dispatch `manifest` from main to apply the reviewed entries in
+`approved_archive_playlists.json`. A run attempts at most three writes and can
+be repeated. Only the two approved named lists may be created. An ambiguous
+similar list requires review. To classify the archive and maintain only
+existing approved targets, dispatch `maintain` or select it for the schedule.
+Keep the older dynamic playlist mode in `report` when using this policy.
+
+The dedicated checkpoint records the archive cursor and unresolved write
+intent before any write. If an outcome remains uncertain, subsequent runs
+read it back and pause until confirmed. Inspect the target in Studio before
+clearing an unresolved intent. Never clear an intent merely to retry an
+uncertain write. Report and apply have separate cursors.
