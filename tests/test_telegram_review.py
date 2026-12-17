@@ -269,6 +269,20 @@ class TelegramReviewTests(unittest.TestCase):
             self.assertIn("پُشتِ خَط", body["snippet"]["title"])
             self.assertEqual(self.card["status"], "published")
 
+    def test_confirmed_website_upload_queues_archive_assignment_for_both_formats(self):
+        import new_upload_playlists as playlists
+
+        self.source["title"] = "مصاحبه با سرمربی صنعت نفت آبادان پس از تمرین"
+        for short, video_id in ((False, "fixture0001"), (True, "fixture0002")):
+            self.card["status"] = "waiting"
+            self.approve()
+            youtube = Mock()
+            youtube.videos.return_value.insert.return_value.next_chunk.return_value = None, {"id": video_id}
+            with patch.object(playlists, "trusted_workflow", return_value=True):
+                self.assertTrue(self.publish(youtube, short=short))
+            self.assertIn(video_id, self.state["new_upload_playlists"])
+            youtube.playlistItems.assert_not_called()
+
     def test_approved_card_still_rejects_changed_file(self):
         self.approve()
         youtube = Mock()
@@ -277,6 +291,7 @@ class TelegramReviewTests(unittest.TestCase):
         self.assertEqual(self.card["status"], "file_changed")
         self.assertNotIn(self.key, telegram.approvals_for(self.state))
         youtube.videos.assert_not_called()
+        self.assertNotIn("new_upload_playlists", self.state)
 
     def test_uncertain_upload_reconciles_without_inserting_again(self):
         self.approve()
@@ -286,6 +301,7 @@ class TelegramReviewTests(unittest.TestCase):
             self.publish(youtube)
         self.assertEqual(self.card["status"], "upload_uncertain")
         self.assertFalse(self.publish(youtube))
+        self.assertNotIn("new_upload_playlists", self.state)
         self.assertEqual(youtube.videos.return_value.insert.call_count, 1)
         uploader.reconcile_telegram_uploads(self.state, [])
         self.assertEqual(self.card["status"], "upload_uncertain")
