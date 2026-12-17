@@ -87844,7 +87844,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "یاسر آسانی؛ فقط یک خرید یا بهترین صید سال های اخیر استقلال؟",
       "priority_summary": false,
@@ -87873,7 +87873,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T17:01:20.400058+00:00",
+    "finished_at": "2026-12-17T20:32:06.020423+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -87904,6 +87904,14 @@
         "quality_or_format_rejected": 448,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 11,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797526319.978964,
@@ -116582,12 +116590,28 @@
         "reviewed_at": 1797526405,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzTZCGNsSSyWi7ZYsp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "71a15b93404d7f044237e5bcb05388435fb8b760cf74b5ffbc45d566c0dc4136",
+        "reviewed_at": 1797526937,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgybclM-zvFN0_IpV_d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "9a8c266fcc3a09cb66c1a2ca11063713384fbcf3db1b57bf6a221798020d0aa6",
+        "reviewed_at": 1797526938,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 221,
+      "read": 230,
       "write": 200,
       "moderation_write": 200
     },
@@ -116595,9 +116619,9 @@
       "discovered": 2,
       "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
-      "deleted": 2,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -116607,16 +116631,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 221,
+      "read_units": 230,
       "write_units": 200,
       "moderation_write_units": 200
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5RVJUVk5lazB6VG5wUk1VMXFTWE5OVkdNMVRtcGpORTFVYTNwTmVtTXpUa1JWZVUxcGQybFdWMlF6VWtkT1ExZFhkRWxsUlVreVlrUk9UMkZVV2tsTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1JWa3dTbHBoTUdnMFVXcGFjMDB3TlhCT2EyZDRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU5RVZUVk5WR3N3VFZSQk1rNUVVWE5OVkdNMVRtcFZORTVVYTNoUFZGRjRUVVJaTUU1RGQybFdWMlF6VG0xd1RWTkVhRmhOVlc4MFpHMTRTV1F5TVVsVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak1tRnJlRWxQUm1ONFUycG9NbUpGYUROaVZXaExUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998625,
+  "last_successful_run_slot": 998626,
   "footballi_recent_publications": {
     "1082913": 1797526880.1558542,
     "1082907": 1797526304.9904556,
@@ -147835,7 +147859,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 35
+      "classified_attempts": 37
     },
     "weekly": {
       "since": "2026-12-14",
@@ -147845,9 +147869,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-17",
-      "status": "ai_unavailable",
+      "status": "invalid_classifications",
       "scanned": 402,
-      "unclassified": 12,
+      "unclassified": 11,
       "ambiguous": 54,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -152958,13 +152982,22 @@
         "title": "یاسر آسانی؛ فقط یک خرید یا بهترین صید سال های اخیر استقلال؟",
         "published_at": "2026-12-17T16:52:22Z",
         "generation": 3,
-        "signature": "7f29452d46f1c9237c94ff7239b7aa65e76e6ebe7bfeb910ae83916d47e2dfec"
+        "signature": "7f29452d46f1c9237c94ff7239b7aa65e76e6ebe7bfeb910ae83916d47e2dfec",
+        "checked_day": "2026-12-17",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       },
       "RCnqj7skZ0Y": {
         "title": "غفوری: روی بی‌تجربگی و بی‌مسئولیتی نتوانستیم سه امتیاز را بگیریم",
         "published_at": "2026-12-17T16:33:02Z",
         "generation": 3,
-        "signature": "4723340871d3fe99ee2a40daf9cb59cb644e3cc2a8a4658235be3cee353666df"
+        "signature": "4723340871d3fe99ee2a40daf9cb59cb644e3cc2a8a4658235be3cee353666df",
+        "checked_day": "2026-12-17",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -153103,7 +153136,8 @@
         "J4JUN8EFF8I": true,
         "R5EIKnr5R4Y": true,
         "tVMCr3QvHYg": true,
-        "tSoxoucgtCg": true
+        "tSoxoucgtCg": true,
+        "BCskRQi_9nE": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -153203,7 +153237,8 @@
         "WIyi-pkcnkQ": true,
         "k1OgEiOXD3k": true,
         "tqcz9tMVhXc": true,
-        "e5-06gro4mg": true
+        "e5-06gro4mg": true,
+        "BCskRQi_9nE": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -153374,15 +153409,6 @@
       "created_at": 1797525106.0267694,
       "checks": 2,
       "next_check": 1797527578.2464006
-    },
-    "BCskRQi_9nE": {
-      "source_id": "instagram:DhDWjAgt2kP",
-      "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/966321502_1123358647416522_7064175764107218848_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NDE4MzI1MjMxNzM5OTMxMTExMjMzNTg2NDQwODMxODk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=mRWfKvEcghwQ7kNvwFs4wOt&_nc_oc=AdrpDSM6b6hsTeC0ju2V9hkzv9PDXksC4kLENwirWeBjMIa2YPApMUe8uGMIEtapW6p5dxdmNnw9_OW0_9fZyUNu&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=BYZVipR9yHDg_S0PaZaUyg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQUg9uj7wErbJLEten79xQE3pLSxpJIV0Cx8Gh028O8gkA&oe=6B29D2E7",
-      "sha256": "1532d5ca6d233c49ae294ce308319e20ac95103be3db52bf203ca385ca6e1be0",
-      "created_at": 1797526319.9789586,
-      "checks": 1,
-      "next_check": 1797528117.4129293,
-      "sending": true
     }
   }
 }
