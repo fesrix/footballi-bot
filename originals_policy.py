@@ -16,7 +16,7 @@ from programme_hold import blocked_programme, _text_values
 APPROVALS = Path(__file__).with_name("approved_originals.json")
 ARCHIVED_REASONS = {"excluded_content", "excluded_programme"}
 OWNER_REVIEW = object()
-EDITORIAL_REVIEW_MIGRATION = 3
+EDITORIAL_REVIEW_MIGRATION = 4
 FOOTBALLI_DEFAULT_KEYWORDS = "فوتبالی,ویدئو فوتبال,خلاصه بازی,حواشی فوتبال"
 EDITORIAL_TOPICS = (
     ("fan", r"هوادار(?:ان|ی)?|تماشاگر(?:ان)?|روی سکوها|جو ورزشگاه|روی سکو"),
@@ -25,7 +25,7 @@ EDITORIAL_TOPICS = (
 )
 EXPLICIT_BROADCAST = re.compile(
     r"تصاویر پخش مسابقه|پخش کامل مسابقه|(?:حاوی|همراه با) تصاویر (?:بازی|مسابقه)|"
-    r"[|+＋]\s*(?:خلاصه (?:بازی|دیدار|مسابقه)|گل (?:اول|دوم|سوم|چهارم|پنجم))|"
+    r"[|+＋]\s*(?:خلاصه (?:بازی|دیدار|مسابقه)|گل (?:اول|دوم|سوم|چهارم|پنجم)|تصاویر (?:بازی|مسابقه))|"
     r"match footage|match broadcast|match highlights|goal clip"
 )
 CLIP_TITLE = re.compile(
@@ -36,6 +36,11 @@ CLIP_TITLE = re.compile(
 
 PRESS_DESCRIPTION = re.compile(r"^(?:ویدیو[:：]\s*)?(?:نشست خبری|کنفرانس خبری)(?!\w)")
 FLOWER_SURNAME = re.compile(r"(?<!\w)گل[\s-]*محمدی(?!\w)")
+ATTRIBUTED_TITLE = re.compile(r"^[^:：|+＋.!؟\d]{2,45}[:：]\s*(?=\S)")
+GOAL_RECOLLECTION = re.compile(
+    r"(?<!\w)گل\s+(?:ن?می\s+|ن?)(?:خورد|زد)(?:یم|ید|ند|م|ی)?(?!\w)"
+)
+
 
 
 def source_press_conference(candidate):
@@ -47,6 +52,15 @@ def source_press_conference(candidate):
     return bool(key.startswith("footballi:") and candidate.get("exact_mp4") is True
                 and isinstance(description, str)
                 and PRESS_DESCRIPTION.search(normalize_persian(description)))
+
+
+def press_quote_footage_title(title):
+    """Keep clip markers while removing a named speaker's goal recollection."""
+    title = FLOWER_SURNAME.sub("گلمحمدی", title)
+    attribution = ATTRIBUTED_TITLE.match(title)
+    if attribution:
+        return title[:attribution.end()] + GOAL_RECOLLECTION.sub(" ", title[attribution.end():])
+    return title
 
 
 def editorial_review_topic(candidate, *, title_only=False):
@@ -61,8 +75,9 @@ def editorial_review_topic(candidate, *, title_only=False):
             matches.append((signal.start(), topic))
     if matches:
         return min(matches)[1]
-    if not title_only and not clip and source_press_conference(candidate):
-        return "interview"
+    if not title_only and source_press_conference(candidate):
+        if not CLIP_TITLE.search(press_quote_footage_title(title)):
+            return "interview"
     return ""
 
 
@@ -149,7 +164,7 @@ def prohibited(candidate, *extra):
             # real footage indicators. Avoid treating Golmohammadi as a goal.
             title = normalize_persian(candidate.get("title") or candidate.get("source_title") or "").casefold()
             description = normalize_persian(candidate["source_editorial_description"]).casefold()
-            if (is_match_broadcast_footage(FLOWER_SURNAME.sub("گلمحمدی", title))
+            if (is_match_broadcast_footage(press_quote_footage_title(title))
                     or CLIP_TITLE.search(description)
                     or any(is_match_broadcast_footage(normalize_persian(value).casefold())
                            for value in _text_values(review_source_tags(candidate)))):
