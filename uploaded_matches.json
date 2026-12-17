@@ -86909,7 +86909,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T12:37:13.522174+00:00",
+    "finished_at": "2026-12-17T16:07:45.400954+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
@@ -86930,6 +86930,24 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 227,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 433,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797510934.967768,
@@ -115509,7 +115527,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 91,
+      "read": 97,
       "write": 50,
       "moderation_write": 50
     },
@@ -115529,14 +115547,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 91,
+      "read_units": 97,
       "write_units": 50,
       "moderation_write_units": 50
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1NldUTlBSRlV4VGtSSk0wNXFVWE5OVkdNMVRtcGpNMDVxWXpST1ZGVXdUV3BqTWs1RGQybFdWMlEwV214U01GUklTbk5oYW1Sc1RteFdiR1J0VWxaTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JWWklVazFqYlhoeFRqSlZNbFpYVmpKYVJsVjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1NmF6Vk5lbGt5VFVSck0wMXFWWE5OVkdNMVRtcFZNMDlVYTNwT2FsbDNUMVJqZVU1VGQybFdWMlF6WTFWc1drOVlaRk5OUms1V1ZXeEdlbUpzT1U1VGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2VGTldhelZrTVVsM1ZURldVMVZZVG5WWU1ERkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998617,
   "footballi_recent_publications": {
@@ -144121,14 +144139,19 @@
         "generation": 1,
         "sha256": "4bac9844363c6d435eaac26c25b44bf75ea3c7937a8f19162797e5c23229420f",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدر تمرین روز گذشته پرسپولیس چه اتفاقی افتاد؟\nhttps://www.instagram.com/p/DhDGTQhNSOv/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797507968.0\nشورت | 98 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدر تمرین روز گذشته پرسپولیس چه اتفاقی افتاد؟\nhttps://www.instagram.com/p/DhDGTQhNSOv/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797507968.0\nشورت | 98 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2203
       }
     },
     "updated_at": 1797510887.9431188,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "A090042CEF67",
+      "6310B94035E2",
+      "A3DDFAAD02B1"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -146111,7 +146134,7 @@
         }
       ],
       "queued": 0,
-      "verified_missing": 1,
+      "verified_missing": 0,
       "missing_examples": [],
       "added_today": 1,
       "archive_added_today": 0,
@@ -150906,7 +150929,7 @@
       },
       "J4JUN8EFF8I": {
         "title": "آخرین تمرین تیم ملوان پیش از تقابل با خیبر خرم آباد",
-        "published_at": "2026-12-17T12:35:32Z",
+        "published_at": "2026-12-17T12:35:54Z",
         "generation": 3,
         "signature": "a7adc107a9eb47d03ae9cd3139ab7ffbc3e94b4a85f8fc5472bb4249a3990a0e",
         "checked_day": "2026-12-17",
