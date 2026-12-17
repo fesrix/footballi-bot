@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-16 → 2026-12-14
 - Tracked videos: 450
 - Queue size: 1
-- Uploads today: 20
+- Uploads today: 22
 
 ## This run at a glance
 
@@ -14,14 +14,14 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 6 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Sent 2 Telegram review cards.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 448 videos: The file did not pass the video quality or format checks.
-- Telegram review, 230 videos: Declined during Telegram review.
+- Telegram review, 231 videos: Declined during Telegram review.
 
 ### Comments
 - Found 2 new comments; reviewed 2.
@@ -41,7 +41,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 11; Shorts: 9; priority uploads: 0.
+- Regular long videos: 12; Shorts: 10; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open _tZQf9otpGo in Studio](https://studio.youtube.com/video/_tZQf9otpGo/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 3
@@ -53,10 +59,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 158 mature samples, preferred Tehran times: 17:00
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 21:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-17
-- Public uploads indexed: 402 | Awaiting classification: 11 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 404 | Awaiting classification: 12 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 1 (0 archive, 1 new)
 - Additions this week: 2 archive, 10 new
@@ -79,8 +86,8 @@
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه فولاد · 6 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=R8GM_ysMCkU)
 - باشگاه استقلال خوزستان · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=b7Ob44QjsiU)
+- باشگاه چادرملو · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EVWkEteYA_4), [Video](https://www.youtube.com/watch?v=HkT-X8Koc1o), [Video](https://www.youtube.com/watch?v=UCKY8tUWbi0)
 - باشگاه گل گهر · 5 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=DgUAHIJ9KOY), [Video](https://www.youtube.com/watch?v=JJmdPL-P7A0), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
-- مصاحبه‌های فوتبال ایران | Shorts · 4 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=5A8yyByGDhc), [Video](https://www.youtube.com/watch?v=N8Vk-1c2Vic), [Video](https://www.youtube.com/watch?v=OawsusTUJ_0)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
 - [New public playlist](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 2026-12-07
 - [New public playlist](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 2026-12-14

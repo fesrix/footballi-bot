@@ -87784,7 +87784,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "شجاع خلیل‌زاده: چرا فحش می‌خورم؟",
       "priority_summary": false,
@@ -87963,7 +87963,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T17:32:03.108801+00:00",
+    "finished_at": "2026-12-17T21:03:24.803943+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88003,6 +88003,14 @@
         "quality_or_format_rejected": 448,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 12,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797528772.235722,
@@ -116697,12 +116705,28 @@
         "reviewed_at": 1797526938,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzBu-A6TnCg39CvZi94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a57923606fea887cfd1b1a2f2adf30ad1730539314904aed05a3ca55766a1308",
+        "reviewed_at": 1797528813,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwteQfbhTU8tjUqMmd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "944949fe9836a96f2b92377dd9c0839ad4899b2e817afd0b5be84697464735c4",
+        "reviewed_at": 1797528813,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 230,
+      "read": 238,
       "write": 200,
       "moderation_write": 200
     },
@@ -116722,16 +116746,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 230,
+      "read_units": 238,
       "write_units": 200,
       "moderation_write_units": 200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU5RVZUVk5WR3N3VFZSQk1rNUVVWE5OVkdNMVRtcFZORTVVYTNoUFZGRjRUVVJaTUU1RGQybFdWMlF6VG0xd1RWTkVhRmhOVlc4MFpHMTRTV1F5TVVsVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak1tRnJlRWxQUm1ONFUycG9NbUpGYUROaVZXaExUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1VVFYbE5hbEY1VGxSTk5VOUVaM05OVkdNMVRtcFJNVTFFU1hsT1JFa3hUWHByTkU5RGQybFdWMlEwWkd4V1ZWRlhaRkZVYlVvMFZHcE9iRlZyY0RaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb01sWldVa0phTVVKUFdXNW9UMDB5VmxOVGJuQkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998626,
+  "last_successful_run_slot": 998627,
   "footballi_recent_publications": {
     "1082921": 1797528720.6895163,
     "1082918": 1797528720.6895163,
@@ -147996,7 +148020,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 37
+      "classified_attempts": 39
     },
     "weekly": {
       "since": "2026-12-14",
@@ -148007,8 +148031,8 @@
       "mode": "auto",
       "date": "2026-12-17",
       "status": "invalid_classifications",
-      "scanned": 402,
-      "unclassified": 11,
+      "scanned": 404,
+      "unclassified": 12,
       "ambiguous": 54,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -148093,6 +148117,18 @@
           ]
         },
         {
+          "title": "باشگاه چادرملو",
+          "videos": 5,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 1,
+          "examples": [
+            "EVWkEteYA_4",
+            "HkT-X8Koc1o",
+            "UCKY8tUWbi0"
+          ]
+        },
+        {
           "title": "باشگاه گل گهر",
           "videos": 5,
           "required": 0,
@@ -148102,18 +148138,6 @@
             "DgUAHIJ9KOY",
             "JJmdPL-P7A0",
             "JKMJ4pGl8n4"
-          ]
-        },
-        {
-          "title": "مصاحبه‌های فوتبال ایران | Shorts",
-          "videos": 4,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "5A8yyByGDhc",
-            "N8Vk-1c2Vic",
-            "OawsusTUJ_0"
           ]
         }
       ],
@@ -153135,6 +153159,27 @@
         "signature": "4723340871d3fe99ee2a40daf9cb59cb644e3cc2a8a4658235be3cee353666df",
         "checked_day": "2026-12-17",
         "invalid_attempts": 1
+      },
+      "_tZQf9otpGo": {
+        "title": "قربانی: مقابل سپاهان مینی‌بوس چیدیم و حملات زیادی کردیم!",
+        "published_at": "2026-12-17T17:33:12Z",
+        "generation": 3,
+        "signature": "eb040cbf74c3114c6a9029fd43367f3d7e0611b0550aa0cee545e3ebfc4005f3",
+        "checked_day": "2026-12-17",
+        "invalid_attempts": 1
+      },
+      "X8BI91uD-Zs": {
+        "title": "آخرین تمرین باشگاه چادرملو اردکان پیش از تقابل با پیکان",
+        "published_at": "2026-12-17T17:33:11Z",
+        "generation": 3,
+        "signature": "60c25bb461e5e07c6a3f5977ae38b3b38b04a19802273cbfdaa5197a58bb452c",
+        "checked_day": "2026-12-17",
+        "classification": {
+          "clubs": [
+            "چادرملو"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -153274,7 +153319,8 @@
         "R5EIKnr5R4Y": true,
         "tVMCr3QvHYg": true,
         "tSoxoucgtCg": true,
-        "BCskRQi_9nE": true
+        "BCskRQi_9nE": true,
+        "X8BI91uD-Zs": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -153538,15 +153584,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "tSoxoucgtCg": {
-      "source_id": "instagram:DhDfl8bNYQE",
-      "url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958163119_1441569561389395_4426348417842187627_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NDIyMzAzNjUwNzA2MzMwMDExNDcxNDQ4NjQ2MTA1NTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=R6XcJs8kVPgQ7kNvwH2o1n7&_nc_oc=AdpMpYrCXfh6hcG1jvk3MdaQ4RmKaHp0kSGOVg8zRZJyo0744ieS_23-hMRJ_suNay8&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=pwPciz05-KduUgc0v1cg3A&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUbSr0mha0KKWnlahgigGVH5tKc8YfnhJz5mmONopf8ug&oe=6B29D32E",
-      "sha256": "09b8350b13019ee80d058db1bccfaac8bb8cde1a9fbfd5cddafa0a55ed9c6dd4",
-      "created_at": 1797525106.0267694,
-      "checks": 3,
-      "next_check": 1797529999.3266714,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
