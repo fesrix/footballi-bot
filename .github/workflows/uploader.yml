@@ -39,7 +39,7 @@ on:
         type: boolean
         default: false
       archive_playlist_mode:
-        description: "Archive playlist mode (report = read only, manifest = apply approved entries)"
+        description: "Archive playlist mode (report = read only, manifest = apply approved entries; Dry Run uses report)"
         type: choice
         options: [report, manifest]
         default: report
@@ -88,7 +88,7 @@ jobs:
     permissions:
       contents: write
     with:
-      mode: ${{ inputs.archive_playlist_mode || 'report' }}
+      mode: ${{ !inputs.dry_run && inputs.archive_playlist_mode || 'report' }}
     secrets:
       YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
 
