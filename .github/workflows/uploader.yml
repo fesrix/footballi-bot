@@ -34,9 +34,19 @@ on:
         description: "Compare published YouTube comments with saved review state"
         type: boolean
         default: false
+      archive_playlists_only:
+        description: "Only run archive playlists (no uploads, Telegram, or comments)"
+        type: boolean
+        default: false
+      archive_playlist_mode:
+        description: "Archive playlist mode (report = read only, manifest = apply approved entries)"
+        type: choice
+        options: [report, manifest]
+        default: report
 
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && github.ref || 'footballi-bot-runner' }}
+  # The reusable archive jobs acquire the same archive lock as the standalone workflow.
+  group: ${{ github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only && format('footballi-archive-launcher-{0}', github.run_id) || github.event_name == 'pull_request' && github.ref || 'footballi-bot-runner' }}
   cancel-in-progress: false
 
 permissions:
@@ -72,8 +82,18 @@ jobs:
       - name: Install and verify Ubuntu FFmpeg
         run: bash scripts/setup-ffmpeg.sh --reinstall
 
+  archive-playlists:
+    if: github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only
+    uses: ./.github/workflows/archive-playlists.yml
+    permissions:
+      contents: write
+    with:
+      mode: ${{ inputs.archive_playlist_mode || 'report' }}
+    secrets:
+      YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+
   audit-comments:
-    if: github.event_name == 'workflow_dispatch' && inputs.comment_audit
+    if: github.event_name == 'workflow_dispatch' && inputs.comment_audit && !inputs.archive_playlists_only
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -93,7 +113,7 @@ jobs:
           timeout --kill-after=5s 140s python -u comment_manager.py --audit | tee -a "$GITHUB_STEP_SUMMARY"
 
   run-bot:
-    if: github.event_name != 'pull_request' && !inputs.comment_audit
+    if: github.event_name != 'pull_request' && !inputs.comment_audit && !(github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only)
     runs-on: ubuntu-latest
     timeout-minutes: 65
     permissions:
