@@ -83612,7 +83612,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T05:01:20.904298+00:00",
+    "finished_at": "2026-12-17T08:31:51.567210+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -83633,6 +83633,24 @@
     "learning": {
       "revision": "f072c00cfe27abb3",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 222,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 413,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797447720.183473,
@@ -112084,15 +112102,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-16",
-      "read": 386,
+      "read": 394,
       "write": 750,
       "moderation_write": 650
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -112104,16 +112122,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 386,
+      "read_units": 394,
       "write_units": 750,
       "moderation_write_units": 650
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1VVRYcE9ha0V4VDBSck1rNTZWWE5OVkdNMVRtcG5NVTE2VFRKTlJGVTBUMVJaTTA1VGQybFdWMlF6WW14U1JFNVZlRFZpVkVaWVlraE9hVk5JYURCV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RWWkZUVEZVU0d4MFRWWmtjMk15U2tsbFNGSlhUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1NlNUTk5hbFUxVDFSak1FMXFXWE5OVkdNMVRtcGpNMDFxWTNsT1ZHczFUbnBSZVU1cGQybFdWMlF6VVdwYVYxcEdUVFZTV0U1UllrZGFiR1JYVm5WU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1EwNXNXbXRWZW14R1l6RkNjMXB0VmpGYVZ6VkhUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998601,
+  "last_successful_run_slot": 998602,
   "footballi_recent_publications": {
     "1082731": 1797467509.585888,
     "1082730": 1797463886.1917083,
@@ -139719,16 +139737,18 @@
         "generation": 1,
         "sha256": "4c2889e01baa95d532cb21db25f3f3f715f9625caeb2322e3c9824035339f4ef",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nرئیس دپارتمان VAR: مشکلی برای استفاده از VAR در بازی تراکتور و نساجی نداریم\nhttps://footballi.net/video/1082692/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86-VAR-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-VAR-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797482742.0\nویدیوی اصلی | 385 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nرئیس دپارتمان VAR: مشکلی برای استفاده از VAR در بازی تراکتور و نساجی نداریم\nhttps://footballi.net/video/1082692/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D9%BE%D8%A7%D8%B1%D8%AA%D9%85%D8%A7%D9%86-VAR-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-VAR-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797482742.0\nویدیوی اصلی | 385 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2165
       }
     },
     "updated_at": 1797447664.3578017,
     "keyboard_codes": [
+      "F368C8021C8D",
       "2E15F6753929"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
