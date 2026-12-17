@@ -88377,7 +88377,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "آخرین وضعیت ریکاردو آلوز از زبان محرم نویدکیا",
       "priority_summary": false,
@@ -88518,7 +88518,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T21:23:54.864530+00:00",
+    "finished_at": "2026-12-18T00:55:15.022832+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88558,6 +88558,14 @@
         "quality_or_format_rejected": 451,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797542276.231304,
@@ -117540,20 +117548,36 @@
         "reviewed_at": 1797541294,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwMz7D0zCH0Z9uVDHN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6d76ed9eb14e1ce50895c965ec0df300aef38ad5d753b0e59613a30b3bb567fc",
+        "reviewed_at": 1797542724,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzzz8P0TX2XP3d6pUJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "958f4b5fd16e4cf36efa968aa2b49af28767a0a0d8ba4dc710c166790296a1b8",
+        "reviewed_at": 1797542724,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 325,
+      "read": 333,
       "write": 650,
       "moderation_write": 650
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -117565,14 +117589,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 325,
+      "read_units": 333,
       "write_units": 650,
       "moderation_write_units": 650
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZDA1VVZURlBWRmsxVG5wck0wNXFUWE5OVkdNMVRtcEJNVTVVVlRWT2Ftc3pUMVJqTWsxNWQybFdWMlExWkRCV2QxWllWa1ZTTUZaRldrUlNhbE5xV2t0UmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc00xSllRbFprVlZKSVVsVlNhMDVIVGt0T2EzQkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
   "last_successful_run_slot": 998634,
   "footballi_recent_publications": {
@@ -149305,7 +149329,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 18
+      "classified_attempts": 19
     },
     "weekly": {
       "since": "2026-12-14",
@@ -149316,7 +149340,7 @@
       "mode": "auto",
       "date": "2026-12-18",
       "status": "ready",
-      "scanned": 412,
+      "scanned": 413,
       "unclassified": 0,
       "ambiguous": 60,
       "ambiguous_examples": [
@@ -154611,6 +154635,17 @@
           ],
           "topic": "other"
         }
+      },
+      "ZnAYVbAN4F4": {
+        "title": "نویدکیا: باورم نمی‌شود که اینقدر بچگانه گل خوردیم",
+        "published_at": "2026-12-17T21:24:47Z",
+        "generation": 3,
+        "signature": "d03370864dfe61153221978f40d1a8162bf3fff80f68266b39031ec3504c3675",
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -155034,15 +155069,6 @@
       "created_at": 1797542255.1402013,
       "checks": 1,
       "next_check": 1797543484.4969096
-    },
-    "iesx6MvU2xk": {
-      "source_id": "instagram:DhEAbuSTbva",
-      "url": "https://scontent-xxc1-1.cdninstagram.com/v/t51.71878-15/966497364_2055425835125902_1086543110554158196_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NDM2NzQ2OTY2NTM2OTA1MDQ1MTg5OTQ3NTg0MTQwMDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=5qE2Ov0cO8wQ7kNvwHfZtC1&_nc_oc=AdrZwEys6k5XCqxZ86pXTlvkWiZ8-l_kPjJKBIo6j7I0jjBuEb3piFyqqfamP0wiFmw&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=66rmyXODQtuBudqEtINT7Q&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXeVeihTSu97Cr4M9j3WHcpRWpeY9OjtfH8RnSeyH5FcA&oe=6B2A1757",
-      "sha256": "7f9a9abaa76add054e4120aab61d9f812451a4b638ee57418e5b9e2550053efd",
-      "created_at": 1797542261.48179,
-      "checks": 1,
-      "next_check": 1797543909.8318324,
-      "sending": true
     },
     "4dtRSk9ZAeo": {
       "source_id": "instagram:DhDx3BsNEsR",
