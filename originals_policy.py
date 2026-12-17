@@ -38,7 +38,7 @@ PRESS_DESCRIPTION = re.compile(r"^(?:ویدیو[:：]\s*)?(?:نشست خبری|�
 FLOWER_SURNAME = re.compile(r"(?<!\w)گل[\s-]*محمدی(?!\w)")
 ATTRIBUTED_TITLE = re.compile(r"^[^:：|+＋.!؟\d]{2,45}[:：]\s*(?=\S)")
 GOAL_RECOLLECTION = re.compile(
-    r"(?<!\w)گل\s+(?:می\s+)?ن?(?:خورد|زد)(?:یم|ید|ند|م|ی)?(?!\w)"
+    r"(?<!\w)گل\s+(?:ن?می\s+|ن?)(?:خورد|زد)(?:یم|ید|ند|م|ی)?(?!\w)"
 )
 
 
@@ -54,6 +54,15 @@ def source_press_conference(candidate):
                 and PRESS_DESCRIPTION.search(normalize_persian(description)))
 
 
+def press_quote_footage_title(title):
+    """Keep clip markers while removing a named speaker's goal recollection."""
+    title = FLOWER_SURNAME.sub("گلمحمدی", title)
+    attribution = ATTRIBUTED_TITLE.match(title)
+    if attribution:
+        return title[:attribution.end()] + GOAL_RECOLLECTION.sub(" ", title[attribution.end():])
+    return title
+
+
 def editorial_review_topic(candidate, *, title_only=False):
     from scrapers import normalize_persian
 
@@ -66,8 +75,9 @@ def editorial_review_topic(candidate, *, title_only=False):
             matches.append((signal.start(), topic))
     if matches:
         return min(matches)[1]
-    if not title_only and not clip and source_press_conference(candidate):
-        return "interview"
+    if not title_only and source_press_conference(candidate):
+        if not CLIP_TITLE.search(press_quote_footage_title(title)):
+            return "interview"
     return ""
 
 
@@ -154,13 +164,7 @@ def prohibited(candidate, *extra):
             # real footage indicators. Avoid treating Golmohammadi as a goal.
             title = normalize_persian(candidate.get("title") or candidate.get("source_title") or "").casefold()
             description = normalize_persian(candidate["source_editorial_description"]).casefold()
-            footage_title = FLOWER_SURNAME.sub("گلمحمدی", title)
-            if ATTRIBUTED_TITLE.match(footage_title):
-                # "گل خوردیم" is a statement, not a clip label. Consider this
-                # only with exact same-ID press-conference evidence above.
-                # All other clip/footage terms remain visible to the checks.
-                footage_title = GOAL_RECOLLECTION.sub(" ", footage_title)
-            if (is_match_broadcast_footage(footage_title)
+            if (is_match_broadcast_footage(press_quote_footage_title(title))
                     or CLIP_TITLE.search(description)
                     or any(is_match_broadcast_footage(normalize_persian(value).casefold())
                            for value in _text_values(review_source_tags(candidate)))):
