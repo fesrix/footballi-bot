@@ -7,11 +7,26 @@
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Not run in this execution.
-- **Process video queue:** Not run in this execution.
-- **Review YouTube comments:** Not run in this execution.
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
+- **Process video queue:** Finished. Details are below or in the step log.
+- **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Not run in this execution.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
+
+### Videos
+- Found 3 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
+- 1 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Missing audio.
+- Telegram review, 450 videos: The file did not pass the video quality or format checks.
+- Telegram review, 231 videos: Declined during Telegram review.
+
+### Comments
+- Found 5 new comments; reviewed 5.
+- Sent 0 replies, removed 1 comments, and kept 4 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -25,6 +40,13 @@
 | VIDEOCAST | 5 | 3856 | 10611.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
+## Uploads today
+- Regular long videos: 12; Shorts: 11; priority uploads: 1.
+
+## Live match priority
+- Fixture source: ok | Iranian fixtures: 3
+- Match-day candidates: 0 | Priority approved: 0
+
 ## Publishing decisions from Analytics
 - Data through: 2026-12-14 | Revision: 8265e1789aa19769
 - Updated profiles: none
@@ -33,7 +55,7 @@
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
 
 ## Smart playlists
-- Mode: report | Status: ready | Tehran date: 2026-12-17
+- Mode: auto | Status: ready | Tehran date: 2026-12-17
 - Public uploads indexed: 406 | Awaiting classification: 13 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 1 (0 archive, 1 new)
@@ -44,14 +66,14 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 9 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR2Lb5kN0V38) روی سکوها | هواداران و ورزشگاه · 4 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 34 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 12 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
-- باشگاه صنعت نفت · 11 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
+- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 19 related videos
+- باشگاه صنعت نفت · 11 related, 2 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - باشگاه ذوب آهن · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
 - باشگاه پیکان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
