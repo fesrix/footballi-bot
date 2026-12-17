@@ -24,7 +24,7 @@ on:
 
 jobs:
   blocked:
-    if: github.event_name == 'workflow_dispatch' && (github.ref != 'refs/heads/main' || ((inputs.mode == 'manifest' || inputs.mode == 'maintain') && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES != 'true') || !contains(fromJSON('["report","manifest","maintain"]'), inputs.mode))
+    if: github.event_name == 'workflow_dispatch' && (github.ref != 'refs/heads/main' || ((inputs.mode == 'manifest' || inputs.mode == 'maintain') && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES != 'true') || (inputs.mode == 'manual' && github.workflow_ref != 'fesrix/footballi-bot/.github/workflows/uploader.yml@refs/heads/main') || !contains(fromJSON('["report","manifest","maintain","manual"]'), inputs.mode))
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions: {}
@@ -35,6 +35,8 @@ jobs:
         run: |
           if [[ "$GITHUB_REF" != refs/heads/main ]]; then
             echo "::error::Select the main branch in Run workflow."
+          elif [[ "$ARCHIVE_MODE" == manual ]]; then
+            echo "::error::Use the Apply approved playlist updates checkbox in the main Footballi workflow."
           elif [[ "$ARCHIVE_MODE" == manifest || "$ARCHIVE_MODE" == maintain ]]; then
             echo "::error::Playlist writes require repository variable FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES=true. Choose report for a read-only run."
           else
@@ -66,18 +68,18 @@ jobs:
         run: timeout --kill-after=5s 180s python -u archive_playlist_worker.py --mode report --remote-checkpoint
 
   apply:
-    if: github.ref == 'refs/heads/main' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES == 'true' && (inputs.mode == 'manifest' || inputs.mode == 'maintain' || github.event_name == 'schedule' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'maintain')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' && inputs.mode == 'manual' && github.workflow_ref == 'fesrix/footballi-bot/.github/workflows/uploader.yml@refs/heads/main' || vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES == 'true' && (inputs.mode == 'manifest' || inputs.mode == 'maintain' || github.event_name == 'schedule' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'maintain'))
     concurrency:
       group: footballi-archive-playlists
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: ${{ inputs.mode == 'manual' && 12 || 5 }}
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ inputs.mode == 'manual' && github.sha || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -93,4 +95,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          timeout --kill-after=5s 180s python -u archive_playlist_worker.py --mode "$ARCHIVE_MODE" --remote-checkpoint
+          limit=180s
+          if [[ "$ARCHIVE_MODE" == manual ]]; then limit=600s; fi
+          timeout --kill-after=5s "$limit" python -u archive_playlist_worker.py --mode "$ARCHIVE_MODE" --remote-checkpoint

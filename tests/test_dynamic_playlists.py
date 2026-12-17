@@ -203,6 +203,44 @@ class ArchiveAndPublicationTests(unittest.TestCase):
         self.assertIsNone(smart.ensure_pending(self.youtube, state, (("پیکان", "", ""), 5), [], TODAY, save))
         self.assertEqual(len(members), 5)
 
+    def test_auto_reserves_archive_destinations_without_the_write_variable(self):
+        from archive_playlist_worker import MANIFEST
+
+        spec = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        unrelated = playlist("PLunrelated", "باشگاه ملوان")
+        reserved = playlist("PLarchive", spec["abadan"]["title"])
+        archive_group = ("صنعت نفت", "", "")
+        candidate = {"group": archive_group, "title": "گفت‌وگوهای نفت آبادان", "required": 5}
+        state = {"dynamic_playlists": {"pending": {"id": reserved["id"], "group": archive_group}}}
+
+        def refresh(_youtube, _uploads, dynamic, _today, _save):
+            dynamic.update(videos={IDS[0]: video(NOW)}, scan={})
+
+        additions = {row["id"]: {"title": row["snippet"]["title"], "ids": {IDS[0]}}
+                     for row in (unrelated, reserved)}
+        self.uploads_page.return_value.execute.return_value = {"items": []}
+        self.public_query.return_value.execute.return_value = {
+            "items": [{"id": IDS[0], "status": {"privacyStatus": "public"}}]}
+        self.youtube.playlistItems.return_value.insert.return_value.execute.return_value = {"id": "member"}
+        with patch.dict(os.environ), \
+             patch.object(smart, "refresh_archive", side_effect=refresh), \
+             patch.object(smart, "classify_videos", return_value="ready"), \
+             patch.object(smart, "recover_archive_formats"), \
+             patch.object(smart, "playlist_inventory", return_value=[unrelated, reserved]), \
+             patch.object(smart, "proposed_changes", return_value=({archive_group: {IDS[0]}}, additions, [candidate])):
+            os.environ.pop("FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES", None)
+            smart.run(self.youtube, state, "auto", Mock(), now=NOW)
+
+        dynamic = state["dynamic_playlists"]
+        self.assertNotIn("pending", dynamic)
+        self.assertEqual(dynamic["archive_reserved_pending"][smart.marker(archive_group)]["id"], reserved["id"])
+        self.assertEqual(dynamic["summary"]["proposed"][0]["reason"], "managed_by_archive")
+        self.youtube.playlists.return_value.insert.assert_not_called()
+        self.youtube.playlists.return_value.update.assert_not_called()
+        insert = self.youtube.playlistItems.return_value.insert
+        insert.assert_called_once()
+        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["playlistId"], unrelated["id"])
+
     def test_auto_applies_verified_memberships_immediately_with_archive_pending(self):
         state = {}
         self.uploads_page.return_value.execute.return_value = {"items": [

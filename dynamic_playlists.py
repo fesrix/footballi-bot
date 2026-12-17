@@ -803,7 +803,7 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
                 summary["archive_analytics"] = f"deferred ({type(exc).__name__})"
         archive_hits = set(archive_evidence.get("ids", [])) if archive_evidence.get("day") == date_key else set()
         groups, additions, candidates = proposed_changes(state, dynamic, playlists, today, archive_hits)
-        if auto and os.getenv("FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES") == "true":
+        if auto:
             exclude_archive_destinations(dynamic, playlists, additions, candidates, save)
         summary.update(proposed=[{**{key: value for key, value in row.items() if key != "group"},
                                   "examples": sorted(groups[row["group"]])[:3]}
