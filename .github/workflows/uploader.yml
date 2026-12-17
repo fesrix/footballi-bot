@@ -300,6 +300,17 @@ jobs:
           FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
         run: timeout --kill-after=5s 2220s python -u footballi_uploader.py --process-large-media
 
+      - name: Assign confirmed new uploads to approved playlists
+        if: ${{ !cancelled() && github.ref == 'refs/heads/main' && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          FOOTBALLI_NEW_UPLOAD_PLAYLISTS_LIVE: "true"
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+        run: timeout --kill-after=5s 60s python -u new_upload_playlists.py
+
       - name: Write run report
         id: report
         if: ${{ always() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' }}

@@ -63,6 +63,7 @@ import large_media
 import media_utils
 import instagram_cover
 import instagram_audio
+import new_upload_playlists
 import packaging_pilot
 import scrapers
 import originals_policy as originals
@@ -2256,6 +2257,12 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                 print(f"⬆️ [UPLOADING] {int(status.progress() * 100)}% complete...")
 
         vid_id = response["id"]
+        new_upload_playlists.record_confirmed_upload(
+            state, vid_id, candidate.get("source_website_title") or source_title,
+            candidate.get("source_editorial_description"),
+            trusted_source=website_long or official_instagram_short(candidate, is_short, route)
+            or (is_trusted_source_url(source_url) and urlsplit(source_url).hostname in {"footballi.net", "www.footballi.net"}),
+        )
         if approval_card:
             telegram.mark_published(approval_card, vid_id, is_short=is_short)
         if route:
