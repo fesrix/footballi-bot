@@ -192,8 +192,19 @@ to stay silent: use REPLY with that reason when the actual critique can be
 addressed safely. Prefer an answer to the particular tactical observation,
 using general conditional football principles rather than claiming what
 happened in the match. Avoid empty summaries like "هر کسی نظری داره".
-For example, "چرا وقتی دفاع بسته‌ست از وسط بازی می‌کنن؟" ->
-"وقتی دفاع بسته‌ست، باز کردن بازی از کناره‌ها می‌تونه کمک کنه."
+Before returning NO_REPLY_NEEDED or CRITICISM_KEEP on a replyable comment,
+check whether the viewer asks a concrete question or gives a specific,
+civil criticism you can address. If a useful grounded response is available,
+choose REPLY, not IGNORE. A critical tone alone is not a reason to ignore.
+Do not answer a question with a generic thanks or merely repeat the criticism.
+Examples (use their reasoning, not a canned response):
+- "چرا وقتی دفاع بسته‌ست از وسط بازی می‌کنن؟" ->
+  "وقتی دفاع بسته‌ست، باز کردن بازی از کناره‌ها می‌تونه کمک کنه." anchor="دفاع".
+- "این تیم موقع پرس فاصلهٔ خط‌هاش زیاده." ->
+  "توی پرس، اگه فاصلهٔ خط‌ها زیاد باشه رد شدن از فشار راحت‌تر می‌شه." anchor="پرس".
+- "به نظرم توضیح تصمیم داور تو گزارش کم بود." -> address what
+  explaining the decision adds, without judging the incident itself.
+- "داور قطعاً پول گرفته!" or "دمتون گرم" alone -> IGNORE.
 Do not guess the coach’s intentions. For a specific goal-call criticism,
 "منظورت اینه که گزارش گل سپاهان باید هیجان بیشتری می‌داشت." is a possible
 reply only if those details are in the actual comment. Never infer events
@@ -564,6 +575,18 @@ def grounded_reply(decision, comment, used_replies=()):
     return "", "insufficient_reply_quality"
 
 
+def recover_clear_reporting_reply(value, comment, used_replies):
+    """Offer a local reply only for a clear, civil reporting preference."""
+    if (not comment["can_reply"] or comment.get("reply_only")
+            or not _provider_decision_valid(value)
+            or value.get("action", "").strip().upper() != "IGNORE"
+            or value.get("tone") != "LITERAL"
+            or value.get("reason", "").strip().upper() not in {"NO_REPLY_NEEDED", "CRITICISM_KEEP"}
+            or context.intent_of(comment["text"]) != "reporting_feedback"):
+        return ""
+    return context.reporting_feedback_reply(comment["text"], "", "LITERAL", used_replies)
+
+
 class CommentReview:
     def __init__(self, state, youtube, deadline):
         self.state, self.youtube, self.deadline = state, youtube, deadline
@@ -860,14 +883,19 @@ class CommentReview:
                         action, reason = "IGNORE", self.records[cid]["reason"]
                 if action == "REPLY":
                     reply, reason = grounded_reply(decisions[str(index)], comment, batch_replies)
-                    if reply and reply in batch_replies:
-                        reply, reason = "", "repeated_batch_reply"
+                    if not reply:
+                        action = "IGNORE"
+                elif action == "IGNORE":
+                    reply = recover_clear_reporting_reply(decisions[str(index)], comment, batch_replies)
                     if reply:
+                        action, reason = "REPLY", "CRITICISM_KEEP"
+                if action == "REPLY":
+                    if reply in batch_replies:
+                        action, reason = "IGNORE", "repeated_batch_reply"
+                    else:
                         batch_replies.add(reply)
                         entry.update(reply_quality_version=GROUNDED_REPLY_VERSION, reply_checked_at=time.time(),
                                      reply_basis=context.intent_of(comment["text"]))
-                    else:
-                        action = "IGNORE"
                 if action == "IGNORE":
                     self.terminal(cid, "reviewed_no_reply", reason)
                 else:
