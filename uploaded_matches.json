@@ -88158,7 +88158,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T19:31:57.598545+00:00",
+    "finished_at": "2026-12-17T23:03:40.764514+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88188,7 +88188,25 @@
     },
     "end_screen_video_ids": [
       "XVQCWwhy_wI"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 232,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 451,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 13,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
+    }
   },
   "last_short_upload_timestamp": 1797529388.985231,
   "learning": {
@@ -117058,22 +117076,62 @@
         "reviewed_at": 1797534210,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz5m8HMupEQQ7_eSSZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5ba96a7ee4e37a6abd06728666c8f9cb90b98b9fc9d9d7a653c2ce02bc3fa5db",
+        "reviewed_at": 1797536029,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxB2-RjdzpSFqCHPmh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2b2f555e85f6620b204dba3b8d237a1d18cb862232c202021316519277492e56",
+        "reviewed_at": 1797536029,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgztNc8UCh6cDYxhI-54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "70c5dbf0ce8cf2520b73e140936050eea21340107c02e2dcb93bb656b4fd2e0e",
+        "reviewed_at": 1797536029,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw9vRxNK4imEIaLU2t4AaABAg.AeXIOpikp-pAeXOuTF8PFr": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1004337c3ae1c2c1b98517970e6d53b201e19c100cae9ce3c9595b31bb0d137b",
+        "reviewed_at": 1797536029,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy4iB47Hl2-utcM5MZ4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "8ac1e85a09f77bcaa6cd1a8391bf1abad34cf52e59056d40603d4d0b8520b790",
+        "reviewed_at": 1797536030,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 276,
-      "write": 500,
-      "moderation_write": 500
+      "read": 285,
+      "write": 550,
+      "moderation_write": 550
     },
     "last_run": {
-      "discovered": 13,
-      "reviewed": 13,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
+      "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 5,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -117083,16 +117141,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 276,
-      "write_units": 500,
-      "moderation_write_units": 500
+      "read_units": 285,
+      "write_units": 550,
+      "moderation_write_units": 550
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxVVRUTk5la0V5VFVSQmVVNVVWWE5OVkdNMVRucEZlRTE2WTNwTlJGbDNUVVJKTVU1VGQybFdWMlF6VGxSU2VFMXJTVEZZTUZwWlVWWkNiV0ZJYkZwUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak1VNUlSWGxSYWxabVVteG9RbFZIV205bFZteERUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5VVZUQk9lbU14VGtSQmVVNTZRWE5OVkdNMVRtcHJOVTVVVVROT2VsVXdUVVJKTTAxRGQybFdWMlEyVmtWS1RscFZNVmxYV0ZwT1VsZEtjbE5yYUVOUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZWRnJNV3hVVm1oYVpHc3hSbGx0ZEV0VFJVcERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998630,
+  "last_successful_run_slot": 998631,
   "footballi_recent_publications": {
     "1082964": 1797535912.9714797,
     "1082963": 1797535912.9714797,
@@ -146790,17 +146848,20 @@
         "generation": 1,
         "sha256": "ceea57b134583985946c58ed8d3765431243d1b6deba9802f59102cbebf6ab33",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nداستان یک بازی؛ لاتزیو 2-1 رم\nhttps://footballi.net/video/1082961/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%D8%A7%D8%AA%D8%B2%DB%8C%D9%88-2-1-%D8%B1%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797535296.0\nویدیوی اصلی | 458 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nداستان یک بازی؛ لاتزیو 2-1 رم\nhttps://footballi.net/video/1082961/%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%D8%A7%D8%AA%D8%B2%DB%8C%D9%88-2-1-%D8%B1%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797535296.0\nویدیوی اصلی | 458 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2301
       }
     },
     "updated_at": 1797535872.6959841,
     "keyboard_codes": [
-      "E907DB0A23A1",
-      "FB4C2C500E52"
+      "544A536C791D",
+      "EC7A2194E6BA",
+      "09FD7CBE2305",
+      "60587CF9C795"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 4,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -148631,7 +148692,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 41
+      "classified_attempts": 42
     },
     "weekly": {
       "since": "2026-12-14",
@@ -148642,7 +148703,7 @@
       "mode": "auto",
       "date": "2026-12-17",
       "status": "ready",
-      "scanned": 406,
+      "scanned": 407,
       "unclassified": 13,
       "ambiguous": 54,
       "ambiguous_examples": [
@@ -153810,6 +153871,17 @@
         "signature": "50906951916ac1f930a6b30d693e3ce486489668939ff1e0fa2c01357df1b7d3",
         "checked_day": "2026-12-17",
         "invalid_attempts": 1
+      },
+      "XVQCWwhy_wI": {
+        "title": "افاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد",
+        "published_at": "2026-12-17T19:32:53Z",
+        "generation": 3,
+        "signature": "8aa825d9f974b234c1aec698358454802e44c67f75924ecac89d2c164cd93025",
+        "checked_day": "2026-12-17",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
