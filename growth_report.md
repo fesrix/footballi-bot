@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-16 → 2026-12-14
-- Tracked videos: 441
+- Tracked videos: 442
 - Queue size: 1
 - Uploads today: 12
 
@@ -15,12 +15,12 @@
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
+- Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 443 videos: The file did not pass the video quality or format checks.
+- Telegram review, 444 videos: The file did not pass the video quality or format checks.
 - Telegram review, 227 videos: Declined during Telegram review.
 
 ### Comments
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 146 | 1251780 | 529188.0 | 1450 |
-| VIDEO | 257 | 292019 | 502975.0 | 583 |
+| VIDEO | 258 | 292019 | 502975.0 | 583 |
 | SUMMARY | 19 | 44312 | 159055.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 10 | 4888 | 11706.0 | 12 |
@@ -42,12 +42,6 @@
 
 ## Uploads today
 - Regular long videos: 6; Shorts: 6; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open Fv-di-vR8_k in Studio](https://studio.youtube.com/video/Fv-di-vR8_k/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 3
@@ -59,10 +53,9 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 158 mature samples, preferred Tehran times: 17:00
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 18:10 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-17
+- Mode: auto | Status: ready | Tehran date: 2026-12-17
 - Public uploads indexed: 394 | Awaiting classification: 5 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 1 (0 archive, 1 new)
