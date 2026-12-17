@@ -1321,7 +1321,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 38,
+      "attempt_count": 39,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1337,6 +1337,52 @@
         "format": "main",
         "source_published_at": "2026-12-16T15:15:45+00:00",
         "duration_seconds": 459.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1082754,
+      "published_at": 1797499709.0,
+      "discovered_at": 1797499885.8731794,
+      "url": "https://footballi.net/video/1082754/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%85%D8%B5%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
+      "title": "نشست خبری بیزاتی پیش از مصاف استقلال با فجرسپاسی",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | استقلال,فجر سپاسی,نشست خبری,اوزجان بیزاتی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-cb4620c1-6bf8-4a64-88a8-ff85adb9103f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/UqsP1EORZM2S2mKFFx0JpcmOvFta5dxjDKHjzu9S.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082754/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%85%D8%B5%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
+      "source_published_at": 1797499709.0,
+      "source_first_seen_at": 1797499885.6473324,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797499885.8733313,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 271.371,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-17T09:28:29+00:00",
+        "duration_seconds": 271.371,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -3816,7 +3862,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082754,
+  "max_seen_video_id": 1082755,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -86581,8 +86627,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T13:02:04.004236+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-17T10:01:34.916506+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -86600,28 +86646,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "b32d610ee430cd52",
+      "revision": "4dbdf88727bff491",
       "changes": [
-        "main"
+        "main",
+        "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 225,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 418,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797498123.526514,
@@ -115203,6 +115232,7 @@
   },
   "last_successful_run_slot": 998611,
   "footballi_recent_publications": {
+    "1082755": 1797501694.2360737,
     "1082754": 1797499885.6473324,
     "1082753": 1797498096.2077467,
     "1082752": 1797498096.2077467,
@@ -115301,8 +115331,7 @@
     "1082445": 1797365689.3220832,
     "1082443": 1797365689.3220832,
     "1082434": 1797363069.8091536,
-    "1082429": 1797359499.2785141,
-    "1082428": 1797359499.2785141
+    "1082429": 1797359499.2785141
   },
   "live_fixtures": {
     "fixtures": [
@@ -115314,7 +115343,7 @@
         "kickoff_at": "2026-12-17T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T13:00:53.722827+03:30",
+        "fetched_at": "2026-12-17T13:31:11.828808+03:30",
         "parser_version": 1
       },
       {
@@ -115325,7 +115354,7 @@
         "kickoff_at": "2026-12-17T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T13:00:53.722827+03:30",
+        "fetched_at": "2026-12-17T13:31:11.828808+03:30",
         "parser_version": 1
       },
       {
@@ -115336,39 +115365,39 @@
         "kickoff_at": "2026-12-17T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-17T13:00:53.722827+03:30",
+        "fetched_at": "2026-12-17T13:31:11.828808+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-17T13:00:53.722827+03:30",
+    "fetched_at": "2026-12-17T13:31:11.828808+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1082754,
-      "published_at": 1797499709.0,
-      "discovered_at": 1797499885.8731794,
-      "url": "https://footballi.net/video/1082754/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%85%D8%B5%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
-      "title": "نشست خبری بیزاتی پیش از مصاف استقلال با فجرسپاسی",
-      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | استقلال,فجر سپاسی,نشست خبری,اوزجان بیزاتی",
+      "video_id": 1082755,
+      "published_at": 1797499905.0,
+      "discovered_at": 1797501694.9162374,
+      "url": "https://footballi.net/video/1082755/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%88%D8%B2%D8%AC%D8%A7%D9%86-%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%DA%A9%D9%88%D8%B4%DA%A9%DB%8C-%D9%88-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C",
+      "title": "صحبت‌های اوزجان بیزاتی مربی استقلال درباره کوشکی و آسانی",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | استقلال,علیرضا کوشکی,یاسر آسانی,اوزجان بیزاتی",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-cb4620c1-6bf8-4a64-88a8-ff85adb9103f.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-f0f839d6-0167-4d31-a961-5a020e853317.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/UqsP1EORZM2S2mKFFx0JpcmOvFta5dxjDKHjzu9S.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/FjJ62TcHFcqiOJG0IhvJ4ZHMlCOjROjC4TuUUBFK.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082754/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%85%D8%B5%D8%A7%D9%81-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
-      "source_published_at": 1797499709.0,
-      "source_first_seen_at": 1797499885.6473324,
+      "source_url": "https://footballi.net/video/1082755/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%88%D8%B2%D8%AC%D8%A7%D9%86-%D8%A8%DB%8C%D8%B2%D8%A7%D8%AA%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%DA%A9%D9%88%D8%B4%DA%A9%DB%8C-%D9%88-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C",
+      "source_published_at": 1797499905.0,
+      "source_first_seen_at": 1797501694.2360737,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797499885.8733313,
+      "discovery_timestamp": 1797501694.9164667,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -115427,7 +115456,7 @@
       "discovery_timestamp": 1797498097.0419133,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082752,
@@ -143086,7 +143115,7 @@
         "notice": "رد شد."
       },
       "footballi:1082754": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "79e98d591c08d8b5be562ce42a1032fc",
         "generation": 1,
@@ -143102,8 +143131,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797501666.1156402,
@@ -143111,10 +143141,7 @@
       "79E98D591C08",
       "F309F675DEF3"
     ],
-    "receipts": {
-      "2183": "رد شد.",
-      "2184": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
