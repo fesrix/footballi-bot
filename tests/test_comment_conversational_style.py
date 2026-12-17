@@ -76,6 +76,41 @@ class ConversationalCommentStyleTests(unittest.TestCase):
                     if expected is not None:
                         self.assertEqual(youtube.replies[0]["snippet"]["textDisplay"], expected)
 
+    def test_clear_reporting_feedback_can_be_rescued_at_reply_boundary(self):
+        feedback = "گزارشگر باید بی‌طرف باشه، حتی اگه طرفدار یه تیمه."
+        ignore = decision(action="IGNORE")
+        cases = (
+            (feedback, ignore, 1),
+            (feedback, {**ignore, "reason": "CRITICISM_KEEP"}, 1),
+            (feedback, {**ignore, "reason": "UNCERTAIN_KEEP", "tone": "UNCERTAIN"}, 0),
+            ("عالی بود 👏", ignore, 0),
+            ("گزارشگر طرفدار تیمه و رشوه گرفته، باید بی‌طرف باشه.", ignore, 0),
+            ("چه گزارش عالی و بی‌نقصی، فقط گزارشگر گل رو ندید 😂", ignore, 0),
+            ("نتیجه پرسپولیس چند شد؟", ignore, 0),
+        )
+        for text, response, expected in cases:
+            with self.subTest(text=text, reason=response["reason"]):
+                youtube = YouTube(1)
+                youtube.top["0"]["snippet"]["textDisplay"] = text
+                worker = cm.CommentReview({}, youtube, time.monotonic() + 210)
+                worker.channel_id = "owner"
+                with patch.object(cm, "save_history"), \
+                     patch.object(cm, "ai_evaluate_comments", return_value={"0": response}) as model, \
+                     patch.object(cm.context, "fetch_facts", return_value=[]):
+                    worker.scan(None, 1)
+                    worker.review_pending()
+                    worker.apply_decisions()
+                model.assert_called_once()
+                self.assertEqual(youtube.insert_calls, expected)
+                if expected:
+                    self.assertIn("بی‌طرف", youtube.replies[0]["snippet"]["textDisplay"])
+
+    def test_rescue_never_reopens_a_thread_or_previously_reviewed_comment(self):
+        text = "گزارشگر باید بی‌طرف باشه."
+        approved_ignore = decision(action="IGNORE")
+        for comment in ({"can_reply": False}, {"can_reply": True, "reply_only": True}):
+            self.assertEqual(cm.recover_clear_reporting_reply(approved_ignore, {**comment, "text": text}, ()), "")
+
     def test_fact_renderer_keeps_exact_names_scores_and_reported_wording(self):
         result = {"kind":"result", "home":"تیم نمونه شمال", "away":"تیم نمونه جنوب",
                   "score":(2,2), "penalties":(4,5)}
