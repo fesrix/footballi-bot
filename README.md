@@ -342,3 +342,31 @@ moderation capacity can still be spent on replies. The per-run reply cap is
 12 and the ordinary AI review pass still evaluates up to 96 comments in
 batches. At the daily write cap, discovery and the queue are preserved but
 the bot does not spend model calls drafting replies it cannot send.
+
+### Controlled archive playlist review
+
+The **Archive playlist review** workflow uses its own concurrency group.
+Scheduled runs remain inactive until `FOOTBALLI_ARCHIVE_PLAYLISTS_MODE` is set
+to `report` or `maintain`. Dispatch `report` from main first to verify the
+existing `YOUTUBE_TOKEN` can read the official channel and see the manifest's
+membership gaps and ambiguous destinations. Report has read-only repository
+permissions, reads the isolated checkpoint if present, and creates no
+checkpoint or AI request.
+
+After reviewing the output, set `FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES=true`.
+Allow any already-running older playlist writer to finish before the first
+apply. Dispatch `manifest` from main to apply the reviewed entries in
+`approved_archive_playlists.json`; repeats are safe after verified outcomes.
+Select `maintain` for periodic additions to existing approved destinations.
+With an existing AI key, maintenance can classify ambiguous, evidenced titles
+within its one-call budget. Legacy dynamic routing retains unrelated targets
+and defers the archive destinations while the write guard is enabled. The
+archive runner will also defer a destination already registered by the
+uploader's static playlist routes.
+
+The first write creates the `archive-playlists-state` branch with the intent
+checkpoint. The workflow token must be permitted to create and fast-forward
+that ref. Each checkpoint compares the prior ref before proceeding. A proven
+rejection allows independent work; an uncertain outcome is read back and
+held until verified. Inspect both the playlist and the checkpoint before
+resolving a pending intent manually.
