@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-16 → 2026-12-14
-- Tracked videos: 430
+- Tracked videos: 431
 - Queue size: 1
 - Uploads today: 1
 
@@ -15,24 +15,24 @@
 
 ### Videos
 - Found 2 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 417 videos: The file did not pass the video quality or format checks.
+- Telegram review, 418 videos: The file did not pass the video quality or format checks.
 - Telegram review, 225 videos: Declined during Telegram review.
 
 ### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 140 | 1251780 | 529188.0 | 1450 |
+| SHORTS | 141 | 1251780 | 529188.0 | 1450 |
 | VIDEO | 252 | 292019 | 502975.0 | 583 |
 | SUMMARY | 19 | 44312 | 159055.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -48,12 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-14 | Revision: 1ccd05be33d1557f
-- Updated profiles: main, short
+- Data through: 2026-12-14 | Revision: b32d610ee430cd52
+- Updated profiles: main
 - Candidates with an Analytics adjustment: 0
-- main: 142 mature samples, preferred Tehran times: 17:00
+- main: 147 mature samples, preferred Tehran times: 17:00
 - short: 96 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 12:32 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-17
