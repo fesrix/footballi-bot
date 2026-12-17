@@ -88113,7 +88113,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T19:02:18.684035+00:00",
+    "finished_at": "2026-12-17T22:33:02.216249+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88134,6 +88134,24 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 231,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 451,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 12,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1797529388.985231,
@@ -116900,22 +116918,126 @@
         "reviewed_at": 1797532305,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz3EV1qnGP31KezojZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "94fd4dbce7bb189680445ad84e621c9f47b846376b16e58bf5351c7b8bc25eb1",
+        "reviewed_at": 1797534195,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwoV3RNXs6Hco3HhdB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7185550a1a918fff58d1edf95ac305a5eb851c0676afc616d8849233ada5386a",
+        "reviewed_at": 1797534195,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyNWh6oL3WfoNJ4Ukx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5d405d6065945675f701eebe209cadff6ad44ab1c9bb5a25dd8efd6b67f24eba",
+        "reviewed_at": 1797534195,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxQrWRLQfyM64WqQ5J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "83ee3abce280d918ea0bdae8196dde7f8452a653aa1d3127b6bd96ad77ad792a",
+        "reviewed_at": 1797534195,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKthBd_Mi_ssdHi9V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f38a5ab0a97f6c5e73fa08020072188e4266cb02e3fc10d0a9ce4a8a714a5f67",
+        "reviewed_at": 1797534196,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz-UFNTy4lN5mXS1FV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2b4e606673d80ddef08a63129d8b1d263460dc0780e85c01dba51e0b79778b94",
+        "reviewed_at": 1797534206,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgypLp9eup-5o7PqFvx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b570347ee562e65cf843908480db06c8a0881821ef4f203f49db637cb2111870",
+        "reviewed_at": 1797534206,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwPVY8l4NUX7r7kMbt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "1059e6cd21dccbfdbd85b723b732e33881cf3b4d89d211d729f934ca6854d8da",
+        "reviewed_at": 1797534206,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwhz6S8lbX2UH4_hul4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "998549f8c96d88ce4509f9c413a8d505a100a472bf678417d6f5350f002b36c9",
+        "reviewed_at": 1797534207,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzmp7KM9h9sjTQ1ww14AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "77069d47e81b4c4daeab2bb3d40ad68e7fc671e6b6fc9f30624bb538f5394306",
+        "reviewed_at": 1797534208,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzbniKcMewEwlyc6kl4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "d9c22342ee2ac063eeb42b9dd9bf48dafd1761bc97a0bd493f9ea3b290311d44",
+        "reviewed_at": 1797534209,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxJF2HpUwCjS16srVN4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "08150e4067a66cb8c63725867ffb7369b5248b84ec7b983fccc088b38d057c03",
+        "reviewed_at": 1797534209,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw9vRxNK4imEIaLU2t4AaABAg.AeXIOpikp-pAeXNYK1tAqx": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "32e86922b799eb894ca7d79411a1034952aba9478bf8846421eb8e884ef1c53e",
+        "reviewed_at": 1797534210,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 261,
-      "write": 250,
-      "moderation_write": 250
+      "read": 276,
+      "write": 500,
+      "moderation_write": 500
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 13,
+      "reviewed": 13,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 8,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 5,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -116925,16 +117047,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 261,
-      "write_units": 250,
-      "moderation_write_units": 250
+      "read_units": 276,
+      "write_units": 500,
+      "moderation_write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VWF6Rk9lbXMxVGtSUk0wOVVTWE5OVkdNMVRucEZOVTlVVlROUFZHc3dUa1JqTlUxcGQybFdWMlEwWW5wWmVsVlZaekJsUm1oQ1VWZFdSMDVJUmxsaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RrNXFUbEpUUkZJMFYwVkdRbHBWV1RCalZtaHpUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxVVRUTk5la0V5VFVSQmVVNVVWWE5OVkdNMVRucEZlRTE2WTNwTlJGbDNUVVJKTVU1VGQybFdWMlF6VGxSU2VFMXJTVEZZTUZwWlVWWkNiV0ZJYkZwUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak1VNUlSWGxSYWxabVVteG9RbFZIV205bFZteERUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998629,
+  "last_successful_run_slot": 998630,
   "footballi_recent_publications": {
     "1082956": 1797534137.1063862,
     "1082955": 1797534137.1063862,
@@ -117158,7 +117280,9 @@
       "discovery_timestamp": 1797534138.6840107,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1082924,
@@ -146496,14 +146620,18 @@
         "generation": 1,
         "sha256": "bad2111bb4a1c4a5c8d22e7b7b7d0dc65857cdecb7025a4450d232b4de7f227f",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nافاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد\nhttps://footballi.net/video/1082946/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%AF%D9%87%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797532704.0\nویدیوی اصلی | 226 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nافاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد\nhttps://footballi.net/video/1082946/%D8%A7%D9%81%D8%A7%D8%B6%D9%84%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%AF%D9%87%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797532704.0\nویدیوی اصلی | 226 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2292
       }
     },
     "updated_at": 1797529299.6405187,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E907DB0A23A1",
+      "FB4C2C500E52"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
