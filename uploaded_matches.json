@@ -88173,7 +88173,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T20:31:39.634744+00:00",
+    "finished_at": "2026-12-18T00:02:04.215794+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88196,6 +88196,24 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 236,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 451,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797529388.985231,
@@ -117116,20 +117134,44 @@
         "reviewed_at": 1797537828,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw8grabF371F8FG1Fx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e25d9f10becd2c01f0e854fed3ef3632bcc182a9974b9cb3d105c290f94184a8",
+        "reviewed_at": 1797539530,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxJejsFhUq5VeLV1hh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c0104fd5bfc888d6f584fd56d687e15be8bc73af7f7347311bd4ca6f714c22a1",
+        "reviewed_at": 1797539530,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz7LHEexLbSJ8WCS6F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f10cb10b63a54915b913b1b5e24b4d45d768983916b2c6ec57ae52409e2733df",
+        "reviewed_at": 1797539530,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 293,
+      "read": 302,
       "write": 550,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -117141,16 +117183,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 293,
+      "read_units": 302,
       "write_units": 550,
       "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1cVVURk5WRWt4VDBSVk1FNTZZM05OVkdNMVRtcG5NazVFVlhoTmFsVTBUbFJSTTA1NWQybFdWMlF6Vld4dk5XTkVVazVZTUU1SlRtNWpkRlZ1Vm10YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1UxZHFiSGRPUlRGbVVUQm5NbVI1TVZOa1YxSnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5VVJYcE5lbEY1VDBSbmQwMUVUWE5OVkdNMVRtcGpOVTFVVFhwT1JFazBUMFJCZDAxNWQybFdWMlEyVkZkNFJGZEdWblZrVnpSM1RsYzFkMVZ1Um1wVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RtSkZUbGxXVnpVeFltcEJNV0p1UWxOalYwNUxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998632,
+  "last_successful_run_slot": 998633,
   "footballi_recent_publications": {
     "1082976": 1797539498.5221708,
     "1082975": 1797539498.5221708,
@@ -146909,14 +146951,17 @@
         "generation": 1,
         "sha256": "87a85be720f0f268842e96c2a5d290862d4565626d952bf8564b6bf49d76bc52",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nعملکرد لژیونرها در هفته اخیر (26 آذر)\nhttps://footballi.net/video/1082967/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-26-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797536112.0\nویدیوی اصلی | 240 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nعملکرد لژیونرها در هفته اخیر (26 آذر)\nhttps://footballi.net/video/1082967/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-26-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797536112.0\nویدیوی اصلی | 240 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2312
       }
     },
     "updated_at": 1797537669.8506403,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "73816FD4B676"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -148744,12 +148789,12 @@
     "started_at": "2026-12-02T16:03:03.331694+00:00",
     "report_days": [],
     "daily": {
-      "day": "2026-12-17",
-      "attempts": 1,
-      "added": 1,
-      "new_added": 1,
+      "day": "2026-12-18",
+      "attempts": 0,
+      "added": 0,
+      "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 42
+      "classified_attempts": 13
     },
     "weekly": {
       "since": "2026-12-14",
@@ -148758,17 +148803,17 @@
     },
     "summary": {
       "mode": "auto",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "status": "ready",
       "scanned": 407,
-      "unclassified": 13,
-      "ambiguous": 54,
+      "unclassified": 0,
+      "ambiguous": 60,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
         "-zc73CByBso",
         "0Msky5bEflQ",
         "2CZn01M2MmM",
-        "3GEG2-sQu6g"
+        "2gSLFPRFUaQ"
       ],
       "archive_reviewed": 147,
       "archive_complete": true,
@@ -148899,12 +148944,12 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 34
+          "related": 35
         },
         {
           "id": "PLTXsLYfXedMU",
           "title": "باشگاه سپاهان",
-          "related": 6
+          "related": 7
         },
         {
           "id": "PLUEj4mlXDI-o",
@@ -148935,9 +148980,9 @@
       "queued": 0,
       "verified_missing": 0,
       "missing_examples": [],
-      "added_today": 1,
+      "added_today": 0,
       "archive_added_today": 0,
-      "new_added_today": 1,
+      "new_added_today": 0,
       "weekly": {
         "since": "2026-12-14",
         "new_added": 10,
@@ -153723,8 +153768,13 @@
         "published_at": "2026-12-17T11:02:11Z",
         "generation": 3,
         "signature": "e3c20e624f78da3597062d42e9200ed8d522091504873f413977b0e0baa851ce",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "J4JUN8EFF8I": {
         "title": "آخرین تمرین تیم ملوان پیش از تقابل با خیبر خرم آباد",
@@ -153768,16 +153818,24 @@
         "published_at": "2026-12-17T12:41:04Z",
         "generation": 3,
         "signature": "5fd845bf20b8c17adb873325598204f236daeb71386779b4d2dcbbb51fc1cf9e",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       },
       "e-fiA4agBrM": {
         "title": "اخباری: ساکت الهامی مربی باهوشی است",
         "published_at": "2026-12-17T14:02:37Z",
         "generation": 3,
         "signature": "83586dc315fcfeb7759c26dbb13f4c2c2d2ea1ef770f2f770f20373e619d813c",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "bsUpfJRrTjI": {
         "title": "شجاع خلیل زاده: کسر دو امتیاز از تیم رقیب چه سودی برای ما دارد؟",
@@ -153806,48 +153864,72 @@
         "published_at": "2026-12-17T14:37:27Z",
         "generation": 3,
         "signature": "f416dda6e8ae40d14bd50a559b6ec6e26100a62ec6af6e02f918e2a03aa55f23",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "Fv-di-vR8_k": {
         "title": "شجاع خلیل زاده: شاید من هم دو بازی دیگر مهمان تراکتور باشم!",
         "published_at": "2026-12-17T14:41:01Z",
         "generation": 3,
         "signature": "1d750e19a4068c0fd24f5b4be81e41cc20ea47344fd50dd40a6966ecade9e53d",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "o2la5563EeA": {
         "title": "شجاع خلیل زاده: همه خارج از تبریز با تراکتور مشکل دارند چون قهرمان شدیم",
         "published_at": "2026-12-17T14:56:53Z",
         "generation": 3,
         "signature": "dd00c726bfa6edf82e11810df7e3713fc3999feff42201b1533cc4449e0252e2",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "ChM451nXOqw": {
         "title": "قطبی: لرستان بهترین بازیکن آسیا را دارد و افتخار همه ماست",
         "published_at": "2026-12-17T16:16:50Z",
         "generation": 3,
         "signature": "66b363861d22480427a672d11cd1d8d59ac01c8858427a231b055f9945bb2b96",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "xD-qMW5mdt4": {
         "title": "حسینی: با بی‌توجهی مسئولین در یک زمین کاملا بی‌کیفیت بازی کردیم!",
         "published_at": "2026-12-17T16:15:57Z",
         "generation": 3,
         "signature": "ade7d9845d5195500ee7e13e08cf3f0f99b9d1958fd974aa4875a91c7aa7ad39",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "nJwGQeLBfVk": {
         "title": "کمالوند: برد فردا به بهتر شدن جایگاه ما در جدول کمک زیادی می‌کند",
         "published_at": "2026-12-17T16:26:35Z",
         "generation": 3,
         "signature": "8f0e992e345a84fea3b42f32ea6c9ba33dd2fbb3ab9fcc0698843d40b81e9341",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "tSoxoucgtCg": {
         "title": "شجاع خلیل‌زاده: چرا فحش می‌خورم؟",
@@ -153865,8 +153947,13 @@
         "published_at": "2026-12-17T16:32:02Z",
         "generation": 3,
         "signature": "df5614a705fbef65f9d0a4de72aa14a6d25bea6e780a2cdced8ce47ed6f79f35",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "BCskRQi_9nE": {
         "title": "یاسر آسانی؛ فقط یک خرید یا بهترین صید سال های اخیر استقلال؟",
@@ -153886,16 +153973,24 @@
         "published_at": "2026-12-17T16:33:02Z",
         "generation": 3,
         "signature": "4723340871d3fe99ee2a40daf9cb59cb644e3cc2a8a4658235be3cee353666df",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "_tZQf9otpGo": {
         "title": "قربانی: مقابل سپاهان مینی‌بوس چیدیم و حملات زیادی کردیم!",
         "published_at": "2026-12-17T17:33:12Z",
         "generation": 3,
         "signature": "eb040cbf74c3114c6a9029fd43367f3d7e0611b0550aa0cee545e3ebfc4005f3",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [
+            "سپاهان"
+          ],
+          "topic": "other"
+        }
       },
       "X8BI91uD-Zs": {
         "title": "آخرین تمرین باشگاه چادرملو اردکان پیش از تقابل با پیکان",
@@ -153926,8 +154021,13 @@
         "published_at": "2026-12-17T17:43:29Z",
         "generation": 3,
         "signature": "50906951916ac1f930a6b30d693e3ce486489668939ff1e0fa2c01357df1b7d3",
-        "checked_day": "2026-12-17",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "XVQCWwhy_wI": {
         "title": "افاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد",
@@ -153948,7 +154048,7 @@
       "complete": true
     },
     "archive_evidence": {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "ids": []
     },
     "known_members": {
@@ -154080,7 +154180,8 @@
         "tSoxoucgtCg": true,
         "BCskRQi_9nE": true,
         "X8BI91uD-Zs": true,
-        "7jR1NOP2_9c": true
+        "7jR1NOP2_9c": true,
+        "1TMAIXborAs": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -154127,7 +154228,8 @@
         "cSZi9Gy9fAc": true,
         "ODX37IFgelY": true,
         "f9_51YXpxRA": true,
-        "uTXqWKflQZs": true
+        "uTXqWKflQZs": true,
+        "1TMAIXborAs": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -154202,7 +154304,8 @@
         "JhNxw89NznA": true,
         "YeGA7a8euJY": true,
         "8riIHTGIjMw": true,
-        "HguKfk1siY0": true
+        "HguKfk1siY0": true,
+        "_tZQf9otpGo": true
       },
       "PLR2Lb5kN0V38": {
         "jKuTNGoRG8Y": true,
