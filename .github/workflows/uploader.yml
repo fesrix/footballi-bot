@@ -3,6 +3,7 @@ name: Footballi YouTube Bot & Comment Manager
 on:
   schedule:
     - cron: '10,40 * * * *'
+    - cron: '43 */6 * * *'
   pull_request:
   workflow_dispatch:
     inputs:
@@ -40,8 +41,8 @@ on:
         default: false
 
 concurrency:
-  # The reusable archive jobs acquire the same archive lock as the standalone workflow.
-  group: ${{ github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only && format('footballi-archive-launcher-{0}', github.run_id) || github.event_name == 'pull_request' && github.ref || 'footballi-bot-runner' }}
+  # Each archive run uses its own workflow slot; its jobs share the archive lock.
+  group: ${{ (github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only || github.event_name == 'schedule' && github.event.schedule == '43 */6 * * *') && format('footballi-archive-launcher-{0}', github.run_id) || github.event_name == 'pull_request' && github.ref || 'footballi-bot-runner' }}
   cancel-in-progress: false
 
 permissions:
@@ -77,17 +78,57 @@ jobs:
       - name: Install and verify Ubuntu FFmpeg
         run: bash scripts/setup-ffmpeg.sh --reinstall
 
-  archive-playlists:
-    if: github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only
-    uses: ./.github/workflows/archive-playlists.yml
+  archive-blocked:
+    if: github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only && github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Explain archive playlist requirements
+        run: |
+          echo "::error::Select the main branch in Run workflow."
+          exit 1
+
+  archive-report:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only && inputs.dry_run || github.event_name == 'schedule' && github.event.schedule == '43 */6 * * *' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'report')
+    concurrency:
+      group: footballi-archive-playlists
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: ./.github/actions/archive-playlists
+        with:
+          mode: report
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+
+  archive-apply:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only && !inputs.dry_run && github.workflow_ref == 'fesrix/footballi-bot/.github/workflows/uploader.yml@refs/heads/main' || github.event_name == 'schedule' && github.event.schedule == '43 */6 * * *' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_MODE == 'maintain' && vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES == 'true')
+    concurrency:
+      group: footballi-archive-playlists
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ github.event_name == 'workflow_dispatch' && 12 || 5 }}
     permissions:
       contents: write
-    with:
-      mode: ${{ inputs.dry_run && 'report' || 'manual' }}
-    secrets:
-      YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.sha || 'main' }}
+      - uses: ./.github/actions/archive-playlists
+        with:
+          mode: ${{ github.event_name == 'workflow_dispatch' && 'manual' || 'maintain' }}
+        env:
+          FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES: ${{ vars.FOOTBALLI_ARCHIVE_PLAYLISTS_ALLOW_WRITES }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
 
   audit-comments:
     if: github.event_name == 'workflow_dispatch' && inputs.comment_audit && !inputs.archive_playlists_only
@@ -110,7 +151,7 @@ jobs:
           timeout --kill-after=5s 140s python -u comment_manager.py --audit | tee -a "$GITHUB_STEP_SUMMARY"
 
   run-bot:
-    if: github.event_name != 'pull_request' && !inputs.comment_audit && !(github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only)
+    if: github.event_name != 'pull_request' && !inputs.comment_audit && !(github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only) && !(github.event_name == 'schedule' && github.event.schedule == '43 */6 * * *')
     runs-on: ubuntu-latest
     timeout-minutes: 65
     permissions:
