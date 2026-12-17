@@ -87068,7 +87068,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "اوزجان بیزاتی در نشست خبری پیش از دیدار با فجرسپاسی گفت",
       "priority_summary": false,
@@ -87135,7 +87135,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T14:01:42.712987+00:00",
+    "finished_at": "2026-12-17T17:32:39.848658+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -87175,6 +87175,14 @@
         "quality_or_format_rejected": 442,
         "missing_audio": 7
       }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 2,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797511256.861667,
@@ -87392,7 +87400,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgzLeA50HS0UAFtl2X14AaABAg": {
+        "parent": "UgzLeA50HS0UAFtl2X14AaABAg",
+        "video": "f0Xppw6trME",
+        "hash": "539df62a743523699580d2b52ecad78afdb88cd5a1441a76e20fcb439fa5e1d2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797517382.7083337
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -115762,36 +115780,38 @@
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 118,
+      "read": 126,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
       "discovered": 1,
-      "reviewed": 1,
+      "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 1,
+      "ai_retries": 1,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 118,
+      "read_units": 126,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VVRUQk5WRkV4VFZSWmVrOUVZM05OVkdNMVRucEZOVTE2VVhoT1JGVjRUbXBOTkU1NWQybFdWMlExWVhwbmVWcEhWbFpOUlZwUVUycE5lbUl6Y0dGVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NrOUVTbXRhVmxWM1VtczVTMDE2VG5abGJIQkxUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998619,
+  "last_successful_run_slot": 998620,
   "footballi_recent_publications": {
     "1082839": 1797516097.0904448,
     "1082835": 1797516097.0904448,
@@ -146340,7 +146360,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 19
+      "classified_attempts": 20
     },
     "weekly": {
       "since": "2026-12-14",
@@ -146350,9 +146370,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-17",
-      "status": "ready",
-      "scanned": 389,
-      "unclassified": 2,
+      "status": "invalid_classifications",
+      "scanned": 390,
+      "unclassified": 3,
       "ambiguous": 54,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -151361,6 +151381,14 @@
         "signature": "5fd845bf20b8c17adb873325598204f236daeb71386779b4d2dcbbb51fc1cf9e",
         "checked_day": "2026-12-17",
         "invalid_attempts": 1
+      },
+      "e-fiA4agBrM": {
+        "title": "اخباری: ساکت الهامی مربی باهوشی است",
+        "published_at": "2026-12-17T14:02:37Z",
+        "generation": 3,
+        "signature": "83586dc315fcfeb7759c26dbb13f4c2c2d2ea1ef770f2f770f20373e619d813c",
+        "checked_day": "2026-12-17",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -151761,15 +151789,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "tVMCr3QvHYg": {
-      "source_id": "instagram:DhC9_SotYcH",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958232579_1514718250514697_5509387807725385256_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NDA3NTI0NDc2MTQxNzQ3OTI2MzQ4NTAwODAyNzMzNTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9LIn0%3D&_nc_ohc=96UF0q5Tb8sQ7kNvwGaOruA&_nc_oc=AdqY0e5bvxVhrtvOEysaKESwH1r7XzZqKQQahsZFxW9g7PALq92_c-sjCIztKJSLQ-Yb4fVRulK1Xziy9BPjM15g&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=ME-EAAv_F4lS6n6C3RoBNg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXrdGjgXwe_S243uq0mvvQH5fgqmcdBuxR8TjOj3IHSdA&oe=6B29A83C",
-      "sha256": "ee58a13e6cf6f3a36b9a0d65e5a256709d5baedcf652e8778bd88467ca9be409",
-      "created_at": 1797511256.8616614,
-      "checks": 2,
-      "next_check": 1797517355.0251842,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }

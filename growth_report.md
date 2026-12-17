@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-16 → 2026-12-14
 - Tracked videos: 437
 - Queue size: 1
-- Uploads today: 7
+- Uploads today: 8
 
 ## This run at a glance
 
@@ -14,19 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 5 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 439 videos: The file did not pass the video quality or format checks.
+- Telegram review, 442 videos: The file did not pass the video quality or format checks.
 - Telegram review, 227 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 1 comments, and kept 0 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 1 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- 1 still in the queue; 1 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
@@ -41,10 +42,16 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 1; Shorts: 6; priority uploads: 0.
+- Regular long videos: 2; Shorts: 6; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open e-fiA4agBrM in Studio](https://studio.youtube.com/video/e-fiA4agBrM/editor)
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
+- Fixture source: ok | Iranian fixtures: 3
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
@@ -53,10 +60,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 158 mature samples, preferred Tehran times: 17:00
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 17:32 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-17
-- Public uploads indexed: 389 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-17
+- Public uploads indexed: 390 | Awaiting classification: 3 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 1 (0 archive, 1 new)
 - Additions this week: 2 archive, 10 new
