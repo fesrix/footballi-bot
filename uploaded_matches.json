@@ -1343,7 +1343,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 59,
+      "attempt_count": 60,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1359,6 +1359,52 @@
         "format": "main",
         "source_published_at": "2026-12-16T15:15:45+00:00",
         "duration_seconds": 459.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1082871,
+      "published_at": 1797518396.0,
+      "discovered_at": 1797518412.1485515,
+      "url": "https://footballi.net/video/1082871/شجاع-خلیل-زاده-همه-خارج-از-تبریز-با-تراکتور-مشکل-دارند-چون-قهرمان-شدیم",
+      "title": "شجاع خلیل زاده: همه خارج از تبریز با تراکتور مشکل دارند چون قهرمان شدیم",
+      "description": "شجاع خلیل زاده به هواداران تراکتور: همه ایران علیه شما هستند، من چرا فحش می‌خورم؟ چون من برای تراکتور از همه چی گذشته ام/ زنوزی را سیبل مشکلات نکنیدتراکتور اگر من را بخواهد تا آخرین روز در این تیم می‌مانم/ پیشنهاد لوسیل؟ چنین چیزی حقیقت ندارد/ علیرضا بیرانوند سه سال و نیم دیگر با تراکتور قرارداد دارد",
+      "source_editorial_description": "شجاع خلیل زاده به هواداران تراکتور: همه ایران علیه شما هستند، من چرا فحش می‌خورم؟ چون من برای تراکتور از همه چی گذشته ام/ زنوزی را سیبل مشکلات نکنید تراکتور اگر من را بخواهد تا آخرین روز در این تیم می‌مانم/ پیشنهاد لوسیل؟ چنین چیزی حقیقت ندارد/ علیرضا بیرانوند سه سال و نیم دیگر با تراکتور قرارداد دارد",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-b942af67-5fca-4770-8dd9-970266226e86.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1ryoxymw0JQBusXDyKAbt9TDc36TbibC3PAI2GKC.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082871/شجاع-خلیل-زاده-همه-خارج-از-تبریز-با-تراکتور-مشکل-دارند-چون-قهرمان-شدیم",
+      "source_published_at": 1797518396.0,
+      "source_first_seen_at": 1797518411.8927152,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797518412.1488838,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 144.678,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-17T14:39:56+00:00",
+        "duration_seconds": 144.678,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -3892,7 +3938,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1082872,
+  "max_seen_video_id": 1082877,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -87391,8 +87437,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T18:22:59.870274+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-17T14:56:13.403524+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -87404,7 +87450,7 @@
       "priority_match_day": 0
     },
     "live_scores": {
-      "status": "ok",
+      "status": "stale_fallback",
       "fixtures": 3,
       "match_day_candidates": 0,
       "priority_approved": 0
@@ -87412,24 +87458,6 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 227,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 444,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 6,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797511256.861667,
@@ -116104,6 +116132,7 @@
   },
   "last_successful_run_slot": 998621,
   "footballi_recent_publications": {
+    "1082877": 1797519373.0434048,
     "1082872": 1797518982.1676311,
     "1082871": 1797518411.8927152,
     "1082870": 1797518131.0435097,
@@ -116202,8 +116231,7 @@
     "1082585": 1797433494.9467988,
     "1082581": 1797433494.9467988,
     "1082578": 1797433494.9467988,
-    "1082577": 1797433494.9467988,
-    "1082573": 1797427871.1119692
+    "1082577": 1797433494.9467988
   },
   "live_fixtures": {
     "fixtures": [
@@ -116248,6 +116276,33 @@
   "priority_migration_version": 1,
   "originals_waiting": [
     {
+      "video_id": 1082877,
+      "published_at": 1797519247.0,
+      "discovered_at": 1797519373.4033387,
+      "url": "https://footballi.net/video/1082877/حرص-و-جوش-جواد-نکونام-در-دقایق-پایانی-بازی-تراکتور-و-نساجی",
+      "title": "حرص و جوش جواد نکونام در دقایق پایانی بازی تراکتور و نساجی",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | جواد نکونام,تراکتور,ویدیوی داخلی,لیگ برتر ایران,نساجی مازندران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-5e71ab9d-9aec-4b27-821d-5b1a6a43346b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/J77wlPAJ6guWQN5SOxmia1wnVuKN0mqBq4IrO9Yh.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1082877/حرص-و-جوش-جواد-نکونام-در-دقایق-پایانی-بازی-تراکتور-و-نساجی",
+      "source_published_at": 1797519247.0,
+      "source_first_seen_at": 1797519373.0434048,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797519373.403491,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
       "video_id": 1082872,
       "published_at": 1797518503.0,
       "discovered_at": 1797518983.1131434,
@@ -116275,33 +116330,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1082871,
-      "published_at": 1797518396.0,
-      "discovered_at": 1797518412.1485515,
-      "url": "https://footballi.net/video/1082871/شجاع-خلیل-زاده-همه-خارج-از-تبریز-با-تراکتور-مشکل-دارند-چون-قهرمان-شدیم",
-      "title": "شجاع خلیل زاده: همه خارج از تبریز با تراکتور مشکل دارند چون قهرمان شدیم",
-      "description": "شجاع خلیل زاده به هواداران تراکتور: همه ایران علیه شما هستند، من چرا فحش می‌خورم؟ چون من برای تراکتور از همه چی گذشته ام/ زنوزی را سیبل مشکلات نکنیدتراکتور اگر من را بخواهد تا آخرین روز در این تیم می‌مانم/ پیشنهاد لوسیل؟ چنین چیزی حقیقت ندارد/ علیرضا بیرانوند سه سال و نیم دیگر با تراکتور قرارداد دارد",
-      "source_editorial_description": "شجاع خلیل زاده به هواداران تراکتور: همه ایران علیه شما هستند، من چرا فحش می‌خورم؟ چون من برای تراکتور از همه چی گذشته ام/ زنوزی را سیبل مشکلات نکنید تراکتور اگر من را بخواهد تا آخرین روز در این تیم می‌مانم/ پیشنهاد لوسیل؟ چنین چیزی حقیقت ندارد/ علیرضا بیرانوند سه سال و نیم دیگر با تراکتور قرارداد دارد",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/17/tus-b942af67-5fca-4770-8dd9-970266226e86.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1ryoxymw0JQBusXDyKAbt9TDc36TbibC3PAI2GKC.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1082871/شجاع-خلیل-زاده-همه-خارج-از-تبریز-با-تراکتور-مشکل-دارند-چون-قهرمان-شدیم",
-      "source_published_at": 1797518396.0,
-      "source_first_seen_at": 1797518411.8927152,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797518412.1488838,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1082861,
@@ -145014,7 +145042,7 @@
         "video_id": "Fv-di-vR8_k"
       },
       "footballi:1082871": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "08856632ceb7d32b76b7b00195df38d9",
         "generation": 1,
@@ -145030,17 +145058,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797519340.3158762,
     "keyboard_codes": [
       "08856632CEB7"
     ],
-    "receipts": {
-      "2235": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
