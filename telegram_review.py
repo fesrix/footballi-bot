@@ -88,7 +88,13 @@ def link_request_can_reopen(item):
 
 
 MEDIA_REJECTION_PREFIX = "فایل شرایط انتشار را ندارد. علت: "
-FORCEABLE_MEDIA_REASONS = {"horizontal_under_three_minutes", "resolution_under_720p", "missing_audio", "silent_audio"}
+FORCEABLE_MEDIA_REASONS = {
+    "horizontal_under_two_minutes",
+    "horizontal_under_three_minutes",  # Preserve exact-file exceptions for stored legacy rejections.
+    "resolution_under_720p",
+    "missing_audio",
+    "silent_audio",
+}
 
 
 def prior_manual_media_rejection(source, item):

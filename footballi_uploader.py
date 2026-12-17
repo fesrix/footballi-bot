@@ -86,7 +86,7 @@ SCOPES = [
 
 MAX_MAIN_QUEUE_SIZE = 15
 MAX_SHORTS_QUEUE_SIZE = 5
-MIN_HORIZONTAL_DURATION_SECONDS = 180
+MIN_HORIZONTAL_DURATION_SECONDS = 120
 MIN_HORIZONTAL_HEIGHT_PX = 720  # رد خودکار ویدیوهای بی‌کیفیت 360p و 480p
 MIN_SHORTS_WIDTH_PX = 720       # شورتس‌ها فقط 720p و 1080p
 # Leave time for a final checkpoint before the workflow's 595-second hard timeout.
@@ -1788,7 +1788,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
                                   or (not is_short and h < MIN_HORIZONTAL_HEIGHT_PX)):
             reason = "resolution_under_720p"
         elif not exception_url and not is_short and dur < MIN_HORIZONTAL_DURATION_SECONDS:
-            reason = "horizontal_under_three_minutes"
+            reason = "horizontal_under_two_minutes"
         elif is_short or priority_only or strict or exception_url:
             audio_issue, peak = media_utils.inspect_audio_file(video_file)
             if audio_issue == "audio_probe_failed":
