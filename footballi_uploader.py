@@ -1389,7 +1389,8 @@ def approved_large_media_retry(item, state):
     return key, url
 
 
-def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exception_url=""):
+def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exception_url="",
+                       review_download_failures=None):
     source_url = top.get("source_url") or top["url"]
     attempts = safe_int(top.get("download_failures"))
     needs_exact_raw = (official_instagram_short(top, top.get("is_short"), telegram.approval_route(state, top))
@@ -1423,8 +1424,8 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                     if field in fresh and field not in top:
                         top[field] = fresh[field]
             candidates = [fresh["mp4_url"], fresh.get("alternate_mp4_url"), *candidates]
-    elif (not exact_exception_url and telegram.source_id(top).startswith("instagram:")
-          and (attempts or needs_exact_raw)
+    elif (not exact_exception_url and review_download_failures is None
+          and telegram.source_id(top).startswith("instagram:") and (attempts or needs_exact_raw)
           and deadline - time.monotonic() > 210):
         key = telegram.source_id(top)
         reel_url = f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/"
@@ -1451,6 +1452,8 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
             candidates.insert(0, fresh["mp4_url"])
             break
     for url in dict.fromkeys(filter(None, candidates)):
+        failure_report = [] if review_download_failures is not None else None
+        failure_options = {"failure_report": failure_report} if failure_report is not None else {}
         remaining = deadline - time.monotonic() - 75
         if remaining <= 0:
             break
@@ -1459,7 +1462,9 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
         pair = pairs.get(url)
         if pair and instagram_audio.verified({**top, "instagram_audio_pair":pair}, url):
             end = time.monotonic() + min(max_seconds, remaining)
-            if not instagram_audio.download_track(url, path, end, instagram_audio.MAX_VIDEO):
+            if not instagram_audio.download_track(url, path, end, instagram_audio.MAX_VIDEO, **failure_options):
+                if review_download_failures is not None:
+                    review_download_failures.append(bool(failure_report and all(failure_report)))
                 continue
             outcome = instagram_audio.recover_picture(path, pair, end)
             print(f"[IG-AUDIO-PAIR] {outcome}.")
@@ -1472,13 +1477,16 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                 top["instagram_audio_pair"] = pair
                 top.pop("instagram_audio_muxed", None)
             return url
-        if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining)):
+        if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining),
+                                     **failure_options):
             if was_muxed and media_utils.inspect_audio_file(path)[0]:
                 continue
             if originals.official_reel(top):
                 top.pop("instagram_audio_pair", None)
                 top.pop("instagram_audio_muxed", None)
             return url
+        if review_download_failures is not None:
+            review_download_failures.append(bool(failure_report and all(failure_report)))
     return ""
 
 
@@ -2653,34 +2661,57 @@ def can_refresh_reel_audio(candidate, record, state, now):
     return bool(seen and 0 <= now - seen.timestamp() <= 48 * 3600 and key not in blocked)
 
 
-def refresh_reel_audio(candidate, state, path, deadline):
-    """One same-ID source retrieval, never manufacture or borrow an audio track."""
+def refresh_review_reel(candidate, state, path, deadline, *, replace_failed_url=False):
+    """Retrieve only a matching official rendition for review."""
     key = telegram.source_id(candidate)
-    candidate["instagram_audio_refresh_attempts"] = safe_int(candidate.get("instagram_audio_refresh_attempts")) + 1
-    candidate["instagram_audio_refresh_at"] = time.time() + INSTAGRAM_AUDIO_REFRESH_DELAY
+    if replace_failed_url:
+        candidate["instagram_review_media_refresh_attempted"] = True
+    else:
+        candidate["instagram_audio_refresh_attempts"] = safe_int(candidate.get("instagram_audio_refresh_attempts")) + 1
+        candidate["instagram_audio_refresh_at"] = time.time() + INSTAGRAM_AUDIO_REFRESH_DELAY
     telegram.checkpoint(state, save_state)
     reel_url = f"https://www.instagram.com/reel/{key.split(':', 1)[1]}/"
     for fresh in fetch_instagram_reels(state, originals_review=True, refresh_url=reel_url):
+        url = fresh.get("mp4_url")
         if (telegram.source_id(fresh) != key or not originals.official_reel(fresh)
-                or originals.review_prohibited(fresh) or not fresh.get("mp4_url")
-                or fresh["mp4_url"] in state.get("seen_mp4s", [])):
+                or originals.review_prohibited(fresh) or not url or url in state.get("seen_mp4s", [])
+                or (replace_failed_url and url in {candidate.get("mp4_url"), candidate.get("alternate_mp4_url")})):
             continue
-        # Start with the fresh rendition only; never fall back to the known bad bytes.
+        # Never fall back to known bad bytes or pair them with fresh metadata.
         current = {**fresh, "download_failures": 0, "alternate_mp4_url": ""}
         downloaded = download_candidate(current, path, state, deadline)
         if not downloaded:
-            print("[TELEGRAM-AUDIO] instagram refresh download_failed.")
+            print("[TELEGRAM-REEL] Refreshed media could not be downloaded.")
             return "", None
         return downloaded, current
-    print("[TELEGRAM-AUDIO] instagram refresh source_unavailable_or_ineligible.")
+    print("[TELEGRAM-REEL] No eligible same-Reel rendition available from the provider.")
     return "", None
+
+
+def refresh_reel_audio(candidate, state, path, deadline):
+    return refresh_review_reel(candidate, state, path, deadline)
+
+
+def can_refresh_review_reel_media(candidate, state, now):
+    health = state.get("instagram_discovery", {})
+    published = timestamp(candidate.get("source_published_at") or candidate.get("published_at"))
+    key = telegram.source_id(candidate)
+    return (bool(os.getenv("APIFY_TOKEN", "").strip())
+            and not candidate.get("instagram_review_media_refresh_attempted")
+            and key not in state.get("originals_exclusions", {})
+            and safe_int(candidate.get("download_failures")) > 0
+            and published and 0 <= now - published.timestamp() <= 48 * 3600
+            and not (health.get("provider_block") and health.get("retry_at", 0) > now)
+            and not any(originals.source_key(url) == key for url in
+                        state.get("uploaded_urls", []) + state.get("rejected_urls", [])))
+
 
 def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False):
     items = telegram.review_state(state)["items"]
     sent = 0
     trusted_staged = 0
     extended_used = False
-    audio_refresh_used = False
+    reel_refresh_used = False
     def review_order(item):
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
         record = items.get(telegram.source_id(item), {})
@@ -2736,9 +2767,9 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                        and originals.editorial_review_topic(candidate))
         fresh_reel = None
         if audio_refresh:
-            if audio_refresh_used or deadline - time.monotonic() < 255:
+            if reel_refresh_used or deadline - time.monotonic() < 255:
                 continue
-            audio_refresh_used = True
+            reel_refresh_used = True
             downloaded, fresh_reel = refresh_reel_audio(candidate, state, path, deadline)
             if not downloaded:
                 continue
@@ -2760,7 +2791,27 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             else:
                 downloaded = download_candidate(exact_candidate, path, state, deadline, max_seconds=210)
         else:
-            downloaded = download_candidate(candidate, path, state, deadline)
+            profile_reel = (not record and originals.official_reel(candidate)
+                            and not candidate.get("instagram_private_review_required"))
+            if profile_reel:
+                failures = []
+                downloaded = download_candidate(candidate, path, state, deadline,
+                                                review_download_failures=failures)
+                if (not downloaded and failures and all(failures) and not trusted_only
+                        and not telegram.preview_only() and not reel_refresh_used
+                        and sent < MAX_TELEGRAM_PROPOSALS_PER_RUN
+                        and deadline - time.monotonic() >= 210
+                        and can_refresh_review_reel_media(candidate, state, time.time())):
+                    reel_refresh_used = True
+                    print("[TELEGRAM-REEL] Repeated transient download failure; requesting one fresh rendition.")
+                    downloaded, fresh_reel = refresh_review_reel(candidate, state, path, deadline,
+                                                                 replace_failed_url=True)
+                    if fresh_reel is not None:
+                        episode = ""  # Fresh bytes always need the owner's review.
+                        candidate["instagram_private_review_required"] = True
+                        candidate["alternate_mp4_url"] = ""
+            else:
+                downloaded = download_candidate(candidate, path, state, deadline)
         if not downloaded:
             retain_media_retry(candidate, state, "review_download_failed", priority=False)
             continue
@@ -2818,7 +2869,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                     candidate[field] = fresh_reel[field]
                 else:
                     candidate.pop(field, None)
-            print("[TELEGRAM-AUDIO] instagram refresh decoded_signal_ok.")
+            print("[TELEGRAM-REEL] Same-Reel rendition passed the decoded audio check.")
         topic = short_caption_packaging(candidate)[0] if short and not episode and not manual_revision else ""
         title = format_upload_title(candidate["title"], candidate, episode, short_topic=topic)
         hold = (originals.review_prohibited(candidate, downloaded, {"title": title})

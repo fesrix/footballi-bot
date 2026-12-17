@@ -11,7 +11,7 @@ from urllib.parse import parse_qsl, urlsplit
 import requests
 
 from originals_policy import source_key
-from media_utils import inspect_audio_file
+from media_utils import download_failure_reason, inspect_audio_file
 
 MAX_VIDEO = 150 * 1024 * 1024
 MAX_AUDIO = 8 * 1024 * 1024
@@ -70,7 +70,7 @@ def verified(candidate, url=None):
     return pair
 
 
-def download_track(url, destination, deadline, max_bytes):
+def download_track(url, destination, deadline, max_bytes, *, failure_report=None):
     if not safe_cdn(url) or deadline - time.monotonic() < 3:
         return False
     temporary = str(destination) + ".track"
@@ -79,7 +79,13 @@ def download_track(url, destination, deadline, max_bytes):
             session.trust_env = False
             with session.get(url, stream=True, allow_redirects=False, timeout=(4,5),
                              headers={"Accept-Encoding":"identity"}) as response:
-                if response.status_code != 200 or response.headers.get("Content-Encoding","identity") != "identity":
+                if response.status_code != 200:
+                    if failure_report is not None:
+                        reason, refreshable = download_failure_reason(requests.HTTPError(response=response))
+                        print(f"[WARN] Reel picture download: {reason}.")
+                        failure_report.append(refreshable)
+                    return False
+                if response.headers.get("Content-Encoding","identity") != "identity":
                     return False
                 declared = response.headers.get("Content-Length")
                 if declared is not None and not 0 < int(declared) <= max_bytes:
@@ -95,7 +101,11 @@ def download_track(url, destination, deadline, max_bytes):
                     return False
         os.replace(temporary, destination)
         return True
-    except (OSError, ValueError, requests.RequestException):
+    except (OSError, ValueError, requests.RequestException) as exc:
+        if failure_report is not None:
+            reason, refreshable = download_failure_reason(exc)
+            print(f"[WARN] Reel picture download: {reason}.")
+            failure_report.append(refreshable)
         return False
     finally:
         try:

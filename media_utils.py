@@ -124,7 +124,26 @@ def enhance_short_to_1080p(input_path, width, height):
     return input_path
 
 
-def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=180, max_bytes=None):
+def download_failure_reason(exc):
+    """Return a fixed diagnostic and whether a fresh rendition could help."""
+    if isinstance(exc, requests.HTTPError):
+        response = exc.response
+        status = response.status_code if response is not None else None
+        retry_after = response is not None and bool(response.headers.get("Retry-After"))
+        return (f"HTTP {status}" if isinstance(status, int) else "HTTP error",
+                status in {408, 500, 502, 503, 504} and not retry_after)
+    if isinstance(exc, (requests.exceptions.SSLError, requests.exceptions.ProxyError)):
+        return "TLS or proxy failure", False
+    if isinstance(exc, (requests.Timeout, TimeoutError)):
+        return "connection or transfer timed out", True
+    if isinstance(exc, requests.exceptions.ChunkedEncodingError):
+        return "transfer interrupted", True
+    if isinstance(exc, requests.ConnectionError):
+        return "connection failed", True
+    return "media download failed", False
+
+
+def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=180, max_bytes=None, failure_report=None):
     clean_u = sanitize_url(url)
     if not clean_u:
         return False
@@ -148,11 +167,11 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
             return False
         os.replace(partial_path, dest_path)
         return True
-    except requests.HTTPError as exc:
-        print(f"[WARN] Media download returned HTTP {exc.response.status_code if exc.response is not None else 'unknown'}.")
-        return False
     except Exception as exc:
-        print(f"[WARN] Media download failed ({type(exc).__name__}).")
+        reason, refreshable = download_failure_reason(exc)
+        print(f"[WARN] Media download: {reason}.")
+        if failure_report is not None:
+            failure_report.append(refreshable)
         return False
     finally:
         if os.path.exists(partial_path):
