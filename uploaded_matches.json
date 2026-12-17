@@ -1369,7 +1369,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 77,
+      "attempt_count": 78,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -88173,8 +88173,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T00:02:04.215794+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-18T00:31:23.770418+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -88193,16 +88193,14 @@
     },
     "learning": {
       "revision": "8265e1789aa19769",
-      "changes": [
-        "main"
-      ]
+      "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 236,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 237,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 451,
         "missing_audio": 7
       }
@@ -117156,22 +117154,62 @@
         "reviewed_at": 1797539530,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx82vejNhjNGukBTCJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "bd32d751f39c5aa21f928f2f1409f0dbb33d48ef041852dc8a98373f50f20dcd",
+        "reviewed_at": 1797541292,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzhoVgkLAdizB--CsN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5df83d92d3e658c826ce5f8f20c66111f17d3dd74ce70335aa7a337fecf87988",
+        "reviewed_at": 1797541292,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzpETBA5wo40uYZIzh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "10d2819e0564e9bfeb93c41469ad7bdd1eb266e3ca8384a4e3f0d30c44651e2a",
+        "reviewed_at": 1797541293,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwbfDyDlkipIU64_QV4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "643699e41fe465eb9bbfa0311857e413e7724e77ed8a70757b39dbc5b496b2dc",
+        "reviewed_at": 1797541293,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxmNEUwo33_VJ89Rn14AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "51f49448b5ba6d10ab071836bc51b743e1d34d22e09f8c075e149580b8cd7fa2",
+        "reviewed_at": 1797541294,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 302,
-      "write": 550,
-      "moderation_write": 550
+      "read": 313,
+      "write": 650,
+      "moderation_write": 650
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
       "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -117181,16 +117219,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 302,
-      "write_units": 550,
-      "moderation_write_units": 550
+      "read_units": 313,
+      "write_units": 650,
+      "moderation_write_units": 650
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5VVJYcE5lbEY1VDBSbmQwMUVUWE5OVkdNMVRtcGpOVTFVVFhwT1JFazBUMFJCZDAxNWQybFdWMlEyVkZkNFJGZEdWblZrVnpSM1RsYzFkMVZ1Um1wVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RtSkZUbGxXVnpVeFltcEJNV0p1UWxOalYwNUxUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU5VVZUVk9WRkV6VG5wTmQwMVVVWE5OVkdNMVRtcFZOVTVVYXpGT1JHTXpUWHBCZUU1RGQybFdWMlF6WVd4c2VGWnVVbVpVTTBKRVdrVldTbFpXYUdwalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NWZFlSbGRrUmpsUVkwVk9hMUpWYkZaWFIwNTNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998633,
+  "last_successful_run_slot": 998634,
   "footballi_recent_publications": {
     "1082976": 1797539498.5221708,
     "1082975": 1797539498.5221708,
@@ -117303,7 +117341,7 @@
         "kickoff_at": "2026-12-18T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T00:01:03.411604+03:30",
+        "fetched_at": "2026-12-18T00:30:56.654648+03:30",
         "parser_version": 1
       },
       {
@@ -117314,7 +117352,7 @@
         "kickoff_at": "2026-12-18T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T00:01:03.411604+03:30",
+        "fetched_at": "2026-12-18T00:30:56.654648+03:30",
         "parser_version": 1
       },
       {
@@ -117325,7 +117363,7 @@
         "kickoff_at": "2026-12-18T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T00:01:03.411604+03:30",
+        "fetched_at": "2026-12-18T00:30:56.654648+03:30",
         "parser_version": 1
       },
       {
@@ -117336,11 +117374,11 @@
         "kickoff_at": "2026-12-18T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T00:01:03.411604+03:30",
+        "fetched_at": "2026-12-18T00:30:56.654648+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-18T00:01:03.411604+03:30",
+    "fetched_at": "2026-12-18T00:30:56.654648+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -117371,7 +117409,7 @@
       "discovery_timestamp": 1797537707.992605,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "next_media_attempt": 1797539020.890521,
       "source_website_title": "عملکرد لژیونرها در هفته اخیر (26 آذر)",
@@ -146952,20 +146990,14 @@
         "card": "پیشنهاد انتشار\nعملکرد لژیونرها در هفته اخیر (26 آذر)\nhttps://footballi.net/video/1082967/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-26-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797536112.0\nویدیوی اصلی | 240 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2312,
         "decided_at": "2026-12-17T21:00:52.019951+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797541252.019982,
-    "keyboard_codes": [
-      "73816FD4B676"
-    ],
-    "receipts": {
-      "2314": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
