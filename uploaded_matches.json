@@ -87452,7 +87452,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-17T16:01:44.759354+00:00",
+    "finished_at": "2026-12-17T19:34:57.250779+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -87475,6 +87475,24 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 227,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 448,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 7,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797511256.861667,
@@ -116121,12 +116139,20 @@
         "reviewed_at": 1797521542,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxzLHgmb12w_W87eaB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "72951754fab8be809f29a5029ba863a6d9585f5b34467e78030296a20cfaa15b",
+        "reviewed_at": 1797523502,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 182,
+      "read": 190,
       "write": 100,
       "moderation_write": 100
     },
@@ -116146,16 +116172,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 182,
+      "read_units": 190,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VVZUSk5WRlUxVDBSbmQwNTZhM05OVkdNMVRucEZOVTVVV1hoT1ZHczBUMFJCTTA5VGQybFdWMlEwWkcxb2JGb3pWazlQVnpWc1RVVm9ibGRYU2s1TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb01tRkhWbTVrVlRRMVltMVZkMU5IWkZwWmF6QjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998623,
+  "last_successful_run_slot": 998624,
   "footballi_recent_publications": {
     "1082893": 1797523299.499319,
     "1082892": 1797523299.499319,
@@ -116464,7 +116490,9 @@
       "discovery_timestamp": 1797523303.6051316,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1082880,
@@ -145311,14 +145339,19 @@
         "generation": 1,
         "sha256": "6c01c30a2ec405dc9a6832189676642a33fd0d73dc4ec284cc09bc164a3abeef",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nرونالدو در حال رسیدن به رکورد افسانه‌ای با وجود همه موانع\nhttps://footballi.net/video/1082893/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86-%D8%A8%D9%87-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%A7%D9%81%D8%B3%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7-%D9%88%D8%AC%D9%88%D8%AF-%D9%87%D9%85%D9%87-%D9%85%D9%88%D8%A7%D9%86%D8%B9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797523122.0\nشورت | 25 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nرونالدو در حال رسیدن به رکورد افسانه‌ای با وجود همه موانع\nhttps://footballi.net/video/1082893/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86-%D8%A8%D9%87-%D8%B1%DA%A9%D9%88%D8%B1%D8%AF-%D8%A7%D9%81%D8%B3%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%A8%D8%A7-%D9%88%D8%AC%D9%88%D8%AF-%D9%87%D9%85%D9%87-%D9%85%D9%88%D8%A7%D9%86%D8%B9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797523122.0\nشورت | 25 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2240
       }
     },
     "updated_at": 1797519340.3158762,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "0CC0341E3696",
+      "D01D1C30CD93",
+      "FE4FCBCAC711"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
