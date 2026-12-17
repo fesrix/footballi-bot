@@ -7,26 +7,11 @@
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
-- **Process video queue:** Finished. Details are below or in the step log.
-- **Review YouTube comments:** Finished. Details are below or in the step log.
+- **Sync YouTube Analytics:** Not run in this execution.
+- **Process video queue:** Not run in this execution.
+- **Review YouTube comments:** Not run in this execution.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Finished. Details are below or in the step log.
-
-### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 1 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
-- Telegram review, 7 videos: Missing audio.
-- Telegram review, 450 videos: The file did not pass the video quality or format checks.
-- Telegram review, 231 videos: Declined during Telegram review.
-
-### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- **Process one approved large-video retry:** Not run in this execution.
 
 ## Performance by category
 
@@ -40,13 +25,6 @@
 | VIDEOCAST | 5 | 3856 | 10611.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
-## Uploads today
-- Regular long videos: 12; Shorts: 11; priority uploads: 1.
-
-## Live match priority
-- Fixture source: ok | Iranian fixtures: 3
-- Match-day candidates: 0 | Priority approved: 0
-
 ## Publishing decisions from Analytics
 - Data through: 2026-12-14 | Revision: 8265e1789aa19769
 - Updated profiles: none
@@ -55,7 +33,7 @@
 - short: 104 mature samples, preferred Tehran times: 11:30, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-17
+- Mode: report | Status: ready | Tehran date: 2026-12-17
 - Public uploads indexed: 406 | Awaiting classification: 13 | Reviewed against archive decisions: 147 | Ambiguous: 54 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 1 (0 archive, 1 new)
