@@ -91315,7 +91315,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T11:01:33.866275+00:00",
+    "finished_at": "2026-12-18T14:32:16.784268+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -91336,6 +91336,24 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 247,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 457,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797584595.385115,
@@ -91553,35 +91571,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "Ugz88wBtZXx-HYXE3Pt4AaABAg": {
-        "parent": "Ugz88wBtZXx-HYXE3Pt4AaABAg",
-        "video": "_AoDJTHFfTQ",
-        "hash": "b6524657670284af0fdc68d2fcf77bcd4e4dd626aebe25c664eea15040f96cfe",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797591128.0449326
-      },
-      "UgzNXXD1IeeJMipj8D94AaABAg": {
-        "parent": "UgzNXXD1IeeJMipj8D94AaABAg",
-        "video": "4dtRSk9ZAeo",
-        "hash": "aff8826d4bb5db7eb835f66f8225f9b512df065f145ab08696a3c27dd70d3eeb",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797591128.0449421
-      },
-      "UgzlbiGIf6dzoa0d3MV4AaABAg": {
-        "parent": "UgzlbiGIf6dzoa0d3MV4AaABAg",
-        "video": "o2la5563EeA",
-        "hash": "2676d9b350c71a85e4cf8cde26ce3b54af0ff03d5cd5e288a5f84b083c3f8a2f",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797591128.1575656
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -121018,41 +121008,73 @@
         "reviewed_at": 1797590159,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz88wBtZXx-HYXE3Pt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b6524657670284af0fdc68d2fcf77bcd4e4dd626aebe25c664eea15040f96cfe",
+        "reviewed_at": 1797591741,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzNXXD1IeeJMipj8D94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "aff8826d4bb5db7eb835f66f8225f9b512df065f145ab08696a3c27dd70d3eeb",
+        "reviewed_at": 1797591741,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzlbiGIf6dzoa0d3MV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2676d9b350c71a85e4cf8cde26ce3b54af0ff03d5cd5e288a5f84b083c3f8a2f",
+        "reviewed_at": 1797591741,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy2VdcPyk_9EQ3967l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "537dff970a991af2b502818b115bac0698513ef62fc91a29b8ab037632374151",
+        "reviewed_at": 1797591741,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 65,
+      "read": 71,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
       "discovered": 1,
-      "reviewed": 1,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
-      "remaining": 3,
+      "archive_pages": 1,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 65,
+      "read_units": 71,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTlUxVVNYZE9SRTB4VDFSSk5VNTZTWE5OVkdNMVRrUnJlRTFxUVRCTmVsVTFUV3ByTTAxcGQybFdWMlExWWpFNE1WZEhPVEpoVlVadlZVVlNVR0ZWVWpGUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RsaDZWbGxpTTFwd1VWZG9VVkpGT1hCU1NGWkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": null
   },
-  "last_successful_run_slot": 998661,
+  "last_successful_run_slot": 998662,
   "footballi_recent_publications": {
     "1083051": 1797591692.0787504,
     "1083049": 1797591692.0787504,
@@ -121260,7 +121282,9 @@
       "discovery_timestamp": 1797591693.4168265,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083047,
@@ -121287,7 +121311,9 @@
       "discovery_timestamp": 1797591693.8662434,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1082966,
@@ -151576,14 +151602,17 @@
         "generation": 1,
         "sha256": "af0f93c17bda09dcbb76d1a2d119b12887dcfa4428c72edceb02a8150c70396a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nورود اعضای دو تیم چادرملو و نساجی به ورزشگاه شهید نصیری یزد\nhttps://footballi.net/video/1083051/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%DB%8C%D8%B2%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797590680.0\nشورت | 129 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nورود اعضای دو تیم چادرملو و نساجی به ورزشگاه شهید نصیری یزد\nhttps://footballi.net/video/1083051/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%DB%8C%D8%B2%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797590680.0\nشورت | 129 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2383
       }
     },
     "updated_at": 1797590101.8193002,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "47095BE81BAD"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
