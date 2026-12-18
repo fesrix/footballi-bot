@@ -91167,7 +91167,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T08:31:46.709665+00:00",
+    "finished_at": "2026-12-18T12:02:20.612367+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -91191,6 +91191,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 237,
+        "editorial_approval_missing": 15,
+        "quality_or_format_rejected": 454,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797542276.231304,
@@ -120720,22 +120738,46 @@
         "reviewed_at": 1797580916,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugzu7vX6khpXop1EZN94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8ae1eac816f3297d2f87611b90042b5b61cb21f3e395906bfc3dcb3347fb97fc",
+        "reviewed_at": 1797582746,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy__wwtTf1sFisVt8l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2c0f34fa90276d2ffca8eced9b5ce2fcadb4dff7d20ccf1f6dda55b92936f465",
+        "reviewed_at": 1797582746,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwjCNgyPwwT3pHaCFJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "dcc96936f08ebd48d3fb58ebc2a97afbd18b1feebc680f6f8c7315ebb7fef637",
+        "reviewed_at": 1797582746,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 11,
+      "read": 19,
       "write": 150,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 3,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -120745,16 +120787,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 11,
+      "read_units": 19,
       "write_units": 150,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVVZUVk9WRTAxVG1wRmVFNUVSWE5OVkdNMVRucEJlRTVVYXpGTmVtc3lUVlJGTUUxVGQybFdWMlExVjIxc1dXVlVRbkJrVlZKWlpWUktlbEV6VWs5TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1lXRldhRFZOUjJ3eFVrWm9OVTF1VGtSa1JUUjRUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVNYZFBWR040VGxSRk1VNUVTWE5OVkdNMVRtcHJkMDFxUVRWT2VrVXhUVlJWTUUxcGQybFdWMlEyWTBWd1NVMVVhRlpPTUU1TlRsVXhWMWxyTVdGalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2QxTnJaM2hQUmxVelVUQjNNVlJXV21sVVZuQjNUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998656,
+  "last_successful_run_slot": 998657,
   "footballi_recent_publications": {
     "1083028": 1797582705.4261887,
     "1083024": 1797582705.4261887,
@@ -151061,11 +151103,14 @@
         "generation": 1,
         "sha256": "cafc0fab888468b2dc5a8dc5dafeb90ef17601f6ee45206fa5b6e3f5c0c6d6c9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدلایل جدایی پیاتزا از تیم ملی والیبال از زبان تقوی رییس فدراسیون\nhttps://footballi.net/video/1083024/%D8%AF%D9%84%D8%A7%DB%8C%D9%84-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C-%D9%BE%DB%8C%D8%A7%D8%AA%D8%B2%D8%A7-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AA%D9%82%D9%88%DB%8C-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797581671.0\nویدیوی اصلی | 215 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدلایل جدایی پیاتزا از تیم ملی والیبال از زبان تقوی رییس فدراسیون\nhttps://footballi.net/video/1083024/%D8%AF%D9%84%D8%A7%DB%8C%D9%84-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C-%D9%BE%DB%8C%D8%A7%D8%AA%D8%B2%D8%A7-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AA%D9%82%D9%88%DB%8C-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797581671.0\nویدیوی اصلی | 215 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2349
       }
     },
     "updated_at": 1797542593.9466798,
     "keyboard_codes": [
+      "175335AA3D1B",
+      "CFDFA21855DF",
       "C775B16C9BF7",
       "E999D4445A6B",
       "95D3DDFDBDAC",
@@ -151076,7 +151121,7 @@
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 7
+    "keyboard_waiting": 9
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
