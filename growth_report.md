@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-17 → 2026-12-15
 - Tracked videos: 489
 - Queue size: 3
-- Uploads today: 0
+- Uploads today: 2
 
 ## This run at a glance
 
@@ -14,19 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 11 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 486 videos: The file did not pass the video quality or format checks.
 - Telegram review, 251 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 13 new comments; reviewed 20.
-- Sent 0 replies, removed 2 comments, and kept 18 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -42,22 +41,30 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 0; priority uploads: 0.
+- Regular long videos: 2; Shorts: 0; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open VRcFz-HjaWs in Studio](https://studio.youtube.com/video/VRcFz-HjaWs/editor)
+- [Open 5BjgWdqgngY in Studio](https://studio.youtube.com/video/5BjgWdqgngY/editor)
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
+- Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-15 | Revision: 7e1e6990744694ed
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 164 mature samples, preferred Tehran times: 16:00
 - short: 111 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 00:07 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-19
-- Public uploads indexed: 441 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 69 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-19
+- Public uploads indexed: 443 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 69 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 13 new
