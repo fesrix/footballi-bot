@@ -93156,6 +93156,16 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 251,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 486,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1797621654.341635,
@@ -155660,14 +155670,17 @@
         "generation": 1,
         "sha256": "2f611e1ae1573b5a06f116685d194abca5726cd0996c352ae587cf73d0c3a8de",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nانتقاد حمید مطهری از وضعیت چمن ورزشگاه غدیر\nhttps://footballi.net/video/1083239/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AD%D9%85%DB%8C%D8%AF-%D9%85%D8%B7%D9%87%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%BA%D8%AF%DB%8C%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797622939.0\nویدیوی اصلی | 331 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nانتقاد حمید مطهری از وضعیت چمن ورزشگاه غدیر\nhttps://footballi.net/video/1083239/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AD%D9%85%DB%8C%D8%AF-%D9%85%D8%B7%D9%87%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%BA%D8%AF%DB%8C%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797622939.0\nویدیوی اصلی | 331 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2504
       }
     },
     "updated_at": 1797626179.7486477,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "0486CC1592D0"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -163661,8 +163674,9 @@
       "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/948799443_1040358822476229_4477014741550297202_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NTAzNjU3NzQ1OTc5MzQ2ODQ4MTI5NTEzMjU2OTM1NTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=cmUMYB301vwQ7kNvwEPnsHv&_nc_oc=AdpDmAFTLamMABrK2rKp770fWvaJz87gMFF8l8R4EzTU-uUw4cKAvT5FeU1HeqzVBG8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tFZwI5nDhCcJ-OF60XidXQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVCROHH_L3DdEedz89MHPktweEbG5WhLL-RyT1ZfTxItg&oe=6B2B4FF8",
       "sha256": "09cd25b7ca2bb24898480c08f633aff0b4f9e9b9a1132d2cbe62f81036bc18cb",
       "created_at": 1797621654.34163,
-      "checks": 2,
-      "next_check": 1797627234.3603644
+      "checks": 3,
+      "next_check": 1797629039.951131,
+      "sending": true
     }
   }
 }
