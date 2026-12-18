@@ -1385,7 +1385,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 111,
+      "attempt_count": 113,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2201,7 +2201,7 @@
     "count": 8
   },
   "last_upload_timestamp": 1797542699.707948,
-  "last_apify_check": 1797571915.2116144,
+  "last_apify_check": 1797590149.0075688,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -91315,9 +91315,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T14:01:47.876839+03:30",
-    "new_web_candidates": 1,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-18T14:05:54.881407+03:30",
+    "new_web_candidates": 0,
+    "new_instagram_candidates": 1,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -91338,11 +91338,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 246,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 247,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 455,
         "missing_audio": 7
       }
@@ -121028,41 +121028,47 @@
         "reviewed_at": 1797589928,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwFHYAPWpn1czgv8494AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "87685322e037c947b8d79320b1fc55fa9d1b4d1d6f1d4d06474d49a626a6d937",
+        "reviewed_at": 1797590159,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 57,
+      "read": 65,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
-      "retries": 3,
-      "ai_retries": 3,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 3,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 57,
+      "read_units": 65,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5RVZYaFBWRUYzVDFSWk5FOVVaM05OVkdNMVRtcEpORTVVUlRWTlJFRTFUbXBuTlU5RGQybFdWMlExVFRKa1JFOVliSHBhYldSeldtdFJkMVJ1YkV4UFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVsb3dUVFZsV0U1dFdqSjRiVkpFUWs5bFZYTTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTlUxVVNYZE9SRTB4VDFSSk5VNTZTWE5OVkdNMVRrUnJlRTFxUVRCTmVsVTFUV3ByTTAxcGQybFdWMlExWWpFNE1WZEhPVEpoVlVadlZVVlNVR0ZWVWpGUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RsaDZWbGxpTTFwd1VWZG9VVkpGT1hCU1NGWkRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
   "last_successful_run_slot": 998661,
   "footballi_recent_publications": {
@@ -121177,7 +121183,7 @@
         "kickoff_at": "2026-12-18T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:00:54.656248+03:30",
+        "fetched_at": "2026-12-18T14:05:07.172928+03:30",
         "parser_version": 1
       },
       {
@@ -121188,7 +121194,7 @@
         "kickoff_at": "2026-12-18T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:00:54.656248+03:30",
+        "fetched_at": "2026-12-18T14:05:07.172928+03:30",
         "parser_version": 1
       },
       {
@@ -121199,7 +121205,7 @@
         "kickoff_at": "2026-12-18T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:00:54.656248+03:30",
+        "fetched_at": "2026-12-18T14:05:07.172928+03:30",
         "parser_version": 1
       },
       {
@@ -121210,11 +121216,11 @@
         "kickoff_at": "2026-12-18T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:00:54.656248+03:30",
+        "fetched_at": "2026-12-18T14:05:07.172928+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-18T14:00:54.656248+03:30",
+    "fetched_at": "2026-12-18T14:05:07.172928+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -121245,7 +121251,7 @@
       "discovery_timestamp": 1797589882.8299181,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1082968,
@@ -151498,20 +151504,14 @@
         "card": "پیشنهاد انتشار\nمرور بازیهای هفته پانزدهم سوپرلیگ ترکیه\nhttps://footballi.net/video/1082966/%D9%85%D8%B1%D9%88%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D9%BE%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85-%D8%B3%D9%88%D9%BE%D8%B1%D9%84%DB%8C%DA%AF-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797589642.0\nویدیوی اصلی | 808 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2378,
         "decided_at": "2026-12-18T10:35:01.819275+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797590101.8193002,
-    "keyboard_codes": [
-      "FE3CBFC3BFCC"
-    ],
-    "receipts": {
-      "2380": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -153339,7 +153339,8 @@
     "footballi:1083002": "excluded_content",
     "footballi:1083001": "excluded_content",
     "footballi:1082942": "excluded_content",
-    "footballi:1083032": "excluded_content"
+    "footballi:1083032": "excluded_content",
+    "instagram:DhFVWTqNinO": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
