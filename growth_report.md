@@ -2,31 +2,20 @@
 
 - Analytics window: 2026-09-17 → 2026-12-15
 - Tracked videos: 467
-- Queue size: 1
+- Queue size: 4
 - Uploads today: 12
 
 ## This run at a glance
 
 - **Sync YouTube Analytics:** Finished. Details are below or in the step log.
-- **Process video queue:** Finished. Details are below or in the step log.
+- **Process video queue:** Failed. Open the Process video queue step log for the error.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Finished. Details are below or in the step log.
-
-### Videos
-- Found 7 new website candidates and 1 new Instagram candidates.
-- Published 0 videos.
-- 1 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
-- Telegram review, 7 videos: Missing audio.
-- Telegram review, 470 videos: The file did not pass the video quality or format checks.
-- Telegram review, 247 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
+- **Process one approved large-video retry:** Not run in this execution.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -40,13 +29,6 @@
 | POSHTE_KHAT | 10 | 4935 | 11837.0 | 12 |
 | VIDEOCAST | 5 | 3859 | 10612.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
-
-## Uploads today
-- Regular long videos: 1; Shorts: 7; priority uploads: 4.
-
-## Live match priority
-- Fixture source: ok | Iranian fixtures: 4
-- Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-15 | Revision: 7e1e6990744694ed
