@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-17 → 2026-12-15
 - Tracked videos: 489
 - Queue size: 3
-- Uploads today: 34
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -14,19 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
+- Found 11 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 2 Telegram review cards.
+- Telegram review, 9 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 483 videos: The file did not pass the video quality or format checks.
+- Telegram review, 486 videos: The file did not pass the video quality or format checks.
 - Telegram review, 251 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 1 comments, and kept 4 without a reply.
-- 7 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 13 new comments; reviewed 20.
+- Sent 0 replies, removed 2 comments, and kept 18 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -41,7 +42,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 15; Shorts: 12; priority uploads: 7.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
@@ -49,18 +50,18 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-15 | Revision: 7e1e6990744694ed
-- Updated profiles: none
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 164 mature samples, preferred Tehran times: 16:30
-- short: 111 mature samples, preferred Tehran times: 11:30, 18:00
+- main: 164 mature samples, preferred Tehran times: 16:00
+- short: 111 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-18
-- Public uploads indexed: 441 | Awaiting classification: 9 | Reviewed against archive decisions: 147 | Ambiguous: 60 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-19
+- Public uploads indexed: 441 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 69 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
-- Additions today: 3 (0 archive, 3 new)
+- Additions today: 0 (0 archive, 0 new)
 - Additions this week: 2 archive, 13 new
-- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=2gSLFPRFUaQ)
+- Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 9 related videos
