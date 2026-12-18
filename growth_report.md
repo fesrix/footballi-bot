@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-16 → 2026-12-14
+- Analytics window: 2026-09-17 → 2026-12-15
 - Tracked videos: 461
 - Queue size: 1
 - Uploads today: 6
@@ -14,30 +14,30 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 12 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 13 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 453 videos: The file did not pass the video quality or format checks.
+- Telegram review, 454 videos: The file did not pass the video quality or format checks.
 - Telegram review, 237 videos: Declined during Telegram review.
 
 ### Comments
-- Found 4 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 5 new comments; reviewed 5.
+- Sent 0 replies, removed 3 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 156 | 1251740 | 529208.0 | 1452 |
-| VIDEO | 267 | 292010 | 502978.0 | 583 |
-| SUMMARY | 19 | 44312 | 159055.0 | 85 |
+| SHORTS | 156 | 1348175 | 583476.0 | 1510 |
+| VIDEO | 267 | 293952 | 504717.0 | 585 |
+| SUMMARY | 19 | 44347 | 159166.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| POSHTE_KHAT | 10 | 4885 | 11708.0 | 12 |
-| VIDEOCAST | 5 | 3856 | 10611.0 | 13 |
+| POSHTE_KHAT | 10 | 4935 | 11837.0 | 12 |
+| VIDEOCAST | 5 | 3859 | 10612.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-14 | Revision: 8265e1789aa19769
-- Updated profiles: none
+- Data through: 2026-12-15 | Revision: 1121715a54b07f4c
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 158 mature samples, preferred Tehran times: 16:30
-- short: 104 mature samples, preferred Tehran times: 11:30, 18:00
+- main: 160 mature samples, preferred Tehran times: 16:30
+- short: 107 mature samples, preferred Tehran times: 11:30, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-18
