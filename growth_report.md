@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-17 → 2026-12-15
-- Tracked videos: 469
+- Tracked videos: 475
 - Queue size: 2
 - Uploads today: 20
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 6 new website candidates and 6 new Instagram candidates.
-- Published 6 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 5 Telegram review cards.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
+- 2 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
 - Telegram review, 11 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 474 videos: The file did not pass the video quality or format checks.
 - Telegram review, 248 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 7.
-- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 159 | 1348175 | 583476.0 | 1510 |
-| VIDEO | 272 | 293952 | 504717.0 | 585 |
+| VIDEO | 278 | 293952 | 504717.0 | 585 |
 | SUMMARY | 19 | 44347 | 159166.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 10 | 4935 | 11837.0 | 12 |
@@ -41,18 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 8; Shorts: 7; priority uploads: 4.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open rIRinXkwy7Q in Studio](https://studio.youtube.com/video/rIRinXkwy7Q/editor)
-- [Open BM65C2xLFO8 in Studio](https://studio.youtube.com/video/BM65C2xLFO8/editor)
-- [Open 9658r-jBrXw in Studio](https://studio.youtube.com/video/9658r-jBrXw/editor)
-- [Open RqkEupZ_DUg in Studio](https://studio.youtube.com/video/RqkEupZ_DUg/editor)
-- [Open EBG_VGdZ6JE in Studio](https://studio.youtube.com/video/EBG_VGdZ6JE/editor)
-- [Open 43cruuQuz5o in Studio](https://studio.youtube.com/video/43cruuQuz5o/editor)
+- Regular long videos: 8; Shorts: 7; priority uploads: 5.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
@@ -64,11 +53,10 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 164 mature samples, preferred Tehran times: 16:30
 - short: 111 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 20:05 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-18
-- Public uploads indexed: 426 | Awaiting classification: 3 | Reviewed against archive decisions: 147 | Ambiguous: 60 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-18
+- Public uploads indexed: 427 | Awaiting classification: 3 | Reviewed against archive decisions: 147 | Ambiguous: 60 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 3 (0 archive, 3 new)
 - Additions this week: 2 archive, 13 new
