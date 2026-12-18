@@ -92325,7 +92325,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "هواداران دو قلوی استقلال: باید سردار را جذب کنیم تا بتوانیم ستاره سوم را بگیریم",
       "priority_summary": false,
@@ -92505,7 +92505,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T17:31:22.912970+00:00",
+    "finished_at": "2026-12-18T21:04:13.762093+03:30",
     "new_web_candidates": 9,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -92546,6 +92546,14 @@
         "quality_or_format_rejected": 480,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 11,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1797613319.046666,
@@ -92770,8 +92778,71 @@
         "hash": "fbcd66277ffdb72e3b6a92c102b0097a5b77515e4496ea69ea07fb76475eab66",
         "status": "retry",
         "error": "ai_missing_or_invalid",
+        "attempts": 2,
+        "retry_at": 1797617681.1982136
+      },
+      "UgyATi_prO2gZfKympl4AaABAg": {
+        "parent": "UgyATi_prO2gZfKympl4AaABAg",
+        "video": "R5EIKnr5R4Y",
+        "hash": "49f29799b96fcbce858dcf723f3ed98183161c8b9f267b1cf7f67e96fe2e4f92",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
         "attempts": 1,
-        "retry_at": 1797614654.866543
+        "retry_at": 1797616481.1982713
+      },
+      "UgzMkScXijOv7IVlOTh4AaABAg": {
+        "parent": "UgzMkScXijOv7IVlOTh4AaABAg",
+        "video": "J3RSPyQpa-8",
+        "hash": "f24f2e739c65d9cebcf9391a4a3e156e9b2f0f0fc76186e2b2391fb507f655c1",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797616481.1982975
+      },
+      "UgyYeNbBHG2zCyoaSYF4AaABAg": {
+        "parent": "UgyYeNbBHG2zCyoaSYF4AaABAg",
+        "video": "qSqSdW0m7Yo",
+        "hash": "6f08cbea59202604a6d507cec12eee98307c3b9eb7aceeb3b5a02cbad0fce104",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797616481.1983447
+      },
+      "UgymuFNImml4ztlm2h54AaABAg": {
+        "parent": "UgymuFNImml4ztlm2h54AaABAg",
+        "video": "tSoxoucgtCg",
+        "hash": "f9a3b23d60d2a71745f9074b1d98b9b9e34ab9416ed42f2ada95a2354eab5b1c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797616481.1984143
+      },
+      "UgxsEgmu1mrVUpHRf4Z4AaABAg": {
+        "parent": "UgxsEgmu1mrVUpHRf4Z4AaABAg",
+        "video": "J3RSPyQpa-8",
+        "hash": "275fd62232752e05e6bea624d8acecc7fbfe7bebdb9541015350e113924d1d31",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797616481.1984546
+      },
+      "UgyEWHAkFwQAeM-RQJ54AaABAg": {
+        "parent": "UgyEWHAkFwQAeM-RQJ54AaABAg",
+        "video": "EBG_VGdZ6JE",
+        "hash": "2c8fcb9bcc16d282ad42308ab832e8cdf8d8ddd79c54ef9d54567d1145c1e447",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797616481.198482
+      },
+      "Ugz_AQEyN95NUajlaW14AaABAg": {
+        "parent": "Ugz_AQEyN95NUajlaW14AaABAg",
+        "video": "rIRinXkwy7Q",
+        "hash": "81ea0d0c093c655da6920b868ca5233ce7ece25ba6e7300f58f519fcfe683ef4",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797616481.1985388
       }
     },
     "records": {
@@ -122487,36 +122558,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 207,
+      "read": 215,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 1,
+      "discovered": 7,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 1,
-      "ai_retries": 1,
+      "retries": 8,
+      "ai_retries": 8,
       "archive_pages": 3,
-      "remaining": 1,
+      "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "ai_unavailable"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 207,
+      "read_units": 215,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxcVFUTlBSR3Q2VFZSRk0wMTZTWE5OVkdNMVRtcE5lVTFFWXpSUFZFMTRUVlJqZWsxcGQybFdWMlEyVm14d00xWnRkRXBWUjJoSVlYcHNUR0p1VlROalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1YxZHVaRmRoTUd4UllVVmtjazlWZEhWa1ZHUjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU1cWF6Tk9ha2w1VDFSVk1FNVVTWE5OVkdNMVRsUkZNazlVWXpKTmFrazFUbFJSTVUxcGQybFdWMlEyVVZaR1dGVlVZekZSVkVvelVXMUtjbEZZYUZwT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1FsVldaRkpPZWxaQ1RXNWtRMWx0ZEVKbFJtc3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -122527,14 +122598,14 @@
             "conversation.model_banter_keep": 2,
             "nested.model_no_reply_needed": 2,
             "conversation.model_no_reply_needed": 6,
-            "conversation.invalid_or_missing": 6,
+            "conversation.invalid_or_missing": 14,
             "nested.invalid_or_missing": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998674,
+  "last_successful_run_slot": 998675,
   "footballi_recent_publications": {
     "1083205": 1797615078.1206224,
     "1083204": 1797615078.1206224,
@@ -156222,7 +156293,7 @@
       "added": 3,
       "new_added": 3,
       "archive_added": 0,
-      "classified_attempts": 37
+      "classified_attempts": 39
     },
     "weekly": {
       "since": "2026-12-14",
@@ -156232,8 +156303,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-18",
-      "status": "invalid_classifications",
-      "scanned": 431,
+      "status": "ready",
+      "scanned": 433,
       "unclassified": 6,
       "ambiguous": 60,
       "ambiguous_examples": [
@@ -161731,6 +161802,28 @@
           ],
           "topic": "other"
         }
+      },
+      "q9wNFkpWU4Q": {
+        "title": "مسعود ریگی: حرکت دست شجاع باعث شدت گرفتن شعارها شد",
+        "published_at": "2026-12-18T17:32:51Z",
+        "generation": 3,
+        "signature": "1fbeabdf0454b5642eb690ddd76c8fb0222af16ef6fe01a16e002f26008117eb",
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "5G48Y5mLeps": {
+        "title": "سیروس پورموسوی: نقاط ضعف و قدرت تیم حریف را آنالیز کرده ایم",
+        "published_at": "2026-12-18T17:32:16Z",
+        "generation": 3,
+        "signature": "2e8e9d08c188bb0507849dbb7d2b792d79cdd0f06de2a5646a5a571dc00e0b75",
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -162161,15 +162254,6 @@
     }
   },
   "instagram_cover_pending": {
-    "J3RSPyQpa-8": {
-      "source_id": "instagram:DhGFNpTNWbO",
-      "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.71878-15/966320817_1890823025260591_7558233828558094675_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDk1MTQ0MjQyNTE0NTAzODE1NDc5OTMwOTcxODA1NTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=ahYDOo7ocVMQ7kNvwEG_aBm&_nc_oc=AdqJZRWlVlcv7bjH0krgFysrIykoIvlStWWPcuTmmtwrm4L6RzcDjeMBuwx6dsqtIwIsLUVEi0qUSivyTQ97_RQc&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=O8SaB5TTvyCtcoT8az4Ryg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVS-ClUFD9uzXK3B1b-bjz8vFQTxge6XDwPLareFTKpGg&oe=6B2B2CC4",
-      "sha256": "5b5b00125c2b8af6a0855c1d2afa34c3ac65d6dd92181954a4d2d9f30eb236e1",
-      "created_at": 1797613311.1679993,
-      "checks": 2,
-      "next_check": 1797616449.0384052,
-      "sending": true
-    },
     "qSqSdW0m7Yo": {
       "source_id": "instagram:DhGKvsON9Wg",
       "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/958456655_2453908798682222_6996643775406521382_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDk3NTc3MjI1NzQwODQxNjExMzgxMzgxOTI2Mjk1Njc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=yc1InsPXvTkQ7kNvwHDzmDl&_nc_oc=AdqoDckPnTh88k3_cPEpactzani4axx_vI7Gv2RM1fmRWtYmdLFQq_hNAgq9pgHNqDWsAtQUgm-kSWDx8maqxvuE&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=YZmDf-qjWueCDpGL-eLblQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUCCoY7qkEBy1KkmySBWghXj5s4If3_YThhSJy8XmRV1w&oe=6B2B17D1",
