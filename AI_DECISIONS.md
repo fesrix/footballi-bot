@@ -48,3 +48,40 @@ For analytics, extend learning.py with comparable complete three-day outcomes
 and reviewed editorial feedback by task, format and version. Missing metrics
 stay missing. Use holdouts and sufficient samples before proposing a policy
 change. Require review before changing spend, instructions or enforcement.
+
+## Offline outcome report
+
+Run `python -B ai_outcomes.py` in a checkout with the existing
+`uploaded_matches.json`. The command prints only aggregate JSON. It has no
+API client, provider request, scheduler, state write or publication action.
+It reconstructs a bounded view from existing durable checkpoints, so a rerun
+does not append events. No new historical data store is needed.
+
+* **comments.v2** reads allowlisted stage counts from the last 14 UTC days.
+  An empty map means no usable counters. Sent is a delivery outcome, never
+  a judgement that the reply was helpful.
+* **editorial.v1** describes ordinary private cards decided within 90 days.
+  Check card identity, generation, message and exact digest. For published
+  cards, revalidate the saved rights attestation as it stood before the
+  terminal status change, and require matching upload route, source and time.
+  Count structurally valid declines separately. They carry no model rating
+  or verified explanation. This trusts the existing authenticated checkpoint
+  writer and does not independently authenticate historical users. Manual,
+  preview, trusted, ambiguous and conflicting records cannot train a policy.
+* **first_three_days** joins only matched publications with complete YouTube
+  Analytics metrics for the Pacific publication day and next two days. Require
+  fresh channel coverage and reject conflicting row dates. Historical first
+  windows can exist without a rolling row end. No replacement with lifetime
+  totals. Less than five samples yields a count only. Pilot subsets overlap
+  format totals. Assignment, selection and fallback describe recorded paths,
+  not model provenance, causal effects or recommendations. Never sum those
+  subsets into totals again. Exclusions at different stages have different
+  denominators.
+
+The curator, fixture and playlist prompts are registered as revision 1 with
+byte parity tests at both provider boundaries. Their version numbers do not
+retroactively label old decisions. Keep dynamic packaging and originality
+instructions local until all conditional branches have paired payload tests.
+Future labelled feedback needs a separately reviewed, authenticated decision
+linked to the relevant task and revision. Never infer a rating from a file
+approval, engagement counts, or the model's own output.

@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 from types import MappingProxyType
 
+from classification_prompts import CURATOR_PROMPT, FIXTURES_PROMPT, PLAYLISTS_PROMPT
 from comment_prompt import COMMENT_PROMPT
 
 
@@ -12,8 +13,8 @@ class Task:
     name: str
     version: int
     prompt: str
-    intents: frozenset[str]
-    events: frozenset[str]
+    intents: frozenset[str] = frozenset()
+    events: frozenset[str] = frozenset()
 
     @property
     def key(self):
@@ -21,6 +22,9 @@ class Task:
 
 
 TASKS = MappingProxyType({
+    "fixtures": Task("fixtures", 1, FIXTURES_PROMPT),
+    "playlists": Task("playlists", 1, PLAYLISTS_PROMPT),
+    "curator": Task("curator", 1, CURATOR_PROMPT),
     "comments": Task(
         "comments", 2, COMMENT_PROMPT,
         frozenset("tactics coverage reporting_feedback reporting_fact unverified_detail "
