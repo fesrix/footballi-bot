@@ -88533,7 +88533,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T05:01:13.675226+00:00",
+    "finished_at": "2026-12-18T08:31:41.156787+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88554,6 +88554,24 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 237,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 452,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797542276.231304,
@@ -117880,22 +117898,54 @@
         "reviewed_at": 1797568321,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy-xqMra3eIJPyW-yV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "0f168e86a44898a793034efa438177eb51d38967fc8528e64fffa3bdfca50f05",
+        "reviewed_at": 1797570125,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxIFLsdAprUNJ1cX7J4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "52b05acb697918abd11b576e9674f0f07f8ab1ddebf2dd2476c91148035f0f5a",
+        "reviewed_at": 1797570126,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyn52dunlsQQ-Z7Wi54AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "104b8337bea3a5f14fa1149348dfde79543c15e96c6e0cbe906105f7f4eb034d",
+        "reviewed_at": 1797570127,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwgHOgD9eNFZiuBptd4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "7eba387d56b4562293fe7f56dde8d7cc11eaac92a20c681d94c7ec57d8844cb2",
+        "reviewed_at": 1797570128,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 464,
-      "write": 800,
-      "moderation_write": 800
+      "read": 475,
+      "write": 950,
+      "moderation_write": 950
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 3,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -117905,16 +117955,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 464,
-      "write_units": 800,
-      "moderation_write_units": 800
+      "read_units": 475,
+      "write_units": 950,
+      "moderation_write_units": 950
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWs1NlFUVk5la2w0VG5wUk5FMTZaM05OVkdNMVRtcFpNMDFFYTNwTmFrVXpUa1JuZWs5RGQybFdWMlEwWWpOQ1IxTlVaRWhsYm1oUVpGZDRUbGxyYUhGYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RtTkZXa3BPTUdRMlpVVTVNV0pGTVdsVFIzQnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1NlNUSk9hbGsxVFhwQk5FMXFaM05OVkdNMVRtcFJNMDFxV1RKT2FtdDZUVVJuZVU5RGQybFdWMlExWlZaR1RrNXRlRzlPTUhCb1RVZFplVTB3YXpOYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc05WVlZNREppUjJjelUyMUZkMXBxU1hwVFZHUnJUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998649,
+  "last_successful_run_slot": 998650,
   "footballi_recent_publications": {
     "1083004": 1797552107.5684354,
     "1083002": 1797552107.5684354,
@@ -147867,14 +147917,17 @@
         "generation": 1,
         "sha256": "0e9c2043d7249ffa1c22b67cd5854b25bddfef831784ade90a5c1ab14d6c3021",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبرترین شوتهای از راه دور آرسنال در سالهای اخیر\nhttps://footballi.net/video/1082938/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%B4%D9%88%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%AF%D9%88%D8%B1-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84%D9%87%D8%A7%DB%8C-%D8%A7%D8%AE%DB%8C%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797568257.0\nویدیوی اصلی | 545 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبرترین شوتهای از راه دور آرسنال در سالهای اخیر\nhttps://footballi.net/video/1082938/%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%B4%D9%88%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%AF%D9%88%D8%B1-%D8%A2%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84%D9%87%D8%A7%DB%8C-%D8%A7%D8%AE%DB%8C%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797568257.0\nویدیوی اصلی | 545 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2337
       }
     },
     "updated_at": 1797542593.9466798,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "4B96C910255D"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
