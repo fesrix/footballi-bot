@@ -91315,7 +91315,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T09:31:27.390967+00:00",
+    "finished_at": "2026-12-18T13:02:29.326186+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -91336,6 +91336,24 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 245,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 455,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797584595.385115,
@@ -120706,8 +120724,8 @@
       "Ugz7SJIVfoYh93B41cF4AaABAg": {
         "status": "reviewed_no_reply",
         "reason": "CRITICISM_KEEP",
-        "hash": "95e4f4c2cee6a85f4238f8c5a1c9d839079fbccf220ea0c9386072dc9ab0d438",
-        "reviewed_at": 1797573697,
+        "hash": "e855737b7b1a782503c53dfc1604b397be29a2c8c445db8b75602e9f84211c9e",
+        "reviewed_at": 1797586359,
         "has_replied": false,
         "policy_version": 2
       },
@@ -120926,22 +120944,46 @@
         "reviewed_at": 1797584637,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx9EqA1vQJ-c8I7kyJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b6718e39e6759afcaa19b631fd3418999a509826fcbe9c1a6047502435bbd93b",
+        "reviewed_at": 1797586358,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyVMNpi3rOMsnaPt4V4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "ce2cb7b6e8aa66dc41a094129e952a565b4e3216b42c914082bedca4721232bc",
+        "reviewed_at": 1797586360,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwMb8aXtsmja-743oN4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "dcc3205fb4cf503dbfd93b6ef69facaabb74ab9d16f533e6578613c74d9a6355",
+        "reviewed_at": 1797586360,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 28,
-      "write": 200,
-      "moderation_write": 200
+      "read": 40,
+      "write": 300,
+      "moderation_write": 300
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 2,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -120951,16 +120993,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 28,
-      "write_units": 200,
-      "moderation_write_units": 200
+      "read_units": 40,
+      "write_units": 300,
+      "moderation_write_units": 300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVl6Qk5WR3N4VFVSQk0wNVVUWE5OVkdNMVRtcG5kMDU2VVhoUFZGVjNUVVJqTVUxNWQybFdWMlF6VlVZNU1HTklXbE5qTW5SbVlWZDBUbEo2VGxGUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VWZ3pVbmRrYkVwNllURTVjR0V3TVVoTk1VRTFUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxVVZUQk5WR04zVFhwUmVFMVVTWE5OVkdNMVRtcGplRTVVVVhoT2VrRjZUa1JGZUUxcGQybFdWMlEyVVRCS2JHUXpXbEJOTTFaSlRGUm9iMXBGVVRGbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JGRnRWak5rYXpoNlpGVm5kRTlIYUd0U1JGWTBUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998658,
+  "last_successful_run_slot": 998659,
   "footballi_recent_publications": {
     "1083032": 1797584563.764917,
     "1083031": 1797584563.764917,
@@ -151352,17 +151394,17 @@
         "generation": 1,
         "sha256": "f1a74f8a018a54a7bd130bd46190814d1b2e4887fe413a7c129a71c101e99a9e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتمرینات آماده سازی یوونتوس برای تقابل با آ اس رم\nhttps://footballi.net/video/1082968/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%A2-%D8%A7%D8%B3-%D8%B1%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797585880.0\nویدیوی اصلی | 531 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتمرینات آماده سازی یوونتوس برای تقابل با آ اس رم\nhttps://footballi.net/video/1082968/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%A2-%D8%A7%D8%B3-%D8%B1%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797585880.0\nویدیوی اصلی | 531 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2373
       }
     },
     "updated_at": 1797586260.883817,
     "keyboard_codes": [
-      "B84949119370",
-      "E999D4445A6B"
+      "D7FDA033AD8D"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -153213,7 +153255,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-18",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 415,
       "unclassified": 1,
       "ambiguous": 60,
