@@ -92214,7 +92214,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "بیزاتی: بازیکنان استقلال از تساوی طوری ناراحت بودند",
       "priority_summary": false,
@@ -92355,7 +92355,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T17:01:34.448199+00:00",
+    "finished_at": "2026-12-18T20:33:42.983468+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -92395,6 +92395,14 @@
         "quality_or_format_rejected": 476,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 9,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1797613319.046666,
@@ -92612,7 +92620,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgwtMva8ZBG1SMUE6j14AaABAg": {
+        "parent": "UgwtMva8ZBG1SMUE6j14AaABAg",
+        "video": "rIRinXkwy7Q",
+        "hash": "fbcd66277ffdb72e3b6a92c102b0097a5b77515e4496ea69ea07fb76475eab66",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797614654.866543
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -122326,34 +122344,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 199,
+      "read": 207,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 1,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 1,
+      "ai_retries": 1,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 199,
+      "read_units": 207,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU5VVdUSk5hbFV4VFZSbk1VMVVaM05OVkdNMVRtcFJOVTVxV1hsT1ZGVjRUMFJWZUU5RGQybFdWMlEwWlVkNGJrMVlhR0ZsVkdoQ1kyeGFNVmt5Um5wTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05HSkhZM2hsUm5BMVQwVkdlVlp1Vm1wWldFMTRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxcVFUTlBSR3Q2VFZSRk0wMTZTWE5OVkdNMVRtcE5lVTFFWXpSUFZFMTRUVlJqZWsxcGQybFdWMlEyVm14d00xWnRkRXBWUjJoSVlYcHNUR0p1VlROalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1YxZHVaRmRoTUd4UllVVmtjazlWZEhWa1ZHUjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -122364,14 +122384,14 @@
             "conversation.model_banter_keep": 2,
             "nested.model_no_reply_needed": 2,
             "conversation.model_no_reply_needed": 6,
-            "conversation.invalid_or_missing": 5,
+            "conversation.invalid_or_missing": 6,
             "nested.invalid_or_missing": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998673,
+  "last_successful_run_slot": 998674,
   "footballi_recent_publications": {
     "1083189": 1797613291.8388946,
     "1083188": 1797613291.8388946,
@@ -155787,7 +155807,7 @@
       "added": 3,
       "new_added": 3,
       "archive_added": 0,
-      "classified_attempts": 33
+      "classified_attempts": 37
     },
     "weekly": {
       "since": "2026-12-14",
@@ -155797,9 +155817,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-18",
-      "status": "ready",
-      "scanned": 427,
-      "unclassified": 3,
+      "status": "invalid_classifications",
+      "scanned": 431,
+      "unclassified": 6,
       "ambiguous": 60,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -161259,6 +161279,43 @@
           ],
           "topic": "other"
         }
+      },
+      "J72xKcJ1Y9k": {
+        "title": "سید مهدی رحمتی: پرسپولیس تیم بزرگی و با بازیکنان عالی است",
+        "published_at": "2026-12-18T17:02:39Z",
+        "generation": 3,
+        "signature": "a9f1647de3b12f15a15f92af84f7f06497b1f1ac7fe7e38082da06de3cea1691",
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 1
+      },
+      "qSqSdW0m7Yo": {
+        "title": "مهدی رجب‌زاده، سرمربی فجر سپاسی",
+        "published_at": "2026-12-18T17:02:21Z",
+        "generation": 3,
+        "signature": "bd0efb63754c7d9284bf4153b648b48fb46281c1eb3355b836c437c6d46410d4",
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 1
+      },
+      "J3RSPyQpa-8": {
+        "title": "هواداران دو قلوی استقلال: باید سردار را جذب کنیم تا بتوانیم ستاره سوم را بگیریم",
+        "published_at": "2026-12-18T17:02:20Z",
+        "generation": 3,
+        "signature": "95204d5572995185c0dda6d82cb69329eacb42c564781fae9a14b1a6788fd769",
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 1
+      },
+      "iworJkJpe2I": {
+        "title": "بیزاتی: بازیکنان استقلال از تساوی طوری ناراحت بودند",
+        "published_at": "2026-12-18T17:02:02Z",
+        "generation": 3,
+        "signature": "e3eee4aa3b815666ec519b1667238f8044ce5ee51ae3c81bdb7adf94a83fd6b1",
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -161408,7 +161465,8 @@
         "4dtRSk9ZAeo": true,
         "XeEtIyqP-Y8": true,
         "cHDA0Aq7FWQ": true,
-        "Q1OqOA7PiUo": true
+        "Q1OqOA7PiUo": true,
+        "iworJkJpe2I": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -161514,7 +161572,8 @@
         "XeEtIyqP-Y8": true,
         "oz6WWGbeOag": true,
         "n1vVU2Nxzro": true,
-        "f65lQTekgi4": true
+        "f65lQTekgi4": true,
+        "iworJkJpe2I": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -161687,15 +161746,6 @@
     }
   },
   "instagram_cover_pending": {
-    "iworJkJpe2I": {
-      "source_id": "instagram:DhGKDXctx9d",
-      "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/958182189_1969112900526596_5945917965269760683_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDk3MjcyNjI5NTA3NjcwMTE5NDQwMzg0NzM2MzY5MzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=DZ98hUBM29oQ7kNvwERQUI5&_nc_oc=AdoKBYi5VxCSWSnSwhnK0bZUosY2Slb_2Ny9SlcBMTvqQdfSqkiH0tiYPcvBhqL7wZEDhjCtHlB7Dr2joD9qGEnl&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=QRHmURaTpzYastvyYkXD7g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXnpd_DxGsvD6Eb4DE2gN6ODSTM7moF9Lo2QA7zHvSBVw&oe=6B2B4081",
-      "sha256": "440f76e79f1c75f6dfb500599414275035f56362ccfe7f6a24f18340bd1ef340",
-      "created_at": 1797613302.0161405,
-      "checks": 1,
-      "next_check": 1797614618.309893,
-      "sending": true
-    },
     "J3RSPyQpa-8": {
       "source_id": "instagram:DhGFNpTNWbO",
       "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.71878-15/966320817_1890823025260591_7558233828558094675_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDk1MTQ0MjQyNTE0NTAzODE1NDc5OTMwOTcxODA1NTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=ahYDOo7ocVMQ7kNvwEG_aBm&_nc_oc=AdqJZRWlVlcv7bjH0krgFysrIykoIvlStWWPcuTmmtwrm4L6RzcDjeMBuwx6dsqtIwIsLUVEi0qUSivyTQ97_RQc&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=O8SaB5TTvyCtcoT8az4Ryg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVS-ClUFD9uzXK3B1b-bjz8vFQTxge6XDwPLareFTKpGg&oe=6B2B2CC4",
