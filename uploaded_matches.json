@@ -93030,7 +93030,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "ورود اولین جیمی جامپ دختر به زمین",
       "priority_summary": false,
@@ -93135,7 +93135,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T21:01:33.128788+00:00",
+    "finished_at": "2026-12-19T00:34:07.471573+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -93166,6 +93166,14 @@
         "quality_or_format_rejected": 486,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 2,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797621654.341635,
@@ -123476,39 +123484,63 @@
         "reviewed_at": 1797626290,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz3ABlqZxb1eD3US_p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "5a55dda0455c7a0a95f614398712bddee42f529beb5507b3f2045552c0c22453",
+        "reviewed_at": 1797627858,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz3ABlqZxb1eD3US_p4AaABAg.Ae_8ygZzqZmAe_Aq7aH7NN": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "45f4bd57466e3acfd26fe383a008d4cb2dfaf49f00a567646e036b3de9e4d4e7",
+        "reviewed_at": 1797627858,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy_lJUEJVYeSRNiPOh4AaABAg.Ae_5dV0lVoRAe_AljVyk1P": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7b3e28cd6f61098c1e2e3f144b4fb2c5ec69b9a049448845bd0a5a95d3261b85",
+        "reviewed_at": 1797627858,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 303,
+      "read": 310,
       "write": 650,
       "moderation_write": 650
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 303,
+      "read_units": 310,
       "write_units": 650,
       "moderation_write_units": 650
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5VVZUUk9lbEY1VFdwWmVFOVVTWE5OVkdNMVRsUkZOVTVVWnpOT1JFbDVUbXBGTlUxcGQybFdWMlEwVjBoc2RtTkhNWFJTTVVGNlpERmFSRmR1VWxGUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1dXVlhPWGRpVnpGSVZVUk9NMVpyVG1Ga1JrRTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -123516,8 +123548,8 @@
           "2026-12-18": {
             "conversation.model_criticism_keep": 10,
             "conversation.model_uncertain_keep": 4,
-            "conversation.model_banter_keep": 6,
-            "nested.model_no_reply_needed": 2,
+            "conversation.model_banter_keep": 7,
+            "nested.model_no_reply_needed": 3,
             "conversation.model_no_reply_needed": 34,
             "conversation.invalid_or_missing": 30,
             "nested.invalid_or_missing": 1,
@@ -123525,13 +123557,14 @@
             "conversation.insufficient_reply_quality": 3,
             "conversation.model_delete": 5,
             "other.removed": 6,
-            "nested.model_delete": 1
+            "nested.model_delete": 1,
+            "nested.model_banter_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998681,
+  "last_successful_run_slot": 998682,
   "footballi_recent_publications": {
     "1083263": 1797626217.891105,
     "1083262": 1797625919.3674927,
@@ -157572,7 +157605,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-19",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 443,
       "unclassified": 1,
       "ambiguous": 69,
@@ -163220,7 +163253,7 @@
       },
       "5BjgWdqgngY": {
         "title": "امیر خلیفه اصل: می‌توانستیم نتیجه بهتری از این بازی بگیریم",
-        "published_at": "2026-12-18T20:37:41Z",
+        "published_at": "2026-12-18T20:38:18Z",
         "generation": 3,
         "signature": "d179ef6c3bec6fd95e494531da47e58696305707445d2bef3f7de02402cef423",
         "checked_day": "2026-12-19",
@@ -163668,15 +163701,5 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "fsvOp_sgKNo": {
-      "source_id": "instagram:DhGYkhetO48",
-      "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/948799443_1040358822476229_4477014741550297202_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NTAzNjU3NzQ1OTc5MzQ2ODQ4MTI5NTEzMjU2OTM1NTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=cmUMYB301vwQ7kNvwEPnsHv&_nc_oc=AdpDmAFTLamMABrK2rKp770fWvaJz87gMFF8l8R4EzTU-uUw4cKAvT5FeU1HeqzVBG8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=tFZwI5nDhCcJ-OF60XidXQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVCROHH_L3DdEedz89MHPktweEbG5WhLL-RyT1ZfTxItg&oe=6B2B4FF8",
-      "sha256": "09cd25b7ca2bb24898480c08f633aff0b4f9e9b9a1132d2cbe62f81036bc18cb",
-      "created_at": 1797621654.34163,
-      "checks": 3,
-      "next_check": 1797629039.951131,
-      "sending": true
-    }
-  }
+  "instagram_cover_pending": {}
 }
