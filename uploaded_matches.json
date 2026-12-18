@@ -92717,7 +92717,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T19:01:29.984758+00:00",
+    "finished_at": "2026-12-18T22:32:35.028886+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -92738,6 +92738,24 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 250,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 483,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 14,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1797613319.046666,
@@ -92962,8 +92980,8 @@
         "hash": "49f29799b96fcbce858dcf723f3ed98183161c8b9f267b1cf7f67e96fe2e4f92",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.8711662
+        "attempts": 3,
+        "retry_at": 1797625393.086771
       },
       "UgzMkScXijOv7IVlOTh4AaABAg": {
         "parent": "UgzMkScXijOv7IVlOTh4AaABAg",
@@ -92971,8 +92989,8 @@
         "hash": "f24f2e739c65d9cebcf9391a4a3e156e9b2f0f0fc76186e2b2391fb507f655c1",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.871208
+        "attempts": 3,
+        "retry_at": 1797625393.0867965
       },
       "UgyYeNbBHG2zCyoaSYF4AaABAg": {
         "parent": "UgyYeNbBHG2zCyoaSYF4AaABAg",
@@ -92980,8 +92998,8 @@
         "hash": "6f08cbea59202604a6d507cec12eee98307c3b9eb7aceeb3b5a02cbad0fce104",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.871287
+        "attempts": 3,
+        "retry_at": 1797625393.0868373
       },
       "UgymuFNImml4ztlm2h54AaABAg": {
         "parent": "UgymuFNImml4ztlm2h54AaABAg",
@@ -92989,8 +93007,8 @@
         "hash": "f9a3b23d60d2a71745f9074b1d98b9b9e34ab9416ed42f2ada95a2354eab5b1c",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.871443
+        "attempts": 3,
+        "retry_at": 1797625393.0869305
       },
       "UgxsEgmu1mrVUpHRf4Z4AaABAg": {
         "parent": "UgxsEgmu1mrVUpHRf4Z4AaABAg",
@@ -92998,8 +93016,8 @@
         "hash": "275fd62232752e05e6bea624d8acecc7fbfe7bebdb9541015350e113924d1d31",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.8715146
+        "attempts": 3,
+        "retry_at": 1797625393.0869713
       },
       "UgyEWHAkFwQAeM-RQJ54AaABAg": {
         "parent": "UgyEWHAkFwQAeM-RQJ54AaABAg",
@@ -93007,8 +93025,8 @@
         "hash": "2c8fcb9bcc16d282ad42308ab832e8cdf8d8ddd79c54ef9d54567d1145c1e447",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.8715563
+        "attempts": 3,
+        "retry_at": 1797625393.0869973
       },
       "Ugz_AQEyN95NUajlaW14AaABAg": {
         "parent": "Ugz_AQEyN95NUajlaW14AaABAg",
@@ -93016,8 +93034,17 @@
         "hash": "81ea0d0c093c655da6920b868ca5233ce7ece25ba6e7300f58f519fcfe683ef4",
         "status": "retry",
         "error": "ai_missing_or_invalid",
-        "attempts": 2,
-        "retry_at": 1797619369.8716311
+        "attempts": 3,
+        "retry_at": 1797625393.0870473
+      },
+      "UgxpAFl7-twZubdUiAt4AaABAg": {
+        "parent": "UgxpAFl7-twZubdUiAt4AaABAg",
+        "video": "CKS0KJKPFPY",
+        "hash": "035f6c33bd1fc366b20a3c10a1e1139fca84f8acc9a272c230e4d738b9bb6c1d",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797621793.087094
       }
     },
     "records": {
@@ -122824,39 +122851,97 @@
         "reviewed_at": 1797618739,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz41s2qKYwOgg2wqQB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f18182eebca56dbcf7935adcb2e81777391e64b678f4f08c41ab96476bef5b63",
+        "reviewed_at": 1797620604,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx9m1avxKRhoUEM7SV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f8e8488869f5a8f1988c748ec77b4b10460887a4627f4f4db2295f158e218e19",
+        "reviewed_at": 1797620604,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyhFjdAF88JNkgW_NJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4d4da35736d4adab6ba788028d0808e8ca61ecf08106b0b58dd763d75719b43d",
+        "reviewed_at": 1797620605,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzAskctBseyBNAnyFp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "079c9eeff5588daa18e313e2604f616b4b37d3704f610067f2afbea7dc81b078",
+        "reviewed_at": 1797620605,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzezEDOSz8ZFAwjerd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "29b7b27542ca2d36758b4b73878d1cef854d093718c12b8373bc3d422c05fe33",
+        "reviewed_at": 1797620605,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzSn5d7N-pqXRIeb1Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e24654e176e7733f88963fed4598b8d06578a75dbf813debe32d655d905625b4",
+        "reviewed_at": 1797620605,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzuHTCZRkiki8cBdrF4AaABAg.AeZbPH8AI6rAeZy4MLz01s": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "cd5e71e61a974f24bf3fef2fabeed353f93f5e23d7eca99bd3687a8c10516654",
+        "reviewed_at": 1797620606,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 239,
-      "write": 450,
-      "moderation_write": 450
+      "read": 250,
+      "write": 500,
+      "moderation_write": 500
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 8,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 6,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 8,
+      "ai_retries": 8,
       "archive_pages": 3,
-      "remaining": 7,
+      "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 239,
-      "write_units": 450,
-      "moderation_write_units": 450
+      "read_units": 250,
+      "write_units": 500,
+      "moderation_write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1VVkzbFBSR3Q2VFVSSmQwNUVUWE5OVkdNMVRucEZNVTU2U1RSUFZFMTNUV3BCTUUxNWQybFdWMlF6WWpCdmVFOUhlR0ZrVlhSNFdERndWR0ZVVGxKalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RsTnFSVFJpUm5BeFV6TkdabGRzVG5CTk1VWjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxNmF6Rk9SRUV5VG1wUmQwMUVVWE5OVkdNMVRucEJlazlVVlRCTlJGa3lUa1JCZDA1RGQybFdWMlExVkVoQ2JGSXlSblpPUlZKRVRqTnNVMU5GU2sxaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RXTkhWa2haVnpnd1VrVk5NMlZXU2tsUmEzaHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -122866,19 +122951,20 @@
             "conversation.model_uncertain_keep": 3,
             "conversation.model_banter_keep": 3,
             "nested.model_no_reply_needed": 2,
-            "conversation.model_no_reply_needed": 13,
-            "conversation.invalid_or_missing": 22,
+            "conversation.model_no_reply_needed": 19,
+            "conversation.invalid_or_missing": 30,
             "nested.invalid_or_missing": 1,
             "conversation.model_reply": 1,
             "conversation.insufficient_reply_quality": 1,
             "conversation.model_delete": 2,
-            "other.removed": 2
+            "other.removed": 3,
+            "nested.model_delete": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998677,
+  "last_successful_run_slot": 998678,
   "footballi_recent_publications": {
     "1083228": 1797620488.136986,
     "1083227": 1797620488.136986,
@@ -154801,14 +154887,18 @@
         "generation": 1,
         "sha256": "12570da923d7e611bdcf7034bb73c6b626ee65a2ac282623caaf96e505a5810d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمهدی تارتار: به سایر نتایج کاری نداریم؛ هفت، هشت بازیکن مصدوم داریم\nhttps://footballi.net/video/1083224/%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%B1-%D9%86%D8%AA%D8%A7%DB%8C%D8%AC-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%D9%87%D9%81%D8%AA%D8%8C-%D9%87%D8%B4%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797619455.0\nویدیوی اصلی | 485 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمهدی تارتار: به سایر نتایج کاری نداریم؛ هفت، هشت بازیکن مصدوم داریم\nhttps://footballi.net/video/1083224/%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D9%87-%D8%B3%D8%A7%DB%8C%D8%B1-%D9%86%D8%AA%D8%A7%DB%8C%D8%AC-%DA%A9%D8%A7%D8%B1%DB%8C-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85-%D9%87%D9%81%D8%AA%D8%8C-%D9%87%D8%B4%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%AF%D8%A7%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797619455.0\nویدیوی اصلی | 485 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2476
       }
     },
     "updated_at": 1797618786.3105347,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B5537201EB65",
+      "82F24FF11226"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -156692,7 +156782,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-18",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 436,
       "unclassified": 8,
       "ambiguous": 60,
@@ -162224,7 +162314,7 @@
       },
       "TLf0pzRXCTE": {
         "title": "کارشناسی داوری استقلال - فجرسپاسی با حیدر سلیمانی",
-        "published_at": "2026-12-18T18:34:44Z",
+        "published_at": "2026-12-18T18:35:13Z",
         "generation": 3,
         "signature": "a4675b3636d29c0758431a1664d89b9d17c511b272086bc18f79a046c36ff65e",
         "checked_day": "2026-12-18",
