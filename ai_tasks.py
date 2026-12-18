@@ -1,0 +1,72 @@
+"""Versioned task contracts and bounded counters. No free text or identifiers in memory."""
+from collections import Counter
+from dataclasses import dataclass
+from datetime import date, timedelta
+from types import MappingProxyType
+
+from comment_prompt import COMMENT_PROMPT
+
+
+@dataclass(frozen=True)
+class Task:
+    name: str
+    version: int
+    prompt: str
+    intents: frozenset[str]
+    events: frozenset[str]
+
+    @property
+    def key(self):
+        return f"{self.name}.v{self.version}"
+
+
+TASKS = MappingProxyType({
+    "comments": Task(
+        "comments", 2, COMMENT_PROMPT,
+        frozenset("tactics coverage reporting_feedback reporting_fact unverified_detail "
+                  "disclosure news result conversation nested".split()),
+        frozenset("model_reply model_delete model_engage model_criticism_keep model_uncertain_keep "
+                  "model_banter_keep model_no_reply_needed invalid_or_missing local_recovery "
+                  "no_matching_evidence insufficient_reply_quality thread_reply_not_addressable "
+                  "repeated_batch_reply ready sent reconciled removed duplicate stale "
+                  "write_retry unavailable edited".split()),
+    ),
+})
+
+
+class DecisionCounts:
+    """One histogram per task revision and UTC day. Counts stages, not unique viewers."""
+
+    def __init__(self, task):
+        self.task = task
+        self.run = Counter()
+        self.pending = Counter()
+
+    def count(self, event, intent=None):
+        if event not in self.task.events:
+            return
+        label = intent if isinstance(intent, str) and intent in self.task.intents else "other"
+        key = f"{label}.{event}"
+        self.run[key] += 1
+        self.pending[key] += 1
+
+    def flush(self, state, today: date):
+        if not self.pending:
+            return
+        memory = state.setdefault("ai_counts", {})
+        # One active revision per task. Never replay an old policy's outcomes as new.
+        if not isinstance(memory, dict):
+            memory = state["ai_counts"] = {}
+        bucket = memory.get(self.task.name)
+        if not isinstance(bucket, dict) or bucket.get("version") != self.task.version:
+            bucket = memory[self.task.name] = {"version": self.task.version, "days": {}}
+        days = bucket.get("days")
+        keep = {(today - timedelta(days=i)).isoformat() for i in range(14)}
+        if not isinstance(days, dict):
+            days = {}
+        days = bucket["days"] = {k: v for k, v in days.items() if k in keep and isinstance(v, dict)}
+        counts = days.setdefault(today.isoformat(), {})
+        for key, delta in self.pending.items():
+            old = counts.get(key)
+            counts[key] = (old if type(old) is int and old >= 0 else 0) + delta
+        self.pending.clear()

@@ -55,6 +55,12 @@ _REPORTING_RISK = re.compile(
     r"رشوه|تبانی|پول گرفت|توهین|فحش|تهدید|بی\s*شرف|بی\s*ناموس|"
     r"خفه\s*شو|می\s*کشم|بکشمت|ماله\s*کش|\b(?:سگ|حروم|آشغال|دلقک|لعنت|دروغگو|خائن)\b"
 )
+_TACTICS = re.compile(r"\b(?:پرس|ضدحمله|آفسایدگیری|عمق دفاع|خط دفاع|بازی سازی|دفاع (?:بسته|فشرده)|فاصله خطوط|کناره ها|پاس عمقی)\b")
+_COVERAGE = re.compile(r"تدوین|بازپخش|تصویر آهسته|زاویه|صدای (?:گزارشگر|ورزشگاه)|قبل از (?:صحنه|برخورد)|نمای (?:باز|بسته)")
+_GENERAL = re.compile(r"\b(?:اگه|اگر|وقتی|معمولا|می تونه|میتونه|می شه|میشه|کمک می کنه)\b")
+_UNSUPPORTED = re.compile(r"\b(?:دیدیم|کردیم|قول|حتما|گرفتیم|گذاشتیم|بردیم|باختیم|زدیم|زدن|زدند|بود|شد|کرد|(?<!باز )(?<!عوض )کردن|کردند|خواست|گفت|تصمیم گرفت|قطعا|عمدا)\b")
+_FILLER = re.compile(r"هر کسی نظری|سلیقه ایه دیگه|سپاس از همراهی|شایان ذکر|می باشد|نظرات متفاوته|بحث برانگیزه$")
+
 _REPORTING_DRAFTS = {
     "impartiality": (
         ("بی‌طرف موندن توی لحظه‌های حساس، به گزارش اعتبار می‌ده.", ("طرف", "گزارش")),
@@ -217,6 +223,11 @@ def intent_of(text):
         return "unverified_detail"
     if reporting_feedback_topic(text):
         return "reporting_feedback"
+    # These hints never displace evidence, disclosure or irony checks.
+    if _COVERAGE.search(text):
+        return "coverage"
+    if _TACTICS.search(text):
+        return "tactics"
     return "conversation"
 
 
@@ -290,6 +301,17 @@ def conversational_reply(text, reply, anchor, tone):
     if not 3 <= len(reply.split()) <= 18 or len(reply) > 170:
         return False
     normalized = _norm(reply)
+    if _FILLER.search(normalized.rstrip(" .!؟")) or _club_names(reply) - _club_names(text):
+        return False
+    intent = intent_of(text)
+    if intent in {"tactics", "coverage"}:
+        # A general mechanism can be explained without reconstructing a play.
+        topic = _TACTICS if intent == "tactics" else _COVERAGE
+        if (tone != "LITERAL" or _REPORTING_RISK.search(_norm(text))
+                or not any(tokens(m[0]) & tokens(reply) for m in topic.finditer(_norm(text)))
+                or not _GENERAL.search(normalized) or _UNSUPPORTED.search(normalized)
+                or not (tokens(reply) - tokens(text) - {"تونه", "وقتی", "اگه", "اگر", "میشه", "میتونه"})):
+            return False
     ironic = possible_irony(text)
     if ironic and tone != "SARCASM":
         return False
@@ -301,7 +323,12 @@ def conversational_reply(text, reply, anchor, tone):
                          r"خودم|دیدم|ما رفتیم|من اونجا|من انسان|من ربات نیستم|پیگیری می\s*کنیم)", normalized)):
         return False
     anchor = _norm(anchor)
-    return (anchor in tokens(text) & tokens(reply) and normalized != _norm(text)
+    shared = tokens(text) & tokens(reply)
+    if intent in {"coverage", "tactics"} and len(anchor.split()) > 1:
+        # A short phrase must appear verbatim on both sides, not just overlap.
+        return (2 <= len(anchor.split()) <= 3 and len(tokens(anchor) & shared) >= 2
+                and anchor in _norm(text) and anchor in normalized and not _DISCLOSURE.search(normalized))
+    return (anchor in shared and normalized != _norm(text)
             and not (_DISCLOSURE.search(normalized) and intent_of(text) != "disclosure"))
 
 
@@ -329,6 +356,16 @@ def reporting_feedback_reply(text, proposed, tone, used, *, anchor=None):
         return proposed
     if attributed:
         return ""  # Do not replace a failed specific paraphrase with a stock summary.
+    if topic == "style" and re.search(r"\bگزارش گل\b", _norm(text)):
+        # Don't swap a specific request for a generic taste-in-commentary answer.
+        match = re.fullmatch(
+            r"(?:به نظرم )?(?:سبک )?گزارش گل ([آ-ی ]{3,32}) باید هیجان بیشتری "
+            r"(?:داشت|می داشت|داشته باشه)[.!]?", _norm(text))
+        if match and match[1] in _club_names(text):
+            reply = f"هیجان گزارش می‌تونه حس گل {match[1]} رو بهتر منتقل کنه."
+            if reply not in used and conversational_reply(text, reply, "گزارش", tone):
+                return reply
+        return ""
     drafts = _REPORTING_DRAFTS.get(topic, ())
     # Prefer the approved wording when supplied. Otherwise try the small local
     # set without another model request or bypassing batch deduplication.
