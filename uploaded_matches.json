@@ -93308,7 +93308,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T22:55:14.726328+00:00",
+    "finished_at": "2026-12-19T02:26:20.397738+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 5,
     "rejected_by_reason": {},
@@ -93329,6 +93329,24 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 7,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 251,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 487,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797628913.219192,
@@ -123791,22 +123809,46 @@
         "reviewed_at": 1797633095,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyUvm0VMblzEArEdfF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5a692cd84fc8f92a7dbe22723ff9299fcf5749c8a270425fe4ec952447ffe871",
+        "reviewed_at": 1797634586,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzlkfIFDC58AeaKBbF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d25ce83043033e44289c938aba6f2abd5868e50f134fd9875f61ed14de92c1bd",
+        "reviewed_at": 1797634586,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx79b97Q7qyi-C2r414AaABAg.AeYIxPdCtKIAe_NpnW7D5u": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "639118da1e75d76dce69c1d9ae3f8cd19913be267ed050363c0167b2d426a786",
+        "reviewed_at": 1797634587,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 360,
-      "write": 750,
-      "moderation_write": 750
+      "read": 369,
+      "write": 800,
+      "moderation_write": 800
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 2,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -123816,14 +123858,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 360,
-      "write_units": 750,
-      "moderation_write_units": 750
+      "read_units": 369,
+      "write_units": 800,
+      "moderation_write_units": 800
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1RVNUVk9hazB5VFdwck1rNTZaM05OVkdNMVRtcGpNRTFxYXpKTmVsbDVUMVJaTTA5RGQybFdWMlF6WW14T2NHTlZTWFJrVkd4NFZURktWVmRzY0ZaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RWVXliSGhSYVRFeFQxaEdWRlZzVW1GWGJGWkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVJYaE9SRlV4VDBSTk1VNXFaM05OVkdNMVRtcFZlRTFVUlRCT1ZGVTBUWHBWTWs5RGQybFdWMlF6WkcxbmVWVjVNVlJrTVhBeVUxTXhkVkV4WkdwV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa01tRkVTbFJNVms0elYyNWFTa3hYTlVSV01rNVhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -123833,14 +123875,14 @@
             "conversation.model_uncertain_keep": 4,
             "conversation.model_banter_keep": 13,
             "nested.model_no_reply_needed": 4,
-            "conversation.model_no_reply_needed": 36,
+            "conversation.model_no_reply_needed": 38,
             "conversation.invalid_or_missing": 30,
             "nested.invalid_or_missing": 1,
             "conversation.model_reply": 3,
             "conversation.insufficient_reply_quality": 3,
             "conversation.model_delete": 7,
-            "other.removed": 8,
-            "nested.model_delete": 1,
+            "other.removed": 9,
+            "nested.model_delete": 2,
             "nested.model_banter_keep": 1,
             "nested.model_criticism_keep": 1
           }
@@ -156408,14 +156450,23 @@
         "generation": 1,
         "sha256": "baee2a55ec64e44a82848940fa86674e1a52c97612dbfb5e80695bb4aa32d409",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nفرار حدادی از پاسخگویی به سوال احتمال محرومیت پرسپولیس از آسیا!\nhttps://www.instagram.com/p/DhGvcGLtjs4/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797630083.0\nشورت | 12 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nفرار حدادی از پاسخگویی به سوال احتمال محرومیت پرسپولیس از آسیا!\nhttps://www.instagram.com/p/DhGvcGLtjs4/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797630083.0\nشورت | 12 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2523
       }
     },
     "updated_at": 1797628869.4995952,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "949F3646210F",
+      "C45C69AA2BAE",
+      "ED1862F3FE1E",
+      "E7ECD0CA956F",
+      "1735F2502778",
+      "4B9A51778D01",
+      "469AA99FE5E0"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 7
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
