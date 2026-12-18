@@ -92948,7 +92948,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "ادعای ریگی درباره خلیل‌زاده؛ شجاع با تکان دادن دست‌هایش هواداران را به شعار دادن تحریک کرد!",
       "priority_summary": false,
@@ -93014,7 +93014,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T19:31:30.465253+00:00",
+    "finished_at": "2026-12-18T23:01:44.883659+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -93045,6 +93045,14 @@
         "quality_or_format_rejected": 483,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 15,
+      "short": 12,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1797621654.341635,
@@ -93325,15 +93333,6 @@
         "error": "ai_missing_or_invalid",
         "attempts": 3,
         "retry_at": 1797625393.0870473
-      },
-      "UgxpAFl7-twZubdUiAt4AaABAg": {
-        "parent": "UgxpAFl7-twZubdUiAt4AaABAg",
-        "video": "CKS0KJKPFPY",
-        "hash": "035f6c33bd1fc366b20a3c10a1e1139fca84f8acc9a272c230e4d738b9bb6c1d",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1797621793.087094
       }
     },
     "records": {
@@ -123196,49 +123195,65 @@
         "reviewed_at": 1797620606,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxpAFl7-twZubdUiAt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "035f6c33bd1fc366b20a3c10a1e1139fca84f8acc9a272c230e4d738b9bb6c1d",
+        "reviewed_at": 1797622312,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx6JEmH21jUlxkfLxF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "02bfe4fa9ee2aa8ae01d076cbb7c9aadf2df03a0376e5be70dae535072aa24ed",
+        "reviewed_at": 1797622312,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 262,
+      "read": 272,
       "write": 500,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 8,
+      "remaining": 7,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 262,
+      "read_units": 272,
       "write_units": 500,
       "moderation_write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxcVRYaE5SR040VG5wbmVrOUVaM05OVkdNMVRtcG5lVTE2UlhkT2VrVXpUMFJOTkU5RGQybFdWMlEyWVRKR1QxTkVTblJTVmxwWlZEQTFTbGRZY0VOTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2NsbFZOVWxOYlRGR1ZteG9VRlJyYkZwbGEwbDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxNlVUTk5ha0V3VFVSSk1rMXFRWE5OVkdNMVRtcGplazVFWTNsTlJGRjNUV3BaZVUxRGQybFdWMlEwV1d0S1QwMVdielZSYmtwdVlXeEdjMVZGVGpGa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FWRnJOSGhYYW14RFkyMWtjVlZYZUZGUk0xWXdUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
         "days": {
           "2026-12-18": {
-            "conversation.model_criticism_keep": 5,
+            "conversation.model_criticism_keep": 6,
             "conversation.model_uncertain_keep": 3,
             "conversation.model_banter_keep": 3,
             "nested.model_no_reply_needed": 2,
-            "conversation.model_no_reply_needed": 19,
+            "conversation.model_no_reply_needed": 20,
             "conversation.invalid_or_missing": 30,
             "nested.invalid_or_missing": 1,
             "conversation.model_reply": 1,
@@ -123251,7 +123266,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998678,
+  "last_successful_run_slot": 998679,
   "footballi_recent_publications": {
     "1083232": 1797622288.4465504,
     "1083230": 1797621337.9620829,
@@ -157138,7 +157153,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-18",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 441,
       "unclassified": 9,
       "ambiguous": 60,
@@ -162700,7 +162715,7 @@
       },
       "fsvOp_sgKNo": {
         "title": "ورود اولین جیمی جامپ دختر به زمین",
-        "published_at": "2026-12-18T19:20:52Z",
+        "published_at": "2026-12-18T19:21:10Z",
         "generation": 3,
         "signature": "422d37cdaab5f8199e25c038c8bbbc46cf0fd2ca25d5cd5114439d94f3843e91",
         "checked_day": "2026-12-18",
@@ -162711,7 +162726,7 @@
       },
       "TjMN8ozhYgc": {
         "title": "ادعای ریگی درباره خلیل‌زاده؛ شجاع با تکان دادن دست‌هایش هواداران را به شعار دادن تحریک کرد!",
-        "published_at": "2026-12-18T19:20:46Z",
+        "published_at": "2026-12-18T19:21:07Z",
         "generation": 3,
         "signature": "1e002e4596047dec84ff4f0efe7ced433a3b35d6a83dc6f5bc63914a177cd2d2",
         "checked_day": "2026-12-18",
@@ -162730,7 +162745,7 @@
       },
       "PCAzZaQM_24": {
         "title": "واکنش آسانی به پیشنهاد الهلال و السد: از ایجنتم بپرسید، نه من!",
-        "published_at": "2026-12-18T19:20:33Z",
+        "published_at": "2026-12-18T19:21:09Z",
         "generation": 3,
         "signature": "90ff94dfc61de6e17d3ff375eea1b24c57f1a83a905eca40444c6c8fe1838227",
         "checked_day": "2026-12-18",
@@ -163186,15 +163201,6 @@
       "created_at": 1797621641.532787,
       "checks": 1,
       "next_check": 1797622861.3221283
-    },
-    "TjMN8ozhYgc": {
-      "source_id": "instagram:DhGS7d_NNCg",
-      "url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/966321298_1435646265021507_6234089726959600838_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NTAxMTc2NTk3ODk3NjQxNjExNjMzOTcyMjk3NzkzMzg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYUNRdDdrSFhvVyJ9&_nc_ohc=NAuAI7-w144Q7kNvwHzaF2F&_nc_oc=AdruVuZdhaDwUObEVTQHJyDoREWCDJCW9TVnTEkKxsRg2AtR-_7AKfwvZjatzZoW2HR1yVa41M7IKDlxpWtt9zaO&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=diUb-O1kI9GHroxVUnLiAA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVyah09Yq6jJ4OGJTfOulReIEdLMgqP9AL4VQzC6FWvYw&oe=6B2B3E6C",
-      "sha256": "6fa7ba0b14f23a53ea7764866d1f11ea0de73f151e5e626b625f632383504ffc",
-      "created_at": 1797621647.9766228,
-      "checks": 1,
-      "next_check": 1797623499.3124976,
-      "sending": true
     },
     "fsvOp_sgKNo": {
       "source_id": "instagram:DhGYkhetO48",
