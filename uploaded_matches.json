@@ -1387,7 +1387,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 117,
+      "attempt_count": 118,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1403,6 +1403,61 @@
         "format": "main",
         "source_published_at": "2026-12-16T15:15:45+00:00",
         "duration_seconds": 459.4,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1083064,
+      "published_at": 1797593792.0,
+      "discovered_at": 1797594770.988935,
+      "url": "https://footballi.net/video/1083064/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
+      "title": "گفت‌و‌گو با هواداران استقلال پیش از بازی با فجر سپاسی",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,استقلال,فجر سپاسی,هواداران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-33e22e33-e926-4dd1-bf87-ae5d27aa5890.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/KXJ486kMx6MMM7wNldtmagoE8XEH8b03h1eBf5JX.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083064/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
+      "source_published_at": 1797593792.0,
+      "source_first_seen_at": 1797594770.3968482,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797594770.9891677,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هواداران",
+      "fixture_id": "6ccbe00af485e409",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-18T22:15:00+03:30",
+      "home_team": "استقلال",
+      "away_team": "فجر سپاسی",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-18T16:15:00+03:30",
+      "duration_seconds": 533.033,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-18T11:36:32+00:00",
+        "duration_seconds": 533.033,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -91374,8 +91429,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T15:23:47.631420+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-18T11:55:40.625476+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -91395,24 +91450,6 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 247,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 461,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 1,
-      "short": 7,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1797584595.385115,
@@ -121309,25 +121346,25 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "bbe60337c121f7ce",
+        "fixture_id": "e4c219dc2ba15df6",
         "home_team": "خیبر خرم آباد",
         "away_team": "ملوان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-18T15:22:29.547668+03:30",
+        "kickoff_at": "2026-12-18T15:25:10.964186+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T15:22:29.547668+03:30",
+        "fetched_at": "2026-12-18T15:25:10.964186+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "77bcf8a872ce749f",
+        "fixture_id": "4f21f6b37e4da514",
         "home_team": "چادرملو اردکان",
         "away_team": "پیکان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-18T15:22:29.547668+03:30",
+        "kickoff_at": "2026-12-18T15:25:10.964186+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T15:22:29.547668+03:30",
+        "fetched_at": "2026-12-18T15:25:10.964186+03:30",
         "parser_version": 1
       },
       {
@@ -121338,7 +121375,7 @@
         "kickoff_at": "2026-12-18T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T15:22:29.547668+03:30",
+        "fetched_at": "2026-12-18T15:25:10.964186+03:30",
         "parser_version": 1
       },
       {
@@ -121349,7 +121386,7 @@
         "kickoff_at": "2026-12-18T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T15:22:29.547668+03:30",
+        "fetched_at": "2026-12-18T15:25:10.964186+03:30",
         "parser_version": 1
       },
       {
@@ -121360,11 +121397,11 @@
         "kickoff_at": "2026-12-18T15:30:00+03:30",
         "status": "live",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T15:22:29.547668+03:30",
+        "fetched_at": "2026-12-18T15:25:10.964186+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-18T15:22:29.547668+03:30",
+    "fetched_at": "2026-12-18T15:25:10.964186+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -121398,33 +121435,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1083064,
-      "published_at": 1797593792.0,
-      "discovered_at": 1797594770.988935,
-      "url": "https://footballi.net/video/1083064/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
-      "title": "گفت‌و‌گو با هواداران استقلال پیش از بازی با فجر سپاسی",
-      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,استقلال,فجر سپاسی,هواداران",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-33e22e33-e926-4dd1-bf87-ae5d27aa5890.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/KXJ486kMx6MMM7wNldtmagoE8XEH8b03h1eBf5JX.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1083064/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1-%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
-      "source_published_at": 1797593792.0,
-      "source_first_seen_at": 1797594770.3968482,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797594770.9891677,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1083062,
@@ -151872,7 +151882,7 @@
         "video_id": "Q1OqOA7PiUo"
       },
       "footballi:1083064": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "06b28c71bac7fc27fb52e85af0ae427f",
         "generation": 1,
@@ -151888,17 +151898,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797594905.9443758,
     "keyboard_codes": [
       "06B28C71BAC7"
     ],
-    "receipts": {
-      "2390": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
