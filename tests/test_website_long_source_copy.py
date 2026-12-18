@@ -341,4 +341,4 @@ class WebsiteLongSourceCopyTests(unittest.TestCase):
                 self.assertTrue(ok)
                 actual = insert.call_args.kwargs["body"]["snippet"]
                 self.assertEqual(actual["title"], title)
-                self.assertTrue(actual["description"].startswith("منبع این ویدیو، وب‌سایت فوتبالی است."))
+                self.assertRegex(actual["description"], r"^#فوتبالی(?: #[\w\u200c]+){0,3}\n\nدر سایت فوتبالی ببینید: https://footballi.net/video/123456$")

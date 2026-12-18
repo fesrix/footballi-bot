@@ -2153,6 +2153,14 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     link_only = (allow_link_only and description_trace.get("basis") == "source_link_only"
                  and marker in final_desc.splitlines()
                  and final_desc.splitlines()[-1:] == [format_source_description("", source_url)])
+    if website_long and not website_description and description_trace.get("basis") == "source_link_only":
+        # No defensible sentence. Accept only the bot's compact hashtag line
+        # and the canonical same-source credit. The hidden reconciliation tag
+        # is checked independently below.
+        lines = final_desc.splitlines()
+        link_only = (len(lines) == 3 and lines[1] == ""
+                     and re.fullmatch(r"#فوتبالی(?: #[\w\u200c]+){0,3}", lines[0]) is not None
+                     and lines[2] == format_source_description("", website_canonical_link(candidate)))
     if exact_instagram and not source_packaging.specific_instagram_title(final_title):
         candidate["instagram_title_hold"] = True
         approval_card["instagram_title_required"] = True
