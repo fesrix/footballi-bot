@@ -1385,7 +1385,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 114,
+      "attempt_count": 115,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1408,6 +1408,61 @@
         "thumbnail": {
           "source": "unknown",
           "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1083051,
+      "published_at": 1797590680.0,
+      "discovered_at": 1797591692.7308743,
+      "url": "https://footballi.net/video/1083051/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%DB%8C%D8%B2%D8%AF",
+      "title": "ورود اعضای دو تیم چادرملو و نساجی به ورزشگاه شهید نصیری یزد",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,نساجی,چادرملو اردکان,چادرملو",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-002f9001-e5a2-48c6-b2cd-62080fc11a31.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/BKUngVuWxBZlg6tvzYOxQmvJ4fdlx9bunXBI5WJd.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083051/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%DB%8C%D8%B2%D8%AF",
+      "source_published_at": 1797590680.0,
+      "source_first_seen_at": 1797591692.0787504,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797591692.7310266,
+      "attempt_count": 2,
+      "is_short": true,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": true,
+      "priority_class": "match_day",
+      "priority_reason": "fan:ورزشگاه",
+      "fixture_id": "7794ebf7d89670e0",
+      "fixture_relation": "home_team",
+      "priority_until": "2026-12-18T21:00:00+03:30",
+      "home_team": "چادرملو اردکان",
+      "away_team": "پیکان",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-18T15:00:00+03:30",
+      "duration_seconds": 128.967,
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-18T10:44:40+00:00",
+        "duration_seconds": 128.967,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "not_applicable",
+          "outcome": "not_applicable"
         }
       }
     }
@@ -4030,7 +4085,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1083051,
+  "max_seen_video_id": 1083058,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -91315,8 +91370,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T14:32:16.784268+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-18T11:12:05.462895+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -91336,24 +91391,6 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 247,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 457,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 1,
-    "daily_uploads": {
-      "main": 1,
-      "short": 7,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797584595.385115,
@@ -121076,6 +121113,8 @@
   },
   "last_successful_run_slot": 998662,
   "footballi_recent_publications": {
+    "1083058": 1797592324.9426763,
+    "1083057": 1797592324.9426763,
     "1083051": 1797591692.0787504,
     "1083049": 1797591692.0787504,
     "1083047": 1797591692.0787504,
@@ -121173,9 +121212,7 @@
     "1082825": 1797514316.7973511,
     "1082824": 1797514316.7973511,
     "1082823": 1797514316.7973511,
-    "1082820": 1797514316.7973511,
-    "1082814": 1797512527.5869591,
-    "1082813": 1797512527.5869591
+    "1082820": 1797514316.7973511
   },
   "live_fixtures": {
     "fixtures": [
@@ -121187,7 +121224,7 @@
         "kickoff_at": "2026-12-18T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:30:59.235331+03:30",
+        "fetched_at": "2026-12-18T14:41:39.437947+03:30",
         "parser_version": 1
       },
       {
@@ -121198,7 +121235,7 @@
         "kickoff_at": "2026-12-18T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:30:59.235331+03:30",
+        "fetched_at": "2026-12-18T14:41:39.437947+03:30",
         "parser_version": 1
       },
       {
@@ -121209,7 +121246,7 @@
         "kickoff_at": "2026-12-18T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:30:59.235331+03:30",
+        "fetched_at": "2026-12-18T14:41:39.437947+03:30",
         "parser_version": 1
       },
       {
@@ -121220,39 +121257,66 @@
         "kickoff_at": "2026-12-18T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-18T14:30:59.235331+03:30",
+        "fetched_at": "2026-12-18T14:41:39.437947+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-18T14:30:59.235331+03:30",
+    "fetched_at": "2026-12-18T14:41:39.437947+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1083051,
-      "published_at": 1797590680.0,
-      "discovered_at": 1797591692.7308743,
-      "url": "https://footballi.net/video/1083051/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%DB%8C%D8%B2%D8%AF",
-      "title": "ورود اعضای دو تیم چادرملو و نساجی به ورزشگاه شهید نصیری یزد",
-      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,نساجی,چادرملو اردکان,چادرملو",
+      "video_id": 1083058,
+      "published_at": 1797592060.0,
+      "discovered_at": 1797592325.2057014,
+      "url": "https://footballi.net/video/1083058/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
+      "title": "لحظاتی از گرم کردن بازیکنان تیم چادرملو پیش از بازی با پیکان",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,چادرملو اردکان,تمرین چادرملو,چادرملو",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-002f9001-e5a2-48c6-b2cd-62080fc11a31.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-08520c98-6baf-4c5f-a50c-5d6c8cd44df9.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/BKUngVuWxBZlg6tvzYOxQmvJ4fdlx9bunXBI5WJd.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/hLEQrZA93mJsBsy3rrSgUua0SAEsB2A1s5g5OtKY.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1083051/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AF%D9%88-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%88-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%DB%8C%D8%B2%D8%AF",
-      "source_published_at": 1797590680.0,
-      "source_first_seen_at": 1797591692.0787504,
+      "source_url": "https://footballi.net/video/1083058/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
+      "source_published_at": 1797592060.0,
+      "source_first_seen_at": 1797592324.9426763,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797591692.7310266,
+      "discovery_timestamp": 1797592325.205873,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1083057,
+      "published_at": 1797591998.0,
+      "discovered_at": 1797592325.4627123,
+      "url": "https://footballi.net/video/1083057/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88",
+      "title": "لحظاتی از گرم کردن بازیکنان تیم پیکان پیش از بازی با چادرملو",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,پیکان,تمرین پیکان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-3d3b6764-9d24-4137-b73a-35856efd591d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ahQ5Di0rVNA2wJiEcGgBJLHsIdxnlPEqz5IAVHrB.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083057/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88",
+      "source_published_at": 1797591998.0,
+      "source_first_seen_at": 1797592324.9426763,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797592325.4628735,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -151596,7 +151660,7 @@
         "result": "رد شد."
       },
       "footballi:1083051": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "47095be81badb5cd7ccaa0a9800df39f",
         "generation": 1,
@@ -151612,17 +151676,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797592295.1461205,
     "keyboard_codes": [
       "47095BE81BAD"
     ],
-    "receipts": {
-      "2385": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
