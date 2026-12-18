@@ -2,16 +2,27 @@
 
 - Analytics window: 2026-09-17 → 2026-12-15
 - Tracked videos: 467
-- Queue size: 4
-- Uploads today: 12
+- Queue size: 3
+- Uploads today: 13
 
 ## This run at a glance
 
 - **Sync YouTube Analytics:** Finished. Details are below or in the step log.
-- **Process video queue:** Failed. Open the Process video queue step log for the error.
+- **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Not run in this execution.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
+
+### Videos
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
+- 3 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Missing audio.
+- Telegram review, 470 videos: The file did not pass the video quality or format checks.
+- Telegram review, 247 videos: Declined during Telegram review.
+- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
 - Found 0 new comments; reviewed 0.
@@ -30,23 +41,37 @@
 | VIDEOCAST | 5 | 3859 | 10612.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
+## Uploads today
+- Regular long videos: 2; Shorts: 7; priority uploads: 4.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open cru2zebyXg0 in Studio](https://studio.youtube.com/video/cru2zebyXg0/editor)
+
+## Live match priority
+- Fixture source: ok | Iranian fixtures: 4
+- Match-day candidates: 0 | Priority approved: 0
+
 ## Publishing decisions from Analytics
 - Data through: 2026-12-15 | Revision: 7e1e6990744694ed
 - Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 164 mature samples, preferred Tehran times: 16:30
 - short: 111 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 18:33 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-18
-- Public uploads indexed: 419 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 60 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 420 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 60 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 3 (0 archive, 3 new)
 - Additions this week: 2 archive, 13 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM), [Video](https://www.youtube.com/watch?v=2gSLFPRFUaQ)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 5 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 8 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 35 related videos
