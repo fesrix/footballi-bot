@@ -91758,7 +91758,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T16:02:17.322841+00:00",
+    "finished_at": "2026-12-18T19:33:57.598386+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -91779,6 +91779,24 @@
     "learning": {
       "revision": "7e1e6990744694ed",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 247,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 474,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 2,
+    "daily_uploads": {
+      "main": 3,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1797584595.385115,
@@ -91996,7 +92014,62 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgyLjtNIAcGaQ77-Ifh4AaABAg": {
+        "parent": "UgyLjtNIAcGaQ77-Ifh4AaABAg",
+        "video": "_AoDJTHFfTQ",
+        "hash": "bd2e8a42e23cfcc22c18e2356f33a8a818b9faf41135fcfb66305e03f58a07b5",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797611061.1847577
+      },
+      "UgxhnJKzuF1JioiF6o54AaABAg": {
+        "parent": "UgxhnJKzuF1JioiF6o54AaABAg",
+        "video": "BCskRQi_9nE",
+        "hash": "c7d8e5d4363be601b04e4a5a87d9fe23e3ec593fdd166d0d8beb9256ccf62616",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797611061.1847897
+      },
+      "UgwtRZM4ivKuYSJXBG14AaABAg": {
+        "parent": "UgwtRZM4ivKuYSJXBG14AaABAg",
+        "video": "_AoDJTHFfTQ",
+        "hash": "bf9ad5e37ca576b842aa4190c9bfe2b5737b021dcd5b98bc134743c7bba734ac",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797611061.184816
+      },
+      "UgzuHTCZRkiki8cBdrF4AaABAg": {
+        "parent": "UgzuHTCZRkiki8cBdrF4AaABAg",
+        "video": "CKS0KJKPFPY",
+        "hash": "c1e90fa6bd2baf9aae2b67680d3a72c74575349a7321e436389a89bad5a73dcf",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797611061.1848447
+      },
+      "UgyOu7BkS_mz_JgYOW14AaABAg": {
+        "parent": "UgyOu7BkS_mz_JgYOW14AaABAg",
+        "video": "CKS0KJKPFPY",
+        "hash": "039733b12d0d06744c96a753899bd9bb86dde5af0c8ee4a8abcd11f48fafe552",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797611061.1849
+      },
+      "Ugwt-WEGmQpk-RSlMEN4AaABAg.AeZK1NKBRA8AeZb4Dz6cGz": {
+        "parent": "Ugwt-WEGmQpk-RSlMEN4AaABAg",
+        "video": "CKS0KJKPFPY",
+        "hash": "1e03d36ef9f3da70d363e89603ea635f2092295f9ac327da7236244ef70f8ad5",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797611061.1849053
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -121654,34 +121727,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 175,
+      "read": 183,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 6,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 6,
+      "ai_retries": 6,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 6,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 175,
+      "read_units": 183,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxVVRUVk5WRmt3VFdwTk1rMTZaM05OVkdNMVRtcHJlRTE2YTNoT2FsRjVUWHBaZWs5RGQybFdWMlExVWtac2FGTnNRWGRoTVRsWFdXczRlVnBYT1RCTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JWZFhSa3RWUkVKeVdERmFhVlI2U214aU0xRjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxVVdYaE9WRlUwVG5wRk0wMXFaM05OVkdNMVRtcG5lRTVxUlRGT1ZHY3pUVlJqZVU5RGQybFdWMlEyVWxab2FGWXlTbmxQUm1SWlQxaFpOVm94YXpCaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JsZEhSbGhaYmtrMFZqRm5OV1JxYkc1WFZGSnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -121691,13 +121766,15 @@
             "conversation.model_uncertain_keep": 1,
             "conversation.model_banter_keep": 2,
             "nested.model_no_reply_needed": 1,
-            "conversation.model_no_reply_needed": 3
+            "conversation.model_no_reply_needed": 3,
+            "conversation.invalid_or_missing": 5,
+            "nested.invalid_or_missing": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998671,
+  "last_successful_run_slot": 998672,
   "footballi_recent_publications": {
     "1083165": 1797609732.0030198,
     "1083162": 1797609732.0030198,
@@ -121961,7 +122038,9 @@
       "discovery_timestamp": 1797609735.1172612,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083157,
@@ -121988,7 +122067,9 @@
       "discovery_timestamp": 1797609735.8287847,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083156,
@@ -153090,18 +153171,23 @@
         "generation": 1,
         "sha256": "593a2068a3154803d3a717611b69d962cf452a9dcddae2b35710d879938d9cee",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nفراز فاطمی: به نظر من داوری دیدار پیکان - چادرملو مشکلی نداشت\nhttps://footballi.net/video/1083160/%D9%81%D8%B1%D8%A7%D8%B2-%D9%81%D8%A7%D8%B7%D9%85%DB%8C-%D8%A8%D9%87-%D9%86%D8%B8%D8%B1-%D9%85%D9%86-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797608771.0\nویدیوی اصلی | 188 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nفراز فاطمی: به نظر من داوری دیدار پیکان - چادرملو مشکلی نداشت\nhttps://footballi.net/video/1083160/%D9%81%D8%B1%D8%A7%D8%B2-%D9%81%D8%A7%D8%B7%D9%85%DB%8C-%D8%A8%D9%87-%D9%86%D8%B8%D8%B1-%D9%85%D9%86-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D9%85%D8%B4%DA%A9%D9%84%DB%8C-%D9%86%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797608771.0\nویدیوی اصلی | 188 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2419
       }
     },
     "updated_at": 1797606006.0298998,
     "keyboard_codes": [
+      "DC795DA3936D",
+      "D73417ED5760",
+      "9F4348D1A058",
+      "7C83E831CA2B",
       "1B00FEBC132A",
       "466FF02A636C",
       "A45A14E282E3"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 7
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -154960,7 +155046,7 @@
       "added": 3,
       "new_added": 3,
       "archive_added": 0,
-      "classified_attempts": 26
+      "classified_attempts": 27
     },
     "weekly": {
       "since": "2026-12-14",
@@ -154970,9 +155056,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-18",
-      "status": "ready",
-      "scanned": 420,
-      "unclassified": 1,
+      "status": "invalid_classifications",
+      "scanned": 421,
+      "unclassified": 2,
       "ambiguous": 60,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -160359,6 +160445,14 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "0h3I0TjoEAQ": {
+        "title": "استعفای ساکت الهامی سرمربی پیکان: نمی‌توانم حق تیمم را بگیرم",
+        "published_at": "2026-12-18T15:34:11Z",
+        "generation": 3,
+        "signature": "77811152c27aa092cd74846122f30a1a97e842547a223e2db7b0e78d746b6e82",
+        "checked_day": "2026-12-18",
+        "invalid_attempts": 1
       }
     },
     "scan": {
