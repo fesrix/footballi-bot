@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-17 → 2026-12-15
-- Tracked videos: 464
+- Tracked videos: 465
 - Queue size: 1
 - Uploads today: 10
 
@@ -14,8 +14,8 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
@@ -24,8 +24,8 @@
 - Telegram review, 247 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 3 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 159 | 1348175 | 583476.0 | 1510 |
-| VIDEO | 267 | 293952 | 504717.0 | 585 |
+| VIDEO | 268 | 293952 | 504717.0 | 585 |
 | SUMMARY | 19 | 44347 | 159166.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | POSHTE_KHAT | 10 | 4935 | 11837.0 | 12 |
@@ -42,12 +42,6 @@
 
 ## Uploads today
 - Regular long videos: 1; Shorts: 7; priority uploads: 2.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open oz6WWGbeOag in Studio](https://studio.youtube.com/video/oz6WWGbeOag/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 5
@@ -59,7 +53,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 164 mature samples, preferred Tehran times: 16:30
 - short: 111 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 15:26 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-18
