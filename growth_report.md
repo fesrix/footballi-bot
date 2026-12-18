@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 1 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,9 +24,9 @@
 - Telegram review, 247 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
-- 3 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 4 new comments; reviewed 7.
+- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
