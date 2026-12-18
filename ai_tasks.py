@@ -5,6 +5,7 @@ from datetime import date, timedelta
 from types import MappingProxyType
 
 from classification_prompts import CURATOR_PROMPT, FIXTURES_PROMPT, PLAYLISTS_PROMPT
+import editorial_prompts as editorial
 from comment_prompt import COMMENT_PROMPT
 
 
@@ -22,6 +23,17 @@ class Task:
 
 
 TASKS = MappingProxyType({
+    "metadata": Task("metadata", 1, editorial.METADATA),
+    "metadata_pilot": Task("metadata_pilot", 1, editorial.PILOT),
+    "grounded-prose": Task("grounded-prose", 9, editorial.PROSE),
+    "short_title": Task("short_title", 1, editorial.SHORT),
+    "reaction_title": Task("reaction_title", 1, editorial.REACTION),
+    "title_rescue": Task("title_rescue", 1, editorial.RESCUE),
+    "website_title": Task("website_title", 1, editorial.FIXED),
+    "exact_caption": Task("exact_caption", 1, editorial.EXACT),
+    "originality_screen": Task("originality_screen", 1, editorial.SCREEN),
+    "originality_final": Task("originality_final", 1, editorial.FINAL),
+
     "fixtures": Task("fixtures", 1, FIXTURES_PROMPT),
     "playlists": Task("playlists", 1, PLAYLISTS_PROMPT),
     "curator": Task("curator", 1, CURATOR_PROMPT),

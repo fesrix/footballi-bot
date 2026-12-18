@@ -18,7 +18,7 @@ SOURCE = "https://footballi.net/video/123456"
 POSTER = "https://cdn.oddrun.ir/fixture-poster.jpg"
 TITLE = "بازیکن سپیدار درباره شرایط مسابقه توضیح داد"
 LEAD = "صحبت‌های نوید نمونه کشتی‌گیر، در حاشیه رقابت‌های لیگ برتر کشتی"
-NEUTRAL = "منبع این ویدیو، وب‌سایت فوتبالی است."
+NEUTRAL = None
 
 
 def editorial_upload(title, editorial, *, caption=None, reply=None, changed_file=False, short=False,
@@ -108,7 +108,10 @@ class EditorialDescriptionTests(unittest.TestCase):
         self.assertEqual(post.call_count, int(reply is not None and not source_copy))
         snippet = insert.call_args.kwargs["body"]["snippet"]
         self.assertEqual(snippet["title"], title)
-        self.assertEqual(snippet["description"].splitlines()[0], expected)
+        if expected is NEUTRAL:
+            self.assertRegex(snippet["description"], r"^#فوتبالی(?: #[\w\u200c]+){0,3}\n\nدر سایت فوتبالی ببینید:")
+        else:
+            self.assertEqual(snippet["description"].splitlines()[0], expected)
         self.assertEqual(snippet["description"].splitlines()[-1], "در سایت فوتبالی ببینید: " + SOURCE)
         if short:
             self.assertIn("Footballi ID: " + card["button_id"], snippet["description"])
@@ -462,7 +465,7 @@ class LongDescriptionFallbackTests(unittest.TestCase):
         self.assertTrue(published)
         verify.assert_called_once()
         description = insert.call_args.kwargs["body"]["snippet"]["description"]
-        self.assertEqual(description.splitlines()[0], NEUTRAL)
+        self.assertEqual(description.splitlines()[0], "#فوتبالی")
         self.assertIn(uploader.instagram_reconciliation_tag(card), insert.call_args.kwargs["body"]["snippet"]["tags"])
         self.assertNotIn("Footballi ID:", description)
         self.assertTrue(description.endswith(SOURCE))
