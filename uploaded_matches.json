@@ -88533,7 +88533,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T07:31:44.125066+00:00",
+    "finished_at": "2026-12-18T11:02:43.922027+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -88554,6 +88554,24 @@
     "learning": {
       "revision": "8265e1789aa19769",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 237,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 453,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 1,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797542276.231304,
@@ -118008,20 +118026,52 @@
         "reviewed_at": 1797577359,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyTwIITD07fz5OomyN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "2bac94317f7c3dba8a21668175d5e0df1bbe05171c03d5aba6d5a3057e57b461",
+        "reviewed_at": 1797579169,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyc1IQbaTz8a80Slp14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "9cd9223283b8d41a5ac1f96dfde59d9fcfd3b5b431ef7daac378e142e4188b34",
+        "reviewed_at": 1797579169,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwi1rUIkaxdTJa0aap4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "83ad70141a9a1f24fb85a2e8f6c9a6376dea5e28ea1f887d441944ab80beab39",
+        "reviewed_at": 1797579169,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyW9wx_Ak8fojgVfzF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "623ba21427d79d6fb88bbeae45989cd6bc172bc60aae0801e961d3bef96389b0",
+        "reviewed_at": 1797579170,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-17",
-      "read": 506,
+      "read": 514,
       "write": 1000,
       "moderation_write": 1000
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -118033,16 +118083,16 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 506,
+      "read_units": 514,
       "write_units": 1000,
       "moderation_write_units": 1000
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVU1RVZYcE9WRUYzVGtSUmQwNXFSWE5OVkdNMVRucEpNRTVVVFRGTlJFRXdUa1JCTWsxVGQybFdWMlF6VVZSV2JGSkZXakZrYTA1MVdUSldORTFzU210bFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1FrNVhWa1ZTYmxZeVVUSTFhbHBZWjNsVmJWSTBUa1ZHYUZGVlNrSmFkMUFBV0FF"
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVRUVk9WR040VGtSak5VMTZUWE5OVkdNMVRucEZNRTE2YXpGT2VrVXdUbnByZWsxNWQybFdWMlEyWXpKR05FMUhTak5aZWxKdlRsZDRkVmRYY0RaVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VsbFlaM2RaYm1ScVRrZG5NV0pITlZwaGJuQlRUa1ZHYUZGVlNrSmFkMUFBV0FF"
   },
-  "last_successful_run_slot": 998654,
+  "last_successful_run_slot": 998655,
   "footballi_recent_publications": {
     "1083014": 1797579102.9549217,
     "1083013": 1797579102.9549217,
@@ -148209,18 +148259,22 @@
         "generation": 1,
         "sha256": "3bd908dbf3b57a1d3ca71a201e16d37904fa7548b920b79f7a41e393313b465e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nآیتم میدان؛ از پدیده سال کشتی جهان تا محرومیت یکساله علیرضا دبیر\nhttps://footballi.net/video/1083012/%D8%A2%DB%8C%D8%AA%D9%85-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D8%A7%D8%B2-%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D8%B3%D8%A7%D9%84-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA-%DB%8C%DA%A9%D8%B3%D8%A7%D9%84%D9%87-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797577929.0\nویدیوی اصلی | 209 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآیتم میدان؛ از پدیده سال کشتی جهان تا محرومیت یکساله علیرضا دبیر\nhttps://footballi.net/video/1083012/%D8%A2%DB%8C%D8%AA%D9%85-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D8%A7%D8%B2-%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D8%B3%D8%A7%D9%84-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%AA%D8%A7-%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA-%DB%8C%DA%A9%D8%B3%D8%A7%D9%84%D9%87-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797577929.0\nویدیوی اصلی | 209 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2344
       }
     },
     "updated_at": 1797542593.9466798,
     "keyboard_codes": [
+      "E999D4445A6B",
+      "95D3DDFDBDAC",
+      "ADABF05F3930",
       "F2C0357155BF",
       "E36FEB52582A",
       "4B96C910255D"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 6
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
