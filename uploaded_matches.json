@@ -92762,7 +92762,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-18T19:15:38.397158+00:00",
+    "finished_at": "2026-12-18T22:46:47.421196+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 4,
     "rejected_by_reason": {},
@@ -92792,7 +92792,25 @@
     },
     "end_screen_video_ids": [
       "LlZ9nuazohw"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 251,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 483,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 15,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
+    }
   },
   "last_short_upload_timestamp": 1797613319.046666,
   "learning": {
@@ -122948,36 +122966,34 @@
     "threads": {},
     "quota": {
       "date": "2026-12-18",
-      "read": 250,
+      "read": 256,
       "write": 500,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 7,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
-      "retries": 8,
-      "ai_retries": 8,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 250,
+      "read_units": 256,
       "write_units": 500,
       "moderation_write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxNmF6Rk9SRUV5VG1wUmQwMUVVWE5OVkdNMVRucEJlazlVVlRCTlJGa3lUa1JCZDA1RGQybFdWMlExVkVoQ2JGSXlSblpPUlZKRVRqTnNVMU5GU2sxaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RXTkhWa2haVnpnd1VrVk5NMlZXU2tsUmEzaHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxcVJUUk9WRVY2VDBScmVVNXFWWE5OVkdNMVRtcHJlVTFVWnpGTlZFMDBUMVJKTWs1VGQybFdWMlF6Vkd0cmRHRlVaRmhYVlhoelQxWnZNMXByVmsxTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1QxTlRNWEJPTVdSYVZFZDNOVmRxWkcxU1ZYZDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -155149,17 +155165,20 @@
         "generation": 1,
         "sha256": "09cd25b7ca2bb24898480c08f633aff0b4f9e9b9a1132d2cbe62f81036bc18cb",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nورود اولین جیمی جامپ دختر به زمین\nhttps://www.instagram.com/p/DhGYkhetO48/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797618101.0\nشورت | 54 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nورود اولین جیمی جامپ دختر به زمین\nhttps://www.instagram.com/p/DhGYkhetO48/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797618101.0\nشورت | 54 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2485
       }
     },
     "updated_at": 1797621287.7668147,
     "keyboard_codes": [
-      "B5537201EB65",
-      "82F24FF11226"
+      "279F11B412DF",
+      "8B7AD8940C93",
+      "01F2627555F5",
+      "E56A4B5B79AA"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 4,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -157035,7 +157054,7 @@
       "added": 3,
       "new_added": 3,
       "archive_added": 0,
-      "classified_attempts": 42
+      "classified_attempts": 43
     },
     "weekly": {
       "since": "2026-12-14",
@@ -157046,7 +157065,7 @@
       "mode": "auto",
       "date": "2026-12-18",
       "status": "ready",
-      "scanned": 436,
+      "scanned": 437,
       "unclassified": 8,
       "ambiguous": 60,
       "ambiguous_examples": [
@@ -162588,6 +162607,17 @@
         "published_at": "2026-12-18T18:34:22Z",
         "generation": 3,
         "signature": "3e81da40a90a150894605f7504532786a1689bd05f470af48896ff5a7e0a2fbb",
+        "checked_day": "2026-12-18",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "LlZ9nuazohw": {
+        "title": "مهدی تارتار: به سایر نتایج کاری نداریم؛ هفت، هشت بازیکن مصدوم داریم",
+        "published_at": "2026-12-18T19:16:04Z",
+        "generation": 3,
+        "signature": "6efc7507cac55fa823b395754e7c0a06825dfd43cb7ac9c15dd1cd244dc8d50f",
         "checked_day": "2026-12-18",
         "classification": {
           "clubs": [],
