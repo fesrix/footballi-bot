@@ -97849,7 +97849,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "پورموسوی: مدیر رسانه‌ای هم عضوی از تیم است!",
       "priority_summary": false,
@@ -97915,7 +97915,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T20:31:37.762490+00:00",
+    "finished_at": "2026-12-20T00:01:52.264842+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97946,6 +97946,14 @@
         "quality_or_format_rejected": 519,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797708360.597786,
@@ -130710,22 +130718,70 @@
         "reviewed_at": 1797710573,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwck0efmlqgLyj_TuJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8e459adc57924958d46787c96f25010a9795b9d25ad47a259f642c410359aee9",
+        "reviewed_at": 1797712318,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxCAHy_0sXqZKtSv294AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6d15ef07b41b958af9c850293bba0adf775aba249333e8f77b39c545b9b1a49d",
+        "reviewed_at": 1797712318,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyCvGCmSiQ30HfFBEt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8216b0914bbe27044973fdf6c20942dfe6e9b120651c2dafd02980fe35dce510",
+        "reviewed_at": 1797712318,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzexK8-O65czUtvhsx4AaABAg.Aeb_394DkfYAebfyPm4gZo": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "677ca0475f542c921863db1cac8e572c3f426b597adf103d1a49c19404cc5cd2",
+        "reviewed_at": 1797712318,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzYYAgSlxTdRzmMQ4l4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "692f0d424292049839e0197e325fdea4d8b42813403346125ece4d62c624ea1c",
+        "reviewed_at": 1797712320,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwaTxRHDmy7VIfYgr14AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "da60a0be215586d2974bd8e79ca09ab5e66dca7cf1175db90ffd60d5dcb91af4",
+        "reviewed_at": 1797712321,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 344,
-      "write": 800,
-      "moderation_write": 800
+      "read": 354,
+      "write": 900,
+      "moderation_write": 900
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -130735,31 +130791,31 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 344,
-      "write_units": 800,
-      "moderation_write_units": 800
+      "read_units": 354,
+      "write_units": 900,
+      "moderation_write_units": 900
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVRUUk9lbU0xVFhwWk0wOUVWWE5OVkdNMVRtcHJkMDE2WnpOT2VtdDZUbXBqTkU1VGQybFdWMlEyV0ROU2VXUnFTWGhUYmtaaFZEQkpNVmRIT0ROV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ptUklTakpOYWtaTFkxWndVRkZxVmxsaWVtUlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRWEzcE5lbGw1VG1wbk0wMUVXWE5OVkdNMVRtcG5kMDlVVFhwT2Fra3lUMFJqZDA1cGQybFdWMlF6WWpGd1JGWnNUbmRSTUdoQ1UycEtUMlZFV2toVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RsZHJUbGRWTTBKRVUwVkdTMDFyTlRST2EyUkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
             "conversation.model_criticism_keep": 30,
-            "conversation.model_no_reply_needed": 39,
-            "conversation.model_banter_keep": 39,
-            "conversation.model_delete": 11,
+            "conversation.model_no_reply_needed": 40,
+            "conversation.model_banter_keep": 41,
+            "conversation.model_delete": 13,
             "nested.model_banter_keep": 6,
-            "other.removed": 12,
+            "other.removed": 14,
             "conversation.model_reply": 11,
             "conversation.insufficient_reply_quality": 11,
             "nested.model_criticism_keep": 3,
             "conversation.model_uncertain_keep": 2,
             "result.model_banter_keep": 1,
-            "nested.model_no_reply_needed": 2,
+            "nested.model_no_reply_needed": 3,
             "nested.model_reply": 1,
             "nested.thread_reply_not_addressable": 1,
             "nested.model_delete": 1
@@ -130768,7 +130824,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998728,
+  "last_successful_run_slot": 998729,
   "footballi_recent_publications": {
     "1083530": 1797712295.8468955,
     "1083529": 1797712295.8468955,
@@ -166960,12 +167016,12 @@
     "started_at": "2026-12-02T16:03:03.331694+00:00",
     "report_days": [],
     "daily": {
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "attempts": 0,
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 42
+      "classified_attempts": 13
     },
     "weekly": {
       "since": "2026-12-14",
@@ -166974,11 +167030,11 @@
     },
     "summary": {
       "mode": "auto",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "status": "ready",
       "scanned": 474,
-      "unclassified": 13,
-      "ambiguous": 69,
+      "unclassified": 0,
+      "ambiguous": 81,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
         "-zc73CByBso",
@@ -167115,7 +167171,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 40
+          "related": 41
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -172637,8 +172693,13 @@
         "published_at": "2026-12-18T20:37:41Z",
         "generation": 3,
         "signature": "45695066f729001980366fd0d5b3c389527d8b383c555b1c3d29c0c791471313",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "GENP1awMRpc": {
         "title": "انتقاد حمید مطهری از وضعیت چمن ورزشگاه غدیر",
@@ -172656,24 +172717,39 @@
         "published_at": "2026-12-18T21:22:16Z",
         "generation": 3,
         "signature": "77408d61e32a7324ac320063138564acf42c6eac3de0075cf4141464aeb8a2bc",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "qdl6FORO9hY": {
         "title": "نیلوفر اردلان سرمربی بانوان پرسپولیس: روز خوبمان نبود اما بردیم",
         "published_at": "2026-12-18T23:02:34Z",
         "generation": 3,
         "signature": "6dbff863705d3c36a1e2cb05fb92d0d3482c570eb3d49d4b626597c628607b05",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "aINz3uUL_Rc": {
         "title": "صحبت‌های پگاه نوری سرمربی ملوان پس از شکست مقابل پرسپولیس",
         "published_at": "2026-12-18T23:02:45Z",
         "generation": 3,
         "signature": "6c42a7c670e2f3ab1cc8b766fd50aa9469941ea04cc5be375920bc7a5775df4a",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "jR3nKuE86BI": {
         "title": "فرار حدادی از پاسخگویی به سوال احتمال محرومیت پرسپولیس از آسیا!",
@@ -172704,8 +172780,13 @@
         "published_at": "2026-12-18T23:01:52Z",
         "generation": 3,
         "signature": "363523b87a1468793aa5182b69258ee44c2b00f9f054c2e2d50c2dec157d4ab8",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "qXVeWDzF1so": {
         "title": "قدردانی مهدی تارتار از مهدی رحمتی",
@@ -172734,8 +172815,13 @@
         "published_at": "2026-12-19T07:04:55Z",
         "generation": 3,
         "signature": "bfc66a0dcbdbd7084f51609f15a25e48b895705dd177e4b8cbfbf37a2b927d2e",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "K8951Wu8fno": {
         "title": "دیس و دیس بک به خاطر سوت‌های ۸۰ به ۲۰ 🤣",
@@ -172764,8 +172850,13 @@
         "published_at": "2026-12-19T11:48:16Z",
         "generation": 3,
         "signature": "45b3235779ed6302f909773a1ea869ecb96ee600059e1938c9af2c8693139233",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "_p5059_ukqk": {
         "title": "گفت و گو با هواداران پرسپولیس پیش از تقابل با گل گهر",
@@ -172785,8 +172876,13 @@
         "published_at": "2026-12-19T12:41:29Z",
         "generation": 3,
         "signature": "2d695cd094b29edd0a9f603b303ae242e3aaeff64a6099633a0d8bd88282102e",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "eJdQ8Iq15jc": {
         "title": "گرم کردن بازیکنان گل گهر و پرسپولیس قبل از مسابقه",
@@ -172830,8 +172926,13 @@
         "published_at": "2026-12-19T16:02:49Z",
         "generation": 3,
         "signature": "3db9def16ccec82fb6a565fc69f9d405b2d7c92996f9babdfb985acd9e877dd4",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "_b8s3Otcjtw": {
         "title": "کارشناسی داوری گل گهر - پرسپولیس با مهدی عالیقدر",
@@ -172899,24 +173000,39 @@
         "published_at": "2026-12-19T17:08:50Z",
         "generation": 3,
         "signature": "1a10264d7c888f1e8b733bbb2e198f3552b3506fae196c9464757bda629c4855",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "cl3WPXtXPOM": {
         "title": "نشست خبری رحمتی سرمربی گل گهر پس از بازی با پرسپولیس",
         "published_at": "2026-12-19T17:09:10Z",
         "generation": 3,
         "signature": "79d8a40f4d890109860601462f3b2a146e2b2793e1aa7d2572545e2f6d514e19",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "2-a0Mq-BizY": {
         "title": "دلخوری تارتار از بازیکنان پرسپولیس؛",
         "published_at": "2026-12-19T17:44:41Z",
         "generation": 3,
         "signature": "ed734be93550a13109a5639bc856518ee3f73330e69989e2a1cab2c74ca3a6e9",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       },
       "QnqEajmY_bI": {
         "title": "تارتار: از این به بعد به بازیکنان می‌گویم",
@@ -172956,8 +173072,13 @@
         "published_at": "2026-12-19T19:26:25Z",
         "generation": 3,
         "signature": "57caacfc4d3f3b55fb7d541ab4072a47b271b71aefdbf2510e88e093ef458fb8",
-        "checked_day": "2026-12-19",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       }
     },
     "scan": {
@@ -172967,7 +173088,7 @@
       "complete": true
     },
     "archive_evidence": {
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "ids": []
     },
     "known_members": {
@@ -173123,7 +173244,8 @@
         "Iy4-rhx8Q-4": true,
         "QnqEajmY_bI": true,
         "9SC6j4fZiQo": true,
-        "HR98wTF9sMA": true
+        "HR98wTF9sMA": true,
+        "2-a0Mq-BizY": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -173176,7 +173298,8 @@
         "_p5059_ukqk": true,
         "eJdQ8Iq15jc": true,
         "_b8s3Otcjtw": true,
-        "Y7KLwVgY8nA": true
+        "Y7KLwVgY8nA": true,
+        "2-a0Mq-BizY": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -173410,17 +173533,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "9SC6j4fZiQo": {
-      "source_id": "instagram:DhI6MQet_mr",
-      "url": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/958137183_1190269927023177_1276393831095764590_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTc0NzM5MzQ3MzczOTE3OTE2OTgxODg4NjE5MzgzNzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=hbXGRC4s1hoQ7kNvwFKcOn5&_nc_oc=Adq3nKkyzqDWYnoXZex9UtWilaiuYN_E5gysW8itv-7aDKkITs00l-GPwCUUhlGTVs3H8Xbe8X0zBpUMhqHZ2hyL&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_gid=SyUHeN39JqPFPB4P3wTdHQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVMhTsfjlVs4M_n9jKn4DZlPA3XKQcb4xj4VkzHUScfNA&oe=6B2CC0E5",
-      "sha256": "f924812671f8beb5c76f9678b1c65f166b255277223c0193975a421ff99f38e4",
-      "created_at": 1797708353.365831,
-      "checks": 3,
-      "next_check": 1797713506.0932257,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
