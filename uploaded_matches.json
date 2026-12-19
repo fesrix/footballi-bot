@@ -97434,7 +97434,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T17:01:51.444364+00:00",
+    "finished_at": "2026-12-19T20:33:40.195223+03:30",
     "new_web_candidates": 9,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97455,6 +97455,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 261,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 517,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 12,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797688907.649798,
@@ -129787,22 +129805,110 @@
         "reviewed_at": 1797698105,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzWHKindz2PSXNztJN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "17ebcbc2007bfe0a0b4ed707cfe542009187935e4129436de36d1d9dafcb6df7",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugytkmh1Xn5hD2eUdh94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "84221f0d95387eeef14383eba2ebdebeba6db87cc2e7f8ed2cc2d00d55ac9272",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwtITpqkPfip2YOWVJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "38aa9c8bf671b904fe9f1193ce0bbfe8f06b84b8966c13183f4d1e58bf64a84d",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyUHM0giQd3VOFE6HN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b51b1b0d4edc888bfefb9b685489d37172696b656ab9331d72886739215958cc",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy4i8uFjOSDFwU2RXF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c5a6c4fa736fe9ceb381d310c86e36e2880dc725ecf61b62773339e655a5ebf6",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxk6bhxOjB5grs4_Fl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "394e63080960cddfbab063a592cdc780bf28dbec666d612ee177160da7b2126a",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwn0k9ybDICcazcG_p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d907cdd83d0217a98133b4e7b9d9962db5c3cecce8db375a8167452714b33396",
+        "reviewed_at": 1797699826,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzHwKMlsX5Oq_oQZH54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ee6629df63a6d792be369acfbb056a65dc69e1d796829783ccac7dcf9f3ecb10",
+        "reviewed_at": 1797699828,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzw2S_v2Bo8r25YLUx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "00c07c81d30abc66f39935fe335d6aeb05114aa4f6164a8129b6d59362077c85",
+        "reviewed_at": 1797699828,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxnjpZ-XQO95S1oqz54AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "982f3d78def22fbdc9df2f7bacef5cfbebc2f46e534ed19837de7629d67fb5fb",
+        "reviewed_at": 1797699830,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwJPpQROaBvf7XWZJl4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "4f82c7d7c4bcf7720ab21bcd1457e1b53b15e0ae1d39b1d7c4664ae64ab3d31c",
+        "reviewed_at": 1797699830,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 239,
-      "write": 550,
-      "moderation_write": 550
+      "read": 251,
+      "write": 650,
+      "moderation_write": 650
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 11,
+      "reviewed": 11,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 9,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -129812,27 +129918,27 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 239,
-      "write_units": 550,
-      "moderation_write_units": 550
+      "read_units": 251,
+      "write_units": 650,
+      "moderation_write_units": 650
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxRVp6Sk5lbWQ2VG5wWk1rNVVaM05OVkdNMVRucEJkMDlFV1hwUFJFMHpUbXBaTVU5RGQybFdWMlF6VDFVNVYxWlZaRkpWVlhSc1RWUkdNRmxWT1U5YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOak5WUXhXbFpTTVVaU1V6SlZlRTFZVW1oVU1EVnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU5VVRYZE5ha2t5VFdwQmVFNTZXWE5OVkdNMVRtcG5OVTE2UVhsTmFsbDVUVVJGTTA1cGQybFdWMlF6WVZoQ1MxVnFXbXBQVjJnMFlrVnZlR0ZVUVRWalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NHTkZjRk5PYlUwMVlVaG9jMU5xUm5CTlJHeDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
-            "conversation.model_criticism_keep": 20,
-            "conversation.model_no_reply_needed": 27,
-            "conversation.model_banter_keep": 19,
-            "conversation.model_delete": 7,
+            "conversation.model_criticism_keep": 21,
+            "conversation.model_no_reply_needed": 30,
+            "conversation.model_banter_keep": 23,
+            "conversation.model_delete": 9,
             "nested.model_banter_keep": 5,
-            "other.removed": 7,
-            "conversation.model_reply": 9,
-            "conversation.insufficient_reply_quality": 9,
+            "other.removed": 9,
+            "conversation.model_reply": 10,
+            "conversation.insufficient_reply_quality": 10,
             "nested.model_criticism_keep": 2,
             "conversation.model_uncertain_keep": 1,
             "result.model_banter_keep": 1,
@@ -129842,7 +129948,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998721,
+  "last_successful_run_slot": 998722,
   "footballi_recent_publications": {
     "1083486": 1797699706.685407,
     "1083485": 1797699706.685407,
@@ -130111,7 +130217,9 @@
       "discovery_timestamp": 1797699711.4443374,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083477,
@@ -163930,14 +164038,20 @@
         "generation": 1,
         "sha256": "e085dfb5338a7f473a68d4c436c582fb723ca3b3254179618a0759ae4ddb4d5e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبازی استقلال و فجرسپاسی از زاویه دوربین باشگاه استقلال\nhttps://footballi.net/video/1083478/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797698243.0\nشورت | 140 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبازی استقلال و فجرسپاسی از زاویه دوربین باشگاه استقلال\nhttps://footballi.net/video/1083478/%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797698243.0\nشورت | 140 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2647
       }
     },
     "updated_at": 1797698016.5318947,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "828C0368D8EC",
+      "E041CCC90EF9",
+      "7168EDD3E24F",
+      "04B2DA62773F"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -171785,7 +171899,7 @@
       },
       "Y7KLwVgY8nA": {
         "title": "نشست خبری تارتار پس از بازی پرسپولیس با گل گهر",
-        "published_at": "2026-12-19T16:34:42Z",
+        "published_at": "2026-12-19T16:35:20Z",
         "generation": 3,
         "signature": "a9a0e66c8fdbccd3d230783d727040bd7366224497a77bec291d601f796c1b54",
         "checked_day": "2026-12-19",
@@ -172247,8 +172361,8 @@
   "new_upload_playlists": {
     "xzPJ1Ldpado": {
       "evidence": "نشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن",
-      "attempts": 2,
-      "retry_at": 1797699773
+      "attempts": 3,
+      "retry_at": 1797701633
     }
   }
 }
