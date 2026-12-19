@@ -96752,7 +96752,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "کارشناسی داوری استقلال - فجرسپاسی با حیدر سلیمانی",
       "priority_summary": false,
@@ -96855,7 +96855,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T11:47:44.359649+00:00",
+    "finished_at": "2026-12-19T15:18:28.217434+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -96892,6 +96892,14 @@
         "quality_or_format_rejected": 495,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 5,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1797680880.048847,
@@ -128749,15 +128757,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 90,
+      "read": 96,
       "write": 300,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -128769,14 +128777,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 90,
+      "read_units": 96,
       "write_units": 300,
       "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1NlVYcE5ha1V3VDBSSk1FNTZaM05OVkdNMVRtcGpNMDVFVFhsTlZGRTBUV3BSTTA5RGQybFdWMlEyV21zMVIxVnRaSEJNVkVwNVlsTXhTVkV3Y0ZSTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JWUnJXbE5hTW10MFRXNUtkRXhWYUVSVGJFMTRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1NlJUTk5SR3N4VFhwamVFMTZZM05OVkdNMVRtcFZNMDFVWTNkUFZGVjZUbnBGZWs1NWQybFdWMlEyVG0xYWNWcHJPVlJqYlRWV1VUSjBXV05GTlVWYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1scHRjRzFVTVU1NVlteFdSR0V4YUhkVWExSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
@@ -163584,7 +163592,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 22
+      "classified_attempts": 25
     },
     "weekly": {
       "since": "2026-12-14",
@@ -163594,9 +163602,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-19",
-      "status": "ready",
-      "scanned": 454,
-      "unclassified": 6,
+      "status": "invalid_classifications",
+      "scanned": 457,
+      "unclassified": 7,
       "ambiguous": 69,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -163623,7 +163631,7 @@
         },
         {
           "title": "مصاحبه‌های فوتبال ایران | Shorts",
-          "videos": 4,
+          "videos": 5,
           "required": 0,
           "reason": "needs_more_evidence",
           "demand_signals": 2,
@@ -163734,7 +163742,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 36
+          "related": 37
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -169366,6 +169374,38 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "aiVdSuKZ1CM": {
+        "title": "شریفی پشت شجاع درآمد!",
+        "published_at": "2026-12-19T11:48:21Z",
+        "generation": 3,
+        "signature": "aa12d46cdfc9998f36bb265df1747ea8499199319487671c6318151ad56fd16c",
+        "checked_day": "2026-12-19",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "S-EykWzfQMA": {
+        "title": "کارشناسی داوری استقلال - فجرسپاسی با حیدر سلیمانی",
+        "published_at": "2026-12-19T11:48:16Z",
+        "generation": 3,
+        "signature": "45b3235779ed6302f909773a1ea869ecb96ee600059e1938c9af2c8693139233",
+        "checked_day": "2026-12-19",
+        "invalid_attempts": 1
+      },
+      "_p5059_ukqk": {
+        "title": "گفت و گو با هواداران پرسپولیس پیش از تقابل با گل گهر",
+        "published_at": "2026-12-19T11:48:12Z",
+        "generation": 3,
+        "signature": "1a57250586ba5fe30580e82a4c73287036b717c173e32f698c3aa1d1f46b02a6",
+        "checked_day": "2026-12-19",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "interview"
+        }
       }
     },
     "scan": {
@@ -169524,7 +169564,9 @@
         "EEV_bPLmCqI": true,
         "jR3nKuE86BI": true,
         "cdpDmBGXNk4": true,
-        "K8951Wu8fno": true
+        "K8951Wu8fno": true,
+        "_p5059_ukqk": true,
+        "aiVdSuKZ1CM": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -169573,7 +169615,8 @@
         "f9_51YXpxRA": true,
         "uTXqWKflQZs": true,
         "1TMAIXborAs": true,
-        "jR3nKuE86BI": true
+        "jR3nKuE86BI": true,
+        "_p5059_ukqk": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -169805,15 +169848,6 @@
     }
   },
   "instagram_cover_pending": {
-    "S-EykWzfQMA": {
-      "source_id": "instagram:DhHy66GtSOz",
-      "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.71878-15/958111630_2108910233083627_8165280607558048437_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NTQzMzkzOTkxNTE4NzEyMzE3MjcwNTE3Mzg4NTY1NzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=4o5NqdbrvdYQ7kNvwHbARov&_nc_oc=AdqXAu49oWwQWnAf4V_mhCKsDLhdSFpJvUDVTyKfcebCvGkJbqbdUNYFKw1sNAiMaeE&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=MTS3dy96KqBbVVcOAFK6Fw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVrIdb9kddnhzRBZMctR0HloiVQWBA8OfLkQ6WCYkdpWg&oe=6B2C2C63",
-      "sha256": "846c0e7c95325ac3d79460fc757055c05510c0d58c198fd7d16a92abc9232773",
-      "created_at": 1797680872.2393541,
-      "checks": 1,
-      "next_check": 1797682102.943549,
-      "sending": true
-    },
     "aiVdSuKZ1CM": {
       "source_id": "instagram:DhIOzb4NFIB",
       "url": "https://scontent-lhr11-1.cdninstagram.com/v/t51.71878-15/962122719_2688231918307577_1747957794893863917_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTU1NjU3MTcyNTU4Mjg0OTE3MTQwOTE1OTAzMzk1MjE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=jrL15fdhjJoQ7kNvwHZtZ2x&_nc_oc=AdrDl04XiWuDPd6hhUgzelyx2a5FCfslH9vN8kjbJ-wOmEZ0x03_pVQuJrRWRG9t-B8&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=4AqwuQtH5bO2aPKiwPNX8g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVaiGvhWhcFizeVrhMlt91Eg183exGc5BCpYlBw9xslBA&oe=6B2C35FB",
