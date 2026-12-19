@@ -7,14 +7,14 @@
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Failed. Open the Sync YouTube Analytics step log for the error.
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
 - **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 0 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 5 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,8 +24,8 @@
 - Telegram review, 255 videos: Declined during Telegram review.
 
 ### Comments
-- Found 10 new comments; reviewed 10.
-- Sent 0 replies, removed 3 comments, and kept 7 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 1 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -44,15 +44,15 @@
 - Regular long videos: 5; Shorts: 8; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 2
+- Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-16 | Revision: 7194b82459c52ebd
+- Data through: 2026-12-16 | Revision: 2f9cec15017f15c0
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 173 mature samples, preferred Tehran times: 16:00
-- short: 117 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 178 mature samples, preferred Tehran times: 16:00
+- short: 121 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-19
