@@ -96547,6 +96547,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 254,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 494,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1797663883.843251,
@@ -128236,7 +128246,9 @@
       "discovery_timestamp": 1797669114.4360332,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083286,
@@ -128263,7 +128275,9 @@
       "discovery_timestamp": 1797669115.0231538,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083307,
@@ -160803,12 +160817,13 @@
         "generation": 1,
         "sha256": "eab8700bdc147d7722f1cb9746e5b10ce813f56dc34074662318c7aa4c1a6c68",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجوان‌ترین گلزنان میلان در رقابت های اروپایی\nhttps://footballi.net/video/1083308/%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D8%B2%D9%86%D8%A7%D9%86-%D9%85%DB%8C%D9%84%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%DB%8C%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797669035.0\nویدیوی اصلی | 279 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجوان‌ترین گلزنان میلان در رقابت های اروپایی\nhttps://footballi.net/video/1083308/%D8%AC%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D8%B2%D9%86%D8%A7%D9%86-%D9%85%DB%8C%D9%84%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%DB%8C%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797669035.0\nویدیوی اصلی | 279 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2563
       }
     },
     "updated_at": 1797669076.4300265,
     "keyboard_codes": [
-      "DF5837D97946"
+      "36B9E0C8CB53"
     ],
     "receipts": {},
     "link_requests": {},
@@ -168946,8 +168961,9 @@
       "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958152262_1202536725781056_7163588291471832888_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTE5OTU1NDEyOTUxODE5MDMxNjI4OTcyNTczODk1NzQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=B27zq3aZ1M8Q7kNvwGaqFXZ&_nc_oc=AdrhljvgMuBwAbJpqWHJkjbHEbt1R2Gtocgdzefg7qRkTrkVL-O7kLA626U5OR6sFMw&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Rbu1DIybEL-aY9adJbhAXw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWWLktYXd2wPPyq7ip3OWourE_k37nx2x7Fbi9sv2JF1A&oe=6B2BF6EB",
       "sha256": "e3114cbae6431af24590fbb565e2a0e66a6474c90ec5e24f163692a84cedb32f",
       "created_at": 1797663883.8432467,
-      "checks": 1,
-      "next_check": 1797668535.753401
+      "checks": 2,
+      "next_check": 1797670346.1339424,
+      "sending": true
     }
   }
 }
