@@ -96663,7 +96663,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T11:45:27.386483+00:00",
+    "finished_at": "2026-12-19T15:16:20.830635+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
@@ -96684,6 +96684,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 255,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 495,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 5,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797663883.843251,
@@ -128520,20 +128538,36 @@
         "reviewed_at": 1797679896,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz4mIuyoXRY-j8iOIh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "573166ba1855341096937e2eed607619ca9ec8050a2a10777d592fe4b5c6a91d",
+        "reviewed_at": 1797680787,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyATQexanWSd6A6qdl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "89f0355bb7ca0ca84a35581601b7cdba7b670cee76ef6df44a81bfbecbd37fd8",
+        "reviewed_at": 1797680787,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 80,
+      "read": 90,
       "write": 300,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 12,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -128545,14 +128579,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 80,
+      "read_units": 90,
       "write_units": 300,
       "moderation_write_units": 300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1VVVUQlBWR2Q2VFZSWmVrNXFZM05OVkdNMVRtcG5NVTVFVVRWUFJFMTRUbXBOTWs1NWQybFdWMlExWTBob1QyRlliRlZTVms1Q1lrVk9iMUo2UlROUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2QyVkZOWEJsVmxKR1ZUQkdjMUV5YUVoTlZHTTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1NlVYcE5ha1V3VDBSSk1FNTZaM05OVkdNMVRtcGpNMDVFVFhsTlZGRTBUV3BSTTA5RGQybFdWMlEyV21zMVIxVnRaSEJNVkVwNVlsTXhTVkV3Y0ZSTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JWUnJXbE5hTW10MFRXNUtkRXhWYUVSVGJFMTRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
@@ -128560,7 +128594,7 @@
           "2026-12-19": {
             "conversation.model_criticism_keep": 5,
             "conversation.model_no_reply_needed": 7,
-            "conversation.model_banter_keep": 5,
+            "conversation.model_banter_keep": 7,
             "conversation.model_delete": 2,
             "nested.model_banter_keep": 2,
             "other.removed": 2,
@@ -161576,14 +161610,20 @@
         "generation": 1,
         "sha256": "2c0280c80525bc282badb9a72e82a3fb0c5df826f730f8c76de3e5997bd01f2e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nشریفی پشت شجاع درآمد!\nhttps://www.instagram.com/p/DhIOzb4NFIB/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797680085.0\nشورت | 57 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nشریفی پشت شجاع درآمد!\nhttps://www.instagram.com/p/DhIOzb4NFIB/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797680085.0\nشورت | 57 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2571
       }
     },
     "updated_at": 1797670856.6411562,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "4E936E48FD60",
+      "C1BD206FA27B",
+      "08B925F58994",
+      "2D5735F8A581"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
