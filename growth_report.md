@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-18 → 2026-12-16
-- Tracked videos: 502
+- Tracked videos: 505
 - Queue size: 6
 - Uploads today: 16
 
@@ -15,7 +15,7 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 3 videos.
+- Published 0 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
@@ -24,15 +24,15 @@
 - Telegram review, 255 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 174 | 1390538 | 606551.0 | 1555 |
+| SHORTS | 177 | 1390538 | 606551.0 | 1555 |
 | VIDEO | 290 | 296074 | 508177.0 | 589 |
 | SUMMARY | 19 | 44382 | 159262.0 | 85 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -53,10 +53,9 @@
 - Candidates with an Analytics adjustment: 0
 - main: 178 mature samples, preferred Tehran times: 16:00
 - short: 121 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 15:18 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-19
+- Mode: auto | Status: ready | Tehran date: 2026-12-19
 - Public uploads indexed: 457 | Awaiting classification: 7 | Reviewed against archive decisions: 147 | Ambiguous: 69 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
