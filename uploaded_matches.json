@@ -97886,7 +97886,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "باخت، باخت، باخت! اما کدام باخت؟",
       "priority_summary": false,
@@ -97915,7 +97915,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T19:31:28.252050+00:00",
+    "finished_at": "2026-12-19T23:01:38.871308+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97946,6 +97946,14 @@
         "quality_or_format_rejected": 519,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 13,
+      "short": 18,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797708360.597786,
@@ -130654,12 +130662,28 @@
         "reviewed_at": 1797708373,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxLbd3z2oDzbnuSIJ94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c98594a7e2202b5547d87124378798c63869afe8e096064df1af5292a7aa6edb",
+        "reviewed_at": 1797708703,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzjdJAxRAzA4Iphiv94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ff0c92f56fd1376043fd55150949136b2f0b347ba0e2b3eb33efdf43195070cc",
+        "reviewed_at": 1797708703,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 328,
+      "read": 336,
       "write": 800,
       "moderation_write": 800
     },
@@ -130679,22 +130703,22 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 328,
+      "read_units": 336,
       "write_units": 800,
       "moderation_write_units": 800
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVdUQk9SR3N6VFhwUmVFOUVZM05OVkdNMVRucEZNRTVxVVRCUFZHTjZUa1JGTkU1NWQybFdWMlEyVFRKNGExUklaelJOYWxKaFZHNXdVV0pGY0haa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOdmVtSkhVazFsUkdkNVRrWndUMlZzUW5OVGJUa3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVVp6Uk9lbEUwVGtSWmVrOUVXWE5OVkdNMVRucEJlRTlFWnpOT1JHY3dUbXBOTkU1cGQybFdWMlF6VGpOT2RWcEhNSFJpTVRsMVVWVTVWVk5ITVVwaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOak0yTXlOV3RpVXpGMldESTFRbFF4VWtsaVZXeHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
             "conversation.model_criticism_keep": 29,
-            "conversation.model_no_reply_needed": 37,
-            "conversation.model_banter_keep": 36,
+            "conversation.model_no_reply_needed": 38,
+            "conversation.model_banter_keep": 37,
             "conversation.model_delete": 11,
             "nested.model_banter_keep": 5,
             "other.removed": 12,
@@ -130712,7 +130736,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998726,
+  "last_successful_run_slot": 998727,
   "footballi_recent_publications": {
     "1083520": 1797708688.0294826,
     "1083517": 1797708176.7675827,
@@ -166936,7 +166960,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-19",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 474,
       "unclassified": 13,
       "ambiguous": 69,
@@ -172892,7 +172916,7 @@
       },
       "HR98wTF9sMA": {
         "title": "باخت، باخت، باخت! اما کدام باخت؟",
-        "published_at": "2026-12-19T19:25:59Z",
+        "published_at": "2026-12-19T19:27:01Z",
         "generation": 3,
         "signature": "53bbbfd00cda1cdd5b75ee56d82a3ed2b5ee95a0f508f3fe38d22ed9cb5db8ee",
         "checked_day": "2026-12-19",
@@ -172903,7 +172927,7 @@
       },
       "9SC6j4fZiQo": {
         "title": "پورموسوی: مدیر رسانه‌ای هم عضوی از تیم است!",
-        "published_at": "2026-12-19T19:25:51Z",
+        "published_at": "2026-12-19T19:26:23Z",
         "generation": 3,
         "signature": "6fbb615a3c00dd409d63c0397ed34c966a9944bae3ed303dd7800264f8576f91",
         "checked_day": "2026-12-19",
@@ -172914,7 +172938,7 @@
       },
       "4_I2_QepkPc": {
         "title": "کاظمیان: هیچ دلخوری از پرسپولیس ندارم",
-        "published_at": "2026-12-19T19:25:44Z",
+        "published_at": "2026-12-19T19:26:25Z",
         "generation": 3,
         "signature": "57caacfc4d3f3b55fb7d541ab4072a47b271b71aefdbf2510e88e093ef458fb8",
         "checked_day": "2026-12-19",
@@ -173387,15 +173411,6 @@
       "created_at": 1797708353.365831,
       "checks": 1,
       "next_check": 1797709567.023292
-    },
-    "HR98wTF9sMA": {
-      "source_id": "instagram:DhI76h3NpeM",
-      "url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/958127345_1862147915060864_6649958139593573326_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTc1NDk3MTI4MDc0MjI4NDE4NTgyNzA1NzE5NjMzOTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=ziA9r7vDI9kQ7kNvwGh2WcA&_nc_oc=AdoYkI8tycssuftOshF8_P59ZJfy8loc1qnIRCeaC7oFS2BmKyRI8Np-fYFKwOSMAAI&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=P2Mn-Scz7eVgBgHNKQGewA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUGP8WTJQI6_M7Li_5x2Zob_fh4XAc-4jcXco68In0blw&oe=6B2CB412",
-      "sha256": "a5a3af390548c8fb0bc0970f59ac12613995c3b93f3e0447ee118494b410d3bb",
-      "created_at": 1797708360.5977802,
-      "checks": 1,
-      "next_check": 1797709893.5426009,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
