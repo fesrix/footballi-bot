@@ -96943,7 +96943,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T12:40:40.082476+00:00",
+    "finished_at": "2026-12-19T16:11:30.013693+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -96973,7 +96973,25 @@
     },
     "end_screen_video_ids": [
       "pYksHuhykRo"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 255,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 498,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 5,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
+    }
   },
   "last_short_upload_timestamp": 1797680880.048847,
   "learning": {
@@ -128953,22 +128971,46 @@
         "reviewed_at": 1797683555,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxxXe_U5z5afG_7Aex4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ae9e0877bb29a86095d9a5d5ef950dc4cc5e34c65e91f5a349d192e43d2bc08b",
+        "reviewed_at": 1797684097,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzUhe-qLdi4HERjsfx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d1e2cd8b329a2e2e5ee4116012c5ce019ea57aa3f8005bf325c87bf12a737019",
+        "reviewed_at": 1797684098,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw5Ise5O5jHPcavmXd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "290d82bd8cff694252a443ff5f3e057e79778ed1ac718dcf1e3eae06b5e3af8a",
+        "reviewed_at": 1797684098,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 115,
+      "read": 123,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 13,
-      "reviewed": 13,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 12,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -128978,29 +129020,30 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 115,
+      "read_units": 123,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU1VVVYcE9SRVUwVGxSck0wOVVZM05OVkdNMVRsUnJNVTVFVFRCTlZHY3hUMVJqTlU1NWQybFdWMlF6WTBad2MxcHVVbkJoTWxaNVkwUkdWMU13Y0c1UFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2QxZHRlRzFrUjJ4eVdsaEtkMDFXV2t4VGJXTTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
             "conversation.model_criticism_keep": 12,
-            "conversation.model_no_reply_needed": 11,
-            "conversation.model_banter_keep": 9,
+            "conversation.model_no_reply_needed": 12,
+            "conversation.model_banter_keep": 10,
             "conversation.model_delete": 3,
             "nested.model_banter_keep": 2,
             "other.removed": 3,
             "conversation.model_reply": 9,
             "conversation.insufficient_reply_quality": 9,
             "nested.model_criticism_keep": 1,
-            "conversation.model_uncertain_keep": 1
+            "conversation.model_uncertain_keep": 1,
+            "result.model_banter_keep": 1
           }
         }
       }
@@ -162032,12 +162075,13 @@
         "generation": 1,
         "sha256": "2050bba11826d2ce0ea0da4c1f5e8c7a48b2c5c0915bfbd555b86a9c8a7a1797",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nگرم کردن بازیکنان گل گهر و پرسپولیس قبل از مسابقه\nhttps://footballi.net/video/1083395/%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797683507.0\nویدیوی اصلی | 135 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگرم کردن بازیکنان گل گهر و پرسپولیس قبل از مسابقه\nhttps://footballi.net/video/1083395/%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797683507.0\nویدیوی اصلی | 135 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2586
       }
     },
     "updated_at": 1797684007.175926,
     "keyboard_codes": [
-      "F64DA0058A99"
+      "2F47384E22AC"
     ],
     "receipts": {},
     "link_requests": {},
@@ -163955,7 +163999,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 25
+      "classified_attempts": 26
     },
     "weekly": {
       "since": "2026-12-14",
@@ -163965,9 +164009,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-19",
-      "status": "ready",
-      "scanned": 457,
-      "unclassified": 7,
+      "status": "invalid_classifications",
+      "scanned": 458,
+      "unclassified": 8,
       "ambiguous": 69,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -169769,6 +169813,14 @@
           ],
           "topic": "interview"
         }
+      },
+      "pYksHuhykRo": {
+        "title": "صحبتهای هواداران صنعت نفت قبل از بازی با ذوب آهن",
+        "published_at": "2026-12-19T12:41:29Z",
+        "generation": 3,
+        "signature": "2d695cd094b29edd0a9f603b303ae242e3aaeff64a6099633a0d8bd88282102e",
+        "checked_day": "2026-12-19",
+        "invalid_attempts": 1
       }
     },
     "scan": {
