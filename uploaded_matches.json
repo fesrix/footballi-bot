@@ -1463,7 +1463,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 177,
+      "attempt_count": 178,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1534,7 +1534,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 52,
+      "attempt_count": 53,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1612,7 +1612,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797611615.9772124,
-      "attempt_count": 45,
+      "attempt_count": 46,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1667,7 +1667,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797628753.4085348,
-      "attempt_count": 28,
+      "attempt_count": 29,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -1723,7 +1723,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797634527.558764,
-      "attempt_count": 21,
+      "attempt_count": 22,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -96473,7 +96473,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T11:02:10.250271+03:30",
+    "finished_at": "2026-12-19T08:01:45.265629+00:00",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -96492,26 +96492,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "7e1e6990744694ed",
-      "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 252,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 491,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 5,
-    "daily_uploads": {
-      "main": 5,
-      "short": 8,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      "revision": "b3461b4192ad6f61",
+      "changes": [
+        "main",
+        "short"
+      ]
     }
   },
   "last_short_upload_timestamp": 1797663883.843251,
@@ -128043,7 +128028,7 @@
         "kickoff_at": "2026-12-19T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-19T11:01:14.668208+03:30",
+        "fetched_at": "2026-12-19T11:31:15.963489+03:30",
         "parser_version": 1
       },
       {
@@ -128054,16 +128039,70 @@
         "kickoff_at": "2026-12-19T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-19T11:01:14.668208+03:30",
+        "fetched_at": "2026-12-19T11:31:15.963489+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-19T11:01:14.668208+03:30",
+    "fetched_at": "2026-12-19T11:31:15.963489+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1083307,
+      "published_at": 1797667222.0,
+      "discovered_at": 1797667304.9130943,
+      "url": "https://footballi.net/video/1083307/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%88%D8%B3%DB%8C%D8%AF%D8%A7%D8%AF",
+      "title": "آخرین تمرین بارسلونا برای تقابل با سوسیداد",
+      "description": "تیم فوتبال بارسلونا تمرینات خود را برای دیدار با تیم رئال سوسیداد در چارچوب رقابت های لالیگا برگزار کرد",
+      "source_editorial_description": "تیم فوتبال بارسلونا تمرینات خود را برای دیدار با تیم رئال سوسیداد در چارچوب رقابت های لالیگا برگزار کرد",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/19/tus-2288875a-afac-4455-8ea3-3e3bd2ef59fd.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/rfNfAs6isCDZPTHrpRyZEOkDL2UmZTKbTCDdPsJW.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083307/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%88%D8%B3%DB%8C%D8%AF%D8%A7%D8%AF",
+      "source_published_at": 1797667222.0,
+      "source_first_seen_at": 1797667304.082357,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797667304.9134681,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1083284,
+      "published_at": 1797666038.0,
+      "discovered_at": 1797667305.2653084,
+      "url": "https://footballi.net/video/1083284/%D9%87%D8%B1%D8%A7%D8%AA%DB%8C%D8%A7%D9%86-%D9%87%D8%AF%D9%81%D9%85%D8%A7%D9%86-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA-%DA%A9%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%DB%8C%DA%A9-%D8%B3%D8%A7%D9%84-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%82%D8%B7%D8%A8-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%B4%D9%88%D8%AF",
+      "title": "هراتیان: هدفمان این است که ایران تا یک سال دیگر قطب پزشکی ورزشی آسیا شود",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | برنامه ورزشگاه,زهره هراتیان,ایفمارک,دکتر زهره هراتیان",
+      "source_editorial_description": "بخش دوم گفت و گوی دکتر زهره هراتیان موسس ایفمارک(مرکز پزشکی فیفا در ایران) در برنامه ورزشگاه",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-d93224c6-4861-4803-9861-e6316f914980.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/D9R7HCNCW4AnnXRmnovhMslyflz8Y2s2V6WuUpAY.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083284/%D9%87%D8%B1%D8%A7%D8%AA%DB%8C%D8%A7%D9%86-%D9%87%D8%AF%D9%81%D9%85%D8%A7%D9%86-%D8%A7%DB%8C%D9%86-%D8%A7%D8%B3%D8%AA-%DA%A9%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%DB%8C%DA%A9-%D8%B3%D8%A7%D9%84-%D8%AF%DB%8C%DA%AF%D8%B1-%D9%82%D8%B7%D8%A8-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A7-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1797666038.0,
+      "source_first_seen_at": 1797667304.082357,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797667305.2655919,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1083282,
       "published_at": 1797665403.0,
@@ -128089,7 +128128,7 @@
       "discovery_timestamp": 1797665505.5797412,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1083305,
@@ -160525,17 +160564,23 @@
         "card": "پیشنهاد انتشار\nماجرای شکل‌گیری ایفمارک از زبان دکتر زهره هراتیان\nhttps://footballi.net/video/1083282/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B4%DA%A9%D9%84-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%DB%8C%D9%81%D9%85%D8%A7%D8%B1%DA%A9-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B2%D9%87%D8%B1%D9%87-%D9%87%D8%B1%D8%A7%D8%AA%DB%8C%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797665403.0\nویدیوی اصلی | 147 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2555,
         "decided_at": "2026-12-19T08:01:10.677984+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1083307": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "df5837d97946e73a6e965c454aa73121",
+        "generation": 1,
+        "sha256": "9f26e51f5097289671d089a58cd42af16dfd445200673b07f37e0ac32f0e5117",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nآخرین تمرین بارسلونا برای تقابل با سوسیداد\nhttps://footballi.net/video/1083307/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D8%B3%D9%88%D8%B3%DB%8C%D8%AF%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797667222.0\nویدیوی اصلی | 372 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797667270.6780093,
     "keyboard_codes": [
       "C5771600E802"
     ],
-    "receipts": {
-      "2557": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
