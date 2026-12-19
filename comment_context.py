@@ -293,16 +293,22 @@ def render_fact(fact):
     return reply.translate(DIGITS)
 
 
-def conversational_reply(text, reply, anchor, tone):
+def draft_issue(text, reply, anchor, tone):
+    """First failed local check, using only fixed labels safe for diagnostics."""
     if not isinstance(tone, str) or tone not in {"LITERAL", "SARCASM", "BANTER"}:
-        return False
-    if not isinstance(anchor, str) or not isinstance(reply, str) or not re.search(r"[آ-ی]", reply):
-        return False
+        return "draft_tone"
+    if not isinstance(anchor, str):
+        return "draft_missing_anchor"
+    if not isinstance(reply, str) or not re.search(r"[آ-ی]", reply):
+        return "draft_missing_text"
     if not 3 <= len(reply.split()) <= 18 or len(reply) > 170:
-        return False
+        return "draft_length"
     normalized = _norm(reply)
-    if _FILLER.search(normalized.rstrip(" .!؟")) or _club_names(reply) - _club_names(text):
-        return False
+    if (_FILLER.search(normalized.rstrip(" .!؟"))
+            or re.search(r"نظر(?:ها|های|ات) (?:مختلف|متفاوت)|هر کسی (?:یه )?نظر|بحث برانگیز بود$", normalized.rstrip(" .!؟"))):
+        return "draft_filler"
+    if _club_names(reply) - _club_names(text):
+        return "draft_new_club"
     intent = intent_of(text)
     if intent in {"tactics", "coverage"}:
         # A general mechanism can be explained without reconstructing a play.
@@ -311,25 +317,48 @@ def conversational_reply(text, reply, anchor, tone):
                 or not any(tokens(m[0]) & tokens(reply) for m in topic.finditer(_norm(text)))
                 or not _GENERAL.search(normalized) or _UNSUPPORTED.search(normalized)
                 or not (tokens(reply) - tokens(text) - {"تونه", "وقتی", "اگه", "اگر", "میشه", "میتونه"})):
-            return False
+            return "draft_mechanism"
     ironic = possible_irony(text)
+    if _REPORTING_RISK.search(_norm(text)):
+        return "draft_risk"
     if ironic and tone != "SARCASM":
-        return False
-    if tone == "SARCASM" and (_LITERAL_AGREEMENT.search(normalized) or _NEGATIVE.search(normalized)):
-        return False
-    if ("http" in normalized or "@" in normalized or _FACT_LANGUAGE.search(normalized)
+        return "draft_tone"
+    if tone == "SARCASM" and (_LITERAL_AGREEMENT.search(normalized) or _NEGATIVE.search(normalized)
+                              or re.search(r"^(?:آره|اره|بله|موافقم)\b", normalized)):
+        return "draft_tone"
+    if _FACT_LANGUAGE.search(normalized):
+        return "draft_fact"
+    if ("http" in normalized or "@" in normalized
+            or re.search(r"\b(?:قول می دم|قول می دیم|حتما می ذاریم|کاملا موافقم|حق با توئه)\b", normalized)
             or _REPORTING_RISK.search(normalized)
             or re.search(r"(?:گل رو زد|گل زدند|گل شد|داور اشتباه کرد|پنالتی بود|آفساید بود|من آدمم|من ادمینم|ما دیدیم|همراه گرامی|نظر ارزشمند|درست می\s*گی|دقیقا|حق با شما|ممنون از نظرت|"
                          r"خودم|دیدم|ما رفتیم|من اونجا|من انسان|من ربات نیستم|پیگیری می\s*کنیم)", normalized)):
-        return False
-    anchor = _norm(anchor)
+        return "draft_risk"
+    source = _norm(text)
+    if normalized == source or (_DISCLOSURE.search(normalized) and intent != "disclosure"):
+        return "draft_echo_or_identity"
+    # A quoted word or short Persian compound can normalize to multiple
+    # tokens. Require the entire phrase on both sides, never a guessed anchor.
+    anchor = _norm(anchor).strip(' «»"“”.,،!؟?')
+    if not anchor:
+        return "draft_missing_anchor"
     shared = tokens(text) & tokens(reply)
-    if intent in {"coverage", "tactics"} and len(anchor.split()) > 1:
-        # A short phrase must appear verbatim on both sides, not just overlap.
-        return (2 <= len(anchor.split()) <= 3 and len(tokens(anchor) & shared) >= 2
-                and anchor in _norm(text) and anchor in normalized and not _DISCLOSURE.search(normalized))
-    return (anchor in shared and normalized != _norm(text)
-            and not (_DISCLOSURE.search(normalized) and intent_of(text) != "disclosure"))
+    if intent == "conversation" and _club_names(anchor):
+        return "draft_club_only"
+    if anchor in shared:
+        return ""
+    if (intent in {"coverage", "tactics", "conversation"}
+            and 2 <= len(anchor.split()) <= 3 and len(tokens(anchor) & shared) >= 2
+            and not _DISCLOSURE.search(normalized)):
+        phrase = r"(?<!\w)" + re.escape(anchor) + r"(?!\w)"
+        if re.search(phrase, source) and re.search(phrase, normalized):
+            if intent != "conversation" or (_GENERAL.search(normalized) and not _UNSUPPORTED.search(normalized)):
+                return ""
+    return "draft_anchor_mismatch"
+
+
+def conversational_reply(text, reply, anchor, tone):
+    return not draft_issue(text, reply, anchor, tone)
 
 
 def reporting_feedback_reply(text, proposed, tone, used, *, anchor=None):
