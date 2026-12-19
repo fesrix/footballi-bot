@@ -57,7 +57,7 @@ API client, provider request, scheduler, state write or publication action.
 It reconstructs a bounded view from existing durable checkpoints, so a rerun
 does not append events. No new historical data store is needed.
 
-* **comments.v2** reads allowlisted stage counts from the last 14 UTC days.
+* **comments.v3** reads allowlisted stage counts from the last 14 UTC days.
   An empty map means no usable counters. Sent is a delivery outcome, never
   a judgement that the reply was helpful.
 * **editorial.v1** describes ordinary private cards decided within 90 days.
@@ -85,3 +85,21 @@ instructions local until all conditional branches have paired payload tests.
 Future labelled feedback needs a separately reviewed, authenticated decision
 linked to the relevant task and revision. Never infer a rating from a file
 approval, engagement counts, or the model's own output.
+
+## Comment provider diagnostics
+
+Version 3 pairs actions and reasons in one allowlisted decision string. The
+previous explicit action and reason format still passes through its validator.
+Never infer a decision from free text. Each batch uses at most one request per
+configured model, passing only unresolved opaque keys onward. A full set of
+invalid mapped decisions for two or more items pauses that model for this run.
+A transient timeout or 503 does not. The 36-second batch admission deadline
+bounds new attempts. Requests timeouts are connect/read inactivity limits, not
+a hard wall-clock kill. Existing outer workflow and review deadlines still apply.
+
+A retry-led batch takes up to four items on its next due review. Existing pass
+and output-token caps remain. Smaller groups can repeat prompt overhead, so
+compare requests per resolved comment as well as retries. No price ranking is
+inferred from model names. The revision starts new aggregate stage counters.
+Provider errors and unresolved counts overlap across attempts. Do not add them
+to terminal dispositions or interpret sent counts as quality labels.
