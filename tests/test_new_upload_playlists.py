@@ -9,7 +9,8 @@ from test_archive_playlist_worker import api, record, SOURCE
 
 CLUB = "مصاحبه با سرمربی صنعت نفت آبادان پس از تمرین"
 MEMORY = "مرور خاطرات یک بازیکن از فوتبال ایران"
-AMBIGUOUS = "مصاحبه با سرمربی صنعت نفت آبادان پیش از دیدار با استقلال"
+AMBIGUOUS = "مصاحبه با سرمربی صنعت نفت آبادان درباره استقلال و سپاهان"
+PRESS = "نشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن"
 
 
 class NewUploadPlaylistsTests(unittest.TestCase):
@@ -37,6 +38,68 @@ class NewUploadPlaylistsTests(unittest.TestCase):
                    public=list_public)
             for key, playlist_id in fresh.DESTINATIONS.items()
         ])
+
+    def test_workflow_entry_clear_press_role_without_model_or_duplicate(self):
+        for title in (PRESS, "مصاحبه با کاپیتان صنعت نفت آبادان پیش از دیدار با استقلال"):
+            self.state.clear()
+            self.assertEqual(fresh.topic_evidence(title), ([], ["abadan"]))
+            self.enqueue(title)
+            service = self.youtube()
+            with patch.dict(os.environ, {"ARVAN_API_KEY": "", "GEMINI_API_KEY": ""}), \
+                 patch("footballi_uploader.load_state", return_value=self.state), \
+                 patch("footballi_uploader.save_state") as save, \
+                 patch("footballi_uploader.get_youtube_client", return_value=service), \
+                 patch.object(fresh.classifier, "request_classification") as model:
+                fresh.main()
+                fresh.main()
+                model.assert_not_called()
+                save.assert_called()
+            insert = service.playlistItems.return_value.insert
+            insert.assert_called_once()
+            snippet = insert.call_args.kwargs["body"]["snippet"]
+            self.assertEqual(snippet["playlistId"], fresh.DESTINATIONS["abadan"])
+            self.assertEqual(snippet["resourceId"]["videoId"], SOURCE)
+            self.assertFalse(self.state["new_upload_playlists"])
+
+    def test_opponent_is_not_the_interview_subject(self):
+        for title in ("نشست خبری سرمربی ذوب آهن درباره سرمربی صنعت نفت پس از تساوی با سپاهان",
+                      "نشست خبری صنعت نفت و گاز", "مصاحبه با مدیرعامل صنعت نفت و گاز"):
+            self.enqueue(title)
+            self.assertFalse(self.state)
+        for title in (AMBIGUOUS, PRESS + " و استقلال", PRESS.replace("ذوب آهن", "سرمربی ذوب آهن")):
+            self.assertFalse(fresh.attributed_opponent(title))
+
+    def test_diagnostics_are_bounded_and_distinguish_deferrals(self):
+        for title, options, enabled, reason in (
+            (PRESS, {"public": False}, False, "video_missing_private_or_unowned"),
+            (PRESS, {"list_title": "صنعت نفت آبادان | مصاحبه و هواشی"}, True, "title_mismatch"),
+            (PRESS, {"list_public": False}, True, "private_or_unowned"),
+            (AMBIGUOUS, {}, False, "ambiguous_ai_disabled"),
+            (AMBIGUOUS, {}, True, "ambiguous_ai_unavailable"),
+        ):
+            self.state.clear()
+            self.enqueue(title)
+            service = self.youtube(**options)
+            with patch.dict(os.environ, {"ARVAN_API_KEY": "test" if enabled else "", "GEMINI_API_KEY": ""}), \
+                 patch.object(fresh.classifier, "request_classification", return_value=None) as model, \
+                 patch("builtins.print") as logs:
+                fresh.process(self.state, lambda: service, Mock(), now=0)
+            self.assertIn(reason, str(logs.call_args_list))
+            self.assertNotIn(title, str(logs.call_args_list))
+            self.assertNotIn(SOURCE, str(logs.call_args_list))
+            self.assertEqual(model.call_count, int(reason == "ambiguous_ai_unavailable"))
+            self.assertEqual(self.state["new_upload_playlists"][SOURCE]["attempts"], 1)
+            service.playlistItems.return_value.insert.assert_not_called()
+
+    def test_similar_name_different_playlist_id_never_writes(self):
+        self.enqueue(PRESS)
+        service = self.youtube()
+        rows = service.playlists.return_value.list.return_value.execute.return_value["items"]
+        rows[0]["id"] = "wrong"
+        with patch("builtins.print") as logs:
+            fresh.process(self.state, lambda: service, Mock(), now=0)
+        self.assertIn("missing_or_duplicate_id", str(logs.call_args_list))
+        service.playlistItems.return_value.insert.assert_not_called()
 
     def test_only_matching_evidence_queues(self):
         for title in ("مصاحبه مربی استقلال در آبادان", "گردش در آبادان", "تبلیغ ویژه فوتبالی",
