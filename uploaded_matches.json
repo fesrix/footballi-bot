@@ -1475,7 +1475,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 199,
+      "attempt_count": 200,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1546,7 +1546,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 74,
+      "attempt_count": 75,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1624,7 +1624,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797611615.9772124,
-      "attempt_count": 67,
+      "attempt_count": 68,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1679,7 +1679,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797628753.4085348,
-      "attempt_count": 50,
+      "attempt_count": 51,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -1735,7 +1735,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797634527.558764,
-      "attempt_count": 43,
+      "attempt_count": 44,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1790,7 +1790,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797680752.491512,
-      "attempt_count": 13,
+      "attempt_count": 14,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -4623,7 +4623,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1083458,
+  "max_seen_video_id": 1083461,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -97078,13 +97078,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T18:52:59.006899+03:30",
-    "new_web_candidates": 2,
-    "new_instagram_candidates": 2,
+    "finished_at": "2026-12-19T15:31:54.776278+00:00",
+    "new_web_candidates": 3,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 2
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -97101,24 +97099,6 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 259,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 510,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 6,
-    "daily_uploads": {
-      "main": 6,
-      "short": 11,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797688907.649798,
@@ -129403,6 +129383,8 @@
   },
   "last_successful_run_slot": 998718,
   "footballi_recent_publications": {
+    "1083461": 1797694313.9890227,
+    "1083460": 1797694313.9890227,
     "1083458": 1797693715.5798333,
     "1083457": 1797693715.5798333,
     "1083456": 1797692491.1914804,
@@ -129500,41 +129482,120 @@
     "1083196": 1797615078.1206224,
     "1083193": 1797615078.1206224,
     "1083189": 1797613291.8388946,
-    "1083188": 1797613291.8388946,
-    "1083184": 1797613291.8388946,
-    "1083183": 1797613291.8388946
+    "1083188": 1797613291.8388946
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "445cacb83013dc92",
+        "fixture_id": "0f4ac94054cab8c9",
         "home_team": "صنعت نفت آبادان",
         "away_team": "ذوب آهن",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-19T18:51:27.207577+03:30",
+        "kickoff_at": "2026-12-19T19:01:25.207589+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-19T18:51:27.207577+03:30",
+        "fetched_at": "2026-12-19T19:01:25.207589+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "b26119c6a7bafb7b",
+        "fixture_id": "4a5a24941af75b1c",
         "home_team": "گل گهر سیرجان",
         "away_team": "پرسپولیس",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-19T18:51:27.207577+03:30",
+        "kickoff_at": "2026-12-19T19:01:25.207589+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-19T18:51:27.207577+03:30",
+        "fetched_at": "2026-12-19T19:01:25.207589+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-19T18:51:27.207577+03:30",
+    "fetched_at": "2026-12-19T19:01:25.207589+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1083461,
+      "published_at": 1797694030.0,
+      "discovered_at": 1797694314.2535295,
+      "url": "https://footballi.net/video/1083461/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86%DB%8C-%D8%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%B1%D8%B3%D8%B4-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86",
+      "title": "نشست خبری محمد ربیعی و تحریم خبرنگاران آبادانی ، بدون پرسش خبرنگاران",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,ذوب آهن,نشست خبری,محمد ربیعی,لیگ برتر ایران",
+      "source_editorial_description": "نشست خبری محمد ربیعی در پایان بازی با صنعت نفت، توسط خبرنگاران آبادانی تحریم شد",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/19/tus-74ad7a97-823f-4951-8bca-cb12eda359db.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/fVP1xU5sw1zi159FFmULtLgaF8gpkVKzWVaY8bFA.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083461/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86%DB%8C-%D8%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%B1%D8%B3%D8%B4-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86",
+      "source_published_at": 1797694030.0,
+      "source_first_seen_at": 1797694313.9890227,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797694314.2537081,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1083460,
+      "published_at": 1797693931.0,
+      "discovered_at": 1797694314.5144205,
+      "url": "https://footballi.net/video/1083460/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%A7-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86",
+      "title": "نشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,ذوب آهن,صنعت نفت آبادان,سیروس پورموسوی,نشست خبری",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/19/tus-11d7955c-0abe-40b1-ba86-e6d4233c20a1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/33YO7ssrO1aAHBg2vEzhIuYjded8CxkVtu1p48bt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083460/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%A7-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86",
+      "source_published_at": 1797693931.0,
+      "source_first_seen_at": 1797694313.9890227,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797694314.514587,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1083041,
+      "published_at": 1797694244.0,
+      "discovered_at": 1797694314.776146,
+      "url": "https://footballi.net/video/1083041/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%A8%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D9%87%D9%84%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D9%88%DA%86%D8%A7%D9%86-%D9%86%DA%98%D8%A7%D8%AF",
+      "title": "ماجرای انتخاب بین تیم ملی ایران و هلند برای قوچان نژاد",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | تیم ملی ایران,تیم ملی هلند,رضا قوچان‌نژاد,کارلوس کی روش",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/18/tus-0b215afc-a72e-45b1-bbbd-07d9ad0578a4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/m58wLpvVyMiCvTaUeKi7mCfu1P5Mgr1BKP7oxRdw.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1083041/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D8%A8%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D9%87%D9%84%D9%86%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D9%88%DA%86%D8%A7%D9%86-%D9%86%DA%98%D8%A7%D8%AF",
+      "source_published_at": 1797694244.0,
+      "source_first_seen_at": 1797694313.9890227,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797694314.7762573,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1083458,
       "published_at": 1797692770.0,
@@ -129618,7 +129679,7 @@
       "discovery_timestamp": 1797692492.3577425,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1083444,
@@ -163022,17 +163083,23 @@
         "card": "پیشنهاد انتشار\nماجرای دلخوری رضا قوچان نژاد از جواد نکونام در تیم ملی\nhttps://footballi.net/video/1083039/%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AF%D9%84%D8%AE%D9%88%D8%B1%DB%8C-%D8%B1%D8%B6%D8%A7-%D9%82%D9%88%DA%86%D8%A7%D9%86-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%AC%D9%88%D8%A7%D8%AF-%D9%86%DA%A9%D9%88%D9%86%D8%A7%D9%85-%D8%AF%D8%B1-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797691533.0\nویدیوی اصلی | 146 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2610,
         "decided_at": "2026-12-19T15:31:20.610754+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1083461": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "8a5eb581e5053b81684331e27ae6fbcb",
+        "generation": 1,
+        "sha256": "c125a30931de76d1ca75666533d970cb14f135a5d9193479c13797c5cd5d89e4",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nنشست خبری محمد ربیعی و تحریم خبرنگاران آبادانی ، بدون پرسش خبرنگاران\nhttps://footballi.net/video/1083461/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D8%AD%D9%85%D8%AF-%D8%B1%D8%A8%DB%8C%D8%B9%DB%8C-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86%DB%8C-%D8%8C-%D8%A8%D8%AF%D9%88%D9%86-%D9%BE%D8%B1%D8%B3%D8%B4-%D8%AE%D8%A8%D8%B1%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797694030.0\nویدیوی اصلی | 281 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797694280.6108415,
     "keyboard_codes": [
       "EEB1145CDCA9"
     ],
-    "receipts": {
-      "2612": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
