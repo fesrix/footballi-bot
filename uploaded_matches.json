@@ -97976,7 +97976,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T23:01:21.317083+00:00",
+    "finished_at": "2026-12-20T02:31:44.390921+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97997,6 +97997,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 263,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 521,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797715893.904556,
@@ -130993,65 +131011,68 @@
         "reviewed_at": 1797719502,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy0Ahql78CZIRWF7ix4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4d581898003b27ebf67f690c37c416c4580ded9bdb6858d45941cefb51cf385b",
+        "reviewed_at": 1797721309,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwtbVXvoF4Ue9zX-nt4AaABAg.Ae_7mRHnfrEAebvnOQB-_W": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "90079673a177f044a83d1f82e48c52601455fe4893546ce3362960cf34299a28",
+        "reviewed_at": 1797721310,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 394,
+      "read": 402,
       "write": 900,
       "moderation_write": 900
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 394,
+      "read_units": 402,
       "write_units": 900,
       "moderation_write_units": 900
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWsxVVVUVlBSRTAwVDFSak1rMUVRWE5OVkdNMVRucFplRTVFYXpSTmVtYzFUbnBaZDAxRGQybFdWMlExWWxoV1IxUnJiSFJpVjNjd1pXNVNjMkpVU205T1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RHUlZXazlUVnpGMFlrUlNObVJIZUhSTmJXY3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
-        "version": 3,
+        "version": 4,
         "days": {
           "2026-12-19": {
-            "conversation.model_criticism_keep": 35,
-            "conversation.model_no_reply_needed": 50,
-            "conversation.model_banter_keep": 44,
-            "conversation.model_delete": 13,
-            "nested.model_banter_keep": 7,
-            "other.removed": 14,
-            "conversation.model_reply": 13,
-            "conversation.insufficient_reply_quality": 13,
-            "nested.model_criticism_keep": 3,
-            "conversation.model_uncertain_keep": 4,
-            "result.model_banter_keep": 1,
-            "nested.model_no_reply_needed": 3,
-            "nested.model_reply": 1,
-            "nested.thread_reply_not_addressable": 1,
-            "nested.model_delete": 1
+            "conversation.model_criticism_keep": 1,
+            "nested.model_uncertain_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998733,
+  "last_successful_run_slot": 998734,
   "footballi_recent_publications": {
     "1083566": 1797721280.5357018,
     "1083561": 1797721280.5357018,
@@ -131214,7 +131235,9 @@
       "discovery_timestamp": 1797721281.3170576,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083536,
@@ -165386,14 +165409,17 @@
         "generation": 1,
         "sha256": "6c79c5252b800b92b608a85eeb50941cc4336e0428bbf7f68355e2483700974a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nعلی پروین: نمی‌دانم چرا تارتار را می‌کوبند!\nhttps://footballi.net/video/1083566/%D8%B9%D9%84%DB%8C-%D9%BE%D8%B1%D9%88%DB%8C%D9%86-%D9%86%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D9%85-%DA%86%D8%B1%D8%A7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%B1%D8%A7-%D9%85%DB%8C-%DA%A9%D9%88%D8%A8%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797721144.0\nویدیوی اصلی | 192 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nعلی پروین: نمی‌دانم چرا تارتار را می‌کوبند!\nhttps://footballi.net/video/1083566/%D8%B9%D9%84%DB%8C-%D9%BE%D8%B1%D9%88%DB%8C%D9%86-%D9%86%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D9%85-%DA%86%D8%B1%D8%A7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%B1%D8%A7-%D9%85%DB%8C-%DA%A9%D9%88%D8%A8%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797721144.0\nویدیوی اصلی | 192 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2685
       }
     },
     "updated_at": 1797715847.045648,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "7E2C40719600"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
