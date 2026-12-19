@@ -132,7 +132,7 @@ class Outcomes(unittest.TestCase):
             self.assertFalse(outcomes.observations(state, NOW)["first_three_days"])
 
     def test_comment_counts_are_not_quality_labels(self):
-        bucket = {"version": 2, "days": {NOW.date().isoformat(): {
+        bucket = {"version": ai_tasks.TASKS["comments"].version, "days": {NOW.date().isoformat(): {
             "coverage.sent": 1, "secret.sent": 9, "news.secret": 2, "result.ready": True},
             (NOW.date()-timedelta(days=14)).isoformat(): {"coverage.sent": 4}}}
         state = {"comment_manager": {"ai_counts": {"comments": bucket}}}

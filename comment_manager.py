@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from googleapiclient.errors import HttpError
 
 import comment_context as context
+from comment_prompt import DECISION_CODES
 from ai_tasks import TASKS, DecisionCounts
 from run_log import comment_lines
 
@@ -126,6 +127,18 @@ def _parse_ai_json(text: str, counts=None) -> dict:
     return _normalise_ai_decisions(parsed, counts)
 
 
+def _expand_decision(value):
+    """Only expand the exact v3 wire shape. No inferred action, defaults or remapping."""
+    if "decision" not in value:
+        return value  # Previous providers may still return the validated v2 shape.
+    if (set(value) != {"decision", "reply", "anchor", "fact_id", "tone"}
+            or value["decision"] not in DECISION_CODES):
+        return None
+    fields = dict(value)
+    fields["action"], fields["reason"] = fields.pop("decision").split(":")
+    return fields
+
+
 def _provider_decision_issue(value):
     """Return only privacy-safe reason codes, not any model content."""
     fields = {"action", "reason", "reply", "anchor", "fact_id", "tone"}
@@ -135,16 +148,26 @@ def _provider_decision_issue(value):
         return "schema_invalid"
     decision = validated_decision(value)
     if decision is None:
-        return "decision_invalid"
+        action = value["action"].strip().upper()
+        reason = value["reason"].strip().upper()
+        if action not in {"REPLY", "IGNORE", "DELETE"}:
+            return "unknown_action"
+        if reason not in VALID_REASONS:
+            return "unknown_reason"
+        if action != "REPLY" and value["reply"].strip():
+            return "unexpected_reply"
+        if len(value["reply"].strip()) > 300:
+            return "reply_too_long"
+        return "incompatible_reason"
     action, _, _ = decision
     if "tone" in value and value["tone"] not in {"LITERAL", "SARCASM", "BANTER", "UNCERTAIN"}:
         return "schema_invalid"
     if action != "REPLY" and (value.get("anchor") or value.get("fact_id")):
-        return "decision_invalid"
+        return "unexpected_evidence"
     if action in {"REPLY", "DELETE"} and set(value) != fields:
         return "schema_invalid"
     if action in {"REPLY", "DELETE"} and value["tone"] == "UNCERTAIN":
-        return "decision_invalid"
+        return "uncertain_action"
     return ""
 
 
@@ -195,15 +218,23 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
         missing = len(pending.keys() - parsed.keys())
         if missing:
             counts["index_missing_or_rejected"] += missing
-        for index, value in parsed.items():
+        for index, raw in parsed.items():
             if index not in pending:
                 counts["index_unknown_or_resolved"] += 1
+            elif (value := _expand_decision(raw)) is None:
+                counts["invalid_decision_code_or_shape"] += 1
             elif issue := _provider_decision_issue(value):
                 counts[issue] += 1
             else:
                 decisions[indices[index]] = value
                 del pending[index]
                 accepted += 1
+        # A complete batch of malformed rows signals a provider contract problem.
+        # Isolate that model for this run only. Keep good siblings and allow
+        # transient transport failures to recover on the next batch.
+        if not accepted and len(pending) >= 2 and parsed.keys() >= pending.keys():
+            unavailable.add(provider)
+            counts["contract_paused_for_run"] += 1
         if finish in ("MAX_TOKENS", "length"):
             counts["output_truncated"] += 1
         if pending:
@@ -212,11 +243,22 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
         if counts:
             print("[COMMENT-AI-DIAGNOSTICS]", provider, json.dumps(counts, sort_keys=True))
 
+    # Three existing attempts, shared 36s budget. Give the first two slow
+    # endpoints some headroom while reserving time for the last fallback.
+    batch_end = min(deadline - 5, time.monotonic() + 36)
+
+    def transport_error(provider, exc):
+        category = ("timeout" if isinstance(exc, requests.Timeout) else
+                    "connection_error" if isinstance(exc, requests.ConnectionError) else
+                    "response_error")
+        print("[COMMENT-AI-DIAGNOSTICS]", provider, json.dumps({category: 1, "unresolved": len(pending)}))
+
     def post(url, **kwargs):
-        remaining = deadline - time.monotonic() - 5
+        remaining = batch_end - time.monotonic()
         if remaining < 2:
+            print("[COMMENT-AI-DIAGNOSTICS] time_budget_exhausted: 1")
             return None
-        return requests.post(url, timeout=min(12, remaining / 2), **kwargs)
+        return requests.post(url, timeout=(min(3, remaining / 4), min(14, remaining * .75)), **kwargs)
 
     if gemini_key and "Gemini" not in unavailable:
         try:
@@ -234,18 +276,18 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
             if resp is not None:
                 if resp.status_code == 200:
                     candidates = resp.json().get("candidates") or []
-                    candidate = candidates[0] if candidates else {}
+                    candidate = candidates[0] if len(candidates) == 1 else {}
                     parts = (candidate.get("content") or {}).get("parts") or []
                     # Do not concatenate reasoning or unrelated response parts.
                     texts = [p["text"] for p in parts if isinstance(p, dict)
                              and not p.get("thought") and isinstance(p.get("text"), str)]
                     collect(texts[0] if len(texts) == 1 else "", "Gemini", candidate.get("finishReason"))
                 else:
-                    print(f"[COMMENTS] Gemini could not review this batch (HTTP {resp.status_code}). Trying the next available model.")
+                    print("[COMMENT-AI-DIAGNOSTICS] Gemini", json.dumps({"http_error": 1, "status": resp.status_code, "unresolved": len(pending)}))
                     if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
                         unavailable.add("Gemini")
         except Exception as exc:
-            print(f"[COMMENT-WARN] Gemini: {type(exc).__name__}")
+            transport_error("Gemini", exc)
 
     if arvan_key and "Arvan" not in unavailable and pending:
         if not arvan_base.startswith(PROTO):
@@ -278,17 +320,17 @@ def ai_evaluate_comments(comments_batch: list, deadline: float, unavailable: set
                     break
                 if resp.status_code == 200:
                     choices = resp.json().get("choices") or []
-                    choice = choices[0] if choices else {}
+                    choice = choices[0] if len(choices) == 1 else {}
                     collect((choice.get("message") or {}).get("content"), model_label, choice.get("finish_reason"))
                 else:
-                    print(f"[COMMENTS] {model_label} could not review the batch (HTTP {resp.status_code}).")
+                    print("[COMMENT-AI-DIAGNOSTICS]", model_label, json.dumps({"http_error": 1, "status": resp.status_code, "unresolved": len(pending)}))
                     if resp.status_code == 401:
                         unavailable.add("Arvan")
                         break
                     if resp.status_code in UNAVAILABLE_PROVIDER_STATUSES:
                         unavailable.add(model_label)
             except Exception as exc:
-                print(f"[COMMENTS] {model_label} did not return a usable response ({type(exc).__name__}).")
+                transport_error(model_label, exc)
 
     return decisions
 
@@ -612,11 +654,26 @@ class CommentReview:
                       for entry in self.queue.values())
         if waiting:
             print("[COMMENT-AI-DIAGNOSTICS] retry_not_due:", waiting)
-        for offset in range(0, min(len(eligible), batches * BATCH_SIZE), BATCH_SIZE):
+        # Retry failed decisions in smaller groups on their next due run.
+        # Keep the original number of batches per pass, and never re-draft
+        # successful decisions or shorten write/reconciliation backoff.
+        offset = 0
+        for _ in range(batches):
+            if offset >= len(eligible):
+                break
             if self.deadline - time.monotonic() < 20:
                 self.deferred.add("time")
                 break
-            cids = eligible[offset:offset + BATCH_SIZE]
+            if self.unavailable_ai and (
+                    ("Gemini" in self.unavailable_ai or not os.getenv("GEMINI_API_KEY", "").strip())
+                    and ("Arvan" in self.unavailable_ai or not os.getenv("ARVAN_API_KEY", "").strip()
+                         or all(f"Arvan {m}" in self.unavailable_ai for m in ARVAN_FALLBACK_MODELS))):
+                self.deferred.add("ai_unavailable")
+                break
+            first = self.queue[eligible[offset]]
+            size = BATCH_SIZE // 2 if first.get("error") == "ai_missing_or_invalid" else BATCH_SIZE
+            cids = eligible[offset:offset + size]
+            offset += size
             by_id = self.lookup_comments(cids)
             batch = []
             for cid in cids:
