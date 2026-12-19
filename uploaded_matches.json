@@ -97301,7 +97301,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T16:31:13.849049+00:00",
+    "finished_at": "2026-12-19T20:02:35.616019+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97331,7 +97331,25 @@
     },
     "end_screen_video_ids": [
       "t6eTI9WPYGQ"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 261,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 513,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 10,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
+    }
   },
   "last_short_upload_timestamp": 1797688907.649798,
   "learning": {
@@ -129639,12 +129657,28 @@
         "reviewed_at": 1797696448,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyE1Qy1vCxEN882ypR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "168f0f5a0b8ccd2b3560245af7b27fb5cbb89fc45660cf0551cb39067cafd3ae",
+        "reviewed_at": 1797697964,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwj5NBPrLUrui3Rw1R4AaABAg.Aea4vxCYK49AebFLwa9Ume": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6a079873898734c4658ff872ea1b595205b047c06a99c10bb97c338834bb251d",
+        "reviewed_at": 1797697965,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 223,
+      "read": 231,
       "write": 550,
       "moderation_write": 550
     },
@@ -129664,14 +129698,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 223,
+      "read_units": 231,
       "write_units": 550,
       "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVUxcWEzbE9WR3N4VDFSamVVOVVTWE5OVkdNMVRucEplVTlVU1RGUFZGVTFUbnBKTlUxcGQybFdWMlF6VTIxM01WTkVaelZPVXpGRldWaENSRlF6VGtOU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MySkVWa2xQUkdzeFRGVlNhR05GVGxCak1FcEhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxNlJUUk9hbU14VGtSbk0wNXFUWE5OVkdNMVRucEZlazFVWnpKT2VsVXdUMFJqTWsxNWQybFdWMlExWkZWd01sZFVXazVTTWpsNlZWYzFObUpxVWxKbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc01WTnVXbHBPYXpGSVlqTk9VbUp1Y0hWT1JrWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
@@ -129679,9 +129713,9 @@
           "2026-12-19": {
             "conversation.model_criticism_keep": 20,
             "conversation.model_no_reply_needed": 26,
-            "conversation.model_banter_keep": 18,
+            "conversation.model_banter_keep": 19,
             "conversation.model_delete": 7,
-            "nested.model_banter_keep": 4,
+            "nested.model_banter_keep": 5,
             "other.removed": 7,
             "conversation.model_reply": 9,
             "conversation.insufficient_reply_quality": 9,
@@ -129694,7 +129728,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998720,
+  "last_successful_run_slot": 998721,
   "footballi_recent_publications": {
     "1083476": 1797697872.5871997,
     "1083475": 1797697872.5871997,
@@ -163606,16 +163640,18 @@
         "generation": 1,
         "sha256": "1898bc6446f90fe1b32c5ddd65f2d541c0f0a152a85443d179a25e99c11e0c0a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nافتتاحیه مراسم فوتسال شبستری‌های مقیم تهران\nhttps://footballi.net/video/1083475/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%DB%8C%D9%87-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%B4%D8%A8%D8%B3%D8%AA%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D9%85%D9%82%DB%8C%D9%85-%D8%AA%D9%87%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797697507.0\nویدیوی اصلی | 304 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nافتتاحیه مراسم فوتسال شبستری‌های مقیم تهران\nhttps://footballi.net/video/1083475/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%DB%8C%D9%87-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%B4%D8%A8%D8%B3%D8%AA%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C-%D9%85%D9%82%DB%8C%D9%85-%D8%AA%D9%87%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797697507.0\nویدیوی اصلی | 304 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2637
       }
     },
     "updated_at": 1797697846.496327,
     "keyboard_codes": [
-      "067A32D64835"
+      "D61152BCE26D",
+      "9C6F1655BB38"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -165553,7 +165589,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 31
+      "classified_attempts": 32
     },
     "weekly": {
       "since": "2026-12-14",
@@ -165564,7 +165600,7 @@
       "mode": "auto",
       "date": "2026-12-19",
       "status": "ready",
-      "scanned": 463,
+      "scanned": 464,
       "unclassified": 9,
       "ambiguous": 69,
       "ambiguous_examples": [
@@ -165580,7 +165616,7 @@
       "proposed": [
         {
           "title": "باشگاه صنعت نفت",
-          "videos": 11,
+          "videos": 12,
           "required": 0,
           "reason": "managed_by_archive",
           "demand_signals": 3,
@@ -171433,6 +171469,19 @@
           ],
           "topic": "other"
         }
+      },
+      "t6eTI9WPYGQ": {
+        "title": "صبحت های بازیکنان صنعت نفت بعد از تساوی برابر ذوب آهن",
+        "published_at": "2026-12-19T16:32:11Z",
+        "generation": 3,
+        "signature": "be58976b799a3ebfcd3b573b65e77445773aa49bd5aef4f8b011629a8eefd70d",
+        "checked_day": "2026-12-19",
+        "classification": {
+          "clubs": [
+            "صنعت نفت"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -171883,8 +171932,8 @@
   "new_upload_playlists": {
     "xzPJ1Ldpado": {
       "evidence": "نشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن",
-      "attempts": 1,
-      "retry_at": 1797697943
+      "attempts": 2,
+      "retry_at": 1797699773
     }
   }
 }
