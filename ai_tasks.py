@@ -38,14 +38,16 @@ TASKS = MappingProxyType({
     "playlists": Task("playlists", 1, PLAYLISTS_PROMPT),
     "curator": Task("curator", 1, CURATOR_PROMPT),
     "comments": Task(
-        "comments", 3, COMMENT_PROMPT,
+        "comments", 4, COMMENT_PROMPT,
         frozenset("tactics coverage reporting_feedback reporting_fact unverified_detail "
                   "disclosure news result conversation nested".split()),
         frozenset("model_reply model_delete model_engage model_criticism_keep model_uncertain_keep "
                   "model_banter_keep model_no_reply_needed invalid_or_missing local_recovery "
                   "no_matching_evidence insufficient_reply_quality thread_reply_not_addressable "
                   "repeated_batch_reply ready sent reconciled removed duplicate stale "
-                  "write_retry unavailable edited".split()),
+                  "draft_tone draft_missing_text draft_length draft_new_club draft_mechanism draft_risk "
+                  "draft_filler draft_club_only draft_fact draft_echo_or_identity draft_missing_anchor draft_anchor_mismatch "
+                  "draft_reporting_scope draft_unexpected_fact write_retry unavailable edited".split()),
     ),
 })
 

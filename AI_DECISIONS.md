@@ -136,3 +136,19 @@ A reviewer should reproduce any signal on a disjoint later set of matched
 release days before considering a separately authorized experiment. Do not
 pool overlapping snapshots. Real prompt-quality comparisons would require
 separately approved labels bound to the task, revision and decision time.
+
+## Reviewing comments.v4
+
+The provider contract stays at the v3 wire shape. Use the v4 histogram for
+new review events only. The active histogram rotates on the first new count,
+without reopening old comments. For each insufficient_reply_quality event,
+one draft_* counter records the first failing check. These overlap, so do
+not add them together. A missing or mismatched anchor concerns the exact
+shared words. A blocked mechanism or reporting scope means the relevant
+specialized gate did not accept the draft. A provider outage, missing fact,
+nested thread, batch duplicate and unconfirmed write remain separate stages.
+
+Compare valid model_reply proposals with ready and sent by intent. Review
+whether missing anchors decrease alongside unchanged safety on held-out
+criticism, irony and missing-fact examples. Never treat more posts as proof
+of quality. No draft regeneration request or new provider is used.

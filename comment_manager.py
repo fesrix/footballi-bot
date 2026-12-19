@@ -373,7 +373,7 @@ def validated_decision(value):
     return None
 
 
-def grounded_reply(decision, comment, used_replies=()):
+def grounded_reply(decision, comment, used_replies=(), *, counts=None):
     if not comment["can_reply"]:
         return "", "thread_reply_not_addressable"
     intent = context.intent_of(comment["text"])
@@ -395,10 +395,16 @@ def grounded_reply(decision, comment, used_replies=()):
         )
         if reply:
             return reply, decision["reason"].strip().upper()
-        return "", "insufficient_reply_quality"
-    if not fact_id and context.conversational_reply(
-            comment["text"], decision["reply"], decision.get("anchor"), decision.get("tone")):
-        return decision["reply"].strip(), decision["reason"].strip().upper()
+        issue = "draft_reporting_scope"
+    elif fact_id:
+        issue = "draft_unexpected_fact"
+    else:
+        issue = context.draft_issue(
+            comment["text"], decision["reply"], decision.get("anchor"), decision.get("tone"))
+        if not issue:
+            return decision["reply"].strip(), decision["reason"].strip().upper()
+    if counts is not None:
+        counts.count(issue, intent)
     return "", "insufficient_reply_quality"
 
 
@@ -736,7 +742,7 @@ class CommentReview:
                     if action == "DELETE":
                         action, reason = "IGNORE", self.records[cid]["reason"]
                 if action == "REPLY":
-                    reply, reason = grounded_reply(decisions[str(index)], comment, batch_replies)
+                    reply, reason = grounded_reply(decisions[str(index)], comment, batch_replies, counts=self.counts)
                     if not reply:
                         self.counts.count(reason, intent)
                         action = "IGNORE"

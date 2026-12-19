@@ -112,3 +112,56 @@ class ContractTests(unittest.TestCase):
         self.assertEqual(len(state["comment_manager"]["queue"]), 12)
         self.assertEqual(state["comment_manager"]["last_run"]["ai_retries"], 8)
         self.assertFalse(yt.insert_calls)
+
+    def test_eight_valid_fallback_drafts_are_independently_checked(self):
+        # Recreate the provider sequence, not the unknown historic draft texts.
+        cases = [
+            ("توپ دوم رو چطور جمع کنیم؟", "اگه هافبک نزدیک باشه، توپ دوم راحت‌تر جمع می‌شه.", "توپ دوم", ""),
+            ("چرا تعویض دیرهنگام ریسکه؟", "تعویض دیرهنگام می‌تونه فرصت هماهنگی رو کم کنه.", "«تعویض»", ""),
+            ("ارسال زمینی بهتر نیست؟", "ارسال زمینی می‌تونه مفید باشه.", "سانتر", "draft_anchor_mismatch"),
+            ("چطور وینگر آزاد می‌شه؟", "وقتی وینگر عرض بده، فضا باز می‌شه.", "", "draft_missing_anchor"),
+            ("داوری جای بحث داره", "سر داوری می‌شه نظرهای مختلفی داشت.", "داوری", "draft_filler"),
+            ("چه شوت عالی فقط باز هم نزد!", "آره، شوت عالی بود.", "شوت", "draft_tone"),
+            ("تعویض دیر بود", "تعویض دقیقه ۷۰ بود.", "تعویض", "draft_fact"),
+            ("به نظرم استقلال تو حمله مشکل داره", "استقلال هوادارای زیادی داره.", "استقلال", "draft_club_only"),
+        ]
+        yt, state, calls = YouTube(len(cases)), {}, []
+        for index, (text, *_) in enumerate(cases):
+            yt.top[str(index)]["snippet"]["textDisplay"] = text
+
+        def post(url, **kw):
+            items = payload(kw)
+            calls.append([item["index"] for item in items])
+            self.assertEqual([i["intent"] for i in items], ["conversation"] * 8)
+            if len(calls) == 1:
+                return SimpleNamespace(status_code=503)
+            self.assertEqual(kw["json"]["model"], "GPT-4o-mini")
+            self.assertEqual(kw["json"]["max_completion_tokens"], 2048)
+            return response(json.dumps({i["index"]: row("REPLY:ENGAGE", draft, anchor)
+                                        for i, (_, draft, anchor, _) in zip(items, cases)}))
+
+        # These are distinct top-level threads, each with no previous reply.
+        with patch.object(cm.CommentReview, "list_replies", return_value={"items": []}):
+            log = self.run_worker(yt, state, post)
+        self.assertEqual(calls, [calls[0], calls[0]])
+        self.assertIn('"conversation.model_reply": 8', log)
+        self.assertIn('"conversation.insufficient_reply_quality": 6', log)
+        self.assertIn('"conversation.ready": 2', log)
+        for text, draft, _, reason in cases:
+            if reason:
+                self.assertIn(f'"conversation.{reason}": 1', log)
+            self.assertNotIn(text, log)
+            self.assertNotIn(draft, log)
+        self.assertIn('"conversation.sent": 2', log)
+        self.assertEqual([r["snippet"]["textDisplay"] for r in yt.replies], [cases[0][1], cases[1][1]])
+
+    def test_compounds_require_complete_words_and_no_claims(self):
+        for text, draft, anchor, ok in (
+            ("ضربه‌ایستگاهی چطور بهتر می‌شه؟", "اگه دیوار جا بده، ضربه ایستگاهی خطرناک‌تر می‌شه.", "ضربه‌ایستگاهی", True),
+            ("چرا ارسال بلند؟", "ارسال بلندتر می‌تونه مفید باشه.", "ارسال بلند", False),
+            ("چرا ارسال بلند؟", "ارسال بلند باعث گل شد.", "ارسال بلند", False),
+            ("سانتر خوب بود", "سانتر خوب بود", "«سانتر»", False),
+            ("دفاع چطور بهتر می‌شه؟", "دفاع امروز عالی بود.", "«دفاع»", False),
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(cm.context.conversational_reply(text, draft, anchor, "LITERAL"), ok)
