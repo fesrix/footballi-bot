@@ -78,7 +78,7 @@ def metrics_for(row, video, meta, through):
     return values
 
 
-def observations(state, now):
+def observations(state, now, *, guidance=None):
     """Each source, file and upload counts at most once. Never append on rerun."""
     items = mapping(mapping(state.get("telegram_review")).get("items"))
     metadata = mapping(state.get("published_metadata"))
@@ -119,6 +119,8 @@ def observations(state, now):
             continue
         video = card.get("video_id")
         if status == "approved" and not video and not sources[source]:
+            if guidance is not None:
+                guidance.approved(source, card)
             editorial["approved_only"] += 1
             continue
         if status != "published" or not isinstance(video, str) or not VIDEO.fullmatch(video) or uploads[video] != 1:
@@ -133,6 +135,8 @@ def observations(state, now):
                 or not isinstance(meta.get("source_url"), str) or source_key(meta["source_url"]) != source):
             excluded["publication_mismatch"] += 1
             continue
+        if guidance is not None:
+            guidance.approved(source, card)
         editorial["approved_and_published"] += 1
         values = metrics_for(mapping(videos.get(video)), video, meta, through) if through else None
         if values is None:
@@ -142,6 +146,8 @@ def observations(state, now):
         fields = tuple(meta.get(k) for k in ("packaging_experiment", "packaging_arm",
                                              "packaging_prompt_version", "packaging_outcome"))
         if all(v is None or isinstance(v, str) for v in fields) and fields in COHORTS:
+            if guidance is not None:
+                guidance.observe(source, meta, videos[video], values, through)
             cohorts[f"{pilot.PILOT_VERSION}.{fields[2]}.{COHORTS[fields]}.{fmt}"].append(values)
 
     summary = {}

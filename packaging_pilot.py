@@ -133,6 +133,10 @@ def assignment(source_id, *, is_short, priority_class, route, today):
         return None
     if not start <= today < start + timedelta(weeks=8):
         return None
+    return stable_arm(source_id)
+
+
+def stable_arm(source_id):
     digest = hashlib.sha256(f"{PILOT_VERSION}:{source_id}".encode()).digest()
     return "treatment" if digest[0] % 2 else "control"
 

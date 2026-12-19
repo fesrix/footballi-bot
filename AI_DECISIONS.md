@@ -103,3 +103,36 @@ compare requests per resolved comment as well as retries. No price ranking is
 inferred from model names. The revision starts new aggregate stage counters.
 Provider errors and unresolved counts overlap across attempts. Do not add them
 to terminal dispositions or interpret sent counts as quality labels.
+
+## Controlled review, revision 1
+
+Run `python -B outcome_guidance.py` from a trusted offline checkout. Record
+the revision and report date for review. The command reads the current
+uploaded_matches.json snapshot, prints aggregates and has no production consumer.
+It does not load a model, submit examples, or update learning preferences.
+
+* Private Telegram file decisions expire after 90 days. An exact title override
+  is counted separately on the verified approval. The saved title lacks an
+  independent correction time and prompt revision, so even five overrides
+  cannot rate the current prompt. Declines are dispositions only.
+* For the historical packaging pilot, require a unique verified approval,
+  file, publication and official source join, a matching deterministic arm,
+  a fresh closed analytics period on both snapshot and row, and complete
+  first-three-Pacific-day metrics with positive exposure. Keep source fallbacks
+  in their assigned treatment. Recorded versions identify the assignment,
+  not proof of model execution. No comparison across experiments or routes.
+* Compare medians within each Pacific release day and duration band (under 5,
+  5 to under 15, or 15+ minutes). Require at least five days with both arms
+  in that band. Only unanimous direction on views and average percentage
+  viewed merits an independent replication check. A single mixed day or tie
+  abstains. This exploratory screen cannot adjust for audience, release hour,
+  topic, missing outcomes or changes to production during a pilot. Never
+  label a video wrong from performance or use the report to switch policy.
+* Current-version comment stage counters expire after 14 UTC days. Provider
+  errors are only in runtime diagnostics. Unknown error counts remain null.
+  Stage counts cannot reconstruct unique reviews or quality labels.
+
+A reviewer should reproduce any signal on a disjoint later set of matched
+release days before considering a separately authorized experiment. Do not
+pool overlapping snapshots. Real prompt-quality comparisons would require
+separately approved labels bound to the task, revision and decision time.
