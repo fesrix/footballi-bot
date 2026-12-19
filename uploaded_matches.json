@@ -97078,7 +97078,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T14:31:33.472966+00:00",
+    "finished_at": "2026-12-19T18:02:07.143721+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97099,6 +97099,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 258,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 510,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 6,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797688907.649798,
@@ -129207,20 +129225,76 @@
         "reviewed_at": 1797688935,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz4YpRw6_KyaeMl7Ax4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "a753e2d129cb3c27efd833e0bf34c25c09180ba9bde27278f69539699982ef51",
+        "reviewed_at": 1797690733,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyU0Qz1LZuO3W_m9LN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "93228e202cac111dce7fe3d636b5071cef58278afd2ccac8915996681726a5c0",
+        "reviewed_at": 1797690733,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwIFU8rxvWjm69gw914AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ccdc08d7027accbc20b8d8a85861162cc244e3729f501ed40b2c2ea2ace7b8e0",
+        "reviewed_at": 1797690733,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx9pzae9pFjK7GNj4x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "118688efb0c5f7a2b93117f95d47e4f03fd7da22f3577c52eef1b5efb58ab5b8",
+        "reviewed_at": 1797690733,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwkMboTV9Tm332bvOR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2d332b22b78d1d7cb4b233d76e9c14bc61529b8f77bb5d3c64f18b93f541760b",
+        "reviewed_at": 1797690733,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzXy_hNy6HSZiIKnpp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ad093e40337600bc256414cb307f49b594650e20f14ad07dfd1279cd11e184e4",
+        "reviewed_at": 1797690733,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz8YPbOW_OBfIQwMNN4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "1ff33bf121e561f481e4667e1e096bd708d5dc4f6961b29c224d101fc38bd940",
+        "reviewed_at": 1797690735,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 156,
-      "write": 400,
-      "moderation_write": 400
+      "read": 165,
+      "write": 450,
+      "moderation_write": 450
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 1,
       "errors": 0,
@@ -129232,25 +129306,25 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 156,
-      "write_units": 400,
-      "moderation_write_units": 400
+      "read_units": 165,
+      "write_units": 450,
+      "moderation_write_units": 450
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5VWF6Rk5WRUV5VG5wSk5FMTZWWE5OVkdNMVRtcHJOVTlVVlhoTlJGa3pUV3BuZWs1VGQybFdWMlEyVmtkR1QwMVliRXBrTWs0MFlsZGtVMWt3ZDNoWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZWbFZOSGhsVld3eldUTm9kRm94U21wVVJFWmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU5RVNYaE9SRVV6VG5wUmVVNTZaM05OVkdNMVRtcG5ORTFxUlRCTlZHTXpUa1JKTTA5RGQybFdWMlEwVlVWMGFVMXBNWGxTUkdSM1ZraG5lazV1U25oV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VWTXlTWGxNV0VwRlRqTkNWV1ZFVFRKamJrWlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
             "conversation.model_criticism_keep": 16,
-            "conversation.model_no_reply_needed": 14,
-            "conversation.model_banter_keep": 13,
-            "conversation.model_delete": 4,
+            "conversation.model_no_reply_needed": 17,
+            "conversation.model_banter_keep": 16,
+            "conversation.model_delete": 5,
             "nested.model_banter_keep": 4,
-            "other.removed": 4,
+            "other.removed": 5,
             "conversation.model_reply": 9,
             "conversation.insufficient_reply_quality": 9,
             "nested.model_criticism_keep": 2,
@@ -129261,7 +129335,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998716,
+  "last_successful_run_slot": 998717,
   "footballi_recent_publications": {
     "1083444": 1797690688.674841,
     "1083443": 1797690688.674841,
@@ -162782,14 +162856,17 @@
         "generation": 1,
         "sha256": "e85a37e333d6dcaeb447a74662f634f4cf20650c30c0684b6e690765bf07f6ee",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nخاطره قوچان نژاد از اولین روزهای ورود به تیم ملی ایران\nhttps://footballi.net/video/1083036/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D9%82%D9%88%DA%86%D8%A7%D9%86-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797689157.0\nویدیوی اصلی | 291 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nخاطره قوچان نژاد از اولین روزهای ورود به تیم ملی ایران\nhttps://footballi.net/video/1083036/%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D9%82%D9%88%DA%86%D8%A7%D9%86-%D9%86%DA%98%D8%A7%D8%AF-%D8%A7%D8%B2-%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797689157.0\nویدیوی اصلی | 291 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2606
       }
     },
     "updated_at": 1797688858.2324204,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E8625201B335"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
