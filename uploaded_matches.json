@@ -97018,7 +97018,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T13:31:32.677618+00:00",
+    "finished_at": "2026-12-19T17:02:38.848897+03:30",
     "new_web_candidates": 12,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97039,6 +97039,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 255,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 505,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 6,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797680880.048847,
@@ -129083,20 +129101,36 @@
         "reviewed_at": 1797685355,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugzby09gecCI4mYX-e94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "28c68eb86dc09288adbcb001e7895e6d98e344e41dcb3033dbe951105fe801fe",
+        "reviewed_at": 1797687164,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyL5Z-9M3xk1qVGPkh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4ab0e380a5056e35ab7ebb26be085fadf3649c2e589708e174e19d1a79c9cfe6",
+        "reviewed_at": 1797687164,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 139,
+      "read": 147,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -129108,22 +129142,22 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 139,
+      "read_units": 147,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVUxRVl6Rk5WR3Q0VG5wTk5FMTZUWE5OVkdNMVRucEpkMDU2VlhoUFZFVXpUWHBuZWsxNWQybFdWMlF6WkZkMFYySjZWbkJWZWtaaFlXMU9RbUpIT1ZkV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa01XRXhXblpPVjJ4VVRWWndjVmt3Um5OaU1WcFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxcVNYZE5hazB3VFVSQmQwNVVRWE5OVkdNMVRucEZlVTFxUVhsTmVsRjNUVVJCTVUxRGQybFdWMlF6WlcxR1VsZFhTWGhqZWtaUVRXeHdXbGg2VFRWVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa05sbFdSbHBaYWtaNlRWVTRlVmRzYkdaTmVteFBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
             "conversation.model_criticism_keep": 14,
-            "conversation.model_no_reply_needed": 12,
-            "conversation.model_banter_keep": 11,
+            "conversation.model_no_reply_needed": 13,
+            "conversation.model_banter_keep": 12,
             "conversation.model_delete": 3,
             "nested.model_banter_keep": 3,
             "other.removed": 3,
@@ -129137,7 +129171,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998714,
+  "last_successful_run_slot": 998715,
   "footballi_recent_publications": {
     "1083423": 1797687087.3253877,
     "1083422": 1797687087.3253877,
@@ -162487,17 +162521,20 @@
         "generation": 1,
         "sha256": "4c7919db87d4e4fafe1f73497ba786989bce4358012803bf5b73dcef0cf4b676",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمسیر رسیدن مهدی مهدوی کیا به تیم ملی از زبان خودش\nhttps://footballi.net/video/1083033/%D9%85%D8%B3%DB%8C%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86-%D9%85%D9%87%D8%AF%DB%8C-%D9%85%D9%87%D8%AF%D9%88%DB%8C-%DA%A9%DB%8C%D8%A7-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797686426.0\nویدیوی اصلی | 233 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمسیر رسیدن مهدی مهدوی کیا به تیم ملی از زبان خودش\nhttps://footballi.net/video/1083033/%D9%85%D8%B3%DB%8C%D8%B1-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86-%D9%85%D9%87%D8%AF%DB%8C-%D9%85%D9%87%D8%AF%D9%88%DB%8C-%DA%A9%DB%8C%D8%A7-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AE%D9%88%D8%AF%D8%B4\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797686426.0\nویدیوی اصلی | 233 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2595
       }
     },
     "updated_at": 1797684165.4501865,
     "keyboard_codes": [
+      "FEDE43B32C65",
+      "757D2096F896",
       "AE7EEC5A0917",
       "63138F61E2A4"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
