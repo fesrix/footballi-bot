@@ -96407,7 +96407,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سعید مهری: قدردان هواداران استقلال هستم",
       "priority_summary": false,
@@ -96473,7 +96473,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T08:01:45.265629+00:00",
+    "finished_at": "2026-12-19T11:32:20.743940+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -96507,6 +96507,14 @@
         "quality_or_format_rejected": 492,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 5,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797663883.843251,
@@ -96727,7 +96735,17 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgxcFtIvmu4OTL7W_wR4AaABAg": {
+        "parent": "UgxcFtIvmu4OTL7W_wR4AaABAg",
+        "video": "CKS0KJKPFPY",
+        "hash": "e65551ff230ab19ce657960d1605915a8360d4e80eff2b2d0ced2c801452625b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797668570.216024
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -127850,39 +127868,113 @@
         "reply_id": "UgxhoK1jePrzveozBYx4AaABAg.AeaI_335cT6AeaJ0dnqP9Z",
         "video": "EEV_bPLmCqI",
         "reply_basis": "conversation"
+      },
+      "UgzcjPKMCj_vVfoGohh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6c321e9d7c84486084bb8815a0ff675364a1687099afd1e9e4aa03acf78e8c90",
+        "reviewed_at": 1797667369,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwT2DOQqf3ePkdtbgR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8a3f3f57c99d44d088b20d06c56c93c64424d088d41f820b084aa09dc2ac147e",
+        "reviewed_at": 1797667370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzo1KY54E96REEMEtN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "829b655c86389d171ac537396841955650a6dd5cfcbc39a5a0d1d5003fd42c4d",
+        "reviewed_at": 1797667370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy2hKhPMFaENbwbo594AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c0640644baedc8b64939a15c8b72ed46ceaa7f372fdc8ddacb7befd1ac7aa0d0",
+        "reviewed_at": 1797667370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxNbvOCe-BPUBr86qR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "09e818d22b8f0b2463e75de3d8d61ef5209ebb3edd04bb1c53cb6de9bdb37ba0",
+        "reviewed_at": 1797667370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwXIiyv-pXtvM-D_2R4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a93513d97a69cc00dd72b2fda81a7751f02e27390e2d8773052bc8c062346632",
+        "reviewed_at": 1797667370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwFacaWzXCaDD-ehWN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ac19492fde49ed7af09fd2d9bb96ce90457bdef25fae658c8ab83c33469e4c47",
+        "reviewed_at": 1797667370,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwj5NBPrLUrui3Rw1R4AaABAg.Aea4vxCYK49AeaJXjZN7Z_": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3887ba56c85649d5311fc1ad0613a8842a12c34a81be49294f06af0a7aeadc80",
+        "reviewed_at": 1797667372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwtbVXvoF4Ue9zX-nt4AaABAg.Ae_7mRHnfrEAeaM6YBfwHD": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "50fc19e7ffd1ae2710e324f8deb8049700cc90a3be80819c72eb594e2d76d3a1",
+        "reviewed_at": 1797667372,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-18",
-      "read": 557,
-      "write": 1600,
-      "moderation_write": 1500
+      "date": "2026-12-19",
+      "read": 10,
+      "write": 0,
+      "moderation_write": 0
     },
     "last_run": {
-      "discovered": 9,
+      "discovered": 10,
       "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
-      "replied": 1,
+      "reviewed_no_reply": 9,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 1,
+      "ai_retries": 1,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 1,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 557,
-      "write_units": 1600,
-      "moderation_write_units": 1500
+      "read_units": 10,
+      "write_units": 0,
+      "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1RVp6VlBWRmswVDFSak1VMUVXWE5OVkdNMVRtcFZNRTlFYXpWT2FtYzFUbnBWZDA1cGQybFdWMlEwVld0T2JXTkhVbnBPTVVKUFZWaEplV05HYkhCYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1UxRXlXbmRhU0UwelZVVTFVbU5xU25kWFYyeHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVozaE9WRmswVFhwRmVVNXFZM05OVkdNMVRtcFJlRTlFUlRGT2FtZDZUVlJKTWs1NWQybFdWMlF6VTBkWk1WbFZjM1JPYTFFMVRWaGtiV0pxUWpCYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1NWcHFWbWhUZVRBeVVrUnJlR1F5V25WTlNGSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 2,
@@ -127904,28 +127996,29 @@
             "nested.model_criticism_keep": 1
           },
           "2026-12-19": {
-            "conversation.model_no_reply_needed": 28,
+            "conversation.model_no_reply_needed": 31,
             "conversation.model_banter_keep": 17,
             "conversation.model_reply": 4,
             "conversation.ready": 2,
             "conversation.model_delete": 7,
-            "conversation.model_criticism_keep": 18,
-            "nested.model_banter_keep": 3,
+            "conversation.model_criticism_keep": 22,
+            "nested.model_banter_keep": 4,
             "conversation.sent": 2,
             "other.removed": 13,
             "result.model_no_reply_needed": 1,
             "conversation.insufficient_reply_quality": 2,
-            "nested.model_no_reply_needed": 8,
+            "nested.model_no_reply_needed": 9,
             "nested.model_delete": 6,
             "nested.model_criticism_keep": 4,
             "nested.model_uncertain_keep": 3,
-            "conversation.model_uncertain_keep": 1
+            "conversation.model_uncertain_keep": 1,
+            "conversation.invalid_or_missing": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998703,
+  "last_successful_run_slot": 998704,
   "footballi_recent_publications": {
     "1083313": 1797656486.916932,
     "1083312": 1797654690.6783922,
@@ -162540,6 +162633,18 @@
           ]
         },
         {
+          "title": "مصاحبه‌های فوتبال ایران | Shorts",
+          "videos": 4,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 2,
+          "examples": [
+            "5A8yyByGDhc",
+            "N8Vk-1c2Vic",
+            "OawsusTUJ_0"
+          ]
+        },
+        {
           "title": "باشگاه ذوب آهن",
           "videos": 4,
           "required": 0,
@@ -162608,18 +162713,6 @@
             "48Pn7rcatgw",
             "HwOKDxYAWtQ",
             "b7Ob44QjsiU"
-          ]
-        },
-        {
-          "title": "باشگاه گل گهر",
-          "videos": 5,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "DgUAHIJ9KOY",
-            "JJmdPL-P7A0",
-            "JKMJ4pGl8n4"
           ]
         }
       ],
@@ -168723,15 +168816,6 @@
     }
   },
   "instagram_cover_pending": {
-    "Bz6feJWSEwc": {
-      "source_id": "instagram:DhG80NbtmxM",
-      "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/965738917_4422259304585485_8945255826074368965_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NTE5NTk4NTEyMDc1MDY2ODE2NjA5NDg3ODE5MDYwMzA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=PE_JAPrlGGQQ7kNvwHH-u3C&_nc_oc=Adocw6gwtLfr6k_NJ_Bv89V08q3TKPFwnEac4uYEV91lSaRvvvzuX-LwdOgvhXQiNaLJfD8MK5iNOBMViAPOhbJU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=ZPa0aPDinL3JbHAHpK5yig&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQV5sxsFY4MIkuK9AFsbsf_JwgnyHB-C64adYsev5zO7ww&oe=6B2C178D",
-      "sha256": "f93984c9ce0e8a8dc0412b606f5fe7cf657dadc1a7ed5c19aa7250af199c4eab",
-      "created_at": 1797663875.1981773,
-      "checks": 3,
-      "next_check": 1797668535.753401,
-      "sending": true
-    },
     "cdpDmBGXNk4": {
       "source_id": "instagram:DhG9oJVNl5u",
       "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958152262_1202536725781056_7163588291471832888_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTE5OTU1NDEyOTUxODE5MDMxNjI4OTcyNTczODk1NzQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=B27zq3aZ1M8Q7kNvwGaqFXZ&_nc_oc=AdrhljvgMuBwAbJpqWHJkjbHEbt1R2Gtocgdzefg7qRkTrkVL-O7kLA626U5OR6sFMw&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Rbu1DIybEL-aY9adJbhAXw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWWLktYXd2wPPyq7ip3OWourE_k37nx2x7Fbi9sv2JF1A&oe=6B2BF6EB",
