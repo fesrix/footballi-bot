@@ -97669,7 +97669,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "تارتار: از این به بعد به بازیکنان می‌گویم",
       "priority_summary": false,
@@ -97735,7 +97735,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T18:31:52.534760+00:00",
+    "finished_at": "2026-12-19T22:02:16.563739+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97766,6 +97766,14 @@
         "quality_or_format_rejected": 519,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 13,
+      "short": 15,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797702264.63635,
@@ -130266,50 +130274,106 @@
         "reviewed_at": 1797703319,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy8FZJUZcpLOI_TMY54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "481a9f9d7653c76f1c7bf17b83d9bcc9da1f804f2eac472f666b651712ed9ae8",
+        "reviewed_at": 1797705140,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzqchEDXyMQW7aXoRN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5be5c677eaca9adb6e7d7f2eddacce6269a1ad471da4010f9883446b1a6a583d",
+        "reviewed_at": 1797705140,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwy2s0V1yM6-602SCN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "fbd8dde79bca386c2a5bf0bfd67c6d6d4145cca7c35efa1c87f6842443e3d0bf",
+        "reviewed_at": 1797705140,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxh_qv7Pk47wQY_-lt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "aa5102ddce026078c88cb8e678bb45d3679c41c15aa65cf3a701e14ea1bba15d",
+        "reviewed_at": 1797705141,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyaZt1mgFXjCx6lW_N4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "786b9902f69975dc776cbb197cc5ce45e9a511af4fb5be84fe1559dfd898159f",
+        "reviewed_at": 1797705141,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyTTi6ZV0QttRCxlbd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "272f7797af2b402254e2d82f17c940a968500be47bae6f03fb986b5a51b24f0b",
+        "reviewed_at": 1797705141,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxmqXsNKx-EhwQdqUl4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "6bbf2ad7d974ba25c2a633855ec7a89f0b6e6451e9918d1ebbb1eafb72caa53b",
+        "reviewed_at": 1797705142,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 294,
-      "write": 700,
-      "moderation_write": 700
+      "read": 301,
+      "write": 750,
+      "moderation_write": 750
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 294,
-      "write_units": 700,
-      "moderation_write_units": 700
+      "read_units": 301,
+      "write_units": 750,
+      "moderation_write_units": 750
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUU1RVl6Tk5lbEV5VG5wamVVNVVWWE5OVkdNMVRrUlJNRTU2WTNwT1JGa3pUbnBKTVU1VGQybFdWMlExVjFWc1dHTkhlSFJaVlVVMVpVVmtZV0l4UlRGUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1dsTldaSGRpUnpGb1VWUnNORkl4Y0haVlZGVTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
-            "conversation.model_criticism_keep": 22,
-            "conversation.model_no_reply_needed": 32,
-            "conversation.model_banter_keep": 25,
-            "conversation.model_delete": 9,
+            "conversation.model_criticism_keep": 24,
+            "conversation.model_no_reply_needed": 33,
+            "conversation.model_banter_keep": 28,
+            "conversation.model_delete": 10,
             "nested.model_banter_keep": 5,
-            "other.removed": 10,
+            "other.removed": 11,
             "conversation.model_reply": 11,
             "conversation.insufficient_reply_quality": 11,
             "nested.model_criticism_keep": 3,
@@ -130324,7 +130388,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998724,
+  "last_successful_run_slot": 998725,
   "footballi_recent_publications": {
     "1083510": 1797705111.3186984,
     "1083509": 1797705111.3186984,
@@ -172882,15 +172946,6 @@
     }
   },
   "instagram_cover_pending": {
-    "QnqEajmY_bI": {
-      "source_id": "instagram:DhI3vuyN-fx",
-      "url": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/958760988_2336904337145539_6089359632431291105_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTczNjYzNzA1NTI5NzUyMTE4MTM4NTIyNDMwNDQ4NzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=Sko_doTMWBUQ7kNvwG-Bj6H&_nc_oc=Adqty4Bvislo10tu-XqBgOFEdoUcnivsd9lc9eybGuTnSM_6U0zT_VnL2rdmE2mx691fDBtTR9S_OTqtoyWKV_eZ&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=5g4m52IkDn9m-hHRzDmi0A&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUXVwg9DfRJU16bdCeobEUB4bJv9yos0ZMfoGHVYccl8g&oe=6B2C9A1D",
-      "sha256": "2fcffa3b25f2560e8168de8eb7b066104e069fa6c81c173b65985754f6155499",
-      "created_at": 1797702257.2420702,
-      "checks": 2,
-      "next_check": 1797706331.964767,
-      "sending": true
-    },
     "2-a0Mq-BizY": {
       "source_id": "instagram:DhI0rMGNzhC",
       "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/958141600_986841817624796_8708436670569202236_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTcyMzEzMDc5MjM5Mjc3MDE4MzY3MDI2OTQxMTI3OTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=8cE2bayFTOcQ7kNvwERECB1&_nc_oc=Adovf36YbKQqQwiumSRxHiPso85i5H4M9wO3SnuWc-GbzWhmFY--WZj2Q7H9mUZjEtscDdvQZ_V_1FThUKfEskiR&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=tlNDPTRsia3V9N1R5jmz6w&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWiITEmbZ9vrGn_yrzr6L7Nq-zv-J2GK79mgi8cAyo6kA&oe=6B2C7F1A",
