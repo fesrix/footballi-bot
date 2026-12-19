@@ -97018,7 +97018,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T13:01:28.485116+00:00",
+    "finished_at": "2026-12-19T16:32:28.921101+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97039,6 +97039,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 255,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 500,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 6,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797680880.048847,
@@ -129059,20 +129077,44 @@
         "reviewed_at": 1797684245,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy9tIzSJUFGHtjRkFt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "569acf41ec178e0b1b0d31c335255444cc0527ca8f5e224f062981081e763321",
+        "reviewed_at": 1797685355,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugydl0Js9s1hPKYxXUh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "383697ec03e797011cb284dd4068b5292f1efb07e0e12eab49c7dc47430277f2",
+        "reviewed_at": 1797685355,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyB9_yZbf5W68f9qN94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6bf6af9e2fdc2b594c111606899c873fb28235e4f466338b5cbe3e74792be555",
+        "reviewed_at": 1797685355,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 131,
+      "read": 139,
       "write": 350,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -129084,22 +129126,22 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 131,
+      "read_units": 139,
       "write_units": 350,
       "moderation_write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVU1RVNYcE5la1V4VG5wRk5VNTZhM05OVkdNMVRucFZNRTFxVFhwTlZGVXpUVlJyTTA5VGQybFdWMlEyWlc1dk5GVkVRbFZYUkVwWlZVUk9hMDV1UWxaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd05tVnFhRkZOUmxKWlRXeG9VVTB5VVRKalJsWkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVUxRVl6Rk5WR3Q0VG5wTk5FMTZUWE5OVkdNMVRucEpkMDU2VlhoUFZFVXpUWHBuZWsxNWQybFdWMlF6WkZkMFYySjZWbkJWZWtaaFlXMU9RbUpIT1ZkV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa01XRXhXblpPVjJ4VVRWWndjVmt3Um5OaU1WcFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
-            "conversation.model_criticism_keep": 12,
+            "conversation.model_criticism_keep": 14,
             "conversation.model_no_reply_needed": 12,
-            "conversation.model_banter_keep": 10,
+            "conversation.model_banter_keep": 11,
             "conversation.model_delete": 3,
             "nested.model_banter_keep": 3,
             "other.removed": 3,
@@ -129113,7 +129155,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998713,
+  "last_successful_run_slot": 998714,
   "footballi_recent_publications": {
     "1083412": 1797685285.5612037,
     "1083411": 1797685285.5612037,
@@ -162244,14 +162286,18 @@
         "generation": 1,
         "sha256": "1bcee3e52b7c696299f3c8e02bd31690ffd87616cd621bc090bef4f7fcb0a606",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nواکنش ابراهیم شکوری به دردسر جدید پرسپولیس به دلیل شکایت از AFC\nhttps://footballi.net/video/1083407/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%B4%DA%A9%D9%88%D8%B1%DB%8C-%D8%A8%D9%87-%D8%AF%D8%B1%D8%AF%D8%B3%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797684624.0\nویدیوی اصلی | 244 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nواکنش ابراهیم شکوری به دردسر جدید پرسپولیس به دلیل شکایت از AFC\nhttps://footballi.net/video/1083407/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%B4%DA%A9%D9%88%D8%B1%DB%8C-%D8%A8%D9%87-%D8%AF%D8%B1%D8%AF%D8%B3%D8%B1-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797684624.0\nویدیوی اصلی | 244 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2592
       }
     },
     "updated_at": 1797684165.4501865,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "AE7EEC5A0917",
+      "63138F61E2A4"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
