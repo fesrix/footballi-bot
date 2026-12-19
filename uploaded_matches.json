@@ -97078,11 +97078,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T15:31:54.776278+00:00",
+    "finished_at": "2026-12-19T19:02:56.820098+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -97099,6 +97101,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 260,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 510,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 6,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797688907.649798,
@@ -129327,20 +129347,36 @@
         "reviewed_at": 1797693788,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzE8oft_U1jWxf9QZd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "27880c370adb72baec16c9c8cd291f7823fb731dd357353af7f434ba5000e220",
+        "reviewed_at": 1797694381,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1yjU-Z7l13P1EnNF4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "8d441a74c81ae89b7f822ea218fc5527297b5efefeee5c6672bacd7ca48be0e7",
+        "reviewed_at": 1797694382,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 184,
-      "write": 500,
-      "moderation_write": 500
+      "read": 193,
+      "write": 550,
+      "moderation_write": 550
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 1,
       "errors": 0,
@@ -129352,25 +129388,25 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 184,
-      "write_units": 500,
-      "moderation_write_units": 500
+      "read_units": 193,
+      "write_units": 550,
+      "moderation_write_units": 550
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWsxcVNUTk5hbFY2VFZSVk1rMVVUWE5OVkdNMVRtcFplVTFxWTNsT1ZFMTRUbFJaZUUxNWQybFdWMlF6V2pKMGJWSlVhM2RVUmxWMFVrTXhZVlJUTVVWbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JtRXlXa1pQVkVKTlZsTXhSVXhXY0U1TVZWSTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1cVJUVk5hbXMwVG5wVk1rNUVRWE5OVkdNMVRtcFJNazFVYTNsUFZHY3pUbFJaTUUxRGQybFdWMlEwWVcxb1ZFNXFiRE5hYldoUVVsaFdNMlZZVmtabFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2NXRkdUVEpQV0dSdFlVVTVSbVJZWkRWa1ZWWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
             "conversation.model_criticism_keep": 18,
-            "conversation.model_no_reply_needed": 21,
+            "conversation.model_no_reply_needed": 22,
             "conversation.model_banter_keep": 17,
-            "conversation.model_delete": 6,
+            "conversation.model_delete": 7,
             "nested.model_banter_keep": 4,
-            "other.removed": 6,
+            "other.removed": 7,
             "conversation.model_reply": 9,
             "conversation.insufficient_reply_quality": 9,
             "nested.model_criticism_keep": 2,
@@ -129381,7 +129417,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998718,
+  "last_successful_run_slot": 998719,
   "footballi_recent_publications": {
     "1083461": 1797694313.9890227,
     "1083460": 1797694313.9890227,
@@ -129594,7 +129630,9 @@
       "discovery_timestamp": 1797694314.7762573,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797695575.3470018
     },
     {
       "video_id": 1083458,
@@ -163102,16 +163140,18 @@
         "generation": 1,
         "sha256": "f67d1bd31f1186872a11e020f538391156d3d2d123f1fec6a657890180fa6fa0",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nنشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن\nhttps://footballi.net/video/1083460/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%A7-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797693931.0\nویدیوی اصلی | 484 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nنشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن\nhttps://footballi.net/video/1083460/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%BE%D9%88%D8%B1%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%A7-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797693931.0\nویدیوی اصلی | 484 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2615
       }
     },
     "updated_at": 1797694280.6108415,
     "keyboard_codes": [
-      "EEB1145CDCA9"
+      "2F6DA8590F9E",
+      "8A5EB581E505"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
