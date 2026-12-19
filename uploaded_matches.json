@@ -97615,7 +97615,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T17:41:25.138645+00:00",
+    "finished_at": "2026-12-19T21:12:16.287792+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -97636,6 +97636,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 262,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 517,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 13,
+      "short": 13,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797700116.000978,
@@ -130104,20 +130122,28 @@
         "reviewed_at": 1797701496,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzIr6wdgB4bQO9hYRl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "7fc97c0cb57b958fab9e3479cebcd6a4d21d47b38468b074289e224c5099b50c",
+        "reviewed_at": 1797702141,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 269,
+      "read": 277,
       "write": 650,
       "moderation_write": 650
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -130129,14 +130155,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 269,
+      "read_units": 277,
       "write_units": 650,
       "moderation_write_units": 650
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWs1cVp6Uk9WR2MxVDBSbk0wMTZhM05OVkdNMVRtcFpNazlFWnpGUFJHczBUMFJqZWs5VGQybFdWMlF6VjFWSk5GZFlUWGxsYm14TFYyMHhkMVZHYkdsT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1dsRnFhRnBqZWtvMlpWVndZV0pZUWxGWFYwa3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1NlNURk5WRlY0VFVSak0wMTZXWE5OVkdNMVRtcFJNMDFxVlhoT1ZFVjNUbnBqZWs1cGQybFdWMlF6V214R1dWTXpWbXhqUlRWeVkyczVUbGRXVlRKT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JWVldhRXhrVjFaM1ZHMTBlVlF3TVZwV1ZGa3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 3,
@@ -130148,8 +130174,8 @@
             "conversation.model_delete": 9,
             "nested.model_banter_keep": 5,
             "other.removed": 9,
-            "conversation.model_reply": 10,
-            "conversation.insufficient_reply_quality": 10,
+            "conversation.model_reply": 11,
+            "conversation.insufficient_reply_quality": 11,
             "nested.model_criticism_keep": 3,
             "conversation.model_uncertain_keep": 2,
             "result.model_banter_keep": 1,
@@ -164356,14 +164382,19 @@
         "generation": 1,
         "sha256": "28a311e21e16731d2f82ba2759b9dc67b7baffecbd97ebb51aa9efbbe236d50f",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدلخوری تارتار از بازیکنان پرسپولیس؛\nhttps://www.instagram.com/p/DhI0rMGNzhC/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797699950.0\nشورت | 20 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدلخوری تارتار از بازیکنان پرسپولیس؛\nhttps://www.instagram.com/p/DhI0rMGNzhC/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797699950.0\nشورت | 20 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2660
       }
     },
     "updated_at": 1797700031.0063457,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "0D5E692DEA07",
+      "EA476BC49700",
+      "2E2B4D05E763"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -172704,11 +172735,8 @@
     }
   },
   "instagram_cover_pending": {},
-  "new_upload_playlists": {
-    "xzPJ1Ldpado": {
-      "evidence": "نشست خبری پورموسوی سرمربی صنعت نفت پس از تساوی با ذوب آهن",
-      "attempts": 3,
-      "retry_at": 1797701633
-    }
-  }
+  "new_upload_playlists": {},
+  "new_upload_playlist_review": [
+    "xzPJ1Ldpado"
+  ]
 }
