@@ -1828,12 +1828,26 @@
       "discovery_timestamp": 1797694314.514587,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1797695791.660334
+      "verified_is_short": false,
+      "duration_seconds": 484.017,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-19T15:25:31+00:00",
+        "duration_seconds": 484.017,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -97170,7 +97184,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-19T15:59:56.194209+00:00",
+    "finished_at": "2026-12-19T19:31:34.018684+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97193,6 +97207,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 260,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 512,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 7,
+    "daily_uploads": {
+      "main": 7,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1797688907.649798,
@@ -129437,20 +129469,60 @@
         "reviewed_at": 1797694382,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugxz4PsuQSCmVbRh90N4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5be5c677eaca9adb6e7d7f2eddacce6269a1ad471da4010f9883446b1a6a583d",
+        "reviewed_at": 1797696100,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwcxU1mWVZav-AVpaV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5be5c677eaca9adb6e7d7f2eddacce6269a1ad471da4010f9883446b1a6a583d",
+        "reviewed_at": 1797696101,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxXK4HB89jKhG_9jTd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "34bd7a638b1667d8ab7cc13b3be1b1e3fd166374f2bd4b428f89b5fd5d07c93d",
+        "reviewed_at": 1797696101,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx2ZstcrRmG-leW7gN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8202cd4e0486a3035812acd3c2476a6c414cde75ac95ef161db89388ea7f54af",
+        "reviewed_at": 1797696101,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzXJsLKMaIdL4BdFkF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d7347ebb6ac7820d271d4e9febc3589b8a8ffa17655ca6b38f0bd9568c6ec2c4",
+        "reviewed_at": 1797696101,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 199,
+      "read": 207,
       "write": 550,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -129462,21 +129534,21 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 199,
+      "read_units": 207,
       "write_units": 550,
       "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUUxcVZURk9WRVUxVG1wTmVVNXFWWE5OVkdNMVRtcEZlVTVVVlRGTlZHc3lUWHBKTWs1VGQybFdWMlExWkZWS2IxcFdWbE5hV0ZJMVRtcFNlRlpyT1VSa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc01WRnRhR3hXVmtwc1pFaHJNazVJUmxkVU1FNHdUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 3,
         "days": {
           "2026-12-19": {
-            "conversation.model_criticism_keep": 18,
-            "conversation.model_no_reply_needed": 22,
+            "conversation.model_criticism_keep": 20,
+            "conversation.model_no_reply_needed": 25,
             "conversation.model_banter_keep": 17,
             "conversation.model_delete": 7,
             "nested.model_banter_keep": 4,
@@ -163229,7 +163301,7 @@
         "video_id": "q7rZjJEfifU"
       },
       "footballi:1083460": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2f6da8590f9e8be805065539a9a37cb2",
         "generation": 1,
@@ -163245,7 +163317,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1083463": {
         "status": "waiting",
@@ -163254,14 +163328,17 @@
         "generation": 1,
         "sha256": "4ea9951d9f375a586aba989404a861fc3fab94a6d57e7d8414edb3343f307118",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری گل گهر - پرسپولیس با مهدی عالیقدر\nhttps://footballi.net/video/1083463/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%D9%85%D9%87%D8%AF%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C%D9%82%D8%AF%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797695040.0\nویدیوی اصلی | 274 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری گل گهر - پرسپولیس با مهدی عالیقدر\nhttps://footballi.net/video/1083463/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%D9%85%D9%87%D8%AF%DB%8C-%D8%B9%D8%A7%D9%84%DB%8C%D9%82%D8%AF%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797695040.0\nویدیوی اصلی | 274 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2622
       }
     },
     "updated_at": 1797694521.1452425,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "A17018AD7F1F"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
