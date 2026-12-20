@@ -101202,7 +101202,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "وقتی علی پروین برای انتخاب هندوانه دست به کار می‌شود!",
       "priority_summary": false,
@@ -101231,7 +101231,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T19:25:45.757212+00:00",
+    "finished_at": "2026-12-20T22:56:23.350026+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -101268,6 +101268,14 @@
         "quality_or_format_rejected": 526,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 3,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797794755.956087,
@@ -136413,22 +136421,89 @@
         "reviewed_at": 1797793360,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxHLsCeStreXXewZcR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b4530b2348a3ca45ab9a039185d694705015f8474bf7b1e149e3b92661a307dc",
+        "reviewed_at": 1797794790,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgynA-OSAz51_iWI26V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "45018ed996518794e3014161ad54e0e0e0a4b5ba390dae242b951c24a04ac5ce",
+        "reviewed_at": 1797794790,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzdJCWFOfr0akxNUZd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6fbe240305fb8a3cc68590736c902b043936134ab14e0188c9f2ce4234885590",
+        "reviewed_at": 1797794790,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxhVEyZoy00qsaV7XJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f3ec3cb2aa73d4502ac257189aeaeb6f29162f6030df772fa75042a13fa17bd8",
+        "reviewed_at": 1797794791,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyf5JTvo1DSW6WVaVt4AaABAg.AedNnDUoh5KAee8BhqmRYM": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8e1c221bacaed61ed4f050b8d725942fd607d2ea2c61a1e0549afd7f24d4b31e",
+        "reviewed_at": 1797794791,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwa3_u3-09FkfKCEHh4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "b88a31033e88986185ce57d44aa94dba6cbdc13178b00a8cb705b5714073318b",
+        "reviewed_at": 1797794793,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugwa3_u3-09FkfKCEHh4AaABAg.Aee9E4Mr2UYAee9YPxFLdP",
+        "video": "7oAskxEyabw",
+        "reply_basis": "conversation"
+      },
+      "UgyRl7feif_2M4tcdYB4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "75a96f47f23324310b940d27ada31cda2e9fcd7531f7418b5c4642b384e2643f",
+        "reviewed_at": 1797794794,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzUFf0HfI-30iLZ-7V4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "6320d704c1e4c68a31603cc274c76ee8252d01420b170bfdafa573ba7773b9b8",
+        "reviewed_at": 1797794795,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-20",
-      "read": 267,
-      "write": 1550,
-      "moderation_write": 1250
+      "read": 279,
+      "write": 1700,
+      "moderation_write": 1350
     },
     "last_run": {
-      "discovered": 15,
-      "reviewed": 15,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 14,
-      "replied": 0,
-      "deleted": 1,
+      "reviewed_no_reply": 5,
+      "replied": 1,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -136438,14 +136513,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 267,
-      "write_units": 1550,
-      "moderation_write_units": 1250
+      "read_units": 279,
+      "write_units": 1700,
+      "moderation_write_units": 1350
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkU1cVl6Tk9ha2t3VDBSQmQwNVVVWE5OVkdNMVRsUm5NazU2WXpKTmFsRTBUVVJCTVU1RGQybFdWMlEyVTFkc1MxcFlXVFZSTVVwcVpXMVNNVkZXT0RKV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1NtRlZjR3hrYW14RVZXMU9ObHBJVmtKWWVscFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 4,
@@ -136459,21 +136534,21 @@
             "other.removed": 1
           },
           "2026-12-20": {
-            "conversation.model_banter_keep": 45,
+            "conversation.model_banter_keep": 46,
             "conversation.model_no_reply_needed": 50,
-            "conversation.model_criticism_keep": 80,
-            "conversation.model_delete": 25,
-            "other.removed": 32,
-            "conversation.model_reply": 23,
+            "conversation.model_criticism_keep": 83,
+            "conversation.model_delete": 27,
+            "other.removed": 34,
+            "conversation.model_reply": 24,
             "conversation.draft_anchor_mismatch": 11,
             "conversation.insufficient_reply_quality": 16,
             "conversation.draft_club_only": 1,
             "result.model_banter_keep": 1,
             "tactics.model_criticism_keep": 1,
-            "conversation.ready": 7,
-            "conversation.sent": 7,
+            "conversation.ready": 8,
+            "conversation.sent": 8,
             "conversation.draft_fact": 2,
-            "nested.model_no_reply_needed": 8,
+            "nested.model_no_reply_needed": 9,
             "result.model_criticism_keep": 1,
             "conversation.draft_filler": 2,
             "nested.model_banter_keep": 5,
@@ -173813,7 +173888,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 22
+      "classified_attempts": 23
     },
     "weekly": {
       "since": "2026-12-14",
@@ -173823,8 +173898,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-20",
-      "status": "invalid_classifications",
-      "scanned": 483,
+      "status": "ready",
+      "scanned": 484,
       "unclassified": 7,
       "ambiguous": 81,
       "ambiguous_examples": [
@@ -179951,6 +180026,17 @@
         "signature": "bbb5550375d59ac4040fadcbc48077d47566472dc64476bd3b03b16ac8dde1c5",
         "checked_day": "2026-12-20",
         "invalid_attempts": 1
+      },
+      "FK6E95djojw": {
+        "title": "وقتی علی پروین برای انتخاب هندوانه دست به کار می‌شود!",
+        "published_at": "2026-12-20T19:26:14Z",
+        "generation": 3,
+        "signature": "c02697a7f113dd0da0eab66832a5cfdea219d5fe67cf7c89dcb15988b8193f11",
+        "checked_day": "2026-12-20",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -180119,7 +180205,8 @@
         "HR98wTF9sMA": true,
         "2-a0Mq-BizY": true,
         "Mr4OAZJtz5k": true,
-        "7oAskxEyabw": true
+        "7oAskxEyabw": true,
+        "FK6E95djojw": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -180409,17 +180496,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "FK6E95djojw": {
-      "source_id": "instagram:DhKxeH6tMRW",
-      "url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/958124897_1511296814422530_970061472668247427_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjI3MTk4ODc2NTAxNzE3NDE4MDYyNjU4MDcxNDY5MTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=-8wqEJTI-_kQ7kNvwEA975V&_nc_oc=AdrX3G67fR7q3nMAT-VyLCWHwgCKC5e_xqs3kQFFu1FO1mHPuJxILuK8hATw_vRV5_o3QKSja-22xl7dbi8eV8S7&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=v55gGP4kx9WYch0DgIa_og&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVHrmhjHTnK9Z6GCuiY6U6ahrOzaI5F6N7jutSyc8R1lw&oe=6B2DE44D",
-      "sha256": "996557858641af57b8388904868d3af8f9cc3eafcbf324c288360f9dc064dfb5",
-      "created_at": 1797794755.9560819,
-      "checks": 1,
-      "next_check": 1797795977.9217856,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
