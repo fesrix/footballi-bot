@@ -3,7 +3,7 @@ from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
 from googleapiclient.errors import HttpError
-from config import PLAYLIST_DEFINITIONS
+from config import PLAYLIST_DEFINITIONS, STATIC_PLAYLIST_IDS
 from footballi_uploader import (
     add_video_to_playlists,
     detect_all_matching_playlists,
@@ -56,9 +56,9 @@ class PlaylistTests(unittest.TestCase):
         with patch("footballi_uploader.save_state"):
             result = ensure_all_playlists(yt, state, {"FAJR_SEPASI": 4, "FANS_STADIUM": 3, "TACTICAL": 2})
         self.assertEqual(result["FAJR_SEPASI"], "fajr-existing")
-        self.assertEqual(result["FANS_STADIUM"], "fans-created")
+        self.assertEqual(result["FANS_STADIUM"], STATIC_PLAYLIST_IDS["FANS_STADIUM"])
         self.assertNotIn("TACTICAL", result)
-        yt.playlists.return_value.insert.assert_called_once()
+        yt.playlists.return_value.insert.assert_not_called()
 
     def test_backfill_avoids_duplicate_items_and_private_videos(self):
         yt = Mock()
@@ -85,3 +85,37 @@ class PlaylistTests(unittest.TestCase):
         self.assertEqual(state["playlists"]["FAJR_SEPASI"], "new-playlist")
         self.assertNotIn("a", state["playlist_assignments"])
         yt.playlistItems.return_value.insert.assert_not_called()
+
+    def test_pinned_static_writer_and_reserved_ids(self):
+        from test_archive_playlist_worker import api, record
+        for key, pid in STATIC_PLAYLIST_IDS.items():
+            title = PLAYLIST_DEFINITIONS[key]["title"]
+            for row in (record(pid, title), record(pid, title + "!"), record(pid, title, public=False),
+                        record(pid, title, channel="other")):
+                yt = api(playlists=[row])
+                state = {}
+                for _ in range(2):
+                    add_video_to_playlists(yt, "fixture0001", [key, "SHORTS"],
+                                           {key: "wrong", "SHORTS": pid}, state)
+                insert = yt.playlistItems.return_value.insert
+                self.assertEqual(insert.call_count, int(row == record(pid, title)))
+                if insert.called:
+                    self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["playlistId"], pid)
+
+    def test_program_source_topic_without_bare_club_suffix(self):
+        keys = detect_all_matching_playlists("پشت خط | استقلال", source_title="پُشتِ خَط | کارشناسی داوری دربی | سپاهان")
+        self.assertEqual(keys, ["POSHTE_KHAT", "REFEREE"])
+        self.assertEqual(detect_all_matching_playlists("ویدیوکست فوتبالی | تیم ملی ایران",
+                         source_title="ویدیوکست فوتبالی | استقبال هواداران"), ["VIDEOCAST", "FANS_STADIUM"])
+        self.assertNotIn("TEAM_MELLI", detect_all_matching_playlists("نظر وحید شمسایی درباره تیم ملی ایران"))
+        self.assertNotIn("TEAM_MELLI", detect_all_matching_playlists(
+            "وحید شمسایی درباره تیم ملی ایران", source_title="نشست خبری سرمربی تیم ملی فوتسال ایران"))
+
+    def test_dynamic_does_not_compete_for_static_or_futsal_destinations(self):
+        import dynamic_playlists as smart
+        additions = {pid: {} for pid in STATIC_PLAYLIST_IDS.values()}
+        additions.update(PLTpDdHE7GA5A={}, other={})
+        candidates = [{"title": smart.FUTSAL_TITLE, "required": 5}]
+        smart.exclude_archive_destinations({}, [], additions, candidates, Mock())
+        self.assertEqual(additions, {"other": {}})
+        self.assertEqual(candidates[0]["required"], 0)

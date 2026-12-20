@@ -283,6 +283,32 @@ class TelegramReviewTests(unittest.TestCase):
             self.assertIn(video_id, self.state["new_upload_playlists"])
             youtube.playlistItems.assert_not_called()
 
+    def test_futsal_confirmed_upload_through_assignment_for_both_formats(self):
+        import new_upload_playlists as fresh
+        from test_archive_playlist_worker import api, record
+
+        self.source["title"] = "نشست خبری پس از دیدار گهر زمین و گیتی پسند"
+        for short, key in ((False, "fixture0001"), (True, "fixture0002")):
+            self.card["status"] = "waiting"
+            self.approve()
+            yt = api(videos=[record(key, self.source["title"])],
+                     playlists=[record("PLTpDdHE7GA5A", fresh.FUTSAL_TITLE)])
+            yt.videos.return_value.insert.return_value.next_chunk.return_value = None, {"id": key}
+            with patch.object(fresh, "trusted_workflow", return_value=True), \
+                 patch.dict(fresh.os.environ, FOOTBALLI_NEW_UPLOAD_PLAYLISTS_LIVE="true"), \
+                 patch.object(fresh, "GitArchiveState", return_value=Mock(data={})), \
+                 patch.object(uploader, "load_state", return_value=self.state), \
+                 patch.object(uploader, "get_youtube_client", return_value=yt), \
+                 patch.object(uploader, "save_state"):
+                self.assertTrue(self.publish(yt, short=short))
+                yt.playlistItems.assert_not_called()
+                fresh.main()
+                fresh.main()
+                insert = yt.playlistItems.return_value.insert
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["playlistId"], snippet["resourceId"]["videoId"]), ("PLTpDdHE7GA5A", key))
+
     def test_approved_card_still_rejects_changed_file(self):
         self.approve()
         youtube = Mock()

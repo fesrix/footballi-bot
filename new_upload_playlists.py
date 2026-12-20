@@ -1,4 +1,4 @@
-"""Assign confirmed new bot uploads to the two approved archive destinations."""
+"""Assign confirmed new bot uploads to the approved post-upload destinations."""
 
 import json
 import os
@@ -6,6 +6,7 @@ import re
 import subprocess
 import time
 
+from config import FUTSAL_TITLE, FUTSAL_ID
 from archive_playlist_state import GitArchiveState
 from archive_playlist_worker import (
     DATA_ERRORS, MANIFEST, MANUAL_WORKFLOW, ReviewRequired, Worker, classifier,
@@ -14,6 +15,7 @@ from archive_playlist_worker import (
 
 
 DESTINATIONS = {"abadan": "PLMrof-hwr2Uk", "memories": "PLKYOAk4Yilsc"}
+DESTINATIONS["futsal"] = FUTSAL_ID
 QUEUE_CAP = 24
 BATCH_CAP = 2
 ATTEMPT_CAP = 4
@@ -61,12 +63,39 @@ def trusted_workflow():
             and os.getenv("GITHUB_REF") == "refs/heads/main")
 
 
+def iran_futsal(title):
+    """Require competition evidence or both clubs in a match, never just a person."""
+    if not isinstance(title, str) or len(title) > 160 or contains_source_instruction(title):
+        return False
+    text = classifier.norm(title)
+    if any(classifier.contains(text, word) for word in (
+            "محلی", "محلات", "روستایی", "شهرستان", "شبستر", "شبستری", "جام رمضان",
+            "دانش آموزی", "تکذیب", "شایعه", "فوتبال ساحلی", "تیم ملی فوتبال")):
+        return False
+    # A tail of tags or category labels cannot establish the competition.
+    head, sep, rest = title.partition("|")
+    if sep:
+        if classifier.norm(head) in {"پشت خط", "پشت خط فوتبالی", "ویدیوکست فوتبالی", "ویدیوکست"}:
+            head = rest.partition("|")[0]
+        text = classifier.norm(head)
+    if classifier.contains(text, "فوتسال ایران"):
+        return True
+    if re.search(r"\b(?:لیگ برتر فوتسال|تیم ملی فوتسال)(?:$| (?:در|با|پس|پیش|بعد|قبل|مقابل|برابر|درباره|بانوان ایران|زنان ایران)\b)", text):
+        return True
+    text = text.replace("گهرزمین", "گهر زمین").replace("گیتیپسند", "گیتی پسند")
+    return (all(classifier.contains(text, team) for team in ("گهر زمین", "گیتی پسند"))
+            and any(classifier.contains(text, event) for event in (
+                "بازی", "دیدار", "مسابقه", "پیروزی", "تساوی", "شکست", "فوتسال")))
+
+
 def source_evidence(title, editorial):
     if not isinstance(title, str) or not title.strip() or len(title) > 160 or contains_source_instruction(title):
         return ""
     normalized = classifier.norm(title)
     if any(classifier.contains(normalized, phrase) for phrase in ("نه خاطرات", "شایعه", "تکذیب")):
         return ""
+    if iran_futsal(title):
+        return title
     targets, uncertain = topic_evidence(title)
     if "memories" in targets:
         return title
@@ -94,6 +123,8 @@ def record_confirmed_upload(state, video_id, title, editorial="", *, trusted_sou
         queue = state.setdefault("new_upload_playlists", {})
         if len(queue) < QUEUE_CAP:
             queue.setdefault(video_id, {"evidence": evidence, "attempts": 0, "retry_at": 0})
+        elif video_id not in queue:
+            print("[NEW-PLAYLISTS] queue_capacity_reached")
 
 
 def assign(worker, video_id, item, targets):
@@ -103,6 +134,9 @@ def assign(worker, video_id, item, targets):
     evidence = item["evidence"]
     direct, uncertain = topic_evidence(evidence)
     keys = set(direct) & DESTINATIONS.keys()
+    if iran_futsal(evidence):
+        keys = {"futsal"}
+        uncertain = []
     if ("abadan" in direct or "abadan" in uncertain) and not source_evidence(evidence, ""):
         print("[NEW-PLAYLISTS] conflicting_or_unsupported_subject")
         return True
@@ -158,6 +192,7 @@ def process(state, get_client, save, *, now=None):
         return
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    manifest["futsal"] = {"title": FUTSAL_TITLE, "id": DESTINATIONS["futsal"]}
     store = GitArchiveState()
     worker = Worker(get_client(), store.data, store.save, "new", manifest)
     channel = worker.read(worker.youtube.channels().list(part="id", mine=True))["items"]
@@ -166,7 +201,7 @@ def process(state, get_client, save, *, now=None):
         return
     worker.settle()
     candidates = worker.read(worker.youtube.playlists().list(
-        part="snippet,status", id=",".join(DESTINATIONS.values()), maxResults=2))["items"]
+        part="snippet,status", id=",".join(DESTINATIONS.values()), maxResults=len(DESTINATIONS)))["items"]
     targets = {}
     for key, playlist_id in DESTINATIONS.items():
         rows = [row for row in candidates if row.get("id") == playlist_id]
@@ -174,6 +209,8 @@ def process(state, get_client, save, *, now=None):
             reason = "missing_or_duplicate_id"
         elif not owned_public(rows[0]):
             reason = "private_or_unowned"
+        elif key == "futsal" and rows[0]["snippet"].get("title") != FUTSAL_TITLE:
+            reason = "title_mismatch"
         elif classifier.norm(rows[0]["snippet"].get("title")) != classifier.norm(manifest[key]["title"]):
             reason = "title_mismatch"
         else:

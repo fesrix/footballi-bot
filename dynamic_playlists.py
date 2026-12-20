@@ -15,6 +15,7 @@ import requests
 from googleapiclient.errors import HttpError
 
 from ai_tasks import TASKS
+from config import STATIC_PLAYLIST_IDS, FUTSAL_TITLE, FUTSAL_ID
 from config import ARVAN_BASE_URL, ARVAN_FALLBACK_MODELS, IRANIAN_DOMESTIC_CLUBS, PLAYLIST_DEFINITIONS
 from learning import PACIFIC, timestamp
 from scrapers import normalize_persian
@@ -78,6 +79,10 @@ def exclude_archive_destinations(dynamic, playlists, additions, candidates, save
     manifest = json.loads(path.read_text(encoding="utf-8"))
     titles = {norm(row["title"]) for row in manifest.values()}
     reserved = {row["id"] for row in manifest.values() if "id" in row}
+    titles.update(norm(PLAYLIST_DEFINITIONS[k]["title"]) for k in STATIC_PLAYLIST_IDS)
+    titles.add(norm(FUTSAL_TITLE))
+    reserved.update(STATIC_PLAYLIST_IDS.values())
+    reserved.add(FUTSAL_ID)
     reserved.update(row["id"] for row in playlists if norm(row["snippet"]["title"]) in titles)
 
     def reserved_title(title):
