@@ -97976,7 +97976,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T07:31:18.833218+00:00",
+    "finished_at": "2026-12-20T11:01:38.173344+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97997,6 +97997,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 270,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 522,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797715893.904556,
@@ -131401,21 +131419,40 @@
         "reviewed_at": 1797750129,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugym5ufR-K-x_KnmKVl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "0b3d738ff57c4691c6cec3014168d4b94709ac23ee821d11c52ff492a3909529",
+        "reviewed_at": 1797751905,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwgMbD15hMu9h4RiJl4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "c6413de51c323a65e403f0328958e4fd2374a61bb581f2d39e260a0089300fff",
+        "reviewed_at": 1797751907,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwgMbD15hMu9h4RiJl4AaABAg.AecqkNirI15AecskLhcovJ",
+        "video": "HR98wTF9sMA",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 536,
-      "write": 1300,
+      "read": 548,
+      "write": 1350,
       "moderation_write": 1300
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 0,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -131426,14 +131463,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 536,
-      "write_units": 1300,
+      "read_units": 548,
+      "write_units": 1350,
       "moderation_write_units": 1300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxcVdUVlBWRUUwVG1wQk5VMTZZM05OVkdNMVRtcG5lVTVxYXpWTlJHY3lUVVJyZWs1NWQybFdWMlF6VkZSa2ExUjZhSGxoV0U0eFUwYzBlVkpYUmpWUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1RrNHlVbEJQU0Vwd1l6TldTV0pxU2taWldHeERUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1RVJYcE5SRUV6VFZSSk5VMVVXWE5OVkdNMVRtcGpNRTFVVFhkTlJHTjRUV3ByZUU1cGQybFdWMlExVlROdmVVNHhSbkZPYldoYVpWZDRRMWx0TVc5YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZHVnFTVE5WVjI4eVlVWnNOV0pGU21saVYyaHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 4,
@@ -131447,23 +131484,25 @@
             "other.removed": 1
           },
           "2026-12-20": {
-            "conversation.model_banter_keep": 12,
+            "conversation.model_banter_keep": 13,
             "conversation.model_no_reply_needed": 10,
             "conversation.model_criticism_keep": 6,
             "conversation.model_delete": 7,
             "other.removed": 7,
-            "conversation.model_reply": 3,
+            "conversation.model_reply": 4,
             "conversation.draft_anchor_mismatch": 2,
             "conversation.insufficient_reply_quality": 3,
             "conversation.draft_club_only": 1,
             "result.model_banter_keep": 1,
-            "tactics.model_criticism_keep": 1
+            "tactics.model_criticism_keep": 1,
+            "conversation.ready": 1,
+            "conversation.sent": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998750,
+  "last_successful_run_slot": 998751,
   "footballi_recent_publications": {
     "1083604": 1797750114.267485,
     "1083598": 1797748318.1613276,
@@ -166102,14 +166141,17 @@
         "generation": 1,
         "sha256": "813e01f178e86df421f3f7bee0fca382b77c48a725771d0fb5f8b8ca21acf037",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nهت تریک فراموش نشدنی بنزما برای رئال مقابل پاری سن ژرمن و امباپه\nhttps://footballi.net/video/1083600/%D9%87%D8%AA-%D8%AA%D8%B1%DB%8C%DA%A9-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4-%D9%86%D8%B4%D8%AF%D9%86%DB%8C-%D8%A8%D9%86%D8%B2%D9%85%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D9%88-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797751821.0\nویدیوی اصلی | 166 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهت تریک فراموش نشدنی بنزما برای رئال مقابل پاری سن ژرمن و امباپه\nhttps://footballi.net/video/1083600/%D9%87%D8%AA-%D8%AA%D8%B1%DB%8C%DA%A9-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4-%D9%86%D8%B4%D8%AF%D9%86%DB%8C-%D8%A8%D9%86%D8%B2%D9%85%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D9%88-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797751821.0\nویدیوی اصلی | 166 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2713
       }
     },
     "updated_at": 1797746458.041235,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "2A5103482166"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
