@@ -101246,7 +101246,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T23:01:36.086576+00:00",
+    "finished_at": "2026-12-21T02:32:04.092999+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -101267,6 +101267,24 @@
     "learning": {
       "revision": "f093ae92dffca4d1",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 281,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 527,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797794755.956087,
@@ -137032,22 +137050,60 @@
         "reply_id": "UgwRa5aEP5-gHfPO9yF4AaABAg.AeeS-U38TFZAeeUkV1k-Jf",
         "video": "_b8s3Otcjtw",
         "reply_basis": "conversation"
+      },
+      "UgymChGTwkW2pm-aBUd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4fe85996cc9c1967185cbcdb5dc38254a3faba741b0e2a2df2cb7baf4683ea82",
+        "reviewed_at": 1797807732,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx345c-LTZPypK4n_t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "be01020042990effb233fc51d7f607d74205f009d58292c5ad1615594e0dc688",
+        "reviewed_at": 1797807732,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyooqAVAT-8YBMuUwB4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "19f1bb67c543dee22bbb3a5bbdb431d7adfacf18840f95bea597c1435292035e",
+        "reviewed_at": 1797807734,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgyooqAVAT-8YBMuUwB4AaABAg.AeeXYwtsc7fAeeYE93Vvnq",
+        "video": "FK6E95djojw",
+        "reply_basis": "conversation"
+      },
+      "Ugw6R2B_K7BVJQG0m3B4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "50cb68ed89da58466b94db102ae48619972452e06fd4774777645441277845e7",
+        "reviewed_at": 1797807736,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugw6R2B_K7BVJQG0m3B4AaABAg.AeeWsdyw9YCAeeYELF52Kx",
+        "video": "HR98wTF9sMA",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-20",
-      "read": 356,
-      "write": 2100,
+      "read": 370,
+      "write": 2200,
       "moderation_write": 1600
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 2,
+      "replied": 2,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -137057,28 +137113,28 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 356,
-      "write_units": 2100,
+      "read_units": 370,
+      "write_units": 2200,
       "moderation_write_units": 1600
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVNURk9lbEY2VDBSRk1rMVVSWE5OVkdNMVRtcG5kMDFxVlROT1JFMDBUVlJaZUUxVGQybFdWMlEwV1d0NGNreFZkSFJPYTAweFRUSktWVTB4UVhsWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FWUkhjM1JUTWpBeVVYcFZlbGxzVVhwVlJFcGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWs1VVozZE5hbEUwVG1wQk1VMTZhM05OVkdNMVRtcFpNVTlFUVhsT1JHY3lUVVJWZWs5VGQybFdWMlEwVWxVNVZWZEViRmRUUXpGSlRWaFdUV0pYY0ZCYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1JsUXhVbGxQVmxwSlRGVm5lR1JWZUhSaGF6bHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 5,
         "days": {
           "2026-12-20": {
-            "conversation.model_banter_keep": 10,
+            "conversation.model_banter_keep": 12,
             "conversation.model_criticism_keep": 22,
             "conversation.model_no_reply_needed": 9,
             "conversation.model_delete": 5,
             "nested.model_uncertain_keep": 1,
             "other.removed": 5,
-            "conversation.model_reply": 6,
-            "conversation.ready": 2,
-            "conversation.sent": 2,
+            "conversation.model_reply": 8,
+            "conversation.ready": 4,
+            "conversation.sent": 4,
             "conversation.draft_anchor_mismatch": 4,
             "conversation.insufficient_reply_quality": 4,
             "tactics.model_reply": 1,
@@ -137094,7 +137150,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998781,
+  "last_successful_run_slot": 998782,
   "footballi_recent_publications": {
     "1083806": 1797807694.8426373,
     "1083805": 1797807694.8426373,
@@ -172574,16 +172630,19 @@
         "generation": 1,
         "sha256": "c7de5cb9311b0dadee4aa2c166c88aa15fa4a6f8f11001c620ded797cccacba2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nورود باشکوه لیونل مسی به زمین برای دیدار خداحافظی کارلوس توز\nhttps://footballi.net/video/1083806/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B4%DA%A9%D9%88%D9%87-%D9%84%DB%8C%D9%88%D9%86%D9%84-%D9%85%D8%B3%DB%8C-%D8%A8%D9%87-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AE%D8%AF%D8%A7%D8%AD%D8%A7%D9%81%D8%B8%DB%8C-%DA%A9%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%D8%AA%D9%88%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797807370.0\nویدیوی اصلی | 120 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nورود باشکوه لیونل مسی به زمین برای دیدار خداحافظی کارلوس توز\nhttps://footballi.net/video/1083806/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B4%DA%A9%D9%88%D9%87-%D9%84%DB%8C%D9%88%D9%86%D9%84-%D9%85%D8%B3%DB%8C-%D8%A8%D9%87-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AE%D8%AF%D8%A7%D8%AD%D8%A7%D9%81%D8%B8%DB%8C-%DA%A9%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%D8%AA%D9%88%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797807370.0\nویدیوی اصلی | 120 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2792
       }
     },
     "updated_at": 1797804060.166031,
     "keyboard_codes": [
+      "C4044AA79910",
+      "0243FB418C83",
       "ECEE3464D110"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
