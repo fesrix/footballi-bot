@@ -116,3 +116,16 @@ class AdminTests(unittest.TestCase):
         self.assertEqual(len(days), 14)
         self.assertTrue(all(v == {"other.ready": 1} for v in days.values()))
         self.assertNotIn("viewer", json.dumps(state))
+
+    def test_direct_answer_or_one_needed_clarification(self):
+        question = "کارت زرد یعنی حتماً پنالتی هم هست؟"
+        answer = "کارت زرد با پنالتی فرق داره؛ برای قضاوت درباره این صحنه تصویر کامل لازمه."
+        clarify = "کدوم پنالتی رو می‌گی؟"
+        for fallback in (False, True):
+            self.replay(question, decision("REPLY", answer, "پنالتی"), expected=answer, fallback=fallback)
+            self.replay("اون پنالتی رو توضیح می‌دین؟", decision("REPLY", clarify, "پنالتی"),
+                        expected=clarify, fallback=fallback)
+        for draft in (answer + " نظرت چیه؟", "پنالتی رو داور درست گرفت.",
+                      "پنالتی به نظرت درست بود؟", clarify):
+            self.replay(question, decision("REPLY", draft, "پنالتی"))
+        self.replay("پنالتی دقیقه ۶۰ رو توضیح می‌دین؟", decision("REPLY", clarify, "پنالتی"))

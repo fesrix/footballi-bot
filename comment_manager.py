@@ -42,13 +42,16 @@ REPLYABLE_REASONS = {"ENGAGE", "BANTER_KEEP", "CRITICISM_KEEP"}
 COMMENT_TASK = TASKS["comments"]
 COMMENT_PROMPT = COMMENT_TASK.prompt
 
+CONTEXTUAL_REMOVALS = {"TARGETED_PROFANITY", "POLITICAL_INVECTIVE"}
 VALID_REASONS = {
+    *CONTEXTUAL_REMOVALS,
     "SEXUAL_ABUSE", "FAMILY_ABUSE", "HATE_OR_THREAT", "SPAM_SCAM",
     "POLITICAL_SLOGAN", "ENGAGE", "BANTER_KEEP", "CRITICISM_KEEP",
     "UNCERTAIN_KEEP", "NO_REPLY_NEEDED",
 }
 
 DELETE_REASONS = {
+    *CONTEXTUAL_REMOVALS,
     "SEXUAL_ABUSE", "FAMILY_ABUSE", "HATE_OR_THREAT", "SPAM_SCAM", "POLITICAL_SLOGAN"
 }
 SKIPPED_REPLY_REASONS = VALID_REASONS - DELETE_REASONS
@@ -371,6 +374,39 @@ def validated_decision(value):
     if action == "DELETE" and reason in DELETE_REASONS and not reply:
         return action, reason, ""
     return None
+
+
+# These patterns only veto model DELETE decisions. Require a complete,
+# direct utterance, with no free-text remainder for quotes or qualifications.
+_VULGAR = r"(?:حرام ?زاده|حروم ?زاده|مادر ?جنده|پدر ?سگ)"
+_TARGET = r"(?:سرمربی|مربی|بازیکن|داور|گزارشگر|دروازه بان|کاپیتان|مدیرعامل)"
+_POLITICAL = r"(?:سیاستمدارها|سیاستمداران|سیاست مدارها|نمایندگان مجلس|وزرای دولت|اعضای دولت)"
+_POLITICAL_ATTACK = re.compile(
+    rf"(?:گوه (?:تو|به) (?:ذات|شرف) (?:همه )?{_POLITICAL}|"
+    rf"(?:این )?{_POLITICAL} (?:همه |همشون )?{_VULGAR}(?:ن| اند| هستن| هستند))"
+)
+
+
+def corroborated_removal(reason, text, video_title, tone, top_level):
+    if tone != "LITERAL" or not top_level or len(text) > 140:
+        return False
+    line = context.normalize_persian(text).rstrip("!. ").strip()
+    title = context.normalize_persian(video_title)
+    if reason == "POLITICAL_INVECTIVE":
+        # Require real sports framing, not the synthetic missing-title default.
+        return (bool(re.search(r"\b(?:بازی|دیدار|گل|داوری|تمرین|پنالتی|لیگ|مسابقه)\b", title))
+                and not re.search(r"سیاست|مجلس|دولت|وزیر|ورود|زنان|انتخابات|فدراسیون", title)
+                and bool(_POLITICAL_ATTACK.fullmatch(line)))
+    if reason != "TARGETED_PROFANITY":
+        return False
+    if re.fullmatch(rf"(?:(?:این|اون) {_TARGET} (?:یه )?{_VULGAR}(?:ست| ست| است| ه|ه)|"
+                    rf"(?:ای )?{_TARGET}[،,]? (?:تو )?(?:یه )?{_VULGAR}(?: ای| هستی)?)", line):
+        return True
+    # A bare name is ambiguous. Require both direct address and the complete
+    # same two/three-word name in the video title.
+    match = re.fullmatch(rf"([آ-ی]+ [آ-ی]+(?: [آ-ی]+)?)[،,] تو (?:یه )?{_VULGAR} هستی", line)
+    return bool(match and not re.search(r"گفت|نوشت|نقل|شنید|میگه|می گه", match[1])
+                and re.search(r"(?<!\w)" + re.escape(match[1]) + r"(?!\w)", title))
 
 
 def grounded_reply(decision, comment, used_replies=(), *, counts=None):
@@ -741,6 +777,12 @@ class CommentReview:
                     self.stats["rechecked"] += 1
                     if action == "DELETE":
                         action, reason = "IGNORE", self.records[cid]["reason"]
+                if (action == "DELETE" and reason in CONTEXTUAL_REMOVALS
+                        and not corroborated_removal(reason, comment["text"], comment["video_title"],
+                                                     decisions[str(index)].get("tone"), comment["can_reply"])):
+                    self.counts.count("moderation_unconfirmed", intent)
+                    self.terminal(cid, "reviewed_no_reply", "UNCERTAIN_KEEP")
+                    continue
                 if action == "REPLY":
                     reply, reason = grounded_reply(decisions[str(index)], comment, batch_replies, counts=self.counts)
                     if not reply:
@@ -883,6 +925,13 @@ class CommentReview:
                         entry["reply_id"] = result["id"]
                     self.terminal(cid, "replied", entry["reason"])
                 else:
+                    if entry["reason"] in CONTEXTUAL_REMOVALS:
+                        author = (snippet.get("authorChannelId") or {}).get("value")
+                        if (not author or author == self.channel_id or len(items) != 1 or items[0].get("id") != cid
+                                or entry.get("reply_only") or cid != entry["parent"]
+                                or entry.get("prompt_revision") != COMMENT_TASK.key):
+                            self.terminal(cid, "reviewed_no_reply", "UNCERTAIN_KEEP")
+                            continue
                     self.api(self.youtube.comments().setModerationStatus(id=cid, moderationStatus="rejected"),
                              cost=COMMENT_WRITE_COST, kind="write", moderation=True)
                     self.terminal(cid, "deleted", entry["reason"])

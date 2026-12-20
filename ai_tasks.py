@@ -38,10 +38,10 @@ TASKS = MappingProxyType({
     "playlists": Task("playlists", 1, PLAYLISTS_PROMPT),
     "curator": Task("curator", 1, CURATOR_PROMPT),
     "comments": Task(
-        "comments", 5, COMMENT_PROMPT,
+        "comments", 6, COMMENT_PROMPT,
         frozenset("tactics coverage reporting_feedback reporting_fact unverified_detail "
                   "disclosure news result conversation nested".split()),
-        frozenset("model_reply model_delete model_engage model_criticism_keep model_uncertain_keep "
+        frozenset("model_reply model_delete moderation_unconfirmed model_engage model_criticism_keep model_uncertain_keep "
                   "model_banter_keep model_no_reply_needed invalid_or_missing local_recovery "
                   "no_matching_evidence insufficient_reply_quality thread_reply_not_addressable "
                   "repeated_batch_reply ready sent reconciled removed duplicate stale "
