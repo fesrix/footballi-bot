@@ -97976,7 +97976,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T00:01:31.500922+00:00",
+    "finished_at": "2026-12-20T03:32:09.485320+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -97997,6 +97997,24 @@
     "learning": {
       "revision": "2f9cec15017f15c0",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 263,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 522,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797715893.904556,
@@ -131089,22 +131107,46 @@
         "reviewed_at": 1797723113,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwxYeWL61r9xdoFJsR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7632a09c5c4cd1bee6403ca4b73b8795b4031730bf16588d43690f5c0e4e88d6",
+        "reviewed_at": 1797724935,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwnu3sMV1txAWdedJl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "151e03481e6f136cc675cffd44a215493597712e2ba0370fbfafa8cb4eb4af7c",
+        "reviewed_at": 1797724935,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyFgBKMRtdAFBOG1wF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9bc53840eaaa0e324313e865e806e7f20812bba25bd9c6bfaaf3f1b4eeca229c",
+        "reviewed_at": 1797724935,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-19",
-      "read": 413,
+      "read": 421,
       "write": 950,
       "moderation_write": 950
     },
     "last_run": {
-      "discovered": 10,
-      "reviewed": 10,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 9,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -131114,14 +131156,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 413,
+      "read_units": 421,
       "write_units": 950,
       "moderation_write_units": 950
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVU5VWF6VlBWRVY1VFVSamVFMUVhM05OVkdNMVRucEpOVTlVYXpWTlZFbDNUbnBGZDA5VGQybFdWMlF6VXpOa1YxZFdRWGhYYkVJMFYyMUtWV1ZZV21oVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1RHUXhXbHBWUkVaaFZVaG9ZVmxzVWpWa2JVWlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1VVZUQk5WRTE0VGtSTk5FMVVWWE5OVkdNMVRucEZNVTVVVVhoTmVrVXdUWHBuZUU1VGQybFdWMlEwVGxkb2VsbFlVa2ROZVRGcVUyMWFWRlZIZDNkaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pObk1XRklUbWhrUlZsNlRGZE9TMXBzVGxGaVJFSnpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 4,
@@ -131133,12 +131175,17 @@
             "conversation.model_no_reply_needed": 5,
             "conversation.model_delete": 1,
             "other.removed": 1
+          },
+          "2026-12-20": {
+            "conversation.model_banter_keep": 1,
+            "conversation.model_no_reply_needed": 1,
+            "conversation.model_criticism_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 998735,
+  "last_successful_run_slot": 998736,
   "footballi_recent_publications": {
     "1083579": 1797724889.883197,
     "1083578": 1797724889.883197,
@@ -165652,18 +165699,21 @@
         "generation": 1,
         "sha256": "66d27b30f56d1b55dbb89329251ec8d3b3beda50bb521cb9df1d2e6dcf163a45",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nواکنش جالب علی پروین به ادبیات خاصش در رختکن!\nhttps://footballi.net/video/1083576/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AC%D8%A7%D9%84%D8%A8-%D8%B9%D9%84%DB%8C-%D9%BE%D8%B1%D9%88%DB%8C%D9%86-%D8%A8%D9%87-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%B4-%D8%AF%D8%B1-%D8%B1%D8%AE%D8%AA%DA%A9%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797723575.0\nویدیوی اصلی | 176 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nواکنش جالب علی پروین به ادبیات خاصش در رختکن!\nhttps://footballi.net/video/1083576/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AC%D8%A7%D9%84%D8%A8-%D8%B9%D9%84%DB%8C-%D9%BE%D8%B1%D9%88%DB%8C%D9%86-%D8%A8%D9%87-%D8%A7%D8%AF%D8%A8%DB%8C%D8%A7%D8%AA-%D8%AE%D8%A7%D8%B5%D8%B4-%D8%AF%D8%B1-%D8%B1%D8%AE%D8%AA%DA%A9%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797723575.0\nویدیوی اصلی | 176 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2691
       }
     },
     "updated_at": 1797715847.045648,
     "keyboard_codes": [
+      "83B4B6165C43",
+      "976B47795193",
       "E33A427C6461",
       "943482975282",
       "7E2C40719600"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3
+    "keyboard_waiting": 5
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
