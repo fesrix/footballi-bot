@@ -100752,7 +100752,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "نظر مشترک حسن روشن و علی پروین؛",
       "priority_summary": false,
@@ -100892,7 +100892,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T10:55:48.953775+00:00",
+    "finished_at": "2026-12-20T14:26:23.925072+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -100929,6 +100929,14 @@
         "quality_or_format_rejected": 522,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797764173.536683,
@@ -134469,15 +134477,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-20",
-      "read": 57,
+      "read": 63,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -134489,14 +134497,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 57,
+      "read_units": 63,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1cVVURlBWR3Q1VFdwRmVrOUVhM05OVkdNMVRucEZNazVFVlRWUFZFbDVUVlJOTkU5VGQybFdWMlExWWpGYVdXRkhiSGxTVms1VFltdGtWRlJ0ZUV0bFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RsWnNhRzloV0VwR1ZURktkVkl4VGs5aVJYQTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1cVFYZE9SRUY0VGxSbk1rMVVaM05OVkdNMVRucEJNazFFUVRCTlJFVXhUMFJaZUU5RGQybFdWMlF6WWxaWk0xcFdiRFJsYW14RFZFUkthMlZITlhaYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RGWnFaR3hYV0dnMlQxVktUVTF0VWpSaWJUbHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 4,
@@ -171405,7 +171413,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 14
+      "classified_attempts": 18
     },
     "weekly": {
       "since": "2026-12-14",
@@ -171415,9 +171423,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-20",
-      "status": "ready",
-      "scanned": 475,
-      "unclassified": 0,
+      "status": "invalid_classifications",
+      "scanned": 479,
+      "unclassified": 3,
       "ambiguous": 81,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -177476,6 +177484,41 @@
           ],
           "topic": "other"
         }
+      },
+      "fStiS784R8s": {
+        "title": "علی پروین: نمی‌دانم چرا تارتار را می‌کوبند!",
+        "published_at": "2026-12-20T10:56:11Z",
+        "generation": 3,
+        "signature": "ffe67d81c6530d37f2013ac4091ef9cbfa8c2644955802579890f9c78d856f86",
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 1
+      },
+      "7oAskxEyabw": {
+        "title": "نظر مشترک حسن روشن و علی پروین؛",
+        "published_at": "2026-12-20T10:56:10Z",
+        "generation": 3,
+        "signature": "70efd25945886fad47bd47e9b27b1af570a3a49edb3d01e7f640da4e79146ac8",
+        "checked_day": "2026-12-20",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "btZR210Afh0": {
+        "title": "علی پروین: هیچ باختی را در فوتبال نمی‌توانستم هضم کنم!",
+        "published_at": "2026-12-20T10:56:05Z",
+        "generation": 3,
+        "signature": "7626f3e561de597f33a0412ac18785c7f1930da419d997ffde9520893da5331d",
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 1
+      },
+      "OTlrTgYnshY": {
+        "title": "علی پروین؛ از ادبیات خاص در رختکن تا رفاقت با استقلالی‌ها!",
+        "published_at": "2026-12-20T10:56:20Z",
+        "generation": 3,
+        "signature": "46bd98a197dbb232f2b545824e5b33fb16981756c2e57e4a307062e9420ce177",
+        "checked_day": "2026-12-20",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -177643,7 +177686,8 @@
         "9SC6j4fZiQo": true,
         "HR98wTF9sMA": true,
         "2-a0Mq-BizY": true,
-        "Mr4OAZJtz5k": true
+        "Mr4OAZJtz5k": true,
+        "7oAskxEyabw": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -177934,15 +177978,6 @@
     }
   },
   "instagram_cover_pending": {
-    "7oAskxEyabw": {
-      "source_id": "instagram:DhKlCwTN55W",
-      "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958273847_1907384257177405_5850926076968941358_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NjIxNzMzMTQyMjQzNjk1MDIxMDcwNjEwOTMzMjAwOTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=-qvBymQF-QEQ7kNvwFoSqjW&_nc_oc=AdpqVxPSH_etZtEh2KSSRw-irmcZlWTZN7JhKOKPIlMaQOsxK3ERQZWQIAr1W127Q_n2vMUn0KfqcawgwGQG38mJ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=d9jMlrAFgXxf6B1J_o8HkQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWZdH-_WWMDKxmRd3FHOcayYR0iON_YItPe9BnZK7MMpg&oe=6B2D84DE",
-      "sha256": "1ab2d1a0c57bcae477a74a976c38f71266769b39c48698add16b7d19390d4284",
-      "created_at": 1797764155.6113093,
-      "checks": 1,
-      "next_check": 1797765379.7895052,
-      "sending": true
-    },
     "OTlrTgYnshY": {
       "source_id": "instagram:DhKjR_Vt7Ch",
       "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.71878-15/958778936_1634063065075051_1067901957305729901_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjIwOTU4MjI2OTY0MDg2NTE4MTA0NjE1MzAwMjU0MjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=cFWTx3TCKkMQ7kNvwFapIOa&_nc_oc=Adp2ys7TwL9Y0tEoA6KJQLaFsg_QnyAnddKOQ15WOWl5q6JTU-NiMPRg81UCRZJ8r9d8kOlAsKZv1qkyWqBYf6ZT&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=oCvatUqvisniIt4hk5mlwg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXoizwIrYGHY9S584lqW55OtUFXA9hvJ5MNykHSA5xZgQ&oe=6B2D6B49",
