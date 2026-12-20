@@ -266,3 +266,17 @@ def __getattr__(name: str):
     if name in defaults:
         return defaults[name]
     return ""
+
+
+# Existing public destinations. The static uploader alone handles these keys.
+STATIC_PLAYLIST_IDS = {
+    "FANS_STADIUM": "PLR2Lb5kN0V38",
+    "POSHTE_KHAT": "PLR0tpppGNZKg",
+    "VIDEOCAST": "PLB86U-RV2aMY",
+    "REFEREE": "PLMAF5r2SrEFU",
+    "TEAM_MELLI": "PLG15F1nvU1DI",
+}
+FUTSAL_TITLE = "فوتسال ایران | لیگ و تیم ملی"
+FUTSAL_ID = "PLTpDdHE7GA5A"
+COACH_PRESS_TITLE = "نشست‌های خبری مربیان | قبل و بعد بازی"
+COACH_PRESS_ID = "PLO89Hq4tKt8s"

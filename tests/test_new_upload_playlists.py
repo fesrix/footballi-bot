@@ -33,6 +33,8 @@ class NewUploadPlaylistsTests(unittest.TestCase):
 
     def youtube(self, *, public=True, owner=fresh.classifier.CHANNEL_ID, list_public=True, list_title=None):
         spec = json.loads(fresh.MANIFEST.read_text())
+        spec["coach_press"] = {"title": fresh.COACH_PRESS_TITLE}
+        spec["futsal"] = {"title": fresh.FUTSAL_TITLE}
         return api(owned=owner, videos=[record(SOURCE, "Video", public=public)], playlists=[
             record(playlist_id, (list_title or spec[key]["title"]) if key == "abadan" else spec[key]["title"],
                    public=list_public)
@@ -55,8 +57,9 @@ class NewUploadPlaylistsTests(unittest.TestCase):
                 model.assert_not_called()
                 save.assert_called()
             insert = service.playlistItems.return_value.insert
-            insert.assert_called_once()
-            snippet = insert.call_args.kwargs["body"]["snippet"]
+            self.assertEqual([c.kwargs["body"]["snippet"]["playlistId"] for c in insert.call_args_list],
+                             [fresh.DESTINATIONS["abadan"]] + ([fresh.COACH_PRESS_ID] if title == PRESS else []))
+            snippet = insert.call_args_list[0].kwargs["body"]["snippet"]
             self.assertEqual(snippet["playlistId"], fresh.DESTINATIONS["abadan"])
             self.assertEqual(snippet["resourceId"]["videoId"], SOURCE)
             self.assertFalse(self.state["new_upload_playlists"])
@@ -89,10 +92,11 @@ class NewUploadPlaylistsTests(unittest.TestCase):
             self.assertNotIn(SOURCE, str(logs.call_args_list))
             self.assertEqual(model.call_count, int(reason == "ambiguous_ai_unavailable"))
             self.assertEqual(self.state["new_upload_playlists"][SOURCE]["attempts"], 1)
-            service.playlistItems.return_value.insert.assert_not_called()
+            for call in service.playlistItems.return_value.insert.call_args_list:
+                self.assertEqual(call.kwargs["body"]["snippet"]["playlistId"], fresh.COACH_PRESS_ID)
 
     def test_similar_name_different_playlist_id_never_writes(self):
-        self.enqueue(PRESS)
+        self.enqueue(CLUB)
         service = self.youtube()
         rows = service.playlists.return_value.list.return_value.execute.return_value["items"]
         rows[0]["id"] = "wrong"
@@ -145,7 +149,7 @@ class NewUploadPlaylistsTests(unittest.TestCase):
         self.assertFalse(self.state["new_upload_playlists"])
 
     def test_exact_destinations_and_already_present(self):
-        for title, key in ((CLUB, "abadan"), (MEMORY, "memories")):
+        for title, key in ((CLUB, "abadan"), (MEMORY, "memories"), ("نشست خبری لیگ برتر فوتسال", "futsal")):
             for exists in (False, True):
                 self.state.clear()
                 self.enqueue(title)
@@ -211,3 +215,57 @@ class NewUploadPlaylistsTests(unittest.TestCase):
         self.assertEqual(self.state["new_upload_playlist_review"], [SOURCE])
         self.assertFalse(self.state["new_upload_playlists"])
 
+    def test_futsal_scope(self):
+        for title in ("نشست خبری سرمربی تیم ملی فوتسال ایران", "نتایج لیگ برتر فوتسال",
+                      "مصاحبه پس از دیدار گهرزمین و گیتی‌پسند", "فوتسال ایران"):
+            self.assertTrue(fresh.iran_futsal(title), title)
+        for title in ("تمرین تیم ملی فوتبال ایران | فوتسال ایران", "گزارش روز | فوتسال ایران", "حضور وحید شمسایی در مسابقات فوتسال محلی شبستری", "صحبت‌های وحید شمسایی",
+                      "بازی تیم ملی فوتبال ایران", "لیگ برتر فوتسال اسپانیا", "گیتی پسند و گهر زمین",
+                      "تورنمنت محلی با حضور مربی تیم ملی فوتسال ایران", "تیم ملی فوتسال برزیل"):
+            self.assertFalse(fresh.iran_futsal(title), title)
+
+    def test_reconciliation_only_after_unique_tag_and_verified_channel(self):
+        import footballi_uploader as u
+        from telegram_fixtures import owner_card
+        item = {"title": "نشست خبری سرمربی تیم ملی فوتسال ایران", "url": "https://footballi.net/video/1234",
+                "mp4_url": "fixture.mp4", "source": "footballi_web", "pending_publication_measurement": {"format": "main"}}
+        card = owner_card(item, "a"*64)
+        card.update(status="upload_uncertain", upload_reconciliation=u.WEBSITE_TAG_RECONCILIATION)
+        self.state.update(pending_queue=[item], uploaded_urls=[], seen_mp4s=[], uploaded_titles=[],
+                          seen_raw_titles=[], published_metadata={}, telegram_review={"items": {"footballi:1234": card}})
+        row = {"video_id": SOURCE, "title": item["title"], "public": True,
+               "owner_tag_scan_complete": True, "reconciliation_tags": [u.instagram_reconciliation_tag(card)]}
+        u.reconcile_telegram_uploads(self.state, [row, row])
+        self.assertNotIn("new_upload_playlists", self.state)
+        u.reconcile_telegram_uploads(self.state, [row])
+        service = api(videos=[record(SOURCE, "test")], playlists=[record("PLTpDdHE7GA5A", fresh.FUTSAL_TITLE)])
+        with patch("footballi_uploader.load_state", return_value=self.state), \
+             patch("footballi_uploader.save_state"), patch("footballi_uploader.get_youtube_client", return_value=service):
+            fresh.main()
+            fresh.main()
+        insert = service.playlistItems.return_value.insert
+        insert.assert_called_once()
+        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["playlistId"], "PLTpDdHE7GA5A")
+
+    def test_futsal_requires_verified_id_and_public_exact_title(self):
+        for bad in (record("other", fresh.FUTSAL_TITLE), record(fresh.FUTSAL_ID, "فوتسال ایران"),
+                    record(fresh.FUTSAL_ID, fresh.FUTSAL_TITLE, public=False),
+                    record(fresh.FUTSAL_ID, fresh.FUTSAL_TITLE, channel="wrong")):
+            self.state.clear()
+            self.enqueue("نشست خبری سرمربی تیم ملی فوتسال ایران")
+            service = api(videos=[record(SOURCE, "test")], playlists=[bad])
+            fresh.process(self.state, lambda: service, Mock(), now=0)
+            service.playlistItems.return_value.insert.assert_not_called()
+            self.assertIn(SOURCE, self.state["new_upload_playlists"])
+
+    def test_actual_conference_only(self):
+        lead = "نشست خبری مربی تیم نمونه قبل از بازی با تیم میزبان"
+        self.assertEqual(fresh.coach_press(lead, ""), lead)
+        for title, body in (("صحبت درباره نشست خبری مربی قبل از بازی", ""),
+                            ("واکنش به نشست خبری مربی", lead), ("پُشتِ خَط | واکنش مربی", lead),
+                            ("ویدیوکست فوتبالی", lead), ("نشست خبری مربی فوتسال بعد از بازی", ""),
+                            ("گزارش", "نشست خبری بازیکن پس از مسابقه"), ("مصاحبه با مربی بعد از بازی", ""),
+                            ("نشست خبری سرمربی در آغاز فصل", ""), ("لغو نشست خبری", lead)):
+            self.assertFalse(fresh.coach_press(title, body), title)
+        self.enqueue(lead, programme=True)
+        self.assertFalse(self.state)
