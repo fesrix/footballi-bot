@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-19 → 2026-12-17
 - Tracked videos: 532
 - Queue size: 6
-- Uploads today: 10
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 4 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -24,8 +24,8 @@
 - Telegram review, 280 videos: Declined during Telegram review.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 1 comments, and kept 8 without a reply.
+- Found 6 new comments; reviewed 6.
+- Sent 0 replies, removed 0 comments, and kept 6 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 3; Shorts: 6; priority uploads: 1.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -55,11 +55,11 @@
 - short: 130 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-20
-- Public uploads indexed: 484 | Awaiting classification: 7 | Reviewed against archive decisions: 147 | Ambiguous: 81 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-21
+- Public uploads indexed: 484 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 83 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
-- Additions this week: 2 archive, 13 new
+- Additions this week: 0 archive, 0 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM)
 - [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 5 related videos
