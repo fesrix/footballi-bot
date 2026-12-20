@@ -706,7 +706,10 @@ def format_publish_metadata(seo, candidate, category, source_url, marker, *, des
     programme_brand = category == "POSHTE_KHAT" or footballi_show(candidate) == "POSHTE_KHAT"
     title = source_packaging.canonicalize_poshte_khat(title, programme=programme_brand)
     def marked_prose(value):
-        return source_packaging.canonicalize_poshte_khat(value, programme=programme_brand)
+        marked = source_packaging.canonicalize_poshte_khat(value, programme=programme_brand)
+        if website_long and source_packaging.poshte_khat_episode(source_title):
+            return source_packaging.episode_intro(marked)
+        return marked
     description = seo.get("description") or ""
     tags = seo.get("tags", ["فوتبالی", "فوتبال ایران"])
     if website_long:
@@ -1880,6 +1883,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     title_category = approval_card.get("programme", cat) if approval_card else cat
     website_long = is_website_long(candidate, is_short)
     website_title = website_description = ""
+    website_episode = False
     if website_long:
         original_title = candidate.get("source_website_title") or publication_source_title(candidate)
         editorial = candidate.get("source_website_description") or candidate.get("source_editorial_description") or ""
@@ -1893,6 +1897,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             save_state(state)
             return False
         candidate.pop("website_title_hold", None)
+        website_episode = source_packaging.poshte_khat_episode(original_title)
+        if website_episode:
+            website_title = source_packaging.episode_title(website_title)
         website_description = website_copy(candidate, website_title, original_title,
             programme_brand=title_category == "POSHTE_KHAT")
     if website_long:
@@ -2148,7 +2155,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
 
     programme_brand = title_category == "POSHTE_KHAT" or footballi_show(candidate) == "POSHTE_KHAT"
     final_title = source_packaging.canonicalize_poshte_khat(final_title, programme=programme_brand)
-    if not exact_instagram:
+    # The plain website episode intro has already passed verification.
+    if not exact_instagram and not website_episode:
         final_desc = source_packaging.canonicalize_poshte_khat(final_desc, programme=programme_brand)
     link_only = (allow_link_only and description_trace.get("basis") == "source_link_only"
                  and marker in final_desc.splitlines()
@@ -2170,6 +2178,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         save_state(state)
         return False
     candidate.pop("instagram_title_hold", None)
+    if website_episode and website_description:
+        website_description = source_packaging.episode_intro(website_description)
     if ((not website_long and (not source_packaging.readable_headline(final_title)
             or source_packaging.clipped_source_prefix(final_title, source_title)))
             or (website_long and (final_title != website_title or not source_packaging.website_title_valid(final_title)

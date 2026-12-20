@@ -48,6 +48,44 @@ _POSHTE_KHAT_LITERAL_SUFFIX = re.compile(
 )
 
 
+_EPISODE_PREFIX = re.compile(
+    r"^[ \t]*" + _POSHTE_KHAT_PROSE_RE.pattern + r"[ \t\u200c\u200d]*[/／|][ \t\u200c\u200d]*(?=[^\s/／|])"
+)
+_EPISODE_INTRO = re.compile(
+    r"^([ \t]*(?:(?:در )?(?:این )?(?:قسمت|اپیزود) از |در )?(?:برنامه(?:ٔ|‌ی| ی)? )?[«\"]?)"
+    + _POSHTE_KHAT_PROSE_RE.pattern + r"(?:[ \t\u200c]+فوتبالی(?!\w))?"
+)
+
+
+def poshte_khat_episode(title):
+    """A delimited website episode prefix, independent of the broad show detector."""
+    return isinstance(title, str) and bool(_EPISODE_PREFIX.match(title))
+
+
+def episode_title(title):
+    styled = _EPISODE_PREFIX.sub(POSHTE_KHAT_TITLE + " | ", title, count=1)
+    # Keep the already validated wording if separator spacing would exceed the cap.
+    return styled if website_title_valid(styled) else title
+
+
+def episode_intro(description):
+    """Style the first line only, after source copy, tags and credit are assembled."""
+    label = "پشت خط فوتبالی"
+    first, newline, rest = description.partition("\n")
+    match = _EPISODE_INTRO.match(first)
+    if match and not _POSHTE_KHAT_LITERAL_SUFFIX.match(first[match.end():]):
+        tail = first[match.end():]
+        # Keep an existing publisher name outside closing quotation marks.
+        if re.match(r'^[»"][ \t]+فوتبالی(?!\w)', tail):
+            label = "پشت خط"
+        styled = match[1] + label + tail + newline + rest
+    elif _POSHTE_KHAT_PROSE_RE.search(description) or not first or first.startswith(("#", "http")):
+        return description
+    else:
+        styled = "این ویدیو از برنامهٔ پشت خط فوتبالی است.\n" + description
+    return styled if len(styled) <= 5000 else description
+
+
 def canonicalize_poshte_khat(text, *, programme=False):
     """Change the spelling of this name only; never add words or edit links."""
     if not isinstance(text, str) or not text:
