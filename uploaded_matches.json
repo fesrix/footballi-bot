@@ -100625,7 +100625,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T08:01:40.191181+00:00",
+    "finished_at": "2026-12-20T11:32:14.245965+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -100649,6 +100649,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 271,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 522,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797715893.904556,
@@ -134075,22 +134093,46 @@
         "reply_id": "UgwgMbD15hMu9h4RiJl4AaABAg.AecqkNirI15AecskLhcovJ",
         "video": "HR98wTF9sMA",
         "reply_basis": "conversation"
+      },
+      "Ugy0ZXs3f3lksombwRt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4e7c075c6221f6a92262f8842ede0583e092ffea88af9d1a72a5188825d7717b",
+        "reviewed_at": 1797753740,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxmmL3aaQPwjNL7IzZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "1609cdd1e1030ee948226a4a691cc6213169dc77c76c55f74a01a076bae37b82",
+        "reviewed_at": 1797753740,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwBNIyEW4tJPIVFZ7l4AaABAg": {
+        "status": "deleted",
+        "reason": "POLITICAL_SLOGAN",
+        "hash": "3ac33d88228c0e8b465c6a4bb5e36648ca522ec6f129ce5c820cd726acaf6169",
+        "reviewed_at": 1797753741,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-19",
-      "read": 548,
-      "write": 1350,
-      "moderation_write": 1300
+      "date": "2026-12-20",
+      "read": 9,
+      "write": 50,
+      "moderation_write": 50
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
-      "replied": 1,
-      "deleted": 0,
+      "reviewed_no_reply": 2,
+      "replied": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -134100,14 +134142,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 548,
-      "write_units": 1350,
-      "moderation_write_units": 1300
+      "read_units": 9,
+      "write_units": 50,
+      "moderation_write_units": 50
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1RVJYcE5SRUV6VFZSSk5VMVVXWE5OVkdNMVRtcGpNRTFVVFhkTlJHTjRUV3ByZUU1cGQybFdWMlExVlROdmVVNHhSbkZPYldoYVpWZDRRMWx0TVc5YVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZHVnFTVE5WVjI4eVlVWnNOV0pGU21saVYyaHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxRWF6Vk9hbFY2VFhwak1rOVVZM05OVkdNMVRtcFZkMDlVYXpKT1ZFMTZUbnBaTlU1NWQybFdWMlExVFVST2VWWllTalZVYWxKSVVURlpkRTlGYURaVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOcmQwMHpTbFpqYm14UFRrVmtSRlpwTURSVFNIQlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 4,
@@ -134122,10 +134164,10 @@
           },
           "2026-12-20": {
             "conversation.model_banter_keep": 13,
-            "conversation.model_no_reply_needed": 10,
+            "conversation.model_no_reply_needed": 12,
             "conversation.model_criticism_keep": 6,
-            "conversation.model_delete": 7,
-            "other.removed": 7,
+            "conversation.model_delete": 8,
+            "other.removed": 8,
             "conversation.model_reply": 4,
             "conversation.draft_anchor_mismatch": 2,
             "conversation.insufficient_reply_quality": 3,
@@ -134139,7 +134181,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998751,
+  "last_successful_run_slot": 998752,
   "footballi_recent_publications": {
     "1083621": 1797753699.4230955,
     "1083617": 1797753699.4230955,
@@ -168817,12 +168859,13 @@
         "generation": 1,
         "sha256": "1e26240a0e71bf384a503e510f38c80e80fefc7a93e871025819076a3d489a8a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبررسی باطل شدن مجوز حرفه ای پرسپولیس بهه دلیل شکایت از AFC\nhttps://footballi.net/video/1083617/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%A8%D8%A7%D8%B7%D9%84-%D8%B4%D8%AF%D9%86-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797752036.0\nویدیوی اصلی | 462 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبررسی باطل شدن مجوز حرفه ای پرسپولیس بهه دلیل شکایت از AFC\nhttps://footballi.net/video/1083617/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%A8%D8%A7%D8%B7%D9%84-%D8%B4%D8%AF%D9%86-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797752036.0\nویدیوی اصلی | 462 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2717
       }
     },
     "updated_at": 1797753659.4706786,
     "keyboard_codes": [
-      "2A5103482166"
+      "7F9319CDCE4C"
     ],
     "receipts": {},
     "link_requests": {},
