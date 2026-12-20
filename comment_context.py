@@ -207,12 +207,44 @@ def reporting_feedback_topic(text):
     return ""
 
 
+# Closed, whole-term equivalences only. The second expression requires a
+# relevant explanatory detail beyond merely naming the same subject.
+_FOOTBALL_TERMS = (
+    (r"گلر|دروازه ?بان", r"فضای?|دفاع|محوطه|زاویه|خروج"),
+    (r"ضد ?حمله", r"فضای?|دفاع|مسیر|هافبک|سرعت"),
+    (r"پاس (?:عمقی|تو عمق|در عمق)", r"دفاع|مهاجم|فضای?|مدافع"),
+    (r"بازپخش|تکرار صحنه", r"زاویه|برخورد|تماس|حرکت|لحظه"),
+    (r"(?:تصویر|نمای|صحنه) آهسته", r"زاویه|برخورد|تماس|حرکت|لحظه"),
+    (r"پنالتی", r"زاویه|برخورد|تماس|شدت|محوطه"),
+    (r"هافبک", r"دفاع|پاس|فضای?|ضد ?حمله|پرس"),
+)
+
+
+def _equivalent_anchor(source, draft, anchor, tone):
+    if (tone not in {"LITERAL", "SARCASM"} or not _GENERAL.search(draft)
+            or _UNSUPPORTED.search(draft) or _club_names(draft)
+            or re.search(r"کُ?ل کُ?ل|لنگی|کیسه کش|شرط بندی|تبلیغ|ربات|https?://|@", source)
+            or re.search(r"[.!؟?؛]\s*\S|مصدوم|اخراج|تبانی|به گفته|طبق گفته|قطعی|پنالتیه", draft)
+            or re.search(r"\b(?:داد|داده|گرفتن|گرفت|باید|حتما|می بریم|بهترین|بدترین|برد|باخت|تبانی)\b", draft)
+            or _LITERAL_AGREEMENT.search(draft)):
+        return False
+    for term, detail in _FOOTBALL_TERMS:
+        pattern = rf"(?<!\w)(?:{term})(?: ?ها(?:ی)?)?(?!\w)"
+        if re.fullmatch(pattern, anchor):
+            return bool(re.search(rf"(?<!\w){re.escape(anchor)}(?!\w)", source) and re.search(pattern, draft)
+                        and re.search(rf"\b(?:{detail})\b", draft))
+    return False
+
+
 def intent_of(text):
     text = _norm(text)
     if _DISCLOSURE.search(text) and _QUESTION.search(text) and _REPLY_TOPIC.search(text):
         return "disclosure"
     if possible_irony(text):
         return "conversation"
+    # A complete general question about tactical effects is not a score query.
+    if re.fullmatch(r"(?:پرس(?: از جلو| شدید)?|دفاع فشرده|پاس عمقی) چه نتیجه ?ای داره ?[؟?]?", text):
+        return "tactics"
     if _RESULT.search(text) and not _OTHER_MATCH_DETAIL.search(text):
         return "result"
     if _NEWS_QUESTION.search(text):
@@ -293,7 +325,7 @@ def render_fact(fact):
     return reply.translate(DIGITS)
 
 
-def draft_issue(text, reply, anchor, tone):
+def draft_issue(text, reply, anchor, tone, *, counts=None):
     """First failed local check, using only fixed labels safe for diagnostics."""
     if not isinstance(tone, str) or tone not in {"LITERAL", "SARCASM", "BANTER"}:
         return "draft_tone"
@@ -310,11 +342,17 @@ def draft_issue(text, reply, anchor, tone):
     if _club_names(reply) - _club_names(text):
         return "draft_new_club"
     intent = intent_of(text)
+    anchor = _norm(anchor).strip(' «»"“”.,،!؟?')
+    source = _norm(text)
+    shared = tokens(text) & tokens(reply)
+    equivalent = (intent in {"tactics", "coverage", "conversation"} and anchor not in shared
+                  and _equivalent_anchor(source, normalized, anchor, tone))
     if intent in {"tactics", "coverage"}:
         # A general mechanism can be explained without reconstructing a play.
         topic = _TACTICS if intent == "tactics" else _COVERAGE
         if (tone != "LITERAL" or _REPORTING_RISK.search(_norm(text))
-                or not any(tokens(m[0]) & tokens(reply) for m in topic.finditer(_norm(text)))
+                or not any(tokens(m[0]) & tokens(reply) or (equivalent and tokens(m[0]) & tokens(anchor))
+                           for m in topic.finditer(source))
                 or not _GENERAL.search(normalized) or _UNSUPPORTED.search(normalized)
                 or not (tokens(reply) - tokens(text) - {"تونه", "وقتی", "اگه", "اگر", "میشه", "میتونه"})):
             return "draft_mechanism"
@@ -334,15 +372,12 @@ def draft_issue(text, reply, anchor, tone):
             or re.search(r"(?:گل رو زد|گل زدند|گل شد|داور اشتباه کرد|پنالتی بود|آفساید بود|من آدمم|من ادمینم|ما دیدیم|همراه گرامی|نظر ارزشمند|درست می\s*گی|دقیقا|حق با شما|ممنون از نظرت|"
                          r"خودم|دیدم|ما رفتیم|من اونجا|من انسان|من ربات نیستم|پیگیری می\s*کنیم)", normalized)):
         return "draft_risk"
-    source = _norm(text)
     if normalized == source or (_DISCLOSURE.search(normalized) and intent != "disclosure"):
         return "draft_echo_or_identity"
     # A quoted word or short Persian compound can normalize to multiple
     # tokens. Require the entire phrase on both sides, never a guessed anchor.
-    anchor = _norm(anchor).strip(' «»"“”.,،!؟?')
     if not anchor:
         return "draft_missing_anchor"
-    shared = tokens(text) & tokens(reply)
     if intent == "conversation" and _club_names(anchor):
         return "draft_club_only"
     if anchor in shared:
@@ -354,6 +389,10 @@ def draft_issue(text, reply, anchor, tone):
         if re.search(phrase, source) and re.search(phrase, normalized):
             if intent != "conversation" or (_GENERAL.search(normalized) and not _UNSUPPORTED.search(normalized)):
                 return ""
+    if equivalent:
+        if counts is not None:
+            counts.count("draft_equivalent_anchor", intent)
+        return ""
     return "draft_anchor_mismatch"
 
 

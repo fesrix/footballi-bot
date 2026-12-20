@@ -45,7 +45,9 @@ scorers, injuries or referees. For other conversations, leave fact_id empty
 and write the reply first. Then copy ONE distinctive Persian football word
 (3+ letters) verbatim from BOTH comment_text and reply into anchor, without
 quotes, punctuation or suffix changes. Never use a title word alone, a team
-alone, generic بازی/تیم/نظر, or a synonym. If impossible, IGNORE.
+alone or generic بازی/تیم/نظر. Prefer the same word in natural Persian.
+For a common football equivalent, keep anchor exactly as the viewer wrote
+it and explain the mechanism with a concrete detail. Never guess a topic.
 Irony, playful rivalry and frustration alone don't warrant deletion. Emoji
 alone proves nothing. If tone is unclear, IGNORE with UNCERTAIN. Never
 endorse mock praise, repeat allegations, insult a fan or escalate rivalry.

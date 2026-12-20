@@ -152,3 +152,17 @@ Compare valid model_reply proposals with ready and sent by intent. Review
 whether missing anchors decrease alongside unchanged safety on held-out
 criticism, irony and missing-fact examples. Never treat more posts as proof
 of quality. No draft regeneration request or new provider is used.
+
+## Reviewing comments.v5
+
+Count draft_equivalent_anchor as a subset of accepted drafts before batch
+deduplication. It records a whole viewer term paired with a reviewed
+football equivalent and a relevant detail in a general explanation.
+It does not confirm delivery. Check ready, duplicate and sent separately.
+The active histogram rotates with this revision. No backlog policy change.
+
+The synthetic runner cases in test_comment_football_terms.py intentionally
+target this failure. They measure local acceptance for supplied proposals,
+not provider judgment, how many viewers warranted replies, or live quality.
+Evaluate future missed questions separately from draft rejections. Do not
+infer that a recorded mismatch would have been safe to publish.
