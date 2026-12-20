@@ -217,3 +217,14 @@ class Batch(unittest.TestCase):
                 self.run_batch()
         send.assert_called_once()
         self.assertEqual(send.call_args.args[0].method, "PUT")
+
+    def test_abbas_aghaei_approved_first_line_is_title_only_edit(self):
+        key = "khMr6udS9uA"
+        first = ("در این قسمت از برنامه پشت خط فوتبالی، عباس آقایی بازیکن اسبق پرسپولیس و سپاهان "
+                 "درباره بازی حساس اخیر این دو تیم صحبت می‌کند. او معتقد است همه پرسپولیسی‌ها برای تارتار بازی کردند.")
+        row = next(r for r in self.rows if r["id"] == key)
+        self.assertEqual((row["first_before"], row["first_after"]), (first, first))
+        before = self.items[key]["snippet"]["description"].encode("utf-8")
+        self.run_batch()
+        self.assertEqual(self.items[key]["snippet"]["description"].encode("utf-8"), before)
+        self.assertEqual(self.items[key]["snippet"]["title"], row["title_after"])

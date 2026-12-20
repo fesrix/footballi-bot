@@ -13,7 +13,7 @@ from requests.adapters import HTTPAdapter
 from episode_archive_preview import CHANNEL_ID, EPISODES, PLAYLIST, owned
 
 REQUEST = Path(".github/approved-episodes-50669569671.json")
-DIGEST = "5e8fcc71d55396f6639ad972f2f30943faef54e4503972a883b05022ec09a4e7"
+DIGEST = "fe78c4191a65666e8d92a955c8bbba9acbd8ab709ce2c3b11223b82c9edd418f"
 REPO = "fesrix/footballi-bot"
 WRITABLE = {"title", "description", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage"}
 OUTPUT = {"channelId", "publishedAt", "thumbnails", "channelTitle", "liveBroadcastContent", "localized"}
