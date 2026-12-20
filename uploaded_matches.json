@@ -1505,7 +1505,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 247,
+      "attempt_count": 248,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1576,7 +1576,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 122,
+      "attempt_count": 123,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1654,7 +1654,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797611615.9772124,
-      "attempt_count": 115,
+      "attempt_count": 116,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1709,7 +1709,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797628753.4085348,
-      "attempt_count": 98,
+      "attempt_count": 99,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -1765,7 +1765,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797634527.558764,
-      "attempt_count": 91,
+      "attempt_count": 92,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1820,7 +1820,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797680752.491512,
-      "attempt_count": 61,
+      "attempt_count": 62,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -100700,13 +100700,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-20T12:03:25.007164+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-20T09:01:34.890553+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -100721,28 +100719,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "5e7f703316224b79",
+      "revision": "f093ae92dffca4d1",
       "changes": [
+        "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 271,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 522,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 6,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797715893.904556,
@@ -134378,7 +134359,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-20T12:00:58.058606+03:30",
+    "fetched_at": "2026-12-20T12:31:05.459416+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -134411,7 +134392,10 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797756803.6313963
+      "next_media_attempt": 1797756803.6313963,
+      "source_website_title": "پنالتی‌هایی که در تاریخ ماندگار شدند",
+      "source_website_description": "",
+      "source_website_og_description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | رئال مادرید,کریستیانو رونالدو,لیگ قهرمانان اروپا,زین الدین زیدان,پنالتی"
     },
     {
       "video_id": 1083617,
@@ -134438,7 +134422,7 @@
       "discovery_timestamp": 1797753699.9347615,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1083600,
@@ -168983,17 +168967,23 @@
         "card": "پیشنهاد انتشار\nبررسی باطل شدن مجوز حرفه ای پرسپولیس بهه دلیل شکایت از AFC\nhttps://footballi.net/video/1083617/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%A8%D8%A7%D8%B7%D9%84-%D8%B4%D8%AF%D9%86-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-AFC\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797752036.0\nویدیوی اصلی | 462 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 2717,
         "decided_at": "2026-12-20T09:00:57.179375+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1083601": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "ad45487359c008604f0379d551e38abc",
+        "generation": 1,
+        "sha256": "d8bddd10fa13b9cc1bb112f078e7e77ff167ac56e1758f80ec789afb5335dd6d",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nپنالتی‌هایی که در تاریخ ماندگار شدند\nhttps://footballi.net/video/1083601/%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D9%87%D8%A7%DB%8C%DB%8C-%DA%A9%D9%87-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%B4%D8%AF%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797755432.0\nویدیوی اصلی | 512 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797757257.1794012,
     "keyboard_codes": [
       "7F9319CDCE4C"
     ],
-    "receipts": {
-      "2719": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
