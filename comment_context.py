@@ -325,6 +325,17 @@ def render_fact(fact):
     return reply.translate(DIGITS)
 
 
+def _specific_clarification(source, draft):
+    # A question may identify a missing scene, never append a poll to an answer.
+    if re.search(r"\d|دقیقه|نیمه|چرا|چطور|فرق|تفاوت|قانون", source):
+        return False
+    question = re.fullmatch(
+        r"(?:منظورت )?کدوم (پنالتی|صحنه|برخورد|خطا|کارت زرد) (?:رو می گی|رو می گین|بود|هست)[؟?]", draft)
+    if not question or question[1] not in source:
+        return False
+    return bool(re.search(r"\b(?:اون|کدوم|چند|دو|سه|توضیح|منظورم)\b", source))
+
+
 def draft_issue(text, reply, anchor, tone, *, counts=None):
     """First failed local check, using only fixed labels safe for diagnostics."""
     if not isinstance(tone, str) or tone not in {"LITERAL", "SARCASM", "BANTER"}:
@@ -336,6 +347,12 @@ def draft_issue(text, reply, anchor, tone, *, counts=None):
     if not 3 <= len(reply.split()) <= 18 or len(reply) > 170:
         return "draft_length"
     normalized = _norm(reply)
+    if (re.search(r"[؟?]|نظرت(?:ون)? چیه|نظر شما چیه|شما چی|موافقی|فکر می کنین چی|تو چی می گی|نظرت رو بگو|نظرتون رو بگین", normalized)
+            and not _specific_clarification(_norm(text), normalized)):
+        return "draft_filler"
+    if re.search(r"\b(?:کارت زرد|پنالتی|اخراج|آفساید)\b", normalized) and re.search(
+            r"\b(?:گرفت|داد|نداد|نگرفت|درست بود|اشتباه بود|حقش بود|پنالتیه|قطعا|صد درصد|درسته|اشتباهه|باید می گرفت|باید می داد)\b", normalized):
+        return "draft_fact"
     if (_FILLER.search(normalized.rstrip(" .!؟"))
             or re.search(r"نظر(?:ها|های|ات) (?:مختلف|متفاوت)|هر کسی (?:یه )?نظر|بحث برانگیز بود$", normalized.rstrip(" .!؟"))):
         return "draft_filler"

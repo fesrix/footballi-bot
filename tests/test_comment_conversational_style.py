@@ -33,7 +33,7 @@ class ConversationalCommentStyleTests(unittest.TestCase):
              None),
             ("چه داوری بی‌نقصی! فقط سه تا پنالتی نگرفت 😂",
              decision("انگار حرفت بیشتر سر صحنه‌های پنالتیه؛ کدوم پنالتی رو می‌گی؟", anchor="پنالتی", tone="SARCASM"),
-             "انگار حرفت بیشتر سر صحنه‌های پنالتیه؛ کدوم پنالتی رو می‌گی؟"),
+             None),
             ("نتیجه بازی امروز پرسپولیس چند شد؟", decision(fact_id="fixture-match"),
              "بازی با این نتیجه تموم شد: پرسپولیس ۳، سپاهان ۱."),
             ("مرسی از کانال خوبتون.", decision(action="IGNORE"), None),
