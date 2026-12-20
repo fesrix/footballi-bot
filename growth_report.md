@@ -14,26 +14,26 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 522 videos: The file did not pass the video quality or format checks.
 - Telegram review, 272 videos: Declined during Telegram review.
 
 ### Comments
 - Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Sent 0 replies, removed 1 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 186 | 1457975 | 638708.0 | 1617 |
-| VIDEO | 299 | 306091 | 528648.0 | 600 |
+| SHORTS | 186 | 1457954 | 638754.0 | 1617 |
+| VIDEO | 299 | 306091 | 528649.0 | 600 |
 | SUMMARY | 19 | 44411 | 159305.0 | 85 |
 | POSHTE_KHAT | 10 | 4986 | 11935.0 | 12 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -49,7 +49,7 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-17 | Revision: f093ae92dffca4d1
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 180 mature samples, preferred Tehran times: 16:00
 - short: 130 mature samples, preferred Tehran times: 12:00, 18:00
