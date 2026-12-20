@@ -17,22 +17,22 @@
 - Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 527 videos: The file did not pass the video quality or format checks.
 - Telegram review, 281 videos: Declined during Telegram review.
 
 ### Comments
-- Found 19 new comments; reviewed 19.
-- Sent 0 replies, removed 3 comments, and kept 16 without a reply.
+- Found 6 new comments; reviewed 6.
+- Sent 1 replies, removed 1 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 191 | 1457954 | 638754.0 | 1617 |
+| SHORTS | 191 | 1457947 | 638775.0 | 1617 |
 | VIDEO | 302 | 306091 | 528649.0 | 600 |
 | SUMMARY | 19 | 44411 | 159305.0 | 85 |
 | POSHTE_KHAT | 11 | 4986 | 11935.0 | 12 |
@@ -61,11 +61,7 @@
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM)
-- [Existing list](https://www.youtube.com/playlist?list=PLB86U-RV2aMY) ویدیوکست فوتبالی (برنامه اختصاصی) · 5 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLG15F1nvU1DI) تیم ملی فوتبال ایران و لژیونرها · 5 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLMAF5r2SrEFU) کارشناسی داوری و صحنه‌های مشکوک · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLR0tpppGNZKg) پُشتِ خَط (برنامه اختصاصی فوتبالی) · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 42 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 6 related videos
@@ -73,6 +69,10 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 12 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 23 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 55 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLeTruie5PVSg) فوتبال برتر · 8 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 149 related videos
 - باشگاه صنعت نفت · 12 related, 3 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - مصاحبه‌های فوتبال ایران | Shorts · 5 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=5A8yyByGDhc), [Video](https://www.youtube.com/watch?v=N8Vk-1c2Vic), [Video](https://www.youtube.com/watch?v=OawsusTUJ_0)
 - باشگاه ذوب آهن · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
