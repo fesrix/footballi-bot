@@ -278,3 +278,5 @@ STATIC_PLAYLIST_IDS = {
 }
 FUTSAL_TITLE = "فوتسال ایران | لیگ و تیم ملی"
 FUTSAL_ID = "PLTpDdHE7GA5A"
+COACH_PRESS_TITLE = "نشست‌های خبری مربیان | قبل و بعد بازی"
+COACH_PRESS_ID = "PLO89Hq4tKt8s"

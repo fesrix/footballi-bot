@@ -119,3 +119,20 @@ class PlaylistTests(unittest.TestCase):
         smart.exclude_archive_destinations({}, [], additions, candidates, Mock())
         self.assertEqual(additions, {"other": {}})
         self.assertEqual(candidates[0]["required"], 0)
+
+    def test_static_hint_survives_missing_public_snapshot_and_uses_single_writer(self):
+        from footballi_uploader import remember_static_matches
+        from test_archive_playlist_worker import api, record
+        key = "POSHTE_KHAT"
+        pid = STATIC_PLAYLIST_IDS[key]
+        metadata = {}
+        remember_static_matches(metadata, "پُشتِ خَط | مهمان برنامه")
+        state = {"published_metadata": {"fixture0001": metadata}}
+        service = api(playlists=[record(pid, PLAYLIST_DEFINITIONS[key]["title"])])
+        organize_existing_channel_videos(service, [], STATIC_PLAYLIST_IDS, state)
+        self.assertIn("pending_static", metadata)
+        row = {"video_id": "fixture0001", "title": "مهمان برنامه", "public": True}
+        for _ in range(2):
+            organize_existing_channel_videos(service, [row], STATIC_PLAYLIST_IDS, state)
+        service.playlistItems.return_value.insert.assert_called_once()
+        self.assertNotIn("pending_static", metadata)

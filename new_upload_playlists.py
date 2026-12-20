@@ -6,7 +6,7 @@ import re
 import subprocess
 import time
 
-from config import FUTSAL_TITLE, FUTSAL_ID
+from config import FUTSAL_TITLE, FUTSAL_ID, COACH_PRESS_TITLE, COACH_PRESS_ID
 from archive_playlist_state import GitArchiveState
 from archive_playlist_worker import (
     DATA_ERRORS, MANIFEST, MANUAL_WORKFLOW, ReviewRequired, Worker, classifier,
@@ -16,6 +16,7 @@ from archive_playlist_worker import (
 
 DESTINATIONS = {"abadan": "PLMrof-hwr2Uk", "memories": "PLKYOAk4Yilsc"}
 DESTINATIONS["futsal"] = FUTSAL_ID
+DESTINATIONS["coach_press"] = COACH_PRESS_ID
 QUEUE_CAP = 24
 BATCH_CAP = 2
 ATTEMPT_CAP = 4
@@ -116,13 +117,47 @@ def source_evidence(title, editorial):
     return ""
 
 
-def record_confirmed_upload(state, video_id, title, editorial="", *, trusted_source):
+def coach_press(title, editorial):
+    """One original lead must establish event, role and match."""
+    if not isinstance(title, str) or not title.strip():
+        return ""
+    texts = (title, editorial if isinstance(editorial, str) else "")
+    combined = classifier.norm(" ".join(texts))
+    if any(contains_source_instruction(t) or iran_futsal(t) for t in texts):
+        return ""
+    if any(classifier.contains(combined, word) for word in (
+            "فوتسال", "والیبال", "بسکتبال", "پشت خط", "ویدیوکست", "ویدیو کست", "ویدئوکست",
+            "میکسدزون", "میکسد زون", "مصاحبه", "گفتگو", "گفت و گو", "لغو", "غیبت",
+            "درباره نشست", "واکنش به نشست", "در مورد نشست", "تحلیل نشست", "برگزار نشد")):
+        return ""
+    for text in texts:
+        lead = text.partition("|")[0].strip().splitlines()
+        if not lead or len(lead[0]) > 160:
+            continue
+        line = classifier.norm(lead[0])
+        if len(re.findall(r"\b(?:سرمربی|مربی)\b", line)) != 1 or classifier.contains(line, "درباره"):
+            continue
+        if re.match(r"^(?:نشست|کنفرانس) خبری (?:[آ-ی]+ ){0,5}(?:سرمربی|مربی) "
+                    r"(?:[آ-ی]+ ){0,7}(?:پس از|بعد از|قبل از|پیش از) "
+                    r"(?:(?:بازی|دیدار|مسابقه)\b|(?:برد|پیروزی|مساوی|تساوی|شکست) (?:با|برابر|مقابل) .+)", line):
+            return lead[0]
+    return ""
+
+
+def record_confirmed_upload(state, video_id, title, editorial="", *, trusted_source, programme=False):
     if not trusted_workflow() or not isinstance(video_id, str) or not classifier.ID.fullmatch(video_id):
         return
-    if trusted_source and (evidence := source_evidence(title, editorial)):
+    if not trusted_source:
+        return
+    press = "" if programme else coach_press(title, editorial)
+    evidence = source_evidence(title, editorial)
+    if evidence or press:
         queue = state.setdefault("new_upload_playlists", {})
         if len(queue) < QUEUE_CAP:
-            queue.setdefault(video_id, {"evidence": evidence, "attempts": 0, "retry_at": 0})
+            item = {"evidence": evidence, "attempts": 0, "retry_at": 0}
+            if press:
+                item["coach_press"] = press
+            queue.setdefault(video_id, item)
         elif video_id not in queue:
             print("[NEW-PLAYLISTS] queue_capacity_reached")
 
@@ -132,6 +167,13 @@ def assign(worker, video_id, item, targets):
         print("[NEW-PLAYLISTS] video_missing_private_or_unowned")
         return False
     evidence = item["evidence"]
+    complete = assign_original(worker, video_id, evidence, targets) if evidence else True
+    if coach_press(item.get("coach_press"), ""):
+        return insert_matches(worker, video_id, {"coach_press"}, targets) and complete
+    return complete
+
+
+def assign_original(worker, video_id, evidence, targets):
     direct, uncertain = topic_evidence(evidence)
     keys = set(direct) & DESTINATIONS.keys()
     if iran_futsal(evidence):
@@ -164,6 +206,10 @@ def assign(worker, video_id, item, targets):
     if not keys:
         print("[NEW-PLAYLISTS] no_supported_assignment")
         return True
+    return insert_matches(worker, video_id, keys, targets)
+
+
+def insert_matches(worker, video_id, keys, targets):
     for key in sorted(keys):
         playlist_id = targets.get(key)
         if not playlist_id:
@@ -193,6 +239,7 @@ def process(state, get_client, save, *, now=None):
 
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     manifest["futsal"] = {"title": FUTSAL_TITLE, "id": DESTINATIONS["futsal"]}
+    manifest["coach_press"] = {"title": COACH_PRESS_TITLE, "id": COACH_PRESS_ID}
     store = GitArchiveState()
     worker = Worker(get_client(), store.data, store.save, "new", manifest)
     channel = worker.read(worker.youtube.channels().list(part="id", mine=True))["items"]
@@ -209,7 +256,7 @@ def process(state, get_client, save, *, now=None):
             reason = "missing_or_duplicate_id"
         elif not owned_public(rows[0]):
             reason = "private_or_unowned"
-        elif key == "futsal" and rows[0]["snippet"].get("title") != FUTSAL_TITLE:
+        elif key in {"futsal", "coach_press"} and rows[0]["snippet"].get("title") != manifest[key]["title"]:
             reason = "title_mismatch"
         elif classifier.norm(rows[0]["snippet"].get("title")) != classifier.norm(manifest[key]["title"]):
             reason = "title_mismatch"

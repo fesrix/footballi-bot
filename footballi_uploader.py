@@ -1075,22 +1075,51 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
     return videos
 
 
+def remember_static_matches(metadata, source_title):
+    # A bounded priority hint for the existing static writer only.
+    keys = detect_all_matching_playlists("", source_title=source_title)
+    pinned = [k for k in keys if k in STATIC_PLAYLIST_IDS]
+    if pinned:
+        metadata["pending_static"] = {"keys": pinned, "attempts": 0}
+
+
 def organize_existing_channel_videos(youtube, channel_videos: list, playlists_map: dict, state: dict, max_ops_per_run: int = 3):
     ops = 0
     assignments = state.setdefault("playlist_assignments", {})
 
     matches = [(vid, video_playlist_keys(vid, state)) for vid in channel_videos if vid.get("public")]
     fresh_categories = {key for key in playlists_map if PLAYLIST_DEFINITIONS.get(key, {}).get("minimum_public_videos")}
+    def pending(video):
+        return state.get("published_metadata", {}).get(video["video_id"], {}).get("pending_static", {})
+
     matches.sort(key=lambda entry: not any(
         key in fresh_categories and key not in assignments.get(entry[0]["video_id"], [])
         for key in entry[1]))
+    attempted = {}
+    # Leave at least one check for ordinary curation when multiple slots exist.
+    for vid, _ in matches:
+        if ops >= min(2, max_ops_per_run - 1) or state.get("quota_exhausted_date") == get_quota_reset_key():
+            break
+        hint = pending(vid)
+        if not hint:
+            continue
+        vid_id = vid["video_id"]
+        keys = [k for k in hint["keys"] if k in STATIC_PLAYLIST_IDS and k not in assignments.get(vid_id, [])]
+        if keys:
+            attempted[vid_id] = keys
+            hint["attempts"] += 1
+            ops += add_video_to_playlists(youtube, vid_id, keys, playlists_map, state,
+                                          max_checks=min(2, max_ops_per_run - 1) - ops)
+        if set(keys).issubset(assignments.get(vid_id, [])) or hint["attempts"] >= 4:
+            state["published_metadata"][vid_id].pop("pending_static")
+
     for vid, target_keys in matches:
         if ops >= max_ops_per_run or state.get("quota_exhausted_date") == get_quota_reset_key():
             break
         vid_id = vid["video_id"]
         current_keys = set(assignments.get(vid_id, []))
         missing_keys = [key for key in target_keys
-                        if key in playlists_map and key not in current_keys]
+                        if key in playlists_map and key not in current_keys and key not in attempted.get(vid_id, [])]
         if missing_keys:
             ops += add_video_to_playlists(youtube, vid_id, missing_keys, playlists_map, state,
                                           max_checks=max_ops_per_run - ops)
@@ -2317,7 +2346,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         vid_id = response["id"]
         new_upload_playlists.record_confirmed_upload(
             state, vid_id, candidate.get("source_website_title") or source_title,
-            candidate.get("source_editorial_description"),
+            candidate.get("source_editorial_description") or candidate.get("source_website_description"),
+            programme=route == "trusted_show" or bool(footballi_show(candidate)),
             trusted_source=website_long or official_instagram_short(candidate, is_short, route)
             or (is_trusted_source_url(source_url) and urlsplit(source_url).hostname in {"footballi.net", "www.footballi.net"}),
         )
@@ -2360,6 +2390,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             "topic": topic_for(candidate["title"]),
             "source_title": candidate["title"],
         }
+        remember_static_matches(state["published_metadata"][vid_id], candidate.get("source_website_title") or candidate["title"])
         if cover_requested and not instagram_cover.schedule(state, vid_id, candidate, approval_card):
             thumb_measurement.update(source="youtube_default", outcome="cover_not_scheduled")
         tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
@@ -2491,6 +2522,8 @@ def reconcile_telegram_uploads(state, channel_videos):
                     **item.get("pending_publication_measurement", {}),
                     "published_at": row.get("published_at"),
                 })
+                remember_static_matches(state["published_metadata"][row["video_id"]],
+                                        item.get("source_website_title") or item["title"])
                 # A unique owner-tag match resolves the same pending upload.
                 # Never enqueue from a public description marker alone.
                 if ((mode == WEBSITE_TAG_RECONCILIATION and is_short is False and is_website_long(item, False))
@@ -2498,7 +2531,8 @@ def reconcile_telegram_uploads(state, channel_videos):
                             and official_instagram_short(item, True, "telegram_review"))):
                     new_upload_playlists.record_confirmed_upload(
                         state, row["video_id"], item.get("source_website_title") or publication_source_title(item),
-                        item.get("source_editorial_description"), trusted_source=True)
+                        item.get("source_editorial_description") or item.get("source_website_description"), trusted_source=True,
+                        programme=bool(footballi_show(item) or record.get("programme") in {"VIDEOCAST", "POSHTE_KHAT"}))
                 measurement = item.get("pending_publication_measurement", {}).get("thumbnail", {})
                 if (mode == INSTAGRAM_TAG_RECONCILIATION and measurement.get("source") == "instagram_original"
                         and measurement.get("outcome") == "pending" and instagram_cover.verified(item)):

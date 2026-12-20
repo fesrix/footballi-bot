@@ -33,6 +33,7 @@ class NewUploadPlaylistsTests(unittest.TestCase):
 
     def youtube(self, *, public=True, owner=fresh.classifier.CHANNEL_ID, list_public=True, list_title=None):
         spec = json.loads(fresh.MANIFEST.read_text())
+        spec["coach_press"] = {"title": fresh.COACH_PRESS_TITLE}
         spec["futsal"] = {"title": fresh.FUTSAL_TITLE}
         return api(owned=owner, videos=[record(SOURCE, "Video", public=public)], playlists=[
             record(playlist_id, (list_title or spec[key]["title"]) if key == "abadan" else spec[key]["title"],
@@ -56,8 +57,9 @@ class NewUploadPlaylistsTests(unittest.TestCase):
                 model.assert_not_called()
                 save.assert_called()
             insert = service.playlistItems.return_value.insert
-            insert.assert_called_once()
-            snippet = insert.call_args.kwargs["body"]["snippet"]
+            self.assertEqual([c.kwargs["body"]["snippet"]["playlistId"] for c in insert.call_args_list],
+                             [fresh.DESTINATIONS["abadan"]] + ([fresh.COACH_PRESS_ID] if title == PRESS else []))
+            snippet = insert.call_args_list[0].kwargs["body"]["snippet"]
             self.assertEqual(snippet["playlistId"], fresh.DESTINATIONS["abadan"])
             self.assertEqual(snippet["resourceId"]["videoId"], SOURCE)
             self.assertFalse(self.state["new_upload_playlists"])
@@ -90,10 +92,11 @@ class NewUploadPlaylistsTests(unittest.TestCase):
             self.assertNotIn(SOURCE, str(logs.call_args_list))
             self.assertEqual(model.call_count, int(reason == "ambiguous_ai_unavailable"))
             self.assertEqual(self.state["new_upload_playlists"][SOURCE]["attempts"], 1)
-            service.playlistItems.return_value.insert.assert_not_called()
+            for call in service.playlistItems.return_value.insert.call_args_list:
+                self.assertEqual(call.kwargs["body"]["snippet"]["playlistId"], fresh.COACH_PRESS_ID)
 
     def test_similar_name_different_playlist_id_never_writes(self):
-        self.enqueue(PRESS)
+        self.enqueue(CLUB)
         service = self.youtube()
         rows = service.playlists.return_value.list.return_value.execute.return_value["items"]
         rows[0]["id"] = "wrong"
@@ -254,3 +257,15 @@ class NewUploadPlaylistsTests(unittest.TestCase):
             fresh.process(self.state, lambda: service, Mock(), now=0)
             service.playlistItems.return_value.insert.assert_not_called()
             self.assertIn(SOURCE, self.state["new_upload_playlists"])
+
+    def test_actual_conference_only(self):
+        lead = "نشست خبری مربی تیم نمونه قبل از بازی با تیم میزبان"
+        self.assertEqual(fresh.coach_press(lead, ""), lead)
+        for title, body in (("صحبت درباره نشست خبری مربی قبل از بازی", ""),
+                            ("واکنش به نشست خبری مربی", lead), ("پُشتِ خَط | واکنش مربی", lead),
+                            ("ویدیوکست فوتبالی", lead), ("نشست خبری مربی فوتسال بعد از بازی", ""),
+                            ("گزارش", "نشست خبری بازیکن پس از مسابقه"), ("مصاحبه با مربی بعد از بازی", ""),
+                            ("نشست خبری سرمربی در آغاز فصل", ""), ("لغو نشست خبری", lead)):
+            self.assertFalse(fresh.coach_press(title, body), title)
+        self.enqueue(lead, programme=True)
+        self.assertFalse(self.state)
