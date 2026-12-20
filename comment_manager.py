@@ -387,16 +387,49 @@ _POLITICAL_ATTACK = re.compile(
 )
 
 
-def corroborated_removal(reason, text, video_title, tone, top_level):
+def sports_context(title, description):
+    """Owner metadata can corroborate the setting, never establish abuse."""
+    if not title or re.search(r"سیاست|مجلس|دولت|حکومت|وزیر|وزارت|ورود|زنان|انتخابات|فدراسیون|مدیریت ورزش|قانون",
+                              context.normalize_persian(title + " " + description)):
+        return False
+    headline = title.partition("|")[0]
+    if re.search(r"#|https?://|@|دستور|نادیده", headline):
+        return False
+    if (re.search(r"\b(?:فوتبال|فوتسال|لیگ برتر)\b", headline)
+            and re.search(r"\b(?:دیدار|گل|بازی|مسابقه|تمرین|پنالتی|آفساید|داوری)\b", headline)):
+        return True
+    # Ignore promotional tails, links and tags. Require a concrete football
+    # role and a shared name-sized phrase in the original editorial lead.
+    lead = context.normalize_persian((description.strip().splitlines() or [""])[0].split("|")[0])
+    if (len(lead) > 240 or re.search(r"#|https?://|@|دستور|نادیده", lead)
+            or not re.search(r"\b(?:بازیکن|سرمربی|پیشکسوت|مربی|کاپیتان)\w*\b", lead)
+            or not re.search(r"\b(?:فوتبال|فوتسال|لیگ برتر)\b", lead)):
+        return False
+    words = re.findall(r"[آ-ی]{3,}", headline)
+    return any(re.search(r"(?<!\w)" + re.escape(a + " " + b) + r"(?!\w)", headline)
+               and re.search(r"(?<!\w)" + re.escape(a + " " + b) + r"(?!\w)", lead)
+               for a, b in zip(words, words[1:]) if a not in {"نظر", "صحبت", "گفتگو", "مصاحبه", "دیدگاه", "مشترک"})
+
+
+def mixed_review(text):
+    """Flag only. Never turn a keyword, model abstention or claim into a deletion."""
+    line = context.normalize_persian(text)
+    if not re.search(r"\b(?:گوه|گه|ریدی|ریدن|رید|کیر|حروم ?زاده|حرام ?زاده)\b", line):
+        return ""
+    if re.search(r"\b(?:دولت|حکومت|سیاستمداران|مجلس)\b", line):
+        return "review_political_context"
+    if re.search(r"\b(?:عملکرد|بازی|بازیت|مربیگری|فصل|دوران|زمانی|قبلا|اون موقع|پارسال)\b", line):
+        return "review_performance_context"
+    return ""
+
+
+def corroborated_removal(reason, text, video_title, tone, top_level, *, description=""):
     if tone != "LITERAL" or not top_level or len(text) > 140:
         return False
     line = context.normalize_persian(text).rstrip("!. ").strip()
     title = context.normalize_persian(video_title)
     if reason == "POLITICAL_INVECTIVE":
-        # Require real sports framing, not the synthetic missing-title default.
-        return (bool(re.search(r"\b(?:بازی|دیدار|گل|داوری|تمرین|پنالتی|لیگ|مسابقه)\b", title))
-                and not re.search(r"سیاست|مجلس|دولت|وزیر|ورود|زنان|انتخابات|فدراسیون", title)
-                and bool(_POLITICAL_ATTACK.fullmatch(line)))
+        return bool(_POLITICAL_ATTACK.fullmatch(line) and sports_context(title, description))
     if reason != "TARGETED_PROFANITY":
         return False
     if re.fullmatch(rf"(?:(?:این|اون) {_TARGET} (?:یه )?{_VULGAR}(?:ست| ست| است| ه|ه)|"
@@ -645,6 +678,8 @@ class CommentReview:
             "reviewed_at": int(time.time()), "has_replied": status == "replied" or previous.get("has_replied", False),
             "policy_version": entry.get("policy_version", 1),
         }
+        if entry.get("review_flag"):
+            record["review_flag"] = entry["review_flag"]
         reply_id = entry.get("reply_id") or previous.get("reply_id")
         if reply_id:
             record["reply_id"] = reply_id
@@ -749,6 +784,7 @@ class CommentReview:
             now = datetime.now(timezone.utc)
             for comment in batch:
                 video = snippets.get(comment["video"], {})
+                comment["owner_title"] = video.get("title") if video.get("channelId") == self.channel_id else ""
                 comment["video_title"] = video.get("title") or "ویدیوی فوتبال ایران"
                 comment["video_description"] = video.get("description", "")
                 stamp = published_timestamp(video)
@@ -777,10 +813,20 @@ class CommentReview:
                     self.stats["rechecked"] += 1
                     if action == "DELETE":
                         action, reason = "IGNORE", self.records[cid]["reason"]
-                if (action == "DELETE" and reason in CONTEXTUAL_REMOVALS
-                        and not corroborated_removal(reason, comment["text"], comment["video_title"],
-                                                     decisions[str(index)].get("tone"), comment["can_reply"])):
-                    self.counts.count("moderation_unconfirmed", intent)
+                review_flag = "" if entry.get("reply_only") else mixed_review(comment["text"])
+                if action == "DELETE" and reason in CONTEXTUAL_REMOVALS:
+                    if not corroborated_removal(reason, comment["text"], comment["owner_title"] or "",
+                                                decisions[str(index)].get("tone"), comment["can_reply"],
+                                                description=comment["video_description"]):
+                        self.counts.count("moderation_unconfirmed", intent)
+                        review_flag = review_flag or "review_unconfirmed"
+                    else:
+                        review_flag = ""
+                elif action == "DELETE":
+                    review_flag = ""  # Preserve independent existing violations.
+                if review_flag:
+                    self.counts.count(review_flag, intent)
+                    entry["review_flag"] = review_flag
                     self.terminal(cid, "reviewed_no_reply", "UNCERTAIN_KEEP")
                     continue
                 if action == "REPLY":
@@ -1061,6 +1107,10 @@ def main(audit=False):
         review.checkpoint()
         for line in comment_lines(review.data["last_run"]):
             print(f"[COMMENTS] {line}")
+        flagged = sum(n for k, n in review.counts.run.items() if ".review_" in k)
+        if flagged:
+            print(f"[COMMENT-REVIEW] {flagged} kept for manual inspection. Check Studio published comments "
+                  "against comment_manager.records with review_flag. No automated action pending.")
         print("[COMMENT-DECISIONS]", COMMENT_TASK.key, json.dumps(review.counts.run, sort_keys=True))
         print("[COMMENT-AGENT]", json.dumps(review.data["last_run"], sort_keys=True))
     return int(bool(review.stats["errors"] and not review.stats["reviewed"]

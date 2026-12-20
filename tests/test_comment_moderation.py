@@ -18,13 +18,13 @@ POLITICS = "DELETE:POLITICAL_INVECTIVE"
 
 class ModerationTests(unittest.TestCase):
     def replay(self, text, code, *, title=SPORT, tone="LITERAL", fallback=False,
-               remove=False, edit=None, owner=False):
+               remove=False, edit=None, owner=False, description="", channel="owner"):
         state = {}
         yt = YouTube(1)
         yt._http = SimpleNamespace(timeout=None)
         yt.top["0"]["snippet"]["textDisplay"] = text
         yt.videos = lambda: SimpleNamespace(list=lambda **kw: SimpleNamespace(
-            execute=lambda: {"items": [{"id": "video", "snippet": {"title": title}}]}))
+            execute=lambda: {"items": [{"id": "video", "snippet": {"title": title, "description": description, "channelId": channel}}]}))
         writes = []
         api = yt.comments()
         api.setModerationStatus = lambda **kw: SimpleNamespace(execute=lambda: writes.append(kw))
@@ -95,7 +95,38 @@ class ModerationTests(unittest.TestCase):
         self.replay(text, "IGNORE:UNCERTAIN_KEEP")
         self.replay(text, POLITICS, tone="SARCASM")
         self.replay(text, POLITICS, title="")
+        self.replay(text, POLITICS, title="گفتگو | بازی فوتبال")
+        self.replay(text, POLITICS, title="تمرین فوتبال", channel="other")
         self.replay(text, POLITICS, title="نظر وزیر درباره بازی و ورود زنان به ورزشگاه")
         self.replay(text, POLITICS, edit="نقد عملکرد مربی")
         self.replay(text, POLITICS, owner=True)
         self.assertFalse(cm.corroborated_removal("POLITICAL_INVECTIVE", text, SPORT, "LITERAL", False))
+
+    def test_long_government_attack_and_past_performance_are_review_only(self):
+        title = "نظر مشترک امیر نمونه و بهرام فرضی"
+        lead = "گفتگو با امیر نمونه و بهرام فرضی، پیشکسوتان فوتبال ایران درباره تمرین تیم"
+        politics = ("سال‌هاست از وعده‌های بی‌نتیجه خسته شدیم. گوه تو شرف این دولت، "
+                    "با این همه ادعا هنوز یک روز هم نتونستین اوضاع کشور رو درست کنین. "
+                    "بس نیست این همه وعده و حرف تکراری؟")
+        performance = "امیر نمونه، اون موقع که تو تیم قبلی بازی می‌کردی به کل فصل ریدی"
+        for text, code, flag in ((politics, POLITICS, "review_political_context"),
+                                 (performance, PERSON, "review_performance_context")):
+            for vote in (code, "IGNORE:CRITICISM_KEEP", "IGNORE:UNCERTAIN_KEEP"):
+                data = self.replay(text, vote, title=title, description=lead)
+                record = data["records"]["0"]
+                self.assertEqual(record["review_flag"], flag)
+                self.assertEqual(record["status"], "reviewed_no_reply")
+                self.assertFalse(data["queue"])
+                self.assertNotIn("video", record)
+
+    def test_political_scope_with_and_without_owner_editorial_context(self):
+        text = "گوه تو شرف همه سیاستمدارها"
+        title = "نظر مشترک امیر نمونه و بهرام فرضی"
+        lead = "گفتگو با امیر نمونه و بهرام فرضی، پیشکسوتان فوتبال ایران درباره تمرین تیم"
+        self.replay(text, POLITICS, title=title, description=lead, remove=True)
+        for desc, channel in (("", "owner"), (lead, "other"), ("#فوتبال #بازیکن", "owner"),
+                              ("مصاحبه با مربی فوتبال تیم دیگری", "owner"),
+                              (lead + " و نقش دولت در ورود هواداران", "owner"),
+                              ("خبر روز\n" + lead, "owner")):
+            data = self.replay(text, POLITICS, title=title, description=desc, channel=channel)
+            self.assertEqual(data["records"]["0"]["review_flag"], "review_unconfirmed")

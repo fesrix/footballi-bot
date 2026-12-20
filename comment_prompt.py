@@ -61,7 +61,9 @@ TARGETED_PROFANITY: literal severe vulgar personal attack at a person,
 not a judgment of performance, mild insult or rivalry.
 POLITICAL_INVECTIVE: standalone vulgar abuse of political actors entirely
 unrelated to sport. Never infer this from viewpoint, criticism or a name.
-For these two require LITERAL, top level, unambiguous direct use. Otherwise IGNORE.
+Vulgar criticism of past play and mixed political prose -> IGNORE:UNCERTAIN_KEEP.
+Never recast those as family abuse or political slogans.
+For these two deletion reasons require LITERAL, top level, unambiguous direct use. Otherwise IGNORE.
 
 SEXUAL_ABUSE:
 Explicit sexual abuse directed at a person/group, including unmistakable
