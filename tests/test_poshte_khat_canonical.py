@@ -19,8 +19,8 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
                                         "source_website_description":"در برنامه پشت‌خط درباره وضعیت تیم نمونه توضیح داده شد."})
                     self.assertTrue(ok)
                     snippet=insert.call_args.kwargs["body"]["snippet"]
-                    self.assertEqual(snippet["title"],EXPECTED)
-                    self.assertIn("در برنامه "+BRAND+" درباره وضعیت تیم نمونه توضیح داده شد.",snippet["description"])
+                    self.assertEqual(snippet["title"], BRAND + " | آیا تیم نمونه در رقابت حاضر می‌شود؟")
+                    self.assertTrue(snippet["description"].startswith("در برنامه پشت خط فوتبالی درباره وضعیت تیم نمونه توضیح داده شد."))
                     self.assertLessEqual(len(snippet["title"]),100)
                     if card:
                         verify.assert_called_once()
@@ -75,3 +75,47 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
         self.assertLessEqual(len(marked),100)
         self.assertTrue(marked.startswith(BRAND))
         self.assertEqual(marked,BRAND+fit[len("پشت خط"):])
+
+    def test_trusted_episode_keeps_utterance_and_remaining_source_copy(self):
+        utterance = "کاظم اولیایی: در حق پرسپولیس ظلم شده!"
+        title = "پشت خط/ " + utterance
+        body = "در این قسمت از برنامه پشت خط با مهمان برنامه درباره فوتبال صحبت کردیم."
+        rest = "\n\nگفت‌وگو درباره مسابقهٔ بعدی ادامه دارد."
+        ok, insert, _, post, verify, _ = editorial_upload(
+            title, body + rest, route="trusted_show", programme="POSHTE_KHAT")
+        self.assertTrue(ok)
+        post.assert_not_called()
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertEqual(snippet["title"], BRAND + " | " + utterance)
+        self.assertTrue(snippet["description"].startswith(body.replace("پشت خط", "پشت خط فوتبالی") + rest))
+        self.assertTrue(snippet["description"].endswith("https://footballi.net/video/123456"))
+        self.assertIn("#فوتبالی", snippet["description"])
+        self.assertEqual(verify.call_args.args[2], {k: snippet[k] for k in ("title", "description", "tags")})
+
+    def test_episode_style_is_bounded_and_repeatable(self):
+        tail = "مربی: شاید برنگردم / دلایل تصمیمم را توضیح دادم"
+        for label in ("پشت خط/", "پُشتِ‌ خَط / ", "پشت‌خط／", "  پشت   خط  |  ", BRAND + " | "):
+            self.assertTrue(packaging.poshte_khat_episode(label + tail))
+            self.assertEqual(packaging.episode_title(label + tail), BRAND + " | " + tail)
+        full = BRAND + "/" + "ب" * (99 - len(BRAND))
+        self.assertEqual(packaging.episode_title(full), full)
+        self.assertEqual(len(full), 100)
+        footer = "\n\n#پشت_خط #فوتبالی\nhttps://footballi.net/video/123456/پشت-خط"
+        for name in ("پشت‌خط", BRAND, "پشت خط فوتبالی", BRAND + " فوتبالی"):
+            original = "در این قسمت از برنامه " + name + " با مربی صحبت کردیم." + footer
+            styled = packaging.episode_intro(original)
+            self.assertEqual(styled, "در این قسمت از برنامه پشت خط فوتبالی با مربی صحبت کردیم." + footer)
+            self.assertEqual(packaging.episode_intro(styled), styled)
+        full = "در برنامه پشت خط " + "ب" * (5000 - len("در برنامه پشت خط "))
+        self.assertEqual(packaging.episode_intro(full), full)
+
+    def test_incidental_mentions_do_not_style_an_episode(self):
+        for title in ("پشت خط دروازه / نظر داور", "مصاحبه درباره برنامه پشت خط/ توضیح مربی",
+                      "ویدیوکست | پشت خط", "پشت خط تلفن", "پشت خط/"):
+            self.assertFalse(packaging.poshte_khat_episode(title))
+        title = "یادآوری صحبت‌های مربی در برنامه پشت خط"
+        ok, insert, *_ = editorial_upload(title, "در برنامه پشت خط مربی به پرسش‌ها پاسخ داد.")
+        self.assertTrue(ok)
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertNotIn("پشت خط فوتبالی", snippet["description"])
+        self.assertFalse(snippet["title"].startswith(BRAND + " | "))
