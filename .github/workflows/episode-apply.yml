@@ -1,0 +1,39 @@
+name: Approved episode metadata batch
+on:
+  push:
+    branches: [main]
+    paths: ['.github/approved-episodes-50669569671.json']
+
+permissions:
+  contents: read
+
+concurrency: approved-episodes-50669569671
+
+jobs:
+  apply:
+    if: github.repository == 'fesrix/footballi-bot' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q -r requirements.txt
+      - name: Check all approved rows and verify each update
+        timeout-minutes: 7
+        env:
+          APPLY_BEFORE: ${{ github.event.before }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: python -B episode_apply.py
+      - name: Attach status only
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+        with:
+          name: posht-khat-episode-results
+          path: ${{ runner.temp }}/episode-results.json
+          retention-days: 2
+          if-no-files-found: error
