@@ -400,7 +400,7 @@ def grounded_reply(decision, comment, used_replies=(), *, counts=None):
         issue = "draft_unexpected_fact"
     else:
         issue = context.draft_issue(
-            comment["text"], decision["reply"], decision.get("anchor"), decision.get("tone"))
+            comment["text"], decision["reply"], decision.get("anchor"), decision.get("tone"), counts=counts)
         if not issue:
             return decision["reply"].strip(), decision["reason"].strip().upper()
     if counts is not None:
