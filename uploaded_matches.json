@@ -104861,7 +104861,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "ادعای مدیر عامل بانک شهر درباره پرداخت ۲۷۰ هزار دلار به بیفوما",
       "priority_summary": false,
@@ -105007,7 +105007,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T21:02:04.267215+00:00",
+    "finished_at": "2026-12-22T00:33:29.002535+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -105046,6 +105046,14 @@
         "quality_or_format_rejected": 538,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797886973.758599,
@@ -141695,20 +141703,36 @@
         "reviewed_at": 1797884653,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx4CcmzwXWiZzVFKx54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "09015fce3b7c81e9775805c0d9e8c179b0f4cb5660de95f5ba80f57877e0edc0",
+        "reviewed_at": 1797887014,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzVvP5GIobDmMme3zh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "25db1735cc540c5034170b69be2b6f1a9a09e58690a560a53d35e14eac934af0",
+        "reviewed_at": 1797887014,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 309,
+      "read": 317,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -141720,14 +141744,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 309,
+      "read_units": 317,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1cVRUVlBSRlV3VDBSSk1VOVVhM05OVkdNMVRucEZNazE2YXpST1ZGRTBUV3BWTlU5VGQybFdWMlExVFZaT1ExSkhXbFZoUjFreFpFWnNVazB4YkhKUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVGVXdTa1ZhYkZKdldtcFdNRmRXUlhwWFYzTTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1VVp6Rk9SRTB5VDFSUk1rOUVaM05OVkdNMVRucEJNVTlFVlRCTmVsazFUa1JaTkU5RGQybFdWMlF6VEZWV2FtUjZVak5qUkZaT1pVaFNSR1JVU2pGVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOamRGSlhUak5PU0dSM1RsVXhOR1JGVGpGTmJsWlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -141739,12 +141763,12 @@
             "other.removed": 1
           },
           "2026-12-21": {
-            "conversation.model_criticism_keep": 30,
+            "conversation.model_criticism_keep": 31,
             "conversation.model_delete": 7,
             "conversation.moderation_unconfirmed": 4,
             "conversation.review_unconfirmed": 4,
             "conversation.model_uncertain_keep": 6,
-            "conversation.model_banter_keep": 13,
+            "conversation.model_banter_keep": 14,
             "conversation.model_no_reply_needed": 21,
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
@@ -141769,7 +141793,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998825,
+  "last_successful_run_slot": 998826,
   "footballi_recent_publications": {
     "1083995": 1797886921.8988206,
     "1083994": 1797886921.8988206,
@@ -180304,7 +180328,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 4
+      "classified_attempts": 7
     },
     "weekly": {
       "since": "2026-12-21",
@@ -180314,9 +180338,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-22",
-      "status": "ready",
-      "scanned": 498,
-      "unclassified": 0,
+      "status": "invalid_classifications",
+      "scanned": 501,
+      "unclassified": 1,
       "ambiguous": 84,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -180469,7 +180493,7 @@
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 55
+          "related": 56
         },
         {
           "id": "PLc20gneNt7W0",
@@ -180484,7 +180508,7 @@
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 154
+          "related": 156
         }
       ],
       "queued": 0,
@@ -186644,6 +186668,38 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "_0Zda04otP4": {
+        "title": "نظر هواداران استقلال درباره تاکتیک مهدی رجب‌زاده پس از بازی استقلال و فجر",
+        "published_at": "2026-12-21T21:03:12Z",
+        "generation": 3,
+        "signature": "348f4423e6d06f8e93cb764852a17beaa56f57da72e0d419d74aca84a63522b5",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "tactical"
+        }
+      },
+      "qr9PeimaYds": {
+        "title": "واکنش مهدی رجب‌زاده به صحبت‌های خداداد عزیزی درباره فحاشی",
+        "published_at": "2026-12-21T21:03:00Z",
+        "generation": 3,
+        "signature": "f512b13775e37859165514fe9d477d4c6ced447400eab30b53a39cf720d36d92",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "60zMj1qPfeE": {
+        "title": "مهدی رجب زاده: قرار بود به استقلال بروم اما نشد",
+        "published_at": "2026-12-21T21:02:43Z",
+        "generation": 3,
+        "signature": "4a053da6be7e9ec273ade7985c6dd3bc7effca00f3dbaaea1f6a39ec2a57acab",
+        "checked_day": "2026-12-22",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -186820,7 +186876,9 @@
         "0KJ5XB67AxE": true,
         "a8J7g5GJU0U": true,
         "YNkAuIxKLZY": true,
-        "K5ecG3S0uJs": true
+        "K5ecG3S0uJs": true,
+        "qr9PeimaYds": true,
+        "_0Zda04otP4": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -186940,7 +186998,8 @@
         "n1vVU2Nxzro": true,
         "f65lQTekgi4": true,
         "iworJkJpe2I": true,
-        "qebKw3-tzHw": true
+        "qebKw3-tzHw": true,
+        "_0Zda04otP4": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -187116,15 +187175,6 @@
     }
   },
   "instagram_cover_pending": {
-    "a8J7g5GJU0U": {
-      "source_id": "instagram:DhOGCppNK1h",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/962653117_2225771774981905_2839032960624384033_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NzIwNjg4NDc0MDE0ODU3NzExNjQ0NjkzMDI5NTkzNTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=mb23orc6JV4Q7kNvwHS6Sh7&_nc_oc=AdooWR61tGwx6liykm-i0awiu9kthttmJnJb-iBUSv8NVBjY3fE75QIB8nK7cYgx0FbgQ3uJoPeVuQ8ZD7zPjlci&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=uRPxGTTCq6wte7pKO3ZboQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQW27E0ZyxDN1G7C6PSJGXY9rR7RfYsqy5CuHaKXG4AqrQ&oe=6B2F3382",
-      "sha256": "0f3ab5b878b79d99b63a759fd16106bfa1568d88105e72ee7950579c4c32febb",
-      "created_at": 1797884526.717768,
-      "checks": 2,
-      "next_check": 1797888202.99885,
-      "sending": true
-    },
     "60zMj1qPfeE": {
       "source_id": "instagram:DhGi12Gts1p",
       "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/966320219_1018127630893789_8585820389073306422_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTA4MTc0ODMwMjA1NjgwOTExODQ0OTUzNTExODAxOTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=5yxuqsq6iwcQ7kNvwEgg03z&_nc_oc=AdrZ06N3b7hfWZQHFpZzoU_zhP46u5dKVMWIKSsNpWu46dL1vEbL_qA_mt3dFiAdJixSz_wyYAARhQCJpOsGcbr1&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=H7eEzMN9Ks0_P5w0X2p3dw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWm4s8fX5TeFUDh2uARnq7MsS1PA24JxOnCOKX5d4-Hfw&oe=6B2F51E8",
