@@ -104257,7 +104257,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T11:01:24.090188+00:00",
+    "finished_at": "2026-12-21T14:32:09.733303+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -104278,6 +104278,24 @@
     "learning": {
       "revision": "3396f8e2d2351b4a",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 287,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 529,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797842364.945204,
@@ -140579,20 +140597,28 @@
         "reviewed_at": 1797849115,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw7ePyMu4AH7lHQewx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8fdf6db5b5ff95aae71a27f988eba7779605cd371403a05034bd4456e8563c72",
+        "reviewed_at": 1797850940,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 65,
+      "read": 73,
       "write": 100,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -140604,14 +140630,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 65,
+      "read_units": 73,
       "write_units": 100,
       "moderation_write_units": 50
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxRVJYbE5WRVUxVFdwTk5VNXFXWE5OVkdNMVRtcFZkMDFVU1hoTlZHdDVUWHByTWs1cGQybFdWMlF6WVZSYVdtSnFTbGxOZWxKdVZtMVNhbEV6WjNoU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NFNXNiSFZOYkdkNlRrZGtWMXBIVGtSbFJFWkhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWsxcVkzaE9lbGt6VG5wUk5FNVVTWE5OVkdNMVRtcE5lVTU2UlROT2FtTXpUa1JuTVUxcGQybFdWMlEyWldwQ1RWWnNSbWxOUmxaMVZVaENlR0pzVmxKaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd05rMUZlRmRWVjBsM1ZsYzFVV05JUm5WV1ZrWnpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -140628,7 +140654,7 @@
             "conversation.moderation_unconfirmed": 3,
             "conversation.review_unconfirmed": 3,
             "conversation.model_uncertain_keep": 5,
-            "conversation.model_banter_keep": 7,
+            "conversation.model_banter_keep": 8,
             "conversation.model_no_reply_needed": 11,
             "nested.model_delete": 2,
             "nested.moderation_unconfirmed": 1,
@@ -140646,7 +140672,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998805,
+  "last_successful_run_slot": 998806,
   "footballi_recent_publications": {
     "1083886": 1797850882.9737902,
     "1083885": 1797850882.9737902,
@@ -140865,7 +140891,9 @@
       "discovery_timestamp": 1797850884.090164,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083846,
@@ -176400,14 +176428,18 @@
         "generation": 1,
         "sha256": "a1f4ee607effd1a437da24f813bc412094a97edbdb9fb1e7214800774154afb5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتاج: شکایت پرسپولیس از AFC فی‌النفسه اشتباه نبود\nhttps://footballi.net/video/1083882/%D8%AA%D8%A7%D8%AC-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-AFC-%D9%81%DB%8C-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%87-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D9%86%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797849765.0\nویدیوی اصلی | 147 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتاج: شکایت پرسپولیس از AFC فی‌النفسه اشتباه نبود\nhttps://footballi.net/video/1083882/%D8%AA%D8%A7%D8%AC-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-AFC-%D9%81%DB%8C-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%87-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D9%86%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797849765.0\nویدیوی اصلی | 147 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2820
       }
     },
     "updated_at": 1797842323.2145088,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "454F0409F058",
+      "DF91596C5FE8"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
