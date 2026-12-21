@@ -51,6 +51,20 @@ class PublishingPolicyTests(unittest.TestCase):
         state["published_metadata"]["fourth"] = {"category": "VIDEO", "published_at": now.isoformat()}
         self.assertEqual(uploader.publication_block({}, "VIDEO", state, {}, now), "daily main upload cap")
 
+    def test_routine_shorts_have_no_daily_cap_but_keep_spacing_and_windows(self):
+        now = self.now.replace(hour=21, minute=0)
+        state = {"published_metadata": {
+            str(i): {"category": "SHORTS", "published_at": now.isoformat()}
+            for i in range(5)
+        }}
+        self.assertEqual(uploader.daily_publishing_counts(state, now)["short"], 5)
+        self.assertEqual(uploader.publication_block({}, "SHORTS", state, {}, now), "")
+        state["last_short_upload_timestamp"] = now.timestamp() - 60
+        self.assertEqual(uploader.publication_block({}, "SHORTS", state, {}, now),
+                         "minimum spacing for this format")
+        self.assertEqual(uploader.publication_block({}, "SHORTS", state, {}, now.replace(hour=3)),
+                         "outside the Tehran publish window")
+
     def test_only_authoritative_freshness_can_override_routine_schedule(self):
         item = summary("سپاهان و استقلال", 1075800, self.now)
         item["source_published_at"] = None
