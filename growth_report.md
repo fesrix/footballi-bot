@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-20 → 2026-12-18
 - Tracked videos: 550
-- Queue size: 3
-- Uploads today: 4
+- Queue size: 2
+- Uploads today: 5
 
 ## This run at a glance
 
@@ -15,8 +15,8 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
+- Published 1 videos.
+- 2 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
@@ -24,8 +24,8 @@
 - Telegram review, 290 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 7 new comments; reviewed 7.
+- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 4; priority uploads: 0.
+- Regular long videos: 0; Shorts: 5; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
@@ -53,10 +53,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 200 mature samples, preferred Tehran times: 16:00
 - short: 135 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 03:01 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-22
-- Public uploads indexed: 502 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 84 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-22
+- Public uploads indexed: 503 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 84 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
