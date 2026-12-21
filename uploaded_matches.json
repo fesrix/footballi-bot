@@ -104228,7 +104228,7 @@
       "packaging_outcome": "vetted_source_fallback",
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "۴ بازی، ۴ برد!",
       "priority_summary": false,
@@ -104257,7 +104257,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T09:01:33.000408+00:00",
+    "finished_at": "2026-12-21T12:31:44.955348+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -104291,6 +104291,14 @@
         "quality_or_format_rejected": 527,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797842364.945204,
@@ -140496,22 +140504,38 @@
         "has_replied": false,
         "policy_version": 2,
         "review_flag": "review_unconfirmed"
+      },
+      "UgwpRzQAQtJfHC5zYtt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "74fdaf9d17506e6900837520ac05ac429e826fcf9a46361f47c049765db71fba",
+        "reviewed_at": 1797843719,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy6osOIvD74Gs4adGt4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "80f8d95794545d6ed5afefdc9751b46e03ac00d1791630be848052aaf21dfbe4",
+        "reviewed_at": 1797843720,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 28,
-      "write": 0,
-      "moderation_write": 0
+      "read": 37,
+      "write": 50,
+      "moderation_write": 50
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -140521,14 +140545,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 28,
-      "write_units": 0,
-      "moderation_write_units": 0
+      "read_units": 37,
+      "write_units": 50,
+      "moderation_write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxNlFUVk9SR3Q2VG5wQk0wOUVUWE5OVkdNMVRucEJlazFFYXpCUFZFMHpUVVJqTkUxNWQybFdWMlEwWTFkT1dGb3dUbk5oYmtwTllqSktWbFJITlRWYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2VGa3haRzVSTW5oeFkydDRkbGxzVmsxaWJteHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxVVl6Rk5lbEYzVGtSak1VMUVhM05OVkdNMVRtcHJlRTU2VlhwT1JFRXdUbnBWZDA5VGQybFdWMlEwVm10d01tTllUa3BOVkZwcFZVaGpNRkpXVlROUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1YxTnVXbmhqTUd0NFRtMUtVV1I2VWtaV1ZHTTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -140541,17 +140565,17 @@
           },
           "2026-12-21": {
             "conversation.model_criticism_keep": 17,
-            "conversation.model_delete": 3,
+            "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 3,
             "conversation.review_unconfirmed": 3,
             "conversation.model_uncertain_keep": 3,
             "conversation.model_banter_keep": 6,
-            "conversation.model_no_reply_needed": 7,
+            "conversation.model_no_reply_needed": 8,
             "nested.model_delete": 2,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
             "nested.model_banter_keep": 4,
-            "other.removed": 1,
+            "other.removed": 2,
             "conversation.model_reply": 2,
             "conversation.draft_anchor_mismatch": 1,
             "conversation.insufficient_reply_quality": 1,
@@ -140563,7 +140587,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998801,
+  "last_successful_run_slot": 998802,
   "footballi_recent_publications": {
     "1083846": 1797840085.7084186,
     "1083842": 1797838289.3936093,
@@ -184429,7 +184453,7 @@
       },
       "Ue-Ce5bzqdU": {
         "title": "۴ بازی، ۴ برد!",
-        "published_at": "2026-12-21T08:39:23Z",
+        "published_at": "2026-12-21T08:39:53Z",
         "generation": 3,
         "signature": "1a17eba43d4082231ff0631050ac55e788288b1947191178a2b8a066237df3a4",
         "checked_day": "2026-12-21",
@@ -184899,17 +184923,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "Ue-Ce5bzqdU": {
-      "source_id": "instagram:DhNBUbdN3ES",
-      "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966320466_1815402259556541_7775342303047998604_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjkwNDY0MTI0NzkzMjY5MDE4MTU0MDIyNjI4ODk4NzQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=mPDCTcFWb6wQ7kNvwHRHqLi&_nc_oc=AdpxpJ8n6WvstagYLqqGUkJeW4K9kJXDIhokTtxkV7txSeBI0ExTW-NKadSPx_U75iA&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=U-iCEeNeqETFtPibxF45Qg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQW1Vf-bu2hgrLF2xCuAgTy1IQKG3gxsBOsONcSWt8dEkQ&oe=6B2EA9AE",
-      "sha256": "3e9ddd042d7ad3c2778c06deb0dcfb59dc6fd21517af975f6a1260925724669b",
-      "created_at": 1797842364.9451985,
-      "checks": 2,
-      "next_check": 1797844898.9342024,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"

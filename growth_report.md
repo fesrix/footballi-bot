@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-20 → 2026-12-18
-- Tracked videos: 532
+- Tracked videos: 533
 - Queue size: 6
 - Uploads today: 1
 
@@ -14,8 +14,8 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
@@ -24,15 +24,15 @@
 - Telegram review, 287 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 1 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 191 | 1590635 | 691357.0 | 1700 |
+| SHORTS | 192 | 1590635 | 691357.0 | 1700 |
 | VIDEO | 302 | 314711 | 543309.0 | 606 |
 | SUMMARY | 19 | 44429 | 159349.0 | 85 |
 | POSHTE_KHAT | 11 | 4998 | 11955.0 | 12 |
@@ -48,12 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-18 | Revision: 766eef837a06c52a
+- Data through: 2026-12-18 | Revision: 3396f8e2d2351b4a
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 196 mature samples, preferred Tehran times: 16:00
-- short: 134 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 12:09 Tehran | Title style: default | Queue factor: 1
+- main: 200 mature samples, preferred Tehran times: 16:00
+- short: 135 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-21
