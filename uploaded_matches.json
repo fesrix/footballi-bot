@@ -104957,7 +104957,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "مدیرعامل بانک شهر به‌خاطر برنامه عروسکی باشگاه پرسپولیس و حواشی آن عذرخواهی کرد!",
       "priority_summary": false,
@@ -105023,7 +105023,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T20:21:56.183054+00:00",
+    "finished_at": "2026-12-21T23:54:05.541609+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -105063,6 +105063,14 @@
         "quality_or_format_rejected": 538,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 9,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797884526.717773,
@@ -141696,20 +141704,36 @@
         "reviewed_at": 1797883411,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxlgrcBonBtGoRhVpd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6623829a8236ea466ec36ad9d9cfebe5a87760351364343a2e9e99d86b8d38c5",
+        "reviewed_at": 1797884653,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw29It0-t2Ahdq6OCF4AaABAg.AegmAhTMEakAegnqD4cx9z": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "18d5ad16aa9b7c55c7d8e5c717f31508eefc79747102bc97cac4c98bdac16c5c",
+        "reviewed_at": 1797884653,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 295,
+      "read": 303,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -141721,14 +141745,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 295,
+      "read_units": 303,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWsxNlNUVk9hbGt3VGxSck1rMVVVWE5OVkdNMVRucFplazFxYXpKT2FsRXhUMVJaZUU1RGQybFdWMlF6VGpKa2VGb3dWbGRrTVZZMlZURnJNVlZYY0UxV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOak0xb3pSbTVTVmxvelZsaHdWRmRVVmxKaGEzaFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZWs1RVNYcE9la2wzVG1wWmVFNXFaM05OVkdNMVRucE5NRTFxVFROTmFrRXlUbXBGTWs5RGQybFdWMlF6VFVoYU1WTXpRbk5rUXpFeVdUSldiRlF5V2pKalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOamQyUnVWa3hqUjNnd1RGaGFhbHBYVmxCYWJscDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -141746,11 +141770,11 @@
             "conversation.review_unconfirmed": 4,
             "conversation.model_uncertain_keep": 6,
             "conversation.model_banter_keep": 13,
-            "conversation.model_no_reply_needed": 20,
+            "conversation.model_no_reply_needed": 21,
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
             "nested.review_unconfirmed": 2,
-            "nested.model_banter_keep": 5,
+            "nested.model_banter_keep": 6,
             "other.removed": 4,
             "conversation.model_reply": 11,
             "conversation.draft_anchor_mismatch": 4,
@@ -180212,7 +180236,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 20
+      "classified_attempts": 21
     },
     "weekly": {
       "since": "2026-12-21",
@@ -180223,7 +180247,7 @@
       "mode": "auto",
       "date": "2026-12-21",
       "status": "ready",
-      "scanned": 497,
+      "scanned": 498,
       "unclassified": 4,
       "ambiguous": 83,
       "ambiguous_examples": [
@@ -180392,7 +180416,7 @@
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 151
+          "related": 152
         }
       ],
       "queued": 0,
@@ -186523,6 +186547,17 @@
           ],
           "topic": "other"
         }
+      },
+      "a8J7g5GJU0U": {
+        "title": "ادعای مدیر عامل بانک شهر درباره پرداخت ۲۷۰ هزار دلار به بیفوما",
+        "published_at": "2026-12-21T20:22:30Z",
+        "generation": 3,
+        "signature": "a5c08e1ce88fde954323e9b39a0084ece34779172b9192d7beeca547c7a7bc4c",
+        "checked_day": "2026-12-21",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -186696,7 +186731,8 @@
         "btZR210Afh0": true,
         "fStiS784R8s": true,
         "Ue-Ce5bzqdU": true,
-        "0KJ5XB67AxE": true
+        "0KJ5XB67AxE": true,
+        "a8J7g5GJU0U": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -186990,15 +187026,6 @@
     }
   },
   "instagram_cover_pending": {
-    "0KJ5XB67AxE": {
-      "source_id": "instagram:DhOJMFZt6Uq",
-      "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/952520725_1580337763867536_8679312308417396788_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NzIyMDcyNzE1OTg5MTI0MjE3MTQ5NDE0NDAyMTUzNjg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=S72zPEFhB6AQ7kNvwGrn5LZ&_nc_oc=AdrGwrR8pxaQbXd0lKDM-qUAzVWtba9Sugw9BwML1LWXNRfl4EW8B761Qf4_FjSjZhA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=dvi8ACr-oNoAgk5hsrHgWg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXb9sx1wWxDb0BkfYPe_FfuGAq89R9_XlkO054KOF0Y4Q&oe=6B2F5D04",
-      "sha256": "22b0fa98cef0e8eba8935ea83d6746c05a23edd8025028a4fa28904c89a74dad",
-      "created_at": 1797881497.698044,
-      "checks": 3,
-      "next_check": 1797885839.0604615,
-      "sending": true
-    },
     "a8J7g5GJU0U": {
       "source_id": "instagram:DhOGCppNK1h",
       "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/962653117_2225771774981905_2839032960624384033_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NzIwNjg4NDc0MDE0ODU3NzExNjQ0NjkzMDI5NTkzNTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=mb23orc6JV4Q7kNvwHS6Sh7&_nc_oc=AdooWR61tGwx6liykm-i0awiu9kthttmJnJb-iBUSv8NVBjY3fE75QIB8nK7cYgx0FbgQ3uJoPeVuQ8ZD7zPjlci&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=uRPxGTTCq6wte7pKO3ZboQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQW27E0ZyxDN1G7C6PSJGXY9rR7RfYsqy5CuHaKXG4AqrQ&oe=6B2F3382",
