@@ -183,9 +183,52 @@ def approved_instagram_editorial_title(source, record):
             and record.get("instagram_title_required") is True and approval
             and approval.get("route") == "telegram_review" and isinstance(value, dict)
             and value.get("sha256") == approval["sha256"]
+            and value.get("button_id", record["button_id"]) == record["button_id"]
             and specific_instagram_title(value.get("title"))):
         return value["title"]
     return ""
+
+
+def title_offer(candidate, card):
+    from source_packaging import instagram_title_for_review
+
+    key = source_id(candidate)
+    if (preview_only() or not key.startswith("instagram:") or not candidate.get("instagram_title_hold")
+            or candidate.get("verified_is_short") is not True or candidate.get("source") != "instagram"
+            or str((candidate.get("source_metadata") or {}).get("ownerUsername")).casefold() != "footballiapp"
+            or card.get("status") != "approved" or card.get("instagram_title_required") is not True
+            or not owner_approval(key, card) or approved_instagram_editorial_title(key, card)):
+        return None
+    caption = candidate.get("instagram_raw_caption")
+    title = instagram_title_for_review(caption)
+    if not title:
+        return None
+    # button_id already binds the source key, file digest and generation.
+    binding = (card["button_id"], card["message_id"], card["decided_at"], caption, title)
+    token = hashlib.sha256(repr(binding).encode()).hexdigest()[:32]
+    return {"title": title, "token": token}
+
+
+def request_instagram_title(candidate, card):
+    key = source_id(candidate)
+    if (preview_only() or card.get("status") != "approved" or not owner_approval(key, card)
+            or not card.get("instagram_title_required") or approved_instagram_editorial_title(key, card)):
+        return
+    offer = title_offer(candidate, card)
+    previous = card.get("result")
+    command = "/title " + card["button_id"][:12].upper() + " عنوان پیشنهادی"
+    if offer:
+        if card.get("instagram_title_offer") != offer:
+            card["instagram_title_offer"] = offer
+            card["notice"] = card["result"] = (
+                "عنوان پیشنهادی از کپشن همین ریل:\n" + offer["title"] +
+                "\n\nبرای ادامهٔ انتشار همین فایل، عنوان را تأیید کن یا عنوان دیگری بفرست:\n" + command)
+    else:
+        card.pop("instagram_title_offer", None)
+        set_notice(card, "عنوان مطمئنی از کپشن پیدا نشد. برای ادامهٔ انتشار همین فایل بفرست:\n" + command)
+
+    if previous != card.get("result"):
+        card["title_reminder_pending"] = 2
 
 
 def approval_route(state, candidate):
@@ -281,7 +324,7 @@ class TelegramReview:
         for update in sorted(updates, key=lambda value: value["update_id"]):
             callback = update.get("callback_query")
             if callback:
-                callbacks.append((callback["id"], self.decide(review, callback)))
+                callbacks.append((callback["id"], self.decide(review, callback, state)))
             message = update.get("message")
             if message and self.is_owner(message.get("from") or {}, message):
                 content = (message.get("text") or "").strip()
@@ -351,7 +394,10 @@ class TelegramReview:
                 or card.get("instagram_title_required") is not True or not approval
                 or approval.get("route") != "telegram_review"):
             return "فقط ریل تأییدشده‌ای که منتظر عنوان تحریریه است قابل ثبت است."
-        card["instagram_editorial_title"] = {"title": title, "sha256": approval["sha256"]}
+        card.pop("instagram_title_offer", None)
+        card.pop("title_reminder_pending", None)
+        card["instagram_editorial_title"] = {"title": title, "sha256": approval["sha256"],
+                                             "button_id": card["button_id"]}
         set_notice(card, "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.")
         return "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
 
@@ -418,10 +464,27 @@ class TelegramReview:
             return "لینک صف به‌روزرسانی شد. پس از بررسی فایل، نتیجه را همین‌جا می‌فرستم."
         return "درخواست انتشار ثبت شد. پس از بررسی نهایی فایل و حقوق محتوا نتیجه را همین‌جا می‌فرستم."
 
-    def decide(self, review, callback):
+    def decide(self, review, callback, state=None):
         message = callback.get("message") or {}
         if not self.is_owner(callback.get("from") or {}, message):
             return "این حساب اجازهٔ بررسی ندارد."
+        data = callback.get("data") or ""
+        if re.fullmatch(r"t:[a-f0-9]{32}", data):
+            candidates = [c for c in (state or {}).get("pending_queue", [])
+                          if c.get("instagram_title_hold")]
+            for candidate in candidates:
+                key = source_id(candidate)
+                card = review["items"].get(key, {})
+                offer = card.get("instagram_title_offer")
+                if not offer or offer.get("token") != data[2:]:
+                    continue
+                if (card.get("message_id") != message.get("message_id")
+                        or sum(source_id(c) == key for c in candidates) != 1
+                        or title_offer(candidate, card) != offer):
+                    break
+                return self.register_instagram_title(
+                    review, f"/title {card['button_id'][:12]} {offer['title']}")
+            return "این پیشنهاد عنوان منقضی شده یا قبلاً ثبت شده است."
         match = re.fullmatch(r"([ar]):([a-f0-9]{32})", callback.get("data") or "")
         if not match:
             return "دکمه معتبر نیست."
@@ -530,11 +593,24 @@ class TelegramReview:
         if probe["status"] == "waiting" and not probe.get("message_id") and self.send_card(probe):
             print("[TELEGRAM] Preview connection card sent.")
 
+    def flush_title_reminder(self, key, item, deadline):
+        # Edits may be silent. Bound even ambiguous send failures to two attempts.
+        if (not item.get("title_reminder_pending") or time.monotonic() + 15 >= deadline
+                or preview_only() or item["status"] != "approved" or not owner_approval(key, item)
+                or not item.get("instagram_title_required") or item.get("instagram_editorial_title")):
+            return
+        item["title_reminder_pending"] -= 1
+        if self.call("sendMessage", chat_id=self.owner, reply_parameters={"message_id": item["message_id"]},
+                     text="این ریل منتظر عنوان است. برای ادامه روی پیام اصلی بزن.") is not None:
+            item.pop("title_reminder_pending")
+
     def flush_notices(self, state, deadline):
-        for item in review_state(state)["items"].values():
+        for key, item in review_state(state)["items"].items():
             if time.monotonic() + 15 >= deadline:
                 break
             if not item.get("notice"):
+                if item.get("title_reminder_pending"):
+                    self.flush_title_reminder(key, item, deadline)
                 continue
             if item.get("request_message_id"):
                 result = self.call("sendMessage", chat_id=self.owner, text=item["notice"],
@@ -543,11 +619,16 @@ class TelegramReview:
                 if result is not None:
                     item.pop("notice")
             elif item.get("message_id"):
+                keyboard = []
+                offer = item.get("instagram_title_offer")
+                if offer and item["status"] == "approved" and offer["title"] in item["notice"]:
+                    keyboard = [[{"text": "تأیید همین عنوان", "callback_data": "t:" + offer["token"]}]]
                 result = self.call("editMessageText", chat_id=self.owner, message_id=item["message_id"],
                                    text=item["card"] + "\n\n" + item["notice"],
-                                   reply_markup={"inline_keyboard": []})
+                                   reply_markup={"inline_keyboard": keyboard})
                 if result is not None:
                     item.pop("notice")
+                    self.flush_title_reminder(key, item, deadline)
             elif item.get("approval", {}).get("route") == "trusted_show":
                 if self.call("sendMessage", chat_id=self.owner, text=item["notice"]) is not None:
                     item.pop("notice")
@@ -555,6 +636,8 @@ class TelegramReview:
 
 def set_notice(item, message):
     if item.get("result") != message:
+        item.pop("title_reminder_pending", None)
+        item.pop("instagram_title_offer", None)
         item["result"] = item["notice"] = message
 
 
