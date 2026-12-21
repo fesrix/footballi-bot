@@ -2,7 +2,7 @@
 
 - Analytics window: 2026-09-20 → 2026-12-18
 - Tracked videos: 541
-- Queue size: 6
+- Queue size: 7
 - Uploads today: 9
 
 ## This run at a glance
@@ -16,18 +16,18 @@
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
-- 6 videos in the publishing queue at the end of the regular pass.
+- 7 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 535 videos: The file did not pass the video quality or format checks.
 - Telegram review, 288 videos: Declined during Telegram review.
+- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
-- Found 1 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 4 still in the queue; 3 queued for AI retry in this run; 0 processing errors.
-- The AI did not return usable decisions. Affected comments stay queued for retry.
+- Found 3 new comments; reviewed 4.
+- Sent 1 replies, removed 0 comments, and kept 3 without a reply.
+- 3 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
