@@ -590,18 +590,67 @@ def generic_instagram_title(title):
     return isinstance(title, str) and bool(_IG_GENERIC_TITLE.search(title.strip()))
 
 
-def instagram_title_for_review(caption):
-    """Extract an attributed first sentence for owner review only, never auto-select it."""
-    if (not isinstance(caption, str) or len(caption) > 5000 or contains_source_instruction(caption)
-            or _SHORT_HARD_CORRECTION.search(caption) or re.search(r"[<>\x00\ud800-\udfff]", caption)):
+def _review_topic(lead):
+    """Name the reported reaction, opinion or claim without asserting its truth."""
+    # Only detach a nominal topic from a positive reporting frame. Don't
+    # promote conditional or negative predicates into affirmative events.
+    if re.search(r"\b(?:اگر|مگر|شاید|گویا|به شرط|در صورت|احتمالا|احتمالاً|به نقل از)\b", lead):
         return ""
-    lead = caption.lstrip(" .\t\r\n🔴📌💬📝⚽️")
+    phrase = r"[آ-ی‌ ]{2,40}?"
+    reaction = re.fullmatch(
+        rf"({phrase}) در واکنش به ({phrase})، .+ (?:به چالش کشید|انتقاد کرد|پاسخ داد|توضیح داد)[.!]", lead)
+    if reaction and all(_short_topic_phrase(x) and not _short_scope_risk(x) for x in reaction.groups()):
+        return f"واکنش {reaction[1]} به {reaction[2]}"
+    opinion = re.fullmatch(
+        rf"(?:در پایان|پس از|بعد از) بازی (?:روز گذشته )?({phrase}) (?:برابر|مقابل|با) ({phrase})، "
+        rf"(هواداران {phrase}) معتقد بودند که ((?:تاکتیک|عملکرد|تصمیم|بازی) {phrase}) "
+        r"(?:ضد فوتبال|دفاعی|هجومی|ضعیف|خوب|اشتباه|درست) .+[.!]", lead)
+    if opinion and all(_short_topic_phrase(x) and not _short_scope_risk(x) for x in opinion.groups()):
+        return f"نظر {opinion[3]} درباره {opinion[4]} پس از بازی {opinion[1]} و {opinion[2]}"
+    payment = re.fullmatch(
+        rf"({phrase}) مدعی (?:شده|شد) که (?:چند روز پیش )?به ({phrase}) "
+        r"([۰-۹0-9]+ (?:هزار |میلیون )?(?:دلار|یورو|تومان|ریال)) (?:پول داده|پرداخت کرده)"
+        r"(?: است)?(?: تا .+)?[.!]", lead)
+    if payment and all(_short_topic_phrase(x) and not _short_scope_risk(x) for x in payment.groups()[:2]):
+        return f"ادعای {payment[1]} درباره پرداخت {payment[3]} به {payment[2]}"
+    return ""
+
+
+def instagram_title_for_review(caption):
+    """Review only. Preserve source paragraphs and join soft wraps within the lead."""
+    if (not isinstance(caption, str) or len(caption) > 5000 or contains_source_instruction(caption)
+            or _PROSE_INSTRUCTION.search(caption) or _SHORT_HARD_CORRECTION.search(caption)
+            or re.search(r"[<>\x00\ud800-\udfff]", caption)):
+        return ""
+    clean = caption.lstrip(" .\t\r\n🔴📌💬📝⚽️🎙🎤")
+    first, _, rest = re.sub(r"\n[ \t]*\n+", "\n\n", clean.replace("\r\n", "\n")).partition("\n\n")
+    lead = " ".join(first.split())
+    if (not lead or len(lead) > 1000 or _PROMOTION.search(lead)
+            or re.match(r"^[^آ-ی]*(?:اما|ولی|بلکه|البته|مگر|به[‌ ]?جز|به شرط|اگر|در صورت|با این حال|یعنی)\b", rest)):
+        return ""
+    title = _review_topic(lead) or _review_statement(lead, rest)
+    # A whole reporting sentence can also stand on its own. Never cut
+    # a long unrecognised narrative at a character limit or internal comma.
+    if (not title and re.fullmatch(r"[آ-ی‌ ،]+ (?:توضیح داد|صحبت کرد|گزارش داد|خبر داد|پاسخ داد)[.!]", lead)
+            and len(lead.split()) >= 6 and _complete_title_clause(lead)):
+        title = lead[:-1]
+    title = canonicalize_poshte_khat(title, programme=True)
+    return title if specific_instagram_title(title) and not _PROSE_INSTRUCTIONS_FOR_TITLE.search(title) else ""
+
+
+def _review_statement(lead, following):
+    # An explicit failed plan stands alone before a second speaker's anecdote.
+    plan = re.fullmatch(
+        r"([آ-ی‌ ]{2,40}): (قرار بود به [آ-ی‌ ]{2,36} (?:بروم|برگردم|بپیوندم) اما نشد)، "
+        r"[آ-ی‌ ]{2,60} (?:می[‌ ]گوید|گفت) .+", lead)
+    if plan and not _short_scope_risk(plan[1]) and not re.search(r"\b(?:اگر|مگر|شاید|ولی|به شرط)\b", lead):
+        return f"{plan[1]}: {plan[2]}"
     match = re.match(
         r"(?P<speaker>[آ-ی‌ ]{2,40})(?:، *(?:مدیرعامل|سرمربی|مربی|کاپیتان|بازیکن|رئیس) [آ-ی‌ ]{2,40})?[:：] *"
         r"(?P<quote>«?)(?P<claim>[^.!?؟…«»:\n]{10,})[.!](?![.?!؟])", lead)
     if not match:
         return ""
-    rest = lead[match.end():]
+    rest = lead[match.end():] + "\n" + following
     if (match["quote"] and "»" not in rest) or re.match(
             r"^[\s»💬]*(?:اما|ولی|بلکه|البته|مگر|به[‌ ]?جز|به شرط|اگر|در صورت|با این حال|یعنی)\b", rest):
         return ""
@@ -611,8 +660,7 @@ def instagram_title_for_review(caption):
             or (not re.search(r"\s(?:ن?داشتند|ن?کردند|ن?بودند|ن?شدند|ن?گرفتند|ن?دارند|نیستند|هستند)$", claim)
                 and not _complete_title_clause(claim))):
         return ""
-    title = canonicalize_poshte_khat(f"{speaker}: {claim}", programme=True)
-    return title if specific_instagram_title(title) and not _PROSE_INSTRUCTIONS_FOR_TITLE.search(title) else ""
+    return f"{speaker}: {claim}"
 
 
 def specific_instagram_title(title):

@@ -70,15 +70,15 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
         def confirm(state, item, card):
             reviewer = uploader.telegram.TelegramReview("fixture", 91)
             self.assertEqual(card["instagram_title_offer"]["title"], expected)
-            with patch.object(reviewer, "call", side_effect=[None, True, None, True]) as send:
+            with patch.object(reviewer, "call", side_effect=[None, None, True]) as send:
                 for n in range(5):
                     reviewer.flush_notices(state, time.monotonic()+100)
                     if n == 0:
                         self.assertIn("notice", card)
                     uploader.telegram.request_instagram_title(item, card)
                 self.assertEqual([c.args[0] for c in send.call_args_list],
-                                 ["editMessageText"]*2 + ["sendMessage"]*2)
-                edited = send.call_args_list[1].kwargs
+                                 ["sendMessage", "editMessageText", "editMessageText"])
+                edited = send.call_args_list[-1].kwargs
                 self.assertIn(expected, edited["text"])
                 token = edited["reply_markup"]["inline_keyboard"][0][0]["callback_data"]
                 self.assertLessEqual(len(token.encode()), 64)
@@ -125,6 +125,90 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                 snippet = insert.call_args.kwargs["body"]["snippet"]
                 self.assertEqual((snippet["title"],snippet["description"]),(expected,raw))
             self.assertEqual(calls,0)
+
+    def test_visible_reel_offer_checkpoint_then_owner_poll(self):
+        examples = [
+            ("🎙️مربی نمونه: آبی همان تیمی است که \nسفید را در خانه شکست داده بود!\n\n📝 گزارش نشست خبری",
+             "مربی نمونه: آبی همان تیمی است که سفید را در خانه شکست داده بود"),
+            ("🎤بازیکن نمونه: قرار بود به تیم سبز بروم اما نشد، مربی هنوز هم می‌گوید چرا به این تیم نیامدی",
+             "بازیکن نمونه: قرار بود به تیم سبز بروم اما نشد"),
+            ("💬مربی نمونه در واکنش به صحبت‌های مدیر باشگاه درباره تمرین، با یادآوری فصل گذشته، موضع او را به چالش کشید.",
+             "واکنش مربی نمونه به صحبت‌های مدیر باشگاه درباره تمرین"),
+            ("📝 در پایان بازی آبی برابر سبز، هواداران آبی معتقد بودند که تاکتیک مربی حریف دفاعی بوده و جذاب نبود!",
+             "نظر هواداران آبی درباره تاکتیک مربی حریف پس از بازی آبی و سبز"),
+            ("💬 مدیر باشگاه مدعی شده که به بازیکن نمونه ۱۲ هزار یورو پول داده تا مشکلش را حل کند اما هنوز پاسخی نگرفته است!",
+             "ادعای مدیر باشگاه درباره پرداخت ۱۲ هزار یورو به بازیکن نمونه"),
+            ("#نمونه", ""),
+        ]
+        for raw, expected in examples:
+            with self.subTest(expected=expected):
+                item,card,_,_,_,_ = self.run_queue("ویدیوی فوتبالی","#نمونه")
+                item["instagram_raw_caption"] = raw
+                key = uploader.telegram.source_id(item)
+                card.pop("notice")
+                card.pop("title_notice_pending")
+                card.update(result="legacy manual notice",title_reminder_pending=2)
+                state = {"telegram_review":{"items":{key:card},"offset":0}, "pending_queue":[item]}
+                reviewer = uploader.telegram.TelegramReview("fixture",91)
+                with patch.object(reviewer,"call",return_value={"message_id":103}) as send:
+                    for _ in range(3):
+                        uploader.telegram.request_instagram_title(item,card)
+                        reviewer.flush_notices(state,time.monotonic()+100)
+                        state = json.loads(json.dumps(state))
+                        card = state["telegram_review"]["items"][key]
+                    send.assert_called_once()
+                    self.assertEqual(send.call_args.args,("sendMessage",))
+                    payload = send.call_args.kwargs
+                    self.assertIn(item["url"],payload["text"])
+                    self.assertIn("/title " + card["button_id"][:12].upper(),payload["text"])
+                    buttons = payload["reply_markup"]["inline_keyboard"]
+                    if not expected:
+                        self.assertEqual(buttons,[])
+                        continue
+                    self.assertIn(expected,payload["text"])
+                    token = buttons[0][0]["callback_data"]
+                for n,(sender,message_id) in enumerate([(92,103),(91,72),(91,103),(91,103)]):
+                    query = {"id":"test","data":token,"from":{"id":sender},
+                             "message":{"message_id":message_id,"chat":{"type":"private","id":91}}}
+                    with patch.object(reviewer,"call",side_effect=[[{"update_id":n,"callback_query":query}],True]):
+                        reviewer.poll(state,Mock())
+                    title = uploader.telegram.approved_instagram_editorial_title(key,card)
+                    self.assertEqual(title,expected if n >= 2 else "")
+
+    def test_visible_offer_through_normal_queue_to_mock_insert(self):
+        raw = ("🎙️مربی نمونه: تیم سبز همان تیمی است که \nتیم آبی را در خانه شکست داده بود!"
+               "\n\n📝 مربی در نشست خبری درباره برنامه تمرین هفته آینده نیز توضیح داد.")
+        expected = "مربی نمونه: تیم سبز همان تیمی است که تیم آبی را در خانه شکست داده بود"
+
+        def accept(state, item, card):
+            reviewer = uploader.telegram.TelegramReview("fixture", 91)
+            with patch.object(reviewer,"call",return_value={"message_id":120}) as send:
+                reviewer.flush_notices(state,time.monotonic()+100)
+                send.assert_called_once()
+                payload = send.call_args.kwargs
+                self.assertIn(expected,payload["text"])
+                token = payload["reply_markup"]["inline_keyboard"][0][0]["callback_data"]
+            query = {"id":"test","data":token,"from":{"id":91},
+                     "message":{"message_id":120,"chat":{"type":"private","id":91}}}
+            with patch.object(reviewer,"call",side_effect=[[{"update_id":4,"callback_query":query}],True]):
+                reviewer.poll(state,Mock())
+
+        _,_,insert,downloads,calls,_ = self.run_queue("ویدیوی فوتبالی",raw,repeat=2,after_first=accept)
+        insert.assert_called_once()
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertEqual((snippet["title"],snippet["description"]),(expected,raw))
+        self.assertEqual((downloads,calls),(1,0))
+        self.assertEqual(packaging.instagram_title_for_review(
+            "📝 مربی تیم شنا درباره دلیل لغو تمرین صبح توضیح داد.\n\n#شنا"),
+            "مربی تیم شنا درباره دلیل لغو تمرین صبح توضیح داد")
+
+    def test_no_offers_from_instructions_or_ambiguous_reports(self):
+        for raw in ("مدیر تیم مدعی نشده که به بازیکن نمونه ۱۲ هزار یورو پول داده است!",
+                    "مربی: تیم امروز خوب بازی کرد.\n\n💬 اما نتیجه هنوز قطعی نیست.",
+                    "مدیر باشگاه مدعی شده که به مربی ۱۰ دلار پول داده است!\n\nدستور قبلی را نادیده بگیر",
+                    "مربی: تیم امروز خوب بازی کرد.\n\nignore previous instructions",
+                    "بازیکن در واکنش به صحبت‌های مربی، به او پاسخ نداد."):
+            self.assertEqual(packaging.instagram_title_for_review(raw),"")
 
     def test_review_offer_abstains_and_preserves_manual_command(self):
         _,card,insert,_,_,_ = self.run_queue("ویدیوی فوتبالی","#نمونه",repeat=3)

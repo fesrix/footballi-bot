@@ -211,24 +211,27 @@ def title_offer(candidate, card):
 
 def request_instagram_title(candidate, card):
     key = source_id(candidate)
-    if (preview_only() or card.get("status") != "approved" or not owner_approval(key, card)
+    if (preview_only() or not key.startswith("instagram:") or card.get("status") != "approved"
+            or not owner_approval(key, card)
             or not card.get("instagram_title_required") or approved_instagram_editorial_title(key, card)):
         return
     offer = title_offer(candidate, card)
-    previous = card.get("result")
-    command = "/title " + card["button_id"][:12].upper() + " عنوان پیشنهادی"
+    code = card["button_id"][:12].upper()
+    link = "https://www.instagram.com/reel/" + key.split(":", 1)[1] + "/"
+    command = "/title " + code + " عنوان پیشنهادی"
+    intro = ("عنوان پیشنهادی از کپشن همین ریل:\n" + offer["title"] +
+             "\nبرای ادامه، همین عنوان را تأیید کن یا عنوان دیگری بفرست."
+             if offer else "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست.")
+    text = f"{intro}\n{link}\n{command}"
+    if card.get("result") == text and card.get("instagram_title_offer") == offer:
+        return
+    card.pop("title_reminder_pending", None)
+    card.pop("title_message_id", None)
+    card.pop("instagram_title_offer", None)
     if offer:
-        if card.get("instagram_title_offer") != offer:
-            card["instagram_title_offer"] = offer
-            card["notice"] = card["result"] = (
-                "عنوان پیشنهادی از کپشن همین ریل:\n" + offer["title"] +
-                "\n\nبرای ادامهٔ انتشار همین فایل، عنوان را تأیید کن یا عنوان دیگری بفرست:\n" + command)
-    else:
-        card.pop("instagram_title_offer", None)
-        set_notice(card, "عنوان مطمئنی از کپشن پیدا نشد. برای ادامهٔ انتشار همین فایل بفرست:\n" + command)
-
-    if previous != card.get("result"):
-        card["title_reminder_pending"] = 2
+        card["instagram_title_offer"] = offer
+    card["notice"] = card["result"] = text
+    card["title_notice_pending"] = True
 
 
 def approval_route(state, candidate):
@@ -478,7 +481,7 @@ class TelegramReview:
                 offer = card.get("instagram_title_offer")
                 if not offer or offer.get("token") != data[2:]:
                     continue
-                if (card.get("message_id") != message.get("message_id")
+                if (card.get("title_message_id", card.get("message_id")) != message.get("message_id")
                         or sum(source_id(c) == key for c in candidates) != 1
                         or title_offer(candidate, card) != offer):
                     break
@@ -593,24 +596,11 @@ class TelegramReview:
         if probe["status"] == "waiting" and not probe.get("message_id") and self.send_card(probe):
             print("[TELEGRAM] Preview connection card sent.")
 
-    def flush_title_reminder(self, key, item, deadline):
-        # Edits may be silent. Bound even ambiguous send failures to two attempts.
-        if (not item.get("title_reminder_pending") or time.monotonic() + 15 >= deadline
-                or preview_only() or item["status"] != "approved" or not owner_approval(key, item)
-                or not item.get("instagram_title_required") or item.get("instagram_editorial_title")):
-            return
-        item["title_reminder_pending"] -= 1
-        if self.call("sendMessage", chat_id=self.owner, reply_parameters={"message_id": item["message_id"]},
-                     text="این ریل منتظر عنوان است. برای ادامه روی پیام اصلی بزن.") is not None:
-            item.pop("title_reminder_pending")
-
     def flush_notices(self, state, deadline):
         for key, item in review_state(state)["items"].items():
             if time.monotonic() + 15 >= deadline:
                 break
             if not item.get("notice"):
-                if item.get("title_reminder_pending"):
-                    self.flush_title_reminder(key, item, deadline)
                 continue
             if item.get("request_message_id"):
                 result = self.call("sendMessage", chat_id=self.owner, text=item["notice"],
@@ -623,12 +613,27 @@ class TelegramReview:
                 offer = item.get("instagram_title_offer")
                 if offer and item["status"] == "approved" and offer["title"] in item["notice"]:
                     keyboard = [[{"text": "تأیید همین عنوان", "callback_data": "t:" + offer["token"]}]]
+                if item.get("title_notice_pending"):
+                    if preview_only() or item["status"] != "approved" or not owner_approval(key, item):
+                        continue
+                    # One visible, self-contained reply. On uncertain delivery
+                    # retry only the idempotent edit of the original review card.
+                    item.pop("title_notice_pending")
+                    reply = self.call("sendMessage", chat_id=self.owner, text=item["notice"],
+                                      reply_parameters={"message_id": item["message_id"],
+                                                        "allow_sending_without_reply": True},
+                                      reply_markup={"inline_keyboard": keyboard})
+                    if isinstance(reply, dict) and type(reply.get("message_id")) is int and reply["message_id"] > 0:
+                        item["title_message_id"] = reply["message_id"]
+                        item.pop("notice")
+                        continue
+                    if time.monotonic() + 15 >= deadline:
+                        continue
                 result = self.call("editMessageText", chat_id=self.owner, message_id=item["message_id"],
                                    text=item["card"] + "\n\n" + item["notice"],
                                    reply_markup={"inline_keyboard": keyboard})
                 if result is not None:
                     item.pop("notice")
-                    self.flush_title_reminder(key, item, deadline)
             elif item.get("approval", {}).get("route") == "trusted_show":
                 if self.call("sendMessage", chat_id=self.owner, text=item["notice"]) is not None:
                     item.pop("notice")
@@ -637,6 +642,8 @@ class TelegramReview:
 def set_notice(item, message):
     if item.get("result") != message:
         item.pop("title_reminder_pending", None)
+        item.pop("title_notice_pending", None)
+        item.pop("title_message_id", None)
         item.pop("instagram_title_offer", None)
         item["result"] = item["notice"] = message
 
