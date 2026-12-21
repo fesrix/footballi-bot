@@ -25,7 +25,7 @@
 
 ### Comments
 - Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 1 comments, and kept 1 without a reply.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -49,7 +49,7 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-18 | Revision: 3396f8e2d2351b4a
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 200 mature samples, preferred Tehran times: 16:00
 - short: 135 mature samples, preferred Tehran times: 12:00, 18:00
