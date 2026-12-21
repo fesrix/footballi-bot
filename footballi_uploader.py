@@ -1734,6 +1734,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         if top.get("instagram_title_hold") and source.startswith("instagram:"):
             if (not telegram.approved_instagram_editorial_title(source, review_item or {})
                     and not automatic_instagram_title(top, review_item, held=True)):
+                telegram.request_instagram_title(top, review_item or {})
                 continue
         if official_instagram_short(top, top.get("verified_is_short") is True, route):
             reason = instagram_caption_error(top)
@@ -2243,8 +2244,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     if exact_instagram and not source_packaging.specific_instagram_title(final_title):
         candidate["instagram_title_hold"] = True
         approval_card["instagram_title_required"] = True
-        code = approval_card["button_id"][:12].upper()
-        telegram.set_notice(approval_card, "عنوان مستند کافی نیست. فایل و تأیید حقوق حفظ شده‌اند. برای ثبت عنوان تحریریه بفرست:\n/title " + code + " عنوان پیشنهادی")
+        telegram.request_instagram_title(candidate, approval_card)
         print("[TITLE] Exact Instagram Short deferred | reason=editorial_title_required")
         save_state(state)
         return False

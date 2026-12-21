@@ -1,4 +1,5 @@
 import hashlib
+import json
 import os
 import tempfile
 import time
@@ -18,7 +19,7 @@ DATA = b"synthetic exact approved video"
 
 class InstagramTitleRecoveryTests(unittest.TestCase):
     def run_queue(self, title=TITLE, caption=None, *, status="approved", changed=False,
-                  tamper=False, manual="", repeat=1, hold=True):
+                  tamper=False, manual="", repeat=1, hold=True, after_first=None):
         raw = caption if caption is not None else title + "\n\n#تیم_نمونه"
         item = {"url": "https://www.instagram.com/reel/TitleFixture01/", "title": title,
                 "description": raw, "instagram_raw_caption": raw, "source": "instagram",
@@ -34,7 +35,7 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             card["approval"]["visual_rights_confirmed"] = False
         if manual:
             card["instagram_editorial_title"] = {"title": manual, "sha256": card["sha256"]}
-        state = {"pending_queue": [item], "telegram_review": {"items": {key: card}},
+        state = {"pending_queue": [item], "telegram_review": {"items": {key: card}, "offset": 0},
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
         api = Mock()
@@ -52,10 +53,91 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                 stack.enter_context(patch.object(uploader, name, return_value=result))
             stack.enter_context(patch.object(uploader.media_utils, "inspect_audio_file", return_value=("",-1.4)))
             post = stack.enter_context(patch.object(uploader.ai_seo.requests, "post", side_effect=AssertionError("No provider call")))
-            for _ in range(repeat):
+            for turn in range(repeat):
                 uploader.process_queue(api, state, {"revision": "test"}, "today", set(), set(), set(),
                     tmp, time.monotonic()+180, priority_only=True)
+                if turn == 0 and after_first:
+                    insert.assert_not_called()
+                    after_first(state, item, card)
             return item, card, insert, uploader.download_candidate.call_count, post.call_count, raw
+
+    def test_review_offer_through_poll_and_exact_upload(self):
+        expected = "نمونه: متأسفانه از پنج بازیکن خارجی تیم، به‌جز بازیکن دوم، هیچ‌کدام عملکرد خوبی نداشتند"
+        raw = ("🔴 نمونه، مدیرعامل باشگاه نمونه: «متأسفانه از پنج بازیکن خارجی تیم، به‌جز بازیکن دوم، "
+               "هیچ‌کدام عملکرد خوبی نداشتند. یکی بازی نکرد و دیگری تنها یک مسابقه انجام داد.\n"
+               "💬 برنامه فصل بعد هنوز اعلام نشده است.»\n\n#نمونه")
+
+        def confirm(state, item, card):
+            reviewer = uploader.telegram.TelegramReview("fixture", 91)
+            self.assertEqual(card["instagram_title_offer"]["title"], expected)
+            with patch.object(reviewer, "call", side_effect=[None, True, None, True]) as send:
+                for n in range(5):
+                    reviewer.flush_notices(state, time.monotonic()+100)
+                    if n == 0:
+                        self.assertIn("notice", card)
+                    uploader.telegram.request_instagram_title(item, card)
+                self.assertEqual([c.args[0] for c in send.call_args_list],
+                                 ["editMessageText"]*2 + ["sendMessage"]*2)
+                edited = send.call_args_list[1].kwargs
+                self.assertIn(expected, edited["text"])
+                token = edited["reply_markup"]["inline_keyboard"][0][0]["callback_data"]
+                self.assertLessEqual(len(token.encode()), 64)
+            query = {"id":"synthetic", "data":token, "from":{"id":91},
+                     "message":{"message_id":72, "chat":{"id":91,"type":"private"}}}
+            for change in ({"from":{"id":92}}, {"message":{"message_id":72,"chat":{"id":92,"type":"private"}}},
+                           {"message":{"message_id":73,"chat":{"id":91,"type":"private"}}}):
+                reviewer.decide(state["telegram_review"], dict(query, **change), state)
+                self.assertNotIn("instagram_editorial_title", card)
+            for change in ("generation","sha256","status","caption","reset","rights","offer"):
+                saved = json.loads(json.dumps(state))
+                review = saved["telegram_review"]
+                stale = next(iter(review["items"].values()))
+                if change == "caption":
+                    saved["pending_queue"][0]["instagram_raw_caption"] += "!"
+                elif change == "reset":
+                    saved["pending_queue"] = []
+                elif change == "rights":
+                    stale["approval"]["audio_rights_confirmed"] = False
+                elif change == "offer":
+                    stale["instagram_title_offer"]["title"] = "عنوان تغییر یافته"
+                else:
+                    stale[change] = {"generation":2,"sha256":"0"*64,"status":"upload_uncertain"}[change]
+                reviewer.decide(review, query, saved)
+                self.assertNotIn("instagram_editorial_title", stale)
+            persist = Mock()
+            with patch.object(reviewer, "call", side_effect=[
+                    [{"update_id":3,"callback_query":query}], True]):
+                reviewer.poll(state, persist)
+            persist.assert_called_once()
+            self.assertEqual(card["instagram_editorial_title"]["title"], expected)
+            self.assertNotIn("instagram_title_offer", card)
+            before = json.dumps(state)
+            reviewer.decide(state["telegram_review"], query, state)
+            self.assertEqual(json.dumps(state), before)
+
+        for changed in (False, True):
+            _,card,insert,_,calls,_ = self.run_queue("ویدیوی فوتبالی",raw,repeat=2,
+                changed=changed, after_first=confirm)
+            if changed:
+                insert.assert_not_called()
+            else:
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"],snippet["description"]),(expected,raw))
+            self.assertEqual(calls,0)
+
+    def test_review_offer_abstains_and_preserves_manual_command(self):
+        _,card,insert,_,_,_ = self.run_queue("ویدیوی فوتبالی","#نمونه",repeat=3)
+        self.assertNotIn("instagram_title_offer",card)
+        self.assertIn("/title ",card["notice"])
+        insert.assert_not_called()
+        for caption in ("نمونه: تیم ما امروز برنده شد. اما نتیجه لغو شد.",
+                        "نمونه: این خبر درست است؟", "نمونه: «این مسابقه برگزار شد.",
+                        "نمونه: این مسابقه برگزار شد. خبر تکذیب شد."):
+            self.assertFalse(packaging.instagram_title_for_review(caption))
+        self.assertEqual(packaging.instagram_title_for_review(
+            "مربی شنا: اگر استخر آماده نشود، مسابقه برگزار نمی‌شود. برنامه تمرین اعلام شد."),
+            "مربی شنا: اگر استخر آماده نشود، مسابقه برگزار نمی‌شود")
 
     def test_held_attributed_negative_claim_recovers_without_ai(self):
         for hold in (True, False):

@@ -590,6 +590,31 @@ def generic_instagram_title(title):
     return isinstance(title, str) and bool(_IG_GENERIC_TITLE.search(title.strip()))
 
 
+def instagram_title_for_review(caption):
+    """Extract an attributed first sentence for owner review only, never auto-select it."""
+    if (not isinstance(caption, str) or len(caption) > 5000 or contains_source_instruction(caption)
+            or _SHORT_HARD_CORRECTION.search(caption) or re.search(r"[<>\x00\ud800-\udfff]", caption)):
+        return ""
+    lead = caption.lstrip(" .\t\r\n🔴📌💬📝⚽️")
+    match = re.match(
+        r"(?P<speaker>[آ-ی‌ ]{2,40})(?:، *(?:مدیرعامل|سرمربی|مربی|کاپیتان|بازیکن|رئیس) [آ-ی‌ ]{2,40})?[:：] *"
+        r"(?P<quote>«?)(?P<claim>[^.!?؟…«»:\n]{10,})[.!](?![.?!؟])", lead)
+    if not match:
+        return ""
+    rest = lead[match.end():]
+    if (match["quote"] and "»" not in rest) or re.match(
+            r"^[\s»💬]*(?:اما|ولی|بلکه|البته|مگر|به[‌ ]?جز|به شرط|اگر|در صورت|با این حال|یعنی)\b", rest):
+        return ""
+    speaker, claim = match["speaker"].strip(), match["claim"].strip()
+    if (not speaker or len(claim.split()) < 4
+            or re.search(r"\b(?:خطاب به|به نقل از|اگر|شاید|اما|ولی|نه)\b", lead[:match.start("claim")])
+            or (not re.search(r"\s(?:ن?داشتند|ن?کردند|ن?بودند|ن?شدند|ن?گرفتند|ن?دارند|نیستند|هستند)$", claim)
+                and not _complete_title_clause(claim))):
+        return ""
+    title = canonicalize_poshte_khat(f"{speaker}: {claim}", programme=True)
+    return title if specific_instagram_title(title) and not _PROSE_INSTRUCTIONS_FOR_TITLE.search(title) else ""
+
+
 def specific_instagram_title(title):
     return (isinstance(title, str) and readable_headline(title) and meaningful_source_headline(title)
             and not generic_instagram_title(title) and not _PROMOTION.search(title)
