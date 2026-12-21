@@ -104432,7 +104432,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T13:01:37.036627+00:00",
+    "finished_at": "2026-12-21T16:32:45.507145+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -104453,6 +104453,24 @@
     "learning": {
       "revision": "3396f8e2d2351b4a",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 287,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 531,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797842364.945204,
@@ -140819,20 +140837,36 @@
         "reviewed_at": 1797856305,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwvd1IZs_51HWeUw2t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "79cb19b814a251538be1a251c10c8ffa614ab57a0a41a94dedcd9cae6e70a987",
+        "reviewed_at": 1797858198,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw4OmgUSfJQBakE1It4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "10614ac288cabd47012bfa6cd3503042b05baeef7ea6a608850466ce5ebd6ac5",
+        "reviewed_at": 1797858198,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 109,
+      "read": 117,
       "write": 100,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -140844,14 +140878,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 109,
+      "read_units": 117,
       "write_units": 100,
       "moderation_write_units": 50
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZWsxcVVYbE5hbEUwVFVSRk1rMUVVWE5OVkdNMVRucE5lVTVFU1hsT1JHZDNUVlJaZDA1RGQybFdWMlExVW1reGNWUlVXa1phU0VaTVdUSkdWRkpZUlRCbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1IweFhjRTVPYTFaclkxVjBhbGxXVGtaalZGSTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1VVkzbFBSR3N3VG1wSk1FOUVZM05OVkdNMVRucEZNVTU2U1RSUFZGRXlUV3BSTkU1NWQybFdWMlEyVGpGT2JHRnNjRmxrYTJoTVVUSldhV1JWVm1sT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk0xVXlWbkZYYkdneVUwVjBSRnBYU2pGU1Ywa3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -140869,7 +140903,7 @@
             "conversation.review_unconfirmed": 3,
             "conversation.model_uncertain_keep": 5,
             "conversation.model_banter_keep": 8,
-            "conversation.model_no_reply_needed": 14,
+            "conversation.model_no_reply_needed": 16,
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
             "nested.review_unconfirmed": 2,
@@ -140887,7 +140921,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998809,
+  "last_successful_run_slot": 998810,
   "footballi_recent_publications": {
     "1083903": 1797858094.5382628,
     "1083902": 1797858094.5382628,
@@ -141079,7 +141113,9 @@
       "discovery_timestamp": 1797858097.0365944,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1083885,
@@ -176725,14 +176761,17 @@
         "generation": 1,
         "sha256": "34ba027aa576347077123148ca5ece1314aeae5ca8e7573fb5ff9f40710f1c9c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاحمدی، مدیرعامل بانک شهر: پرسپولیس را برای مالکیت به استقلال ترجیح دادم\nhttps://footballi.net/video/1083902/%D8%A7%D8%AD%D9%85%D8%AF%DB%8C%D8%8C-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AA%D8%B1%D8%AC%DB%8C%D8%AD-%D8%AF%D8%A7%D8%AF%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797857611.0\nویدیوی اصلی | 167 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاحمدی، مدیرعامل بانک شهر: پرسپولیس را برای مالکیت به استقلال ترجیح دادم\nhttps://footballi.net/video/1083902/%D8%A7%D8%AD%D9%85%D8%AF%DB%8C%D8%8C-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D8%A8%D8%A7%D9%86%DA%A9-%D8%B4%D9%87%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%A7%D9%84%DA%A9%DB%8C%D8%AA-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AA%D8%B1%D8%AC%DB%8C%D8%AD-%D8%AF%D8%A7%D8%AF%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797857611.0\nویدیوی اصلی | 167 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2832
       }
     },
     "updated_at": 1797853670.8518987,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "1CA20AF688BF"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
