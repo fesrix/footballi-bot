@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-19 → 2026-12-17
+- Analytics window: 2026-09-20 → 2026-12-18
 - Tracked videos: 532
 - Queue size: 6
 - Uploads today: 0
@@ -21,23 +21,23 @@
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 527 videos: The file did not pass the video quality or format checks.
-- Telegram review, 285 videos: Declined during Telegram review.
+- Telegram review, 286 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 0 comments, and kept 5 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 191 | 1457947 | 638775.0 | 1617 |
-| VIDEO | 302 | 306091 | 528649.0 | 600 |
-| SUMMARY | 19 | 44411 | 159305.0 | 85 |
-| POSHTE_KHAT | 11 | 4986 | 11935.0 | 12 |
+| SHORTS | 191 | 1590635 | 691357.0 | 1700 |
+| VIDEO | 302 | 314711 | 543309.0 | 606 |
+| SUMMARY | 19 | 44429 | 159349.0 | 85 |
+| POSHTE_KHAT | 11 | 4998 | 11955.0 | 12 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3875 | 10628.0 | 13 |
+| VIDEOCAST | 5 | 3885 | 10630.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-17 | Revision: f093ae92dffca4d1
-- Updated profiles: none
+- Data through: 2026-12-18 | Revision: 31d0d30a360a1820
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 180 mature samples, preferred Tehran times: 16:00
-- short: 130 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 184 mature samples, preferred Tehran times: 16:00
+- short: 131 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-21
