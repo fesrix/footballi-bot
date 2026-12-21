@@ -616,8 +616,8 @@ def _review_topic(lead):
     return ""
 
 
-def instagram_title_for_review(caption):
-    """Review only. Preserve source paragraphs and join soft wraps within the lead."""
+def reel_title_fact(caption):
+    """Preserve source paragraphs and join soft wraps within the lead."""
     if (not isinstance(caption, str) or len(caption) > 5000 or contains_source_instruction(caption)
             or _PROSE_INSTRUCTION.search(caption) or _SHORT_HARD_CORRECTION.search(caption)
             or re.search(r"[<>\x00\ud800-\udfff]", caption)):
@@ -627,6 +627,9 @@ def instagram_title_for_review(caption):
     lead = " ".join(first.split())
     if (not lead or len(lead) > 1000 or _PROMOTION.search(lead)
             or re.match(r"^[^آ-ی]*(?:اما|ولی|بلکه|البته|مگر|به[‌ ]?جز|به شرط|اگر|در صورت|با این حال|یعنی)\b", rest)):
+        return ""
+    if (re.search(r"[\u202a-\u202e\u2066-\u2069]", caption)
+            or re.search(r"\b(?:اصلاحیه|خبر جعلی|نقل قول جعلی|واقعیت ندارد|صحت ندارد)\b", caption)):
         return ""
     title = _review_topic(lead) or _review_statement(lead, rest)
     # A whole reporting sentence can also stand on its own. Never cut
@@ -661,6 +664,29 @@ def _review_statement(lead, following):
                 and not _complete_title_clause(claim))):
         return ""
     return f"{speaker}: {claim}"
+
+
+def validated_reel_draft(draft, fact):
+    """Only reversible editorial framing may differ. Keep every claim token in order."""
+    if not (specific_instagram_title(fact) and specific_instagram_title(draft)
+            and re.search("[آ-ی]", draft) and draft == draft.strip()):
+        return ""
+    if draft == fact:
+        return fact
+    # No bag-of-words matching: swapping teams, amounts or negations changes meaning.
+    speaker, colon, claim = fact.partition(": ")
+    if colon and re.fullmatch(r"[آ-ی‌ ]{2,40}", speaker):
+        if draft in (f"{speaker} می‌گوید: {claim}", f"{speaker} گفت: {claim}"):
+            return draft
+    if fact.startswith("واکنش "):
+        actor, sep, topic = fact.removeprefix("واکنش ").partition(" به ")
+        if sep and draft == f"{actor} به {topic} واکنش نشان داد":
+            return draft
+    if fact.startswith("نظر ") and draft == "دیدگاه " + fact.removeprefix("نظر "):
+        return draft
+    if fact.startswith("ادعای ") and draft == fact.replace(" درباره پرداخت ", " در مورد پرداخت ", 1):
+        return draft
+    return ""
 
 
 def specific_instagram_title(title):
