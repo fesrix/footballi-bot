@@ -9,7 +9,9 @@ YOUTUBE_TITLE_LIMIT = 100
 
 # Routine uploads use separate Tehran-day limits and spacing by format.
 # Fresh, authorized match highlights have their own priority path.
-ROUTINE_DAILY_LIMITS = {"main": 4, "short": 2}
+ROUTINE_DAILY_LIMITS = {"main": 4, "short": None}
+# Keep the existing relative queue ordering; these are weights, not caps.
+ROUTINE_QUEUE_WEIGHTS = {"main": 4, "short": 2}
 ROUTINE_SPACING_MINUTES = {"main": 150, "short": 120}
 MAIN_UPLOAD_WINDOWS = [(10 * 60, 13 * 60), (16 * 60, 23 * 60 + 30)]
 SHORT_UPLOAD_WINDOWS = [(11 * 60 + 30, 15 * 60), (18 * 60, 23 * 60 + 30)]

@@ -23,6 +23,7 @@ from googleapiclient.errors import HttpError
 
 from config import (
     ROUTINE_DAILY_LIMITS,
+    ROUTINE_QUEUE_WEIGHTS,
     ROUTINE_SPACING_MINUTES,
     PRIORITY_SUMMARY_MAX_AGE_HOURS,
     PRIORITY_EDITORIAL_MAX_AGE_HOURS,
@@ -268,7 +269,8 @@ def publication_block(item, category, state, policy, now, *, is_short=None):
     if not is_priority_item(item, state, now):
         short = category == "SHORTS" if is_short is None else is_short
         fmt = "short" if short else "main"
-        if daily_publishing_counts(state, now)[fmt] >= ROUTINE_DAILY_LIMITS[fmt]:
+        daily_limit = ROUTINE_DAILY_LIMITS[fmt]
+        if daily_limit is not None and daily_publishing_counts(state, now)[fmt] >= daily_limit:
             return f"daily {fmt} upload cap"
         if not is_in_upload_window("SHORTS" if short else category, now):
             return "outside the Tehran publish window"
@@ -1695,7 +1697,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
     if not priority_only and not strict:
         def format_order(item):
             fmt = "short" if item["is_short"] else "main"
-            return counts[fmt] / ROUTINE_DAILY_LIMITS[fmt], last_routine_timestamp(state, fmt)
+            return counts[fmt] / ROUTINE_QUEUE_WEIGHTS[fmt], last_routine_timestamp(state, fmt)
         queue.sort(key=format_order)
 
     for top in queue:
@@ -3320,7 +3322,7 @@ def main():
     state["last_run"].update(finished_at=finished.isoformat(),
                              queue_size=len(state["pending_queue"]), daily_uploads=daily)
     print(f"[STATUS] Routine main {daily['main']}/{ROUTINE_DAILY_LIMITS['main']}, "
-          f"routine Shorts {daily['short']}/{ROUTINE_DAILY_LIMITS['short']}, "
+          f"routine Shorts {daily['short']} (no daily cap), "
           f"priority summaries {daily['priority_summaries']} | "
           f"editorial {daily['priority_editorial']} | match-day {daily['priority_match_day']}, "
           f"queue {len(state['pending_queue'])}.")
