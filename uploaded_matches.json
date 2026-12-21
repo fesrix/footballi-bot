@@ -1742,13 +1742,12 @@
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797886922.810791,
       "attempt_count": 3,
-      "is_short": false,
+      "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1797888519.9809678
+      "verified_is_short": true
     }
   ],
   "organized_playlist_vids": [
@@ -104976,7 +104975,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "مهدی رجب زاده: قرار بود به استقلال بروم اما نشد",
       "priority_summary": false,
@@ -105079,7 +105078,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T21:31:33.507755+00:00",
+    "finished_at": "2026-12-22T01:01:46.238629+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -105110,6 +105109,14 @@
         "quality_or_format_rejected": 538,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797886973.758599,
@@ -141775,20 +141782,36 @@
         "reviewed_at": 1797887014,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxSKKEUAqaF4oKi8oJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "adf55646e74fca2febc50efd3d4579dd9e73ab5bf8d7a43f402f706919bc0a80",
+        "reviewed_at": 1797888715,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw_8L6cvx7sMqa9RDR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f099657c76a3664d58e0b4ae46fcd9c679289d5972b23b73b5ac970d62fef3c4",
+        "reviewed_at": 1797888715,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 323,
+      "read": 331,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -141800,14 +141823,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 323,
+      "read_units": 331,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxNlZURlBSRWw2VDFSQk5VNXFhM05OVkdNMVRtcHJlazVVVlRSTmFrMDFUVVJyTWs5VGQybFdWMlExVlZWSk5WTlVWbmRrV0d4aFdqQlZlbFJIYkd4VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VsRnFiRXBPV0VJeFpWWndibEpVVGsxaFYxWlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxcWF6Sk5WRWwzVFVSWk5FMVVSWE5OVkdNMVRtcG5lVTlVV1hoTmFrRjNUbXBuZUUxVGQybFdWMlF6VFZSR1VscHJUVEJXYWxaVVdsYzBNRTVGVWxWaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOamVFMVdSbTFSZWxKWFRsWk9iR0pxVVRCU1JsSnpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -141819,12 +141842,12 @@
             "other.removed": 1
           },
           "2026-12-21": {
-            "conversation.model_criticism_keep": 31,
+            "conversation.model_criticism_keep": 32,
             "conversation.model_delete": 7,
             "conversation.moderation_unconfirmed": 4,
             "conversation.review_unconfirmed": 4,
             "conversation.model_uncertain_keep": 6,
-            "conversation.model_banter_keep": 14,
+            "conversation.model_banter_keep": 15,
             "conversation.model_no_reply_needed": 21,
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
@@ -141849,7 +141872,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998826,
+  "last_successful_run_slot": 998827,
   "footballi_recent_publications": {
     "1083995": 1797886921.8988206,
     "1083994": 1797886921.8988206,
@@ -187213,15 +187236,6 @@
     }
   },
   "instagram_cover_pending": {
-    "60zMj1qPfeE": {
-      "source_id": "instagram:DhGi12Gts1p",
-      "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/966320219_1018127630893789_8585820389073306422_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTA4MTc0ODMwMjA1NjgwOTExODQ0OTUzNTExODAxOTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=5yxuqsq6iwcQ7kNvwEgg03z&_nc_oc=AdrZ06N3b7hfWZQHFpZzoU_zhP46u5dKVMWIKSsNpWu46dL1vEbL_qA_mt3dFiAdJixSz_wyYAARhQCJpOsGcbr1&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=H7eEzMN9Ks0_P5w0X2p3dw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWm4s8fX5TeFUDh2uARnq7MsS1PA24JxOnCOKX5d4-Hfw&oe=6B2F51E8",
-      "sha256": "d35dc5a7af120ba3e7fc3114357c4d691f5162c022c84ff238f3af07bb61aa2d",
-      "created_at": 1797886943.7852223,
-      "checks": 2,
-      "next_check": 1797889900.565844,
-      "sending": true
-    },
     "_0Zda04otP4": {
       "source_id": "instagram:DhIK9hBNO1B",
       "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/960080022_1168098099274584_3696346417584650077_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NTUzOTY3MjI1NDA0OTYwMTE1NjA3MDgzODU4OTE5ODI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=Z114__z6ck0Q7kNvwF3M_Wt&_nc_oc=AdpxRm9tqDXbdredulRGwtWj5hRj7meTbJUglkAvxn86jX_TYnVn-L1rgL_g7ODiiW4&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=awGnoHoF8PkACQcZF42g0Q&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXwjgbAwmkRVoRlXCXM92FrQ_zXCprVvz_zm-xiOc07sg&oe=6B2F6055",
