@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-20 → 2026-12-18
 - Tracked videos: 532
 - Queue size: 6
-- Uploads today: 0
+- Uploads today: 1
 
 ## This run at a glance
 
@@ -14,11 +14,11 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 1 new Instagram candidates.
-- Published 0 videos.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 527 videos: The file did not pass the video quality or format checks.
 - Telegram review, 287 videos: Declined during Telegram review.
@@ -41,22 +41,23 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 0; priority uploads: 0.
+- Regular long videos: 0; Shorts: 1; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-18 | Revision: a84c40a8aaeff886
+- Data through: 2026-12-18 | Revision: 766eef837a06c52a
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 192 mature samples, preferred Tehran times: 16:00
-- short: 133 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 196 mature samples, preferred Tehran times: 16:00
+- short: 134 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 12:09 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-21
-- Public uploads indexed: 484 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 83 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 485 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 83 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
@@ -72,7 +73,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 55 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLeTruie5PVSg) فوتبال برتر · 8 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 149 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 150 related videos
 - باشگاه صنعت نفت · 12 related, 3 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - مصاحبه‌های فوتبال ایران | Shorts · 5 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=5A8yyByGDhc), [Video](https://www.youtube.com/watch?v=N8Vk-1c2Vic), [Video](https://www.youtube.com/watch?v=OawsusTUJ_0)
 - باشگاه ذوب آهن · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
