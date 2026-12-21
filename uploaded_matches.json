@@ -105025,7 +105025,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T20:01:22.352993+00:00",
+    "finished_at": "2026-12-21T23:31:29.952734+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -105056,6 +105056,14 @@
         "quality_or_format_rejected": 538,
         "missing_audio": 7
       }
+    },
+    "queue_size": 7,
+    "daily_uploads": {
+      "main": 9,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797881497.698049,
@@ -141657,39 +141665,63 @@
         "has_replied": false,
         "policy_version": 2,
         "review_flag": "review_unconfirmed"
+      },
+      "Ugw29It0-t2Ahdq6OCF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "57b1ff1451dc781e76a6f659d7a88dd22cf49b970bf7934f8edff193f69de0fc",
+        "reviewed_at": 1797883294,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx9BfJf509sOhB-oiV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1fe2e8ae70025e643006ab49cd957e8e7b22f6104ca06a5ea5cfe1e198fb0049",
+        "reviewed_at": 1797883294,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxZDYVuKoCVwrkt25B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f4e383b6e62ccea1447faa65cb63a1b4d04fdbf8fb7a4db2fce9d8e77669e626",
+        "reviewed_at": 1797883295,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 279,
+      "read": 287,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 279,
+      "read_units": 287,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA1cVFYcE5SRkV6VFhwQk1FMUVSWE5OVkdNMVRucGpNazFFVFhkT1JHTjZUVVJSZDAxVGQybFdWMlEwVjFoTk1tTXphRmhpZW1ONVQwZFNVVm94YkVWWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1dtTjZXbnBsUm1SMlRucEpORnBHUW01WFZWSmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -141701,12 +141733,12 @@
             "other.removed": 1
           },
           "2026-12-21": {
-            "conversation.model_criticism_keep": 28,
+            "conversation.model_criticism_keep": 30,
             "conversation.model_delete": 7,
             "conversation.moderation_unconfirmed": 4,
             "conversation.review_unconfirmed": 4,
             "conversation.model_uncertain_keep": 6,
-            "conversation.model_banter_keep": 12,
+            "conversation.model_banter_keep": 13,
             "conversation.model_no_reply_needed": 19,
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
@@ -141731,7 +141763,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998823,
+  "last_successful_run_slot": 998824,
   "footballi_recent_publications": {
     "1083978": 1797881485.5555813,
     "1083976": 1797881485.5555813,
@@ -186935,8 +186967,7 @@
       "sha256": "22b0fa98cef0e8eba8935ea83d6746c05a23edd8025028a4fa28904c89a74dad",
       "created_at": 1797881497.698044,
       "checks": 2,
-      "next_check": 1797884488.5563111,
-      "sending": true
+      "next_check": 1797884488.5563111
     }
   },
   "new_upload_playlists": {},
