@@ -953,6 +953,16 @@ def _apify_status(exc):
     return status if isinstance(status, int) else getattr(getattr(exc, "response", None), "status_code", None)
 
 
+# One-week Instagram discovery trial, 21–28 Dec 2026 at 12:30 UTC.
+# Outside the window, the usual cooldown applies without a follow-up deployment.
+_APIFY_TRIAL_START = 1797856200
+_APIFY_TRIAL_END = 1798461000
+
+
+def instagram_scan_cooldown_hours(now: float) -> float:
+    return 4.0 if _APIFY_TRIAL_START <= now < _APIFY_TRIAL_END else APIFY_COOLDOWN_HOURS
+
+
 def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url="", fetch_status=None) -> list:
     if fetch_status is not None:
         fetch_status["outcome"] = "unavailable"
@@ -968,13 +978,15 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             fetch_status["outcome"] = "provider_backoff"
         return []
     last_check = float(state.get("last_apify_check", 0))
-    elapsed_hours = (time.time() - last_check) / 3600.0
+    now = time.time()
+    elapsed_hours = (now - last_check) / 3600.0
+    cooldown_hours = instagram_scan_cooldown_hours(now)
     force_check = os.environ.get("APIFY_FORCE_CHECK", "").strip().lower() in {"1", "true", "yes"}
-    if elapsed_hours < APIFY_COOLDOWN_HOURS and not force_check and not refresh_url:
-        rem = APIFY_COOLDOWN_HOURS - elapsed_hours
+    if elapsed_hours < cooldown_hours and not force_check and not refresh_url:
+        rem = cooldown_hours - elapsed_hours
         print(f"[APIFY] Cooldown active ({rem:.1f}h remaining before next Instagram check).")
         return []
-    if force_check and not refresh_url and elapsed_hours < APIFY_COOLDOWN_HOURS:
+    if force_check and not refresh_url and elapsed_hours < cooldown_hours:
         print("[APIFY] Manual scan bypassed the successful-scan cooldown.")
 
     transport = None
