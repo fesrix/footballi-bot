@@ -104867,7 +104867,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "احمدی: به‌جز بیفوما، خارجی‌های پرسپولیس خوب عمل نکردند",
       "priority_summary": false,
@@ -104896,7 +104896,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T19:10:36.924690+00:00",
+    "finished_at": "2026-12-21T22:41:20.417536+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -104933,6 +104933,14 @@
         "quality_or_format_rejected": 538,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 9,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797880246.457432,
@@ -141522,17 +141530,17 @@
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 266,
+      "read": 272,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -141542,14 +141550,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 266,
+      "read_units": 272,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZWs1NlFUVk5WRmt6VGxSVmVFOUVSWE5OVkdNMVRtcE5NMDFFYTNoT2FtTXhUbFJGTkUxVGQybFdWMlEwVmtSRk1WZHRlRlJhYlhSWFYyeFNiMk5GVW05WGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1ZVMVVWbUZpUms1dFlURmFZVlpIYUhkU1IyaGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVU1VVJUQlBSRlUxVFdwRk1FNTZSWE5OVkdNMVRsUkpNVTFVVVRST1ZHdDVUVlJSTTAxVGQybFdWMlEyVFZWT1QyUnFTbEZVYlhoc1YxZEdlRlpHY0haaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOdmVGRXdOVEpOYkVKUFlrZFdXbGxZUmxWWGJUbHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -180085,7 +180093,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 18
+      "classified_attempts": 19
     },
     "weekly": {
       "since": "2026-12-21",
@@ -180095,9 +180103,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-21",
-      "status": "ready",
-      "scanned": 495,
-      "unclassified": 3,
+      "status": "invalid_classifications",
+      "scanned": 496,
+      "unclassified": 4,
       "ambiguous": 83,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -186375,6 +186383,14 @@
         "signature": "38f070fc6899728f7fca7099296a440b7de102471d69ed6bc5065078a30d94b8",
         "checked_day": "2026-12-21",
         "invalid_attempts": 1
+      },
+      "K5ecG3S0uJs": {
+        "title": "احمدی: به‌جز بیفوما، خارجی‌های پرسپولیس خوب عمل نکردند",
+        "published_at": "2026-12-21T19:11:02Z",
+        "generation": 3,
+        "signature": "301368eae0f14e1f9ab32389dc05d3bb99347bd5b9040c1ecfd55e8c04a3bfc8",
+        "checked_day": "2026-12-21",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -186839,17 +186855,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "K5ecG3S0uJs": {
-      "source_id": "instagram:DhNvcQct_z7",
-      "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.71878-15/958297030_1527763709231158_6989605587962683857_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1NzEwNzQ4OTMyMzc0NDUwNzE5MDIxNjI1Mjc2MjY5Nzg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=SdAfWK84FIAQ7kNvwG94oq5&_nc_oc=AdpZZm4UECLAr1sqpUHi6-PrhDxqrElrnvieocKkWLY8JqhX9nKBYEUe7y9179ZQ87k&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=BRSbLhb3GvDmt0gKmG8xzw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQX7-CxHq_s4IpJoD99EtKEjYsfVNwEaA2LPAtdJ0ijX9g&oe=6B2F3DE1",
-      "sha256": "78d4addc0d345fcbc2643ed6ad3638527d27b0d450cff334ed7e5d69c92e0724",
-      "created_at": 1797880246.4574268,
-      "checks": 1,
-      "next_check": 1797881474.8703673,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
