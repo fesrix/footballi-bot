@@ -26,6 +26,7 @@ TASKS = MappingProxyType({
     "metadata": Task("metadata", 1, editorial.METADATA),
     "metadata_pilot": Task("metadata_pilot", 1, editorial.PILOT),
     "grounded-prose": Task("grounded-prose", 9, editorial.PROSE),
+    "reel_recovery": Task("reel_recovery", 1, editorial.REEL_RECOVERY),
     "short_title": Task("short_title", 1, editorial.SHORT),
     "reaction_title": Task("reaction_title", 1, editorial.REACTION),
     "title_rescue": Task("title_rescue", 1, editorial.RESCUE),

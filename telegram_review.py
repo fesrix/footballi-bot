@@ -189,49 +189,19 @@ def approved_instagram_editorial_title(source, record):
     return ""
 
 
-def title_offer(candidate, card):
-    from source_packaging import instagram_title_for_review
-
-    key = source_id(candidate)
-    if (preview_only() or not key.startswith("instagram:") or not candidate.get("instagram_title_hold")
-            or candidate.get("verified_is_short") is not True or candidate.get("source") != "instagram"
-            or str((candidate.get("source_metadata") or {}).get("ownerUsername")).casefold() != "footballiapp"
-            or card.get("status") != "approved" or card.get("instagram_title_required") is not True
-            or not owner_approval(key, card) or approved_instagram_editorial_title(key, card)):
-        return None
-    caption = candidate.get("instagram_raw_caption")
-    title = instagram_title_for_review(caption)
-    if not title:
-        return None
-    # button_id already binds the source key, file digest and generation.
-    binding = (card["button_id"], card["message_id"], card["decided_at"], caption, title)
-    token = hashlib.sha256(repr(binding).encode()).hexdigest()[:32]
-    return {"title": title, "token": token}
-
-
 def request_instagram_title(candidate, card):
     key = source_id(candidate)
     if (preview_only() or not key.startswith("instagram:") or card.get("status") != "approved"
             or not owner_approval(key, card)
             or not card.get("instagram_title_required") or approved_instagram_editorial_title(key, card)):
         return
-    offer = title_offer(candidate, card)
     code = card["button_id"][:12].upper()
     link = "https://www.instagram.com/reel/" + key.split(":", 1)[1] + "/"
-    command = "/title " + code + " عنوان پیشنهادی"
-    intro = ("عنوان پیشنهادی از کپشن همین ریل:\n" + offer["title"] +
-             "\nبرای ادامه، همین عنوان را تأیید کن یا عنوان دیگری بفرست."
-             if offer else "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست.")
-    text = f"{intro}\n{link}\n{command}"
-    if card.get("result") == text and card.get("instagram_title_offer") == offer:
-        return
-    card.pop("title_reminder_pending", None)
-    card.pop("title_message_id", None)
-    card.pop("instagram_title_offer", None)
-    if offer:
-        card["instagram_title_offer"] = offer
-    card["notice"] = card["result"] = text
-    card["title_notice_pending"] = True
+    text = ("از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:"
+            f"\n{link}\n/title {code} عنوان پیشنهادی")
+    if card.get("result") != text:
+        set_notice(card, text)
+        card["title_notice_pending"] = True
 
 
 def approval_route(state, candidate):
@@ -473,21 +443,8 @@ class TelegramReview:
             return "این حساب اجازهٔ بررسی ندارد."
         data = callback.get("data") or ""
         if re.fullmatch(r"t:[a-f0-9]{32}", data):
-            candidates = [c for c in (state or {}).get("pending_queue", [])
-                          if c.get("instagram_title_hold")]
-            for candidate in candidates:
-                key = source_id(candidate)
-                card = review["items"].get(key, {})
-                offer = card.get("instagram_title_offer")
-                if not offer or offer.get("token") != data[2:]:
-                    continue
-                if (card.get("title_message_id", card.get("message_id")) != message.get("message_id")
-                        or sum(source_id(c) == key for c in candidates) != 1
-                        or title_offer(candidate, card) != offer):
-                    break
-                return self.register_instagram_title(
-                    review, f"/title {card['button_id'][:12]} {offer['title']}")
-            return "این پیشنهاد عنوان منقضی شده یا قبلاً ثبت شده است."
+            # Old title buttons never bind an editorial override after migration.
+            return "این دکمه منقضی شده است. اگر ریل هنوز منتظر عنوان است، از فرمان /title همان کارت استفاده کن."
         match = re.fullmatch(r"([ar]):([a-f0-9]{32})", callback.get("data") or "")
         if not match:
             return "دکمه معتبر نیست."
@@ -610,9 +567,12 @@ class TelegramReview:
                     item.pop("notice")
             elif item.get("message_id"):
                 keyboard = []
-                offer = item.get("instagram_title_offer")
-                if offer and item["status"] == "approved" and offer["title"] in item["notice"]:
-                    keyboard = [[{"text": "تأیید همین عنوان", "callback_data": "t:" + offer["token"]}]]
+                if item.get("instagram_title_offer"):
+                    # Never send queued legacy buttons, even before the queue is revisited.
+                    item.pop("notice", None)
+                    item.pop("title_notice_pending", None)
+                    item.pop("instagram_title_offer", None)
+                    continue
                 if item.get("title_notice_pending"):
                     if preview_only() or item["status"] != "approved" or not owner_approval(key, item):
                         continue

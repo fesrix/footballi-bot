@@ -70,7 +70,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                           match_context: dict | None = None, packaging_arm: str | None = None,
                           description_source: str | None = None, write_title: bool = False,
                           rescue_title: bool = False, short_title_evidence=None, description_title: str | None = None,
-                          preserve_description: bool = False, fixed_title: str | None = None) -> dict:
+                          preserve_description: bool = False, fixed_title: str | None = None,
+                          reel_recovery: bool = False) -> dict:
     from learning import TITLE_STYLES
 
     def report_description(outcome):
@@ -126,12 +127,22 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
         payload_data = {**payload_data, "description_facts": facts, "description_headline": headline,
                         "description_prose_options": list(headline_options)}
 
+    if reel_recovery:
+        # One low-cost request, never a chain of calls for an already grounded fallback.
+        system_prompt = TASKS["reel_recovery"].prompt
+        payload_data = {"title_source_fact": description, "titles": [title]}
+    request_timeout = 8 if reel_recovery else (15 if category == "SUMMARY" else 30)
+    token_limit = 256 if reel_recovery else 1200
     last_reason = "not_configured"
     has_prose_evidence = bool(facts or headline_options)
 
     accepted_prose = ""
     def validate(result, *, provider_reply=True):
         nonlocal last_reason, accepted_prose
+        if reel_recovery:
+            draft = result.get("written_title") if isinstance(result, dict) else None
+            safe = source_packaging.validated_reel_draft(draft, title)
+            return {"title": safe} if safe else None
         # The prose contract uses its own source evidence. A valid sentence
         # must survive unrelated invalid SEO choices.
         if provider_reply and isinstance(result, dict) and has_prose_evidence:
@@ -193,12 +204,12 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                 "contents": [{"role": "user", "parts": [{"text": json.dumps(payload_data, ensure_ascii=False)}]}],
                 "generationConfig": {
                     "temperature": 0.2,
-                    "maxOutputTokens": 1200,
+                    "maxOutputTokens": token_limit,
                     "responseMimeType": "application/json",
                 },
             }
             r = requests.post(g_url, headers={"x-goog-api-key": gemini_key}, json=body,
-                              timeout=15 if category == "SUMMARY" else 30)
+                              timeout=request_timeout)
             if r.status_code == 200:
                 txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = json.loads(txt)
@@ -212,8 +223,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
         except Exception:
             pass
 
-    if arvan_key:
-        for model_name in ARVAN_FALLBACK_MODELS:
+    if arvan_key and not (reel_recovery and gemini_key):
+        for model_name in (ARVAN_FALLBACK_MODELS[:1] if reel_recovery else ARVAN_FALLBACK_MODELS):
             last_reason = "provider_failure"
             try:
                 body = {
@@ -223,14 +234,14 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
                         {"role": "user", "content": json.dumps(payload_data, ensure_ascii=False)},
                     ],
                     "temperature": 0.2,
-                    "max_completion_tokens": 1200,
+                    "max_completion_tokens": token_limit,
                 }
                 r = requests.post(
                     f"{ARVAN_BASE_URL}/chat/completions",
                     headers={"Authorization": f"Bearer {arvan_key}", "Content-Type": "application/json"},
                     json=body,
                     allow_redirects=False,
-                    timeout=15 if category == "SUMMARY" else 30,
+                    timeout=request_timeout,
                 )
                 if r.status_code == 200:
                     txt = r.json()["choices"][0]["message"]["content"].strip()
@@ -247,6 +258,8 @@ def generate_seo_metadata(title: str, description: str = "", category: str = "VI
             except Exception:
                 continue
 
+    if reel_recovery:
+        return {}
     report_description(last_reason)
     if packaging_arm == "treatment":
         fallback = packaging_pilot.build_metadata(None, title, description, category)

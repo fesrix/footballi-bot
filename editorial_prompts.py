@@ -79,3 +79,13 @@ PILOT = TRUST + (
     "Never add claims, scores, names, quotations, links, or hashtags. "
     "Programme labels and summary scores must stay as supplied."
 )
+
+REEL_RECOVERY = TRUST + SHORT + EXACT + """
+Write one concise Iranian Persian headline in JSON {"written_title": "..."}.
+Use only the official caption and the supplied verified fact. Keep the exact
+speaker and words of any attributed claim, including exceptions, uncertainty,
+negation and amounts. You may use «گوینده گفت: متن», «شخص به موضوع واکنش نشان داد»,
+دیدگاه instead of نظر or در مورد instead of درباره for an attributed payment claim.
+Do not imply certainty or add quotes, hashtags, links or promotional adjectives.
+Return an empty string if you cannot support the headline.
+"""
