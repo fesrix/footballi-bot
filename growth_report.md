@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-20 → 2026-12-18
 - Tracked videos: 536
 - Queue size: 6
-- Uploads today: 4
+- Uploads today: 9
 
 ## This run at a glance
 
@@ -14,19 +14,19 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 8 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 5 videos.
 - 6 videos in the publishing queue at the end of the regular pass.
-- Sent 5 Telegram review cards.
-- Telegram review, 12 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 534 videos: The file did not pass the video quality or format checks.
-- Telegram review, 287 videos: Declined during Telegram review.
+- Telegram review, 535 videos: The file did not pass the video quality or format checks.
+- Telegram review, 288 videos: Declined during Telegram review.
 
 ### Comments
-- Found 2 new comments; reviewed 0.
+- Found 1 new comments; reviewed 0.
 - Sent 0 replies, removed 0 comments, and kept 0 without a reply.
-- 2 still in the queue; 2 queued for AI retry in this run; 0 processing errors.
+- 3 still in the queue; 1 queued for AI retry in this run; 0 processing errors.
 - The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
@@ -42,7 +42,17 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 3; Shorts: 1; priority uploads: 0.
+- Regular long videos: 8; Shorts: 1; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open EYSgXjbQaes in Studio](https://studio.youtube.com/video/EYSgXjbQaes/editor)
+- [Open Lucl4NfXRRw in Studio](https://studio.youtube.com/video/Lucl4NfXRRw/editor)
+- [Open -vUg7zD8x_A in Studio](https://studio.youtube.com/video/-vUg7zD8x_A/editor)
+- [Open Kg_wBSbekzE in Studio](https://studio.youtube.com/video/Kg_wBSbekzE/editor)
+- [Open zMUiaoXvVPs in Studio](https://studio.youtube.com/video/zMUiaoXvVPs/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -54,16 +64,17 @@
 - Candidates with an Analytics adjustment: 0
 - main: 200 mature samples, preferred Tehran times: 16:00
 - short: 135 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 17:11 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-21
-- Public uploads indexed: 488 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 83 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 493 | Awaiting classification: 1 | Reviewed against archive decisions: 147 | Ambiguous: 83 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=2CZn01M2MmM)
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 42 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 44 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 11 related videos

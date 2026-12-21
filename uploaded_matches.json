@@ -104655,7 +104655,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T13:39:36.485543+00:00",
+    "finished_at": "2026-12-21T17:12:25.282431+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -104689,7 +104689,25 @@
       "-vUg7zD8x_A",
       "Kg_wBSbekzE",
       "zMUiaoXvVPs"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 288,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 535,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 8,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1797842364.945204,
   "learning": {
@@ -104924,6 +104942,15 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1797861242.7825804
+      },
+      "UgxPo0gKxiFDaSIYdIt4AaABAg": {
+        "parent": "UgxPo0gKxiFDaSIYdIt4AaABAg",
+        "video": "FK6E95djojw",
+        "hash": "f2b936f4a5005f711965ad6e92ed0cef1e8c8dbb38a266b46d48a54b8d94715b",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1797861780.947853
       }
     },
     "records": {
@@ -141095,36 +141122,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 125,
+      "read": 133,
       "write": 100,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 2,
+      "discovered": 1,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 2,
-      "ai_retries": 2,
+      "retries": 1,
+      "ai_retries": 1,
       "archive_pages": 3,
-      "remaining": 2,
+      "remaining": 3,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [
         "ai_unavailable"
       ],
       "reply_threads_remaining": 0,
-      "read_units": 125,
+      "read_units": 133,
       "write_units": 100,
       "moderation_write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxNmF6SlBSRkY0VFVSbmVFMXFZM05OVkdNMVRucEJlazlVV1RST1JFVjNUMFJGZVU1NWQybFdWMlEwWkZaR1VGVnJkelJXUmxveVYyNXNXR1ZZVVRWbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb01WVlZPVk5VUkdoVlZtNWFZV1ZXWkRWa1JHdzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxcVNUSlBSRWw0VDFSRk1rMXFaM05OVkdNMVRtcHJlVTFxV1RSTmFrVTFUVlJaZVU5RGQybFdWMlF6WWxoTk1WUlZVbE5UYlU1R1UxVkdURll4VmxsYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RHTjZWazVTUmtwTFdUQldTbEZWZEZoV1ZtaHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -141155,7 +141182,7 @@
             "conversation.ready": 2,
             "conversation.sent": 2,
             "nested.model_no_reply_needed": 1,
-            "conversation.invalid_or_missing": 2
+            "conversation.invalid_or_missing": 3
           }
         }
       }
@@ -177261,21 +177288,17 @@
         "generation": 1,
         "sha256": "c9a7e2c9631f599643d22023c43217c1b8a7d1665e26063fc959cb5ae42223e6",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاحمدی: با تاج حرف زدم و قول داد مشکل مجوز حرفه ای پرسپولیس حل شود\nhttps://footballi.net/video/1083927/%D8%A7%D8%AD%D9%85%D8%AF%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%AC-%D8%AD%D8%B1%D9%81-%D8%B2%D8%AF%D9%85-%D9%88-%D9%82%D9%88%D9%84-%D8%AF%D8%A7%D8%AF-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AD%D9%84-%D8%B4%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797859887.0\nویدیوی اصلی | 160 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاحمدی: با تاج حرف زدم و قول داد مشکل مجوز حرفه ای پرسپولیس حل شود\nhttps://footballi.net/video/1083927/%D8%A7%D8%AD%D9%85%D8%AF%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%AC-%D8%AD%D8%B1%D9%81-%D8%B2%D8%AF%D9%85-%D9%88-%D9%82%D9%88%D9%84-%D8%AF%D8%A7%D8%AF-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AD%D9%84-%D8%B4%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797859887.0\nویدیوی اصلی | 160 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2852
       }
     },
     "updated_at": 1797860341.8776586,
     "keyboard_codes": [
-      "6CAD76304DF8",
-      "471BDE333F0D",
-      "8C6223E04D1B",
-      "770B1A44C2AF",
-      "6B4772AB8B51",
-      "1CA20AF688BF"
+      "51D592EADF9B"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 6,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -179337,7 +179360,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 11
+      "classified_attempts": 16
     },
     "weekly": {
       "since": "2026-12-21",
@@ -179348,7 +179371,7 @@
       "mode": "auto",
       "date": "2026-12-21",
       "status": "ready",
-      "scanned": 488,
+      "scanned": 493,
       "unclassified": 1,
       "ambiguous": 83,
       "ambiguous_examples": [
@@ -179467,7 +179490,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 42
+          "related": 44
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -185552,6 +185575,65 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "zMUiaoXvVPs": {
+        "title": "احمدی، مدیرعامل بانک شهر: پرسپولیس را برای مالکیت به استقلال ترجیح دادم",
+        "published_at": "2026-12-21T13:42:01Z",
+        "generation": 3,
+        "signature": "48515024a00fa9e744d39130e4ec3dd5363787743d2ae264bcf30a55285f4a63",
+        "checked_day": "2026-12-21",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "Kg_wBSbekzE": {
+        "title": "زاکانی شهردار تهران: سه ورزشگاه و مجموعه ورزشی بزرگ برای تهران خواهیم ساخت",
+        "published_at": "2026-12-21T13:41:45Z",
+        "generation": 3,
+        "signature": "979978c9e1757e0d98e102ffe8366c1db053ccf0399b0b9e491f73772ccb93f6",
+        "checked_day": "2026-12-21",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "-vUg7zD8x_A": {
+        "title": "علیرضا دبیر: مگر آدم کشتم که یک سال محرومم کردند",
+        "published_at": "2026-12-21T13:41:26Z",
+        "generation": 3,
+        "signature": "7ae74875299c82ecb0f399ee27493aa8aa19a3320f5fa0dc8acafef428072f1e",
+        "checked_day": "2026-12-21",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "Lucl4NfXRRw": {
+        "title": "احمدی، مدیرعامل بانک شهر: قرار است برای پرسپولیس ورزشگاه بسازیم",
+        "published_at": "2026-12-21T13:40:45Z",
+        "generation": 3,
+        "signature": "da3f547c893f72dc5da6cdabcc943165e530fda7e41b9f45a08b1e63d2f0c4e0",
+        "checked_day": "2026-12-21",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "EYSgXjbQaes": {
+        "title": "احمدی، مدیرعامل بانک شهر: تارتار به بازیکنان داخلی اعتقاد بیشتری دارد",
+        "published_at": "2026-12-21T13:40:29Z",
+        "generation": 3,
+        "signature": "a59c17d3910ad5d90df0726b0c8881b841fd81408b25e633bffd50247df9c483",
+        "checked_day": "2026-12-21",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -185779,7 +185861,9 @@
         "_b8s3Otcjtw": true,
         "Y7KLwVgY8nA": true,
         "2-a0Mq-BizY": true,
-        "Mr4OAZJtz5k": true
+        "Mr4OAZJtz5k": true,
+        "Lucl4NfXRRw": true,
+        "zMUiaoXvVPs": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
