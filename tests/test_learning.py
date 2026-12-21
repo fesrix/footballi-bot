@@ -89,8 +89,10 @@ class LearningTests(unittest.TestCase):
         state["published_metadata"] = {
             str(i): {"category": "SHORTS", "published_at": now.isoformat()} for i in range(2)
         }
+        self.assertFalse(uploader.publication_block({}, "SHORTS", state, {}, now))
+        state["last_short_upload_timestamp"] = now.timestamp()
         self.assertEqual(uploader.publication_block({}, "SHORTS", state, {}, now),
-                         "daily short upload cap")
+                         "minimum spacing for this format")
 
     def test_style_learning_has_stable_exploration(self):
         policy = build_policy(sample_state(), NOW)
