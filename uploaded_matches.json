@@ -101246,7 +101246,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T07:31:29.780718+00:00",
+    "finished_at": "2026-12-21T11:01:55.416950+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -101267,6 +101267,24 @@
     "learning": {
       "revision": "f093ae92dffca4d1",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 285,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 527,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797794755.956087,
@@ -137404,39 +137422,79 @@
         "reviewed_at": 1797836512,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxVILFScRRDzQWESFN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bcbd1f829c60b9d1d554aea1862833797c3ed39d9d02bfa3d723614aed5f977b",
+        "reviewed_at": 1797838321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyt4fb4ALCvUOuUXzp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c0e6b1bac3402ec235b03606e3994245fbf7a3b1cc231cb9032832c3483d7172",
+        "reviewed_at": 1797838321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxfymgRwo2hR5wH-gR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1f6d1052d009131a1c633557d275082a118a440c23c66f4f034d2e24db0033e9",
+        "reviewed_at": 1797838321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz37EoeiDExr5MVyqh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2ef123c0bc6f3da6c9fc9d17696071417b1eb6a5f633ea1932f5e89a2122d861",
+        "reviewed_at": 1797838321,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxOVpDBbTS8lXhEnNd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b0f4331a0282f408e85e96fd7b0edece6dbc80aab099b5f8175bf5cdc90079e1",
+        "reviewed_at": 1797838321,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-20",
-      "read": 498,
+      "read": 506,
       "write": 2350,
       "moderation_write": 1700
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 498,
+      "read_units": 506,
       "write_units": 2350,
       "moderation_write_units": 1700
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTAxcVJUTk9SR2MxVFdwTk1VOVVRWE5OVkdNMVRucGplVTFVWXpCUFJHdDVUWHBWTlUxRGQybFdWMlEyV2pCU2QxSnJNVWhVVkU1R1RXeE9ibUl3T0hkV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JsSklRa2RVVldST1RUQlZlVlV5WkhaVWVrSlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -137448,13 +137506,13 @@
             "other.removed": 1
           },
           "2026-12-21": {
-            "conversation.model_criticism_keep": 12,
+            "conversation.model_criticism_keep": 15,
             "conversation.model_delete": 2,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
             "conversation.model_uncertain_keep": 3,
-            "conversation.model_banter_keep": 5,
-            "conversation.model_no_reply_needed": 6,
+            "conversation.model_banter_keep": 6,
+            "conversation.model_no_reply_needed": 7,
             "nested.model_delete": 2,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
@@ -137471,7 +137529,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998798,
+  "last_successful_run_slot": 998799,
   "footballi_recent_publications": {
     "1083842": 1797838289.3936093,
     "1083835": 1797838289.3936093,
@@ -173033,14 +173091,17 @@
         "generation": 1,
         "sha256": "7849405138395d28d70e44b35b4a79d3af4e0bea258601e0a3d29390e5820ec7",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاز میلاد محمدی تا رونالدو؛ حواشی داغ فوتبال ایران و جهان (30 آذر)\nhttps://footballi.net/video/1083842/%D8%A7%D8%B2-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%AA%D8%A7-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D9%87%D8%A7%D9%86-30-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797837327.0\nویدیوی اصلی | 200 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاز میلاد محمدی تا رونالدو؛ حواشی داغ فوتبال ایران و جهان (30 آذر)\nhttps://footballi.net/video/1083842/%D8%A7%D8%B2-%D9%85%DB%8C%D9%84%D8%A7%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%AA%D8%A7-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D9%87%D8%A7%D9%86-30-%D8%A2%D8%B0%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797837327.0\nویدیوی اصلی | 200 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2805
       }
     },
     "updated_at": 1797827485.2781556,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "1D2242CEEABD"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
