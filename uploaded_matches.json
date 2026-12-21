@@ -104375,7 +104375,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T11:32:07.775610+00:00",
+    "finished_at": "2026-12-21T15:02:45.588467+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -104396,6 +104396,24 @@
     "learning": {
       "revision": "3396f8e2d2351b4a",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 287,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 529,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 2,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797842364.945204,
@@ -140705,39 +140723,47 @@
         "reviewed_at": 1797850940,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgySSzUY5-Ewu99fSTJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6115e456c87efa950c9ed5444bd2255285816b72916eda2db387b147cd193209",
+        "reviewed_at": 1797852770,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 79,
+      "read": 85,
       "write": 100,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 79,
+      "read_units": 85,
       "write_units": 100,
       "moderation_write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZUU5RVkzcE9WRkV6VFVSQmVFOVVRWE5OVkdNMVRsUkZORTU2VFRGT1JHTjNUVVJGTlUxRGQybFdWMlEwVVZkU1JXTnVVbTVpUjNoMllUQmFNbUpYY0hoT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1FscEZVbmxrUjJSellrYzVjbEp1V25SaGJrVXhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -140755,7 +140781,7 @@
             "conversation.review_unconfirmed": 3,
             "conversation.model_uncertain_keep": 5,
             "conversation.model_banter_keep": 8,
-            "conversation.model_no_reply_needed": 11,
+            "conversation.model_no_reply_needed": 12,
             "nested.model_delete": 2,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
@@ -140772,7 +140798,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998806,
+  "last_successful_run_slot": 998807,
   "footballi_recent_publications": {
     "1083887": 1797852727.1359487,
     "1083886": 1797850882.9737902,
@@ -176533,14 +176559,17 @@
         "generation": 1,
         "sha256": "d7a588fbaacc6654e4ded9c45748be5b14b7576c3408d17c5180ff37272bf736",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nنظر مهدی تاج با دیدن عکس پیشکسوتان و اسطوره های فوتبال ایران\nhttps://footballi.net/video/1083887/%D9%86%D8%B8%D8%B1-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%AC-%D8%A8%D8%A7-%D8%AF%DB%8C%D8%AF%D9%86-%D8%B9%DA%A9%D8%B3-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%88-%D8%A7%D8%B3%D8%B7%D9%88%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797851782.0\nویدیوی اصلی | 396 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nنظر مهدی تاج با دیدن عکس پیشکسوتان و اسطوره های فوتبال ایران\nhttps://footballi.net/video/1083887/%D9%86%D8%B8%D8%B1-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%AC-%D8%A8%D8%A7-%D8%AF%DB%8C%D8%AF%D9%86-%D8%B9%DA%A9%D8%B3-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA%D8%A7%D9%86-%D9%88-%D8%A7%D8%B3%D8%B7%D9%88%D8%B1%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797851782.0\nویدیوی اصلی | 396 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2827
       }
     },
     "updated_at": 1797851224.9226592,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "124A93AE7FE6"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -178610,7 +178639,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-21",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 487,
       "unclassified": 1,
       "ambiguous": 83,
@@ -184788,7 +184817,7 @@
       },
       "MEWxVx3CzzI": {
         "title": "تاج: شکایت پرسپولیس از AFC فی‌النفسه اشتباه نبود",
-        "published_at": "2026-12-21T11:08:10Z",
+        "published_at": "2026-12-21T11:08:44Z",
         "generation": 3,
         "signature": "702f8b92365ecb10b71464e2719dfb18eaecf04733ac483846884d99851e1750",
         "checked_day": "2026-12-21",
@@ -184796,7 +184825,7 @@
       },
       "LvxOwdh8puE": {
         "title": "آخرین وضعیت بازگشت میزبانی‌ها به فوتبال ایران از زبان رییس فدراسیون فوتبال",
-        "published_at": "2026-12-21T11:07:56Z",
+        "published_at": "2026-12-21T11:08:36Z",
         "generation": 3,
         "signature": "90505857a945d1a9c957622cc3e260d6e8dbd97a432ee5e6e87c790db67e8ea8",
         "checked_day": "2026-12-21",
