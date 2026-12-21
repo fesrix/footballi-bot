@@ -1549,7 +1549,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 339,
+      "attempt_count": 340,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1620,7 +1620,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 214,
+      "attempt_count": 215,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1698,7 +1698,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797611615.9772124,
-      "attempt_count": 207,
+      "attempt_count": 208,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1706,7 +1706,9 @@
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 37.5,
-      "instagram_title_hold": true
+      "instagram_title_hold": true,
+      "download_failures": 1,
+      "next_media_attempt": 1797885718.8810575
     },
     {
       "video_id": 0,
@@ -1753,7 +1755,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797628753.4085348,
-      "attempt_count": 190,
+      "attempt_count": 191,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -1762,7 +1764,9 @@
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 18.1,
-      "instagram_title_hold": true
+      "instagram_title_hold": true,
+      "download_failures": 1,
+      "next_media_attempt": 1797885719.5666394
     },
     {
       "video_id": 0,
@@ -1809,7 +1813,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797634527.558764,
-      "attempt_count": 183,
+      "attempt_count": 184,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1817,7 +1821,9 @@
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 89.433,
-      "instagram_title_hold": true
+      "instagram_title_hold": true,
+      "download_failures": 1,
+      "next_media_attempt": 1797885719.8538718
     },
     {
       "video_id": 0,
@@ -1864,7 +1870,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797680752.491512,
-      "attempt_count": 153,
+      "attempt_count": 154,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -1873,7 +1879,9 @@
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 106.198,
-      "instagram_title_hold": true
+      "instagram_title_hold": true,
+      "download_failures": 1,
+      "next_media_attempt": 1797885720.7528887
     },
     {
       "video_id": 0,
@@ -1919,15 +1927,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797880257.4385543,
-      "attempt_count": 4,
+      "attempt_count": 5,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 80.267,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-21T18:13:39+00:00",
+        "duration_seconds": 80.267,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -4899,7 +4920,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1083978,
+  "max_seen_video_id": 1083984,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -6522,7 +6543,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -6980,7 +7001,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -7878,7 +7899,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -8336,7 +8357,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -9234,7 +9255,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -9692,7 +9713,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -10150,7 +10171,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -10608,7 +10629,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -11067,7 +11088,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -24912,7 +24933,7 @@
         ],
         "video_id": "s2bUTzUIsQs",
         "source": "youtube",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -25369,7 +25390,7 @@
         ],
         "video_id": "xRmWpp-FcK8",
         "source": "youtube",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -28853,7 +28874,7 @@
         ],
         "video_id": "5dWV-l6DvS0",
         "source": "youtube",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -33625,7 +33646,7 @@
           "commentCount": 17
         },
         "format_source": "published_metadata",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -34079,12 +34100,12 @@
         "source": "footballi_web",
         "published_at": "2026-11-18T16:02:00Z",
         "recent_statistics": {
-          "viewCount": 48867,
+          "viewCount": 48865,
           "likeCount": 784,
           "commentCount": 30
         },
         "format_source": "published_metadata",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -34952,7 +34973,7 @@
           "commentCount": 4
         },
         "format_source": "published_metadata",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -37531,7 +37552,7 @@
           "likeCount": 9,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -38211,7 +38232,7 @@
           "likeCount": 85,
           "commentCount": 21
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -38656,7 +38677,7 @@
           "likeCount": 90,
           "commentCount": 21
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -39336,7 +39357,7 @@
           "likeCount": 5,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -39753,7 +39774,7 @@
           "likeCount": 2,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -40170,7 +40191,7 @@
           "likeCount": 49,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -40990,7 +41011,7 @@
           "likeCount": 8,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -44975,7 +44996,7 @@
           "likeCount": 14,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -45336,7 +45357,7 @@
           "likeCount": 61,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -45693,11 +45714,11 @@
         "source": "instagram",
         "published_at": "2026-11-26T15:04:29Z",
         "recent_statistics": {
-          "viewCount": 2536,
+          "viewCount": 2533,
           "likeCount": 21,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -46058,7 +46079,7 @@
           "likeCount": 38,
           "commentCount": 26
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -46419,7 +46440,7 @@
           "likeCount": 103,
           "commentCount": 25
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -46780,7 +46801,7 @@
           "likeCount": 50,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -47871,7 +47892,7 @@
           "likeCount": 7,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -48218,7 +48239,7 @@
           "likeCount": 63,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -48565,7 +48586,7 @@
           "likeCount": 33,
           "commentCount": 24
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -48908,11 +48929,11 @@
         "source": "instagram",
         "published_at": "2026-11-28T03:31:44Z",
         "recent_statistics": {
-          "viewCount": 4071,
+          "viewCount": 4070,
           "likeCount": 28,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -49259,7 +49280,7 @@
           "likeCount": 118,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -49841,7 +49862,7 @@
           "likeCount": 217,
           "commentCount": 34
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -50174,7 +50195,7 @@
           "likeCount": 20,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -50630,7 +50651,7 @@
           "likeCount": 23,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -50963,7 +50984,7 @@
           "likeCount": 4,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -51296,7 +51317,7 @@
           "likeCount": 15,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -51629,7 +51650,7 @@
           "likeCount": 80,
           "commentCount": 17
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -51962,7 +51983,7 @@
           "likeCount": 98,
           "commentCount": 20
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -52295,7 +52316,7 @@
           "likeCount": 152,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -52835,7 +52856,7 @@
           "likeCount": 15,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -53154,7 +53175,7 @@
           "likeCount": 9,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -54745,7 +54766,7 @@
           "likeCount": 105,
           "commentCount": 39
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -55050,7 +55071,7 @@
           "likeCount": 27,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -55355,7 +55376,7 @@
           "likeCount": 37,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -55646,7 +55667,7 @@
           "likeCount": 19,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -56890,7 +56911,7 @@
           "likeCount": 10,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -57167,7 +57188,7 @@
           "likeCount": 6,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -57444,7 +57465,7 @@
           "likeCount": 8,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -57721,7 +57742,7 @@
           "likeCount": 86,
           "commentCount": 23
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -58213,7 +58234,7 @@
           "likeCount": 19,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -58490,7 +58511,7 @@
           "likeCount": 42,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -58767,7 +58788,7 @@
           "likeCount": 109,
           "commentCount": 37
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -59044,7 +59065,7 @@
           "likeCount": 45,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -59317,11 +59338,11 @@
         "source": "instagram",
         "published_at": "2026-12-02T19:03:04Z",
         "recent_statistics": {
-          "viewCount": 21521,
+          "viewCount": 21520,
           "likeCount": 165,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -59580,11 +59601,11 @@
         "source": "instagram",
         "published_at": "2026-12-03T08:33:17Z",
         "recent_statistics": {
-          "viewCount": 62939,
+          "viewCount": 62938,
           "likeCount": 263,
           "commentCount": 48
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -60096,7 +60117,7 @@
           "likeCount": 43,
           "commentCount": 18
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -60334,9 +60355,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 1378,
+              "views": 1377,
               "estimatedMinutesWatched": 1952,
               "averageViewDuration": 127,
               "averageViewPercentage": 41.82,
@@ -60359,11 +60380,11 @@
           "likeCount": 21,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 1378,
+          "views": 1377,
           "estimatedMinutesWatched": 1952,
           "averageViewDuration": 127,
           "averageViewPercentage": 41.82,
@@ -60622,7 +60643,7 @@
           "likeCount": 28,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -60885,7 +60906,7 @@
           "likeCount": 20,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -61146,7 +61167,7 @@
           "commentCount": 2
         },
         "source": "youtube",
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -61409,7 +61430,7 @@
           "likeCount": 8,
           "commentCount": 28
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -61907,7 +61928,7 @@
           "likeCount": 138,
           "commentCount": 15
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -62170,7 +62191,7 @@
           "likeCount": 109,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -62433,7 +62454,7 @@
           "likeCount": 89,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -62833,7 +62854,7 @@
           "likeCount": 34,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -63300,7 +63321,7 @@
           "likeCount": 21,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -63549,7 +63570,7 @@
           "likeCount": 12,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -63798,7 +63819,7 @@
           "likeCount": 14,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -64237,7 +64258,7 @@
           "likeCount": 7,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -64637,7 +64658,7 @@
           "likeCount": 34,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -64886,7 +64907,7 @@
           "likeCount": 113,
           "commentCount": 61
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -65135,7 +65156,7 @@
           "likeCount": 10,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -65384,7 +65405,7 @@
           "likeCount": 8,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -66047,7 +66068,7 @@
           "likeCount": 59,
           "commentCount": 70
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -66821,7 +66842,7 @@
           "likeCount": 130,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -67070,7 +67091,7 @@
           "likeCount": 43,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -67319,7 +67340,7 @@
           "likeCount": 95,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -67568,7 +67589,7 @@
           "likeCount": 59,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -67817,7 +67838,7 @@
           "likeCount": 8,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -68066,7 +68087,7 @@
           "likeCount": 519,
           "commentCount": 164
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -68536,7 +68557,7 @@
           "likeCount": 6,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -68781,11 +68802,11 @@
         "source": "instagram",
         "published_at": "2026-12-05T05:32:26Z",
         "recent_statistics": {
-          "viewCount": 19098,
+          "viewCount": 19097,
           "likeCount": 313,
           "commentCount": 33
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -69030,11 +69051,11 @@
         "source": "instagram",
         "published_at": "2026-12-05T05:32:19Z",
         "recent_statistics": {
-          "viewCount": 14865,
+          "viewCount": 14863,
           "likeCount": 137,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -69283,7 +69304,7 @@
           "likeCount": 70,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -69532,7 +69553,7 @@
           "likeCount": 82,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -69767,7 +69788,7 @@
           "likeCount": 285,
           "commentCount": 55
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -70016,7 +70037,7 @@
           "likeCount": 63,
           "commentCount": 29
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -70276,7 +70297,7 @@
           "likeCount": 75,
           "commentCount": 18
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -70536,7 +70557,7 @@
           "likeCount": 4,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -70771,7 +70792,7 @@
           "likeCount": 19,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -71512,7 +71533,7 @@
           "likeCount": 26,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -71747,7 +71768,7 @@
           "likeCount": 5,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -71982,7 +72003,7 @@
           "likeCount": 104,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -72213,11 +72234,11 @@
         "source": "instagram",
         "published_at": "2026-12-05T19:38:59Z",
         "recent_statistics": {
-          "viewCount": 33457,
+          "viewCount": 33456,
           "likeCount": 492,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -72452,7 +72473,7 @@
           "likeCount": 66,
           "commentCount": 20
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -72687,7 +72708,7 @@
           "likeCount": 9,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -73405,7 +73426,7 @@
           "likeCount": 48,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -73961,7 +73982,7 @@
           "likeCount": 14,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -74218,7 +74239,7 @@
           "likeCount": 101,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -74771,7 +74792,7 @@
           "likeCount": 25,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -74974,11 +74995,11 @@
         "source": "instagram",
         "published_at": "2026-12-08T05:04:41Z",
         "recent_statistics": {
-          "viewCount": 21205,
+          "viewCount": 21204,
           "likeCount": 161,
           "commentCount": 26
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -75185,7 +75206,7 @@
           "likeCount": 119,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -75392,7 +75413,7 @@
           "likeCount": 129,
           "commentCount": 12
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -75574,9 +75595,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 57299,
+              "views": 57298,
               "estimatedMinutesWatched": 42487,
               "averageViewDuration": 76,
               "averageViewPercentage": 65.1,
@@ -75595,15 +75616,15 @@
         "source": "instagram",
         "published_at": "2026-12-08T05:02:43Z",
         "recent_statistics": {
-          "viewCount": 57436,
+          "viewCount": 57433,
           "likeCount": 504,
           "commentCount": 156
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 57299,
+          "views": 57298,
           "estimatedMinutesWatched": 42487,
           "averageViewDuration": 76,
           "averageViewPercentage": 65.1,
@@ -75788,11 +75809,11 @@
         "source": "instagram",
         "published_at": "2026-12-08T12:10:18Z",
         "recent_statistics": {
-          "viewCount": 125720,
+          "viewCount": 125686,
           "likeCount": 388,
           "commentCount": 18
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -75985,7 +76006,7 @@
           "likeCount": 82,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -76174,11 +76195,11 @@
         "source": "instagram",
         "published_at": "2026-12-08T14:32:50Z",
         "recent_statistics": {
-          "viewCount": 21652,
+          "viewCount": 21657,
           "likeCount": 205,
           "commentCount": 38
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -76371,7 +76392,7 @@
           "likeCount": 262,
           "commentCount": 31
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -76560,11 +76581,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-08T17:13:11Z",
         "recent_statistics": {
-          "viewCount": 1125,
+          "viewCount": 1123,
           "likeCount": 4,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -76732,10 +76753,10 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 161006,
-              "estimatedMinutesWatched": 83692,
+              "views": 161005,
+              "estimatedMinutesWatched": 83691,
               "averageViewDuration": 55,
               "averageViewPercentage": 73.19,
               "subscribersGained": 373,
@@ -76753,16 +76774,16 @@
         "source": "instagram",
         "published_at": "2026-12-08T21:33:20Z",
         "recent_statistics": {
-          "viewCount": 164318,
+          "viewCount": 164333,
           "likeCount": 2594,
           "commentCount": 873
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 161006,
-          "estimatedMinutesWatched": 83692,
+          "views": 161005,
+          "estimatedMinutesWatched": 83691,
           "averageViewDuration": 55,
           "averageViewPercentage": 73.19,
           "subscribersGained": 373,
@@ -76925,12 +76946,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 117521,
-              "estimatedMinutesWatched": 135345,
+              "views": 117519,
+              "estimatedMinutesWatched": 135346,
               "averageViewDuration": 107,
-              "averageViewPercentage": 59.99,
+              "averageViewPercentage": 60,
               "subscribersGained": 192,
               "likes": 2255,
               "comments": 113,
@@ -76946,18 +76967,18 @@
         "source": "instagram",
         "published_at": "2026-12-08T21:33:05Z",
         "recent_statistics": {
-          "viewCount": 121099,
+          "viewCount": 121115,
           "likeCount": 2328,
           "commentCount": 110
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 117521,
-          "estimatedMinutesWatched": 135345,
+          "views": 117519,
+          "estimatedMinutesWatched": 135346,
           "averageViewDuration": 107,
-          "averageViewPercentage": 59.99,
+          "averageViewPercentage": 60,
           "subscribersGained": 192,
           "likes": 2255,
           "comments": 113,
@@ -77154,7 +77175,7 @@
           "likeCount": 12,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -77333,7 +77354,7 @@
           "likeCount": 45,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -77682,7 +77703,7 @@
           "likeCount": 12,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -77878,7 +77899,7 @@
           "likeCount": 98,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -78029,7 +78050,7 @@
           "likeCount": 264,
           "commentCount": 22
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -78180,7 +78201,7 @@
           "likeCount": 30,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -78331,7 +78352,7 @@
           "likeCount": 31,
           "commentCount": 15
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -78532,7 +78553,7 @@
           "likeCount": 35,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -78683,7 +78704,7 @@
           "likeCount": 35,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -78859,7 +78880,7 @@
           "likeCount": 56,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -79010,7 +79031,7 @@
           "likeCount": 15,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -79161,7 +79182,7 @@
           "likeCount": 73,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -79508,7 +79529,7 @@
           "likeCount": 17,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -79691,11 +79712,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-12T16:03:04Z",
         "recent_statistics": {
-          "viewCount": 2705,
+          "viewCount": 2704,
           "likeCount": 47,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -79885,7 +79906,7 @@
           "likeCount": 14,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -80245,7 +80266,7 @@
           "likeCount": 176,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -80576,11 +80597,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-12T17:04:41Z",
         "recent_statistics": {
-          "viewCount": 2437,
+          "viewCount": 2436,
           "likeCount": 12,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -80738,11 +80759,11 @@
         "source": "instagram",
         "published_at": "2026-12-12T18:14:58Z",
         "recent_statistics": {
-          "viewCount": 6169,
+          "viewCount": 6166,
           "likeCount": 154,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -80879,7 +80900,7 @@
           "likeCount": 255,
           "commentCount": 23
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -80991,9 +81012,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 33565,
+              "views": 33563,
               "estimatedMinutesWatched": 5966,
               "averageViewDuration": 17,
               "averageViewPercentage": 85.46,
@@ -81012,15 +81033,15 @@
         "source": "instagram",
         "published_at": "2026-12-12T18:14:35Z",
         "recent_statistics": {
-          "viewCount": 34047,
+          "viewCount": 34041,
           "likeCount": 198,
           "commentCount": 46
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 33565,
+          "views": 33563,
           "estimatedMinutesWatched": 5966,
           "averageViewDuration": 17,
           "averageViewPercentage": 85.46,
@@ -81149,11 +81170,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-12T18:32:55Z",
         "recent_statistics": {
-          "viewCount": 19979,
+          "viewCount": 19975,
           "likeCount": 79,
           "commentCount": 101
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -81290,7 +81311,7 @@
           "likeCount": 74,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -81427,7 +81448,7 @@
           "likeCount": 38,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -81539,9 +81560,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 8124,
+              "views": 8122,
               "estimatedMinutesWatched": 1541,
               "averageViewDuration": 18,
               "averageViewPercentage": 93.25,
@@ -81564,11 +81585,11 @@
           "likeCount": 65,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 8124,
+          "views": 8122,
           "estimatedMinutesWatched": 1541,
           "averageViewDuration": 18,
           "averageViewPercentage": 93.25,
@@ -81701,7 +81722,7 @@
           "likeCount": 12,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -82078,9 +82099,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 8002,
+              "views": 8001,
               "estimatedMinutesWatched": 2112,
               "averageViewDuration": 25,
               "averageViewPercentage": 64.62,
@@ -82103,11 +82124,11 @@
           "likeCount": 165,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 8002,
+          "views": 8001,
           "estimatedMinutesWatched": 2112,
           "averageViewDuration": 25,
           "averageViewPercentage": 64.62,
@@ -82215,9 +82236,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 13413,
+              "views": 13414,
               "estimatedMinutesWatched": 11556,
               "averageViewDuration": 82,
               "averageViewPercentage": 57.85,
@@ -82240,11 +82261,11 @@
           "likeCount": 256,
           "commentCount": 142
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 13413,
+          "views": 13414,
           "estimatedMinutesWatched": 11556,
           "averageViewDuration": 82,
           "averageViewPercentage": 57.85,
@@ -82472,7 +82493,7 @@
           "likeCount": 144,
           "commentCount": 12
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -82591,11 +82612,11 @@
         "source": "instagram",
         "published_at": "2026-12-13T05:01:49Z",
         "recent_statistics": {
-          "viewCount": 17322,
+          "viewCount": 17325,
           "likeCount": 291,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -82718,12 +82739,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 11862,
+              "views": 11861,
               "estimatedMinutesWatched": 2350,
               "averageViewDuration": 18,
-              "averageViewPercentage": 67.61,
+              "averageViewPercentage": 67.6,
               "subscribersGained": 8,
               "likes": 169,
               "comments": 11,
@@ -82739,18 +82760,18 @@
         "source": "instagram",
         "published_at": "2026-12-13T10:02:19Z",
         "recent_statistics": {
-          "viewCount": 12394,
+          "viewCount": 12407,
           "likeCount": 172,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 11862,
+          "views": 11861,
           "estimatedMinutesWatched": 2350,
           "averageViewDuration": 18,
-          "averageViewPercentage": 67.61,
+          "averageViewPercentage": 67.6,
           "subscribersGained": 8,
           "likes": 169,
           "comments": 11,
@@ -82866,7 +82887,7 @@
           "likeCount": 69,
           "commentCount": 37
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -82989,7 +83010,7 @@
           "likeCount": 51,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -83112,7 +83133,7 @@
           "likeCount": 6,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -83444,9 +83465,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 5063,
+              "views": 5062,
               "estimatedMinutesWatched": 1870,
               "averageViewDuration": 34,
               "averageViewPercentage": 56.89,
@@ -83465,15 +83486,15 @@
         "source": "instagram",
         "published_at": "2026-12-13T18:32:15Z",
         "recent_statistics": {
-          "viewCount": 5246,
+          "viewCount": 5247,
           "likeCount": 99,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 5063,
+          "views": 5062,
           "estimatedMinutesWatched": 1870,
           "averageViewDuration": 34,
           "averageViewPercentage": 56.89,
@@ -83887,7 +83908,7 @@
           "likeCount": 12,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -84021,10 +84042,10 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 1111,
-              "estimatedMinutesWatched": 990,
+              "views": 1110,
+              "estimatedMinutesWatched": 989,
               "averageViewDuration": 121,
               "averageViewPercentage": 45.02,
               "subscribersGained": 0,
@@ -84042,16 +84063,16 @@
         "source": "footballi_web",
         "published_at": "2026-12-14T17:07:22Z",
         "recent_statistics": {
-          "viewCount": 1117,
+          "viewCount": 1118,
           "likeCount": 2,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 1111,
-          "estimatedMinutesWatched": 990,
+          "views": 1110,
+          "estimatedMinutesWatched": 989,
           "averageViewDuration": 121,
           "averageViewPercentage": 45.02,
           "subscribersGained": 0,
@@ -84230,10 +84251,10 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 15813,
-              "estimatedMinutesWatched": 3508,
+              "views": 15812,
+              "estimatedMinutesWatched": 3507,
               "averageViewDuration": 24,
               "averageViewPercentage": 106.05,
               "subscribersGained": 2,
@@ -84251,16 +84272,16 @@
         "source": "instagram",
         "published_at": "2026-12-14T21:51:13Z",
         "recent_statistics": {
-          "viewCount": 16228,
+          "viewCount": 16224,
           "likeCount": 110,
           "commentCount": 14
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 15813,
-          "estimatedMinutesWatched": 3508,
+          "views": 15812,
+          "estimatedMinutesWatched": 3507,
           "averageViewDuration": 24,
           "averageViewPercentage": 106.05,
           "subscribersGained": 2,
@@ -84350,7 +84371,7 @@
           "likeCount": 23,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -84473,12 +84494,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
               "views": 2059,
               "estimatedMinutesWatched": 1619,
               "averageViewDuration": 73,
-              "averageViewPercentage": 58.67,
+              "averageViewPercentage": 58.68,
               "subscribersGained": 4,
               "likes": 31,
               "comments": 2,
@@ -84498,14 +84519,14 @@
           "likeCount": 32,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
           "views": 2059,
           "estimatedMinutesWatched": 1619,
           "averageViewDuration": 73,
-          "averageViewPercentage": 58.67,
+          "averageViewPercentage": 58.68,
           "subscribersGained": 4,
           "likes": 31,
           "comments": 2,
@@ -84582,12 +84603,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 34877,
-              "estimatedMinutesWatched": 25883,
+              "views": 34873,
+              "estimatedMinutesWatched": 25882,
               "averageViewDuration": 64,
-              "averageViewPercentage": 62.4,
+              "averageViewPercentage": 62.41,
               "subscribersGained": 16,
               "likes": 321,
               "comments": 28,
@@ -84607,14 +84628,14 @@
           "likeCount": 335,
           "commentCount": 32
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 34877,
-          "estimatedMinutesWatched": 25883,
+          "views": 34873,
+          "estimatedMinutesWatched": 25882,
           "averageViewDuration": 64,
-          "averageViewPercentage": 62.4,
+          "averageViewPercentage": 62.41,
           "subscribersGained": 16,
           "likes": 321,
           "comments": 28,
@@ -84677,9 +84698,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 3074,
+              "views": 3072,
               "estimatedMinutesWatched": 2314,
               "averageViewDuration": 67,
               "averageViewPercentage": 50.91,
@@ -84698,15 +84719,15 @@
         "source": "instagram",
         "published_at": "2026-12-15T05:32:34Z",
         "recent_statistics": {
-          "viewCount": 3132,
+          "viewCount": 3133,
           "likeCount": 38,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 3074,
+          "views": 3072,
           "estimatedMinutesWatched": 2314,
           "averageViewDuration": 67,
           "averageViewPercentage": 50.91,
@@ -84807,11 +84828,11 @@
         "source": "instagram",
         "published_at": "2026-12-15T05:32:33Z",
         "recent_statistics": {
-          "viewCount": 16963,
+          "viewCount": 16929,
           "likeCount": 176,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -84906,7 +84927,7 @@
           "likeCount": 50,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -84997,11 +85018,11 @@
         "source": "instagram",
         "published_at": "2026-12-15T05:32:04Z",
         "recent_statistics": {
-          "viewCount": 7883,
+          "viewCount": 7895,
           "likeCount": 121,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -85171,7 +85192,7 @@
           "likeCount": 15,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -85266,7 +85287,7 @@
           "likeCount": 25,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -85336,12 +85357,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 9995,
+              "views": 9994,
               "estimatedMinutesWatched": 4209,
               "averageViewDuration": 40,
-              "averageViewPercentage": 65.54,
+              "averageViewPercentage": 65.52,
               "subscribersGained": 4,
               "likes": 107,
               "comments": 12,
@@ -85361,14 +85382,14 @@
           "likeCount": 114,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 9995,
+          "views": 9994,
           "estimatedMinutesWatched": 4209,
           "averageViewDuration": 40,
-          "averageViewPercentage": 65.54,
+          "averageViewPercentage": 65.52,
           "subscribersGained": 4,
           "likes": 107,
           "comments": 12,
@@ -85666,9 +85687,9 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 654,
+              "views": 653,
               "estimatedMinutesWatched": 832,
               "averageViewDuration": 162,
               "averageViewPercentage": 46.82,
@@ -85691,11 +85712,11 @@
           "likeCount": 4,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 654,
+          "views": 653,
           "estimatedMinutesWatched": 832,
           "averageViewDuration": 162,
           "averageViewPercentage": 46.82,
@@ -86197,7 +86218,7 @@
           "likeCount": 9,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -86303,12 +86324,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 443,
+              "views": 442,
               "estimatedMinutesWatched": 995,
               "averageViewDuration": 276,
-              "averageViewPercentage": 42.5,
+              "averageViewPercentage": 42.51,
               "subscribersGained": 1,
               "likes": 2,
               "comments": 0,
@@ -86328,14 +86349,14 @@
           "likeCount": 2,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 443,
+          "views": 442,
           "estimatedMinutesWatched": 995,
           "averageViewDuration": 276,
-          "averageViewPercentage": 42.5,
+          "averageViewPercentage": 42.51,
           "subscribersGained": 1,
           "likes": 2,
           "comments": 0,
@@ -86384,12 +86405,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 18469,
-              "estimatedMinutesWatched": 7611,
+              "views": 18462,
+              "estimatedMinutesWatched": 7610,
               "averageViewDuration": 39,
-              "averageViewPercentage": 76.57,
+              "averageViewPercentage": 76.58,
               "subscribersGained": 19,
               "likes": 307,
               "comments": 5,
@@ -86405,18 +86426,18 @@
         "source": "instagram",
         "published_at": "2026-12-16T18:31:51Z",
         "recent_statistics": {
-          "viewCount": 19632,
+          "viewCount": 19625,
           "likeCount": 323,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 18469,
-          "estimatedMinutesWatched": 7611,
+          "views": 18462,
+          "estimatedMinutesWatched": 7610,
           "averageViewDuration": 39,
-          "averageViewPercentage": 76.57,
+          "averageViewPercentage": 76.58,
           "subscribersGained": 19,
           "likes": 307,
           "comments": 5,
@@ -86511,11 +86532,11 @@
         "source": "instagram",
         "published_at": "2026-12-16T19:02:22Z",
         "recent_statistics": {
-          "viewCount": 5526,
+          "viewCount": 5520,
           "likeCount": 63,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -86616,12 +86637,12 @@
         "snapshots": [
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 4678,
+              "views": 4673,
               "estimatedMinutesWatched": 796,
               "averageViewDuration": 17,
-              "averageViewPercentage": 69.66,
+              "averageViewPercentage": 69.65,
               "subscribersGained": 7,
               "likes": 44,
               "comments": 1,
@@ -86641,14 +86662,14 @@
           "likeCount": 48,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 4678,
+          "views": 4673,
           "estimatedMinutesWatched": 796,
           "averageViewDuration": 17,
-          "averageViewPercentage": 69.66,
+          "averageViewPercentage": 69.65,
           "subscribersGained": 7,
           "likes": 44,
           "comments": 1,
@@ -86673,12 +86694,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 4276,
-              "estimatedMinutesWatched": 2793,
+              "views": 4265,
+              "estimatedMinutesWatched": 2786,
               "averageViewDuration": 58,
-              "averageViewPercentage": 53.67,
+              "averageViewPercentage": 53.6,
               "subscribersGained": 3,
               "likes": 69,
               "comments": 2,
@@ -86694,18 +86715,18 @@
         "source": "instagram",
         "published_at": "2026-12-17T12:41:20Z",
         "recent_statistics": {
-          "viewCount": 4723,
+          "viewCount": 4726,
           "likeCount": 73,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 4276,
-          "estimatedMinutesWatched": 2793,
+          "views": 4265,
+          "estimatedMinutesWatched": 2786,
           "averageViewDuration": 58,
-          "averageViewPercentage": 53.67,
+          "averageViewPercentage": 53.6,
           "subscribersGained": 3,
           "likes": 69,
           "comments": 2,
@@ -86730,10 +86751,10 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 22495,
-              "estimatedMinutesWatched": 5454,
+              "views": 22482,
+              "estimatedMinutesWatched": 5453,
               "averageViewDuration": 23,
               "averageViewPercentage": 74.94,
               "subscribersGained": 9,
@@ -86751,16 +86772,16 @@
         "source": "instagram",
         "published_at": "2026-12-17T12:41:12Z",
         "recent_statistics": {
-          "viewCount": 28915,
+          "viewCount": 28949,
           "likeCount": 113,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 22495,
-          "estimatedMinutesWatched": 5454,
+          "views": 22482,
+          "estimatedMinutesWatched": 5453,
           "averageViewDuration": 23,
           "averageViewPercentage": 74.94,
           "subscribersGained": 9,
@@ -86862,12 +86883,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 1257,
-              "estimatedMinutesWatched": 1565,
-              "averageViewDuration": 137,
-              "averageViewPercentage": 57.69,
+              "views": 1256,
+              "estimatedMinutesWatched": 1567,
+              "averageViewDuration": 138,
+              "averageViewPercentage": 57.9,
               "subscribersGained": 1,
               "likes": 8,
               "comments": 5,
@@ -86887,14 +86908,14 @@
           "likeCount": 8,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 1257,
-          "estimatedMinutesWatched": 1565,
-          "averageViewDuration": 137,
-          "averageViewPercentage": 57.69,
+          "views": 1256,
+          "estimatedMinutesWatched": 1567,
+          "averageViewDuration": 138,
+          "averageViewPercentage": 57.9,
           "subscribersGained": 1,
           "likes": 8,
           "comments": 5,
@@ -87022,12 +87043,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 6291,
-              "estimatedMinutesWatched": 1407,
+              "views": 6285,
+              "estimatedMinutesWatched": 1403,
               "averageViewDuration": 25,
-              "averageViewPercentage": 93.58,
+              "averageViewPercentage": 93.3,
               "subscribersGained": 3,
               "likes": 54,
               "comments": 48,
@@ -87047,14 +87068,14 @@
           "likeCount": 58,
           "commentCount": 49
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 6291,
-          "estimatedMinutesWatched": 1407,
+          "views": 6285,
+          "estimatedMinutesWatched": 1403,
           "averageViewDuration": 25,
-          "averageViewPercentage": 93.58,
+          "averageViewPercentage": 93.3,
           "subscribersGained": 3,
           "likes": 54,
           "comments": 48,
@@ -87079,12 +87100,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 7121,
-              "estimatedMinutesWatched": 2030,
+              "views": 7119,
+              "estimatedMinutesWatched": 2031,
               "averageViewDuration": 27,
-              "averageViewPercentage": 79.36,
+              "averageViewPercentage": 79.37,
               "subscribersGained": 1,
               "likes": 52,
               "comments": 22,
@@ -87104,14 +87125,14 @@
           "likeCount": 59,
           "commentCount": 15
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 7121,
-          "estimatedMinutesWatched": 2030,
+          "views": 7119,
+          "estimatedMinutesWatched": 2031,
           "averageViewDuration": 27,
-          "averageViewPercentage": 79.36,
+          "averageViewPercentage": 79.37,
           "subscribersGained": 1,
           "likes": 52,
           "comments": 22,
@@ -87136,12 +87157,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 14588,
-              "estimatedMinutesWatched": 11722,
+              "views": 14578,
+              "estimatedMinutesWatched": 11724,
               "averageViewDuration": 67,
-              "averageViewPercentage": 65.82,
+              "averageViewPercentage": 65.81,
               "subscribersGained": 50,
               "likes": 546,
               "comments": 16,
@@ -87157,18 +87178,18 @@
         "source": "instagram",
         "published_at": "2026-12-17T16:52:22Z",
         "recent_statistics": {
-          "viewCount": 16944,
-          "likeCount": 615,
+          "viewCount": 16954,
+          "likeCount": 617,
           "commentCount": 17
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 14588,
-          "estimatedMinutesWatched": 11722,
+          "views": 14578,
+          "estimatedMinutesWatched": 11724,
           "averageViewDuration": 67,
-          "averageViewPercentage": 65.82,
+          "averageViewPercentage": 65.81,
           "subscribersGained": 50,
           "likes": 546,
           "comments": 16,
@@ -87193,12 +87214,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 6448,
-              "estimatedMinutesWatched": 14680,
+              "views": 6434,
+              "estimatedMinutesWatched": 14646,
               "averageViewDuration": 269,
-              "averageViewPercentage": 49.26,
+              "averageViewPercentage": 49.24,
               "subscribersGained": 9,
               "likes": 43,
               "comments": 5,
@@ -87218,14 +87239,14 @@
           "likeCount": 45,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 6448,
-          "estimatedMinutesWatched": 14680,
+          "views": 6434,
+          "estimatedMinutesWatched": 14646,
           "averageViewDuration": 269,
-          "averageViewPercentage": 49.26,
+          "averageViewPercentage": 49.24,
           "subscribersGained": 9,
           "likes": 43,
           "comments": 5,
@@ -87265,12 +87286,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 595,
+              "views": 594,
               "estimatedMinutesWatched": 966,
               "averageViewDuration": 173,
-              "averageViewPercentage": 47.92,
+              "averageViewPercentage": 48.07,
               "subscribersGained": 0,
               "likes": 7,
               "comments": 2,
@@ -87290,14 +87311,14 @@
           "likeCount": 7,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 595,
+          "views": 594,
           "estimatedMinutesWatched": 966,
           "averageViewDuration": 173,
-          "averageViewPercentage": 47.92,
+          "averageViewPercentage": 48.07,
           "subscribersGained": 0,
           "likes": 7,
           "comments": 2,
@@ -87338,10 +87359,10 @@
         "snapshots": [
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 5657,
-              "estimatedMinutesWatched": 2096,
+              "views": 5653,
+              "estimatedMinutesWatched": 2095,
               "averageViewDuration": 35,
               "averageViewPercentage": 70.24,
               "subscribersGained": 1,
@@ -87359,16 +87380,16 @@
         "source": "instagram",
         "published_at": "2026-12-17T21:18:09Z",
         "recent_statistics": {
-          "viewCount": 6368,
+          "viewCount": 6370,
           "likeCount": 95,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 5657,
-          "estimatedMinutesWatched": 2096,
+          "views": 5653,
+          "estimatedMinutesWatched": 2095,
           "averageViewDuration": 35,
           "averageViewPercentage": 70.24,
           "subscribersGained": 1,
@@ -87395,12 +87416,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 14966,
-              "estimatedMinutesWatched": 4384,
+              "views": 14947,
+              "estimatedMinutesWatched": 4378,
               "averageViewDuration": 34,
-              "averageViewPercentage": 89.78,
+              "averageViewPercentage": 89.77,
               "subscribersGained": 7,
               "likes": 231,
               "comments": 22,
@@ -87420,14 +87441,14 @@
           "likeCount": 238,
           "commentCount": 20
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 14966,
-          "estimatedMinutesWatched": 4384,
+          "views": 14947,
+          "estimatedMinutesWatched": 4378,
           "averageViewDuration": 34,
-          "averageViewPercentage": 89.78,
+          "averageViewPercentage": 89.77,
           "subscribersGained": 7,
           "likes": 231,
           "comments": 22,
@@ -87497,12 +87518,12 @@
           },
           {
             "window": "2026-09-20:2026-12-18",
-            "synced_at": "2026-12-21T08:00:48.781758+00:00",
+            "synced_at": "2026-12-21T20:21:16.182169+00:00",
             "metrics": {
-              "views": 2458,
-              "estimatedMinutesWatched": 5016,
+              "views": 2449,
+              "estimatedMinutesWatched": 5018,
               "averageViewDuration": 270,
-              "averageViewPercentage": 47.38,
+              "averageViewPercentage": 47.45,
               "subscribersGained": 2,
               "likes": 16,
               "comments": 2,
@@ -87518,18 +87539,18 @@
         "source": "footballi_web",
         "published_at": "2026-12-17T21:25:36Z",
         "recent_statistics": {
-          "viewCount": 2536,
+          "viewCount": 2538,
           "likeCount": 16,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
-          "views": 2458,
-          "estimatedMinutesWatched": 5016,
+          "views": 2449,
+          "estimatedMinutesWatched": 5018,
           "averageViewDuration": 270,
-          "averageViewPercentage": 47.38,
+          "averageViewPercentage": 47.45,
           "subscribersGained": 2,
           "likes": 16,
           "comments": 2,
@@ -87561,11 +87582,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-18T09:03:35Z",
         "recent_statistics": {
-          "viewCount": 32239,
+          "viewCount": 32254,
           "likeCount": 267,
           "commentCount": 24
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -87739,11 +87760,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-18T16:33:23Z",
         "recent_statistics": {
-          "viewCount": 2301,
+          "viewCount": 2308,
           "likeCount": 8,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -87816,7 +87837,7 @@
           "likeCount": 19,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -87870,11 +87891,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T17:02:21Z",
         "recent_statistics": {
-          "viewCount": 15081,
+          "viewCount": 15082,
           "likeCount": 172,
           "commentCount": 28
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -87917,7 +87938,7 @@
           "likeCount": 97,
           "commentCount": 11
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -87971,11 +87992,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-18T17:32:51Z",
         "recent_statistics": {
-          "viewCount": 1424,
+          "viewCount": 1422,
           "likeCount": 8,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88033,7 +88054,7 @@
           "likeCount": 11,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88102,11 +88123,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-18T19:17:01Z",
         "recent_statistics": {
-          "viewCount": 759,
+          "viewCount": 756,
           "likeCount": 5,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88145,11 +88166,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:10Z",
         "recent_statistics": {
-          "viewCount": 11217,
+          "viewCount": 11229,
           "likeCount": 159,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88188,11 +88209,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:09Z",
         "recent_statistics": {
-          "viewCount": 8695,
+          "viewCount": 8702,
           "likeCount": 124,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88231,11 +88252,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:07Z",
         "recent_statistics": {
-          "viewCount": 11950,
+          "viewCount": 11947,
           "likeCount": 102,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88274,11 +88295,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:01Z",
         "recent_statistics": {
-          "viewCount": 9648,
+          "viewCount": 9638,
           "likeCount": 61,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88362,11 +88383,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T21:22:16Z",
         "recent_statistics": {
-          "viewCount": 14476,
-          "likeCount": 178,
+          "viewCount": 14527,
+          "likeCount": 179,
           "commentCount": 12
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88450,11 +88471,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T23:02:09Z",
         "recent_statistics": {
-          "viewCount": 42906,
-          "likeCount": 834,
+          "viewCount": 42929,
+          "likeCount": 835,
           "commentCount": 165
         },
-        "last_synced_at": "2026-12-21T20:02:35.319853+00:00",
+        "last_synced_at": "2026-12-21T20:21:16.182169+00:00",
         "period_start": "2026-09-20",
         "period_end": "2026-12-18",
         "metrics": {
@@ -88763,7 +88784,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-19T17:08:38Z",
         "recent_statistics": {
-          "viewCount": 1294,
+          "viewCount": 1289,
           "likeCount": 14,
           "commentCount": 0
         }
@@ -88778,7 +88799,7 @@
         "source": "instagram",
         "published_at": "2026-12-19T17:44:41Z",
         "recent_statistics": {
-          "viewCount": 7691,
+          "viewCount": 7692,
           "likeCount": 97,
           "commentCount": 11
         }
@@ -88793,7 +88814,7 @@
         "source": "instagram",
         "published_at": "2026-12-19T17:44:35Z",
         "recent_statistics": {
-          "viewCount": 9967,
+          "viewCount": 9964,
           "likeCount": 88,
           "commentCount": 1
         }
@@ -88808,7 +88829,7 @@
         "source": "instagram",
         "published_at": "2026-12-19T19:27:01Z",
         "recent_statistics": {
-          "viewCount": 22587,
+          "viewCount": 22594,
           "likeCount": 282,
           "commentCount": 47
         }
@@ -88823,7 +88844,7 @@
         "source": "instagram",
         "published_at": "2026-12-19T19:26:25Z",
         "recent_statistics": {
-          "viewCount": 2754,
+          "viewCount": 2765,
           "likeCount": 22,
           "commentCount": 0
         }
@@ -88853,7 +88874,7 @@
         "source": "instagram",
         "published_at": "2026-12-19T21:31:55Z",
         "recent_statistics": {
-          "viewCount": 2658,
+          "viewCount": 2660,
           "likeCount": 26,
           "commentCount": 2
         }
@@ -88868,7 +88889,7 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:39Z",
         "recent_statistics": {
-          "viewCount": 33794,
+          "viewCount": 33862,
           "likeCount": 367,
           "commentCount": 24
         }
@@ -88883,8 +88904,8 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:30Z",
         "recent_statistics": {
-          "viewCount": 26553,
-          "likeCount": 304,
+          "viewCount": 26631,
+          "likeCount": 305,
           "commentCount": 31
         }
       },
@@ -88913,8 +88934,8 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:10Z",
         "recent_statistics": {
-          "viewCount": 60995,
-          "likeCount": 450,
+          "viewCount": 61215,
+          "likeCount": 451,
           "commentCount": 173
         }
       },
@@ -88943,7 +88964,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-20T17:03:25Z",
         "recent_statistics": {
-          "viewCount": 216,
+          "viewCount": 223,
           "likeCount": 0,
           "commentCount": 0
         }
@@ -88973,7 +88994,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-20T19:02:26Z",
         "recent_statistics": {
-          "viewCount": 163,
+          "viewCount": 162,
           "likeCount": 1,
           "commentCount": 0
         }
@@ -88988,8 +89009,8 @@
         "source": "instagram",
         "published_at": "2026-12-20T19:26:14Z",
         "recent_statistics": {
-          "viewCount": 13203,
-          "likeCount": 139,
+          "viewCount": 13392,
+          "likeCount": 140,
           "commentCount": 12
         }
       },
@@ -89003,8 +89024,8 @@
         "source": "instagram",
         "published_at": "2026-12-21T08:39:53Z",
         "recent_statistics": {
-          "viewCount": 1963,
-          "likeCount": 58,
+          "viewCount": 2027,
+          "likeCount": 60,
           "commentCount": 4
         }
       },
@@ -89033,7 +89054,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-21T11:08:36Z",
         "recent_statistics": {
-          "viewCount": 99,
+          "viewCount": 104,
           "likeCount": 0,
           "commentCount": 0
         }
@@ -89063,7 +89084,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-21T13:42:01Z",
         "recent_statistics": {
-          "viewCount": 29,
+          "viewCount": 32,
           "likeCount": 0,
           "commentCount": 0
         }
@@ -89093,9 +89114,9 @@
         "source": "footballi_web",
         "published_at": "2026-12-21T13:41:26Z",
         "recent_statistics": {
-          "viewCount": 607,
+          "viewCount": 660,
           "likeCount": 7,
-          "commentCount": 5
+          "commentCount": 7
         }
       },
       "Lucl4NfXRRw": {
@@ -89123,8 +89144,8 @@
         "source": "footballi_web",
         "published_at": "2026-12-21T13:40:29Z",
         "recent_statistics": {
-          "viewCount": 61,
-          "likeCount": 0,
+          "viewCount": 62,
+          "likeCount": 1,
           "commentCount": 0
         }
       },
@@ -89168,8 +89189,8 @@
         "source": "instagram",
         "published_at": "2026-12-21T19:11:02Z",
         "recent_statistics": {
-          "viewCount": 148,
-          "likeCount": 6,
+          "viewCount": 200,
+          "likeCount": 7,
           "commentCount": 0
         }
       },
@@ -89183,13 +89204,13 @@
         "source": "instagram",
         "published_at": "2026-12-21T19:31:55Z",
         "recent_statistics": {
-          "viewCount": 105,
-          "likeCount": 1,
+          "viewCount": 179,
+          "likeCount": 3,
           "commentCount": 0
         }
       }
     },
-    "last_sync_at": "2026-12-21T20:02:35.319853+00:00",
+    "last_sync_at": "2026-12-21T20:21:16.182169+00:00",
     "period_start": "2026-09-20",
     "period_end": "2026-12-18",
     "video_count": 545,
@@ -105025,11 +105046,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-21T23:33:15.679756+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-21T20:21:56.183054+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "download_failed": 4
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -105046,24 +105069,6 @@
     "learning": {
       "revision": "3396f8e2d2351b4a",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 289,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 538,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 7,
-    "daily_uploads": {
-      "main": 9,
-      "short": 4,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797881497.698049,
@@ -141773,6 +141778,7 @@
   },
   "last_successful_run_slot": 998824,
   "footballi_recent_publications": {
+    "1083984": 1797884515.9656427,
     "1083978": 1797881485.5555813,
     "1083976": 1797881485.5555813,
     "1083974": 1797881485.5555813,
@@ -141871,12 +141877,11 @@
     "1083744": 1797789717.0542378,
     "1083743": 1797787889.595548,
     "1083740": 1797787889.595548,
-    "1083739": 1797787889.595548,
-    "1083738": 1797787889.595548
+    "1083739": 1797787889.595548
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-21T23:32:41.862657+03:30",
+    "fetched_at": "2026-12-21T23:51:23.061782+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -178109,7 +178114,7 @@
         "video_id": "0KJ5XB67AxE"
       },
       "instagram:DhOGCppNK1h": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "458f1072fea8546de6212b66f083ebfc",
         "generation": 1,
@@ -178125,13 +178130,10 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان پیشنهادی از کپشن همین ریل:\nادعای مدیر عامل بانک شهر درباره پرداخت ۲۷۰ هزار دلار به بیفوما\nبرای ادامه، همین عنوان را تأیید کن یا عنوان دیگری بفرست.\nhttps://www.instagram.com/reel/DhOGCppNK1h/\n/title 458F1072FEA8 عنوان پیشنهادی",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
-        "instagram_title_offer": {
-          "title": "ادعای مدیر عامل بانک شهر درباره پرداخت ۲۷۰ هزار دلار به بیفوما",
-          "token": "a4cd8f413b1041a679079b98948b8a58"
-        },
-        "title_message_id": 2889
+        "upload_reconciliation": "instagram_caption_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797881454.8698652,
@@ -180203,7 +180205,8 @@
     "footballi:1083971": "excluded_content",
     "footballi:1083978": "excluded_content",
     "footballi:1083974": "excluded_content",
-    "footballi:1083976": "excluded_content"
+    "footballi:1083976": "excluded_content",
+    "footballi:1083984": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
