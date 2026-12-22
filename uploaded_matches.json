@@ -1607,7 +1607,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 401,
+      "attempt_count": 402,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1678,7 +1678,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 276,
+      "attempt_count": 277,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1733,7 +1733,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 25,
+      "attempt_count": 26,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1746,6 +1746,54 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084109,
+      "published_at": 1797953536.0,
+      "discovered_at": 1797955301.68756,
+      "url": "https://footballi.net/video/1084109/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
+      "title": "نشست خبری ابراهیم صادقی سرمربی سایپا پس از برد مقابل فرد البرز",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,سایپا,ابراهیم صادقی,لیگ دسته اول,لیگ آزادگان,نشست خبری,فرد البرز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-cfad0dfe-4ca9-49c1-bd02-99cb91d46a97.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/RXdnFc3Z4UqELVMTMzt3Lp29UjVPFNfETgON794D.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084109/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
+      "source_published_at": 1797953536.0,
+      "source_first_seen_at": 1797955300.3632674,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797955301.6877596,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "download_failures": 1,
+      "long_review_attempt_at": 1797972294.5002084,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 483.65,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T15:32:16+00:00",
+        "duration_seconds": 483.65,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -109448,16 +109496,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T00:14:30.940864+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-23T00:20:56.498410+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 2,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -109470,25 +109516,19 @@
     },
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "00:12"
-    },
-    "publication_routes": {
-      "telegram_review": 2
+      "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 300,
-        "editorial_approval_missing": 17,
+        "editorial_approval_missing": 16,
         "quality_or_format_rejected": 561,
         "missing_audio": 7
       }
     },
-    "queue_size": 3,
+    "queue_size": 4,
     "daily_uploads": {
       "main": 1,
       "short": 2,
@@ -147154,15 +147194,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 259,
+      "read": 265,
       "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -147174,14 +147214,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 259,
+      "read_units": 265,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVdURk9SRmw0VDFSWk5VMVVZM05OVkdNMVRucGpORTVxVlRCT2FrVTFUbXByZUU1NWQybFdWMlEwV1c1R1VHVnBNWGROZWxGNlVsaE5lV0pZVWsxT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FXTlZPVFpNV0VGNlRrUk9SbU42U25Sa1JYY3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147361,7 +147401,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147372,7 +147412,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147383,7 +147423,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147394,7 +147434,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147405,7 +147445,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147416,7 +147456,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147427,7 +147467,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147438,7 +147478,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       },
       {
@@ -147449,11 +147489,11 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+        "fetched_at": "2026-12-23T00:20:13.252740+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T00:11:26.403667+03:30",
+    "fetched_at": "2026-12-23T00:20:13.252740+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -147717,35 +147757,6 @@
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
       "next_media_attempt": 1797960206.6417215
-    },
-    {
-      "video_id": 1084109,
-      "published_at": 1797953536.0,
-      "discovered_at": 1797955301.68756,
-      "url": "https://footballi.net/video/1084109/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
-      "title": "نشست خبری ابراهیم صادقی سرمربی سایپا پس از برد مقابل فرد البرز",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,سایپا,ابراهیم صادقی,لیگ دسته اول,لیگ آزادگان,نشست خبری,فرد البرز",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-cfad0dfe-4ca9-49c1-bd02-99cb91d46a97.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/RXdnFc3Z4UqELVMTMzt3Lp29UjVPFNfETgON794D.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084109/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
-      "source_published_at": 1797953536.0,
-      "source_first_seen_at": 1797955300.3632674,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797955301.6877596,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "long_review_attempt_at": 1797972294.5002084
     },
     {
       "video_id": 1084102,
@@ -185637,7 +185648,7 @@
         "video_id": "cLh1HwIb_KM"
       },
       "footballi:1084109": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "68660ee937852de040f4936e3c749811",
         "generation": 1,
@@ -185653,20 +185664,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797972607.6194289,
-    "keyboard_codes": [
-      "68660EE93785"
-    ],
-    "receipts": {
-      "3040": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -192614,7 +192621,7 @@
       "_38tfipoX7s": {
         "title": "قربانی: جدول لیگ بیانگر کیفیت آلومینیوم نیست",
         "published_at": "2026-12-16T16:49:10Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c2cb2a1ad40575e192f351823998a388af5df1594d30d8cb21db34607028ab42",
         "checked_day": "2026-12-16",
         "classification": {
@@ -192625,7 +192632,7 @@
       "8mCKUk3HtNg": {
         "title": "صحبتهای جنجالی جواد نکونام در واکنش به نتایج هفته های اخیر تراکتور",
         "published_at": "2026-12-16T16:49:02Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "aadc8ebb24dcd6bf5f518adc1f94dc20a1fca21d1fb6ba36f8305df2af0e2810",
         "checked_day": "2026-12-17",
         "invalid_attempts": 2,
@@ -192638,7 +192645,7 @@
       "N6HXBPLUSdc": {
         "title": "توصیه محمد ایران‌پوریان به شجاع خلیل‌زاده؛ بیشتر روی فوتبال تمرکز کن!",
         "published_at": "2026-12-16T16:48:15Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "2cd8cbaac458395b44039975edf6771353f02272cde32f4d36bcac83c406fa6c",
         "checked_day": "2026-12-16",
         "classification": {
@@ -192662,7 +192669,7 @@
       "c0Nn0AZyPOw": {
         "title": "نویدکیا: دستم برای خرید بازیکنان جدید باز نیست",
         "published_at": "2026-12-16T17:32:46Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ffe874e77fed29767da9c0f525b4a9b0517515c3b80f36bfaca7a8efcc74168c",
         "checked_day": "2026-12-16",
         "classification": {
@@ -192673,7 +192680,7 @@
       "26IW1d3IZj8": {
         "title": "قربانی: در تمرین تیم ملی بازیکن ۱۸ ساله ما ۱۵۰ کیلو اسکات زده است؛ زیرشکمش را پاره کردند!",
         "published_at": "2026-12-16T18:31:51Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ec827d8c3825b1b62d5e5ce4b6cdc6bd7560e279ddc51c5339625d94145c551f",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192684,7 +192691,7 @@
       "c9uDvN447i4": {
         "title": "جواد نکونام: از وضعیت بیرانوند خبر ندارم!",
         "published_at": "2026-12-16T18:31:40Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "61348f70d828ff94fa306846c0ef5da968f3340a18824b29b242f5d492a37337",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192695,7 +192702,7 @@
       "whPxqm-MJdw": {
         "title": "قربانی: نمی‌دانم تکلیف خلیفه و گودرزی چه می‌شود؟",
         "published_at": "2026-12-16T19:02:22Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "922a3df996f85e23ed6bc2c085c16a5a661a435fb8adb1abd4d2117db3f3cc3e",
         "checked_day": "2026-12-16",
         "classification": {
@@ -192706,7 +192713,7 @@
       "EVWkEteYA_4": {
         "title": "کلیپ باشگاه چادرملو به مناسبت چهلمین روز درگذشت مرحوم حمید علیدوستی",
         "published_at": "2026-12-17T09:02:26Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "9533fe79e26fd522fbaf1ae80c37ff4d53c3a497455efec1493d1a3bddbe0cdd",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192719,7 +192726,7 @@
       "e5-06gro4mg": {
         "title": "نشست خبری بیزاتی پیش از مصاف استقلال با فجرسپاسی",
         "published_at": "2026-12-17T10:02:30Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "dc7e8b1347c0a64806fa22c849d166fe16c0bffc182acc59439f4d5e8571736b",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192732,7 +192739,7 @@
       "2gSLFPRFUaQ": {
         "title": "صحبت‌های اوزجان بیزاتی، مربی استقلال در نشست خبری پیش از دیدار با فجرسپاسی",
         "published_at": "2026-12-17T11:02:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "e3c20e624f78da3597062d42e9200ed8d522091504873f413977b0e0baa851ce",
         "checked_day": "2026-12-18",
         "invalid_attempts": 2,
@@ -192745,7 +192752,7 @@
       "J4JUN8EFF8I": {
         "title": "آخرین تمرین تیم ملوان پیش از تقابل با خیبر خرم آباد",
         "published_at": "2026-12-17T12:35:54Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a7adc107a9eb47d03ae9cd3139ab7ffbc3e94b4a85f8fc5472bb4249a3990a0e",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192758,7 +192765,7 @@
       "tVMCr3QvHYg": {
         "title": "اوزجان بیزاتی در نشست خبری پیش از دیدار با فجرسپاسی گفت",
         "published_at": "2026-12-17T12:41:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "0af67f561656a8823ccee140d5c0cccbb46e1aab2d6d30f6d0764f98ca7fef8b",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192771,7 +192778,7 @@
       "R5EIKnr5R4Y": {
         "title": "شبی که بیرانوند به صورت عجیبی از مصاحبه زنده با شبکه خبر، انصراف داد!",
         "published_at": "2026-12-17T12:41:12Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7950614339c2bc83b4d287abb6126794080d471bacbf595a73de10b75e0c6549",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192782,7 +192789,7 @@
       "1TMAIXborAs": {
         "title": "در تمرین روز گذشته پرسپولیس چه اتفاقی افتاد؟",
         "published_at": "2026-12-17T12:41:04Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "5fd845bf20b8c17adb873325598204f236daeb71386779b4d2dcbbb51fc1cf9e",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192795,7 +192802,7 @@
       "e-fiA4agBrM": {
         "title": "اخباری: ساکت الهامی مربی باهوشی است",
         "published_at": "2026-12-17T14:02:37Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "83586dc315fcfeb7759c26dbb13f4c2c2d2ea1ef770f2f770f20373e619d813c",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192806,7 +192813,7 @@
       "bsUpfJRrTjI": {
         "title": "شجاع خلیل زاده: کسر دو امتیاز از تیم رقیب چه سودی برای ما دارد؟",
         "published_at": "2026-12-17T14:36:48Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3e5887a8907dc375d3dc79eea3c00fc436b02f7af86b4df047cfce9955a1b619",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192817,7 +192824,7 @@
       "u8ZLpLnHSRQ": {
         "title": "جواد نکونام: نیاز به برد و کسب سه امتیاز داشتیم تا به بالای جدول برسیم",
         "published_at": "2026-12-17T14:36:45Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c2e433e9e147fb5ff44dfb2f86a00af1cec4c1eb43e6e9a3dc86ad1331b87343",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192828,7 +192835,7 @@
       "jwx3ry7oODc": {
         "title": "امیر خلیفه اصل: برای دربی حساس و سخت مقابل فولاد آماده ایم",
         "published_at": "2026-12-17T14:37:27Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "f416dda6e8ae40d14bd50a559b6ec6e26100a62ec6af6e02f918e2a03aa55f23",
         "checked_day": "2026-12-18",
         "invalid_attempts": 2,
@@ -192841,7 +192848,7 @@
       "Fv-di-vR8_k": {
         "title": "شجاع خلیل زاده: شاید من هم دو بازی دیگر مهمان تراکتور باشم!",
         "published_at": "2026-12-17T14:41:01Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "1d750e19a4068c0fd24f5b4be81e41cc20ea47344fd50dd40a6966ecade9e53d",
         "checked_day": "2026-12-18",
         "invalid_attempts": 2,
@@ -192854,7 +192861,7 @@
       "o2la5563EeA": {
         "title": "شجاع خلیل زاده: همه خارج از تبریز با تراکتور مشکل دارند چون قهرمان شدیم",
         "published_at": "2026-12-17T14:56:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "dd00c726bfa6edf82e11810df7e3713fc3999feff42201b1533cc4449e0252e2",
         "checked_day": "2026-12-18",
         "invalid_attempts": 2,
@@ -192867,7 +192874,7 @@
       "ChM451nXOqw": {
         "title": "قطبی: لرستان بهترین بازیکن آسیا را دارد و افتخار همه ماست",
         "published_at": "2026-12-17T16:16:50Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "66b363861d22480427a672d11cd1d8d59ac01c8858427a231b055f9945bb2b96",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192878,7 +192885,7 @@
       "xD-qMW5mdt4": {
         "title": "حسینی: با بی‌توجهی مسئولین در یک زمین کاملا بی‌کیفیت بازی کردیم!",
         "published_at": "2026-12-17T16:15:57Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ade7d9845d5195500ee7e13e08cf3f0f99b9d1958fd974aa4875a91c7aa7ad39",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192889,7 +192896,7 @@
       "nJwGQeLBfVk": {
         "title": "کمالوند: برد فردا به بهتر شدن جایگاه ما در جدول کمک زیادی می‌کند",
         "published_at": "2026-12-17T16:26:35Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "8f0e992e345a84fea3b42f32ea6c9ba33dd2fbb3ab9fcc0698843d40b81e9341",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192900,7 +192907,7 @@
       "tSoxoucgtCg": {
         "title": "شجاع خلیل‌زاده: چرا فحش می‌خورم؟",
         "published_at": "2026-12-17T16:32:09Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "0830383a8d3a08c3ee72b6b344fcc858a1c49a8c7d087043826dd59a953df582",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192911,7 +192918,7 @@
       "CKS0KJKPFPY": {
         "title": "خلیل‌زاده: بیرانوند با تراکتور ۳/۵ سال قرارداد دارد",
         "published_at": "2026-12-17T16:32:02Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "df5614a705fbef65f9d0a4de72aa14a6d25bea6e780a2cdced8ce47ed6f79f35",
         "checked_day": "2026-12-18",
         "invalid_attempts": 2,
@@ -192924,7 +192931,7 @@
       "BCskRQi_9nE": {
         "title": "یاسر آسانی؛ فقط یک خرید یا بهترین صید سال های اخیر استقلال؟",
         "published_at": "2026-12-17T16:52:22Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7f29452d46f1c9237c94ff7239b7aa65e76e6ebe7bfeb910ae83916d47e2dfec",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192937,7 +192944,7 @@
       "RCnqj7skZ0Y": {
         "title": "غفوری: روی بی‌تجربگی و بی‌مسئولیتی نتوانستیم سه امتیاز را بگیریم",
         "published_at": "2026-12-17T16:33:02Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "4723340871d3fe99ee2a40daf9cb59cb644e3cc2a8a4658235be3cee353666df",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192948,7 +192955,7 @@
       "_tZQf9otpGo": {
         "title": "قربانی: مقابل سپاهان مینی‌بوس چیدیم و حملات زیادی کردیم!",
         "published_at": "2026-12-17T17:33:12Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "eb040cbf74c3114c6a9029fd43367f3d7e0611b0550aa0cee545e3ebfc4005f3",
         "checked_day": "2026-12-18",
         "classification": {
@@ -192961,7 +192968,7 @@
       "X8BI91uD-Zs": {
         "title": "آخرین تمرین باشگاه چادرملو اردکان پیش از تقابل با پیکان",
         "published_at": "2026-12-17T17:33:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "60c25bb461e5e07c6a3f5977ae38b3b38b04a19802273cbfdaa5197a58bb452c",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192974,7 +192981,7 @@
       "7jR1NOP2_9c": {
         "title": "ویدیویی که نیکبخت واحدی از لحظه امضا دادن به یک هوادارش منتشر کرده است",
         "published_at": "2026-12-17T17:43:25Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7f5fc87ed0ba7baa781323950966087971dac22ae24f2306eec5c2f855e58d3c",
         "checked_day": "2026-12-17",
         "classification": {
@@ -192985,7 +192992,7 @@
       "eVny_hPcOCo": {
         "title": "صحبت‌های بازیکنان آلومینیوم بعد از پیروزی مقابل سپاهان در نقش جهان",
         "published_at": "2026-12-17T17:43:29Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "50906951916ac1f930a6b30d693e3ce486489668939ff1e0fa2c01357df1b7d3",
         "checked_day": "2026-12-18",
         "invalid_attempts": 2,
@@ -192998,7 +193005,7 @@
       "XVQCWwhy_wI": {
         "title": "افاضلی: سرمربی تیم ملی می‌خواهد به بازیکنان جوان تجربه بین المللی بدهد",
         "published_at": "2026-12-17T19:32:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "8aa825d9f974b234c1aec698358454802e44c67f75924ecac89d2c164cd93025",
         "checked_day": "2026-12-17",
         "classification": {
@@ -193009,7 +193016,7 @@
       "iesx6MvU2xk": {
         "title": "آخرین وضعیت ریکاردو آلوز از زبان محرم نویدکیا",
         "published_at": "2026-12-17T21:18:03Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a7e9103385327b3d9d8569f1e5310e5fc1a77c225e48c6c5736e4d4530019211",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193020,7 +193027,7 @@
       "1Tu-trHQ4Oc": {
         "title": "انتقاد صریح مجتبی حسینی از شرایط زمین پس از بارش سنگین برف!",
         "published_at": "2026-12-17T21:17:57Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "f5ed803c0b0eb0d209a08d8e031d6f3d12b5dc5ee29f48303486e17f8e465b0a",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193031,7 +193038,7 @@
       "ceCBi7FijoQ": {
         "title": "انتقاد آشکار وریا غفوری از شرایط شمس‌آذر قزوین!",
         "published_at": "2026-12-17T21:17:54Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "cb46ece40a09c4c660d28633285d1fecfaf162b9c9a92a4ec35e6b39a9c60a21",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193044,7 +193051,7 @@
       "XeEtIyqP-Y8": {
         "title": "قربانی: مقابل سپاهان از استقلال کپی‌برداری کردم!",
         "published_at": "2026-12-17T21:18:09Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "2a080d8541c679e9f0afd9785ec1a39a9a5ce311cfadfcaa375080e557b62535",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193057,7 +193064,7 @@
       "4dtRSk9ZAeo": {
         "title": "قربانی: مقابل سپاهان مینی‌بوس چیدیم نه اتوبوس!",
         "published_at": "2026-12-17T21:18:09Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "cbb17d12ffad7959a646b76062e5155650906264838f7d228a21b844bd6e54a1",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193070,7 +193077,7 @@
       "ZnAYVbAN4F4": {
         "title": "نویدکیا: باورم نمی‌شود که اینقدر بچگانه گل خوردیم",
         "published_at": "2026-12-17T21:25:36Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d03370864dfe61153221978f40d1a8162bf3fff80f68266b39031ec3504c3675",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193081,7 +193088,7 @@
       "_AoDJTHFfTQ": {
         "title": "بعض پیروز قربانی در رختکن آلومینیوم پس از برد اراکی ها",
         "published_at": "2026-12-18T09:03:35Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "8a637cb5079ec459daf53f8f4dd479e2b5bbc619525d58295bab419fa4045bea",
         "checked_day": "2026-12-19",
         "invalid_attempts": 2,
@@ -193094,7 +193101,7 @@
       "cHDA0Aq7FWQ": {
         "title": "بازدید روشنک مسئول مسابقات سازمان لیگ از ورزشگاه شهید نصیری یزد",
         "published_at": "2026-12-18T09:03:25Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c61a3b8de1f3c2e9fc324d0157055210216d80cc87575bdbce1dc6d44811073c",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193105,7 +193112,7 @@
       "Q1OqOA7PiUo": {
         "title": "ورود اعضای دو تیم چادرملو و نساجی به ورزشگاه شهید نصیری یزد",
         "published_at": "2026-12-18T11:12:40Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "969d28222c313d4f3c55c962a8f2d1005fd4a402041c7c99a7515ef54a5e31c6",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193118,7 +193125,7 @@
       "oz6WWGbeOag": {
         "title": "گفت‌و‌گو با هواداران استقلال پیش از بازی با فجر سپاسی",
         "published_at": "2026-12-18T11:56:59Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3b924477b16e06a23be8f42724482a83e398354fdd3b1e0276a261c0916d5134",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193131,7 +193138,7 @@
       "n1vVU2Nxzro": {
         "title": "بخش سوم گفت‌و‌گو با هواداران استقلال پیش از بازی با فجر سپاسی",
         "published_at": "2026-12-18T13:33:08Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "884af3b6aaf8225e00c50de2f6b41c5a0a3db18b3c48445d294b24ebdf1d9dcd",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193144,7 +193151,7 @@
       "f65lQTekgi4": {
         "title": "بخش دوم گفت‌و‌گو با هواداران استقلال پیش از بازی با فجر سپاسی",
         "published_at": "2026-12-18T13:38:54Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c88a6e3fa940db20e58651273a127912f4b948cad1523554c8ed186db37bdc59",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193157,7 +193164,7 @@
       "cru2zebyXg0": {
         "title": "ساکت الهامی: چهار سال است ما از VAR حتی یک سود هم نبرده ایم",
         "published_at": "2026-12-18T15:03:45Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3889a45813c6e0a0b618abc244ddbe26fe3f490727cd5268183f6c346ec3c51c",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193168,7 +193175,7 @@
       "0h3I0TjoEAQ": {
         "title": "استعفای ساکت الهامی سرمربی پیکان: نمی‌توانم حق تیمم را بگیرم",
         "published_at": "2026-12-18T15:34:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "77811152c27aa092cd74846122f30a1a97e842547a223e2db7b0e78d746b6e82",
         "checked_day": "2026-12-19",
         "invalid_attempts": 2,
@@ -193192,7 +193199,7 @@
       "RqkEupZ_DUg": {
         "title": "افشین قطبی: ما احتیاج داریم بیشتر تلاش کنیم و بهتر شویم",
         "published_at": "2026-12-18T16:33:23Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "df6253b69f55e23fe7c5a9919093ae35a74e4bb3275991ff33f1e10e89be81aa",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193203,7 +193210,7 @@
       "9658r-jBrXw": {
         "title": "فراز کمالوند: لطف خدا شامل حال ما شد که برنده مسابقه شدیم",
         "published_at": "2026-12-18T16:32:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "92e087362f934fa76d11fb04f0cdd2b808b75c758e3d36d8576efa791f7d3aca",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193214,7 +193221,7 @@
       "BM65C2xLFO8": {
         "title": "فراز فاطمی: به نظر من داوری دیدار پیکان - چادرملو مشکلی نداشت",
         "published_at": "2026-12-18T16:32:19Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7160f0bf59c77acaba332a9db5d895b79c29706e2b1ed78201f070ee5e5ccfca",
         "checked_day": "2026-12-18",
         "classification": {
@@ -193225,7 +193232,7 @@
       "rIRinXkwy7Q": {
         "title": "رجب‌زاده: تلاش می‌کردیم سرعت بازیکنان استقلال را بگیریم",
         "published_at": "2026-12-18T16:32:00Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a3c19a153835f4b2c824772a9fea5deac05faee76181a87c54ec3df8ff3aa26a",
         "checked_day": "2026-12-19",
         "invalid_attempts": 2,
@@ -194447,7 +194454,7 @@
     "scan": {
       "generation": 4,
       "last_complete": "2026-12-16",
-      "cursor": "EAAaBlBUOkNHUQ"
+      "cursor": "EAAaB1BUOkNKWUI"
     },
     "archive_evidence": {
       "day": "2026-12-22",
