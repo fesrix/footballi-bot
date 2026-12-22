@@ -1573,7 +1573,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 381,
+      "attempt_count": 382,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1644,7 +1644,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 256,
+      "attempt_count": 257,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1699,7 +1699,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 5,
+      "attempt_count": 6,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1707,6 +1707,52 @@
       "learning_factor": 1,
       "download_failures": 1,
       "next_media_attempt": 1797949615.9402344
+    },
+    {
+      "video_id": 1084087,
+      "published_at": 1797950133.0,
+      "discovered_at": 1797950330.1877236,
+      "url": "https://footballi.net/video/1084087/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%A7%DA%AF%D8%B1-%D8%A8%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D8%AF%D8%8C-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D8%AF-%D8%A7%D8%B2-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88-%D9%85%D8%B3%DB%8C-%D9%87%D9%85-%D8%A8%D9%87%D8%AA%D8%B1-%D8%A8%D8%A7%D8%B4%DB%8C%D8%AF",
+      "title": "علیرضا دبیر: اگر بخواهید، می‌توانید از رونالدو و مسی هم بهتر باشید",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,لیونل مسی,کریستیانو رونالدو,علیرضا دبیر,حواشی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-48fd3890-a6b9-4ef0-a184-5c89c69e1ea4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/gbGB5MxlStY0qp4p5MZDWKEJr3r755Gl21PyTDgH.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084087/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%A7%DA%AF%D8%B1-%D8%A8%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D8%AF%D8%8C-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D8%AF-%D8%A7%D8%B2-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88-%D9%85%D8%B3%DB%8C-%D9%87%D9%85-%D8%A8%D9%87%D8%AA%D8%B1-%D8%A8%D8%A7%D8%B4%DB%8C%D8%AF",
+      "source_published_at": 1797950133.0,
+      "source_first_seen_at": 1797950329.7135086,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797950330.1879478,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 127.127,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T14:35:33+00:00",
+        "duration_seconds": 127.127,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -4740,7 +4786,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084088,
+  "max_seen_video_id": 1084096,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -108421,16 +108467,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T18:11:04.687551+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-22T15:01:34.704973+00:00",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
-      "main": 1,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -108443,35 +108487,8 @@
     },
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
-      "changes": [],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "18:13"
-    },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 299,
-        "editorial_approval_missing": 13,
-        "quality_or_format_rejected": 556,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 3,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
-    },
-    "end_screen_video_ids": [
-      "O1g2KA3h36o"
-    ]
+      "changes": []
+    }
   },
   "last_short_upload_timestamp": 1797950340.751478,
   "learning": {
@@ -145900,6 +145917,10 @@
   },
   "last_successful_run_slot": 998861,
   "footballi_recent_publications": {
+    "1084096": 1797951692.803882,
+    "1084094": 1797951692.803882,
+    "1084091": 1797951692.803882,
+    "1084089": 1797951692.803882,
     "1084088": 1797950329.7135086,
     "1084087": 1797950329.7135086,
     "1084084": 1797949763.6490428,
@@ -145995,43 +146016,147 @@
     "1083827": 1797818483.903902,
     "1083826": 1797816734.1952941,
     "1083825": 1797816734.1952941,
-    "1083824": 1797816734.1952941,
-    "1083823": 1797816734.1952941,
-    "1083822": 1797814896.6607296,
-    "1083818": 1797811304.6697001,
-    "1083815": 1797811304.6697001
+    "1083824": 1797816734.1952941
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "564ceeae5521b1de",
+        "fixture_id": "7e3cb630ca091ea2",
         "home_team": "مس کرمان",
         "away_team": "پارس جنوبی جم",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-22T18:08:28.951576+03:30",
+        "kickoff_at": "2026-12-22T18:31:13.732351+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T18:08:28.951576+03:30",
+        "fetched_at": "2026-12-22T18:31:13.732351+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "7cafa3f7853ed696",
+        "fixture_id": "8e7b90f4880a689e",
         "home_team": "سایپا",
         "away_team": "فرد البرز",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-22T18:08:28.951576+03:30",
+        "kickoff_at": "2026-12-22T18:31:13.732351+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T18:08:28.951576+03:30",
+        "fetched_at": "2026-12-22T18:31:13.732351+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-22T18:08:28.951576+03:30",
+    "fetched_at": "2026-12-22T18:31:13.732351+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084096,
+      "published_at": 1797951525.0,
+      "discovered_at": 1797951693.0011904,
+      "url": "https://footballi.net/video/1084096/%D8%AD%D8%B3%D9%86-%D8%AE%D8%A7%D9%86-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%D8%8C-%D8%A7%D8%B2-%D9%82%D8%A8%D9%84-%D9%87%D9%85-%D8%A8%D9%88%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "title": "حسن خان‌محمدی: مشکلات مدیریتی پرسپولیس، از قبل هم بوده است",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,پرسپولیس,هیات مدیره پرسپولیس,حسن خان‌‎محمدی,حسن خان محمدی",
+      "source_editorial_description": "نظر پیشکسوت پرسپولیس درباره مشکلات مدیریتی پرسپولیس",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-500d31f3-6266-4015-a983-3ccbf96e90b8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/YYHT1w6QEAznZvyl89BJ0iqHvouD6ywgrz8ptJLl.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084096/%D8%AD%D8%B3%D9%86-%D8%AE%D8%A7%D9%86-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%D8%8C-%D8%A7%D8%B2-%D9%82%D8%A8%D9%84-%D9%87%D9%85-%D8%A8%D9%88%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1797951525.0,
+      "source_first_seen_at": 1797951692.803882,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797951693.0015476,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084094,
+      "published_at": 1797951167.0,
+      "discovered_at": 1797951693.6615403,
+      "url": "https://footballi.net/video/1084094/%D9%85%D8%A7%D8%AC%D8%AF%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%BE%D9%88%DB%8C%D8%A7%D8%B3%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B2%DB%8C%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%85%D9%84%DB%8C-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%DB%8C%D9%85",
+      "title": "ماجدی: فوتبال تهران پویاست و بازیکنان زیادی به تیم‌های ملی معرفی کرده‌ایم",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,حواشی,هیئت فوتبال تهران,میرشاد ماجدی,مهران فلاح دوست",
+      "source_editorial_description": "صحبتهای میرشاد ماجدی در حاشیه مراسم اختتامیه مسابقات فوتبال حوزه شمال غرب",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-5cd3c329-6b11-4e3f-b8ba-2a2f4d09f8ca.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/QwTAbb5fe23QI5qdmw92iOiDkLdaAF82UA850qdD.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084094/%D9%85%D8%A7%D8%AC%D8%AF%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%BE%D9%88%DB%8C%D8%A7%D8%B3%D8%AA-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B2%DB%8C%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%85%D9%84%DB%8C-%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%DB%8C%D9%85",
+      "source_published_at": 1797951167.0,
+      "source_first_seen_at": 1797951692.803882,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797951693.6618402,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084091,
+      "published_at": 1797950851.0,
+      "discovered_at": 1797951694.0762684,
+      "url": "https://footballi.net/video/1084091/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D8%AC%D8%B0%D8%A8-%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A2%D8%B2%D9%85%D9%88%D9%86",
+      "title": "صحبتهای امیرحسین صادقی درباره استقلال و جذب سردار آزمون",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,استقلال,سردار آزمون,امیرحسین صادقی,فرهاد مجیدی,امیر قلعه‌نویی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-ab1779ab-495b-42db-a1b9-04ce00ad45fa.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/HuuvFGg5TeffgFGpq9BazILo4i0M99JzTPr50Q4I.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084091/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D8%AC%D8%B0%D8%A8-%D8%B3%D8%B1%D8%AF%D8%A7%D8%B1-%D8%A2%D8%B2%D9%85%D9%88%D9%86",
+      "source_published_at": 1797950851.0,
+      "source_first_seen_at": 1797951692.803882,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797951694.0764906,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084089,
+      "published_at": 1797950466.0,
+      "discovered_at": 1797951694.7047372,
+      "url": "https://footballi.net/video/1084089/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%81%D9%86%D9%88%D9%86%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D9%88-%D9%86%D9%82%D9%84-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA",
+      "title": "صحبتهای فنونی زاده درباره تارتار و بازیکنان خارجی و نقل و انتقالات",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,مهدی تارتار,پرسپولیس,مرتضی فنونی زاده,اوستون اورونوف",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-9c23006f-157f-46c6-8593-198ef71314b7.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/b0TQ2S4z4tmTtEyRhxPuzjW40g1x90k23HFKOTMZ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084089/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%81%D9%86%D9%88%D9%86%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D9%88-%D9%86%D9%82%D9%84-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA",
+      "source_published_at": 1797950466.0,
+      "source_first_seen_at": 1797951692.803882,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797951694.704936,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084088,
       "published_at": 1797950287.0,
@@ -146060,33 +146185,6 @@
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
       "next_media_attempt": 1797951581.6414542
-    },
-    {
-      "video_id": 1084087,
-      "published_at": 1797950133.0,
-      "discovered_at": 1797950330.1877236,
-      "url": "https://footballi.net/video/1084087/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%A7%DA%AF%D8%B1-%D8%A8%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D8%AF%D8%8C-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D8%AF-%D8%A7%D8%B2-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88-%D9%85%D8%B3%DB%8C-%D9%87%D9%85-%D8%A8%D9%87%D8%AA%D8%B1-%D8%A8%D8%A7%D8%B4%DB%8C%D8%AF",
-      "title": "علیرضا دبیر: اگر بخواهید، می‌توانید از رونالدو و مسی هم بهتر باشید",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,لیونل مسی,کریستیانو رونالدو,علیرضا دبیر,حواشی",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-48fd3890-a6b9-4ef0-a184-5c89c69e1ea4.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/gbGB5MxlStY0qp4p5MZDWKEJr3r755Gl21PyTDgH.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084087/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%A7%DA%AF%D8%B1-%D8%A8%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D8%AF%D8%8C-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%DB%8C%D8%AF-%D8%A7%D8%B2-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88-%D9%85%D8%B3%DB%8C-%D9%87%D9%85-%D8%A8%D9%87%D8%AA%D8%B1-%D8%A8%D8%A7%D8%B4%DB%8C%D8%AF",
-      "source_published_at": 1797950133.0,
-      "source_first_seen_at": 1797950329.7135086,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797950330.1879478,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1084084,
@@ -183545,7 +183643,7 @@
         "video_id": "L2IWDIQWA6A"
       },
       "footballi:1084087": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "d3a1b2ba59d7377eb680c6d1d08811d9",
         "generation": 1,
@@ -183561,17 +183659,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1797951667.1512911,
     "keyboard_codes": [
       "D3A1B2BA59D7"
     ],
-    "receipts": {
-      "2960": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
