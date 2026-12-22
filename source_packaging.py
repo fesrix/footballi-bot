@@ -423,6 +423,54 @@ _CAPTION_ORDINAL = re.compile(
 )
 
 
+_DIRECT_REEL_QUOTE = re.compile(
+    r"(?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){1,3}?)"
+    r"(?: (?P<context>(?:درباره(?:ٔ|‌ی)?|در مورد) [آ-ی‌ ]{2,90}))?"
+    r" (?:گفت|می[‌ ]گوید|اظهار کرد|توضیح داد|تأکید کرد|افزود)[:：] *"
+    r"«(?P<claim>[^«»؟?!.…:#@]{8,200})[.!]?»[.!]?"
+)
+
+
+def direct_reel_quote(passage, caption):
+    """Extract one verbatim statement, never the adjacent audience poll."""
+    if (not passage or specific_instagram_title(passage) or _SHORT_HARD_CORRECTION.search(caption)
+            or re.search(r"جعلی|صحت ندارد|واقعیت ندارد|به نقل از|خطاب به", caption)):
+        return ""
+    # Match the raw lead too: stripping markup must not splice a quote.
+    before, found, tail = caption.partition(passage)
+    if not found or re.search(r"[\w«»؟?]", before):
+        return ""
+    for line in tail.splitlines():
+        line = line.strip()
+        if not line or re.fullmatch(r"(?:#[\w‌]+\s*)+", line):
+            continue
+        if not re.fullmatch(r"[^\w«»]*(?:به نظر شما|نظر شما|شما|آیا شما) [^«»؟?!.]+[؟?]", line):
+            return ""
+    m = _DIRECT_REEL_QUOTE.fullmatch(passage)
+    if not m or re.search(r"\b(?:اگر|شاید|گویا|اما|به|از|که|و|در|برای|گفت|نگفت|طبق|ادعا)\b", m["speaker"]):
+        return ""
+    # Only a manner-of-speaking preface is disposable. Keep real conditions.
+    claim = re.sub(r"^اگر بخواهم (?:دلی|صادقانه|صریح|رک) (?:صحبت کنم|بگویم)، *", "", m["claim"].strip())
+    if (len(words(claim)) < 4 or not readable_headline(claim)
+            or not re.search(r"[آ-ی]$", claim)
+            or re.fullmatch(r"(?:اگر|در صورت|به شرط) [^،]+", claim)):
+        return ""
+    speaker = m["speaker"]
+    if m["context"]:
+        # Retain the reporting context unless its subject is explicit in the quote.
+        context = m["context"]
+        if re.search(r"\b(?:اگر|مگر|به شرط|در صورت|شاید|احتمال|تکذیب|نقل قول|فرضی|ادعای)\b", context):
+            return ""
+        topic = re.sub(r"^(?:درباره(?:ٔ|‌ی)?|در مورد) (?:شرایط |وضعیت )?", "", context)
+        # Only elide a repeated topic (including the adjectival suffix ی).
+        repeated = " ".join(word.removesuffix("ی") if word.endswith("اتی") else word
+                            for word in topic.split())
+        if " " + repeated + " " not in " " + claim + " ":
+            speaker += " " + context
+    title = f"{speaker}: {claim}"
+    return title if specific_instagram_title(title) else ""
+
+
 def compact_instagram_caption(title, caption):
     """Fit a complete, literal official caption without shortening its claim.
 
@@ -431,6 +479,8 @@ def compact_instagram_caption(title, caption):
     This also handles second-person speech without inferring a speaker.
     """
     passage = _short_caption_lead(title, caption)
+    if quote := direct_reel_quote(passage, caption):
+        return quote
     if (not passage or len(list(description_lines(caption))) != 1
             or _SHORT_HARD_CORRECTION.search(caption)
             or not any(line.strip() == passage for line in caption.splitlines())
@@ -842,6 +892,8 @@ def short_caption_title_evidence(title, caption):
     passage = _short_caption_lead(title, caption)
     if not passage:
         return {}
+    if quote := direct_reel_quote(passage, caption):
+        return {"source": passage, "titles": [quote], "tier": "event"}
     fallback = short_caption_topics(title, caption)
     narrative = short_caption_narrative(title, caption)
     entities = _short_caption_entities(passage, caption)
