@@ -1775,12 +1775,28 @@
       "discovery_timestamp": 1797953493.3383744,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1797969762.245257,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 930.563,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T15:06:41+00:00",
+        "duration_seconds": 930.563,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -109304,7 +109320,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T20:31:26.611513+00:00",
+    "finished_at": "2026-12-23T00:02:15.391300+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109328,6 +109344,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 300,
+        "editorial_approval_missing": 18,
+        "quality_or_format_rejected": 561,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797961845.46214,
@@ -146928,20 +146962,36 @@
         "reviewed_at": 1797970481,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw7xXciBMycojBovUJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "08fda316e022c2a2cd6bf563ecee621f9129d9a337fdc8ee22236b018c9ba472",
+        "reviewed_at": 1797971541,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzRLT5refrmu6hLFqx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d3826a66e4b3b4d5f37259a3ece544168ea80613dcd06b75a1a4bd15e37372ea",
+        "reviewed_at": 1797971542,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 243,
+      "read": 251,
       "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -146953,14 +147003,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 243,
+      "read_units": 251,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxNlkzcFBSRVUxVG5wTk5VOUVhM05OVkdNMVRtcFJlazU2VFRSTlZHc3pUWHByTkU5VGQybFdWMlF6VTJzNWJWSnNaR3BSYkdoeVpGVlNVMkpIUmxGT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MxUXlXa2RXTWs1RFYwZDBNVkpHU25OWlZrRXhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU1RWF6Vk5lbFY1VG5wak0wMVVRWE5OVkdNMVRsUnJNRTlVYTNwT1ZFa3pUbnBqZUUxRGQybFdWMlEyWTFkamVGVkdUWGhpV0ZVMFRXNWpNV1JWTldwT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2VGcDZSbEZWZWtaMFpGUm5lV1I2VmpGVWJVMHhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147007,8 +147057,8 @@
             "conversation.insufficient_reply_quality": 6,
             "conversation.model_delete": 1,
             "other.removed": 1,
-            "conversation.model_no_reply_needed": 16,
-            "conversation.model_banter_keep": 23,
+            "conversation.model_no_reply_needed": 17,
+            "conversation.model_banter_keep": 24,
             "conversation.model_criticism_keep": 44,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
@@ -185301,7 +185351,7 @@
         "video_id": "NwTetz4ouUQ"
       },
       "footballi:1084098": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "13321b41ace83328bd121a3e17ff6642",
         "generation": 1,
@@ -185317,7 +185367,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084146": {
         "status": "waiting",
@@ -185336,14 +185388,18 @@
         "generation": 1,
         "sha256": "550fa5782845ea83af065332ad2f84bb34ee1dd14cfae657b890fabeed25a17d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتمرینات شمس آذر قزوین پیش از تقابل با فجرسپاسی شیراز\nhttps://footballi.net/video/1084145/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797971111.0\nشورت | 32 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتمرینات شمس آذر قزوین پیش از تقابل با فجرسپاسی شیراز\nhttps://footballi.net/video/1084145/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%B4%D9%85%D8%B3-%D8%A2%D8%B0%D8%B1-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797971111.0\nشورت | 32 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3031
       }
     },
     "updated_at": 1797970425.3714094,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "6A6E15126B7F",
+      "B346481354FC"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -187430,12 +187486,12 @@
     "started_at": "2026-12-02T16:03:03.331694+00:00",
     "report_days": [],
     "daily": {
-      "day": "2026-12-22",
+      "day": "2026-12-23",
       "attempts": 0,
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 28
+      "classified_attempts": 11
     },
     "weekly": {
       "since": "2026-12-21",
@@ -187444,11 +187500,11 @@
     },
     "summary": {
       "mode": "auto",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "status": "ready",
-      "scanned": 522,
-      "unclassified": 10,
-      "ambiguous": 84,
+      "scanned": 523,
+      "unclassified": 0,
+      "ambiguous": 89,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
         "-zc73CByBso",
@@ -187459,6 +187515,7 @@
       "archive_reviewed": 147,
       "archive_complete": true,
       "unknown_format": 52,
+      "archive_analytics": "deferred (HttpError)",
       "proposed": [
         {
           "title": "باشگاه صنعت نفت",
@@ -187615,7 +187672,7 @@
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 161
+          "related": 163
         }
       ],
       "queued": 0,
@@ -193462,7 +193519,7 @@
       "HR98wTF9sMA": {
         "title": "باخت، باخت، باخت! اما کدام باخت؟",
         "published_at": "2026-12-19T19:27:01Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "53bbbfd00cda1cdd5b75ee56d82a3ed2b5ee95a0f508f3fe38d22ed9cb5db8ee",
         "checked_day": "2026-12-19",
         "classification": {
@@ -193497,7 +193554,7 @@
       "Mr4OAZJtz5k": {
         "title": "کارشناسی داوری گل گهر - پرسپولیس با مهدی عالیقدر",
         "published_at": "2026-12-19T21:31:55Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "44665f892178009382a487ace62632cef25a6c901fa0092a206c8d341d47ea15",
         "checked_day": "2026-12-20",
         "classification": {
@@ -193510,7 +193567,7 @@
       "fStiS784R8s": {
         "title": "علی پروین: نمی‌دانم چرا تارتار را می‌کوبند!",
         "published_at": "2026-12-20T10:56:39Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ffe67d81c6530d37f2013ac4091ef9cbfa8c2644955802579890f9c78d856f86",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193521,7 +193578,7 @@
       "7oAskxEyabw": {
         "title": "نظر مشترک حسن روشن و علی پروین؛",
         "published_at": "2026-12-20T10:56:10Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "70efd25945886fad47bd47e9b27b1af570a3a49edb3d01e7f640da4e79146ac8",
         "checked_day": "2026-12-20",
         "classification": {
@@ -193532,7 +193589,7 @@
       "btZR210Afh0": {
         "title": "علی پروین: هیچ باختی را در فوتبال نمی‌توانستم هضم کنم!",
         "published_at": "2026-12-20T10:56:30Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7626f3e561de597f33a0412ac18785c7f1930da419d997ffde9520893da5331d",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193543,7 +193600,7 @@
       "OTlrTgYnshY": {
         "title": "علی پروین؛ از ادبیات خاص در رختکن تا رفاقت با استقلالی‌ها!",
         "published_at": "2026-12-20T10:56:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "46bd98a197dbb232f2b545824e5b33fb16981756c2e57e4a307062e9420ce177",
         "checked_day": "2026-12-21",
         "invalid_attempts": 2,
@@ -193556,7 +193613,7 @@
       "xJuO7eh5M14": {
         "title": "پُشتِ خَط | کاظم اولیایی: در حق پرسپولیس ظلم شده!",
         "published_at": "2026-12-20T13:34:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "9979afc0b8a35638e0f197acd49d4277aeb2dc4f581d63ec7cd63699999df1ca",
         "checked_day": "2026-12-21",
         "invalid_attempts": 2,
@@ -193569,7 +193626,7 @@
       "-oSk6_YcejE": {
         "title": "صحبتهای مهدوی مدیر عامل گهر زمین پس از دیدار با گیتی پسند",
         "published_at": "2026-12-20T17:03:00Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "e4f3e43b63231a1f133002125afa20439f7fd2a62bc092f7bceab49ee2bc61f1",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193580,7 +193637,7 @@
       "kRns-vlYJbo": {
         "title": "مصاحبه شمسایی سرمربی تیم ملی بعد از بازی مهم گهر زمین - گیتی پسند",
         "published_at": "2026-12-20T17:03:25Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "fb0474df51e71080492296d02acb17b7ff21c3e315b7b8cea7f6008251db3531",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193591,7 +193648,7 @@
       "An6ZuIVM-lQ": {
         "title": "صحبتهای حمید بی غم سرمربی گهر زمین پس از بازی با گیتی پسند",
         "published_at": "2026-12-20T19:02:26Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "bbb5550375d59ac4040fadcbc48077d47566472dc64476bd3b03b16ac8dde1c5",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193602,7 +193659,7 @@
       "FK6E95djojw": {
         "title": "وقتی علی پروین برای انتخاب هندوانه دست به کار می‌شود!",
         "published_at": "2026-12-20T19:26:14Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c02697a7f113dd0da0eab66832a5cfdea219d5fe67cf7c89dcb15988b8193f11",
         "checked_day": "2026-12-20",
         "classification": {
@@ -193613,7 +193670,7 @@
       "Ue-Ce5bzqdU": {
         "title": "۴ بازی، ۴ برد!",
         "published_at": "2026-12-21T08:39:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "1a17eba43d4082231ff0631050ac55e788288b1947191178a2b8a066237df3a4",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193624,7 +193681,7 @@
       "MEWxVx3CzzI": {
         "title": "تاج: شکایت پرسپولیس از AFC فی‌النفسه اشتباه نبود",
         "published_at": "2026-12-21T11:08:44Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "702f8b92365ecb10b71464e2719dfb18eaecf04733ac483846884d99851e1750",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193637,7 +193694,7 @@
       "LvxOwdh8puE": {
         "title": "آخرین وضعیت بازگشت میزبانی‌ها به فوتبال ایران از زبان رییس فدراسیون فوتبال",
         "published_at": "2026-12-21T11:08:36Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "90505857a945d1a9c957622cc3e260d6e8dbd97a432ee5e6e87c790db67e8ea8",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193648,7 +193705,7 @@
       "JEppRLPaE98": {
         "title": "نظر مهدی تاج با دیدن عکس پیشکسوتان و اسطوره های فوتبال ایران",
         "published_at": "2026-12-21T11:49:30Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ab07f6f7ef335ac287d9c81ff1970ce1ab93ea6cae05534bb3f12fa8c6a5ebb2",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193659,7 +193716,7 @@
       "zMUiaoXvVPs": {
         "title": "احمدی، مدیرعامل بانک شهر: پرسپولیس را برای مالکیت به استقلال ترجیح دادم",
         "published_at": "2026-12-21T13:42:01Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "48515024a00fa9e744d39130e4ec3dd5363787743d2ae264bcf30a55285f4a63",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193672,7 +193729,7 @@
       "Kg_wBSbekzE": {
         "title": "زاکانی شهردار تهران: سه ورزشگاه و مجموعه ورزشی بزرگ برای تهران خواهیم ساخت",
         "published_at": "2026-12-21T13:41:45Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "979978c9e1757e0d98e102ffe8366c1db053ccf0399b0b9e491f73772ccb93f6",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193683,7 +193740,7 @@
       "-vUg7zD8x_A": {
         "title": "علیرضا دبیر: مگر آدم کشتم که یک سال محرومم کردند",
         "published_at": "2026-12-21T13:41:26Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7ae74875299c82ecb0f399ee27493aa8aa19a3320f5fa0dc8acafef428072f1e",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193694,7 +193751,7 @@
       "Lucl4NfXRRw": {
         "title": "احمدی، مدیرعامل بانک شهر: قرار است برای پرسپولیس ورزشگاه بسازیم",
         "published_at": "2026-12-21T13:40:45Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "da3f547c893f72dc5da6cdabcc943165e530fda7e41b9f45a08b1e63d2f0c4e0",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193707,7 +193764,7 @@
       "EYSgXjbQaes": {
         "title": "احمدی، مدیرعامل بانک شهر: تارتار به بازیکنان داخلی اعتقاد بیشتری دارد",
         "published_at": "2026-12-21T13:40:29Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a59c17d3910ad5d90df0726b0c8881b841fd81408b25e633bffd50247df9c483",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193718,7 +193775,7 @@
       "YNkAuIxKLZY": {
         "title": "بازی مس شهربابک و شمس‌آذر قزوین از زاویه دوربین باشگاه مس شهربابک",
         "published_at": "2026-12-21T15:03:06Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "13f116d7dd5776fb406054f339d6266b0207cd6ee463a67da89aa1913e632b51",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193729,7 +193786,7 @@
       "120XXxaj-Uc": {
         "title": "احمدی: با تاج حرف زدم و قول داد مشکل مجوز حرفه ای پرسپولیس حل شود",
         "published_at": "2026-12-21T14:57:58Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "38f070fc6899728f7fca7099296a440b7de102471d69ed6bc5065078a30d94b8",
         "checked_day": "2026-12-22",
         "invalid_attempts": 2,
@@ -193742,7 +193799,7 @@
       "K5ecG3S0uJs": {
         "title": "احمدی: به‌جز بیفوما، خارجی‌های پرسپولیس خوب عمل نکردند",
         "published_at": "2026-12-21T19:11:02Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "301368eae0f14e1f9ab32389dc05d3bb99347bd5b9040c1ecfd55e8c04a3bfc8",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193755,7 +193812,7 @@
       "0KJ5XB67AxE": {
         "title": "مدیرعامل بانک شهر به‌خاطر برنامه عروسکی باشگاه پرسپولیس و حواشی آن عذرخواهی کرد!",
         "published_at": "2026-12-21T19:31:55Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "155f723dd8719c7b252f854eee1ae1aecb27c84193d2eb4ea24f5aa655014af0",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193768,7 +193825,7 @@
       "a8J7g5GJU0U": {
         "title": "ادعای مدیر عامل بانک شهر درباره پرداخت ۲۷۰ هزار دلار به بیفوما",
         "published_at": "2026-12-21T20:22:30Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a5c08e1ce88fde954323e9b39a0084ece34779172b9192d7beeca547c7a7bc4c",
         "checked_day": "2026-12-21",
         "classification": {
@@ -193779,7 +193836,7 @@
       "_0Zda04otP4": {
         "title": "نظر هواداران استقلال درباره تاکتیک مهدی رجب‌زاده پس از بازی استقلال و فجر",
         "published_at": "2026-12-21T21:03:12Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "348f4423e6d06f8e93cb764852a17beaa56f57da72e0d419d74aca84a63522b5",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193792,7 +193849,7 @@
       "qr9PeimaYds": {
         "title": "واکنش مهدی رجب‌زاده به صحبت‌های خداداد عزیزی درباره فحاشی",
         "published_at": "2026-12-21T21:03:00Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "f512b13775e37859165514fe9d477d4c6ced447400eab30b53a39cf720d36d92",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193803,15 +193860,20 @@
       "60zMj1qPfeE": {
         "title": "مهدی رجب زاده: قرار بود به استقلال بروم اما نشد",
         "published_at": "2026-12-21T21:02:43Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "4a053da6be7e9ec273ade7985c6dd3bc7effca00f3dbaaea1f6a39ec2a57acab",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "iyYof5fLtbU": {
         "title": "روایت باشگاه نساجی از دیدار دوستانه و درون تیمی",
         "published_at": "2026-12-21T22:03:13Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "39590cb8ede323ea14c53a909c02a5be6f3ef5fa0618f40159089663c42c2490",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193824,15 +193886,18 @@
       "GMpSJiUtU2Y": {
         "title": "اوزجان بیزاتی: فجر همان تیمی است که پرسپولیس را در تهران شکست داده بود",
         "published_at": "2026-12-21T23:31:58Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "da6c02ffe58d1e6739697cbf5b13c7e52f1c4b72b82a0df2807148738522d3eb",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "C7_6ZmZ-BlQ": {
         "title": "تقابل‌های افشین قطبی با استقلال",
         "published_at": "2026-12-22T09:24:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d02ccc8dfd30b2dfa33a68ab39d37af7d095396da0fe2adb0146257dfc70b6af",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193845,7 +193910,7 @@
       "-eYFCBf1nvk": {
         "title": "۵ خاطره تلخ استقلال در انزلی",
         "published_at": "2026-12-22T13:44:33Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a32399ec757b511b24e5cba062ce5f8faf1879bf41e1c14556d50ec38824eec0",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193858,15 +193923,20 @@
       "Jih8NiQ_HyE": {
         "title": "بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند | پُشتِ خَط",
         "published_at": "2026-12-22T14:22:38Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3623e70879a7f70aba873b6586da11b9833f6731e112e9fd82c7dbdac328d005",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "L2IWDIQWA6A": {
         "title": "یاغی نقل‌وانتقالات تا در آستانه جدایی از پرسپولیس؟",
         "published_at": "2026-12-22T14:39:22Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "91db51dfe8ce1fac42219c8e4fc0ac07d3a09c836148c34e6999f27f27253d7c",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193879,15 +193949,18 @@
       "HACX9JS6Ps4": {
         "title": "نشست خبری صفایی سرمربی فرد البرز پس از شکست مقابل سایپا",
         "published_at": "2026-12-22T14:37:41Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "9c50c5e729cfec06f1d012d88c1d99fa55ecbb509010e39ca0cae83c7a8278d5",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "V4-Td8Yj9sY": {
         "title": "علیرضا دبیر: اگر بخواهید، می‌توانید از رونالدو و مسی هم بهتر باشید",
         "published_at": "2026-12-22T15:03:12Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "180ad6d304483be24abedd6f9fff54a5f8d7db49360a63031f6f5aed328ec277",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193898,7 +193971,7 @@
       "O1g2KA3h36o": {
         "title": "دبیر: ورود آقای خسروی‌وفا بهترین تصمیم برای ورزش بود",
         "published_at": "2026-12-22T14:43:59Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7e78fdea3d370e228e00a19f1b89b58f1173868b6041b5226d541af68558c161",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193909,7 +193982,7 @@
       "1NH2LVmh5do": {
         "title": "نشست خبری افشین قطبی سرمربی ملوان قبل از بازی با استقلال",
         "published_at": "2026-12-22T16:13:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7ce19b3d101430632599c6f3a2da06ec057beb2dc1f85607b05c7fa6b06fc46d",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193922,7 +193995,7 @@
       "BJZr85yJ9aM": {
         "title": "مناف هاشمی در حاشیه مراسم همدلانه شهدای ورزشکار در خانه موسیقی",
         "published_at": "2026-12-22T16:16:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3cea242266b061a50d5f45a696503e8d57af62951342761a2b5dbb2f0ba839c5",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193933,7 +194006,7 @@
       "2Tld2JjsEBU": {
         "title": "تمرینات تیم ملوان پیش از تقابل با استقلال",
         "published_at": "2026-12-22T17:40:24Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c4527588134cff099bbe4d149f9e95f2d765abb0ef473fad1f05f0d95e833061",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193946,7 +194019,7 @@
       "ZiOkRYFxgSY": {
         "title": "مرتضی فنونی‌زاده، پیشکسوت پرسپولیس",
         "published_at": "2026-12-22T17:40:19Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d31b0d04ac1e1ed885bcd01c3a4ca0878ab020013630d7a61f2496b51db0bc6c",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193959,15 +194032,20 @@
       "LA7DwTGHBSQ": {
         "title": "قطبی: استقلال یکی از بهترین‌های آسیا و بهترین تیم ایران است",
         "published_at": "2026-12-22T17:39:55Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ccf9925b1956917564bc5422226a34271d8487556bddc50511dc1d30dd230a0d",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "wYQ2RwgUHzg": {
         "title": "مرتضی فنونی‌زاده، پیشکسوت پرسپولیس",
         "published_at": "2026-12-22T17:40:56Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "1848604c8c4739bd1363a3efcdb7459594beb985162e568d081b3b74dea073b5",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193980,7 +194058,7 @@
       "VNdLDI0LOP8": {
         "title": "نشست خبری مهاجری سرمربی پارس جنوبی جم پس از برد مقابل مس کرمان",
         "published_at": "2026-12-22T17:38:16Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "db8275ee4914293d5fbcd1605c79d13ac87b2ca0985e282f12498008e571bc8e",
         "checked_day": "2026-12-22",
         "classification": {
@@ -193993,49 +194071,78 @@
       "krMGhiUV6Xg": {
         "title": "تمرینات تیم چادرملو اردکان پیش از تقابل با پرسپولیس",
         "published_at": "2026-12-22T17:51:15Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7d67fcddffcc44d530b0a8670ae0086e4d55ebe2819024fd115e0e9a47322f04",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "DbMPKVf3P7o": {
         "title": "امیرحسین صادقی: نگران نقل‌وانتقالات استقلال هستم",
         "published_at": "2026-12-22T17:50:52Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d1a83170b75690d73eb76a41bab8e5b6eb370d2e30edd404202f3b46319cb645",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "HZ_ph_Ircck": {
         "title": "ماجدی: فوتبال تهران پویاست و بازیکنان زیادی به تیم‌های ملی معرفی کرده‌ایم",
         "published_at": "2026-12-22T18:06:14Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "65587ac687a4f8665867a2e4240b848b12ce8696b52f09cc2ce509622a0f0cd6",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "95U6jPMnVI0": {
         "title": "صحبتهای امیرحسین صادقی درباره استقلال و جذب سردار آزمون",
         "published_at": "2026-12-22T18:41:27Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d3a62cf53afd32542949e534cb48a5b12e807ac3a581202adfcf229e80f8458c",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "eG6vEcTuAJ0": {
         "title": "صحبتهای فنونی زاده درباره تارتار و بازیکنان خارجی و نقل و انتقالات",
         "published_at": "2026-12-22T19:07:24Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "54762ea11d28a2a3f508037d281545ff6df7393128878fd614fa3e192fe3d23b",
-        "checked_day": "2026-12-22",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "NwTetz4ouUQ": {
+        "title": "علی نبی زاده بازیکن پارس جنوبی: مس کرمان را خوب آنالیز کرده بودیم",
+        "published_at": "2026-12-22T20:16:16Z",
+        "generation": 4,
+        "signature": "9e1a746c692f1e0d9d49f30c725c56bd846707d35e182a0d7cc98a1df1fc987e",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
-      "generation": 3,
+      "generation": 4,
       "last_complete": "2026-12-16",
-      "cursor": null,
-      "complete": true
+      "cursor": "EAAaBlBUOkNESQ"
     },
     "archive_evidence": {
       "day": "2026-12-22",
@@ -194212,7 +194319,9 @@
         "L2IWDIQWA6A": true,
         "ZiOkRYFxgSY": true,
         "2Tld2JjsEBU": true,
-        "wYQ2RwgUHzg": true
+        "wYQ2RwgUHzg": true,
+        "GMpSJiUtU2Y": true,
+        "krMGhiUV6Xg": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
