@@ -1691,15 +1691,30 @@
       "discovery_timestamp": 1797926502.9702494,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
-      "download_failures": 3,
+      "originals_decision": "approved",
       "source_website_title": "۵ خاطره تلخ استقلال در انزلی",
       "source_website_description": "",
       "source_website_og_description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,ملوان بندرانزلی,لیگ برتر ایران,فوتبالی آیتم",
       "long_review_attempt_at": 1797939166.9335394,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 544.44,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T07:33:04+00:00",
+        "duration_seconds": 544.44,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084064,
@@ -108158,7 +108173,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T13:40:25.411630+00:00",
+    "finished_at": "2026-12-22T17:13:07.372095+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -108179,6 +108194,24 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 1,
+      "waiting_by_reason": {
+        "telegram_rejected": 296,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 555,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797895901.317549,
@@ -145439,15 +145472,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 77,
+      "read": 83,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -145459,14 +145492,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 77,
+      "read_units": 83,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVFYZE9WRVV5VDBSWk1rMXFZM05OVkdNMVRucGpORTFFUVRGTlZGazBUbXBaZVU1NWQybFdWMlEyVkVkc1ZtTnRiek5XYTBZMFlqSmFSMlZXVGxSVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RXRldWbmxoYW1SWFVWaG9kbHByV2pWVk1VNUxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1cVVURlBWRlV4VFVSRmVrMVVRWE5OVkdNMVRucFpNazVFVlRWT1ZGVjNUVlJOZUUxRGQybFdWMlF6VkVaWk5XTldWbTFZTURsVll6SlNNMW96VlRKVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1RWWnFiSGhXVjFwbVZERlNlbHBJWkc1a1ZGcFRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -145855,7 +145888,9 @@
       "discovery_timestamp": 1797946825.1035361,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -182873,7 +182908,7 @@
         "result": "رد شد."
       },
       "footballi:1084013": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "a803617b4f9007fd3906555972dbd70e",
         "generation": 1,
@@ -182889,7 +182924,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084065": {
         "status": "rejected",
@@ -182979,18 +183016,21 @@
         "generation": 1,
         "sha256": "eab21fd0179ecd8b43f76a5fd8bb0d977e62960dd03fcba49f762d73917fc7a5",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nعلیرضا دبیر: عاشق محرمی و ناصر حجازی بودم\nhttps://footballi.net/video/1084069/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%B9%D8%A7%D8%B4%D9%82-%D9%85%D8%AD%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D8%A7%D8%B5%D8%B1-%D8%AD%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A8%D9%88%D8%AF%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 299 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nعلیرضا دبیر: عاشق محرمی و ناصر حجازی بودم\nhttps://footballi.net/video/1084069/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%B9%D8%A7%D8%B4%D9%82-%D9%85%D8%AD%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D8%A7%D8%B5%D8%B1-%D8%AD%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A8%D9%88%D8%AF%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 299 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2935
       }
     },
     "updated_at": 1797946774.6029518,
     "keyboard_codes": [
-      "A5682085A966",
-      "4B064257D792",
-      "A803617B4F90"
+      "9FFA69EA1021",
+      "FC4A0C5B00D2",
+      "26211B18CC83",
+      "DF97913D49C7",
+      "400F3076E7B2"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 5,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
