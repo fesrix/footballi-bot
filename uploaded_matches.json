@@ -1695,12 +1695,26 @@
       "discovery_timestamp": 1797946822.5677025,
       "attempt_count": 4,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1797949405.1776896
+      "verified_is_short": false,
+      "duration_seconds": 298.899,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T13:33:42+00:00",
+        "duration_seconds": 298.899,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084072,
@@ -108300,18 +108314,12 @@
       "title_experiment": false,
       "learning_revision": "4ea6c118aa6ba3c6",
       "topic": "استقلال",
-      "source_title": "پشت خط/ بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند",
-      "pending_static": {
-        "keys": [
-          "POSHTE_KHAT"
-        ],
-        "attempts": 0
-      }
+      "source_title": "پشت خط/ بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند"
     }
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T14:29:26.223352+00:00",
+    "finished_at": "2026-12-22T18:04:21.361772+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -108334,6 +108342,24 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 298,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 556,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 2,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797895901.317549,
@@ -145621,20 +145647,44 @@
         "reviewed_at": 1797948508,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwnEjqCsN0q49Krh1l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7d869e4354aa02e029d5a5b80280ad1e812a327f7a37985de04556cbd05d8d36",
+        "reviewed_at": 1797950079,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzwLo0yGd-OgzuTjch4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "195cfa4ced9f6a1c5ec79bb8302c5f679cba0ab787bd01e4acecf08bc26de6fb",
+        "reviewed_at": 1797950079,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwUYcyaqxg3doxsBuN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b8cb8d51ea4fa24e4c65dc051a28db70921b3d2bb10c006afb4d4a0e3481fa01",
+        "reviewed_at": 1797950079,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 91,
+      "read": 99,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -145646,14 +145696,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 91,
+      "read_units": 99,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTUU1VVFYbE9lbU40VG1wak0wMTZhM05OVkdNMVRucFJNVTFFU1ROT2VrVXlUbnBqZWs5VGQybFdWMlEwVXpJNVJHSkViRmhOYldoVFpWUkpkR1JZYUhwalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RHSXdUbk5QVm1ONVlVWktOVTFwTVRGbFNFNTNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5RVNUVk5hazB6VFVSTk1FNVVRWE5OVkdNMVRucEZORTFxYTNsTmVtTjNUWHBSTVUxRGQybFdWMlF6VjJ3NU5rMUdXa1JqVjFaeVZqTk9XRTlYVWxwV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1lWZ3piM2RXYTA1NFdsZDBXR014WXpWYVJteFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -145701,8 +145751,8 @@
             "conversation.model_delete": 1,
             "other.removed": 1,
             "conversation.model_no_reply_needed": 10,
-            "conversation.model_banter_keep": 14,
-            "conversation.model_criticism_keep": 25,
+            "conversation.model_banter_keep": 15,
+            "conversation.model_criticism_keep": 27,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
@@ -183239,7 +183289,7 @@
         "video_id": "Jih8NiQ_HyE"
       },
       "footballi:1084073": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "400f3076e7b2e1f808c45b66d57fdfdd",
         "generation": 1,
@@ -183255,7 +183305,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhPyQSaNDWD": {
         "status": "rejected",
@@ -183336,14 +183388,18 @@
         "generation": 1,
         "sha256": "20825f92cf3867b626fd7498ef179f35f2f0f1842d30fd542cad5077ef98349b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nیاغی نقل‌وانتقالات تا در آستانه جدایی از پرسپولیس؟\nhttps://www.instagram.com/p/DhQMS1NtO2_/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797947205.0\nشورت | 100 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nیاغی نقل‌وانتقالات تا در آستانه جدایی از پرسپولیس؟\nhttps://www.instagram.com/p/DhQMS1NtO2_/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797947205.0\nشورت | 100 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2952
       }
     },
     "updated_at": 1797948057.7035756,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "7E699279AC4E",
+      "7A312DCC99BB"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -185431,7 +185487,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 11
+      "classified_attempts": 12
     },
     "weekly": {
       "since": "2026-12-21",
@@ -185441,9 +185497,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-22",
-      "status": "ready",
-      "scanned": 505,
-      "unclassified": 2,
+      "status": "invalid_classifications",
+      "scanned": 506,
+      "unclassified": 3,
       "ambiguous": 84,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -191850,6 +191906,14 @@
           ],
           "topic": "other"
         }
+      },
+      "Jih8NiQ_HyE": {
+        "title": "پُشتِ خَط | بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند",
+        "published_at": "2026-12-22T14:22:38Z",
+        "generation": 3,
+        "signature": "3623e70879a7f70aba873b6586da11b9833f6731e112e9fd82c7dbdac328d005",
+        "checked_day": "2026-12-22",
+        "invalid_attempts": 1
       }
     },
     "scan": {
