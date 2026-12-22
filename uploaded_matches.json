@@ -1561,7 +1561,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 359,
+      "attempt_count": 360,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1632,7 +1632,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 234,
+      "attempt_count": 235,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -4343,6 +4343,7 @@
     "oz6WWGbeOag": [
       "ESTEGHLAL",
       "FAJR_SEPASI",
+      "FANS_STADIUM",
       "INTERVIEW"
     ],
     "n1vVU2Nxzro": [
@@ -4484,6 +4485,7 @@
       "SHORTS"
     ],
     "_p5059_ukqk": [
+      "FANS_STADIUM",
       "INTERVIEW",
       "PERSEPOLIS",
       "SHORTS"
@@ -4621,6 +4623,7 @@
     ],
     "_0Zda04otP4": [
       "ESTEGHLAL",
+      "FANS_STADIUM",
       "SHORTS"
     ],
     "iyYof5fLtbU": [
@@ -4665,7 +4668,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1083999,
+  "max_seen_video_id": 1084000,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -105109,11 +105112,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T08:31:42.863051+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-22T09:03:53.099499+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -105137,7 +105142,7 @@
       "waiting_by_reason": {
         "telegram_rejected": 290,
         "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 539,
+        "quality_or_format_rejected": 540,
         "missing_audio": 7
       }
     },
@@ -142133,20 +142138,28 @@
         "reviewed_at": 1797912116,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxsvQxVxG5W3iKwrBd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "05788315331b7a07a581988820d5876f92d94c31878aed0894b6a8ccfd7a388b",
+        "reviewed_at": 1797917642,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-21",
-      "read": 449,
+      "read": 457,
       "write": 400,
       "moderation_write": 200
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -142158,14 +142171,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 449,
+      "read_units": 457,
       "write_units": 400,
       "moderation_write_units": 200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVFYcE9SRkUxVFZSUmVrMVVUWE5OVkdNMVRtcFJlRTFFVFRCT1JHdDRUa1JOZUUxNWQybFdWMlExWWxSR1NGZEZTalphVlZJd1pERnNSbFV4UlRKYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RFMVZaRmxSYm5Cc1VraFNNMWRWVmxSVlZGcHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA1cVl6Uk9SR00xVGxSak5VNXFSWE5OVkdNMVRsUmpNazU2WnpCT2Vtc3hUbnByTWsxVGQybFdWMlExWWpOU1ZtRXlVa2xYUnpWRFpHNXNTbHA2V201TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RtUkdWbkphUldoWlltdEtNbVZWYkc1T2JXTjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -142214,7 +142227,7 @@
             "other.removed": 1,
             "conversation.model_no_reply_needed": 3,
             "conversation.model_banter_keep": 6,
-            "conversation.model_criticism_keep": 11,
+            "conversation.model_criticism_keep": 12,
             "nested.model_banter_keep": 1,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
@@ -142226,6 +142239,7 @@
   },
   "last_successful_run_slot": 998842,
   "footballi_recent_publications": {
+    "1084000": 1797917473.251116,
     "1083999": 1797892267.443128,
     "1083997": 1797892267.443128,
     "1083996": 1797892267.443128,
@@ -142324,8 +142338,7 @@
     "1083755": 1797791491.1729958,
     "1083754": 1797791491.1729958,
     "1083753": 1797791491.1729958,
-    "1083752": 1797791491.1729958,
-    "1083751": 1797791491.1729958
+    "1083752": 1797791491.1729958
   },
   "live_fixtures": {
     "fixtures": [
@@ -142337,7 +142350,7 @@
         "kickoff_at": "2026-12-22T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T08:31:10.183220+03:30",
+        "fetched_at": "2026-12-22T09:00:52.693352+03:30",
         "parser_version": 1
       },
       {
@@ -142348,16 +142361,45 @@
         "kickoff_at": "2026-12-22T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T08:31:10.183220+03:30",
+        "fetched_at": "2026-12-22T09:00:52.693352+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-22T08:31:10.183220+03:30",
+    "fetched_at": "2026-12-22T09:00:52.693352+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084000,
+      "published_at": 1797916479.0,
+      "discovered_at": 1797917473.5092566,
+      "url": "https://footballi.net/video/1084000/%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "title": "تبریک شب یلدا توسط بازیکنان تراکتور",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | جالب و سرگرمی,تراکتور,دانیال اسماعیلی‌فر,امیرحسین حسین‌زاده,مهدی هاشم‌نژاد",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-3a9d9307-4b56-4f77-8033-247f628d467f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ijpSLq36RSns4IHjqzdo4SMKzy2Xjj5VgKsNJEDD.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084000/%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%D8%B4%D8%A8-%DB%8C%D9%84%D8%AF%D8%A7-%D8%AA%D9%88%D8%B3%D8%B7-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "source_published_at": 1797916479.0,
+      "source_first_seen_at": 1797917473.251116,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797917473.5094066,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1083996,
       "published_at": 1797890415.0,
@@ -142503,8 +142545,8 @@
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "download_failures": 7,
-      "next_media_attempt": 1797915791.4388041,
+      "download_failures": 8,
+      "next_media_attempt": 1797924784.9355602,
       "source_website_title": "از طارمی تا آزمون؛ اخبار نقل و انتقالاتی مهم میثاقی برای استقلال و پرسپولیس",
       "source_website_description": "از طارمی و نوراللهی تا سردار آزمون؛ اخبار نقل و انتقالاتی مهم میثاقی برای استقلال و پرسپولیس",
       "source_website_og_description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | پرسپولیس,استقلال,سردار آزمون,مهدی طارمی,احمد نوراللهی,محمدحسین میثاقی",
