@@ -20,8 +20,7 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
                     self.assertTrue(ok)
                     snippet=insert.call_args.kwargs["body"]["snippet"]
                     topic = "آیا تیم نمونه در رقابت حاضر می‌شود؟"
-                    self.assertEqual(snippet["title"], topic + " | " + BRAND if route == "trusted_show"
-                                     else BRAND + " | " + topic)
+                    self.assertEqual(snippet["title"], topic + " | " + BRAND)
                     self.assertTrue(snippet["description"].startswith("در برنامه پشت خط فوتبالی درباره وضعیت تیم نمونه توضیح داده شد."))
                     self.assertLessEqual(len(snippet["title"]),100)
                     if card:
@@ -173,3 +172,41 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
                                               route="trusted_show", programme=programme)
             self.assertTrue(ok)
             self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], title)
+
+    def test_exact_page_identity_and_source_title_control_the_reorder(self):
+        topic = "مهمان: هنوز برای فصل بعد تصمیمی نگرفته‌ام"
+        body = "در برنامه پشت خط درباره تصمیم مهمان برای فصل بعد صحبت کردیم."
+        for route in ("telegram_review", "manual_link", ""):
+            for source in ("پشت‌خط/" + topic, topic + "/پشت خط", BRAND + " | " + topic + " | پشت خط"):
+                with self.subTest(route=route, source=source):
+                    ok, insert, _, _, verify, _ = editorial_upload(
+                        "عنوان دیگر در صف", body, route=route,
+                        website_fields={"source_website_title": source})
+                    self.assertTrue(ok)
+                    snippet = insert.call_args.kwargs["body"]["snippet"]
+                    self.assertEqual(snippet["title"], topic + " | " + BRAND)
+                    self.assertEqual(snippet["description"].splitlines()[0], body.replace("پشت خط", "پشت خط فوتبالی"))
+                    if route:
+                        self.assertEqual(verify.call_args.args[2]["title"], snippet["title"])
+
+    def test_unverified_page_and_non_episode_mentions_do_not_move(self):
+        for source, exact, expected in (
+            (TITLE, False, BRAND + " | آیا تیم نمونه در رقابت حاضر می‌شود؟"),
+            ("پشت خط/ ویدیوی فوتبالی", True, BRAND + " | ویدیوی فوتبالی"),
+            ("گفت‌وگو درباره برنامه پشت خط", True, "گفت‌وگو درباره برنامه " + BRAND),
+            ("ویدیوکست فوتبالی | بحث درباره فوتبال / پشت خط", True,
+             "ویدیوکست فوتبالی | بحث درباره فوتبال / " + BRAND),
+        ):
+            with self.subTest(source=source):
+                ok, insert, *_ = editorial_upload(source, "گفت‌وگوی این هفته درباره تیم نمونه بود.",
+                                                   exact=exact, route="manual_link")
+                self.assertTrue(ok)
+                self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], expected)
+
+    def test_reviewed_episode_still_requires_the_approved_bytes(self):
+        for route in ("telegram_review", "manual_link"):
+            ok, insert, _, _, verify, _ = editorial_upload(
+                TITLE, "در برنامه پشت خط مربی درباره مسابقه توضیح داد.", route=route, changed_file=True)
+            self.assertFalse(ok)
+            self.assertTrue(verify.call_args.args[2]["title"].endswith(" | " + BRAND))
+            insert.assert_not_called()
