@@ -28,7 +28,7 @@ concurrency:
 jobs:
   recover:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 13
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,7 +38,7 @@ jobs:
           python-version: '3.12'
       - run: pip install --quiet --disable-pip-version-check -r requirements.txt 'yt-dlp==2026.10.26'
       - name: Prepare FFmpeg and FFprobe
-        timeout-minutes: 4
+        timeout-minutes: 9
         run: bash scripts/setup-ffmpeg.sh
       - run: python -m unittest discover -s tests -p test_short_audio.py
       - name: Verify and rebuild original sound
