@@ -108495,11 +108495,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T16:01:41.687784+00:00",
+    "finished_at": "2026-12-22T19:35:24.096070+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -108516,6 +108518,24 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 299,
+        "editorial_approval_missing": 19,
+        "quality_or_format_rejected": 559,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 5,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797950340.751478,
@@ -145889,12 +145909,36 @@
         "reply_id": "Ugz-c5fWqqSCp5Q_kkl4AaABAg.Aeis0pXnBtCAeitmTz7Z6z",
         "video": "Jih8NiQ_HyE",
         "reply_basis": "conversation"
+      },
+      "Ugx89ukKrs3OQo23DHx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "6bba6156e8510defb0b47b213bf98068d00b227420406f81e5b7df774e221593",
+        "reviewed_at": 1797955532,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw51tfrqB61fB5LXcZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "981b2557f5d3d912f8a3ce46ed3a5f330b0e3533276b21841691ead156159071",
+        "reviewed_at": 1797955532,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzGkhl5Z2fdHBVDOkt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9bb9d1ac4066e85eb562d4d9c59a8e06a63e02dda3f0076c10157b12b1275490",
+        "reviewed_at": 1797955533,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 127,
+      "read": 137,
       "write": 100,
       "moderation_write": 0
     },
@@ -145902,8 +145946,8 @@
       "discovered": 3,
       "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
-      "replied": 1,
+      "reviewed_no_reply": 3,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -145914,14 +145958,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 127,
+      "read_units": 137,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1RVVUUk5hbXQ2VG1wSk5FMXFWWE5OVkdNMVRtcG5NRTVFWjNsUFZFMHlUV3BuZVU1VGQybFdWMlExVWtSa1QwMVZjM2RTV0dOMFZVaHNiR0pWV2pOUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JVNHdOSGhUZWtKR1pIa3hVV1ZYVm5SU2JtUkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1cVJYcE5ha1V6VFZSWmQwOUVWWE5OVkdNMVRtcGpNazFVVFhsTlZHTjRUbXBCTkU1VGQybFdWMlExV0RKS1JVMXJNSFJVYTFwTVkycE9jRlpIVVRGbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1psbHJVWGxVVXpGUFVtdDBlVTB5YkZWYVJGWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -145963,18 +146007,18 @@
             "tactics.insufficient_reply_quality": 1
           },
           "2026-12-22": {
-            "conversation.model_reply": 8,
+            "conversation.model_reply": 9,
             "conversation.draft_risk": 1,
-            "conversation.insufficient_reply_quality": 4,
+            "conversation.insufficient_reply_quality": 5,
             "conversation.model_delete": 1,
             "other.removed": 1,
             "conversation.model_no_reply_needed": 12,
             "conversation.model_banter_keep": 17,
-            "conversation.model_criticism_keep": 30,
+            "conversation.model_criticism_keep": 32,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
-            "conversation.draft_anchor_mismatch": 2,
+            "conversation.draft_anchor_mismatch": 3,
             "conversation.ready": 4,
             "conversation.sent": 4,
             "result.model_banter_keep": 1,
@@ -146172,7 +146216,9 @@
       "discovery_timestamp": 1797955301.6877596,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1797956719.633637
     },
     {
       "video_id": 1084102,
@@ -146549,7 +146595,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797949692.4754007
+      "next_media_attempt": 1797957217.2340856,
+      "long_review_attempt_at": 1797955537.2340853
     },
     {
       "video_id": 1084044,
@@ -183920,14 +183967,17 @@
         "generation": 1,
         "sha256": "13b5d77e5c533c97755269c6ac6ce09c7af6e0fec2be2ed1fd594b943b30f281",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nنشست خبری افشین قطبی سرمربی ملوان قبل از بازی با استقلال\nhttps://footballi.net/video/1084110/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797953642.0\nویدیوی اصلی | 201 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nنشست خبری افشین قطبی سرمربی ملوان قبل از بازی با استقلال\nhttps://footballi.net/video/1084110/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797953642.0\nویدیوی اصلی | 201 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2963
       }
     },
     "updated_at": 1797951667.1512911,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "ECAD0877114C"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
