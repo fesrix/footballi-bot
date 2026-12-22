@@ -1613,7 +1613,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 410,
+      "attempt_count": 411,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1684,7 +1684,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 285,
+      "attempt_count": 286,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1739,7 +1739,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 34,
+      "attempt_count": 35,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1761,6 +1761,38 @@
           "outcome": "pending"
         }
       }
+    },
+    {
+      "video_id": 1084129,
+      "published_at": 1797961502.0,
+      "discovered_at": 1797961825.2048779,
+      "url": "https://footballi.net/video/1084129/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%B4%D9%88%D8%AF",
+      "title": "قربانی: تراکتور می تواند قهرمان نیم فصل شود",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | جواد نکونام,تراکتور,پیروز قربانی,آلومینیوم اراک,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-70021c7f-a960-43c8-845a-3fb4e7249512.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/obLGlw6LCFgt6azNU6he6ATKpW92Z6PKjSllup2g.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084129/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1797961502.0,
+      "source_first_seen_at": 1797961824.782617,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797961825.2050388,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "download_failures": 1,
+      "long_review_attempt_at": 1797978786.311644,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1
     }
   ],
   "organized_playlist_vids": [
@@ -4876,7 +4908,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084165,
+  "max_seen_video_id": 1084168,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -109628,13 +109660,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T02:32:26.208817+03:30",
+    "finished_at": "2026-12-22T23:12:49.595828+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -109651,24 +109681,6 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 302,
-        "editorial_approval_missing": 19,
-        "quality_or_format_rejected": 564,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 3,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797974264.355711,
@@ -147635,6 +147647,7 @@
   },
   "last_successful_run_slot": 998878,
   "footballi_recent_publications": {
+    "1084168": 1797981169.3471742,
     "1084165": 1797980515.806108,
     "1084162": 1797978736.960006,
     "1084161": 1797978736.960006,
@@ -147733,8 +147746,7 @@
     "1083953": 1797874285.290106,
     "1083951": 1797872494.3009524,
     "1083944": 1797870690.327651,
-    "1083943": 1797868878.6919322,
-    "1083942": 1797868878.6919322
+    "1083943": 1797868878.6919322
   },
   "live_fixtures": {
     "fixtures": [
@@ -147746,7 +147758,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147757,7 +147769,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147768,7 +147780,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147779,7 +147791,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147790,7 +147802,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147801,7 +147813,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147812,7 +147824,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147823,7 +147835,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       },
       {
@@ -147834,16 +147846,43 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+        "fetched_at": "2026-12-23T02:42:11.838695+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T02:31:25.760904+03:30",
+    "fetched_at": "2026-12-23T02:42:11.838695+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084168,
+      "published_at": 1797981121.0,
+      "discovered_at": 1797981169.5956144,
+      "url": "https://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "title": "گفت و گو با رئیس هیات فوتبال شمالغرب استان تهران",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,فدراسیون فوتبال,هیات فوتبال تهران,فوتبالی,گزارش روز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-fafd5623-caf3-4d8c-bd49-74b4312a4b7e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/szpJrgqtp2Z6HNnSUgopv7UV8DsAMBeka8aouidI.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "source_published_at": 1797981121.0,
+      "source_first_seen_at": 1797981169.3471742,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797981169.5958095,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084165,
       "published_at": 1797978765.0,
@@ -147898,7 +147937,7 @@
       "discovery_timestamp": 1797978737.682153,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1084160,
@@ -147925,7 +147964,7 @@
       "discovery_timestamp": 1797978737.9331536,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1084159,
@@ -148215,35 +148254,6 @@
       "download_failures": 2,
       "next_media_attempt": 1797982968.434059,
       "long_review_attempt_at": 1797980564.6029344
-    },
-    {
-      "video_id": 1084129,
-      "published_at": 1797961502.0,
-      "discovered_at": 1797961825.2048779,
-      "url": "https://footballi.net/video/1084129/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%B4%D9%88%D8%AF",
-      "title": "قربانی: تراکتور می تواند قهرمان نیم فصل شود",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | جواد نکونام,تراکتور,پیروز قربانی,آلومینیوم اراک,لیگ برتر ایران",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-70021c7f-a960-43c8-845a-3fb4e7249512.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/obLGlw6LCFgt6azNU6he6ATKpW92Z6PKjSllup2g.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084129/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%B4%D9%88%D8%AF",
-      "source_published_at": 1797961502.0,
-      "source_first_seen_at": 1797961824.782617,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797961825.2050388,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "long_review_attempt_at": 1797978786.311644
     },
     {
       "video_id": 1084123,
@@ -186316,8 +186326,7 @@
         "card": "پیشنهاد انتشار\nعلیرضا بیرانوند: من با تراکتور قرارداد دارم و بازیکن این تیم هستم\nhttps://footballi.net/video/1084161/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%85%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D9%85-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A7%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%87%D8%B3%D8%AA%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797977078.0\nویدیوی اصلی | 130 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3062,
         "decided_at": "2026-12-22T23:12:05.553588+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1084160": {
         "status": "rejected",
@@ -186329,8 +186338,7 @@
         "card": "پیشنهاد انتشار\nسوال چالشی پیمان طالبی از بیرانوند؛ پیشکسوت کدام تیم حساب می‌شوی؟\nhttps://footballi.net/video/1084160/%D8%B3%D9%88%D8%A7%D9%84-%DA%86%D8%A7%D9%84%D8%B4%DB%8C-%D9%BE%DB%8C%D9%85%D8%A7%D9%86-%D8%B7%D8%A7%D9%84%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AA%DB%8C%D9%85-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%DB%8C-%D8%B4%D9%88%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797977020.0\nویدیوی اصلی | 160 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3063,
         "decided_at": "2026-12-22T23:12:05.553519+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1084129": {
         "status": "approved",
@@ -186349,8 +186357,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+      },
+      "footballi:1084168": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "5ba602528d4c502c7d1d02f9cfe7b5ee",
+        "generation": 1,
+        "sha256": "c329ff92cd5ae8347f49762fb6c914b3f546effe7cb94fed16a7805f42f400b5",
+        "evidence": "مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+        "card": "پیشنهاد انتشار\nگفت و گو با رئیس هیات فوتبال شمالغرب استان تهران\nhttps://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797981121.0\nویدیوی اصلی | 347 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797981125.5535975,
@@ -186359,11 +186375,7 @@
       "35DD60555571",
       "3A4565279937"
     ],
-    "receipts": {
-      "3067": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "3068": "رد شد.",
-      "3069": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
