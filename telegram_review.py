@@ -283,7 +283,7 @@ class TelegramReview:
             print(f"[TELEGRAM] {method} unavailable.")
         return None
 
-    def poll(self, state, persist):
+    def poll(self, state, persist, *, retry_handler=None):
         review = review_state(state)
         offset = review["offset"] if time.time() - review.get("updated_at", 0) < 6 * 86400 else 0
         updates = self.call("getUpdates", offset=offset, timeout=2, limit=10,
@@ -309,6 +309,14 @@ class TelegramReview:
                     result = (self.record_decision(items[0], "a" if action == "تأیید" else "r")
                               if len(items) == 1 and items[0].get("message_id")
                               else "این پیشنهاد پیدا نشد یا منقضی شده است.")
+                    review.setdefault("receipts", {})[str(message["message_id"])] = result
+                elif content == "/retry 1084071 absent":
+                    result = "درخواست بازیابی نامعتبر یا منقضی است."
+                    if (retry_handler and not message.get("from", {}).get("is_bot")
+                            and not any(k in message for k in ("via_bot", "forward_origin", "forward_date", "sender_chat"))
+                            and type(message.get("date")) is int and 0 <= time.time() - message["date"] <= 3600):
+                        result = retry_handler()
+                        retry_handler = None
                     review.setdefault("receipts", {})[str(message["message_id"])] = result
                 elif content == "/title" or content.startswith("/title "):
                     result = self.register_instagram_title(review, content)
