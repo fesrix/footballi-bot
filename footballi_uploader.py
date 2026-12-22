@@ -69,6 +69,7 @@ import packaging_pilot
 import scrapers
 import originals_policy as originals
 import telegram_review as telegram
+import preinsert_recovery
 from programme_hold import blocked_candidate_programme, programme_hold_enabled
 from learning import build_policy, defer_for_timing, ranking, timestamp, title_choice, topic_for
 
@@ -1479,6 +1480,8 @@ def approved_large_media_retry(item, state):
             or item.get("is_short") or item.get("verified_is_short")):
         return None
     review = state.get("telegram_review", {}).get("items", {}).get(key, {})
+    if preinsert_recovery.deferred(review):
+        return None
     approval = review.get("approval", {})
     digest = str(approval.get("sha256") or "")
     if (review.get("status") != "approved" or review.get("preview")
@@ -1751,6 +1754,8 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         source = telegram.source_id(top)
         review_items = state.get("telegram_review", {}).get("items", {})
         review_item = review_items.get(source)
+        if preinsert_recovery.deferred(review_item):
+            continue
         if review_item and review_item.get("status") in {"published", "upload_uncertain"}:
             continue
         route = telegram.approval_route(state, top)
@@ -3338,7 +3343,8 @@ def main():
     archived_before = len(state["originals_exclusions"])
     reviewer = telegram.TelegramReview.from_env() if strict else None
     if reviewer:
-        reviewer.poll(state, lambda: telegram.checkpoint(state, save_state))
+        reviewer.poll(state, lambda: telegram.checkpoint(state, save_state),
+                      retry_handler=lambda: preinsert_recovery.request(state, get_youtube_client))
         reviewer.flush_receipts(state, min(deadline, time.monotonic() + 32))
     if strict:
         originals.repartition_queue(state, approvals=telegram.approvals_for(state),
