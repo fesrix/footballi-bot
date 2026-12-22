@@ -159,3 +159,65 @@ class InstagramDiscoveryHealthTests(unittest.TestCase):
         self.assertEqual(state["last_apify_check"], 0)
         self.assertTrue(state["instagram_discovery"]["provider_block"])
         self.assertFalse(state["instagram_discovery"]["notice_pending"])
+
+    def test_profile_window_does_not_stop_at_old_or_known_rows(self):
+        def row(n):
+            return dict(ROW, url=f"https://www.instagram.com/reel/FixtureId0{n}/",
+                        videoUrl=f"https://example.invalid/v{n}?signature=secret",
+                        ownerFullName="private name", caption="private caption")
+        state = {"uploaded_urls": [row(2)["url"].replace("/reel/", "/p/")],
+                 "originals_waiting": [row(3)], "originals_exclusions": {"instagram:FixtureId04": "excluded_programme"}}
+        rows = [dict(row(1), timestamp=NOW-49*3600, isPinned=True), row(2), row(3), row(4), row(5), row(5)]
+        items, client, log = self.scan(state, rows, run_log())
+        self.assertEqual([i["url"] for i in items], [row(5)["url"]])
+        self.assertEqual(client.actor.return_value.call.call_args.kwargs["run_input"]["resultsLimit"], 6)
+        for reason in ("older_than_48h", "uploaded", "queued", "archived", "candidate", "duplicate_row"):
+            self.assertIn("decision=" + reason, log)
+        self.assertIn("FixtureId05", log)
+        self.assertNotRegex(log, "signature|secret|private|https://")
+
+    def test_force_scans_once_before_crawl_and_reaches_private_review(self):
+        client, reviewer, log = Mock(), Mock(), io.StringIO()
+        client.actor.return_value.call.return_value = RUN
+        client.log.return_value.get.return_value = run_log()
+        instant = scrapers._APIFY_TRIAL_START + 4000
+        client.dataset.return_value.iterate_items.return_value = [
+            dict(ROW, timestamp=instant-60, url="https://www.instagram.com/reel/FixtureId07/",
+                 caption="نظر هواداران تیم نمونه درباره بازی امروز")]
+        def crawl(state, **kwargs):
+            client.actor.return_value.call.assert_called_once()
+            self.assertEqual(state["last_apify_check"], instant)
+            self.assertEqual(len(state["originals_waiting"]), 1)
+            return []
+        def download(item, path, *_args, **kwargs):
+            Path(path).write_bytes(b"fixture")
+            return item["mp4_url"]
+        def send(record):
+            record["message_id"] = 3
+            return True
+        reviewer.send_card.side_effect = send
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(uploader, "STATE_FILE", str(Path(directory) / "state.json")), \
+             patch.object(uploader, "get_youtube_client", return_value=None), \
+             patch.object(uploader.telegram.TelegramReview, "from_env", return_value=reviewer), \
+             patch.object(uploader, "fetch_live_fixtures", return_value=[]), \
+             patch.object(uploader, "crawl_footballi_videos", side_effect=crawl), \
+             patch.object(uploader, "download_candidate", side_effect=download), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1080,1920,115)), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None,-4)), \
+             patch.object(uploader.originals, "audit_with_ai", return_value="ai_unavailable"), \
+             patch("apify_client.ApifyClient.with_custom_http_client", return_value=client), \
+             patch.object(scrapers.time, "time", return_value=instant), \
+             patch.dict(os.environ, {"APIFY_TOKEN": "fixture", "APIFY_FORCE_CHECK": "true",
+                                     "FOOTBALLI_ORIGINALS_ONLY": "true", "FOOTBALLI_TELEGRAM_CHECKPOINT": "false",
+                                     "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false"}), contextlib.redirect_stdout(log):
+            uploader.main()
+            state = uploader.load_state()
+            self.assertEqual(state["last_run"]["new_instagram_candidates"], 1)
+            self.assertFalse(state["pending_queue"])
+            os.environ["APIFY_FORCE_CHECK"] = "false"
+            uploader.main()
+        reviewer.send_card.assert_called_once()
+        client.actor.return_value.call.assert_called_once()
+        self.assertIn("decision=card_sent", log.getvalue())
+        self.assertIn("Cooldown active (4.0h", log.getvalue())

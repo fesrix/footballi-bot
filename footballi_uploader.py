@@ -3400,6 +3400,20 @@ def main():
         for v in channel_videos:
             known_norm_titles.add(normalize_persian(v["title"]).lower())
 
+    # Explicit profile scans should survive a slow website crawl or transfer.
+    # Leave owner-requested direct links first when both were requested.
+    direct = state.get("telegram_review", {}).get("link_requests", {})
+    early_scan = (strict and scrapers.manual_profile_scan()
+                  and not any(key.startswith("instagram:") for key in direct)
+                  and deadline - time.monotonic() >= 150)
+    new_ig_reels = []
+    if early_scan:
+        print("[APIFY] Checking manual profile request before website discovery and media transfers.")
+        new_ig_reels = fetch_instagram_reels(state, originals_review=True)
+        originals.repartition_queue(state, new_ig_reels, approvals=telegram.approvals_for(state),
+                                    rejected=telegram.rejected_sources(state))
+        save_state(state)
+
     tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
     live_fixtures = fetch_live_fixtures(now=tehran_now)
     live_status = scrapers.LAST_LIVE_SCORES_STATUS
@@ -3422,7 +3436,7 @@ def main():
     state["last_run"] = {
         "finished_at": datetime.now(timezone.utc).isoformat(),
         "new_web_candidates": len(new_web_videos),
-        "new_instagram_candidates": 0,
+        "new_instagram_candidates": len(new_ig_reels),
         "rejected_by_reason": {},
         "media_retries": {},
         "uploads": {"main": 0, "short": 0, "priority_summaries": 0,
@@ -3491,7 +3505,7 @@ def main():
             process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                           seen_mp4s, media_directory, deadline, priority_only=True)
 
-        if deadline - time.monotonic() >= 150:
+        if not early_scan and deadline - time.monotonic() >= 150:
             new_ig_reels = fetch_instagram_reels(state, originals_review=strict)
             state["last_run"]["new_instagram_candidates"] = len(new_ig_reels)
             if new_ig_reels:
@@ -3499,7 +3513,7 @@ def main():
                 if strict and youtube:
                     process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                                   seen_mp4s, media_directory, deadline, priority_only=True)
-        else:
+        elif not early_scan:
             print("[BUDGET] Instagram check deferred after priority work.")
 
         if reviewer:
@@ -3542,6 +3556,19 @@ def main():
             except Exception as exc:
                 print(f"[IG-COVER] deferred ({type(exc).__name__}).")
 
+    if strict:
+        records = state.get("telegram_review", {}).get("items", {})
+        for reel in new_ig_reels:
+            key = telegram.source_id(reel)
+            record = records.get(key, {})
+            outcome = ("archived" if key in state.get("originals_exclusions", {})
+                       else "card_sent" if record.get("status") == "waiting" and record.get("message_id")
+                       else "card_pending" if record.get("status") == "waiting"
+                       else "already_reviewed" if record
+                       else "screened_out" if reel.get("telegram_screening")
+                       else "media_retry" if reel.get("next_media_attempt")
+                       else "awaiting_review")
+            scrapers.log_profile_row(key, reel.get("source_published_at"), outcome)
     finished = datetime.now(ZoneInfo("Asia/Tehran"))
     if strict:
         originals.report_queue(state, newly_archived=len(state["originals_exclusions"]) - archived_before)

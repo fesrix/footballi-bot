@@ -963,11 +963,24 @@ def instagram_scan_cooldown_hours(now: float) -> float:
     return 4.0 if _APIFY_TRIAL_START <= now < _APIFY_TRIAL_END else APIFY_COOLDOWN_HOURS
 
 
+def manual_profile_scan():
+    return os.environ.get("APIFY_FORCE_CHECK", "").strip().lower() in {"1", "true", "yes"}
+
+
+def log_profile_row(key, published_at, reason):
+    code = key.removeprefix("instagram:")
+    if not re.fullmatch(r"[A-Za-z0-9_-]{11}", code):
+        code = "unknown"
+    stamp = datetime.fromtimestamp(published_at, timezone.utc).strftime("%Y-%m-%dT%H:%MZ") if published_at else "unknown"
+    print(f"[APIFY] Official Reel {code} published={stamp} decision={reason}")
+
+
 def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url="", fetch_status=None) -> list:
     if fetch_status is not None:
         fetch_status["outcome"] = "unavailable"
     apify_token = os.environ.get("APIFY_TOKEN", "").strip()
     if not apify_token:
+        print("[APIFY] Instagram discovery unavailable: provider not configured.")
         return []
 
     health = state.get("instagram_discovery", {})
@@ -981,7 +994,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
     now = time.time()
     elapsed_hours = (now - last_check) / 3600.0
     cooldown_hours = instagram_scan_cooldown_hours(now)
-    force_check = os.environ.get("APIFY_FORCE_CHECK", "").strip().lower() in {"1", "true", "yes"}
+    force_check = manual_profile_scan()
     if elapsed_hours < cooldown_hours and not force_check and not refresh_url:
         rem = cooldown_hours - elapsed_hours
         print(f"[APIFY] Cooldown active ({rem:.1f}h remaining before next Instagram check).")
@@ -1064,7 +1077,10 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
         # difference between the old broad rule and the new private review gate.
         historical_review = state.get("telegram_review", {}).get("items", {})
         archived_retry = 0
-        blocked_keys = {source_key(url) for url in uploaded_urls | rejected_urls | queued_urls}
+        # Preserve the exact source-key dedupe across /p/ and /reel/ links.
+        known = {source_key(url): reason for urls, reason in (
+            (queued_urls, "queued"), (rejected_urls, "rejected"), (uploaded_urls, "uploaded")
+        ) for url in urls}
         returned_keys = set()
         source_rows, invalid_rows, failed_rows = 0, 0, 0
         for item in rows:
@@ -1105,14 +1121,15 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 continue
             source_rows += 1
             published_at = parse_published_timestamp(item.get("timestamp"))
-            if not refresh_url and is_video_too_old("", published_at=published_at):
-                continue
+            if not refresh_url:
+                reason = ("older_than_48h" if is_video_too_old("", published_at=published_at)
+                          else known.get(key) or ("seen_media" if video_url in seen_mp4s
+                          else "duplicate_row" if key in returned_keys else ""))
+                if reason:
+                    log_profile_row(key, published_at, reason)
+                    continue
             raw_caption = item.get("caption")
             caption = raw_caption.strip() if isinstance(raw_caption, str) else ""
-            if not refresh_url and (reel_url in uploaded_urls or reel_url in rejected_urls or reel_url in queued_urls
-                    or video_url in seen_mp4s or key in blocked_keys or key in returned_keys):
-                continue
-
             first_line = instagram_caption_headline(caption) or "ویدیوی کوتاه فوتبالی"
 
             candidate = {
@@ -1149,10 +1166,13 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                         or not official_reel(candidate)
                         or prohibited(candidate) != "excluded_content"
                         or review_prohibited(candidate)):
+                    log_profile_row(key, published_at, "archived")
                     continue
                 exclusions.pop(key)
                 archived_retry += 1
                 print("[APIFY] Reconsidered recent official Reel, incidental metadata only; private review required.")
+            if not refresh_url:
+                log_profile_row(key, published_at, "candidate")
             raw_reels.append(candidate)
             returned_keys.add(key)
 
@@ -1174,6 +1194,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 if health.get("failures"):
                     print("[APIFY] Instagram scan recovered.")
                 state["last_apify_check"] = time.time()
+                print(f"[APIFY] Successful scan cooldown restarted ({cooldown_hours:g}h); profile limit=6.")
                 state.pop("instagram_discovery", None)
                 print(f"[APIFY] Instagram scan complete; source records={source_rows}, new candidates={len(raw_reels)}.")
             else:
