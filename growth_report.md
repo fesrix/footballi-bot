@@ -7,7 +7,7 @@
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Failed. Open the Sync YouTube Analytics step log for the error.
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
 - **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
@@ -20,9 +20,8 @@
 - Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 540 videos: The file did not pass the video quality or format checks.
+- Telegram review, 541 videos: The file did not pass the video quality or format checks.
 - Telegram review, 290 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
 - Found 1 new comments; reviewed 1.
