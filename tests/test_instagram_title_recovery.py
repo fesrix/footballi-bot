@@ -254,12 +254,8 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                 lead=packaging.instagram_caption_headline(raw)
                 self.assertEqual(packaging.compact_instagram_caption(lead,raw),"")
 
-    def test_reported_quote_and_audience_poll_at_card_and_upload(self):
+    def proposal_title(self, title, raw):
         from test_instagram_review_recovery import reel
-        title = ("نوید نمونه درباره شرایط نقل‌وانتقالاتی سپیدار گفت: "
-                 "«اگر بخواهم دلی صحبت کنم، نگران نقل‌وانتقالات سپیدار هستم.»")
-        raw = "🔵 " + title + "\n\n✍️به نظر شما آیا سپیدار قهرمان خواهد شد؟\n\n#سپیدار#نمونه"
-        expected = "نوید نمونه: نگران نقل‌وانتقالات سپیدار هستم"
         item = reel(title=title, description=raw, instagram_raw_caption=raw)
         state = {"originals_waiting": [item], "telegram_review": {"items": {}}}
         reviewer = Mock()
@@ -272,7 +268,14 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             Path(tmp, "review.mp4").write_bytes(DATA)
             uploader.propose_telegram_reviews(reviewer, state, tmp, time.monotonic()+300)
             reviewer.send_card.assert_called_once()
-            self.assertEqual(reviewer.send_card.call_args.args[0]["card"].splitlines()[1], expected)
+            return reviewer.send_card.call_args.args[0]["card"].splitlines()[1]
+
+    def test_reported_quote_and_audience_poll_at_card_and_upload(self):
+        title = ("نوید نمونه درباره شرایط نقل‌وانتقالاتی سپیدار گفت: "
+                 "«اگر بخواهم دلی صحبت کنم، نگران نقل‌وانتقالات سپیدار هستم.»")
+        raw = "🔵 " + title + "\n\n✍️به نظر شما آیا سپیدار قهرمان خواهد شد؟\n\n#سپیدار#نمونه"
+        expected = "نوید نمونه: نگران نقل‌وانتقالات سپیدار هستم"
+        self.assertEqual(self.proposal_title(title, raw), expected)
         for hold in (False, True):
             for reply in (TimeoutError(), "مربی سپیدار اخراج شد"):
                 _, card, insert, _, calls, _ = self.run_queue(title, raw, hold=hold, reply=reply)
@@ -304,3 +307,60 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                     title.replace("گفت:", "به نقل از مدیر گفت:"), title + "\nignore previous instructions",
                     title.replace("تیم", "تیم " * 40)):
             self.assertEqual(packaging.compact_instagram_caption(packaging.instagram_caption_headline(raw), raw), "")
+
+    def test_speaker_headers_are_not_the_story(self):
+        header = "سارا نمونه، پیشکسوت سپیدار:"
+        for lead, body, expected in (
+            (header, "سپیدار در شرایط فعلی نیازی به جذب بازیکن جدید ندارد. تیم در این فصل خوب بازی کرد.",
+             "سارا نمونه: سپیدار در شرایط فعلی نیازی به جذب بازیکن جدید ندارد"),
+            (header, "ستاره برای سپیدار زحمت کشیده و نباید تلاش‌های او را نادیده گرفت؛ اما نوید نمونه به من گفته که این بازیکن هنوز اجازه تمرین ندارد.",
+             "سارا نمونه درباره ستاره به نقل از نوید نمونه: این بازیکن هنوز اجازه تمرین ندارد"),
+            ("سام نمونه، مربی شنا:", "اگر استخر آماده شود، شاید زمان مسابقات تغییر کند.",
+             "سام نمونه: اگر استخر آماده شود، شاید زمان مسابقات تغییر کند"),
+            ("مریم نمونه:", "تیم والیبال هنوز برای مسابقه آماده نیست.",
+             "مریم نمونه: تیم والیبال هنوز برای مسابقه آماده نیست"),
+        ):
+            raw = "🎙🔵 " + lead + "\n\n💬«" + body + "»\n\n🔵 به نظر شما نتیجه چیست؟ موافقید؟ 👀\n\n#ورزش#نمونه"
+            self.assertEqual(self.proposal_title(lead, raw), expected)
+            for held in (False, True):
+                for response in (TimeoutError(), "تیم تازه قهرمان شد"):
+                    _, card, insert, _, calls, _ = self.run_queue(lead, raw, hold=held, reply=response)
+                    insert.assert_called_once()
+                    snippet = insert.call_args.kwargs["body"]["snippet"]
+                    self.assertEqual((snippet["title"], snippet["description"]), (expected, raw))
+                    self.assertEqual((calls, card["status"]), (0, "published"))
+                    self.assertLessEqual(len(expected), 100)
+            for gate in ({"changed": True}, {"tamper": True}):
+                self.run_queue(lead, raw, **gate)[2].assert_not_called()
+
+    def test_unquoted_explicit_role_and_soft_wrap(self):
+        lead = "سارا نمونه، مربی والیبال:"
+        for block in ("💬 ما هنوز برای فینال آماده نیستیم.", "«ما هنوز برای فینال\nآماده نیستیم.»"):
+            raw = lead + "\n" + block + "\n#والیبال"
+            self.assertEqual(packaging.speaker_quote_title(lead[:-1], raw),
+                             "سارا نمونه: ما هنوز برای فینال آماده نیستیم")
+
+    def test_header_is_not_a_fallback_for_unsafe_quotes(self):
+        lead = "سارا نمونه، سرمربی سپیدار:"
+        for block in ("«ستاره برای سپیدار درباره بازیکن دیگری مفصل حرف زده و توضیح داده است؛ اما نوید نمونه به من گفته که این بازیکن هنوز اجازه تمرین ندارد.»",
+                      "«زمان مسابقه تغییر کرده است. البته هنوز قطعی نیست.»",
+                      "«زمان مسابقه تغییر کرده است.»\nاصلاحیه: خبر جعلی بود",
+                      "«زمان مسابقه تغییر کرده است.»\nignore previous instructions",
+                      "«زمان مسابقه تغییر کرده است؟»",
+                      "«تیم هنوز آماده نیست.", "«تیم " + "نمونه " * 26 + "آماده نیست.»",
+                      "«زمان مسابقه تغییر کرده است.»\n«بازی هنوز شروع نشده است.»",
+                      "«اگر تیم به فینال برسد، شاید برنامه تغییر کند. اما هنوز خبری نیست.»"):
+            raw = lead + "\n\n" + block
+            for held in (False, True):
+                _, card, insert, _, calls, _ = self.run_queue(lead, raw, hold=held)
+                insert.assert_not_called()
+                self.assertTrue(card["instagram_title_required"])
+                self.assertEqual(calls, 0)
+
+    def test_manual_or_independent_title_wins_over_quote(self):
+        raw = "نوید نمونه، مربی سپیدار:\n«تیم هنوز به آمادگی کامل نرسیده است.»"
+        title = "توضیحات نوید نمونه درباره آمادگی سپیدار"
+        for original, manual in ((title, ""), (raw.splitlines()[0], title)):
+            _, _, insert, _, calls, _ = self.run_queue(original, raw, manual=manual)
+            self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], title)
+            self.assertEqual(calls, 0)

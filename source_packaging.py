@@ -431,6 +431,80 @@ _DIRECT_REEL_QUOTE = re.compile(
 )
 
 
+_SPEAKER_HEADER = re.compile(
+    r"(?P<name>[آ-ی‌]+(?: [آ-ی‌]+){1,3})"
+    r"(?:[،,] *(?P<role>پیشکسوت|سرمربی|مربی|بازیکن|کاپیتان|مدیرعامل|رئیس|رییس|کارشناس|داور|ملی‌پوش)"
+    r"(?: [آ-ی‌]+){0,5})? *[:：]"
+)
+_CONTEXT_SHIFT = re.compile(
+    r"\b(?:اما|ولی|بلکه|مگر|البته|اگر|مشروط|فقط|منظورم|اصلاحیه|تکذیب|به شرط|در صورت|با این حال|به جز|جز در|در واقع)\b"
+)
+
+
+def speaker_quote_title(title, caption):
+    """None for ordinary headlines, empty for an unresolved speaker-only header."""
+    if not isinstance(caption, str) or not isinstance(title, str):
+        return None
+    lead = instagram_caption_headline(caption)
+    header = _SPEAKER_HEADER.fullmatch(lead)
+    if (not header or _prose_key(title.rstrip(" :：")) != _prose_key(lead[:-1])
+            or re.search(r"\b(?:درباره|خطاب|پس|قبل|بعد|از|به|در|اگر|که|و|با|گفت|نگفت|شاید|برای)\b", lead)
+            or re.match(r"^(?:وضعیت|آخرین|خبر|گزارش|پاسخ|صحبت‌های|نظر|برنامه|اعلام|واکنش|شرایط|توضیحات)\b", lead)
+            or _TITLE_COMPLETE_END.search(lead[:-1])):
+        return None
+    before, _, rest = caption.partition(lead)
+    rest = rest.lstrip(" \t\r\n💬🎙️🗣")
+    if not rest.startswith("«") and not header["role"]:
+        return None
+    if (not _short_caption_lead(lead, caption) or re.search(r"[\w«»]", before)
+            or _SHORT_HARD_CORRECTION.search(caption)
+            or re.search(r"جعلی|صحت ندارد|واقعیت ندارد|اصلاحیه|نقل قول ساختگی", caption)):
+        return ""
+    block = re.fullmatch(r"«([^«»؟?…:#@<>]{8,1000})»[.!]?[ \t]*(?:\r?\n(.*))?", rest, re.S)
+    if not block and header["role"]:
+        # An explicit name + role + colon can also introduce a single
+        # unquoted, punctuated statement. Never join separate speakers.
+        block = re.fullmatch(r'([^«»"؟?…:#@<>\r\n]{8,500}[.!])[ \t]*(?:\r?\n(.*))?', rest, re.S)
+    if not block:
+        return ""
+    for line in (block[2] or "").splitlines():
+        line = line.strip()
+        if not line or re.fullmatch(r"(?:#[\w‌]+\s*)+", line):
+            continue
+        if not re.fullmatch(r"[^\w«»]*(?:با این دیدگاه|به نظر شما|نظر شما|شما|آیا شما) [^«»!.]+[؟?][^\w«»]*", line):
+            return ""
+    text = " ".join(block[1].split())
+    if ".." in text or _PROMOTION.search(text):
+        return ""
+    speaker = header["name"]
+    claim, _, more = text.rstrip(".!").partition(". ")
+    if more and (_CONTEXT_SHIFT.search(more) or re.search(
+            r"نقل قول|حرف من نیست|این گفته|این حرف|این جمله|این ادعا|نظرم نیست|صحت نداشت|مشروط به|به‌شرط", more)):
+        return ""
+    # Keep the complete contrast when it fits. For a longer reported statement
+    # retain both speakers and the explicit topic, without replacing a pronoun.
+    if len(f"{speaker}: {claim}") > YOUTUBE_TITLE_LIMIT and not more:
+        reported = re.fullmatch(
+            r"(?P<topic>[آ-ی‌]+(?: [آ-ی‌]+)?) برای [آ-ی‌]+ [آ-ی‌ ]+؛ اما "
+            r"(?P<origin>[آ-ی‌]+(?: [آ-ی‌]+){1,2}) به من (?:گفت|گفته|گفته است) که "
+            r"(?P<statement>این (?:بازیکن|مربی|ورزشکار|تیم) [^؛.!]+)", claim)
+        if (not reported or _CONTEXT_SHIFT.search(claim.partition("؛")[0])
+                or re.search(r"\b(?:بازیکن|مهاجم|مربی|سرمربی|ورزشکار|دروازه‌بان|هم‌تیمی|کنار|علیه|درباره|جای|همراه|با|که)\b",
+                             claim.partition("؛")[0])
+                or re.search(r"\b(?:و|او|وی|اگر|شاید|گویا|به|از|طبق|نه|من|این|یک|هیچ|احتمالا|ظاهرا|فقط)\b",
+                             reported["topic"] + " " + reported["origin"])):
+            return ""
+        speaker += f" درباره {reported['topic']} به نقل از {reported['origin']}"
+        claim = reported["statement"]
+    result = f"{speaker}: {claim}"
+    if (len(words(claim)) < 4 or not _declarative_headline(claim)
+            or re.match(r"^(?:اگر|در صورت|به شرط) [^،]+$", claim)
+            or (re.match(r"^(?:او|وی|آنها|ایشان|این بازیکن|این تیم) ", claim) and "به نقل از" not in speaker)
+            or not specific_instagram_title(result)):
+        return ""
+    return result
+
+
 def direct_reel_quote(passage, caption):
     """Extract one verbatim statement, never the adjacent audience poll."""
     if (not passage or specific_instagram_title(passage) or _SHORT_HARD_CORRECTION.search(caption)
