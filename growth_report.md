@@ -18,15 +18,15 @@
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 17 videos: Waiting for editorial approval.
+- Telegram review, 18 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 561 videos: The file did not pass the video quality or format checks.
 - Telegram review, 300 videos: Declined during Telegram review.
 - Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 6 new comments; reviewed 6.
-- Sent 0 replies, removed 0 comments, and kept 6 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -56,7 +56,7 @@
 - short: 151 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-22
+- Mode: auto | Status: ready | Tehran date: 2026-12-22
 - Public uploads indexed: 522 | Awaiting classification: 10 | Reviewed against archive decisions: 147 | Ambiguous: 84 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
