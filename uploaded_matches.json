@@ -1613,7 +1613,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 408,
+      "attempt_count": 409,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1684,7 +1684,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 283,
+      "attempt_count": 284,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1739,7 +1739,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 32,
+      "attempt_count": 33,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -4876,7 +4876,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084159,
+  "max_seen_video_id": 1084162,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -109628,8 +109628,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T01:32:45.521414+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-22T22:32:17.933181+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -109649,24 +109649,6 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 300,
-        "editorial_approval_missing": 18,
-        "quality_or_format_rejected": 564,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 3,
-      "short": 3,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797974264.355711,
@@ -147524,6 +147506,9 @@
   },
   "last_successful_run_slot": 998876,
   "footballi_recent_publications": {
+    "1084162": 1797978736.960006,
+    "1084161": 1797978736.960006,
+    "1084160": 1797978736.960006,
     "1084159": 1797976933.3560584,
     "1084156": 1797976933.3560584,
     "1084155": 1797976933.3560584,
@@ -147620,10 +147605,7 @@
     "1083944": 1797870690.327651,
     "1083943": 1797868878.6919322,
     "1083942": 1797868878.6919322,
-    "1083939": 1797867085.6837265,
-    "1083935": 1797864945.29984,
-    "1083929": 1797860375.9495656,
-    "1083927": 1797860375.9495656
+    "1083939": 1797867085.6837265
   },
   "live_fixtures": {
     "fixtures": [
@@ -147635,7 +147617,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147646,7 +147628,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147657,7 +147639,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147668,7 +147650,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147679,7 +147661,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147690,7 +147672,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147701,7 +147683,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147712,7 +147694,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       },
       {
@@ -147723,16 +147705,70 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+        "fetched_at": "2026-12-23T02:01:39.327836+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T01:31:33.626104+03:30",
+    "fetched_at": "2026-12-23T02:01:39.327836+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084161,
+      "published_at": 1797977078.0,
+      "discovered_at": 1797978737.6818047,
+      "url": "https://footballi.net/video/1084161/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%85%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D9%85-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A7%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%87%D8%B3%D8%AA%D9%85",
+      "title": "علیرضا بیرانوند: من با تراکتور قرارداد دارم و بازیکن این تیم هستم",
+      "description": "علیرضا بیرانوند: من با تراکتور قرارداد دارم و بازیکن این تیم هستم؛ پیشنهاد؟ از دو هفته دیگر به تمرینات تراکتور برمیگردمبیرانوند: بله قطعا برای هرکسی که این افتخار را کسب کند پیشنهاد خارجی و داخلی وجود دارد",
+      "source_editorial_description": "علیرضا بیرانوند : من با تراکتور قرارداد دارم و بازیکن این تیم هستم؛ پیشنهاد؟ از دو هفته دیگر به تمرینات تراکتور برمیگردم بیرانوند: بله قطعا برای هرکسی که این افتخار را کسب کند پیشنهاد خارجی و داخلی وجود دارد",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-baa5308c-f0df-41fc-b2fe-07fef7f37168.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/l5uBHOeI8dUOJpDjgRzk4fNyG55xpWKtvk6GgW3A.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084161/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%85%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D9%85-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A7%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%87%D8%B3%D8%AA%D9%85",
+      "source_published_at": 1797977078.0,
+      "source_first_seen_at": 1797978736.960006,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797978737.682153,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084160,
+      "published_at": 1797977020.0,
+      "discovered_at": 1797978737.9329753,
+      "url": "https://footballi.net/video/1084160/%D8%B3%D9%88%D8%A7%D9%84-%DA%86%D8%A7%D9%84%D8%B4%DB%8C-%D9%BE%DB%8C%D9%85%D8%A7%D9%86-%D8%B7%D8%A7%D9%84%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AA%DB%8C%D9%85-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%DB%8C-%D8%B4%D9%88%DB%8C",
+      "title": "سوال چالشی پیمان طالبی از بیرانوند؛ پیشکسوت کدام تیم حساب می‌شوی؟",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | پرسپولیس,تراکتور,علیرضا بیرانوند,شب یلدا,پیمان طالبی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-0d2a139b-1b21-42a5-9bed-22899fdd2803.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ji2eFDbICLKCOvV663C5jwOlescfPr94Fl6WM6qJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084160/%D8%B3%D9%88%D8%A7%D9%84-%DA%86%D8%A7%D9%84%D8%B4%DB%8C-%D9%BE%DB%8C%D9%85%D8%A7%D9%86-%D8%B7%D8%A7%D9%84%D8%A8%DB%8C-%D8%A7%D8%B2-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA-%DA%A9%D8%AF%D8%A7%D9%85-%D8%AA%DB%8C%D9%85-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%DB%8C-%D8%B4%D9%88%DB%8C",
+      "source_published_at": 1797977020.0,
+      "source_first_seen_at": 1797978736.960006,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797978737.9331536,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084159,
       "published_at": 1797976430.0,
@@ -147816,7 +147852,7 @@
       "discovery_timestamp": 1797976934.92852,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1084152,
@@ -148131,7 +148167,7 @@
       "discovery_timestamp": 1797960347.9420054,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "long_review_attempt_at": 1797976984.9617445
     },
@@ -186097,8 +186133,7 @@
         "card": "پیشنهاد انتشار\nعلیرضا بیرانوند: جایزه ای که گرفتم متعلق به مردم است\nhttps://footballi.net/video/1084154/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D8%A7%DB%8C-%DA%A9%D9%87-%DA%AF%D8%B1%D9%81%D8%AA%D9%85-%D9%85%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797975291.0\nویدیوی اصلی | 145 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3054,
         "decided_at": "2026-12-22T22:31:32.769538+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1084119": {
         "status": "rejected",
@@ -186110,8 +186145,16 @@
         "card": "پیشنهاد انتشار\nدیوانه‌وارترین و شوکه‌کننده‌ترین لحظات فوتبال\nhttps://footballi.net/video/1084119/%D8%AF%DB%8C%D9%88%D8%A7%D9%86%D9%87-%D9%88%D8%A7%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%88-%D8%B4%D9%88%DA%A9%D9%87-%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797958961.0\nویدیوی اصلی | 1979 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3056,
         "decided_at": "2026-12-22T22:31:32.769448+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1084161": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "3a4565279937aa6cc91cef508733a370",
+        "generation": 1,
+        "sha256": "5f175bc65f2cb78c059df9cfda3a0447b3ec75ad7718b28fdcc907aaf5b55858",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nعلیرضا بیرانوند: من با تراکتور قرارداد دارم و بازیکن این تیم هستم\nhttps://footballi.net/video/1084161/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D9%85%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D9%85-%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%A7%DB%8C%D9%86-%D8%AA%DB%8C%D9%85-%D9%87%D8%B3%D8%AA%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797977078.0\nویدیوی اصلی | 130 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1797978692.769549,
@@ -186119,10 +186162,7 @@
       "4D7523FB82E8",
       "ABE67F1A56D1"
     ],
-    "receipts": {
-      "3058": "رد شد.",
-      "3059": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
@@ -188208,7 +188248,8 @@
     "footballi:1084131": "excluded_content",
     "footballi:1084148": "excluded_content",
     "footballi:1084153": "excluded_content",
-    "footballi:1084155": "excluded_content"
+    "footballi:1084155": "excluded_content",
+    "footballi:1084162": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
