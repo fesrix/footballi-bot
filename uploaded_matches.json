@@ -1699,12 +1699,26 @@
       "discovery_timestamp": 1797946823.3513148,
       "attempt_count": 5,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 1,
-      "next_media_attempt": 1797949510.6427567
+      "verified_is_short": false,
+      "duration_seconds": 219.086,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T13:24:28+00:00",
+        "duration_seconds": 219.086,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084071,
@@ -108349,7 +108363,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "یاغی نقل‌وانتقالات تا در آستانه جدایی از پرسپولیس؟",
       "priority_summary": false,
@@ -108378,7 +108392,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T14:38:50.187984+00:00",
+    "finished_at": "2026-12-22T18:11:04.687551+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -108417,6 +108431,14 @@
         "quality_or_format_rejected": 556,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 3,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797950340.751478,
@@ -145706,12 +145728,15 @@
         "policy_version": 2
       },
       "UgwnEjqCsN0q49Krh1l4AaABAg": {
-        "status": "reviewed_no_reply",
-        "reason": "BANTER_KEEP",
-        "hash": "7d869e4354aa02e029d5a5b80280ad1e812a327f7a37985de04556cbd05d8d36",
-        "reviewed_at": 1797950079,
-        "has_replied": false,
-        "policy_version": 2
+        "status": "replied",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e99d29a47c8996cfe1e53d88174b043262e18fb067e7a6d20283a9d0f4f02c7b",
+        "reviewed_at": 1797950479,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwnEjqCsN0q49Krh1l4AaABAg.Aeim2gt84KDAeinV3o8esW",
+        "video": "AW4g7Tb27p0",
+        "reply_basis": "conversation"
       },
       "UgzwLo0yGd-OgzuTjch4AaABAg": {
         "status": "reviewed_no_reply",
@@ -145728,21 +145753,37 @@
         "reviewed_at": 1797950079,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwuNQ4bKKJQZw8f_8N4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "0f56d63702bf3eff4cdcc02a977fa4448c9f39e0ed5afae4c80c43a2b0863624",
+        "reviewed_at": 1797950477,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy93JLnk0LkeexRsJt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b3bb1165f19c29e51199cc76e5540525c5bc5053aa1cc63d7adf9e9c990a2351",
+        "reviewed_at": 1797950477,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 99,
-      "write": 0,
+      "read": 109,
+      "write": 50,
       "moderation_write": 0
     },
     "last_run": {
       "discovered": 3,
       "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
-      "replied": 0,
+      "reviewed_no_reply": 2,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -145753,14 +145794,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 99,
-      "write_units": 0,
+      "read_units": 109,
+      "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5RVNUVk5hazB6VFVSTk1FNVVRWE5OVkdNMVRucEZORTFxYTNsTmVtTjNUWHBSTVUxRGQybFdWMlF6VjJ3NU5rMUdXa1JqVjFaeVZqTk9XRTlYVWxwV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1lWZ3piM2RXYTA1NFdsZDBXR014WXpWYVJteFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5VVp6Sk9lazB6VGxSUk1rMVVRWE5OVkdNMVRucEJOVTlFV1ROTmVtTXhUa1JaZUUxRGQybFdWMlEwVm13NWNGcHJPVFJpYWxaUFRUSndjbUpWYUU5aFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1YxZ3liRzFVTTJoMVRsVTBlbUZ0ZEhSVFJUVnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -145802,20 +145843,20 @@
             "tactics.insufficient_reply_quality": 1
           },
           "2026-12-22": {
-            "conversation.model_reply": 6,
+            "conversation.model_reply": 7,
             "conversation.draft_risk": 1,
             "conversation.insufficient_reply_quality": 4,
             "conversation.model_delete": 1,
             "other.removed": 1,
-            "conversation.model_no_reply_needed": 10,
+            "conversation.model_no_reply_needed": 11,
             "conversation.model_banter_keep": 15,
-            "conversation.model_criticism_keep": 27,
+            "conversation.model_criticism_keep": 28,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
             "conversation.draft_anchor_mismatch": 2,
-            "conversation.ready": 2,
-            "conversation.sent": 2,
+            "conversation.ready": 3,
+            "conversation.sent": 3,
             "result.model_banter_keep": 1,
             "result.model_no_reply_needed": 1,
             "conversation.model_uncertain_keep": 1,
@@ -183386,7 +183427,7 @@
         "result": "رد شد."
       },
       "footballi:1084072": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "26211b18cc83800da1fb061bea332c30",
         "generation": 1,
@@ -183402,7 +183443,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084071": {
         "status": "approved",
@@ -185574,7 +185617,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 12
+      "classified_attempts": 14
     },
     "weekly": {
       "since": "2026-12-21",
@@ -185585,8 +185628,8 @@
       "mode": "auto",
       "date": "2026-12-22",
       "status": "invalid_classifications",
-      "scanned": 506,
-      "unclassified": 3,
+      "scanned": 508,
+      "unclassified": 4,
       "ambiguous": 84,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -185704,7 +185747,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 47
+          "related": 48
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -185754,7 +185797,7 @@
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 157
+          "related": 158
         }
       ],
       "queued": 0,
@@ -191995,10 +192038,31 @@
         }
       },
       "Jih8NiQ_HyE": {
-        "title": "پُشتِ خَط | بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند",
+        "title": "بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند | پُشتِ خَط",
         "published_at": "2026-12-22T14:22:38Z",
         "generation": 3,
         "signature": "3623e70879a7f70aba873b6586da11b9833f6731e112e9fd82c7dbdac328d005",
+        "checked_day": "2026-12-22",
+        "invalid_attempts": 1
+      },
+      "L2IWDIQWA6A": {
+        "title": "یاغی نقل‌وانتقالات تا در آستانه جدایی از پرسپولیس؟",
+        "published_at": "2026-12-22T14:39:22Z",
+        "generation": 3,
+        "signature": "91db51dfe8ce1fac42219c8e4fc0ac07d3a09c836148c34e6999f27f27253d7c",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "HACX9JS6Ps4": {
+        "title": "نشست خبری صفایی سرمربی فرد البرز پس از شکست مقابل سایپا",
+        "published_at": "2026-12-22T14:37:41Z",
+        "generation": 3,
+        "signature": "9c50c5e729cfec06f1d012d88c1d99fa55ecbb509010e39ca0cae83c7a8278d5",
         "checked_day": "2026-12-22",
         "invalid_attempts": 1
       }
@@ -192180,7 +192244,8 @@
         "K5ecG3S0uJs": true,
         "qr9PeimaYds": true,
         "_0Zda04otP4": true,
-        "iyYof5fLtbU": true
+        "iyYof5fLtbU": true,
+        "L2IWDIQWA6A": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -192240,7 +192305,8 @@
         "zMUiaoXvVPs": true,
         "0KJ5XB67AxE": true,
         "MEWxVx3CzzI": true,
-        "K5ecG3S0uJs": true
+        "K5ecG3S0uJs": true,
+        "L2IWDIQWA6A": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -192478,17 +192544,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "L2IWDIQWA6A": {
-      "source_id": "instagram:DhQMS1NtO2_",
-      "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/966320431_1524067633158074_9156522859446926429_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzc5NzMzNDkwNzgwOTIxNTE3ODk2MDcwOTg4MDc2MDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=mCwqaEEnNWcQ7kNvwGL4Pjd&_nc_oc=Adp6i3VQEt4_CzzZTiJxH6L-sjAV5lbXHVOrz_1xasjzeiqg6YgRl7f3kRueNVVMwgkg91aV6VQIAiBVeX-fgz-m&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=gCIKgmv4aLDZFnbgu9lSpA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQViu-__myg_TXgmAa84t8-1Tu0L41MVw6IZ15jjsJ_EDg&oe=6B3049B2",
-      "sha256": "20825f92cf3867b626fd7498ef179f35f2f0f1842d30fd542cad5077ef98349b",
-      "created_at": 1797950340.7514727,
-      "checks": 1,
-      "next_check": 1797951658.7363315,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
