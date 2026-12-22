@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-21 → 2026-12-19
-- Tracked videos: 571
+- Tracked videos: 572
 - Queue size: 3
-- Uploads today: 1
+- Uploads today: 3
 
 ## This run at a glance
 
@@ -15,17 +15,18 @@
 
 ### Videos
 - Found 2 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
-- 4 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 18 videos: Waiting for editorial approval.
+- Published 2 videos.
+- 3 videos in the publishing queue at the end of the regular pass.
+- Sent 1 Telegram review cards.
+- Telegram review, 17 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 561 videos: The file did not pass the video quality or format checks.
 - Telegram review, 300 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Found 5 new comments; reviewed 5.
+- Sent 0 replies, removed 0 comments, and kept 5 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +34,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 208 | 1703203 | 752628.0 | 1781 |
-| VIDEO | 323 | 327960 | 567092.0 | 620 |
+| VIDEO | 324 | 327960 | 567092.0 | 620 |
 | SUMMARY | 19 | 44448 | 159376.0 | 85 |
 | POSHTE_KHAT | 12 | 5012 | 12001.0 | 12 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -41,29 +42,23 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 0; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open oWfgJAXlbek in Studio](https://studio.youtube.com/video/oWfgJAXlbek/editor)
+- Regular long videos: 1; Shorts: 2; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 2
+- Fixture source: ok | Iranian fixtures: 9
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-19 | Revision: 4ea6c118aa6ba3c6
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 215 mature samples, preferred Tehran times: 16:30
 - short: 151 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 00:10 Tehran | Title style: direct | Queue factor: 1
+- Published at 00:12 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-23
-- Public uploads indexed: 523 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 89 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 526 | Awaiting classification: 0 | Reviewed against archive decisions: 147 | Ambiguous: 89 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
@@ -80,7 +75,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 60 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLeTruie5PVSg) فوتبال برتر · 8 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 163 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 165 related videos
 - باشگاه صنعت نفت · 12 related, 3 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
 - مصاحبه‌های فوتبال ایران | Shorts · 5 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=5A8yyByGDhc), [Video](https://www.youtube.com/watch?v=N8Vk-1c2Vic), [Video](https://www.youtube.com/watch?v=OawsusTUJ_0)
 - نشست‌های خبری فوتبال ایران · 5 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=VNdLDI0LOP8), [Video](https://www.youtube.com/watch?v=Y7KLwVgY8nA)
