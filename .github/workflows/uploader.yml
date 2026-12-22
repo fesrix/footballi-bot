@@ -67,8 +67,8 @@ jobs:
 
   validate-ffmpeg-install:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    timeout-minutes: 4
+    runs-on: ubuntu-26.04
+    timeout-minutes: 9
     permissions:
       contents: read
     steps:
@@ -152,7 +152,7 @@ jobs:
 
   run-bot:
     if: github.event_name != 'pull_request' && !inputs.comment_audit && !(github.event_name == 'workflow_dispatch' && inputs.archive_playlists_only) && !(github.event_name == 'schedule' && github.event.schedule == '43 */6 * * *')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 65
     permissions:
       contents: write
@@ -193,7 +193,7 @@ jobs:
       - name: Install dependencies
         id: setup
         if: steps.slot.outputs.live == 'true' || inputs.dry_run
-        timeout-minutes: 5
+        timeout-minutes: 10
         run: |
           pip install --quiet --disable-pip-version-check -r requirements.txt
           if [ "${{ steps.slot.outputs.live }}" = true ]; then
