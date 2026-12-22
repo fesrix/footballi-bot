@@ -18,15 +18,15 @@
 - Published 0 videos.
 - 2 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 12 videos: Waiting for editorial approval.
+- Telegram review, 10 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 541 videos: The file did not pass the video quality or format checks.
-- Telegram review, 290 videos: Declined during Telegram review.
-- Retry, 1 events: Review exact source unavailable.
+- Telegram review, 293 videos: Declined during Telegram review.
+- Retry, 1 events: Review source policy hold.
 
 ### Comments
-- Found 4 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -45,12 +45,12 @@
 - Regular long videos: 1; Shorts: 5; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 3
+- Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-19 | Revision: 4ea6c118aa6ba3c6
-- Updated profiles: short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 215 mature samples, preferred Tehran times: 16:00
 - short: 151 mature samples, preferred Tehran times: 12:00, 18:00
