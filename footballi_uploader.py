@@ -1643,12 +1643,36 @@ def exact_source_retry_url(candidate):
     return ""
 
 
+def media_throttled(item):
+    return time.time() < item.get("media_retry_after", 0)
+
+
+def defer_throttled_media(item, error):
+    item["media_retry_after"] = error.until
+    item["next_media_attempt"] = max(item.get("next_media_attempt") or 0, error.until)
+    print("[LARGE-MEDIA] Source throttled transfer; respecting server backoff.")
+
+
+def transfer_media(item, *args, **kwargs):
+    try:
+        return large_media.download(*args, **kwargs)
+    except large_media.Throttled as error:
+        defer_throttled_media(item, error)
+        return "rate_limited"
+
+
 def retry_exact_source(candidate, path, deadline):
     url = exact_source_retry_url(candidate)
     if not url or deadline - time.monotonic() < 150:
         return ""
     referer = candidate.get("source_url") or candidate["url"]
-    representation = large_media.probe(url, referer)
+    if media_throttled(candidate):
+        return ""
+    try:
+        representation = large_media.probe(url, referer)
+    except large_media.Throttled as error:
+        defer_throttled_media(candidate, error)
+        return ""
     budget = min(EXACT_SOURCE_RETRY_SECONDS, deadline - time.monotonic() - 85)
     if budget <= 0:
         return ""
@@ -1658,7 +1682,7 @@ def retry_exact_source(candidate, path, deadline):
         return ""
     if representation and representation.size >= large_media.MIN_BYTES:
         print(f"[MEDIA-RETRY] Video {video_id}: retrying the exact official file in ranges, up to {int(budget)}s.")
-        result = large_media.download(url, referer, path, representation, max_seconds=budget)
+        result = transfer_media(candidate, url, referer, path, representation, max_seconds=budget)
         if result == "complete":
             return url
         print(f"[MEDIA-RETRY] Video {video_id}: range transfer stopped ({result}); incomplete file was not used.")
@@ -1673,7 +1697,8 @@ def retain_media_retry(item, state, reason, *, priority=False):
     failures = safe_int(item.get("download_failures")) + 1
     item["download_failures"] = failures
     delay_minutes = 1 if priority else min(120, 20 * 2 ** min(failures - 1, 3))
-    item["next_media_attempt"] = time.time() + delay_minutes * 60
+    item["next_media_attempt"] = max(time.time() + delay_minutes * 60, item.get("media_retry_after", 0))
+    delay_minutes = max(delay_minutes, math.ceil((item["next_media_attempt"] - time.time()) / 60))
     label = item.get("video_id") or item.get("source", "unknown")
     explanations = {
         "download_failed": "the source download failed",
@@ -1811,7 +1836,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         priority_context = priority_item_context(top, state, tehran_now)
         priority_item = bool(priority_context)
         next_attempt = timestamp(top.get("next_media_attempt"))
-        if next_attempt and datetime.now(timezone.utc) < next_attempt and not priority_item:
+        if media_throttled(top) or (next_attempt and datetime.now(timezone.utc) < next_attempt and not priority_item):
             continue
         blocked = publication_block(top, cat_check, state, policy, tehran_now)
         # A website clip with unverified dimensions may turn out to be a Short.
@@ -1842,7 +1867,11 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
 
         if not prefetched and os.getenv("FOOTBALLI_LARGE_MEDIA_STAGE") == "true":
             if approved_large_media_retry(top, state):
-                representation = large_media.probe(top["mp4_url"], top.get("source_url") or top["url"])
+                try:
+                    representation = large_media.probe(top["mp4_url"], top.get("source_url") or top["url"])
+                except large_media.Throttled as error:
+                    defer_throttled_media(top, error)
+                    continue
                 if representation and representation.size >= large_media.MIN_BYTES:
                     print("[LARGE-MEDIA] Approved retry left for the separate transfer stage.")
                     continue
@@ -1854,7 +1883,7 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             downloaded_url = retry_exact_source(top, video_file, deadline)
         else:
             downloaded_url = download_candidate(top, video_file, state, deadline, **download_options)
-        if (not downloaded_url and not top.get("programme_hold") and priority_item
+        if (not downloaded_url and not media_throttled(top) and not top.get("programme_hold") and priority_item
                 and deadline - time.monotonic() > 150):
             top["download_failures"] = max(1, safe_int(top.get("download_failures")))
             print(f"[PRIORITY-RETRY] Refreshing source page for {top.get('video_id', 'candidate')}.")
@@ -2816,6 +2845,8 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
             if extended:
                 extended_used = True
                 downloaded = retry_exact_source(candidate, path, deadline)
+                if media_throttled(candidate):
+                    request["retry_at"] = candidate["media_retry_after"]
             else:
                 downloaded = download_candidate(candidate, path, state, deadline, **options)
             if not downloaded:
@@ -2861,7 +2892,7 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
             review.setdefault("receipts", {})[str(request["message_id"])] = reason
             request["last_reason"] = reason
         if key in requests:
-            request["retry_at"] = time.time() + 25 * 60
+            request["retry_at"] = max(time.time() + 25 * 60, request.get("retry_at", 0))
     return prepared
 
 
@@ -3001,6 +3032,10 @@ def process_long_review(state, transfer_deadline):
     with tempfile.TemporaryDirectory(prefix="footballi-review-", dir=os.getenv("RUNNER_TEMP")) as directory:
         try:
             representation = large_media.probe(url, source, review=True)
+        except large_media.Throttled as error:
+            defer_throttled_media(item, error)
+            telegram.checkpoint(state, save_state)
+            return
         except large_media.SourceUnavailable:
             retain_media_retry(item, state, "review_source_unreachable")
             telegram.checkpoint(state, save_state)
@@ -3008,7 +3043,7 @@ def process_long_review(state, transfer_deadline):
         if representation and representation.size < large_media.MIN_BYTES:
             representation = None
         print(f"[LONG-REVIEW] {key} starting {'ranges' if representation else 'full transfer'}")
-        result = large_media.download(url, source, os.path.join(directory, "review.mp4"), representation,
+        result = transfer_media(item, url, source, os.path.join(directory, "review.mp4"), representation,
                                       max_seconds=transfer_deadline - time.monotonic(), review=True)
         if result != "complete":
             print(f"[LONG-REVIEW] {key} stopped: {result}")
@@ -3114,6 +3149,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                                "exact_mp4": True, "download_failures": 0}
             if exact_retry and not exact_recheck and not changed_revision and exact_source_retry_url(exact_candidate):
                 downloaded = retry_exact_source(exact_candidate, path, deadline)
+                if media_throttled(exact_candidate):
+                    candidate["media_retry_after"] = exact_candidate["media_retry_after"]
             else:
                 downloaded = download_candidate(exact_candidate, path, state, deadline, max_seconds=210)
         else:
@@ -3315,7 +3352,7 @@ def process_large_media():
             continue
         priority = is_priority_item(item, state, now)
         next_attempt = timestamp(item.get("next_media_attempt"))
-        if next_attempt and now < next_attempt and not priority:
+        if media_throttled(item) or (next_attempt and now < next_attempt and not priority):
             continue
         route = telegram.approval_route(state, item)
         if queued_programme_hold(item, route):
@@ -3324,7 +3361,12 @@ def process_large_media():
             continue
 
         referer = item.get("source_url") or item["url"]
-        representation = large_media.probe(identity[1], referer)
+        try:
+            representation = large_media.probe(identity[1], referer)
+        except large_media.Throttled as error:
+            defer_throttled_media(item, error)
+            save_state(state)
+            return
         checked += 1
         if representation and large_media.MIN_BYTES <= representation.size <= large_media.MAX_BYTES:
             break
@@ -3339,7 +3381,7 @@ def process_large_media():
     with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
         path = os.path.join(directory, "video.mp4")
         print(f"[LARGE-MEDIA] Video {item.get('video_id', 'unknown')}: starting download ({representation.size:,} bytes).")
-        result = large_media.download(identity[1], referer, path, representation,
+        result = transfer_media(item, identity[1], referer, path, representation,
                                       max_seconds=transfer_deadline - time.monotonic())
         if result != "complete":
             print(f"[LARGE-MEDIA] Transfer stopped ({result}); partial file discarded.")
