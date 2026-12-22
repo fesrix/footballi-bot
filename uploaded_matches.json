@@ -108991,7 +108991,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "امیرحسین صادقی: نگران نقل‌وانتقالات استقلال هستم",
       "priority_summary": false,
@@ -109095,7 +109095,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T18:32:18.796093+00:00",
+    "finished_at": "2026-12-22T22:02:32.942549+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109126,6 +109126,14 @@
         "quality_or_format_rejected": 561,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 9,
+      "short": 12,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797961845.46214,
@@ -146611,20 +146619,28 @@
         "reviewed_at": 1797962624,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyyhjbvjQ4DiLQrwfR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bafc40d3ba3f54ab486b1eb1e76e768cfdd03702697b5b12c002498d87f2ca1a",
+        "reviewed_at": 1797964357,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 195,
+      "read": 203,
       "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -146636,14 +146652,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 195,
+      "read_units": 203,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5RVp6Uk9WRkUwVDFSSk0wNTZUWE5OVkdNMVRucEZORTlFWnpGT1JHYzFUV3BqTTAxNWQybFdWMlF6WWxaV2QxVXhXa3RWU0dONlRGZEdRbHBWYURWTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RGWllRbFJXYTNCUlpIcE5kRmxWUm14VFNHdDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxRVdUSlBSRlV4VGtSVmVVNVVTWE5OVkdNMVRucEZkMDVxV1RST1ZGVXdUbFJKTVUxcGQybFdWMlExVVRKd1JWUkdaSEJqYlRsQ1l6RkpOR1JYT1hwVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JHRnJVazFXTW14NVlqQkdlbFZxYURGaU0wNVRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -146692,7 +146708,7 @@
             "other.removed": 1,
             "conversation.model_no_reply_needed": 14,
             "conversation.model_banter_keep": 19,
-            "conversation.model_criticism_keep": 36,
+            "conversation.model_criticism_keep": 37,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
@@ -147244,7 +147260,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797953302.2148569
+      "next_media_attempt": 1797966040.606309,
+      "long_review_attempt_at": 1797964360.6063087
     },
     {
       "video_id": 1084088,
@@ -187042,7 +187059,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-22",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 520,
       "unclassified": 8,
       "ambiguous": 84,
@@ -194098,17 +194115,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "DbMPKVf3P7o": {
-      "source_id": "instagram:DhQd2XgN9pz",
-      "url": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/966276510_2417230725773201_7300163454323603380_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzg3NDU0MzY5Nzk3NTkyMzMwMTAwNzUxODg2MjA5MjQ3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=TAxp5uYvg7UQ7kNvwEUvtka&_nc_oc=AdqsumlDKWLj8k5CPWYm334mqz9vGvk1JApLpqom6vdO1FjhJzJyDUtyoC36USVAzcE&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=J92yVmFFiDbTkE8nIzeX1g&_nc_ss=70b8c&_nc_ct=FQQlBhUILDwVCBUKJQQAAAA&oh=00_AQXDXM800JHPW_nUUl4u4FRQzBov3DR8EYLuhJCbllpaOA&oe=6B3095F3",
-      "sha256": "ae739e1fd38c1b23eacddf7188b6cbb200791bcbfbe4035a1a1c81dbeb49894c",
-      "created_at": 1797961833.1078568,
-      "checks": 2,
-      "next_check": 1797965546.989111,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
