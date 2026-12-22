@@ -1615,7 +1615,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 412,
+      "attempt_count": 413,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1686,7 +1686,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 287,
+      "attempt_count": 288,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1741,7 +1741,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 36,
+      "attempt_count": 37,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1763,6 +1763,38 @@
           "outcome": "pending"
         }
       }
+    },
+    {
+      "video_id": 1084168,
+      "published_at": 1797981121.0,
+      "discovered_at": 1797981169.5956144,
+      "url": "https://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "title": "گفت و گو با رئیس هیات فوتبال شمالغرب استان تهران",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,فدراسیون فوتبال,هیات فوتبال تهران,فوتبالی,گزارش روز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-fafd5623-caf3-4d8c-bd49-74b4312a4b7e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/szpJrgqtp2Z6HNnSUgopv7UV8DsAMBeka8aouidI.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "source_published_at": 1797981121.0,
+      "source_first_seen_at": 1797981169.3471742,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797981169.5958095,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "download_failures": 1,
+      "next_media_attempt": 1797984402.8176305
     }
   ],
   "organized_playlist_vids": [
@@ -109689,12 +109721,12 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T03:02:31.561335+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-23T03:16:49.833972+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "review_download_failed": 1
+      "download_failed": 1
     },
     "uploads": {
       "main": 0,
@@ -109714,16 +109746,16 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 304,
-        "editorial_approval_missing": 18,
+        "editorial_approval_missing": 17,
         "quality_or_format_rejected": 564,
         "missing_audio": 7
       }
     },
-    "queue_size": 3,
+    "queue_size": 4,
     "daily_uploads": {
       "main": 4,
       "short": 3,
@@ -147593,21 +147625,32 @@
         "reviewed_at": 1797980554,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzMeq5yTtNBk7evNZV4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "3f7b94546daa9e328e022ca541213cbbbbae6b86d932ac8fe20256db84cbacd2",
+        "reviewed_at": 1797983220,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzMeq5yTtNBk7evNZV4AaABAg.AejkaRnRLiaAejlwozg4Gm",
+        "video": "X1YZjgmg07E",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 331,
-      "write": 250,
+      "read": 341,
+      "write": 300,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -147618,14 +147661,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 331,
-      "write_units": 250,
+      "read_units": 341,
+      "write_units": 300,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU5RVZUVk5WR3N3VFZSQk1rNUVVWE5OVkdNMVRtcFZORTVVYTNoUFZGRjRUVVJaTUU1RGQybFdWMlF6VG0xd1RWTkVhRmhOVlc4MFpHMTRTV1F5TVVsVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak1tRnJlRWxQUm1ONFUycG9NbUpGYUROaVZXaExUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1VVFYbE5hbEY1VGxSTk5VOUVaM05OVkdNMVRtcFJNVTFFU1hsT1JFa3hUWHByTkU5RGQybFdWMlEwWkd4V1ZWRlhaRkZVYlVvMFZHcE9iRlZyY0RaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb01sWldVa0phTVVKUFdXNW9UMDB5VmxOVGJuQkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147667,7 +147710,7 @@
             "tactics.insufficient_reply_quality": 1
           },
           "2026-12-22": {
-            "conversation.model_reply": 18,
+            "conversation.model_reply": 19,
             "conversation.draft_risk": 1,
             "conversation.insufficient_reply_quality": 11,
             "conversation.model_delete": 2,
@@ -147679,8 +147722,8 @@
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 2,
             "conversation.draft_anchor_mismatch": 8,
-            "conversation.ready": 7,
-            "conversation.sent": 7,
+            "conversation.ready": 8,
+            "conversation.sent": 8,
             "result.model_banter_keep": 1,
             "result.model_no_reply_needed": 1,
             "conversation.model_uncertain_keep": 3,
@@ -147807,7 +147850,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147818,7 +147861,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147829,7 +147872,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147840,7 +147883,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147851,7 +147894,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147862,7 +147905,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147873,7 +147916,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147884,7 +147927,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       },
       {
@@ -147895,11 +147938,11 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T03:01:01.544143+03:30",
+    "fetched_at": "2026-12-23T03:14:35.915078+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -147933,33 +147976,6 @@
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
       "next_media_attempt": 1797983549.2610288
-    },
-    {
-      "video_id": 1084168,
-      "published_at": 1797981121.0,
-      "discovered_at": 1797981169.5956144,
-      "url": "https://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-      "title": "گفت و گو با رئیس هیات فوتبال شمالغرب استان تهران",
-      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,فدراسیون فوتبال,هیات فوتبال تهران,فوتبالی,گزارش روز",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-fafd5623-caf3-4d8c-bd49-74b4312a4b7e.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/szpJrgqtp2Z6HNnSUgopv7UV8DsAMBeka8aouidI.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
-      "source_published_at": 1797981121.0,
-      "source_first_seen_at": 1797981169.3471742,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797981169.5958095,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1084165,
@@ -148272,7 +148288,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797970942.6295102
+      "next_media_attempt": 1797984904.819747,
+      "long_review_attempt_at": 1797983224.8197463
     },
     {
       "video_id": 1084132,
@@ -186456,8 +186473,7 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1084132": {
         "status": "waiting",
@@ -186472,14 +186488,11 @@
     },
     "updated_at": 1797983069.9862502,
     "keyboard_codes": [
-      "7F25EBECA89B",
-      "5BA602528D4C"
+      "7F25EBECA89B"
     ],
-    "receipts": {
-      "3075": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -188586,7 +188599,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 527,
       "unclassified": 3,
       "ambiguous": 88,
