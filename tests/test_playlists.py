@@ -136,3 +136,123 @@ class PlaylistTests(unittest.TestCase):
             organize_existing_channel_videos(service, [row], STATIC_PLAYLIST_IDS, state)
         service.playlistItems.return_value.insert.assert_called_once()
         self.assertNotIn("pending_static", metadata)
+
+
+class FanCoverageTests(unittest.TestCase):
+    def test_direct_opinion_or_reported_fans_only(self):
+        for short in (False, True):
+            for title in ("نظر هواداران آبی درباره تاکتیک سرمربی پس از بازی آبی و سبز",
+                          "در پایان بازی روز گذشته آبی برابر سبز، هواداران آبی معتقد بودند که تیم دفاعی بازی کرد!",
+                          "گفت‌وگو با هواداران تیم نمونه بعد از مسابقه"):
+                keys = detect_all_matching_playlists(title, is_short=short)
+                self.assertIn("FANS_STADIUM", keys)
+                self.assertEqual("SHORTS" in keys, short)
+            for title in ("سرمربی درباره هواداران صحبت کرد", "بازیکن: برد را به هواداران تقدیم می‌کنم",
+                          "خبر روز | نظر هواداران آبی درباره بازی", "مربی: نظر هواداران درباره بازی مهم است"):
+                self.assertNotIn("FANS_STADIUM", detect_all_matching_playlists(
+                    title, "نظر هواداران درباره بازی", short))
+
+    def test_anecdote_cannot_trigger_or_replay_national_team_hint(self):
+        title = "مربی نمونه: قرار بود به استقلال بروم اما نشد"
+        source = title + "، قلعه نویی هنوز هم از من می‌پرسد چرا به استقلال نیامدی"
+        self.assertNotIn("TEAM_MELLI",detect_all_matching_playlists(title, is_short=True, source_title=source))
+        self.assertIn("TEAM_MELLI",detect_all_matching_playlists("قلعه‌نویی درباره تیم ملی فوتبال ایران"))
+        self.assertNotIn("TEAM_MELLI",detect_all_matching_playlists("نظر قلعه‌نویی درباره تیم ملی فوتسال ایران"))
+        state = {"published_metadata":{"clip":{"source_title":source,
+                 "pending_static":{"keys":["TEAM_MELLI"],"attempts":0}}}}
+        api = Mock()
+        organize_existing_channel_videos(api,[{"video_id":"clip","title":title,"public":True}],STATIC_PLAYLIST_IDS,state)
+        api.playlists.assert_not_called()
+        self.assertNotIn("pending_static",state["published_metadata"]["clip"])
+
+    def test_display_only_fan_hint_survives_deadline_and_transient_failure(self):
+        from footballi_uploader import remember_static_matches
+        from test_archive_playlist_worker import api, record
+        key = "FANS_STADIUM"
+        pid = STATIC_PLAYLIST_IDS[key]
+        meta = {"title":"دیدگاه هواداران آبی درباره بازی امروز"}
+        remember_static_matches(meta, "حاشیه بازی")
+        state = {"published_metadata":{"fixture0001":meta}}
+        service = api(playlists=[record(pid, PLAYLIST_DEFINITIONS[key]["title"])])
+        row = {"video_id":"fixture0001","title":meta["title"],"public":True}
+        with patch.object(service.playlists.return_value, "list", side_effect=TimeoutError):
+            organize_existing_channel_videos(service,[row],STATIC_PLAYLIST_IDS,state)
+        self.assertEqual(meta["pending_static"],{"keys":[key],"attempts":1})
+        for _ in range(2):
+            organize_existing_channel_videos(service,[row],STATIC_PLAYLIST_IDS,state)
+        service.playlistItems.return_value.insert.assert_called_once()
+        self.assertNotIn("pending_static",meta)
+
+    def test_approved_reel_transient_picture_retry_then_single_fan_insert(self):
+        import hashlib
+        import io
+        import os
+        import tempfile
+        import time
+        from contextlib import redirect_stdout
+        from unittest.mock import MagicMock
+        import footballi_uploader as u
+        from test_archive_playlist_worker import api, record
+        from test_instagram_audio_pair import candidate
+        from telegram_fixtures import owner_card
+
+        item = candidate()
+        raw = "در پایان بازی روز گذشته استقلال برابر فجر، هواداران استقلال معتقد بودند که تاکتیک مربی حریف دفاعی بوده و جذاب نبود!"
+        item.update(title=raw, description=raw, instagram_raw_caption=raw, verified_is_short=True,
+                    instagram_title_hold=True, learning_factor=1)
+        data = b"synthetic" * 1000
+        card = owner_card(item,hashlib.sha256(data).hexdigest())
+        card["instagram_title_required"] = True
+        key = u.telegram.source_id(item)
+        state = {"pending_queue":[item], "telegram_review":{"items":{key:card}},
+                 "uploaded_urls":[], "seen_mp4s":[], "uploaded_titles":[], "seen_raw_titles":[],
+                 "daily_uploads":{}, "last_run":{"uploads":{}, "learning":{}, "media_retries":{}},
+                 "playlists":{"SHORTS":"shorts","ESTEGHLAL":"club"}}
+        pid = STATIC_PLAYLIST_IDS["FANS_STADIUM"]
+        yt = api(playlists=[record(pid,PLAYLIST_DEFINITIONS["FANS_STADIUM"]["title"])])
+        insert = yt.videos.return_value.insert
+        insert.return_value.next_chunk.return_value = None, {"id":"fixture0001"}
+        session = MagicMock()
+        http = session.__enter__.return_value.get
+        success = MagicMock(status_code=200,headers={})
+        success.__enter__.return_value=success
+        success.iter_content.return_value=[data]
+        http.side_effect=[u.instagram_audio.requests.ConnectionError("private-query"), success]
+        fresh = dict(item)
+        fresh["mp4_url"] = item["mp4_url"] + "?fresh=1"
+        fresh["instagram_audio_pair"] = dict(item["instagram_audio_pair"],video_url=fresh["mp4_url"])
+        output = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(output), \
+             patch.dict(os.environ,{"FOOTBALLI_ORIGINALS_ONLY":"true","FOOTBALLI_TELEGRAM_PREVIEW_ONLY":"false",
+                "FOOTBALLI_TELEGRAM_CHECKPOINT":"false","GEMINI_API_KEY":"","ARVAN_API_KEY":""}), \
+             patch.object(u,"save_state"), patch.object(u,"MediaFileUpload"), \
+             patch.object(u,"publication_block",return_value=""), patch.object(u,"call_prepare_thumbnail"), \
+             patch.object(u,"get_exact_video_dimensions",return_value=(720,1280,16)), \
+             patch.object(u.media_utils,"inspect_audio_file",return_value=("",-1.5)), \
+             patch.object(u.instagram_audio.requests,"Session",return_value=session), \
+             patch.object(u.instagram_audio,"recover_picture",return_value="existing_audio"), \
+             patch.object(u,"fetch_instagram_reels",return_value=[fresh]) as refresh:
+            def run():
+                u.process_queue(yt,state,{"revision":"test"},"today",set(),set(),set(),tmp,
+                                time.monotonic()+450,priority_only=True)
+            run()
+            run()
+            self.assertEqual(http.call_count,1)
+            refresh.assert_not_called()
+            insert.assert_not_called()
+            self.assertIn("Reel picture download: connection failed",output.getvalue())
+            self.assertNotIn("private-query",output.getvalue())
+            item["next_media_attempt"]=0
+            run()
+            run()
+            refresh.assert_called_once()
+            self.assertEqual(http.call_args.args[0],fresh["mp4_url"])
+            insert.assert_called_once()
+            self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["description"],raw)
+            self.assertEqual(card["status"],"published")
+            meta = state["published_metadata"]["fixture0001"]
+            self.assertIn("FANS_STADIUM",meta["pending_static"]["keys"])
+            organize_existing_channel_videos(yt,[{"video_id":"fixture0001","title":meta["title"],"public":True}],
+                                             state["playlists"],state)
+            ids = [c.kwargs["body"]["snippet"]["playlistId"] for c in yt.playlistItems.return_value.insert.call_args_list]
+            self.assertCountEqual(ids,["shorts",pid,"club"])
