@@ -538,6 +538,8 @@ def verified_reel_caption(candidate, record, *, held):
 def missing_reel_fact(candidate, card, *, held):
     """Only a verified Instagram Short can use this last-resort authoring path."""
     caption = verified_reel_caption(candidate, card, held=held)
+    if caption and source_packaging.speaker_quote_title(publication_source_title(candidate), caption) == "":
+        return ""
     return source_packaging.reel_title_fact(caption) if caption else ""
 
 
@@ -548,6 +550,9 @@ def automatic_instagram_title(candidate, record, *, held=False):
         return ""
     title = publication_source_title(candidate)
     lead = source_packaging.instagram_caption_headline(caption)
+    quote = source_packaging.speaker_quote_title(title, caption)
+    if quote is not None:
+        return quote
     legacy_clip = len(title) == 95 and lead.startswith(title) and len(lead) > len(title)
     if (source_packaging.specific_instagram_title(title) and not legacy_clip
             and not source_packaging.clipped_source_prefix(title, lead)):
@@ -2003,6 +2008,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             return False
         candidate.pop("instagram_caption_hold", None)
         candidate.pop("instagram_caption_retry_at", None)
+        if (not (owner_title or recovered_title) and not footballi_show(candidate)
+                and source_packaging.speaker_quote_title(publication_source_title(candidate),
+                                                        candidate["instagram_raw_caption"]) == ""):
+            candidate["instagram_title_hold"] = True
+            approval_card["instagram_title_required"] = True
         if candidate.get("instagram_title_hold") and not (owner_title or recovered_title):
             # Recompute after any media refresh. Never trust an old Telegram offer.
             recovery_fact = missing_reel_fact(candidate, approval_card, held=True)
@@ -3182,6 +3192,11 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             print("[TELEGRAM-REEL] Same-Reel rendition passed the decoded audio check.")
         topic = short_caption_packaging(candidate)[0] if short and not episode and not manual_revision else ""
         title = format_upload_title(candidate["title"], candidate, episode, short_topic=topic)
+        if short and not episode and not manual_revision and originals.official_reel(candidate):
+            quote = source_packaging.speaker_quote_title(publication_source_title(candidate),
+                                                        candidate.get("instagram_raw_caption") or "")
+            if quote:
+                title = quote
         hold = (originals.review_prohibited(candidate, downloaded, {"title": title})
                 if originals.official_reel(candidate) else originals.prohibited(candidate, downloaded, title))
         if not manual_revision and hold:
