@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-21 → 2026-12-19
-- Tracked videos: 551
+- Tracked videos: 552
 - Queue size: 2
 - Uploads today: 6
 
@@ -14,18 +14,19 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
+- 2 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 10 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 541 videos: The file did not pass the video quality or format checks.
 - Telegram review, 290 videos: Declined during Telegram review.
+- Retry, 1 events: Review source policy hold.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +34,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 201 | 1703203 | 752628.0 | 1781 |
-| VIDEO | 311 | 327960 | 567092.0 | 620 |
+| VIDEO | 312 | 327960 | 567092.0 | 620 |
 | SUMMARY | 19 | 44448 | 159376.0 | 85 |
 | POSHTE_KHAT | 11 | 5012 | 12001.0 | 12 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -41,29 +42,22 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 5; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open C7_6ZmZ-BlQ in Studio](https://studio.youtube.com/video/C7_6ZmZ-BlQ/editor)
+- Regular long videos: 1; Shorts: 5; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-19 | Revision: 749ccff2ccebc26a
+- Data through: 2026-12-19 | Revision: a38a118b7787b607
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 213 mature samples, preferred Tehran times: 16:00
-- short: 142 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 12:53 Tehran | Title style: default | Queue factor: 1
+- main: 215 mature samples, preferred Tehran times: 16:00
+- short: 145 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-22
-- Public uploads indexed: 503 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 84 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 504 | Awaiting classification: 2 | Reviewed against archive decisions: 147 | Ambiguous: 84 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
@@ -76,7 +70,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 12 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 23 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 56 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 57 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLeTruie5PVSg) فوتبال برتر · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLfu5X5snZYqc) ویدیوهای کوتاه (Shorts) · 157 related videos
