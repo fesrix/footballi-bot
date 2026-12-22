@@ -109556,7 +109556,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سردار آزمون و استقلال؛ انتقالی که می‌تواند بمب فصل باشد!",
       "priority_summary": false,
@@ -109585,7 +109585,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T21:17:36.038467+00:00",
+    "finished_at": "2026-12-23T00:52:16.584206+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109624,6 +109624,14 @@
         "quality_or_format_rejected": 562,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 2,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797974264.355711,
@@ -147278,21 +147286,56 @@
         "reviewed_at": 1797972283,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzGyPvGXB8McG1Zn-J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d4b3e0ece74db4a1b767fe9996a8a34bae0814c969d91a92267a9d1174dadf11",
+        "reviewed_at": 1797974543,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzvCBSx8x71eCwx90t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "66db5cbe09627cb6a41144412c4c7579dba97af5e2f21592ea1033043937dad1",
+        "reviewed_at": 1797974543,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxHqHzmaYogv-bLBpp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6affdab6192485d657d3ca85206bc1022d1194cca3f023156b0d0231352e8894",
+        "reviewed_at": 1797974543,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxq1SNLsc1RSRAZqix4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "c41efca2f1a481978ee7ae72faa8d04ffb083a7760925b7aa728c22f65ab23fb",
+        "reviewed_at": 1797974545,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugxq1SNLsc1RSRAZqix4AaABAg.AejVsB3nAg1AejWOoDXx_q",
+        "video": "f0Xppw6trME",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 271,
-      "write": 100,
+      "read": 281,
+      "write": 150,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
-      "replied": 0,
+      "reviewed_no_reply": 3,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -147303,14 +147346,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 271,
-      "write_units": 100,
+      "read_units": 281,
+      "write_units": 150,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1Nlp6Sk9hbXN6VFZSQmVFNTZVWE5OVkdNMVRucFpNMDlFV1RKUFZHTjRUVVJGTTA1RGQybFdWMlEwVkVoU2FGRnJXblZUUlRGMFVtcHNWbHBZV25GV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RXUkhSa05TYlRWSlZGY3hSMDlXVm14a2JYQlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVUxcVdUTk5WRWw0VG1wWmQwOVVUWE5OVkdNMVRucFZlVTVxWTNoTmFrVXlUbXBCTlUxNWQybFdWMlExV1cxT2MxUlRNVFprYTFwUFRVWTVTbU5HV21aYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FWa3llRTVNV0hBeVVtczBkMWd3YkhkV2JEbHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147352,20 +147395,20 @@
             "tactics.insufficient_reply_quality": 1
           },
           "2026-12-22": {
-            "conversation.model_reply": 10,
+            "conversation.model_reply": 11,
             "conversation.draft_risk": 1,
             "conversation.insufficient_reply_quality": 6,
             "conversation.model_delete": 2,
             "other.removed": 1,
             "conversation.model_no_reply_needed": 18,
-            "conversation.model_banter_keep": 24,
-            "conversation.model_criticism_keep": 47,
+            "conversation.model_banter_keep": 26,
+            "conversation.model_criticism_keep": 48,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
             "conversation.draft_anchor_mismatch": 4,
-            "conversation.ready": 4,
-            "conversation.sent": 4,
+            "conversation.ready": 5,
+            "conversation.sent": 5,
             "result.model_banter_keep": 1,
             "result.model_no_reply_needed": 1,
             "conversation.model_uncertain_keep": 3,
@@ -147377,7 +147420,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998873,
+  "last_successful_run_slot": 998874,
   "footballi_recent_publications": {
     "1084152": 1797974152.671831,
     "1084151": 1797974152.671831,
@@ -187949,22 +187992,22 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-23",
-      "attempts": 0,
-      "added": 0,
-      "new_added": 0,
+      "attempts": 6,
+      "added": 6,
+      "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 15
+      "classified_attempts": 16
     },
     "weekly": {
       "since": "2026-12-21",
-      "new_added": 0,
+      "new_added": 6,
       "archive_added": 0
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "deferred (YouTube HTTP 404)",
-      "scanned": 527,
+      "status": "ready",
+      "scanned": 528,
       "unclassified": 0,
       "ambiguous": 89,
       "ambiguous_examples": [
@@ -187994,8 +188037,8 @@
         {
           "title": "نشست‌های خبری فوتبال ایران",
           "videos": 6,
-          "required": 6,
-          "reason": "recent_demand",
+          "required": 0,
+          "reason": "existing_private_or_ambiguous",
           "demand_signals": 2,
           "examples": [
             "1NH2LVmh5do",
@@ -188119,7 +188162,7 @@
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 60
+          "related": 61
         },
         {
           "id": "PLc20gneNt7W0",
@@ -188134,15 +188177,18 @@
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 165
+          "related": 166
         }
       ],
-      "added_today": 0,
+      "queued": 3,
+      "verified_missing": 0,
+      "missing_examples": [],
+      "added_today": 6,
       "archive_added_today": 0,
-      "new_added_today": 0,
+      "new_added_today": 6,
       "weekly": {
         "since": "2026-12-21",
-        "new_added": 0,
+        "new_added": 6,
         "archive_added": 0
       }
     },
@@ -191620,7 +191666,7 @@
       "TzE7jp-EQrA": {
         "title": "کارشناسی داوری استقلال - شمس آذر با غلامرضا جباری",
         "published_at": "2026-12-12T16:32:54Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "27787b56328d49148b86baa013be1402059d8417b163a99b918e8137863e9636",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191633,7 +191679,7 @@
       "EgYP-p0GPgM": {
         "title": "نکونام: به خاطر توهینی که به تیم و بازیکنانم شد صحبت نمی کنم",
         "published_at": "2026-12-12T16:43:39Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "292ed7d78944aa8d6976b47bc173e0820cdf4cd9380786ed5e9bb4c18b10f8e7",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191644,7 +191690,7 @@
       "6lmSmjurLQs": {
         "title": "حدادی‌فر: در اختیار گرفتن بازیکنان لیگ برتری خیلی سخت است",
         "published_at": "2026-12-12T16:41:02Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "e8c1601e55fd36ee910f76a556e0b0b535a0bbfc794ad0aaccd34c96464ec0c7",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191655,7 +191701,7 @@
       "HDW-JvZZnUk": {
         "title": "دهنوی: فوتبال ما نسبت به گذشته خیلی افت کرده و کار دارد",
         "published_at": "2026-12-12T16:38:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "823fd9be13339dcf6984a3d46a074b3691e26489078cf6e98255fb85049bea3b",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191666,7 +191712,7 @@
       "QtI27JTRRD0": {
         "title": "رجب زاده: امتیاز گرفتن از تراکتور سخت است",
         "published_at": "2026-12-12T16:38:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "23a6d63d11fe889a389756cf6e53d2713fbae57fd1acdf0a454aca0be8a18a3b",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191679,7 +191725,7 @@
       "bNrqIe0yMss": {
         "title": "هوادار نوجوان استقلال: به عشقِ آقا صالح",
         "published_at": "2026-12-12T17:00:49Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "768d6513ef24100888c6305b2df2c06266bbf317f7d06b2063e53531c68435a8",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191692,7 +191738,7 @@
       "Q_6GgjoeDOs": {
         "title": "سحرخیزان، این‌بار فرصت سوزی نکرد!",
         "published_at": "2026-12-12T17:00:42Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "07e61bb4d94e7399f08c6eab387d81d394acca092bf0adef18cce098c2c121ab",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191705,7 +191751,7 @@
       "31rAz8NJzgs": {
         "title": "آسانی: بزرگترین مهاجمان دنیا هم موقعیت خراب می‌کنند",
         "published_at": "2026-12-12T17:00:34Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d977426f7b9ea0a927fb9cb17153a41ccc80cf72f1ca034628649f0f064e9a99",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191716,7 +191762,7 @@
       "o2_hKXtvtew": {
         "title": "قلی‌زاده: این برد را به هواداران تقدیم می‌کنم",
         "published_at": "2026-12-12T17:00:00Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "f64357894896b7b196cf92753537852b7a50a87ef073183a915c06d305ab0542",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191727,7 +191773,7 @@
       "bZkdzaSW8sw": {
         "title": "بیزاتی: سحرخیزان مهاجم فوق‌ العاده‌ای است",
         "published_at": "2026-12-12T16:59:51Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a81169f21476abc1c199d2619da804d5c9f0a0090fc9b41655542a0e7fd34d3c",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191738,7 +191784,7 @@
       "EV9keqgGWvE": {
         "title": "بیزاتی: شاید در نیم فصل فقط مهاجم نگیریم و در پست‌های دیگر هم بازیکن بگیریم",
         "published_at": "2026-12-12T17:03:38Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "637b8bc3e48542dd5350210d99408fbea18c79680d5ae172df2024da69b8ea39",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191749,7 +191795,7 @@
       "3l5pLsJwwVI": {
         "title": "دقیقی: بازی بسیار سختی مقابل تراکتور خواهیم داشت",
         "published_at": "2026-12-12T17:01:39Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "04fc97c6586d411e92c1d67157ec250839fd7767696ff8f54ffa4bf99b6409fd",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191762,7 +191808,7 @@
       "QbdXiO7RAS0": {
         "title": "صحبتهای بازیکنان فجرسپاسی در پایان بازی با تراکتور",
         "published_at": "2026-12-12T17:04:41Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "9bd9ccbbca8b9922dde9b9c824d34d60f68971c6011960f63bc489a38cf334ee",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191775,7 +191821,7 @@
       "92E6pAchUBg": {
         "title": "قلی‌زاده: این برد را به هواداران تقدیم می‌کنم",
         "published_at": "2026-12-12T18:14:58Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "8c250a4eeb8a28da4badfbbd3847b82399cc63b8c8320a6e57b18a06dedace7c",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191788,7 +191834,7 @@
       "N8Vk-1c2Vic": {
         "title": "گفت‌وگو با هواداران استقلال پس از پیروزی مقابل شمس آذر قزوین",
         "published_at": "2026-12-12T18:14:51Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "71bdf9a2b6c8aa62a06451d5f6db2d108e3f5fbbdc63f67d57a8f4421ca4b326",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191801,7 +191847,7 @@
       "GZsxp3J7wWw": {
         "title": "درخواست عجیب نکونام از زکی پور در دقیقه 95 برای آرام کردن بازی مقابل فجر!",
         "published_at": "2026-12-12T18:14:35Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "04c490e418c7a7aac320321e9c7cda0d987685142318f03935c0d3a1606867e1",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191812,7 +191858,7 @@
       "ylDmaem1ZPo": {
         "title": "مصاحبه جنجالی شجاع خلیل زاده پس از تساوی تراکتور مقابل فجر",
         "published_at": "2026-12-12T18:32:55Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3c600c57bfffe788efbae434379debe6a9adbcfb11a116be29c3ef7256c6c012",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191825,7 +191871,7 @@
       "Mi1gUDs-uIw": {
         "title": "بیزاتی: سعید بازیکن خیلی خوبی است و یک مهاجم فوق العاده است",
         "published_at": "2026-12-12T18:59:23Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c1ae482c36c5f1976cb936402ce4b2c23b0f2b8b8b3d06b197a3d2dd9f8900c2",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191836,7 +191882,7 @@
       "NItr7oM02lU": {
         "title": "کارشناسی داوری بازی استقلال - شمس آذر همراه با غلامرضا جباری",
         "published_at": "2026-12-12T19:21:48Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "1d1238ad1cffb253281a44c5061b06cb632f5b4998498948dc1165db2a87e92f",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191849,7 +191895,7 @@
       "vBzZnPWpSeQ": {
         "title": "وریا غفوری سرمربی شمس آذر: مقابل استقلال فرصت اشتباه ندارید",
         "published_at": "2026-12-12T19:45:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "cf3c927236717ba6f41ac3badb80c89961281909d3f12d3b211096a29a73f49b",
         "checked_day": "2026-12-13",
         "invalid_attempts": 2,
@@ -191862,7 +191908,7 @@
       "8Te9sEsj0mc": {
         "title": "ادعای وریا غفوری درباره عیسی آل کثیر و سهراب بختیاری‌زاده",
         "published_at": "2026-12-12T19:39:10Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "35e8ec10497ac197b5bffaa8d5ef0f95e34ce19c5b750d2f551a5b91b1794033",
         "checked_day": "2026-12-12",
         "classification": {
@@ -191873,7 +191919,7 @@
       "Wo-OX5BeOMs": {
         "title": "علی موسوی: مهاجمان استقلال خوب هستند اما تیمهای عربی مهاجم بین المللی دارند",
         "published_at": "2026-12-13T05:04:23Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "fb1bb4dd63b30578ae67a73eefdede5548e1a6b639cbb664ad2751288c73477c",
         "checked_day": "2026-12-14",
         "invalid_attempts": 2,
@@ -191886,7 +191932,7 @@
       "XxX9nx2X_GY": {
         "title": "توضیحات امیر قلعه نویی درباره جوان‌گرایی و اردوهای آینده تیم ملی",
         "published_at": "2026-12-13T05:04:46Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b14768ac104cd5fe8bc2a45fede5195c2b893069b7f63bc5a9c36431a18ab994",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191897,7 +191943,7 @@
       "WIyi-pkcnkQ": {
         "title": "فریده شجاعی: مشکل من در باشگاه استقلال و فدراسیون فوتبال حل شد",
         "published_at": "2026-12-13T05:04:03Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b13461cbf2c88c40bf7ba4069c09e02417c877331132f3732608af42a56e64fd",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191910,7 +191956,7 @@
       "aNor4Qh5uSU": {
         "title": "علی پورحیدری: عشق پدر من به استقلال خاص و تکرار ناپذیر است",
         "published_at": "2026-12-13T05:03:42Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ea713a6242400773e355110a5c142f733f92102bf9f635a4442e94a93d9a36c4",
         "checked_day": "2026-12-14",
         "invalid_attempts": 2,
@@ -191923,7 +191969,7 @@
       "kzsiAy5J1lA": {
         "title": "وریا غفوری: مقابل استقلال خوب بودیم، با هواداران استقلال رابطه عمیقی دارم",
         "published_at": "2026-12-13T05:03:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "dcd8ba948834e239aea1f24ae33d7a85bd187ef80d0ce4bd72bb7d2011907b5f",
         "checked_day": "2026-12-14",
         "invalid_attempts": 2,
@@ -191936,7 +191982,7 @@
       "yzjJmtWnm_4": {
         "title": "آسانی، پشت سحرخیزان درآمد!",
         "published_at": "2026-12-13T05:02:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "481aaa7caf5cd06f8721ef028281e6b2335c20b791f641fa5d6e313286ccccca",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191947,7 +191993,7 @@
       "hE4IZs6HLDQ": {
         "title": "خلیل‌زاده: بغض کردم و خسته شدم این‌قدر فحش ناموس خوردم؛ دیگر برای تراکتور بازی نمی‌کنم!",
         "published_at": "2026-12-13T05:02:22Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "5dbf91fc1ad51e2d89bb90986080e3a08c10c39af9fb053fa9484534b0e36297",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191958,7 +192004,7 @@
       "PuhnFiXJP8s": {
         "title": "رجب‌زاده: برای استقلال برنامه داریم.",
         "published_at": "2026-12-13T05:02:17Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "0bb1b575d1cb850142d4a39d054413befd4d7d70237746edaf2d477fcf33fa03",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191971,7 +192017,7 @@
       "k1OgEiOXD3k": {
         "title": "واکنش وریا غفوری به سنگ تمام گذاشتن استقلالی‌ها برای او در ابتدای مسابقه",
         "published_at": "2026-12-13T05:01:56Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "4c292b614340f5afe809b1910eca1e0b3ff67fde44cb978c08f8bc89d17adc9c",
         "checked_day": "2026-12-14",
         "classification": {
@@ -191984,7 +192030,7 @@
       "yo-zPkkfKW8": {
         "title": "قاب خانوادگی سه برادر حردانی در شهر قدس.",
         "published_at": "2026-12-13T05:01:49Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "773d95e866922940793872f9b1bff22fb3bb9122ba6dc86259663c85a1d53f9a",
         "checked_day": "2026-12-13",
         "classification": {
@@ -191997,7 +192043,7 @@
       "4I8R9WmAU6A": {
         "title": "گفت و گو با کارگردان مستند تاج سر با روایتی متفاوت از زنده یاد منصور پورحیدری",
         "published_at": "2026-12-13T05:32:39Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d3f6787e8750095a587df600bd0671d2982e3eda540a0c222be5257f89cf7f88",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192008,7 +192054,7 @@
       "pZifS2id5jE": {
         "title": "علی موسوی: در اینستاگرام با سهراب چَت می‌کنم و می‌خندیم!",
         "published_at": "2026-12-13T10:02:19Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "6ba738eab1f3f287377e18f17ce5da03b98727cfca90b97e66576e0450d10025",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192019,7 +192065,7 @@
       "Y5-gyGIVq7Q": {
         "title": "انتقاد مدیرعامل تراکتور بعد از بازی با فجرسپاسی",
         "published_at": "2026-12-13T11:04:41Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "22dac91c7527986ae5f2891c90a188d0591147c50d6ff336099cf90a10d1a8a0",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192030,7 +192076,7 @@
       "mhF26wDVTCc": {
         "title": "قلعه‌نویی:منصورخان عاشقانه، استقلال را دوست داشت",
         "published_at": "2026-12-13T11:31:45Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "18ca7fc801882f67c95801d35013ffca8a6651d512f90a868499e618c65fb298",
         "checked_day": "2026-12-14",
         "invalid_attempts": 2,
@@ -192041,9 +192087,9 @@
         }
       },
       "YvGYbu1rKUI": {
-        "title": "پُشتِ خَط/ پرسپولیس محروم می‌شود؟ براتی پاسخ می‌دهد",
+        "title": "پُشتِ خَط | پرسپولیس محروم می‌شود؟ براتی پاسخ می‌دهد",
         "published_at": "2026-12-13T15:04:07Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "42afb4c92f1d1204c1b9ea27c3b9f0d561044ae5404c77cf78f8d0d9575d5afc",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192054,7 +192100,7 @@
       "VDqJrH8IKjE": {
         "title": "جعفری: مجری تلویزیون چطور توانست چنین حرف‌هایی را بزند؟",
         "published_at": "2026-12-13T15:33:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "944a8b58a3eed4438760930495d65f39289b609600984c8819bf6a1f3fcf4cf0",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192065,7 +192111,7 @@
       "C2MzAm-i7Ok": {
         "title": "مومنی: تعطیلات نیم‌ فصل در تقویم فیفا نیست",
         "published_at": "2026-12-13T15:32:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3b4b0dcc73d20fef1d4a7ad66d952e74f80f92711707b6851ba22de0fc2af75f",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192076,7 +192122,7 @@
       "qG3QF-uO8Qo": {
         "title": "گفت‌و‌گو با کارگردان مستند خاتون، روایت‌گر زندگی مرضیه جعفری",
         "published_at": "2026-12-13T15:32:24Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "fe480893c17fb23cae6ab5c89c514512a4d4262d067a957ce4f9b5b0b755acce",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192087,7 +192133,7 @@
       "wdKJgPLHEI4": {
         "title": "بازی فجرسپاسی شیراز و تراکتور از دریچه دوربین باشگاه فجرسپاسی",
         "published_at": "2026-12-13T17:01:52Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "8422c0cbbf439767cabfc8cd6b0282f9c180ab1072c4b3ca0b618c241894c7f5",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192098,7 +192144,7 @@
       "uQLPrqCa3GY": {
         "title": "رحمتی: تجربه آسیایی بازیکنان در بازی فردا به ما کمک می‌کند",
         "published_at": "2026-12-13T18:02:26Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "afd52963912adbb1adccdcfd1f192dbf2ced9aaa23f6d6d79fe041b825793d2b",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192109,7 +192155,7 @@
       "HSEZUs6e6ZU": {
         "title": "پیروانی: اصلی‌ترین فاکتور موفقیت ما، حمایت هواداران بوده است",
         "published_at": "2026-12-13T18:32:54Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "74023957250f659483070c40744d26c69cfadd57c7fdeece9287670b6bda6042",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192120,7 +192166,7 @@
       "YMT9oRecN0g": {
         "title": "علی پورحیدری: عشق پدر من به استقلال خاص و تکرار ناپذیر است",
         "published_at": "2026-12-13T18:32:15Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a66879bd7ab24be70ec551062c8b4e96c408cc4ff29dd54260b59534d4ab8d7f",
         "checked_day": "2026-12-14",
         "invalid_attempts": 2,
@@ -192133,7 +192179,7 @@
       "eBekwcNgoic": {
         "title": "خلیل زاده: مقصر کمیته انضباطی است!",
         "published_at": "2026-12-13T19:32:01Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "2ca0747b40f37153a7e5f3d67b0733a83f2165ce3884f39d74c468d1a8bd516b",
         "checked_day": "2026-12-13",
         "classification": {
@@ -192144,7 +192190,7 @@
       "DI7ESC2_iGM": {
         "title": "پاشازاده: سحرخیزان باید توی ضربات آخر دقیق‌تر باشه",
         "published_at": "2026-12-13T20:31:43Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "acf86c68f90e05765e0855c35bb0bf7da50f3a0f84a33efca90bdec0fb4d953f",
         "checked_day": "2026-12-15",
         "invalid_attempts": 2,
@@ -192157,7 +192203,7 @@
       "LBC_AAVpDIY": {
         "title": "بازدید گاتسالوف از امکانات کم‌ نظیر کشتی ایران",
         "published_at": "2026-12-14T09:32:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "7aae8975e838d5f6db80538527bd2d6a1d0ace7a87a0662c68795a02b439d8d4",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192168,7 +192214,7 @@
       "6-6pDj7r-Fg": {
         "title": "گفت‌و‌گو با هواداران صنعت نفت آبادان پیش از بازی با گل گهر",
         "published_at": "2026-12-14T12:55:04Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "5a0aa57bf4de41a5831f5a2f8a9c3fee38dfc414c77a848e15a736c57c08a073",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192181,7 +192227,7 @@
       "vHLJd7FUWB8": {
         "title": "روایت شنیدنی هواداران صنعت نفت از نام تیم محبوبشان",
         "published_at": "2026-12-14T13:34:01Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "df9bcc28fd46ede4e48bb93df2931edbd6468c73efeb303c9d2893a1b6683ecd",
         "checked_day": "2026-12-14",
         "classification": {
@@ -192194,7 +192240,7 @@
       "ikBXLfgqT1s": {
         "title": "بخش اول گفت و گوی خبرنگاران با محمدعلی قدوسی",
         "published_at": "2026-12-14T14:48:03Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "1c0383d86f8e6b835b6c2fb78150ebe08d4a56efda9ab584a249091e59eb2d0e",
         "checked_day": "2026-12-15",
         "invalid_attempts": 2,
@@ -194646,12 +194692,25 @@
           ],
           "topic": "press"
         }
+      },
+      "X1YZjgmg07E": {
+        "title": "سردار آزمون و استقلال؛ انتقالی که می‌تواند بمب فصل باشد!",
+        "published_at": "2026-12-22T21:18:05Z",
+        "generation": 4,
+        "signature": "2beb53eb57ab43e5f4b6ac1266e3bcde74c545c0702744a7d4cfbd5b05d45b34",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
       "generation": 4,
       "last_complete": "2026-12-16",
-      "cursor": "EAAaB1BUOkNNZ0I"
+      "cursor": "EAAaB1BUOkNQb0I"
     },
     "archive_evidence": {
       "day": "2026-12-22",
@@ -195147,17 +195206,7 @@
       "id": "PLbkRMdNrkiSE"
     }
   },
-  "instagram_cover_pending": {
-    "X1YZjgmg07E": {
-      "source_id": "instagram:DhQ5n4Jzz6N",
-      "url": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/958292597_2584973485334299_6702402027009975530_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzk5NjY5MzI2NTY2MTU4MTI1ODQ5NzM0ODg2Njc2MzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=AIJiGGoX0KkQ7kNvwFhlh67&_nc_oc=AdrYVTS3XLVaIEnfJD-LsIrx4lKITzyUnAE1LrBef0DHVN8raKB5M4emd-JOJHcdYGqh77sYetAYyhzTEjG3sI50&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=QxpITUZf_gskHAZKDynieg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQUL79a3-C1Hi2aQLeJC_5QgEKARlnXP35mk8VKBkcCfiA&oe=6B30AB0F",
-      "sha256": "f687d0d250d64e21027cacc51c73bfa87a1aabf6540f3f56ef44a3b7863d1f68",
-      "created_at": 1797974264.3557067,
-      "checks": 1,
-      "next_check": 1797975730.4249485,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
