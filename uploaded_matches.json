@@ -1589,7 +1589,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 390,
+      "attempt_count": 391,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1660,7 +1660,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 265,
+      "attempt_count": 266,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1715,7 +1715,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 14,
+      "attempt_count": 15,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1782,15 +1782,58 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797960362.1447465,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 77.233,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-22T16:20:37+00:00",
+        "duration_seconds": 77.233,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084126,
+      "published_at": 1797960624.0,
+      "discovered_at": 1797961156.9868362,
+      "url": "https://footballi.net/video/1084126/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A7%D8%B1%D8%AF%DA%A9%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "تمرینات تیم چادرملو اردکان پیش از تقابل با پرسپولیس",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | پرسپولیس,ویدیوی داخلی,لیگ برتر ایران,چادرملو اردکان,تمرین چادرملو",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-eb7a5eaa-2585-4112-9faa-37324106ac19.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/HL7YXHmnX15fmh1uSXFHlT48tPKAAtmhJfSAmzeu.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084126/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A7%D8%B1%D8%AF%DA%A9%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": 1797960624.0,
+      "source_first_seen_at": 1797961156.732936,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797961156.9870594,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1
     }
   ],
   "organized_playlist_vids": [
@@ -4859,7 +4902,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084126,
+  "max_seen_video_id": 1084129,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -108968,14 +109011,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T21:10:54.441502+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-22T17:50:25.205061+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 4,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -108988,31 +109031,7 @@
     },
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "21:09"
-    },
-    "publication_routes": {
-      "telegram_review": 4
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 300,
-        "editorial_approval_missing": 19,
-        "quality_or_format_rejected": 560,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 8,
-      "short": 10,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
+      "changes": []
     }
   },
   "last_short_upload_timestamp": 1797961198.72001,
@@ -146581,6 +146600,7 @@
   },
   "last_successful_run_slot": 998867,
   "footballi_recent_publications": {
+    "1084129": 1797961824.782617,
     "1084126": 1797961156.732936,
     "1084125": 1797960346.803834,
     "1084124": 1797960346.803834,
@@ -146679,63 +146699,62 @@
     "1083897": 1797858094.5382628,
     "1083887": 1797852727.1359487,
     "1083886": 1797850882.9737902,
-    "1083885": 1797850882.9737902,
-    "1083882": 1797850882.9737902
+    "1083885": 1797850882.9737902
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "83dfea812b2bdd34",
+        "fixture_id": "2e997c029f5a4f8d",
         "home_team": "مس کرمان",
         "away_team": "پارس جنوبی جم",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-22T21:08:44.595121+03:30",
+        "kickoff_at": "2026-12-22T21:20:02.886885+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T21:08:44.595121+03:30",
+        "fetched_at": "2026-12-22T21:20:02.886885+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "98d7a8ca873feb90",
+        "fixture_id": "6cbca5efa353c18c",
         "home_team": "سایپا",
         "away_team": "فرد البرز",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-22T21:08:44.595121+03:30",
+        "kickoff_at": "2026-12-22T21:20:02.886885+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T21:08:44.595121+03:30",
+        "fetched_at": "2026-12-22T21:20:02.886885+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-22T21:08:44.595121+03:30",
+    "fetched_at": "2026-12-22T21:20:02.886885+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1084126,
-      "published_at": 1797960624.0,
-      "discovered_at": 1797961156.9868362,
-      "url": "https://footballi.net/video/1084126/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A7%D8%B1%D8%AF%DA%A9%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
-      "title": "تمرینات تیم چادرملو اردکان پیش از تقابل با پرسپولیس",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | پرسپولیس,ویدیوی داخلی,لیگ برتر ایران,چادرملو اردکان,تمرین چادرملو",
+      "video_id": 1084129,
+      "published_at": 1797961502.0,
+      "discovered_at": 1797961825.2048779,
+      "url": "https://footballi.net/video/1084129/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%B4%D9%88%D8%AF",
+      "title": "قربانی: تراکتور می تواند قهرمان نیم فصل شود",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | جواد نکونام,تراکتور,پیروز قربانی,آلومینیوم اراک,لیگ برتر ایران",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-eb7a5eaa-2585-4112-9faa-37324106ac19.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-70021c7f-a960-43c8-845a-3fb4e7249512.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/HL7YXHmnX15fmh1uSXFHlT48tPKAAtmhJfSAmzeu.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/obLGlw6LCFgt6azNU6he6ATKpW92Z6PKjSllup2g.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084126/%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%AA%DB%8C%D9%85-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%A7%D8%B1%D8%AF%DA%A9%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
-      "source_published_at": 1797960624.0,
-      "source_first_seen_at": 1797961156.732936,
+      "source_url": "https://footballi.net/video/1084129/%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1797961502.0,
+      "source_first_seen_at": 1797961824.782617,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797961156.9870594,
+      "discovery_timestamp": 1797961825.2050388,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -184684,7 +184703,7 @@
         "video_id": "wYQ2RwgUHzg"
       },
       "instagram:DhQd2XgN9pz": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "54385b65f97078e1341b479cea75442c",
         "generation": 1,
@@ -184700,14 +184719,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "امیرحسین صادقی: نگران نقل‌وانتقالات استقلال هستم",
           "sha256": "ae739e1fd38c1b23eacddf7188b6cbb200791bcbfbe4035a1a1c81dbeb49894c",
           "button_id": "54385b65f97078e1341b479cea75442c"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:DhQjvWpN-rC": {
         "status": "published",
@@ -184776,10 +184796,7 @@
     "keyboard_codes": [
       "0ECF5F69A999"
     ],
-    "receipts": {
-      "3000": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "3001": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
