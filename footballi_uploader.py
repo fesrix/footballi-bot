@@ -2008,11 +2008,21 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     website_long = is_website_long(candidate, is_short)
     website_title = website_description = ""
     website_episode = False
+    subject_first = website_long and route == "trusted_show" and title_category == "POSHTE_KHAT"
     if website_long:
         original_title = candidate.get("source_website_title") or publication_source_title(candidate)
         editorial = candidate.get("source_website_description") or candidate.get("source_editorial_description") or ""
-        website_title = source_packaging.website_source_title(original_title, editorial, title_category,
+        subject_first = subject_first and bool(source_packaging.trusted_episode_subject(original_title))
+        title_input = original_title
+        if subject_first and not source_packaging.website_title_valid(
+                source_packaging.canonicalize_poshte_khat(original_title, programme=True)):
+            # Collapse repeated branding before the source length check can drop a section.
+            title_input = source_packaging.subject_first_episode_title(original_title)
+        website_title = source_packaging.website_source_title(title_input, editorial, title_category,
             programme_brand=footballi_show(candidate) == "POSHTE_KHAT")
+        if subject_first and website_title == POSHTE_KHAT_TITLE:
+            # A section-boundary fallback must never leave just the programme name.
+            website_title = ""
         if not website_title:
             candidate["website_title_hold"] = True
             print("[TITLE] Website title deferred: no safe specific source title.")
@@ -2212,6 +2222,13 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             recovery_fact = missing_reel_fact(candidate, approval_card, held=False)
             if recovery_fact:
                 metadata["title"] = recovery_fact
+        if subject_first:
+            # Keep the original inputs to prose and hashtag selection. Verify the exact outgoing title.
+            website_title = source_packaging.subject_first_episode_title(website_title)
+            metadata["title"] = source_packaging.subject_first_episode_title(metadata["title"])
+            if not website_episode:
+                website_episode = True
+                metadata["description"] = source_packaging.episode_intro(metadata["description"])
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
         if recovery_fact and decision == "approved":
             # Only spend after the exact bytes, rights and source have passed.

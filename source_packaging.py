@@ -68,6 +68,36 @@ def episode_title(title):
     return styled if website_title_valid(styled) else title
 
 
+_EPISODE_EDGE = _POSHTE_KHAT_PROSE_RE.pattern + r"(?:[ \t\u200c]+فوتبالی)?"
+_EPISODE_DIVIDER = r"[ \t\u200c\u200d]*[/／|][ \t\u200c\u200d]*"
+_SHOW_START = re.compile(r"^[ \t]*" + _EPISODE_EDGE + _EPISODE_DIVIDER)
+_SHOW_END = re.compile(_EPISODE_DIVIDER + _EPISODE_EDGE + r"[ \t\u200c\u200d]*$")
+
+
+def trusted_episode_subject(title):
+    """Remove only delimited edge labels on a verified website episode."""
+    subject = title
+    while True:
+        clean = _SHOW_END.sub("", _SHOW_START.sub("", subject, count=1), count=1)
+        if clean == subject:
+            break
+        subject = clean.strip(" \t")
+    if subject == title or not subject or re.fullmatch(_EPISODE_EDGE, subject):
+        return ""
+    return subject
+
+
+def subject_first_episode_title(title):
+    """Keep the complete subject, using compact spacing only at the limit."""
+    subject = trusted_episode_subject(title)
+    if subject:
+        for separator in (" | ", "|"):
+            result = subject + separator + POSHTE_KHAT_TITLE
+            if website_title_valid(result):
+                return result
+    return title
+
+
 def episode_intro(description):
     """Style the first line only, after source copy, tags and credit are assembled."""
     label = "پشت خط فوتبالی"

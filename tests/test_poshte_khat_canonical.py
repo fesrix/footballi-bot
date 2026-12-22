@@ -19,7 +19,9 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
                                         "source_website_description":"در برنامه پشت‌خط درباره وضعیت تیم نمونه توضیح داده شد."})
                     self.assertTrue(ok)
                     snippet=insert.call_args.kwargs["body"]["snippet"]
-                    self.assertEqual(snippet["title"], BRAND + " | آیا تیم نمونه در رقابت حاضر می‌شود؟")
+                    topic = "آیا تیم نمونه در رقابت حاضر می‌شود؟"
+                    self.assertEqual(snippet["title"], topic + " | " + BRAND if route == "trusted_show"
+                                     else BRAND + " | " + topic)
                     self.assertTrue(snippet["description"].startswith("در برنامه پشت خط فوتبالی درباره وضعیت تیم نمونه توضیح داده شد."))
                     self.assertLessEqual(len(snippet["title"]),100)
                     if card:
@@ -86,7 +88,7 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
         self.assertTrue(ok)
         post.assert_not_called()
         snippet = insert.call_args.kwargs["body"]["snippet"]
-        self.assertEqual(snippet["title"], BRAND + " | " + utterance)
+        self.assertEqual(snippet["title"], utterance + " | " + BRAND)
         self.assertTrue(snippet["description"].startswith(body.replace("پشت خط", "پشت خط فوتبالی") + rest))
         self.assertTrue(snippet["description"].endswith("https://footballi.net/video/123456"))
         self.assertIn("#فوتبالی", snippet["description"])
@@ -119,3 +121,55 @@ class CanonicalProgrammeBrandTests(unittest.TestCase):
         snippet = insert.call_args.kwargs["body"]["snippet"]
         self.assertNotIn("پشت خط فوتبالی", snippet["description"])
         self.assertFalse(snippet["title"].startswith(BRAND + " | "))
+
+    def test_trusted_website_title_edges_and_unchanged_metadata(self):
+        topic = "مربی: شاید برنگردم / تصمیمی نگرفتم!"
+        expected = topic + " | " + BRAND
+        body = "در این قسمت از برنامه پشت خط درباره تصمیم مربی صحبت کردیم."
+        for title in ("پشت خط/" + topic, "پُشتِ‌ خَط／" + topic, "پشت خط فوتبالی | " + topic,
+                      topic + "/پشت‌خط", expected, "پشت خط | " + expected, "پشت خط/پشت خط/" + topic):
+            with self.subTest(title=title):
+                ok, insert, _, post, verify, _ = editorial_upload(
+                    title, body, route="trusted_show", programme="POSHTE_KHAT")
+                self.assertTrue(ok)
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual(snippet["title"], expected)
+                self.assertEqual(packaging.subject_first_episode_title(expected), expected)
+                self.assertEqual(snippet["description"].splitlines()[0], body.replace("پشت خط", "پشت خط فوتبالی"))
+                self.assertEqual(verify.call_args.args[2]["title"], expected)
+                post.assert_not_called()
+
+    def test_trusted_website_boundary_preserves_complete_subject_and_file_gate(self):
+        for space in (1, 3):
+            start = "مربی: هنوز درباره مسابقه بعدی تصمیمی نگرفته‌ایم "
+            topic = start + "ب" * (100 - len(start) - space - len(BRAND))
+            title = BRAND + "/" + topic
+            ok, insert, *_ = editorial_upload(title, "برنامه با حضور مربی برگزار شد.",
+                                               route="trusted_show", programme="POSHTE_KHAT")
+            self.assertTrue(ok)
+            self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"],
+                             topic + ("|" if space == 1 else " | ") + BRAND)
+        ok, insert, *_ = editorial_upload(TITLE, "گفت‌وگو درباره بازی آینده برگزار شد.", changed_file=True,
+                                          route="trusted_show", programme="POSHTE_KHAT")
+        self.assertFalse(ok)
+        insert.assert_not_called()
+
+    def test_overlong_episode_uses_whole_section_or_stays_on_title_hold(self):
+        subject = "گفت‌وگو با مربی تیم نمونه درباره مسابقه آینده"
+        for sep in (" | ", " "):
+            title = "پشت خط | " + subject + sep + "ب" * 110
+            ok, insert, *_ = editorial_upload(title, "", route="trusted_show", programme="POSHTE_KHAT")
+            if sep == " ":
+                self.assertFalse(ok)
+                insert.assert_not_called()
+            else:
+                self.assertTrue(ok)
+                self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], subject + " | " + BRAND)
+
+    def test_trusted_other_programme_and_incidental_phrase_are_unchanged(self):
+        for title, programme in (("ویدیوکست | فوتبال ایران", "VIDEOCAST"),
+                                 ("مربی: توپ از پشت خط دروازه برگشت", "POSHTE_KHAT")):
+            ok, insert, *_ = editorial_upload(title, "مربی درباره مسابقه توضیح داد.",
+                                              route="trusted_show", programme=programme)
+            self.assertTrue(ok)
+            self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], title)
