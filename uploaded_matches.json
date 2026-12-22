@@ -1561,7 +1561,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 367,
+      "attempt_count": 368,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1632,7 +1632,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 242,
+      "attempt_count": 243,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1660,6 +1660,53 @@
         "packaging_outcome": null,
         "thumbnail": {
           "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084015,
+      "published_at": 1797927351.0,
+      "discovered_at": 1797928282.35537,
+      "url": "https://footballi.net/video/1084015/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "تقابل‌های افشین قطبی با استقلال",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | پرسپولیس,استقلال,ملوان بندرانزلی,افشین قطبی,فوتبالی آیتم",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-508aa3fe-e24c-4d39-9e2e-8626905d0d4e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3lQiXdaJmByZuYr5KkR5bux8kOP2fBQKbXdydTQX.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084015/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1797927351.0,
+      "source_first_seen_at": 1797928282.0556977,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797928282.3555512,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "long_review_attempt_at": 1797930230.8167067,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 344.16,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T08:15:51+00:00",
+        "duration_seconds": 344.16,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
           "outcome": "pending"
         }
       }
@@ -107918,13 +107965,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T12:33:31.563847+03:30",
+    "finished_at": "2026-12-22T12:49:04.320994+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -107939,23 +107984,23 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "d0bb147fe95492a7",
+      "revision": "749ccff2ccebc26a",
       "changes": [
         "main",
         "short"
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 290,
-        "editorial_approval_missing": 11,
+        "editorial_approval_missing": 10,
         "quality_or_format_rejected": 541,
         "missing_audio": 7
       }
     },
-    "queue_size": 2,
+    "queue_size": 3,
     "daily_uploads": {
       "main": 0,
       "short": 5,
@@ -145129,15 +145174,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 24,
+      "read": 30,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -145149,14 +145194,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 24,
+      "read_units": 30,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RWEzZE9ha1V3VFdwak1FMVVTWE5OVkdNMVRtcHJNRTlVUVRKTlZGRjVUbnBSZUUxcGQybFdWMlEwWVVSU1RXUnJlRVZVUjJzMFZFaHdTMDR3YkRaYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2IwNUZlREpVUlZKTllWUm9UV1ZyYnpOVFdIQnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNlozbE9WRVV4VFhwck5VMXFWWE5OVkdNMVRtcG5lazlFU1RGTlZGVjZUMVJyZVU1VGQybFdWMlF6VlhwTmQxTklTbTFVYkd0NFYwUkdSMVo2VlRCYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1ZFMTZRa2xqYlZwUFYxUkdXVTFWV2xoT1ZGSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -145331,7 +145376,7 @@
         "kickoff_at": "2026-12-22T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T12:31:08.092163+03:30",
+        "fetched_at": "2026-12-22T12:48:30.228123+03:30",
         "parser_version": 1
       },
       {
@@ -145342,11 +145387,11 @@
         "kickoff_at": "2026-12-22T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T12:31:08.092163+03:30",
+        "fetched_at": "2026-12-22T12:48:30.228123+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-22T12:31:08.092163+03:30",
+    "fetched_at": "2026-12-22T12:48:30.228123+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -145380,35 +145425,6 @@
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
       "next_media_attempt": 1797931410.170553
-    },
-    {
-      "video_id": 1084015,
-      "published_at": 1797927351.0,
-      "discovered_at": 1797928282.35537,
-      "url": "https://footballi.net/video/1084015/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
-      "title": "تقابل‌های افشین قطبی با استقلال",
-      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | پرسپولیس,استقلال,ملوان بندرانزلی,افشین قطبی,فوتبالی آیتم",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-508aa3fe-e24c-4d39-9e2e-8626905d0d4e.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3lQiXdaJmByZuYr5KkR5bux8kOP2fBQKbXdydTQX.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084015/%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%A7%DB%8C-%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
-      "source_published_at": 1797927351.0,
-      "source_first_seen_at": 1797928282.0556977,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797928282.3555512,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "long_review_attempt_at": 1797930230.8167067
     },
     {
       "video_id": 1084013,
@@ -181858,7 +181874,7 @@
         "video_id": "iyYof5fLtbU"
       },
       "footballi:1084015": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "8a8e394946b09b112243096831ba5a24",
         "generation": 1,
@@ -181874,20 +181890,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797931105.3378649,
-    "keyboard_codes": [
-      "8A8E394946B0"
-    ],
-    "receipts": {
-      "2900": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -183960,7 +183972,8 @@
     "footballi:1083999": "excluded_content",
     "footballi:1083997": "excluded_content",
     "footballi:1084002": "excluded_content",
-    "footballi:1084004": "excluded_content"
+    "footballi:1084004": "excluded_content",
+    "footballi:1084005": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
