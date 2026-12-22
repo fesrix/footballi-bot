@@ -108088,7 +108088,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T10:31:35.342590+00:00",
+    "finished_at": "2026-12-22T14:03:07.360392+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -108111,6 +108111,24 @@
       "changes": [
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 290,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 541,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 2,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797895901.317549,
@@ -145288,20 +145306,52 @@
         "reviewed_at": 1797933743,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyPC208I2yj5vP1Oex4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2ae89e5f16ba1f85ce9707d6e9dc4746e9eab0132974014c7799469f3fde93a2",
+        "reviewed_at": 1797935601,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgypRY-dHsP3ZDJUmCd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e0d22a68d26fd615bcdd69e5806d275ee3e89e3b598e9cf17dcb8b42ca8cecda",
+        "reviewed_at": 1797935601,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwqqD1JSfUdcwEZ9Yx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "f245dc121438f6347204c9e83c826f20d3de97bc64f6ad5ee4e8d02970becb9d",
+        "reviewed_at": 1797935602,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzAouECfmJIGxjEfUZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4429a41ef030ce11003394846a287635c136b874ee9545823de5757e5b2ceb47",
+        "reviewed_at": 1797935602,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 48,
+      "read": 56,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -145313,14 +145363,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 48,
+      "read_units": 56,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1RVNUSk9lbFY0VFdwak0wNVVVWE5OVkdNMVRtcFZNRTFxV1ROT1ZFVjVUbnBqTVU1RGQybFdWMlEwWkd0YWVXUlZWbUZOTUZKUFYxUmthMVpWVW1aUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb01sSnVTakZTVm05NlVrVTFXazR5VWxaU1JqbERUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVZYcE5lazE1VGxSak1rMXFVWE5OVkdNMVRtcFJlRTVVVFhwTmVra3hUbnBaZVU1RGQybFdWMlEwWlVSa2IyTkVhRkpSYldSNFlVZDRVMVl3ZEhOa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05FNHlhSGRQUmtaRFdqTkdiMkpHU2xoVE1uZ3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -145369,14 +145419,16 @@
             "other.removed": 1,
             "conversation.model_no_reply_needed": 8,
             "conversation.model_banter_keep": 11,
-            "conversation.model_criticism_keep": 19,
+            "conversation.model_criticism_keep": 21,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
             "conversation.draft_anchor_mismatch": 2,
             "conversation.ready": 2,
             "conversation.sent": 2,
-            "result.model_banter_keep": 1
+            "result.model_banter_keep": 1,
+            "result.model_no_reply_needed": 1,
+            "conversation.model_uncertain_keep": 1
           }
         }
       }
@@ -145608,7 +145660,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797931410.170553
+      "next_media_attempt": 1797937284.8434849,
+      "long_review_attempt_at": 1797935604.8434844
     },
     {
       "video_id": 1084013,
@@ -182106,17 +182159,19 @@
         "generation": 1,
         "sha256": "b3986989630e5d8a6bbbbbfe1ba797226d59d2df7284a66f0e25b48d32a0a31b",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاخبار و حواشی داغ فوتبال ایران و جهان (1 دی)\nhttps://footballi.net/video/1084021/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D9%87%D8%A7%D9%86-1-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797934560.0\nویدیوی اصلی | 122 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاخبار و حواشی داغ فوتبال ایران و جهان (1 دی)\nhttps://footballi.net/video/1084021/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%AC%D9%87%D8%A7%D9%86-1-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797934560.0\nویدیوی اصلی | 122 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 2909
       }
     },
     "updated_at": 1797931105.3378649,
     "keyboard_codes": [
+      "FB76AC48F10B",
       "B45A50083DE2",
       "7274B746853D"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
