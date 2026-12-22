@@ -1563,7 +1563,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 375,
+      "attempt_count": 376,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1634,7 +1634,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 250,
+      "attempt_count": 251,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1665,6 +1665,41 @@
           "outcome": "pending"
         }
       }
+    },
+    {
+      "video_id": 1084013,
+      "published_at": 1797924784.0,
+      "discovered_at": 1797926502.9700346,
+      "url": "https://footballi.net/video/1084013/%DB%B5-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%AA%D9%84%D8%AE-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
+      "title": "۵ خاطره تلخ استقلال در انزلی",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,استقلال,ملوان بندرانزلی,لیگ برتر ایران,فوتبالی آیتم",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-efd1325a-94c8-4ce6-a4b2-d47602101e19.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/85kEWrgG3tsYFGQfXjtFjE8HQtPMc0v9qfGazz1Y.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084013/%DB%B5-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%AA%D9%84%D8%AE-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
+      "source_published_at": 1797924784.0,
+      "source_first_seen_at": 1797926502.125097,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797926502.9702494,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "download_failures": 3,
+      "source_website_title": "۵ خاطره تلخ استقلال در انزلی",
+      "source_website_description": "",
+      "source_website_og_description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,ملوان بندرانزلی,لیگ برتر ایران,فوتبالی آیتم",
+      "long_review_attempt_at": 1797939166.9335394,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1
     }
   ],
   "organized_playlist_vids": [
@@ -4676,7 +4711,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084065,
+  "max_seen_video_id": 1084074,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -108088,13 +108123,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T16:38:25.540114+03:30",
-    "new_web_candidates": 9,
-    "new_instagram_candidates": 1,
+    "finished_at": "2026-12-22T13:40:25.411630+00:00",
+    "new_web_candidates": 7,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 2
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -108111,24 +108144,6 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 3,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "editorial_approval_missing": 13,
-        "telegram_rejected": 294,
-        "quality_or_format_rejected": 552,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 2,
-    "daily_uploads": {
-      "main": 1,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797895901.317549,
@@ -145482,6 +145497,13 @@
   },
   "last_successful_run_slot": 998858,
   "footballi_recent_publications": {
+    "1084074": 1797946821.0458138,
+    "1084073": 1797946821.0458138,
+    "1084072": 1797946821.0458138,
+    "1084071": 1797946821.0458138,
+    "1084069": 1797946821.0458138,
+    "1084068": 1797946821.0458138,
+    "1084066": 1797946821.0458138,
     "1084065": 1797944518.1702886,
     "1084064": 1797944518.1702886,
     "1084062": 1797944518.1702886,
@@ -145574,46 +145596,228 @@
     "1083811": 1797811304.6697001,
     "1083810": 1797809498.0361247,
     "1083808": 1797809498.0361247,
-    "1083807": 1797809498.0361247,
-    "1083806": 1797807694.8426373,
-    "1083805": 1797807694.8426373,
-    "1083804": 1797805881.4860075,
-    "1083802": 1797805881.4860075,
-    "1083800": 1797804100.148466,
-    "1083797": 1797804100.148466,
-    "1083796": 1797802313.265031
+    "1083807": 1797809498.0361247
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "4f3bd84b95b4134b",
+        "fixture_id": "80d25e17ffd560c4",
         "home_team": "مس کرمان",
         "away_team": "پارس جنوبی جم",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-22T16:31:26.850006+03:30",
+        "kickoff_at": "2026-12-22T17:09:43.379189+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T16:31:26.850006+03:30",
+        "fetched_at": "2026-12-22T17:09:43.379189+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "eea128124fb2ec15",
+        "fixture_id": "8ff9ba1e436ef10b",
         "home_team": "سایپا",
         "away_team": "فرد البرز",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-22T16:31:26.850006+03:30",
+        "kickoff_at": "2026-12-22T17:09:43.379189+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-22T16:31:26.850006+03:30",
+        "fetched_at": "2026-12-22T17:09:43.379189+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-22T16:31:26.850006+03:30",
+    "fetched_at": "2026-12-22T17:09:43.379189+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084074,
+      "published_at": 1797946663.0,
+      "discovered_at": 1797946821.8342726,
+      "url": "https://footballi.net/video/1084074/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%AE%D9%84%DB%8C%D9%81%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9",
+      "title": "نشست خبری خلیفه سرمربی استقلال خوزستان برای بازی با مس شهربابک",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,نشست خبری,استقلال خوزستان,مس شهربابک,امیر خلیفه اصل,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-bbdc0976-5a45-4fe1-adf1-90d90f20ae9f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/UVV2HqbTBAKMipyiLipBggytTFNdSY43wdMBUTdj.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084074/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%AE%D9%84%DB%8C%D9%81%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9",
+      "source_published_at": 1797946663.0,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946821.834444,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084073,
+      "published_at": 1797946422.0,
+      "discovered_at": 1797946822.5675416,
+      "url": "https://footballi.net/video/1084073/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B5%D9%81%D8%A7%DB%8C%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7",
+      "title": "نشست خبری صفایی سرمربی فرد البرز پس از شکست مقابل سایپا",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,سایپا,لیگ دسته اول,لیگ آزادگان,علی صفایی,فرد البرز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-fcc09fbf-9c03-421f-af81-67fe9920d70a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/7SntsPA2XDaVQ1z0JqXV9XHYeRDVjUYI0RSmd9Uu.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084073/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B5%D9%81%D8%A7%DB%8C%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7",
+      "source_published_at": 1797946422.0,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946822.5677025,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084072,
+      "published_at": 1797945868.0,
+      "discovered_at": 1797946823.3510962,
+      "url": "https://footballi.net/video/1084072/%D8%AF%D8%A8%DB%8C%D8%B1-%D9%88%D8%B1%D9%88%D8%AF-%D8%A2%D9%82%D8%A7%DB%8C-%D8%AE%D8%B3%D8%B1%D9%88%DB%8C-%D9%88%D9%81%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4-%D8%A8%D9%88%D8%AF",
+      "title": "دبیر: ورود آقای خسروی‌وفا بهترین تصمیم برای ورزش بود",
+      "description": "به نظرم آقای خسروی‌وفا بهترین انتخاب بود و بهترین تصمیم گرفته شد/ رنگرز و درستکار هم برادر من هستند و هم دو بال فدراسیون/ آقای دنیامالی پدر ورزش ایران است و هم از نظر کاری و اخلاقی ایشان را قبول دارم/ در امور اجرایی ورزش کسی مثل آقای خسروی وفا نداریم/ در پاریس که نتایج خوبی گرفتیم، وزارت ورزش و کمیته ملی المپیک همکاری خوبی با هم داشتند/ هر چه این دو نهاد با هم همکاری نزدیکی داشته باشند، فدراسیون‌های ما در المپیک پرواز می‌کنند",
+      "source_editorial_description": "به نظرم آقای خسروی‌وفا بهترین انتخاب بود و بهترین تصمیم گرفته شد/ رنگرز و درستکار هم برادر من هستند و هم دو بال فدراسیون/ آقای دنیامالی پدر ورزش ایران است و هم از نظر کاری و اخلاقی ایشان را قبول دارم/ در امور اجرایی ورزش کسی مثل آقای خسروی وفا نداریم/ در پاریس که نتایج خوبی گرفتیم، وزارت ورزش و کمیته ملی المپیک همکاری خوبی با هم داشتند/ هر چه این دو نهاد با هم همکاری نزدیکی داشته باشند، فدراسیون‌های ما در المپیک پرواز می‌کنند",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-2c1ddc76-22bb-4b8a-9cd4-65c3f39a3877.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/5YwQ1HVYamuasacMwSS3OPFXtjGco5Eh0tuNoGXs.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084072/%D8%AF%D8%A8%DB%8C%D8%B1-%D9%88%D8%B1%D9%88%D8%AF-%D8%A2%D9%82%D8%A7%DB%8C-%D8%AE%D8%B3%D8%B1%D9%88%DB%8C-%D9%88%D9%81%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4-%D8%A8%D9%88%D8%AF",
+      "source_published_at": 1797945868.0,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946823.3513148,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084071,
+      "published_at": 1797945725.0,
+      "discovered_at": 1797946824.0774264,
+      "url": "https://footballi.net/video/1084071/%D8%AF%D8%A8%DB%8C%D8%B1-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%AA%D9%88%D9%87%D9%85%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B4%D8%A7%D9%86-%D8%B1%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A2%D9%82%D8%A7-%D8%AA%D8%AE%D8%AA%DB%8C-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D9%86%D8%AF",
+      "title": "دبیر: برخی توهمات خودشان را درباره آقا تختی می‌گویند",
+      "description": "حدود دو هفته دیگر از کتاب آقا عبدالله مربوط به آقای موحد رونمایی می‌کنیم/ موحد بر گردن ورزش و کشتی ایران حق داشت/ از همین جا اعلام آمادگی می‌کنیم که کتاب زندگی قهرمانان المپیک را بنویسیم/ اگر قهرمانان ما زندگی خودشان را نگویند، دیگران زندگی آنها را تفسیر می‌کنند/ مثل آقای تختی که بعضی‌ها توهمات خود را روی آنها می‌گذارند/ این قهرمانان برای نسل‌های آینده یک الگو هستند/  باور من این است که فوتبال ما می‌تواند موفق باشد/ در کشتی باید نسل تربیت کنیم و قول می‌دهم نسل جوانان کشتی از نسل فعلی بهتر هستند",
+      "source_editorial_description": "حدود دو هفته دیگر از کتاب آقا عبدالله مربوط به آقای موحد رونمایی می‌کنیم/ موحد بر گردن ورزش و کشتی ایران حق داشت/ از همین جا اعلام آمادگی می‌کنیم که کتاب زندگی قهرمانان المپیک را بنویسیم/ اگر قهرمانان ما زندگی خودشان را نگویند، دیگران زندگی آنها را تفسیر می‌کنند/ مثل آقای تختی که بعضی‌ها توهمات خود را روی آنها می‌گذارند/ این قهرمانان برای نسل‌های آینده یک الگو هستند/  باور من این است که فوتبال ما می‌تواند موفق باشد/ در کشتی باید نسل تربیت کنیم و قول می‌دهم نسل جوانان کشتی از نسل فعلی بهتر هستند",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-4e33f0cc-cbcb-414d-bd82-cb730f2b37f5.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/0vJ2KBokOmK12TITYxliTbupaMIMuSIgVd4agwO3.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084071/%D8%AF%D8%A8%DB%8C%D8%B1-%D8%A8%D8%B1%D8%AE%DB%8C-%D8%AA%D9%88%D9%87%D9%85%D8%A7%D8%AA-%D8%AE%D9%88%D8%AF%D8%B4%D8%A7%D9%86-%D8%B1%D8%A7-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A2%D9%82%D8%A7-%D8%AA%D8%AE%D8%AA%DB%8C-%D9%85%DB%8C-%DA%AF%D9%88%DB%8C%D9%86%D8%AF",
+      "source_published_at": 1797945725.0,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946824.0775898,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084069,
+      "published_at": null,
+      "discovered_at": 1797946824.4578023,
+      "url": "https://footballi.net/video/1084069/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%B9%D8%A7%D8%B4%D9%82-%D9%85%D8%AD%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D8%A7%D8%B5%D8%B1-%D8%AD%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A8%D9%88%D8%AF%D9%85",
+      "title": "علیرضا دبیر: عاشق محرمی و ناصر حجازی بودم",
+      "description": "من از خانواده فوتبالی به کشتی آمدم/ همه عکس‌های من با فوتبالی‌ها است/ مجتبی محرمی را دوست داشتم/ در قدیم طرفدار پرسپولیس بودم اما الان طرفدار تیمی هستم که خوب بازی می‌کند/ سهراب بختیاری‌زاده هم اخلاق خوبی دارد و هم تیمش خوب بازی می‌کند/ تیم‌های محرم نویدکیا، جواد نکونام و مهدی تارتار تیم‌های خوبی هستند/ انشالله در آینده دو سه تا سرمربی تیم ملی از بین آنها خواهیم داشت/ مرحوم ناصر حجازی را هم خیلی دوست داشتم/ محرومیت من زوایای داخلی دارد و برخی از داخل شانتاژ می‌کنند و به یک سری از موضع‌گیری‌های م ...",
+      "source_editorial_description": "من از خانواده فوتبالی به کشتی آمدم/ همه عکس‌های من با فوتبالی‌ها است/ مجتبی محرمی را دوست داشتم/ در قدیم طرفدار پرسپولیس بودم اما الان طرفدار تیمی هستم که خوب بازی می‌کند/ سهراب بختیاری‌زاده هم اخلاق خوبی دارد و هم تیمش خوب بازی می‌کند/ تیم‌های محرم نویدکیا، جواد نکونام و مهدی تارتار تیم‌های خوبی هستند/ انشالله در آینده دو سه تا سرمربی تیم ملی از بین آنها خواهیم داشت/ مرحوم ناصر حجازی را هم خیلی دوست داشتم/ محرومیت من زوایای داخلی دارد و برخی از داخل شانتاژ می‌کنند و به یک سری از موضع‌گیری‌های من ربط دارد/ حرف زدن گاهی جرأت می‌خواهد",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-29246203-bf84-45ec-ae97-c81196bb1540.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ioTMOVlatbeE2xP1YW3FeWdJTWIVCsBZ4YganOMQ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084069/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%B9%D8%A7%D8%B4%D9%82-%D9%85%D8%AD%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D8%A7%D8%B5%D8%B1-%D8%AD%D8%AC%D8%A7%D8%B2%DB%8C-%D8%A8%D9%88%D8%AF%D9%85",
+      "source_published_at": null,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946824.4580646,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084068,
+      "published_at": 1797945077.0,
+      "discovered_at": 1797946824.7118883,
+      "url": "https://footballi.net/video/1084068/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
+      "title": "حواشی پایان بازی مس کرمان و پارس جنوبی",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,پارس جنوبی جم,لیگ دسته اول,لیگ آزادگان,مس کرمان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-27687d37-60e3-4a4d-97c1-8ddcd876e3e7.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/8YPYpD0enLwstpVwfy90ap6gWKuR3S9z5yX8kUCM.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084068/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D8%B3-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D9%88-%D9%BE%D8%A7%D8%B1%D8%B3-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
+      "source_published_at": 1797945077.0,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946824.7120059,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084066,
+      "published_at": 1797944541.0,
+      "discovered_at": 1797946825.1033847,
+      "url": "https://footballi.net/video/1084066/%D8%AA%D9%82%D8%AF%DB%8C%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D9%88-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B2-%D8%B2%D8%AD%D9%85%D8%A7%D8%AA-%D9%82%D8%A7%D8%B3%D9%85-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B5%D9%85%D8%AF%DB%8C%D8%8C-%D9%85%D8%B1%D8%AF-%D8%A8%D8%A7%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "تقدیر مدیرعامل و اعضای تیم از زحمات قاسم عبدالصمدی، مرد باسابقه پرسپولیس",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | پرسپولیس,حواشی,قاسم عبداصمدی,مدیریت پرسپولیس,پیمان حدادی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-b065c213-0af7-4edc-9d20-59ecf6be7adc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ZBz0JjmiT8j4j7mCtboGrBRGyki8b2LEFrLb0md6.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084066/%D8%AA%D9%82%D8%AF%DB%8C%D8%B1-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D9%88-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B2-%D8%B2%D8%AD%D9%85%D8%A7%D8%AA-%D9%82%D8%A7%D8%B3%D9%85-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B5%D9%85%D8%AF%DB%8C%D8%8C-%D9%85%D8%B1%D8%AF-%D8%A8%D8%A7%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": 1797944541.0,
+      "source_first_seen_at": 1797946821.0458138,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1797946825.1035361,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 0,
       "published_at": 1797933547.0,
@@ -145684,7 +145888,7 @@
       "discovery_timestamp": 1797944518.397026,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1084064,
@@ -145713,7 +145917,10 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797945830.112384
+      "next_media_attempt": 1797945830.112384,
+      "source_website_title": "پشت خط/ بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند",
+      "source_website_description": "در این قسمت از برنامه پشت خط با بهتاش فریبا عضو کمیته فنی استقلال درباره احتمال حضور سردار آزمون و محمدجواد حسین نژاد در استقلال صحبت کردیم.",
+      "source_website_og_description": "در این قسمت از برنامه پشت خط با بهتاش فریبا عضو کمیته فنی استقلال درباره احتمال حضور سردار آزمون و محمدجواد حسین نژاد در استقلال صحبت کردیم."
     },
     {
       "video_id": 1084062,
@@ -146169,41 +146376,9 @@
       "discovery_timestamp": 1797930098.3165348,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 2,
       "long_review_attempt_at": 1797944919.1940503
-    },
-    {
-      "video_id": 1084013,
-      "published_at": 1797924784.0,
-      "discovered_at": 1797926502.9700346,
-      "url": "https://footballi.net/video/1084013/%DB%B5-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%AA%D9%84%D8%AE-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
-      "title": "۵ خاطره تلخ استقلال در انزلی",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,استقلال,ملوان بندرانزلی,لیگ برتر ایران,فوتبالی آیتم",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/22/tus-efd1325a-94c8-4ce6-a4b2-d47602101e19.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/85kEWrgG3tsYFGQfXjtFjE8HQtPMc0v9qfGazz1Y.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084013/%DB%B5-%D8%AE%D8%A7%D8%B7%D8%B1%D9%87-%D8%AA%D9%84%D8%AE-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C",
-      "source_published_at": 1797924784.0,
-      "source_first_seen_at": 1797926502.125097,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1797926502.9702494,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 3,
-      "source_website_title": "۵ خاطره تلخ استقلال در انزلی",
-      "source_website_description": "",
-      "source_website_og_description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,ملوان بندرانزلی,لیگ برتر ایران,فوتبالی آیتم",
-      "long_review_attempt_at": 1797939166.9335394
     },
     {
       "video_id": 1084010,
@@ -182735,6 +182910,23 @@
         "decided_at": "2026-12-22T13:39:34.602941+00:00",
         "result": "رد شد.",
         "notice": "رد شد."
+      },
+      "footballi:1084064": {
+        "status": "approved",
+        "preview": false,
+        "button_id": "63547cd7f9c43e694252838241e9a7b5",
+        "generation": 1,
+        "sha256": "06d1bb4c40789aa938b7634c45652b3b94182d57d9aebcf9c820f041846081e2",
+        "evidence": "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد.",
+        "card": "پیشنهاد انتشار\nپُشتِ خَط/ بهتاش فریبا: آزمون و حسین نژاد می‌توانند به استقلال کمک کنند\nhttps://footballi.net/video/1084064/%D9%BE%D8%B4%D8%AA-%D8%AE%D8%B7-%D8%A8%D9%87%D8%AA%D8%A7%D8%B4-%D9%81%D8%B1%DB%8C%D8%A8%D8%A7-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D9%88-%D8%AD%D8%B3%DB%8C%D9%86-%D9%86%DA%98%D8%A7%D8%AF-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D9%86%D8%AF-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%DA%A9%D9%85%DA%A9-%DA%A9%D9%86%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797943131.0\nویدیوی اصلی | 519 ثانیه | 1920×1080\nدلیل پیشنهاد: هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "programme": "POSHTE_KHAT",
+        "approval": {
+          "route": "trusted_show",
+          "sha256": "06d1bb4c40789aa938b7634c45652b3b94182d57d9aebcf9c820f041846081e2",
+          "production_evidence": "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true
+        }
       }
     },
     "updated_at": 1797946774.6029518,
@@ -182744,9 +182936,7 @@
       "A803617B4F90"
     ],
     "receipts": {
-      "2925": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "2926": "رد شد.",
-      "2927": "رد شد."
+      "2925": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
     },
     "link_requests": {},
     "keyboard_waiting": 3,
