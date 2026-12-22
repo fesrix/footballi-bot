@@ -827,6 +827,21 @@ def _has_phrase(text: str, phrase: str) -> bool:
     return bool(re.search(rf"(?<!\w){re.escape(_playlist_text(phrase))}(?!\w)", text))
 
 
+def fan_coverage(text):
+    """Require the fans themselves to be the speakers, not just the subject."""
+    if source_packaging.contains_source_instruction(text):
+        return False
+    text = text.lstrip(" .🎙🎤📝💬️")
+    if re.match(r"^(?:نظر|دیدگاه|واکنش|صحبت های|مصاحبه با|گفت و ?گو با|گفتگو با) هوادار(?:ان)? "
+                r"(?!نما\b|نماها\b)(?:(?!(?:را|نیست|نبود|نداشت|نه|تکذیب) )[آ-ی]+ ){0,5}"
+                r"(?:درباره|پس از|بعد از|پیش از|قبل از|به|در پایان) .+", text):
+        return True
+    # Original captions often begin with match context, then reported opinions.
+    return bool(re.match(
+        r"^(?:(?:در پایان|پس از|بعد از|پیش از|قبل از) (?:بازی|دیدار|مسابقه) [^،,:|!?؟]{2,70}[،,] )?"
+        r"هواداران (?:[آ-ی]+ ){0,4}(?:معتقد بودند|معتقدند|گفتند|می گویند) که .+", text))
+
+
 def detect_all_matching_playlists(title: str, description: str = "", is_short: bool = False,
                                   *, source_title: str = "") -> list:
     # The original headline and display title provide evidence. Generic
@@ -846,6 +861,14 @@ def detect_all_matching_playlists(title: str, description: str = "", is_short: b
     matches = ["SHORTS"] if is_short else []
     for key, definition in PLAYLIST_DEFINITIONS.items():
         if key == "SHORTS" or (key == "TEAM_MELLI" and futsal):
+            continue
+        if key == "TEAM_MELLI" and any(
+                _has_phrase(t, "قلعه نویی") and re.search(r"\bتیم ملی(?:$|[،:؟!]| (?:در|با|مقابل|برابر|پس از|پیش از)\b)", t)
+                for t in texts):
+            matches.append(key)
+            continue
+        if key == "FANS_STADIUM" and any(fan_coverage(t) for t in texts):
+            matches.append(key)
             continue
         if context and key in {"REFEREE", "FANS_STADIUM", "TEAM_MELLI"}:
             signals = {"REFEREE": ("کارشناسی داوری", "بررسی داوری"),
@@ -1094,6 +1117,8 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
 def remember_static_matches(metadata, source_title):
     # A bounded priority hint for the existing static writer only.
     keys = detect_all_matching_playlists("", source_title=source_title)
+    if "FANS_STADIUM" not in keys and fan_coverage(_playlist_text(metadata.get("title") or "")):
+        keys.append("FANS_STADIUM")
     pinned = [k for k in keys if k in STATIC_PLAYLIST_IDS]
     if pinned:
         metadata["pending_static"] = {"keys": pinned, "attempts": 0}
@@ -1113,7 +1138,7 @@ def organize_existing_channel_videos(youtube, channel_videos: list, playlists_ma
         for key in entry[1]))
     attempted = {}
     # Leave at least one check for ordinary curation when multiple slots exist.
-    for vid, _ in matches:
+    for vid, current_matches in matches:
         if ops >= min(2, max_ops_per_run - 1) or state.get("quota_exhausted_date") == get_quota_reset_key():
             break
         hint = pending(vid)
@@ -1121,6 +1146,9 @@ def organize_existing_channel_videos(youtube, channel_videos: list, playlists_ma
             continue
         vid_id = vid["video_id"]
         keys = [k for k in hint["keys"] if k in STATIC_PLAYLIST_IDS and k not in assignments.get(vid_id, [])]
+        # A pre-upgrade hint may have been based only on a coach surname.
+        if "TEAM_MELLI" in keys and "TEAM_MELLI" not in current_matches:
+            keys.remove("TEAM_MELLI")
         if keys:
             attempted[vid_id] = keys
             hint["attempts"] += 1
@@ -1551,7 +1579,12 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
         pair = pairs.get(url)
         if pair and instagram_audio.verified({**top, "instagram_audio_pair":pair}, url):
             end = time.monotonic() + min(max_seconds, remaining)
-            if not instagram_audio.download_track(url, path, end, instagram_audio.MAX_VIDEO, **failure_options):
+            # The paired downloader emits sanitized HTTP/transport diagnostics
+            # only when a failure report is requested. No additional network call.
+            if failure_report is None:
+                failure_report = []
+            if not instagram_audio.download_track(url, path, end, instagram_audio.MAX_VIDEO,
+                                                  failure_report=failure_report):
                 if review_download_failures is not None:
                     review_download_failures.append(bool(failure_report and all(failure_report)))
                 continue
