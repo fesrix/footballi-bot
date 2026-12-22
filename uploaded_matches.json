@@ -1767,12 +1767,27 @@
       "discovery_timestamp": 1797951693.6618402,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
-      "download_failures": 1,
+      "originals_decision": "approved",
       "long_review_attempt_at": 1797961970.1623228,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 225.058,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T14:52:47+00:00",
+        "duration_seconds": 225.058,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -108853,7 +108868,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "مرتضی فنونی‌زاده، پیشکسوت پرسپولیس",
       "priority_summary": false,
@@ -109067,7 +109082,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T18:01:33.951268+00:00",
+    "finished_at": "2026-12-22T21:33:37.798905+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109100,6 +109115,14 @@
         "quality_or_format_rejected": 561,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 8,
+      "short": 12,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797961845.46214,
@@ -146569,20 +146592,36 @@
         "reviewed_at": 1797960518,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwyX8dec6v4Y2nKGax4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "33afb77524052c6aa9a1aa5087d52d2b40aa0905df9da39eab020e01dd658f5a",
+        "reviewed_at": 1797962624,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz_LVN1ezvCJAc1krh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4d86b7911779465dc194c188bd000ef16d9eb1bed70b43044f2ab263103b0e86",
+        "reviewed_at": 1797962624,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 181,
+      "read": 189,
       "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -146594,14 +146633,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 181,
+      "read_units": 189,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1NlNYaFBSRmw1VFZSQk5FMUVZM05OVkdNMVRucFpNMDFxUlRST2FrbDRUVVJuZDA1NWQybFdWMlEwWkZVMVIwOUZUbk5OTWpsb1ZrWkthVk5HVGs5aFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb01WUnJXVFJSTW5kNllqSkdWVlZ0U2tsVk1EVnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTUU5RVZUVk5WRVY2VDFSWk0wMUVaM05OVkdNMVRucFJORTVVYTNoTlZFMDFUbXBqZDA5RGQybFdWMlEyVW0xTmVsZFhPVUphVjNSRll6Rldla3hXT1VSU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1IxbDZUbHBpTUVac1lUQlNlbFpZVFhSWU1FNUhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -146650,7 +146689,7 @@
             "other.removed": 1,
             "conversation.model_no_reply_needed": 14,
             "conversation.model_banter_keep": 19,
-            "conversation.model_criticism_keep": 34,
+            "conversation.model_criticism_keep": 36,
             "nested.model_banter_keep": 2,
             "nested.model_criticism_keep": 1,
             "nested.model_no_reply_needed": 1,
@@ -184862,7 +184901,7 @@
         "video_id": "krMGhiUV6Xg"
       },
       "footballi:1084094": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "faeca7e998a4510f92f4ca8750f5c34b",
         "generation": 1,
@@ -184878,7 +184917,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1797962459.886745,
@@ -186985,7 +187026,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-22",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 519,
       "unclassified": 7,
       "ambiguous": 84,
@@ -194034,15 +194075,6 @@
     }
   },
   "instagram_cover_pending": {
-    "wYQ2RwgUHzg": {
-      "source_id": "instagram:DhQbdOYtRMk",
-      "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/958905576_1480750563601880_4960592625675791061_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzg2NDAxOTgyODM0NzY4NDE4MDMyMDA4Nzc0MTU1NjI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=bzDEQP2lME0Q7kNvwEZbrXe&_nc_oc=AdoTveQrqSpCcFMWn-JCRnl3hi4kWZJ80osDSoTshGSMuEFf1o2dsLXJMQ5bF5GIJSo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=HDsRLyVF6kh5mL2RHxt49w&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWEXsWsAqY8UVkt_vFioziOzERc2NdyFR5ZzvllcaWJmw&oe=6B306DA7",
-      "sha256": "239e314de6e6db4d34e18ea96b849a70c2740a4fe1f9ea6fa53aeb5206f5f294",
-      "created_at": 1797961168.0177977,
-      "checks": 2,
-      "next_check": 1797963812.0185387,
-      "sending": true
-    },
     "DbMPKVf3P7o": {
       "source_id": "instagram:DhQd2XgN9pz",
       "url": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/966276510_2417230725773201_7300163454323603380_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzg3NDU0MzY5Nzk3NTkyMzMwMTAwNzUxODg2MjA5MjQ3.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMyLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=TAxp5uYvg7UQ7kNvwEUvtka&_nc_oc=AdqsumlDKWLj8k5CPWYm334mqz9vGvk1JApLpqom6vdO1FjhJzJyDUtyoC36USVAzcE&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=J92yVmFFiDbTkE8nIzeX1g&_nc_ss=70b8c&_nc_ct=FQQlBhUILDwVCBUKJQQAAAA&oh=00_AQXDXM800JHPW_nUUl4u4FRQzBov3DR8EYLuhJCbllpaOA&oe=6B3095F3",
