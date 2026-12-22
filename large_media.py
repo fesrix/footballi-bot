@@ -97,13 +97,23 @@ def download(url, referer, destination, representation, *, max_seconds=TRANSFER_
         signal.signal(signal.SIGALRM, handler)
 
 
+def report_progress(last, offset, total, review):
+    now = time.monotonic()
+    if now - last < 30:
+        return last
+    stage = "LONG-REVIEW" if review else "LARGE-MEDIA"
+    print(f"[{stage}] Downloading: {offset:,}/{total:,} bytes ({100 * offset // total}%).")
+    return now
+
+
 def download_ranges(url, referer, destination, representation, max_seconds, *, review=False):
     if representation is None:
-        return download_whole(url, referer, destination, max_seconds)
+        return download_whole(url, referer, destination, max_seconds, review=review)
     target = Path(destination)
     if not MIN_BYTES <= representation.size <= MAX_BYTES:
         return "size_limit"
-    deadline = time.monotonic() + max_seconds
+    last_report = time.monotonic()
+    deadline = last_report + max_seconds
     part = target.with_suffix(".part")
     offset = 0
     created = False
@@ -145,6 +155,7 @@ def download_ranges(url, referer, destination, representation, max_seconds, *, r
                                 return "overlong_response"
                             output.write(chunk)
                             offset += len(chunk)
+                            last_report = report_progress(last_report, offset, representation.size, review)
                 except requests.RequestException:
                     # Incomplete ranges can resume. Recheck the final span if framing failed at EOF.
                     if offset == representation.size:
@@ -166,11 +177,12 @@ def download_ranges(url, referer, destination, representation, max_seconds, *, r
             part.unlink(missing_ok=True)
 
 
-def download_whole(url, referer, destination, max_seconds):
+def download_whole(url, referer, destination, max_seconds, *, review=False):
     """No strong range identity: one independent, length-checked 200 or nothing."""
     target = Path(destination)
     part = target.with_suffix(".part")
-    deadline = time.monotonic() + max_seconds
+    last_report = time.monotonic()
+    deadline = last_report + max_seconds
     created = False
     try:
         headers = {**HEADERS, "Referer": requests.utils.requote_uri(referer), "Accept-Encoding": "identity"}
@@ -194,6 +206,7 @@ def download_whole(url, referer, destination, max_seconds):
                     if output.tell() + len(chunk) > size:
                         return "overlong_response"
                     output.write(chunk)
+                    last_report = report_progress(last_report, output.tell(), size, review)
                 if output.tell() != size:
                     return "incomplete"
         part.replace(target)

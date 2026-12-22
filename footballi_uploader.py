@@ -1502,7 +1502,9 @@ def approved_large_media_retry(item, state):
         and isinstance(item.get("duration_seconds"), (float, int)) and item["duration_seconds"] > 0
         and not originals.prohibited(item)
     )
-    if not safe_int(item.get("download_failures")) and not previously_rejected_after_download:
+    reviewed_large = (item.get("slow_review_transfer") is True and approval.get("route") == "telegram_review"
+                      and item.get("long_review_attempt_at") and exact_source_retry_url(item))
+    if not safe_int(item.get("download_failures")) and not previously_rejected_after_download and not reviewed_large:
         return None
     url = item.get("mp4_url") or ""
     try:
@@ -1515,7 +1517,7 @@ def approved_large_media_retry(item, state):
 
 
 def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exception_url="",
-                       review_download_failures=None):
+                       review_download_failures=None, allow_slow_review=False):
     source_url = top.get("source_url") or top["url"]
     attempts = safe_int(top.get("download_failures"))
     needs_exact_raw = (official_instagram_short(top, top.get("is_short"), telegram.approval_route(state, top))
@@ -1607,6 +1609,8 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                 top["instagram_audio_pair"] = pair
                 top.pop("instagram_audio_muxed", None)
             return url
+        if allow_slow_review and url == exact_source_retry_url(top):
+            failure_options["review_size_range"] = (128 * large_media.MIB, large_media.MAX_BYTES)
         if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining),
                                      **failure_options):
             if was_muxed and media_utils.inspect_audio_file(path)[0]:
@@ -2941,11 +2945,12 @@ def can_refresh_review_reel_media(candidate, state, now):
                         state.get("uploaded_urls", []) + state.get("rejected_urls", [])))
 
 
-def long_review_candidate(item, state):
+def long_review_candidate(item, state, *, first_attempt=False):
     key = telegram.source_id(item)
     stamp = _fresh_item_timestamp(item)
     return (item.get("source") == "footballi_web" and exact_source_retry_url(item)
-            and safe_int(item.get("download_failures")) > 0
+            and (first_attempt or safe_int(item.get("download_failures")) > 0
+                 or item.get("slow_review_transfer") is True)
             and item.get("originals_decision") == "editorial_approval_missing"
             and key not in state.get("originals_exclusions", {})
             and item.get("programme_hold") != "excluded_programme" and not blocked_candidate_programme(item)
@@ -2967,7 +2972,7 @@ def process_long_review(state, transfer_deadline):
     used = {originals.source_key(url) for url in state["uploaded_urls"] + state.get("rejected_urls", [])}
     used.update(telegram.source_id(c) for c in state["pending_queue"])
     due = (c for c in state.get("originals_waiting", [])
-           if safe_int(c.get("download_failures")) and float(c.get("next_media_attempt") or 0) <= time.time()
+           if float(c.get("next_media_attempt") or 0) <= time.time()
            and telegram.source_id(c) not in used and long_review_candidate(c, state))
     item = min(due, key=lambda c: (c.get("long_review_attempt_at", 0), c.get("next_media_attempt", 0)),
                default=None)
@@ -3024,6 +3029,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
     trusted_staged = 0
     extended_used = False
     reel_refresh_used = False
+    slow_deferred = False
     def review_order(item):
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
         record = items.get(telegram.source_id(item), {})
@@ -3130,6 +3136,20 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                         episode = ""  # Fresh bytes always need the owner's review.
                         candidate["instagram_private_review_required"] = True
                         candidate["alternate_mp4_url"] = ""
+            elif (not slow_deferred and not record and not episode and not trusted_only
+                  and not telegram.preview_only() and originals.originals_only()
+                  and os.getenv("FOOTBALLI_LARGE_MEDIA_STAGE") == "true"
+                  and not safe_int(candidate.get("download_failures"))
+                  and long_review_candidate(candidate, state, first_attempt=True)):
+                try:
+                    downloaded = download_candidate(candidate, path, state, deadline, allow_slow_review=True)
+                except media_utils.SlowReviewTransfer:
+                    candidate["slow_review_transfer"] = True
+                    candidate["next_media_attempt"] = time.time()  # Join behind older due transfers.
+                    slow_deferred = True
+                    print(f"[LONG-REVIEW] {key} slow large transfer deferred; continuing ordinary review.")
+                    save_state(state)
+                    continue
             else:
                 downloaded = download_candidate(candidate, path, state, deadline)
         if not downloaded:

@@ -143,7 +143,12 @@ def download_failure_reason(exc):
     return "media download failed", False
 
 
-def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=180, max_bytes=None, failure_report=None):
+class SlowReviewTransfer(Exception):
+    """Leave this exact file to the existing long review worker."""
+
+
+def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=180,
+                  max_bytes=None, failure_report=None, review_size_range=None):
     clean_u = sanitize_url(url)
     if not clean_u:
         return False
@@ -154,6 +159,13 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
         with requests.get(clean_u, headers=headers, stream=True,
                           timeout=(min(10, max_seconds), min(30, max_seconds))) as r:
             r.raise_for_status()
+            size = 0
+            if review_size_range and r.status_code == 200 and not r.history and not r.headers.get("Content-Range"):
+                length = r.headers.get("Content-Length", "")
+                if (r.headers.get("Content-Encoding", "identity").lower() == "identity"
+                        and re.fullmatch(r"[0-9]{1,15}", length)
+                        and review_size_range[0] <= int(length) <= review_size_range[1]):
+                    size = int(length)
             with open(partial_path, "wb") as f:
                 for chunk in r.iter_content(chunk_size=1024 * 256):
                     if time.monotonic() - started > max_seconds:
@@ -163,10 +175,18 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
                             print("[WARN] Media download exceeded the byte limit.")
                             return False
                         f.write(chunk)
+                        # Scheduling hint only. No partial bytes survive this transfer.
+                        if size:
+                            elapsed = time.monotonic() - started
+                            if (elapsed >= 20 and f.tell() < size / 3
+                                    and size * elapsed > 1.5 * max_seconds * f.tell()):
+                                raise SlowReviewTransfer
         if os.path.getsize(partial_path) <= min_bytes:
             return False
         os.replace(partial_path, dest_path)
         return True
+    except SlowReviewTransfer:
+        raise
     except Exception as exc:
         reason, refreshable = download_failure_reason(exc)
         print(f"[WARN] Media download: {reason}.")

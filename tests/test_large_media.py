@@ -417,3 +417,80 @@ class LargeMediaQueueTests(unittest.TestCase):
             self.assertEqual(large_media.download(VIDEO_URL, SOURCE, path, identity, review=True), "no_progress")
             self.assertEqual(request.call_count, 3)
             self.assertFalse(path.exists())
+
+    def test_slow_first_attempt_yields_to_short_then_resumes_for_review_only(self):
+        state, item = self.review_state()
+        item.pop("download_failures")
+        item["alternate_mp4_url"] = "https://vod.cdnboks.com/other.mp4"
+        other = dict(item, url=SOURCE, mp4_url="https://vod.cdnboks.com/short.mp4", is_short=True)
+        state["originals_waiting"].append(other)
+        reviewer = uploader.telegram.TelegramReview("fixture", 91)
+        clock = [100.]
+        def chunks():
+            clock[0] += 21
+            yield PAYLOAD * 12
+            self.fail("slow review should have yielded before the next chunk")
+        slow = Mock(status_code=200, headers={"Content-Length": "279352796"}, history=[])
+        slow.iter_content.return_value = chunks()
+        quick = Mock(status_code=200, headers={"Content-Length": "4096"}, history=[])
+        quick.iter_content.return_value = [b"x" * 4096]
+        with tempfile.TemporaryDirectory() as folder, \
+             patch.object(uploader, "STATE_FILE", str(Path(folder)/"state.json")), \
+             patch.object(uploader.telegram.TelegramReview, "from_env", return_value=reviewer), \
+             patch.object(reviewer, "call", side_effect=[{"message_id": 22}, {"message_id": 23}]) as send, \
+             patch.object(reviewer, "refresh_keyboard"), patch.object(reviewer, "send_preview_probe"), \
+             patch.object(uploader, "get_youtube_client", side_effect=AssertionError), \
+             patch.object(uploader, "extract_video_page_details", return_value=item.copy()), \
+             patch.object(uploader.originals, "audit_with_ai", return_value="approved"), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -1)), \
+             patch.object(uploader, "get_exact_video_dimensions", side_effect=[(1080,1920,115),(1280,720,450)]):
+            with patch.object(time, "monotonic", side_effect=lambda: clock[0]), \
+                 patch.object(uploader.media_utils.requests, "get") as get:
+                get.return_value.__enter__.side_effect = [slow, quick]
+                uploader.propose_telegram_reviews(reviewer, state, folder, 500)
+                self.assertEqual(get.call_count, 2)
+                self.assertFalse(Path(folder, "review.mp4.part").exists())
+            self.assertTrue(item["slow_review_transfer"])
+            self.assertNotIn("download_failures", item)
+            self.assertEqual(list(state["telegram_review"]["items"]), ["footballi:1079847"])
+            uploader.save_state(state)
+            with origin("resume") as (server, local), patch.object(large_media, "sanitize_url", return_value=local):
+                uploader.process_large_media()
+                uploader.process_large_media()
+                self.assertGreater(server.transfers, 1)
+            self.assertEqual(send.call_count, 2)
+            saved = uploader.load_state()
+            card = saved["telegram_review"]["items"]["footballi:123456"]
+            self.assertEqual(card["status"], "waiting")
+            self.assertEqual(card["sha256"], hashlib.sha256(PAYLOAD).hexdigest())
+            self.assertFalse(saved["pending_queue"])
+            reviewed = next(row for row in saved["originals_waiting"] if row["url"] == item["url"])
+            self.assertIsNone(uploader.approved_large_media_retry(reviewed, saved))
+            reviewer.record_decision(card, "a")
+            self.assertTrue(uploader.approved_large_media_retry(reviewed, saved))
+            card["approval"]["sha256"] = "e" * 64
+            self.assertIsNone(uploader.approved_large_media_retry(reviewed, saved))
+
+    def test_progress_is_bounded_and_has_no_urls(self):
+        log = io.StringIO()
+        with contextlib.redirect_stdout(log), patch.object(time, "monotonic", side_effect=[1, 30, 45, 61]):
+            last = 0
+            for n in range(4):
+                last = large_media.report_progress(last, n, 4, n < 2)
+        self.assertEqual(log.getvalue().splitlines(), [
+            "[LONG-REVIEW] Downloading: 1/4 bytes (25%).",
+            "[LARGE-MEDIA] Downloading: 3/4 bytes (75%)."])
+
+    def test_slow_hint_only_for_explicit_large_identity_response(self):
+        for size, enabled, elapsed in ((4096, True, 22), (4096, False, 22), (4096, True, 4)):
+            with self.subTest(enabled=enabled, elapsed=elapsed), tempfile.TemporaryDirectory() as folder, \
+                 patch.object(uploader.media_utils.requests, "get") as get, \
+                 patch.object(time, "monotonic", side_effect=[0, elapsed, elapsed, elapsed, elapsed]):
+                response = get.return_value.__enter__.return_value
+                response.status_code = 200
+                response.history = []
+                response.headers = {"Content-Length": str(size)}
+                response.iter_content.return_value = [b"a"*256, b"x"*(size-256)]
+                window = (8192 if elapsed == 22 else 4096, 16384) if enabled else None
+                self.assertTrue(uploader.media_utils.download_file(
+                    VIDEO_URL, str(Path(folder)/"test.mp4"), max_seconds=105, review_size_range=window))
