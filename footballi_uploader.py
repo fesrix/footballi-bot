@@ -2008,11 +2008,30 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     website_long = is_website_long(candidate, is_short)
     website_title = website_description = ""
     website_episode = False
+    subject_first = False
     if website_long:
         original_title = candidate.get("source_website_title") or publication_source_title(candidate)
         editorial = candidate.get("source_website_description") or candidate.get("source_editorial_description") or ""
-        website_title = source_packaging.website_source_title(original_title, editorial, title_category,
+        # Identify episodes from the official page, never from a generated title or a mention.
+        subject = source_packaging.trusted_episode_subject(original_title)
+        trusted_show = route == "trusted_show" and title_category == "POSHTE_KHAT"
+        same_page = originals.source_key(candidate.get("url") or candidate.get("source_url")) == source_id
+        other_shows = {"VIDEOCAST", "FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"}
+        subject_first = (same_page and (trusted_show or candidate.get("exact_mp4") is True)
+                         and title_category not in other_shows
+                         and source_packaging.meaningful_source_headline(subject)
+                         and (source_packaging.poshte_khat_episode(original_title)
+                              or detect_primary_category(subject) not in other_shows))
+        title_input = original_title
+        if subject_first and not source_packaging.website_title_valid(
+                source_packaging.canonicalize_poshte_khat(original_title, programme=True)):
+            # Collapse repeated branding before the source length check can drop a section.
+            title_input = source_packaging.subject_first_episode_title(original_title)
+        website_title = source_packaging.website_source_title(title_input, editorial, title_category,
             programme_brand=footballi_show(candidate) == "POSHTE_KHAT")
+        if subject_first and website_title == POSHTE_KHAT_TITLE:
+            # A section-boundary fallback must never leave just the programme name.
+            website_title = ""
         if not website_title:
             candidate["website_title_hold"] = True
             print("[TITLE] Website title deferred: no safe specific source title.")
@@ -2176,7 +2195,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             long_source_fallback=long_source_fallback,
             description_trace=description_trace,
         )
-    if originals.originals_only() or approval_card:
+    verify_required = originals.originals_only() or bool(approval_card)
+    if verify_required:
         approvals = telegram.approvals_for(state)
         approved = approvals.get(source_id, {})
         if originals.owner_review(approved) and originals.prohibited(candidate, metadata):
@@ -2212,6 +2232,14 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             recovery_fact = missing_reel_fact(candidate, approval_card, held=False)
             if recovery_fact:
                 metadata["title"] = recovery_fact
+    if subject_first:
+        # Keep the original inputs to prose and hashtag selection. Verify the exact outgoing title.
+        website_title = source_packaging.subject_first_episode_title(website_title)
+        metadata["title"] = source_packaging.subject_first_episode_title(metadata["title"])
+        if not website_episode:
+            website_episode = True
+            metadata["description"] = source_packaging.episode_intro(metadata["description"])
+    if verify_required:
         decision = originals.verify_upload(candidate, video_file, metadata, approvals)
         if recovery_fact and decision == "approved":
             # Only spend after the exact bytes, rights and source have passed.
