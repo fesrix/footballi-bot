@@ -302,3 +302,118 @@ class LargeMediaQueueTests(unittest.TestCase):
         self.assertIsNone(uploader.approved_large_media_retry({**item, "mp4_url": "https://unknown.test/video"}, state))
         card["sha256"] = "f" * 64
         self.assertIsNone(uploader.approved_large_media_retry(item, state))
+
+    def review_state(self):
+        _, _, state = state_with_approval("0" * 64)
+        item = dict(url="https://footballi.net/video/123456", source="footballi_web", exact_mp4=True,
+                    mp4_url=VIDEO_URL, title="ورق زدن روزنامه‌های ورزشی ایران", description="",
+                    originals_decision="editorial_approval_missing", source_published_at=time.time()-300,
+                    is_short=False, video_id="123456", download_failures=2)
+        state.update(pending_queue=[], telegram_review={"items": {}}, originals_waiting=[item])
+        return state, item
+
+    def test_review_restart_range_recovery_and_no_publication(self):
+        state, item = self.review_state()
+        reviewer = uploader.telegram.TelegramReview("fixture", 91)
+        with tempfile.TemporaryDirectory() as folder, origin("resume") as (server, local), \
+             patch.object(uploader, "STATE_FILE", str(Path(folder)/"state.json")), \
+             patch.object(uploader.telegram.TelegramReview, "from_env", return_value=reviewer), \
+             patch.object(reviewer, "call", return_value={"message_id": 123}) as send, \
+             patch.object(reviewer, "refresh_keyboard"), patch.object(reviewer, "send_preview_probe"), \
+             patch.object(uploader, "get_youtube_client", side_effect=AssertionError), \
+             patch.object(uploader, "extract_video_page_details", return_value=item.copy()) as refresh, \
+             patch.object(large_media, "sanitize_url", return_value=local), \
+             patch.object(uploader.originals, "audit_with_ai", return_value="approved") as audit, \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -1)), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1280, 720, 120)), \
+             patch.object(uploader, "download_candidate") as ordinary:
+            self.assertFalse(uploader.originals.editorial_review_topic(item))
+            uploader.propose_telegram_reviews(reviewer, state, folder, time.monotonic()+400)
+            ordinary.assert_not_called()
+            uploader.save_state(state)
+            with patch.object(large_media, "download", return_value="time_limit") as slow:
+                uploader.process_large_media()
+                self.assertGreater(slow.call_args.kwargs["max_seconds"], 1500)
+            uploader.process_large_media()
+            refresh.assert_called_once()
+            send.assert_not_called()
+            saved = uploader.load_state()
+            self.assertGreater(saved["originals_waiting"][0]["next_media_attempt"], time.time())
+            saved["originals_waiting"][0]["next_media_attempt"] = 0
+            uploader.save_state(saved)
+            uploader.process_large_media()
+            uploader.process_large_media()
+            saved = uploader.load_state()
+            uploader.propose_telegram_reviews(reviewer, saved, folder, time.monotonic()+400)
+            self.assertGreater(server.transfers, 1)
+            send.assert_called_once()
+            audit.assert_called_once()
+            record = saved["telegram_review"]["items"]["footballi:123456"]
+            self.assertEqual(record["sha256"], hashlib.sha256(PAYLOAD).hexdigest())
+            self.assertEqual(record["status"], "waiting")
+            self.assertEqual(record["message_id"], 123)
+            self.assertFalse(saved["pending_queue"])
+
+    def test_review_rotation_identity_and_screening(self):
+        for case in ("wrong_source", "short_duration", "silent", "cap", "rejected", "expired"):
+            with self.subTest(case=case):
+                state, item = self.review_state()
+                state["originals_waiting"].insert(0, dict(item, url=SOURCE, long_review_attempt_at=time.time()-500))
+                fresh = item.copy()
+                if case == "wrong_source":
+                    fresh["url"] = SOURCE
+                if case == "cap":
+                    state["last_run"]["telegram_proposals"] = {"sent": uploader.MAX_TELEGRAM_PROPOSALS_PER_RUN}
+                if case == "rejected":
+                    state["rejected_urls"].append(item["url"])
+                if case == "expired":
+                    item["source_published_at"] = time.time()-50*3600
+                if case in {"cap", "rejected", "expired"}:
+                    state["originals_waiting"].pop(0)
+                reviewer = Mock()
+                with patch.object(uploader, "load_state", return_value=state), patch.object(uploader, "save_state"), \
+                     patch.object(uploader.telegram.TelegramReview, "from_env", return_value=reviewer), \
+                     patch.object(uploader, "extract_video_page_details", return_value=fresh) as refresh, \
+                     patch.object(large_media, "probe", return_value=None), \
+                     patch.object(large_media, "download", return_value="complete") as transfer, \
+                     patch.object(uploader, "get_exact_video_dimensions", return_value=(1280,720,119 if case=="short_duration" else 200)), \
+                     patch.object(uploader.media_utils, "inspect_audio_file", return_value=("silent_audio", None)), \
+                     patch.object(uploader.originals, "audit_with_ai") as audit:
+                    uploader.process_large_media()
+                    if case in {"cap", "rejected", "expired"}:
+                        refresh.assert_not_called()
+                    else:
+                        refresh.assert_called_once_with(item["url"], allow_existing=True)
+                    self.assertEqual(transfer.call_count, int(case in {"short_duration", "silent"}))
+                    reviewer.send_card.assert_not_called()
+                    audit.assert_not_called()
+
+    def test_full_transfer_requires_complete_identity_body(self):
+        for status, length in ((200, len(PAYLOAD)), (200, len(PAYLOAD)+1), (206, len(PAYLOAD)), (200, 0)):
+            with tempfile.TemporaryDirectory() as folder, patch.object(large_media.requests, "get") as get:
+                response = get.return_value.__enter__.return_value
+                response.status_code = status
+                response.headers = {"Content-Length": str(length)}
+                response.iter_content.return_value = [PAYLOAD]
+                path = Path(folder)/"review.mp4"
+                result = large_media.download(VIDEO_URL, SOURCE, path, None)
+                expected = status == 200 and length == len(PAYLOAD)
+                self.assertEqual(result == "complete", expected)
+                self.assertEqual(path.exists(), expected)
+                self.assertFalse(path.with_suffix(".part").exists())
+
+    def test_refused_probe_and_stalled_ranges_are_bounded(self):
+        with patch.object(large_media.requests, "get") as get:
+            get.return_value.__enter__.return_value.status_code = 429
+            with self.assertRaises(large_media.SourceUnavailable):
+                large_media.probe(VIDEO_URL, SOURCE, review=True)
+            get.assert_called_once()
+        with tempfile.TemporaryDirectory() as folder, patch.object(large_media.requests, "Session") as session, \
+             patch.object(large_media.time, "sleep"):
+            request = session.return_value.__enter__.return_value.get
+            request.side_effect = large_media.requests.Timeout
+            path = Path(folder) / "review.mp4"
+            identity = large_media.Representation(len(PAYLOAD), ETAG)
+            self.assertEqual(large_media.download(VIDEO_URL, SOURCE, path, identity, review=True), "no_progress")
+            self.assertEqual(request.call_count, 3)
+            self.assertFalse(path.exists())
