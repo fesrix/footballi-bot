@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-21 → 2026-12-19
 - Tracked videos: 577
 - Queue size: 3
-- Uploads today: 6
+- Uploads today: 7
 
 ## This run at a glance
 
@@ -15,18 +15,17 @@
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 19 videos: Waiting for editorial approval.
+- Published 1 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
+- Sent 1 Telegram review cards.
+- Telegram review, 17 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 564 videos: The file did not pass the video quality or format checks.
-- Telegram review, 302 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
+- Telegram review, 304 videos: Declined during Telegram review.
 
 ### Comments
-- Found 7 new comments; reviewed 7.
-- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -44,6 +43,12 @@
 ## Uploads today
 - Regular long videos: 3; Shorts: 3; priority uploads: 0.
 
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open aUvohSRjrsA in Studio](https://studio.youtube.com/video/aUvohSRjrsA/editor)
+
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 9
 - Match-day candidates: 0 | Priority approved: 0
@@ -54,10 +59,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 215 mature samples, preferred Tehran times: 16:30
 - short: 151 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 02:43 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-23
-- Public uploads indexed: 529 | Awaiting classification: 1 | Reviewed against archive decisions: 145 | Ambiguous: 89 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 529 | Awaiting classification: 2 | Reviewed against archive decisions: 142 | Ambiguous: 89 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 10
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new
@@ -70,7 +76,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 12 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 26 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 25 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 6 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 62 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
