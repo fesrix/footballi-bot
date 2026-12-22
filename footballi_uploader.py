@@ -1885,7 +1885,8 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
             continue
         top["mp4_url"] = downloaded_url
         top.pop("next_media_attempt", None)
-        top.pop("download_failures", None)
+        if not prefetched:
+            top.pop("download_failures", None)
 
         is_short = h >= w and dur <= 180
         top["verified_is_short"] = is_short
@@ -2427,6 +2428,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         }
         media = MediaFileUpload(video_file, chunksize=32 * 1024 * 1024, resumable=True, mimetype="video/mp4")
         if approval_card:
+            prior_card = approval_card.copy()
             candidate["pending_publication_measurement"] = measurement
             approval_card["status"] = "upload_uncertain"
             if exact_instagram:
@@ -2436,7 +2438,17 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             else:
                 approval_card.pop("upload_reconciliation", None)
             telegram.set_notice(approval_card, "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.")
-            telegram.checkpoint(state, save_state)
+            try:
+                telegram.checkpoint(state, save_state)
+            except Exception:
+                # This boundary is strictly before insert. Never restore approval
+                # on an exception from insert, next_chunk or response handling.
+                approval_card.clear()
+                approval_card.update(prior_card)
+                candidate.pop("pending_publication_measurement", None)
+                telegram.set_notice(approval_card, "ذخیره وضعیت انجام نشد. آپلود شروع نشده و تأیید برای تلاش بعدی محفوظ است.")
+                print("[CHECKPOINT] Upload not started. Approval retained for the next run.")
+                raise
         req = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
         response = None
         while response is None:

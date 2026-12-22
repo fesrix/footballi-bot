@@ -1,4 +1,7 @@
 import copy
+import json
+import os
+import subprocess
 import tempfile
 import time
 import unittest
@@ -345,6 +348,95 @@ class TelegramReviewTests(unittest.TestCase):
         self.assertNotIn(self.key, telegram.approvals_for(self.state))
         youtube.videos.assert_not_called()
         self.assertNotIn("new_upload_playlists", self.state)
+
+    def test_failed_preinsert_checkpoint_preserves_approval_for_one_retry(self):
+        self.approve()
+        before = copy.deepcopy(self.card["approval"])
+        yt = Mock()
+        insert = yt.videos.return_value.insert
+        insert.return_value.next_chunk.return_value = None, {"id": "recovered"}
+        with patch.object(telegram, "checkpoint", side_effect=subprocess.TimeoutExpired("git", 25)):
+            with self.assertRaises(subprocess.TimeoutExpired):
+                self.publish(yt)
+        insert.assert_not_called()
+        self.assertEqual(self.card["status"], "approved")
+        self.assertEqual(self.card["approval"], before)
+        self.assertNotIn("pending_publication_measurement", self.source)
+        self.assertIn("آپلود شروع نشده", self.card["notice"])
+        self.assertTrue(self.publish(yt))
+        self.assertFalse(self.publish(yt))
+        insert.assert_called_once()
+
+    def test_lost_push_acknowledgement_requires_exact_head(self):
+        with patch.object(telegram.subprocess, "run", side_effect=[
+                subprocess.TimeoutExpired("push", 25), None]) as run, \
+             patch.object(telegram.subprocess, "check_output", return_value=b"same-commit"), \
+             patch.object(telegram.time, "sleep"):
+            telegram._push_checkpoint()
+        self.assertEqual([call.args[0][1] for call in run.call_args_list], ["push", "fetch"])
+
+    def _checkpoint_race(self, concurrent_state):
+        self.approve()
+        yt = Mock()
+        insert = yt.videos.return_value.insert
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            runner = root / "runner"
+            remote = root / "remote"
+            def git(directory, *args):
+                return subprocess.check_output(["git", *args], cwd=directory, stderr=subprocess.PIPE)
+            git(root, "init", "-b", "main", "other")
+            other = root / "other"
+            git(other, "config", "user.email", "fixture@example.invalid")
+            git(other, "config", "user.name", "test")
+            name = "uploaded_matches.json"
+            (other / name).write_text("{}")
+            git(other, "add", name)
+            git(other, "commit", "-m", "base")
+            git(root, "clone", "--bare", str(other), str(remote))
+            git(root, "clone", "--depth=1", remote.as_uri(), str(runner))
+            git(runner, "config", "user.email", "fixture@example.invalid")
+            git(runner, "config", "user.name", "test")
+            def save(state):
+                (runner / name).write_text(json.dumps(state))
+            def remote_state():
+                return json.loads(git(remote, "show", "main:" + name))
+            def sent(**kwargs):
+                saved = remote_state()["telegram_review"]["items"][self.key]
+                self.assertEqual(saved["status"], "upload_uncertain")
+                return Mock(next_chunk=Mock(return_value=(None, {"id": "success"})))
+            insert.side_effect = sent
+            old_dir = os.getcwd()
+            try:
+                os.chdir(runner)
+                real_checkpoint = telegram.checkpoint
+                with patch.dict(os.environ, FOOTBALLI_TELEGRAM_CHECKPOINT="true"), \
+                     patch.object(telegram.time, "sleep"), \
+                     patch.object(telegram, "checkpoint", side_effect=lambda state, _: real_checkpoint(state, save)):
+                    path = name if concurrent_state else "unrelated.txt"
+                    (other / path).write_text('{"other_decision":true}')
+                    git(other, "add", path)
+                    git(other, "commit", "-m", "concurrent change")
+                    git(other, "push", str(remote), "main")
+                    if concurrent_state:
+                        with self.assertRaisesRegex(RuntimeError, "Concurrent queue"):
+                            self.publish(yt)
+                        insert.assert_not_called()
+                        self.assertEqual(remote_state(), {"other_decision": True})
+                        self.assertEqual(self.card["status"], "approved")
+                    else:
+                        self.assertTrue(self.publish(yt))
+                        self.assertFalse(self.publish(yt))
+                        insert.assert_called_once()
+                        self.assertEqual(git(remote, "show", "main:" + path), b'{"other_decision":true}')
+            finally:
+                os.chdir(old_dir)
+
+    def test_concurrent_main_checkpoint_at_upload_boundary(self):
+        self._checkpoint_race(False)
+
+    def test_concurrent_decision_blocks_stale_checkpoint(self):
+        self._checkpoint_race(True)
 
     def test_uncertain_upload_reconciles_without_inserting_again(self):
         self.approve()

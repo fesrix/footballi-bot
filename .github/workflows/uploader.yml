@@ -350,6 +350,12 @@ jobs:
           if [ -f growth_report.md ]; then git add -- growth_report.md; fi
           if ! git diff --cached --quiet; then
             git commit -m "Save Footballi bot state [skip ci]"
-            git pull --rebase origin main
+            git fetch --depth=32 origin main
+            base=$(git merge-base HEAD FETCH_HEAD)
+            if ! git diff --quiet "$base" FETCH_HEAD -- uploaded_matches.json; then
+              echo "::error::Queue changed on main. Refusing to overwrite concurrent decisions."
+              exit 1
+            fi
+            git rebase FETCH_HEAD
             git push origin HEAD:main
           fi
