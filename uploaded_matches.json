@@ -1787,12 +1787,28 @@
       "discovery_timestamp": 1797961825.2050388,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1797978786.311644,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 414.34,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T17:45:02+00:00",
+        "duration_seconds": 414.34,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -109660,7 +109676,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T23:12:49.595828+00:00",
+    "finished_at": "2026-12-23T02:43:17.164775+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109681,6 +109697,24 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 304,
+        "editorial_approval_missing": 17,
+        "quality_or_format_rejected": 564,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 3,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797974264.355711,
@@ -147549,15 +147583,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 317,
+      "read": 324,
       "write": 250,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -147569,14 +147603,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 317,
+      "read_units": 324,
       "write_units": 250,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1VVp6Sk9SRTE1VG1wRmVrOVVTWE5OVkdNMVRtcG5NVTlFV1RCTmVra3lUVlJOTlUxcGQybFdWMlEyV2tWc05sSXpTakZVU0d3MlRtcFZNVlpXVW5aaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2ExTlljRWhqYmxaTlpWaHZNazVVVmxaV1J6bHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5RVJYcE5WR014VG1wQmVrMUVhM05OVkdNMVRtcGpORTFVVFhoT2VsVXlUVVJOZDA5VGQybFdWMlExWlVST2VGWnJTWGxSVnpSNllWVjNkMU5GZEhWa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc05FMHpSbGRSYWtwQ1ltcE9jRlJFUWtsVE1qVXdUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -186341,7 +186375,7 @@
         "result": "رد شد."
       },
       "footballi:1084129": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "0130b452286ffe1428d390a0c4c61ec2",
         "generation": 1,
@@ -186357,7 +186391,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084168": {
         "status": "waiting",
@@ -186366,18 +186402,17 @@
         "generation": 1,
         "sha256": "c329ff92cd5ae8347f49762fb6c914b3f546effe7cb94fed16a7805f42f400b5",
         "evidence": "مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nگفت و گو با رئیس هیات فوتبال شمالغرب استان تهران\nhttps://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797981121.0\nویدیوی اصلی | 347 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nگفت و گو با رئیس هیات فوتبال شمالغرب استان تهران\nhttps://footballi.net/video/1084168/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B4%D9%85%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797981121.0\nویدیوی اصلی | 347 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3073
       }
     },
     "updated_at": 1797981125.5535975,
     "keyboard_codes": [
-      "0130B452286F",
-      "35DD60555571",
-      "3A4565279937"
+      "5BA602528D4C"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -188474,7 +188509,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 19
+      "classified_attempts": 22
     },
     "weekly": {
       "since": "2026-12-21",
@@ -188486,7 +188521,7 @@
       "date": "2026-12-23",
       "status": "invalid_classifications",
       "scanned": 529,
-      "unclassified": 1,
+      "unclassified": 2,
       "ambiguous": 89,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -188495,7 +188530,7 @@
         "0h3I0TjoEAQ",
         "120XXxaj-Uc"
       ],
-      "archive_reviewed": 145,
+      "archive_reviewed": 142,
       "archive_complete": true,
       "unknown_format": 52,
       "archive_analytics": "deferred (HttpError)",
@@ -188635,7 +188670,7 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 26
+          "related": 25
         },
         {
           "id": "PLbkRMdNrkiSE",
@@ -189430,7 +189465,7 @@
       "OrzdOCnd8SI": {
         "title": "الهامی: آمار ما از پرسپولیس بهتر بود اما نتیجه برعکس شد",
         "published_at": "2026-11-21T12:34:15Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3f8fb22f5fa4e36a0fa699ae3c2d9b9060c3be212667abe07896ff8d350efacf",
         "classification": {
           "clubs": [],
@@ -189439,20 +189474,17 @@
         }
       },
       "zGtFsiqwcLM": {
-        "title": "بهتاش فریبا: فتاحی لیستی به سهراب نداده است",
+        "title": "پُشتِ خَط | بهتاش فریبا: فتاحی لیستی به سهراب نداده است",
         "published_at": "2026-11-21T12:33:25Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "89b041aa8e2428ace8873e07fbf4dbc8a1da12832286a5e3c1c89e98c47dfec9",
-        "classification": {
-          "clubs": [],
-          "topic": "other",
-          "source": "archive_review"
-        }
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 1
       },
       "kzFzEyMmyOM": {
         "title": "اعتراض استقلال خوزستان به داوری؛ خطای پنالتی واضح؟",
         "published_at": "2026-11-21T10:33:05Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "68c603d6eaef1ad02c9c3f5ae5f6f5aaf9213835a4efb94936aea2f14014724a",
         "classification": {
           "clubs": [
@@ -189465,7 +189497,7 @@
       "3y8p6aFCyK4": {
         "title": "کارشناسی داوری پرسپولیس و پیکان با حیدر سلیمانی",
         "published_at": "2026-11-21T08:02:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "8d4a29d428d2df5dca30cb94d87b4822f2d9780b8d6377b04c17d73b3a5e7f2c",
         "classification": {
           "clubs": [
@@ -189479,7 +189511,7 @@
       "b7Ob44QjsiU": {
         "title": "خلاصه بازی صنعت نفت آبادان ۲–۱ استقلال خوزستان در لیگ برتر ایران",
         "published_at": "2026-11-20T17:32:26Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ed69257d23a0da4931077aa089a7d581dfcd4bd06d03605ca11ec104d5e30802",
         "classification": {
           "clubs": [
@@ -189493,7 +189525,7 @@
       "a2pLBEGcBeQ": {
         "title": "واکنش هواداران پرسپولیس به مهدی تارتار؛ راضی نیستیم",
         "published_at": "2026-11-20T16:04:24Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "bb355d11fdd9178b269840e8edc039919fa4f55e18a5c03a9a9f728f1dd04e0f",
         "classification": {
           "clubs": [
@@ -189506,7 +189538,7 @@
       "1DmUxNJzezE": {
         "title": "خلاصه بازی پرسپولیس ۳ - ۰ پیکان",
         "published_at": "2026-11-20T15:13:05Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d85a80176790561fde6db4c13264bb81bf609069b1ce1615bf1358ab726c79fe",
         "classification": {
           "clubs": [
@@ -189520,7 +189552,7 @@
       "Qf5fgvIgYI8": {
         "title": "خلاصه بازی ذوب آهن ۳ - ۰ شمس آذر قزوین",
         "published_at": "2026-11-20T14:49:48Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "e8fa0edd76b7df544557e3c65230407b193f0466bac117eecbead82ad5feba63",
         "classification": {
           "clubs": [
@@ -189534,7 +189566,7 @@
       "UCKY8tUWbi0": {
         "title": "خلاصه بازی فجر سپاسی ۱–۱ چادرملو اردکان",
         "published_at": "2026-11-20T14:32:11Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "832a2f75e54e7b40c202ff6b6280ca3da757d15d1053249c296afa661f2c92e7",
         "classification": {
           "clubs": [
@@ -189548,7 +189580,7 @@
       "hjyvyrIylHE": {
         "title": "مصاحبه با هواداران فجر پیش از دیدار با چادرملو",
         "published_at": "2026-11-20T12:33:17Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "982afc181b35f006a863f21c7e36d15e49d63e972cca80aea76629410cb939a2",
         "classification": {
           "clubs": [
@@ -189561,7 +189593,7 @@
       "9EgjWZp7TxQ": {
         "title": "عذرخواهی علیرضا بیرانوند به خاطر حرف‌هایش",
         "published_at": "2026-11-20T10:06:36Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "d479b62add06ef8989296a39d9a1126fa637b0095e27f67dfeacb2223e636764",
         "classification": {
           "clubs": [],
@@ -189572,7 +189604,7 @@
       "RLL3zMJhIZg": {
         "title": "پرتاب بطری آب به سمت داور توسط مازیار زارع بعد از اخراج",
         "published_at": "2026-11-20T08:01:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "ee493dd66a3e88c1468679c3fd928e20dc9bed6fb33cd92329a41cc79b13a4d9",
         "classification": {
           "clubs": [],
@@ -189583,7 +189615,7 @@
       "DgUAHIJ9KOY": {
         "title": "خلاصه بازی ملوان ۱–۲ گل گهر سیرجان",
         "published_at": "2026-11-19T18:11:28Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "3d394265614fa60b7af3f2bb0925e09911f79c3457fe15c9baaf61af5b1b1620",
         "classification": {
           "clubs": [
@@ -189597,7 +189629,7 @@
       "ZBhclMGMwkA": {
         "title": "صحبت‌های سعید مظفری‌زاده درباره بازگشت به تراکتور",
         "published_at": "2026-11-19T18:02:09Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b9252c7e47a1aadde47a9022287e8edf2cfc30ba791b64d981874b9189791b95",
         "classification": {
           "clubs": [
@@ -189610,7 +189642,7 @@
       "gr6LNI6A7lw": {
         "title": "ادعای فهد العیسی درباره علیرضا بیرانوند به عنوان مرد سال آسیا",
         "published_at": "2026-11-19T15:07:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "846d1d9752d400b3a14d423faad7d7d90c4d5412b98688e07af6b25567b5e3e2",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189622,7 +189654,7 @@
       "iUMcGvrIaDo": {
         "title": "مظفری زاده: بیرانوند بازیکن تراکتور است",
         "published_at": "2026-11-19T15:02:57Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "63e03f9c0fc5ec59869c5935e662c9e9f4c84822e01bc6abe073091571cde0a6",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189636,7 +189668,7 @@
       "o51-Z58vMYE": {
         "title": "منصوریان: ممکن بود سرمربی تیم ملی عراق شوم",
         "published_at": "2026-11-19T10:44:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "fd3cfa15fceea09650e2ce05008b3004e80fde6eba7444da6fd029c65081521d",
         "checked_day": "2026-12-02",
         "format_checked": true,
@@ -189649,7 +189681,7 @@
       "HMcCNwgsmvE": {
         "title": "واکنش حسن روشن به احتمال جدایی سهراب بختیاری زاده",
         "published_at": "2026-11-19T08:48:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "f57e2acb63c9c3c6ec2ca16390b5e7d20cebc99f9be959f40a197d284dcb6736",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189661,7 +189693,7 @@
       "FXfpPnmOdhI": {
         "title": "واکنش محمد محبی و سردار آزمون به هوادار عراقی",
         "published_at": "2026-11-18T16:02:00Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "86494e362bfdcfe27e81c2b010511092db9ba104bd756437adc2128c1a94fbdb",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189671,21 +189703,20 @@
         }
       },
       "SBlVEUMTVj8": {
-        "title": "گفتگو با هادی طباطبایی درباره عملکرد تیم ملی در پشت خط فوتبالی",
+        "title": "پُشتِ خَط | گفتگو با هادی طباطبایی درباره عملکرد تیم ملی",
         "published_at": "2026-11-18T13:03:05Z",
-        "generation": 3,
-        "signature": "cb454e7c579f119f65052882a72a798752c4a1202eae755553cf78a6254dff75",
-        "checked_day": "2026-12-02",
+        "generation": 4,
+        "signature": "781d96a1194cbcdfc91322875e9e105213672c710be2b2963f2c464f856e7e77",
+        "checked_day": "2026-12-23",
         "classification": {
           "clubs": [],
-          "topic": "interview",
-          "source": "archive_review"
+          "topic": "other"
         }
       },
       "kwIauwo-fjI": {
         "title": "عصبانیت سردار آزمون از تصمیمات داور در دیدار دوستانه",
         "published_at": "2026-11-18T06:02:19Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "540346a7806e7d1d144ee7a0bb125da8e9fec8d1479d862e096ee887f0e3c76a",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189697,7 +189728,7 @@
       "3_4mnhwaJdg": {
         "title": "امیر قلعه نویی: بازی با عراق به آماده سازی ما کمک میکند",
         "published_at": "2026-11-17T17:31:51Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "4bd42cc760e049a8b5d1d2f08429bbb3224d6162ac9b8be417599f79e75dc385",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189709,7 +189740,7 @@
       "fdXOpvO5cJI": {
         "title": "مهرداد طهماسبی: ۸۰ دقیقه مقابل مس مسلط بودیم ولی نشد",
         "published_at": "2026-11-17T14:50:38Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "745518570a3c8019d21fc69e1c4373c8f103c02fb3b613edef2ba0574df00e2c",
         "checked_day": "2026-12-02",
         "format_checked": true,
@@ -189722,7 +189753,7 @@
       "Nb6g5gq3CxI": {
         "title": "مرفاوی: فشار بازی و سردرگمی مقابل نیروی زمینی را کنترل کردیم | فوتبال ایران",
         "published_at": "2026-11-16T18:33:57Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "4ce71ca950cd176ce47d982fafb6c5fb24e862f952d61e200dc7099bc1e5b461",
         "format_checked": true,
         "classification": {
@@ -189734,7 +189765,7 @@
       "MZA1NXvV1SQ": {
         "title": "خلاصه بازی بانوان استقلال 2-0 بانوان ملوان | خلاصه بازی",
         "published_at": "2026-11-16T17:33:41Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "1fbd707335f1b609052af91a47a45d34195b2b465d590e76de1cd5d8db68d914",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189750,7 +189781,7 @@
       "Gppn0m_RFMY": {
         "title": "فرشاد پیوس سرمربی مس رفسنجان: تیم ما له وارد زمین بازی شد! | فوتبال ایران",
         "published_at": "2026-11-16T16:32:59Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b16e2f514fd9d3dc81e1d2c6999bc1db5872c1c3fb070f255e8fedc3bce97070",
         "checked_day": "2026-12-02",
         "format_checked": true,
@@ -189765,7 +189796,7 @@
       "5dWV-l6DvS0": {
         "title": "ویدیو کست/ ورزشگاه آزادی چه زمانی حاضر می‌شود؟ | فوتبال ایران",
         "published_at": "2026-11-16T15:36:59Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a35080348dfe109dc890dfbead8be90ddcc4aadeaeaa6fe36661ba94f3d79057",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189778,7 +189809,7 @@
       "1zQhf6XSwHA": {
         "title": "حواشی و گرم کردن نفت مسجدسلیمان - نیروی زمینی | فوتبال ایران",
         "published_at": "2026-11-16T14:32:20Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "e44b42187edd316b123a52227cec2c3ce44430f7faff8b1e964e9e90e46b9cf5",
         "format_checked": true,
         "classification": {
@@ -189792,7 +189823,7 @@
       "5ELPWaInU5E": {
         "title": "گل صالح حردانی به فلسطین از زاویه متفاوت #Shorts",
         "published_at": "2026-11-16T09:32:09Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "469841bb06a81811cea3cc3fa3fc7bf08ef11417a5f059bb2ce6b29b91fb5025",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189804,7 +189835,7 @@
       "kcXtfRp5vGw": {
         "title": "حواشی دیدار فوتسال گیتی پسند - فولاد هرمزگان از زاویه دوربین فوتبالی | فوتبال ایران",
         "published_at": "2026-11-15T16:32:00Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "68afe7ba83737505e4a86ddc18dbab78e7a164196fb378cdbf0c95d9b70d1e44",
         "format_checked": true,
         "classification": {
@@ -189817,24 +189848,23 @@
         }
       },
       "_kfhPpKTxp0": {
-        "title": "پشت خط/ فرزاد آشوبی: مصاحبه محمودی عجیب بود، کار پرسپولیس عجیب تر! | فوتبال ایران",
+        "title": "پُشتِ خَط | فرزاد آشوبی: مصاحبه محمودی عجیب بود، کار پرسپولیس عجیب تر! | فوتبال ایران",
         "published_at": "2026-11-15T15:33:48Z",
-        "generation": 3,
-        "signature": "b9722142383b36a76d66fcf3d2d6555cff0a068e5c944e1be9cf817eca1144fd",
-        "checked_day": "2026-12-02",
+        "generation": 4,
+        "signature": "191ecb9902cd36f766b408107fe8082345ef9497b88c849b1b32a5a2d08440d5",
+        "format_checked": true,
+        "checked_day": "2026-12-23",
         "classification": {
           "clubs": [
             "پرسپولیس"
           ],
-          "topic": "other",
-          "source": "archive_review"
-        },
-        "format_checked": true
+          "topic": "interview"
+        }
       },
       "xRmWpp-FcK8": {
         "title": "استاد اسدی دیگر نمی‌تواند به عابدزاده گل بزند! #Shorts",
         "published_at": "2026-11-15T14:32:02Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a00c30526c4843eb0670616b23fc606985166e09d377585dfc3f55107da48ff6",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189846,7 +189876,7 @@
       "j2FxETm3Q-A": {
         "title": "ادموند بزیک: روند خوب آکادمی پرسپولیس در دربی ها ادامه دارد | فوتبال ایران",
         "published_at": "2026-11-15T13:33:32Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "73959d60ce9b1bc3158c61f09f77c23df8bcca7014feefbf7d6329bbbcd26478",
         "checked_day": "2026-12-02",
         "format_checked": true,
@@ -189861,7 +189891,7 @@
       "fo0CJYWV9XA": {
         "title": "مهدی تاج: باید جوانگرایی می‌کردیم و این اتفاق افتاد | فوتبال ایران",
         "published_at": "2026-11-15T12:32:38Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "30b9e5039e1364990725bb012318d90d1a58c58dab99cc985a7db3d6f169471f",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189874,7 +189904,7 @@
       "eL3xQkAGtjM": {
         "title": "صحبت های مهدی تاج در مراسم بدرقه تیم ملی فوتبال ساحلی به جام ملتهای آسیا | فوتبال ایران",
         "published_at": "2026-11-15T11:32:53Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "bf5ede5ad717090998c15e6c94f3ef458110f9c3df60bfee32f400c6c886d90a",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189887,7 +189917,7 @@
       "s2bUTzUIsQs": {
         "title": "یاسر آسانی رفتنی شد؟ حواشی داغ فوتبال ایران و جهان (24 آبان) | فوتبال ایران",
         "published_at": "2026-11-15T10:33:01Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "838e9369bf704f096c547f83e7e6efb0afcbffee0d7a8969da7b37cd99e5b609",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189900,7 +189930,7 @@
       "yNMQFVLrYI0": {
         "title": "از علی دایی تا سردار آزمون؛ 10 گل برتر ایران مقابل عراق | فوتبال ایران",
         "published_at": "2026-11-15T09:32:34Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "9eaae92ab9ad5c8d5e92176acb6272bab5d1fd9ea3aa43077a81ece9074dd1a9",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189913,7 +189943,7 @@
       "wbsXnJe0u74": {
         "title": "ویدیو کست/ بررسی ناهنجاری در فوتبال ایران؛ از کشاله و فحاشی تا آگهی فروش بازیکن  | فوتبال ایران",
         "published_at": "2026-11-15T08:46:35Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "4a0b7efb678fe7d9d9c3320c1e863843a7724aa47ca5a028af021e8f86b037b7",
         "checked_day": "2026-12-02",
         "classification": {
@@ -189926,7 +189956,7 @@
       "AnLkQWHXPgk": {
         "title": "مهدی تاج: امکان دارد AFC مجوز حرفه ای باشگاه‌ها را لغو کند که برای کشور خوب نیست | فوتبال ایران",
         "published_at": "2026-11-14T14:02:58Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "5ba9ece445e89abe8c4c7ee6ca1bb694c66baaa8d360b8e764681deb0d02b57a",
         "format_checked": true,
         "classification": {
@@ -189938,7 +189968,7 @@
       "Kq1TMK-4z94": {
         "title": "تاج: برخی از باشگاه‌ها اصلا برای صدور مجوز حرفه ای اقدام نکردند که این خیلی بد ا | فوتبال ایران",
         "published_at": "2026-11-14T13:05:05Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "6bb520d581ed3e9819dab1aa3ee20e45aaa14eb940c2dee9deb8d2398ac59e05",
         "format_checked": true,
         "classification": {
@@ -189950,7 +189980,7 @@
       "KBoFCIWbTDc": {
         "title": "خلاصه بازی استقلال 1-0 گل گهر سیرجان | خلاصه بازی",
         "published_at": "2026-11-14T11:03:39Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "de1f9871f09ed46bdbf6534f7b4960fbbcb9787c52d9b267bdaa139ab842d410",
         "format_checked": true,
         "classification": {
@@ -189965,7 +189995,7 @@
       "JKMJ4pGl8n4": {
         "title": "خلاصه بازی گل گهر سیرجان 0-1 خیبر خرم آباد | خلاصه بازی",
         "published_at": "2026-11-14T10:33:13Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b639bbfaabf7ff02d55253f3eeda3f10f7eac96bf7a3f3b32a5ab49838de0c7b",
         "format_checked": true,
         "classification": {
@@ -189980,7 +190010,7 @@
       "uApJUU_OztI": {
         "title": "خلاصه بازی پیکان 1-1 نساجی مازندران | خلاصه بازی",
         "published_at": "2026-11-14T09:32:52Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "bd46414ef44a01733808168a4b423405f84b1722602db6964ff7adfc31d0a531",
         "format_checked": true,
         "classification": {
@@ -189995,7 +190025,7 @@
       "X_Zux4iPhNg": {
         "title": "خلاصه بازی شمس آذر قزوین 0-1 صنعت نفت آبادان | خلاصه بازی",
         "published_at": "2026-11-14T09:03:27Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "f2e190326b4e193fbb00f0feb447da0217bbbb0ad792d79128a44befd461f324",
         "format_checked": true,
         "classification": {
@@ -190010,7 +190040,7 @@
       "IlsPqUzSLig": {
         "title": "چوکا تالش 1-1 داماش گیلان (خلاصه بازی دربی گیلان) | خلاصه بازی",
         "published_at": "2026-11-14T08:33:50Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b03104ee480747aa63dbf40eeb528f7a5f54ab346097d527f9f3962c8db887a8",
         "format_checked": true,
         "classification": {
@@ -190025,7 +190055,7 @@
       "vMOuPdgcQlw": {
         "title": "خلاصه بازی چادرملو اردکان 1-1 فولاد خوزستان | خلاصه بازی",
         "published_at": "2026-11-14T08:04:13Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "84a4bf6dda36325bfc3af1b3e5f37c8894a528853e84028b00195ccb7e34c7f9",
         "format_checked": true,
         "classification": {
@@ -190040,7 +190070,7 @@
       "nfwnT5E57s8": {
         "title": "خلاصه بازی گل گهر سیرجان 0-0 ذوب آهن | خلاصه بازی",
         "published_at": "2026-11-13T08:02:50Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "c8e596dac9cf9ddfb9fdee76ffe6c806ffd5629e9770baac2d94fd93660c36d9",
         "format_checked": true,
         "classification": {
@@ -190055,7 +190085,7 @@
       "OXJ70v_2uCc": {
         "title": "فرشاد پیوس: صحبت‌های مهدی تارتار اشتباه بود! | حواشی لیگ برتر ایران",
         "published_at": "2026-11-11T05:37:04Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "a7d8873c40d41383f330cd66c8ae34a498908d7c611de13faf6133b03787f900",
         "format_checked": true,
         "classification": {
@@ -190067,7 +190097,7 @@
       "KeK7EsUVpx0": {
         "title": "ویدیوکست: از شعار علیه تارتار تا جنجال کشاله آسانی! | حواشی لیگ برتر ایران",
         "published_at": "2026-11-11T05:35:59Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "58b568dd8cf0fb88a716d10b54c3186f838932b9bdddb361d133d819aff0c9b3",
         "format_checked": true,
         "classification": {
@@ -190079,7 +190109,7 @@
       "S3ddbU58nxs": {
         "title": "سعید اخباری: خوشحالم که نسل ملی ما در حال تغییر است | حواشی لیگ برتر ایران",
         "published_at": "2026-11-11T05:35:41Z",
-        "generation": 3,
+        "generation": 4,
         "signature": "b4908f3b0eaef9d63e7df04cef309af736b8d1bc541eae6750333cf8a01304bb",
         "format_checked": true,
         "classification": {
@@ -195196,7 +195226,7 @@
     "scan": {
       "generation": 4,
       "last_complete": "2026-12-16",
-      "cursor": "EAAaB1BUOkNNSUQ"
+      "cursor": "EAAaB1BUOkNQUUQ"
     },
     "archive_evidence": {
       "day": "2026-12-22",
