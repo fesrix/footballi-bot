@@ -108805,7 +108805,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "قطبی: استقلال یکی از بهترین‌های آسیا و بهترین تیم ایران است",
       "priority_summary": false,
@@ -108908,7 +108908,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-22T17:39:17.240791+00:00",
+    "finished_at": "2026-12-22T21:10:54.441502+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -108945,6 +108945,14 @@
         "quality_or_format_rejected": 560,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 8,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797961198.72001,
@@ -146419,15 +146427,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 169,
+      "read": 175,
       "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -146439,14 +146447,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 169,
+      "read_units": 175,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVNUTk5la0V3VGtSRmVFNXFRWE5OVkdNMVRucGpORTFxWTNwTlJGRXdUVlJGTWsxRGQybFdWMlF6WkVSU2MxVXlVazVaVjFwcVpWWlNNbHB0TkhsYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa01FNUhlRlJhUlRGb1dtMU9OVlpJV20xaWFrcHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147074,7 +147082,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797951581.6414542
+      "next_media_attempt": 1797962952.6375053,
+      "long_review_attempt_at": 1797961272.6375048
     },
     {
       "video_id": 1084084,
@@ -186784,7 +186793,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 18
+      "classified_attempts": 23
     },
     "weekly": {
       "since": "2026-12-21",
@@ -186794,9 +186803,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-22",
-      "status": "ready",
-      "scanned": 512,
-      "unclassified": 4,
+      "status": "invalid_classifications",
+      "scanned": 517,
+      "unclassified": 5,
       "ambiguous": 84,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -186835,14 +186844,14 @@
         },
         {
           "title": "نشست‌های خبری فوتبال ایران",
-          "videos": 4,
+          "videos": 5,
           "required": 0,
           "reason": "needs_more_evidence",
           "demand_signals": 2,
           "examples": [
             "1NH2LVmh5do",
-            "Y7KLwVgY8nA",
-            "e5-06gro4mg"
+            "VNdLDI0LOP8",
+            "Y7KLwVgY8nA"
           ]
         },
         {
@@ -186914,7 +186923,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 48
+          "related": 50
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -186944,12 +186953,12 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 24
+          "related": 25
         },
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 59
+          "related": 60
         },
         {
           "id": "PLc20gneNt7W0",
@@ -186964,7 +186973,7 @@
         {
           "id": "PLfu5X5snZYqc",
           "title": "ویدیوهای کوتاه (Shorts)",
-          "related": 158
+          "related": 161
         }
       ],
       "queued": 0,
@@ -193278,6 +193287,66 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "2Tld2JjsEBU": {
+        "title": "تمرینات تیم ملوان پیش از تقابل با استقلال",
+        "published_at": "2026-12-22T17:40:24Z",
+        "generation": 3,
+        "signature": "c4527588134cff099bbe4d149f9e95f2d765abb0ef473fad1f05f0d95e833061",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
+      },
+      "ZiOkRYFxgSY": {
+        "title": "مرتضی فنونی‌زاده، پیشکسوت پرسپولیس",
+        "published_at": "2026-12-22T17:40:19Z",
+        "generation": 3,
+        "signature": "d31b0d04ac1e1ed885bcd01c3a4ca0878ab020013630d7a61f2496b51db0bc6c",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "LA7DwTGHBSQ": {
+        "title": "قطبی: استقلال یکی از بهترین‌های آسیا و بهترین تیم ایران است",
+        "published_at": "2026-12-22T17:39:55Z",
+        "generation": 3,
+        "signature": "ccf9925b1956917564bc5422226a34271d8487556bddc50511dc1d30dd230a0d",
+        "checked_day": "2026-12-22",
+        "invalid_attempts": 1
+      },
+      "wYQ2RwgUHzg": {
+        "title": "مرتضی فنونی‌زاده، پیشکسوت پرسپولیس",
+        "published_at": "2026-12-22T17:40:56Z",
+        "generation": 3,
+        "signature": "1848604c8c4739bd1363a3efcdb7459594beb985162e568d081b3b74dea073b5",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
+      },
+      "VNdLDI0LOP8": {
+        "title": "نشست خبری مهاجری سرمربی پارس جنوبی جم پس از برد مقابل مس کرمان",
+        "published_at": "2026-12-22T17:38:16Z",
+        "generation": 3,
+        "signature": "db8275ee4914293d5fbcd1605c79d13ac87b2ca0985e282f12498008e571bc8e",
+        "checked_day": "2026-12-22",
+        "classification": {
+          "clubs": [
+            "پارس جنوبی"
+          ],
+          "topic": "press"
+        }
       }
     },
     "scan": {
@@ -193458,7 +193527,10 @@
         "qr9PeimaYds": true,
         "_0Zda04otP4": true,
         "iyYof5fLtbU": true,
-        "L2IWDIQWA6A": true
+        "L2IWDIQWA6A": true,
+        "ZiOkRYFxgSY": true,
+        "2Tld2JjsEBU": true,
+        "wYQ2RwgUHzg": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -193519,7 +193591,9 @@
         "0KJ5XB67AxE": true,
         "MEWxVx3CzzI": true,
         "K5ecG3S0uJs": true,
-        "L2IWDIQWA6A": true
+        "L2IWDIQWA6A": true,
+        "ZiOkRYFxgSY": true,
+        "wYQ2RwgUHzg": true
       },
       "PLc1DV-r4ubgE": {
         "MZA1NXvV1SQ": true,
@@ -193583,7 +193657,8 @@
         "_0Zda04otP4": true,
         "C7_6ZmZ-BlQ": true,
         "-eYFCBf1nvk": true,
-        "1NH2LVmh5do": true
+        "1NH2LVmh5do": true,
+        "2Tld2JjsEBU": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -193663,7 +193738,8 @@
         "n1vVU2Nxzro": true,
         "f65lQTekgi4": true,
         "Y7KLwVgY8nA": true,
-        "1NH2LVmh5do": true
+        "1NH2LVmh5do": true,
+        "VNdLDI0LOP8": true
       },
       "PLMAF5r2SrEFU": {
         "ZBhclMGMwkA": true,
@@ -193767,15 +193843,6 @@
       "created_at": 1797961168.0177977,
       "checks": 1,
       "next_check": 1797962445.7267132
-    },
-    "LA7DwTGHBSQ": {
-      "source_id": "instagram:DhQjvWpN-rC",
-      "url": "https://scontent-dfw5-2.cdninstagram.com/v/t51.71878-15/958331521_2160356647934744_4536722743167173091_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzkwMDQ1MDAxNzk2MjY5MDE4ODczMDIyNDI0NjY3MTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=XPh5Bra_x14Q7kNvwEuTsX_&_nc_oc=AdqvdpHkO7I0wsRP5YS2XMgNxRn84QZpJIgrIeEVi44FlxTgqf9pICsuNFWCYBwRn4qHq2mjA0jcWgLB4JzNi4NR&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_gid=3xOM9pt_41TdJReNNjipgw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXemc9f4aa55urD1ZZKg04B8IbtEE_Sa_0aGzwMKa9cBw&oe=6B307669",
-      "sha256": "67ed70ae794f334ba09ea078492182e9667498ee5d1a0c570cf8bb786f8cf877",
-      "created_at": 1797961177.4899979,
-      "checks": 1,
-      "next_check": 1797962445.7267132,
-      "sending": true
     },
     "ZiOkRYFxgSY": {
       "source_id": "instagram:DhQbs9etgwr",
