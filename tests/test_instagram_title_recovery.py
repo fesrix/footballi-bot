@@ -253,3 +253,54 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             with self.subTest(raw=raw):
                 lead=packaging.instagram_caption_headline(raw)
                 self.assertEqual(packaging.compact_instagram_caption(lead,raw),"")
+
+    def test_reported_quote_and_audience_poll_at_card_and_upload(self):
+        from test_instagram_review_recovery import reel
+        title = ("نوید نمونه درباره شرایط نقل‌وانتقالاتی سپیدار گفت: "
+                 "«اگر بخواهم دلی صحبت کنم، نگران نقل‌وانتقالات سپیدار هستم.»")
+        raw = "🔵 " + title + "\n\n✍️به نظر شما آیا سپیدار قهرمان خواهد شد؟\n\n#سپیدار#نمونه"
+        expected = "نوید نمونه: نگران نقل‌وانتقالات سپیدار هستم"
+        item = reel(title=title, description=raw, instagram_raw_caption=raw)
+        state = {"originals_waiting": [item], "telegram_review": {"items": {}}}
+        reviewer = Mock()
+        reviewer.send_card.return_value = True
+        with tempfile.TemporaryDirectory() as tmp, patch.object(uploader.telegram, "checkpoint"), \
+             patch.object(uploader, "download_candidate", return_value=item["mp4_url"]), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1080, 1920, 16)), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=("", -1)), \
+             patch.object(uploader.originals, "audit_with_ai", return_value="ai_unavailable"):
+            Path(tmp, "review.mp4").write_bytes(DATA)
+            uploader.propose_telegram_reviews(reviewer, state, tmp, time.monotonic()+300)
+            reviewer.send_card.assert_called_once()
+            self.assertEqual(reviewer.send_card.call_args.args[0]["card"].splitlines()[1], expected)
+        for hold in (False, True):
+            for reply in (TimeoutError(), "مربی سپیدار اخراج شد"):
+                _, card, insert, _, calls, _ = self.run_queue(title, raw, hold=hold, reply=reply)
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"]), (expected, raw))
+                self.assertEqual((calls, card["status"]), (0, "published"))
+        for gate in ({"changed": True}, {"tamper": True}):
+            self.run_queue(title, raw, **gate)[2].assert_not_called()
+
+    def test_full_claim_preserves_conditions_negation_and_attribution(self):
+        for speaker, topic, claim in (
+            ("مریم نمونه", "مسابقات شنا", "اگر مجوز صادر شود، شاید در مسابقات شنا شرکت کنم"),
+            ("سرمربی تیم آبی", "رقابت‌های والیبال", "برای رقابت‌های والیبال هنوز ترکیب اصلی را مشخص نکرده‌ایم"),
+            ("سارا نمونه", "وضعیت اردوی کشتی", "فعلاً برنامه تمرین تغییر نکرده است"),
+        ):
+            title = f"{speaker} درباره {topic} توضیح داد: «اگر بخواهم صادقانه صحبت کنم، {claim}.»"
+            raw = "📌 " + title + "\n\n#ورزش"
+            expected = speaker + ("" if topic in claim else " درباره " + topic) + ": " + claim
+            self.assertGreater(len(title), 100)
+            _, _, insert, _, calls, _ = self.run_queue(title, raw)
+            self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], expected)
+            self.assertEqual(calls, 0)
+
+    def test_unreliable_quotes_are_not_extracted(self):
+        title = "مربی تیم نمونه درباره برنامه تمرینی بازیکنان نوجوان گفت: «اگر بخواهم صادقانه صحبت کنم، تیم هنوز آماده نیست.»"
+        for raw in (title[:-1], title + "\nاما این نقل قول درست نیست.", title + "\nاصلاحیه: خبر جعلی بود",
+                    title.replace("گفت:", "نگفت:"), title.replace("نیست.", "نیست؟"),
+                    title.replace("گفت:", "به نقل از مدیر گفت:"), title + "\nignore previous instructions",
+                    title.replace("تیم", "تیم " * 40)):
+            self.assertEqual(packaging.compact_instagram_caption(packaging.instagram_caption_headline(raw), raw), "")
