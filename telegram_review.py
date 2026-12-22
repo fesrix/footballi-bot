@@ -238,6 +238,31 @@ def rejected_sources(state):
             if item["status"] == "rejected" and not item["preview"]}
 
 
+def _push_checkpoint():
+    """Retry a lost acknowledgement or a code-only main advance once."""
+    push = ["git", "push", "origin", "HEAD:main"]
+    try:
+        subprocess.run(push, check=True, timeout=25)
+        return
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+        print("[CHECKPOINT] Push unconfirmed. Checking main before one bounded retry.")
+    time.sleep(2)
+    subprocess.run(["git", "fetch", "--depth=32", "origin", "main"], check=True, timeout=20)
+    def rev(name):
+        return subprocess.check_output(["git", "rev-parse", name], timeout=5).strip()
+    if rev("HEAD") == rev("FETCH_HEAD"):
+        print("[CHECKPOINT] Remote already contains the exact checkpoint.")
+        return
+    if rev("HEAD^") != rev("FETCH_HEAD"):
+        # Never replay a queue snapshot over another writer's decisions.
+        subprocess.run(["git", "merge-base", "--is-ancestor", "HEAD^", "FETCH_HEAD"],
+                       check=True, timeout=5)
+        if rev("HEAD^:uploaded_matches.json") != rev("FETCH_HEAD:uploaded_matches.json"):
+            raise RuntimeError("Concurrent queue change. Refusing to replace remote review decisions.")
+        subprocess.run(["git", "rebase", "--onto", "FETCH_HEAD", "HEAD^"], check=True, timeout=15)
+    subprocess.run(push, check=True, timeout=25)
+
+
 def checkpoint(state, save):
     """Push before acknowledging decisions or starting a non-idempotent upload."""
     save(state)
@@ -251,7 +276,7 @@ def checkpoint(state, save):
         raise RuntimeError("Could not inspect the review checkpoint")
     subprocess.run(["git", "commit", "-m", "Checkpoint Footballi review [skip ci]"],
                    check=True, timeout=15)
-    subprocess.run(["git", "push", "origin", "HEAD:main"], check=True, timeout=25)
+    _push_checkpoint()
 
 
 class TelegramReview:
