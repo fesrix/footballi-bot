@@ -2886,7 +2886,84 @@ def can_refresh_review_reel_media(candidate, state, now):
                         state.get("uploaded_urls", []) + state.get("rejected_urls", [])))
 
 
-def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False):
+def long_review_candidate(item, state):
+    key = telegram.source_id(item)
+    stamp = _fresh_item_timestamp(item)
+    return (item.get("source") == "footballi_web" and exact_source_retry_url(item)
+            and safe_int(item.get("download_failures")) > 0
+            and item.get("originals_decision") == "editorial_approval_missing"
+            and key not in state.get("originals_exclusions", {})
+            and item.get("programme_hold") != "excluded_programme" and not blocked_candidate_programme(item)
+            and not item.get("telegram_screening") and not item.get("verified_is_short")
+            and not item.get("is_short") and key not in state.get("telegram_review", {}).get("items", {})
+            and stamp and 0 <= time.time() - stamp.timestamp() <= 48 * 3600
+            and not trusted_episode(item, datetime.now(timezone.utc))
+            and not originals.review_prohibited(item))
+
+
+def process_long_review(state, transfer_deadline):
+    """Spend the otherwise idle transfer slot on at most one due, unapproved source."""
+    if not originals.originals_only() or telegram.preview_only():
+        return
+    reviewer = telegram.TelegramReview.from_env()
+    stats = state.setdefault("last_run", {}).setdefault("telegram_proposals", {})
+    if not reviewer or safe_int(stats.get("sent")) >= MAX_TELEGRAM_PROPOSALS_PER_RUN:
+        return
+    used = {originals.source_key(url) for url in state["uploaded_urls"] + state.get("rejected_urls", [])}
+    used.update(telegram.source_id(c) for c in state["pending_queue"])
+    due = (c for c in state.get("originals_waiting", [])
+           if safe_int(c.get("download_failures")) and float(c.get("next_media_attempt") or 0) <= time.time()
+           and telegram.source_id(c) not in used and long_review_candidate(c, state))
+    item = min(due, key=lambda c: (c.get("long_review_attempt_at", 0), c.get("next_media_attempt", 0)),
+               default=None)
+    if not item or transfer_deadline - time.monotonic() < 150:
+        return
+    key = telegram.source_id(item)
+    item["long_review_attempt_at"] = time.time()
+    item["next_media_attempt"] = time.time() + large_media.TRANSFER_SECONDS
+    state["last_run"].setdefault("media_retries", {})
+    telegram.checkpoint(state, save_state)
+    source = item.get("source_url") or item["url"]
+    fresh = extract_video_page_details(source, allow_existing=True)
+    url = exact_source_retry_url(fresh) if fresh and telegram.source_id(fresh) == key else ""
+    if not url:
+        reason = "review_exact_source_unavailable"
+    elif originals.prohibited(fresh) or blocked_candidate_programme(fresh) or trusted_episode(fresh, datetime.now(timezone.utc)):
+        reason = "review_source_policy_hold"
+    elif url in state["seen_mp4s"] or url in state.get("uploaded_mp4s", []):
+        reason = "review_prior_media"
+    else:
+        reason = ""
+    if reason:
+        retain_media_retry(item, state, reason)
+        telegram.checkpoint(state, save_state)
+        return
+    with tempfile.TemporaryDirectory(prefix="footballi-review-", dir=os.getenv("RUNNER_TEMP")) as directory:
+        try:
+            representation = large_media.probe(url, source, review=True)
+        except large_media.SourceUnavailable:
+            retain_media_retry(item, state, "review_source_unreachable")
+            telegram.checkpoint(state, save_state)
+            return
+        if representation and representation.size < large_media.MIN_BYTES:
+            representation = None
+        print(f"[LONG-REVIEW] {key} starting {'ranges' if representation else 'full transfer'}")
+        result = large_media.download(url, source, os.path.join(directory, "review.mp4"), representation,
+                                      max_seconds=transfer_deadline - time.monotonic(), review=True)
+        if result != "complete":
+            print(f"[LONG-REVIEW] {key} stopped: {result}")
+            retain_media_retry(item, state, "review_download_failed")
+        else:
+            item.pop("next_media_attempt", None)
+            propose_telegram_reviews(reviewer, state, directory, time.monotonic() + 240,
+                                     prefetched_review=(item, url))
+        telegram.checkpoint(state, save_state)
+        if key in telegram.review_state(state)["items"]:
+            reviewer.refresh_keyboard(state)
+            save_state(state)
+
+
+def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False, prefetched_review=None):
     items = telegram.review_state(state)["items"]
     sent = 0
     trusted_staged = 0
@@ -2899,7 +2976,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         return (not revision, not footballi_show(item), not originals.editorial_review_topic(item),
                 discovered.timestamp() if discovered else 0)
 
-    waiting = sorted(state.get("originals_waiting", []), key=review_order)
+    waiting = ([prefetched_review[0]] if prefetched_review else
+               sorted(state.get("originals_waiting", []), key=review_order))
     path = os.path.join(media_directory, "review.mp4")
     for candidate in waiting:
         if deadline - time.monotonic() < 120:
@@ -2932,6 +3010,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         episode = "" if (manual_revision or telegram.preview_only() or audio_refresh
                          or candidate.get("instagram_private_review_required")
                          or (originals.official_reel(candidate) and originals.prohibited(candidate))) else trusted_episode(candidate, datetime.now(timezone.utc))
+        if prefetched_review and (episode or record):
+            continue
         if trusted_only and not episode:
             continue
         if not episode and sent >= MAX_TELEGRAM_PROPOSALS_PER_RUN:
@@ -2946,7 +3026,12 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                        and safe_int(candidate.get("download_failures"))
                        and originals.editorial_review_topic(candidate))
         fresh_reel = None
-        if audio_refresh:
+        if prefetched_review:
+            downloaded = prefetched_review[1]
+        elif (not telegram.preview_only() and os.getenv("FOOTBALLI_LARGE_MEDIA_STAGE") == "true"
+              and long_review_candidate(candidate, state)):
+            continue
+        elif audio_refresh:
             if reel_refresh_used or deadline - time.monotonic() < 255:
                 continue
             reel_refresh_used = True
@@ -2995,7 +3080,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         if not downloaded:
             retain_media_retry(candidate, state, "review_download_failed", priority=False)
             continue
-        if exact_recheck or exact_retry or changed_revision:
+        if prefetched_review or exact_recheck or exact_retry or changed_revision:
             candidate.update(mp4_url=downloaded, alternate_mp4_url="", exact_mp4=True)
             candidate.pop("telegram_screening", None)
         width, height, seconds = get_exact_video_dimensions(path)
@@ -3055,6 +3140,17 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         hold = (originals.review_prohibited(candidate, downloaded, {"title": title})
                 if originals.official_reel(candidate) else originals.prohibited(candidate, downloaded, title))
         if not manual_revision and hold:
+            if prefetched_review:
+                retain_media_retry(candidate, state, "review_source_policy_hold")
+            continue
+        try:
+            digest = originals.file_sha256(path)
+        except OSError:
+            retain_media_retry(candidate, state, "file_unreadable")
+            continue
+        if prefetched_review and any(r.get("sha256") == digest and r.get("status") in {
+                "published", "approved", "waiting", "upload_uncertain", "rejected"} for r in items.values()):
+            retain_media_retry(candidate, state, "review_duplicate_file")
             continue
         if episode:
             evidence = "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد."
@@ -3074,11 +3170,6 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             }.get(originals.editorial_review_topic(candidate))
             if topic:
                 evidence = f"{topic}\n{evidence}"
-        try:
-            digest = originals.file_sha256(path)
-        except OSError:
-            retain_media_retry(candidate, state, "file_unreadable")
-            continue
         candidate.pop("telegram_screening", None)
         candidate.pop("telegram_screening_version", None)
         candidate.pop("telegram_screening_generation", None)
@@ -3100,6 +3191,11 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         telegram.checkpoint(state, save_state)
         if not episode:
             sent += reviewer.send_card(new_record)
+    if prefetched_review:
+        stats = state["last_run"]["telegram_proposals"]
+        stats["sent"] = safe_int(stats.get("sent")) + sent
+        print(f"[LONG-REVIEW] {sent} review cards sent.")
+        return 0
     if trusted_only:
         return trusted_staged
     print(f"[TELEGRAM] {sent} review cards sent.")
@@ -3125,7 +3221,7 @@ def process_large_media():
     quota_key = get_quota_reset_key()
     if blocked := platform_upload_block(state, quota_key):
         print(f"[LARGE-MEDIA] Not attempted: {blocked}.")
-        return
+        return process_long_review(state, time.monotonic() + large_media.TRANSFER_SECONDS)
     now = datetime.now(ZoneInfo("Asia/Tehran"))
     policy = state.get("learning") or build_policy(state, now)
     uploaded = set(state["uploaded_urls"])
@@ -3155,11 +3251,10 @@ def process_large_media():
         if representation and representation.size > large_media.MAX_BYTES:
             print("[LARGE-MEDIA] Approved source exceeds the 1 GiB transfer cap.")
         if checked >= 3:
-            print("[LARGE-MEDIA] Checked 3 source files; none qualified for the large-file transfer.")
-            return
+            return process_long_review(state, transfer_deadline)
     else:
         print("[LARGE-MEDIA] No approved large-file retry was ready to download.")
-        return
+        return process_long_review(state, transfer_deadline)
 
     with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
         path = os.path.join(directory, "video.mp4")

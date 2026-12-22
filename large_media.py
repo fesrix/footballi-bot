@@ -55,12 +55,20 @@ def range_headers(referer, start, end, etag=None):
     return headers
 
 
-def probe(url, referer):
+class SourceUnavailable(Exception):
+    """Do not follow a refused or failed probe with a second full request."""
+
+
+def probe(url, referer, *, review=False):
     try:
         with requests.get(sanitize_url(url), headers=range_headers(referer, 0, 0),
                           timeout=(3, 4), stream=True, allow_redirects=False) as response:
+            if review and response.status_code not in {200, 206}:
+                raise SourceUnavailable
             return response_range(response, 0, 0)
     except requests.RequestException:
+        if review:
+            raise SourceUnavailable from None
         return None
 
 
@@ -72,16 +80,16 @@ def expire_transfer(_signum, _frame):
     raise TransferExpired
 
 
-def download(url, referer, destination, representation, *, max_seconds=TRANSFER_SECONDS):
+def download(url, referer, destination, representation, *, max_seconds=TRANSFER_SECONDS, review=False):
     """Resume validated ranges and enforce a hard deadline on the Linux runner."""
     if max_seconds <= 0:
         return "time_limit"
     if not hasattr(signal, "setitimer"):
-        return download_ranges(url, referer, destination, representation, max_seconds)
+        return download_ranges(url, referer, destination, representation, max_seconds, review=review)
     handler = signal.signal(signal.SIGALRM, expire_transfer)
     try:
         signal.setitimer(signal.ITIMER_REAL, max_seconds)
-        return download_ranges(url, referer, destination, representation, max_seconds)
+        return download_ranges(url, referer, destination, representation, max_seconds, review=review)
     except TransferExpired:
         return "time_limit"
     finally:
@@ -89,7 +97,9 @@ def download(url, referer, destination, representation, *, max_seconds=TRANSFER_
         signal.signal(signal.SIGALRM, handler)
 
 
-def download_ranges(url, referer, destination, representation, max_seconds):
+def download_ranges(url, referer, destination, representation, max_seconds, *, review=False):
+    if representation is None:
+        return download_whole(url, referer, destination, max_seconds)
     target = Path(destination)
     if not MIN_BYTES <= representation.size <= MAX_BYTES:
         return "size_limit"
@@ -102,7 +112,14 @@ def download_ranges(url, referer, destination, representation, max_seconds):
             return "disk_limit"
         with requests.Session() as session, part.open("xb") as output:
             created = True
+            previous = -1
+            stalls = 0
             for _ in range(MAX_REQUESTS):
+                if review:
+                    stalls = stalls + 1 if previous == offset else 0
+                    if stalls >= 3:
+                        return "no_progress"
+                    previous = offset
                 remaining = deadline - time.monotonic()
                 if remaining <= 0:
                     return "time_limit"
@@ -111,7 +128,9 @@ def download_ranges(url, referer, destination, representation, max_seconds):
                 try:
                     headers = range_headers(referer, offset, end, representation.etag)
                     with session.get(sanitize_url(url), headers=headers, stream=True, allow_redirects=False,
-                                     timeout=(min(5, remaining), min(8, remaining))) as response:
+                                     timeout=(min(5, remaining), min(30 if review else 8, remaining))) as response:
+                        if review and response.status_code == 429:
+                            return "rate_limited"
                         if response.status_code in {408, 429, 500, 502, 503, 504}:
                             time.sleep(min(1, max(0, deadline - time.monotonic())))
                             continue
@@ -140,6 +159,47 @@ def download_ranges(url, referer, destination, representation, max_seconds):
             return "request_limit"
         part.replace(target)
         return "complete"
+    except OSError:
+        return "local_io"
+    finally:
+        if created:
+            part.unlink(missing_ok=True)
+
+
+def download_whole(url, referer, destination, max_seconds):
+    """No strong range identity: one independent, length-checked 200 or nothing."""
+    target = Path(destination)
+    part = target.with_suffix(".part")
+    deadline = time.monotonic() + max_seconds
+    created = False
+    try:
+        headers = {**HEADERS, "Referer": requests.utils.requote_uri(referer), "Accept-Encoding": "identity"}
+        with requests.get(sanitize_url(url), headers=headers, stream=True, allow_redirects=False,
+                          timeout=(5, 30)) as response:
+            length = response.headers.get("Content-Length", "")
+            if (response.status_code != 200 or "Content-Range" in response.headers
+                    or response.headers.get("Content-Encoding", "identity").lower() != "identity"
+                    or not re.fullmatch(r"[0-9]{1,15}", length)):
+                return "unverified_full_response"
+            size = int(length)
+            if not 3000 < size <= MAX_BYTES:
+                return "size_limit"
+            if shutil.disk_usage(target.parent).free < size + DISK_RESERVE:
+                return "disk_limit"
+            with part.open("xb") as output:
+                created = True
+                for chunk in response.iter_content(chunk_size=256 * 1024):
+                    if time.monotonic() >= deadline:
+                        return "time_limit"
+                    if output.tell() + len(chunk) > size:
+                        return "overlong_response"
+                    output.write(chunk)
+                if output.tell() != size:
+                    return "incomplete"
+        part.replace(target)
+        return "complete"
+    except requests.RequestException:
+        return "transfer_failed"
     except OSError:
         return "local_io"
     finally:

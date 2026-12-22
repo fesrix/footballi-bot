@@ -280,7 +280,7 @@ jobs:
           TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
         run: timeout --kill-after=5s 110s python -u telegram_weekly_analytics.py
 
-      - name: Process one approved large-video retry
+      - name: Process one approved or pre-review video retry
         id: large-media
         if: ${{ !cancelled() && steps.uploader.outcome == 'success' }}
         env:
@@ -297,6 +297,8 @@ jobs:
           FOOTBALLI_DESCRIPTION_PILOT: ${{ vars.FOOTBALLI_DESCRIPTION_PILOT }}
           FOOTBALLI_ORIGINALS_ONLY: ${{ vars.FOOTBALLI_ORIGINALS_ONLY }}
           FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
           FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
         run: timeout --kill-after=5s 2220s python -u footballi_uploader.py --process-large-media
 
