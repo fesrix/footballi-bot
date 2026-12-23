@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-22 → 2026-12-20
-- Tracked videos: 588
-- Queue size: 4
-- Uploads today: 19
+- Tracked videos: 590
+- Queue size: 3
+- Uploads today: 20
 
 ## This run at a glance
 
@@ -14,13 +14,13 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
-- 5 videos in the publishing queue at the end of the regular pass.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 589 videos: The file did not pass the video quality or format checks.
+- Telegram review, 590 videos: The file did not pass the video quality or format checks.
 - Telegram review, 318 videos: Declined during Telegram review.
 
 ### Comments
@@ -32,8 +32,8 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 214 | 1871582 | 831516.0 | 1901 |
-| VIDEO | 334 | 334358 | 573892.0 | 624 |
+| SHORTS | 215 | 1871582 | 831516.0 | 1901 |
+| VIDEO | 335 | 334358 | 573892.0 | 624 |
 | SUMMARY | 19 | 44465 | 159434.0 | 85 |
 | POSHTE_KHAT | 12 | 5746 | 14315.0 | 14 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -41,16 +41,16 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 10; Shorts: 7; priority uploads: 1.
+- Regular long videos: 10; Shorts: 7; priority uploads: 2.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open CwToVErzZu0 in Studio](https://studio.youtube.com/video/CwToVErzZu0/editor)
+- [Open bNbvVIB6FZY in Studio](https://studio.youtube.com/video/bNbvVIB6FZY/editor)
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 11
+- Fixture source: ok | Iranian fixtures: 10
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
@@ -59,12 +59,12 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 238 mature samples, preferred Tehran times: 16:30
 - short: 169 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 15:35 Tehran | Title style: direct | Queue factor: 1
+- Published at 15:38 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-23
-- Public uploads indexed: 538 | Awaiting classification: 5 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 17
+- Public uploads indexed: 539 | Awaiting classification: 5 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 18
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new
 - Archive demand check: deferred (HttpError)
@@ -78,7 +78,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 27 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 7 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 62 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 63 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLeTruie5PVSg) فوتبال برتر · 8 related videos
 - باشگاه صنعت نفت · 12 related, 3 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
