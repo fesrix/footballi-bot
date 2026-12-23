@@ -1691,7 +1691,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 474,
+      "attempt_count": 475,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1762,7 +1762,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 349,
+      "attempt_count": 350,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1817,7 +1817,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 98,
+      "attempt_count": 99,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2779,8 +2779,8 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-b5919a3f-9e3a-4681-94a7-941294045d74.mp4"
   ],
   "daily_uploads": {
-    "date": "2026-12-23",
-    "count": 45
+    "date": "2026-12-24",
+    "count": 0
   },
   "last_upload_timestamp": 1798050993.390548,
   "last_apify_check": 1798047582.7060454,
@@ -5113,7 +5113,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084386,
+  "max_seen_video_id": 1084397,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -114943,8 +114943,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T23:31:48.246145+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-24T00:03:47.427669+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -114957,16 +114957,19 @@
     },
     "live_scores": {
       "status": "ok",
-      "fixtures": 9,
+      "fixtures": 3,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
-      "changes": []
+      "changes": [
+        "main",
+        "short"
+      ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 320,
@@ -114977,11 +114980,11 @@
     },
     "queue_size": 3,
     "daily_uploads": {
-      "main": 21,
-      "short": 16,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 8
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798048185.367146,
@@ -115202,7 +115205,80 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgymcrAK1L_1niCMBuN4AaABAg": {
+        "parent": "UgymcrAK1L_1niCMBuN4AaABAg",
+        "video": "39ZSjvPYi8U",
+        "hash": "bf809c126156a1650ab3c8e367c91673b4c6557cf13d036dfbae16d7529b0b4a",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.193538
+      },
+      "Ugyx4VmZqudrHUAkell4AaABAg": {
+        "parent": "Ugyx4VmZqudrHUAkell4AaABAg",
+        "video": "Vqsegk1_VQk",
+        "hash": "7f8a278babcc63e6eb5644ba1259dd9c79637f496c069c1bc77499c2b76e4f4c",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.193649
+      },
+      "Ugyiq_VkzBwgIR7RcXB4AaABAg": {
+        "parent": "Ugyiq_VkzBwgIR7RcXB4AaABAg",
+        "video": "EVYvPoICqeo",
+        "hash": "4895883f29c418867325a56cd8d62e29c0e225902546cdf41b9b9e36df082789",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.193673
+      },
+      "Ugx3wjIIw07IDsFQj6V4AaABAg": {
+        "parent": "Ugx3wjIIw07IDsFQj6V4AaABAg",
+        "video": "PYp0RKwdpq0",
+        "hash": "532be42e80927c60a0d2d671cacce582a865b9dc26c0bc71877f80f23af14548",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.1937454
+      },
+      "UgxSmm77an8ZwSyNN5x4AaABAg": {
+        "parent": "UgxSmm77an8ZwSyNN5x4AaABAg",
+        "video": "39ZSjvPYi8U",
+        "hash": "8e1915473d42a338e82f504abebc70713b1613be16577c2c185875a3ba5a7cef",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.19377
+      },
+      "UgyGxQT2U__RqNI9nz54AaABAg": {
+        "parent": "UgyGxQT2U__RqNI9nz54AaABAg",
+        "video": "39ZSjvPYi8U",
+        "hash": "dda977986d61b78f745495b16ab04dace3f6525a45037782e568ed60798bc3cb",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.1937993
+      },
+      "UgyhDkCRqhJ6iN1vOxp4AaABAg": {
+        "parent": "UgyhDkCRqhJ6iN1vOxp4AaABAg",
+        "video": "g2XvCqa8R44",
+        "hash": "0e1f284e23c3b644256ecded613ebe64ceee293201d16b0656834208156e729a",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.1938214
+      },
+      "UgzWhKGG7aeEaad2hbd4AaABAg": {
+        "parent": "UgzWhKGG7aeEaad2hbd4AaABAg",
+        "video": "39ZSjvPYi8U",
+        "hash": "3261853293c40c90938dfee6df2c8e3fdaff6d6f58e4cc36ece8e1e6589f931d",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798059261.1939006
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -156067,39 +156143,137 @@
         "reply_id": "Ugz9tDjPmim4LOXLYgF4AaABAg.AeluQ1RFAMhAelx1A63iAF",
         "video": "urbFwJpgExk",
         "reply_basis": "conversation"
+      },
+      "UgwYqNwm3XXBtWYIRmd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2fb9118da1745aa59ba5454242651aabe9681a5f815b01374c33e883933520ce",
+        "reviewed_at": 1798058036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzBryOU-TzuUI36ptN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bd3d339b1994969d857fada928b3ba089e7fa04077b87894139c08d17aef65dc",
+        "reviewed_at": 1798058036,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzhVbNnM-WkWc5PdUJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "658a124b22092d9efbb76c9208d1ba074b67131148314726060f98cd7153c846",
+        "reviewed_at": 1798058037,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyVynOy01EnAGkmOYt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "cec79ed539ba2a467180fd9fe787d82b898d4a0e8d959ca5e9551fce9e05b92d",
+        "reviewed_at": 1798058037,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyUC-SJNA90BdmEBkd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "1184afef387985e5ccc54aef9c4e6820be6679860d4ecbde8cb63b1d88c3d13f",
+        "reviewed_at": 1798058037,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwlQfiA1yAT2wts8r14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2bdb6fcf3eb1124dada20aa13a0f3e47c3d6f84189c215813c4111c397e7f16b",
+        "reviewed_at": 1798058037,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy010CzHlmY1jCVQTN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b57236246779f72cc87f1d4210606694e12a4e0aa97046415e2b43ff7942c34e",
+        "reviewed_at": 1798058037,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyfU3vMiKW_YWC7jN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f787d4d975122d00b52d2fc8358bc59f092dc03b8584932d5561518c753e8c4c",
+        "reviewed_at": 1798058038,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgztSG9-N-mVDjzg6IB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "208bf6020fe76f31c8394b11be18e45bb3d007876ae0dceddf8db567507f080c",
+        "reviewed_at": 1798058073,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyfQg5mmEn7YJA0GP54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b9a63b7f3729073fb72ffdb419ec653ad629c2fdd1c3bcf68c6adaacae0e4ee9",
+        "reviewed_at": 1798058073,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyS7Yh7_Xsx7eAezxd4AaABAg.AelqQdoUJfDAelz2Y0MFYK": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a8103e342d565b52bb2a8cd6bcc3176c61ef0d96a0f0ddb0ad8e9441dc42181d",
+        "reviewed_at": 1798058073,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzJFegRxm2jYktyoB14AaABAg.Aelf07BofFvAem-0339H80": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a3f1d015fd4104988a4aacbf610f9fed9417eff27d80a2a8f158182d7ee4d638",
+        "reviewed_at": 1798058074,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 409,
+      "read": 421,
       "write": 1350,
       "moderation_write": 700
     },
     "last_run": {
-      "discovered": 18,
-      "reviewed": 26,
+      "discovered": 20,
+      "reviewed": 12,
       "rechecked": 0,
-      "reviewed_no_reply": 23,
-      "replied": 3,
+      "reviewed_no_reply": 12,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 8,
+      "ai_retries": 8,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 409,
+      "read_units": 421,
       "write_units": 1350,
       "moderation_write_units": 700
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5VVFUTk5hazB6VG1wTk1FMTZWWE5OVkdNMVRtcHJOVTFFWTNsTmVtTXlUWHBSZWs1VGQybFdWMlEyVVhwS2FHRklRak5UUkdkMFlrUldNazlWUmxGVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JFMXRSbTlqU0dSSlQwTXhjMDVZV1RWUlZrSlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1VVp6Sk9SRTE1VG1wRmVrOVVTWE5OVkdNMVRtcG5NVTlFV1RCTmVra3lUVlJOTlUxcGQybFdWMlEyV2tWc05sSXpTakZVU0d3MlRtcFZNVlpXVW5aaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2ExTlljRWhqYmxaTlpWaHZNazVVVmxaV1J6bHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -156166,11 +156340,11 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 13,
-            "conversation.model_criticism_keep": 103,
-            "conversation.model_reply": 40,
-            "conversation.draft_anchor_mismatch": 15,
-            "conversation.insufficient_reply_quality": 26,
-            "conversation.model_no_reply_needed": 83,
+            "conversation.model_criticism_keep": 105,
+            "conversation.model_reply": 43,
+            "conversation.draft_anchor_mismatch": 18,
+            "conversation.insufficient_reply_quality": 29,
+            "conversation.model_no_reply_needed": 88,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
             "conversation.model_banter_keep": 96,
@@ -156179,7 +156353,7 @@
             "conversation.review_unconfirmed": 13,
             "conversation.model_uncertain_keep": 7,
             "other.removed": 19,
-            "nested.model_criticism_keep": 6,
+            "nested.model_criticism_keep": 8,
             "nested.model_banter_keep": 8,
             "conversation.ready": 14,
             "conversation.sent": 14,
@@ -156190,7 +156364,7 @@
             "nested.model_uncertain_keep": 4,
             "conversation.draft_risk": 2,
             "result.model_criticism_keep": 1,
-            "conversation.invalid_or_missing": 12
+            "conversation.invalid_or_missing": 20
           }
         }
       }
@@ -156198,6 +156372,8 @@
   },
   "last_successful_run_slot": 998920,
   "footballi_recent_publications": {
+    "1084397": 1798057992.1684074,
+    "1084388": 1798057992.1684074,
     "1084386": 1798056095.9778466,
     "1084384": 1798054286.624303,
     "1084383": 1798054286.624303,
@@ -156295,118 +156471,79 @@
     "1084227": 1798023709.5790186,
     "1084226": 1798023709.5790186,
     "1084225": 1798023709.5790186,
-    "1084224": 1798023709.5790186,
-    "1084222": 1798023709.5790186,
-    "1084220": 1798023709.5790186
+    "1084224": 1798023709.5790186
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "739716c6763f1d41",
-        "home_team": "مس شهر بابک",
-        "away_team": "استقلال خوزستان",
+        "fixture_id": "35d009545bf1e5de",
+        "home_team": "فجر سپاسی",
+        "away_team": "شمس آذر قزوین",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "72aee95823773d64",
-        "home_team": "ملوان",
-        "away_team": "استقلال",
-        "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "ba3ca6832fc005ec",
-        "home_team": "آلومینیوم اراک",
-        "away_team": "تراکتور",
-        "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "c6b672948b33ecdc",
-        "home_team": "نیروی زمینی",
-        "away_team": "پالایش نفت بندرعباس",
-        "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "ec5b8fe7328cc585",
-        "home_team": "کارا گستر",
-        "away_team": "فولاد خوزستان ب",
-        "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "8461a6dfdb4971d5",
-        "home_team": "نفت و گاز گچساران",
-        "away_team": "مس رفسنجان",
-        "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "91a6a5071bbe0d0a",
-        "home_team": "نفت مسجدسلیمان",
-        "away_team": "هوادار",
-        "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "ddfca5b0c5f3b141",
-        "home_team": "جزیره قشم",
-        "away_team": "آریو اسلامشهر",
-        "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
+        "kickoff_at": "2026-12-24T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
+        "fetched_at": "2026-12-24T00:02:46.154000+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "423a230b01d6d6ef",
-        "home_team": "شاهین بندر عامری",
-        "away_team": "بعثت کرمانشاه",
-        "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T23:31:02.722150+03:30",
-        "status": "finished",
+        "fixture_id": "bd26f7a556e4aea1",
+        "home_team": "ذوب آهن",
+        "away_team": "خیبر خرم آباد",
+        "competition": "لیگ برتر خلیج فارس",
+        "kickoff_at": "2026-12-24T15:00:00+03:30",
+        "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T23:31:02.722150+03:30",
+        "fetched_at": "2026-12-24T00:02:46.154000+03:30",
+        "parser_version": 1
+      },
+      {
+        "fixture_id": "6d756fc3886ad440",
+        "home_team": "پیکان",
+        "away_team": "سپاهان",
+        "competition": "لیگ برتر خلیج فارس",
+        "kickoff_at": "2026-12-24T16:30:00+03:30",
+        "status": "scheduled",
+        "source_url": "https://footballi.net/live-scores",
+        "fetched_at": "2026-12-24T00:02:46.154000+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T23:31:02.722150+03:30",
+    "fetched_at": "2026-12-24T00:02:46.154000+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084388,
+      "published_at": 1798056303.0,
+      "discovered_at": 1798057995.5354807,
+      "url": "https://footballi.net/video/1084388/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D8%A8%DB%8C-%D9%86%D8%B8%DB%8C%D8%B1-%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "title": "عملکرد بی نظیر کیلیان امباپه در سال 2026",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | رئال مادرید,لالیگا,تیم ملی فرانسه,کیلیان امباپه,امباپه",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-2efaf88a-bbe6-4bc7-9cfe-541d413121ac.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ZCvfdqWyZQaV5cZeCCvSv6k85hIcYSnj0qTZUqYT.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084388/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D8%A8%DB%8C-%D9%86%D8%B8%DB%8C%D8%B1-%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "source_published_at": 1798056303.0,
+      "source_first_seen_at": 1798057992.1684074,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798057995.5356555,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798058025.0707226
+    },
     {
       "video_id": 1084384,
       "published_at": 1798053562.0,
@@ -156521,7 +156658,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798050729.9029934
+      "next_media_attempt": 1798059793.3992114,
+      "long_review_attempt_at": 1798058113.3992112
     },
     {
       "video_id": 1084372,
@@ -156551,35 +156689,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1084370,
-      "published_at": 1798048804.0,
-      "discovered_at": 1798048916.0411568,
-      "url": "https://footballi.net/video/1084370/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D9%88%D8%AA%D9%88%D9%86%DA%86%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A8%D9%86%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85%D8%B1%DB%8C-%D8%A8%D8%B9%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A8%D8%B9%D8%AB%D8%AA",
-      "title": "نشست خبری مهدی توتونچی مربی شاهین بندر عامری بعد بازی با بعثت",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,لیگ یک,مهدی توتونچی,شاهین بندر عامری,بعثت کرمانشاه",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-909385d9-1922-4038-a0cc-80c81a25fd3d.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/M4KydQxoXi0qbbpx7cujuf4kYraBF4CpC5cFVFqa.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084370/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D9%88%D8%AA%D9%88%D9%86%DA%86%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D8%B4%D8%A7%D9%87%DB%8C%D9%86-%D8%A8%D9%86%D8%AF%D8%B1-%D8%B9%D8%A7%D9%85%D8%B1%DB%8C-%D8%A8%D8%B9%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A8%D8%B9%D8%AB%D8%AA",
-      "source_published_at": 1798048804.0,
-      "source_first_seen_at": 1798048914.5640342,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798048916.0413284,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "long_review_attempt_at": 1798056154.5237558
     },
     {
       "video_id": 1084359,
@@ -197899,20 +198008,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
     "updated_at": 1798057959.7861192,
-    "keyboard_codes": [
-      "6CA1A999441A"
-    ],
-    "receipts": {
-      "3303": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -200034,32 +200137,34 @@
     "footballi:1084369": "excluded_content",
     "footballi:1084375": "excluded_content",
     "footballi:1084383": "excluded_content",
-    "footballi:1084386": "excluded_content"
+    "footballi:1084386": "excluded_content",
+    "footballi:1084397": "excluded_content",
+    "footballi:1084370": "excluded_programme"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
     "started_at": "2026-12-02T16:03:03.331694+00:00",
     "report_days": [],
     "daily": {
-      "day": "2026-12-23",
-      "attempts": 6,
-      "added": 6,
-      "new_added": 6,
-      "archive_added": 0,
-      "classified_attempts": 63
+      "day": "2026-12-24",
+      "attempts": 2,
+      "added": 2,
+      "new_added": 1,
+      "archive_added": 1,
+      "classified_attempts": 21
     },
     "weekly": {
       "since": "2026-12-21",
-      "new_added": 6,
-      "archive_added": 0
+      "new_added": 7,
+      "archive_added": 1
     },
     "summary": {
       "mode": "auto",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "status": "ready",
       "scanned": 565,
-      "unclassified": 21,
-      "ambiguous": 88,
+      "unclassified": 0,
+      "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
         "-zc73CByBso",
@@ -200172,12 +200277,12 @@
         {
           "id": "PLQv9XAlsEx8o",
           "title": "باشگاه تراکتور",
-          "related": 10
+          "related": 11
         },
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 49
+          "related": 50
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -200217,7 +200322,7 @@
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 64
+          "related": 66
         },
         {
           "id": "PLc20gneNt7W0",
@@ -200230,16 +200335,16 @@
           "related": 8
         }
       ],
-      "queued": 31,
-      "verified_missing": 0,
+      "queued": 11,
+      "verified_missing": 2,
       "missing_examples": [],
-      "added_today": 6,
-      "archive_added_today": 0,
-      "new_added_today": 6,
+      "added_today": 2,
+      "archive_added_today": 1,
+      "new_added_today": 1,
       "weekly": {
         "since": "2026-12-21",
-        "new_added": 6,
-        "archive_added": 0
+        "new_added": 7,
+        "archive_added": 1
       }
     },
     "videos": {
@@ -200515,8 +200620,13 @@
         "published_at": "2026-11-30T14:35:33Z",
         "generation": 4,
         "signature": "7a32c30da63f5df329c1beb92c78620eb0b920f6ab2e09e72d09818abcfa6425",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       },
       "t_tobrRjkWc": {
         "title": "میرشاد ماجدی: چمن مصنوعی بهتر از چمن طبیعی است",
@@ -201015,8 +201125,13 @@
         "published_at": "2026-11-21T12:33:25Z",
         "generation": 4,
         "signature": "89b041aa8e2428ace8873e07fbf4dbc8a1da12832286a5e3c1c89e98c47dfec9",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       },
       "kzFzEyMmyOM": {
         "title": "اعتراض استقلال خوزستان به داوری؛ خطای پنالتی واضح؟",
@@ -206727,8 +206842,13 @@
         "published_at": "2026-12-22T23:14:42Z",
         "generation": 4,
         "signature": "87abc9b2a98b6b3dcb0375d769bd0f807f021282bf602fc99fd3b09f118f352c",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "تراکتور"
+          ],
+          "topic": "other"
+        }
       },
       "McwUXYC6yQs": {
         "title": "بیرانوند: شجاع باید غرورش را زیر پا بگذارد و سکوت کند!",
@@ -206746,8 +206866,13 @@
         "published_at": "2026-12-23T00:16:12Z",
         "generation": 4,
         "signature": "0f49f805360c29bb2fbd9836620d28b579b725b25d831e37dda8e9fa9a8a1430",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       },
       "KLI83GKGhAQ": {
         "title": "گفت و گو با رئیس هیات فوتبال شمالغرب استان تهران",
@@ -206787,8 +206912,13 @@
         "published_at": "2026-12-23T10:17:08Z",
         "generation": 4,
         "signature": "4708372f402b2393a1e0053e66a38153491142f2f67fccf6e1a610e47b4ef8e5",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "cYwLFZ-oW10": {
         "title": "صحبتهای علیرضا دبیر در جمع نوجوانان علاقه‌مند به فوتبال",
@@ -206865,8 +206995,13 @@
         "published_at": "2026-12-23T12:09:04Z",
         "generation": 4,
         "signature": "444b781fe461514346c345da10df5c11eda3e91f6c55b523e9e8903fe76be7c0",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "uwpIf-NeI9c": {
         "title": "اقدام زیبای پیام حیدری در قبال توپ‌جمع‌کن بازی ملوان و استقلال",
@@ -206884,40 +207019,65 @@
         "published_at": "2026-12-23T13:32:57Z",
         "generation": 4,
         "signature": "81d46c992d2c1e1be99635241ab9902353b81edabfbfe12ea719473176923a74",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "Y1NtUzArGBc": {
         "title": "همراه با هواداران تراکتور و آلومینیوم قبل از آغاز بازی",
         "published_at": "2026-12-23T14:10:49Z",
         "generation": 4,
         "signature": "7cef30e61e0aaaa9c9676c39872ea3cc353febdbda6e031a034724410b1f8a14",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "tdUONfRKuXg": {
         "title": "گرم کردن بازیکنان بعثت کرمانشاه و شاهین بندرعامری به ورزشگاه",
         "published_at": "2026-12-23T15:02:37Z",
         "generation": 4,
         "signature": "ad2db873d1680c8482da0c9009dfdf6bf46fb1c3ceb1d133cb3a8d040dcf3056",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "iVLobb6N61U": {
         "title": "کارشناسی داوری ملوان - استقلال با غلامرضا جباری",
         "published_at": "2026-12-23T15:15:21Z",
         "generation": 4,
         "signature": "5c9806ee31351dc75920c070a476b60b59b134b05ad74c5ceda48eeef7a02ecb",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "jsUMvd6l-vI": {
         "title": "نشست خبری فدای سرمربی نیروی زمینی بعد از بازی با پالایش بندرعباس",
         "published_at": "2026-12-23T15:35:23Z",
         "generation": 4,
         "signature": "b9f83bdb4767c575b33e6746f7b981813c3bb51c9b12718ab50903275ea21f10",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "نیروی زمینی"
+          ],
+          "topic": "other"
+        }
       },
       "39ZSjvPYi8U": {
         "title": "دلخوری یاسر آسانی از تعویض در دیدار مقابل ملوان؛ واکنش او پس از خروج از زمین مورد توجه قرار گرفت.",
@@ -206948,8 +207108,13 @@
         "published_at": "2026-12-23T16:22:24Z",
         "generation": 4,
         "signature": "f903b4e9d9e5c1a1c83ed46a05f556e1e4ae3c8e5216782050bd006437888ff8",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "urbFwJpgExk": {
         "title": "مشاوره فنی حسین‌زاده به دانیال!",
@@ -206967,40 +207132,65 @@
         "published_at": "2026-12-23T16:22:18Z",
         "generation": 4,
         "signature": "70ea8312de3c66868c4570d2177889c3bd05370ba8878529736b41365d0fff3b",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "T49cKfHjWsk": {
         "title": "نشست خبری افشین قطبی سرمربی ملوان پس از بازی با استقلال",
         "published_at": "2026-12-23T16:46:46Z",
         "generation": 4,
         "signature": "c5bbb2100e7f737296526502a2a9bd94c7ce9e5858c968815d3de486d3949530",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "ax54Wt4b_nk": {
         "title": "گلایه رییس دپارتمان داوری از گزارشگر بازی ملوان - استقلال",
         "published_at": "2026-12-23T17:02:54Z",
         "generation": 4,
         "signature": "1625e9db51962fb3ef2bc6e8956f43beb19f0c47d2b245c5f7f174408da2fb2f",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "PYp0RKwdpq0": {
         "title": "نشست خبری سهراب بختیاری زاده پس از برد استقلال مقابل ملوان",
         "published_at": "2026-12-23T16:55:41Z",
         "generation": 4,
         "signature": "7b8ec24070ced6e05b875275a0a0a15f891139ffd1fc57678c864ea670dd596f",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "pjdupsF-APc": {
         "title": "صحبتهای مظفری‌زاده مدیرعامل باشگاه تراکتور پس از بازی با آلومینیوم",
         "published_at": "2026-12-23T17:37:08Z",
         "generation": 4,
         "signature": "b96a775febb5124b92f9a13cde6d6a0cbb058b06f6e85452d5483f52643eb39b",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "YHXz4yMbNZ0": {
         "title": "نشست خبری خلیفه اصل سرمربی استقلال خوزستان پس از تساوی با مس شهربابک",
@@ -207020,16 +207210,26 @@
         "published_at": "2026-12-23T17:50:12Z",
         "generation": 4,
         "signature": "76a2ba1dc97bf22b6fc42f1ee4ec398cf37913fc839bac22055f7aff05ee80fe",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "XbvX3JtXpjY": {
         "title": "کارشناسی داوری ملوان - استقلال با غلامرضا جباری",
         "published_at": "2026-12-23T17:50:09Z",
         "generation": 4,
         "signature": "df6d93b541c4744696af424976482b231bc3fff298994988364e7ad0b8202cf9",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "rZauyx6zQPI": {
         "title": "آخرین وضعیت نقل و انتقالات استقلال؛",
@@ -207084,16 +207284,26 @@
         "published_at": "2026-12-23T18:25:44Z",
         "generation": 4,
         "signature": "f652b5f5bb029787214e4fb6b71d5de819f8342a857064f25a981d319f6fa2c3",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 2,
+        "classification": {
+          "clubs": [],
+          "topic": "other",
+          "ambiguous": true
+        }
       },
       "w-03F05MKi8": {
         "title": "محمد خزایی مربی بعثت کرمانشاه: زورمان به داوری نمی‌رسد",
         "published_at": "2026-12-23T18:36:58Z",
         "generation": 4,
         "signature": "7ff6028fce89ff1f1e304beb62c3961eb40fc51ade54c85d359a6d7bf4bd99ec",
-        "checked_day": "2026-12-23",
-        "invalid_attempts": 1
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "بعثت کرمانشاه"
+          ],
+          "topic": "other"
+        }
       },
       "eQ0QSwyzaH0": {
         "title": "نشست خبری طهماسبی سرمربی هوادار بعد از بازی با نفت مسجدسلیمان",
@@ -207294,7 +207504,14 @@
         "GMpSJiUtU2Y": true,
         "krMGhiUV6Xg": true,
         "Yf8Md6bxIHc": true,
-        "cLh1HwIb_KM": true
+        "cLh1HwIb_KM": true,
+        "X1YZjgmg07E": true,
+        "22Zj4EEGhbc": true,
+        "McwUXYC6yQs": true,
+        "EVYvPoICqeo": true,
+        "qEqcYE_4Ymo": true,
+        "uwpIf-NeI9c": true,
+        "urbFwJpgExk": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -207422,7 +207639,12 @@
         "C7_6ZmZ-BlQ": true,
         "-eYFCBf1nvk": true,
         "1NH2LVmh5do": true,
-        "2Tld2JjsEBU": true
+        "2Tld2JjsEBU": true,
+        "zGtFsiqwcLM": true,
+        "X1YZjgmg07E": true,
+        "Nt5KBe4SBmo": true,
+        "22Zj4EEGhbc": true,
+        "CwToVErzZu0": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -207435,7 +207657,8 @@
         "2K25sESygww": true,
         "zvPbpIIt7-Y": true,
         "ylDmaem1ZPo": true,
-        "Vcf_qnjh2qo": true
+        "Vcf_qnjh2qo": true,
+        "aUvohSRjrsA": true
       },
       "PLTXsLYfXedMU": {
         "URucfHuv2YE": true,
@@ -207469,7 +207692,8 @@
         "hjyvyrIylHE": true,
         "UCKY8tUWbi0": true,
         "lMRkyCgSnFY": true,
-        "tVMCr3QvHYg": true
+        "tVMCr3QvHYg": true,
+        "Es-OSsrbh4c": true
       },
       "PLG15F1nvU1DI": {
         "3_4mnhwaJdg": true,
@@ -207503,7 +207727,10 @@
         "f65lQTekgi4": true,
         "Y7KLwVgY8nA": true,
         "1NH2LVmh5do": true,
-        "VNdLDI0LOP8": true
+        "VNdLDI0LOP8": true,
+        "DDykCXHHAxA": true,
+        "J3ZByYahs-c": true,
+        "Es-OSsrbh4c": true
       },
       "PLMAF5r2SrEFU": {
         "ZBhclMGMwkA": true,
@@ -207566,6 +207793,15 @@
         "oz6WWGbeOag": true,
         "n1vVU2Nxzro": true,
         "f65lQTekgi4": true
+      },
+      "PLbkRMdNrkiSE": {
+        "pcqCyoOmtOA": true,
+        "e5-06gro4mg": true,
+        "Y7KLwVgY8nA": true,
+        "1NH2LVmh5do": true,
+        "VNdLDI0LOP8": true,
+        "DDykCXHHAxA": true,
+        "Es-OSsrbh4c": true
       }
     },
     "creation_week": "2026-12-21",
