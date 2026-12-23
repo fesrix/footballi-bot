@@ -1645,7 +1645,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 451,
+      "attempt_count": 452,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1716,7 +1716,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 326,
+      "attempt_count": 327,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1771,7 +1771,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 75,
+      "attempt_count": 76,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1784,6 +1784,61 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084286,
+      "published_at": 1798032632.0,
+      "discovered_at": 1798034502.6854732,
+      "url": "https://footballi.net/video/1084286/%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "title": "همراه با هواداران تراکتور و آلومینیوم قبل از آغاز بازی",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,تراکتور,آلومینیوم اراک,هواداران,لیگ برتر ایران,هواداران تراکتور",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-55254034-abdf-4ac2-8d26-b21c2788d398.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/qcUzs68ypa70xkSZk3vMmwqB0A1UhD4zZTLOd2RD.jpg",
+      "site_views": 20,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084286/%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "source_published_at": 1798032632.0,
+      "source_first_seen_at": 1798032729.4953415,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798034502.6857119,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هواداران",
+      "fixture_id": "3f4864ef5be08f43",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-23T23:39:12.111476+03:30",
+      "home_team": "آلومینیوم اراک",
+      "away_team": "تراکتور",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
+      "duration_seconds": 122.122,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-23T13:30:32+00:00",
+        "duration_seconds": 122.122,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -2714,7 +2769,7 @@
     "count": 22
   },
   "last_upload_timestamp": 1798027714.641704,
-  "last_apify_check": 1798030462.7798316,
+  "last_apify_check": 1798034950.2244174,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -113564,13 +113619,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T17:34:19.431569+03:30",
-    "new_web_candidates": 12,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-23T14:09:35.433721+00:00",
+    "new_web_candidates": 0,
+    "new_instagram_candidates": 3,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 2
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -113587,24 +113640,6 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 318,
-        "editorial_approval_missing": 10,
-        "quality_or_format_rejected": 600,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 11,
-      "short": 8,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1798030915.801123,
@@ -153374,106 +153409,106 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "7feaec638759e22c",
+        "fixture_id": "d9efd5a65598fed9",
         "home_team": "مس شهر بابک",
         "away_team": "استقلال خوزستان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "949bec8db7428cce",
+        "fixture_id": "08cab286c906d3db",
         "home_team": "ملوان",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "d29acd13db57fa2c",
+        "fixture_id": "3f4864ef5be08f43",
         "home_team": "آلومینیوم اراک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "67f24cc0c860a3f9",
+        "fixture_id": "6d0931a8026f1e8f",
         "home_team": "نیروی زمینی",
         "away_team": "پالایش نفت بندرعباس",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "ab09f5f49b4ed3e4",
+        "fixture_id": "f72b3231c5d94611",
         "home_team": "کارا گستر",
         "away_team": "فولاد خوزستان ب",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "701a4d5662cd7086",
+        "fixture_id": "967963bf5315fbaf",
         "home_team": "نفت و گاز گچساران",
         "away_team": "مس رفسنجان",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "69dca35c2346a831",
+        "fixture_id": "8763c643ac149407",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "هوادار",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
-        "status": "scheduled",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "0de9ec60b3f67611",
+        "fixture_id": "a71ff571e2e0aaff",
         "home_team": "جزیره قشم",
         "away_team": "آریو اسلامشهر",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "1b5d884fcdf85147",
+        "fixture_id": "5f80bf44be8f187f",
         "home_team": "شاهین بندر عامری",
         "away_team": "بعثت کرمانشاه",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T17:31:08.131374+03:30",
-        "status": "scheduled",
+        "kickoff_at": "2026-12-23T17:39:12.111476+03:30",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+        "fetched_at": "2026-12-23T17:39:12.111476+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T17:31:08.131374+03:30",
+    "fetched_at": "2026-12-23T17:39:12.111476+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -153536,33 +153571,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1084286,
-      "published_at": 1798032632.0,
-      "discovered_at": 1798034502.6854732,
-      "url": "https://footballi.net/video/1084286/%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
-      "title": "همراه با هواداران تراکتور و آلومینیوم قبل از آغاز بازی",
-      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,تراکتور,آلومینیوم اراک,هواداران,لیگ برتر ایران,هواداران تراکتور",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-55254034-abdf-4ac2-8d26-b21c2788d398.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/qcUzs68ypa70xkSZk3vMmwqB0A1UhD4zZTLOd2RD.jpg",
-      "site_views": 20,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084286/%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
-      "source_published_at": 1798032632.0,
-      "source_first_seen_at": 1798032729.4953415,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798034502.6857119,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1084284,
@@ -193713,7 +193721,7 @@
         "video_id": "f1LDJByvQm4"
       },
       "footballi:1084286": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "6e38af6cc7dbac717044a9fa0b4403e6",
         "generation": 1,
@@ -193729,17 +193737,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1798034931.8936634,
     "keyboard_codes": [
       "6E38AF6CC7DB"
     ],
-    "receipts": {
-      "3198": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -195844,7 +195851,10 @@
     "footballi:1084292": "excluded_content",
     "footballi:1084279": "excluded_content",
     "footballi:1084278": "excluded_content",
-    "footballi:1084275": "excluded_content"
+    "footballi:1084275": "excluded_content",
+    "instagram:DhSxNwItc67": "excluded_content",
+    "instagram:DhSyFT5tGQR": "excluded_content",
+    "instagram:DhStvYstaBt": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
