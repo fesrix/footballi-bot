@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-22 → 2026-12-20
 - Tracked videos: 591
 - Queue size: 3
-- Uploads today: 20
+- Uploads today: 21
 
 ## This run at a glance
 
@@ -14,8 +14,8 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 8 new website candidates and 1 new Instagram candidates.
-- Published 0 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
 - Telegram review, 8 videos: Waiting for editorial approval.
@@ -24,8 +24,8 @@
 - Telegram review, 318 videos: Declined during Telegram review.
 
 ### Comments
-- Found 6 new comments; reviewed 6.
-- Sent 0 replies, removed 0 comments, and kept 6 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 11; Shorts: 7; priority uploads: 2.
+- Regular long videos: 11; Shorts: 8; priority uploads: 2.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 10
@@ -53,11 +53,12 @@
 - Candidates with an Analytics adjustment: 0
 - main: 238 mature samples, preferred Tehran times: 16:30
 - short: 169 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 16:31 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-23
-- Public uploads indexed: 540 | Awaiting classification: 6 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 18
+- Public uploads indexed: 541 | Awaiting classification: 6 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 19
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new
 - Archive demand check: deferred (HttpError)
