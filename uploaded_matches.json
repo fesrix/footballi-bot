@@ -114451,7 +114451,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سامان فلاح: برای سحرخیزان بیشتر از خودم خوشحالم؛ او یکی از بهترین مهاجمان ایران است.",
       "priority_summary": false,
@@ -114634,7 +114634,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T17:49:13.717323+00:00",
+    "finished_at": "2026-12-23T21:22:13.399792+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -114673,6 +114673,14 @@
         "quality_or_format_rejected": 614,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 19,
+      "short": 16,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1798048185.367146,
@@ -154991,39 +154999,109 @@
         "reviewed_at": 1798047674,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyWvKye2w3S0xrNt_B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "e45a8fe77a43e855af0de5be5248d660725d3efb6e1d2925495eefd5eb4b338b",
+        "reviewed_at": 1798048339,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgweObQZ1muALm09zDt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "bd6e4643d04b529885b3c9c83e4e4e793f03f26ad2fe009efa767546f9841ea0",
+        "reviewed_at": 1798048339,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwUwYnNS5fP7mNK1FF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6a21a0a35f89b8d6aff149277714dbf0f24c79d53af1c63a7424b71276673593",
+        "reviewed_at": 1798048339,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyYZ783-1BM8RRWmlJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b732e815d00ae8089e47776e0820abe3ad6d873f61cd97e51ad00f52e0c51586",
+        "reviewed_at": 1798048340,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzAjtZkeJYgPrVcf-J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "98c0ad8e1aeb714c0c5c13a13ce01cac1b5ebf95f9d5c14417821a2c0041201e",
+        "reviewed_at": 1798048340,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugztzo13Hz8HgaLFo4h4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "18523e852b3db6cb8fc1f87019905af72407faba63ab64e9f04159ad54e607cd",
+        "reviewed_at": 1798048342,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugztzo13Hz8HgaLFo4h4AaABAg.Aeli6QITbz2Aeli9DcQQy1",
+        "video": "ax54Wt4b_nk",
+        "reply_basis": "conversation"
+      },
+      "UgxGeWBnoWzm8Ue4FmJ4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "e8345eabf6edaf999b34b9b1146964aa1dd573c7f3cf8441ff462d8e6acee5f6",
+        "reviewed_at": 1798048343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxonbVq6x9cK5oqNZR4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "9cc322b4449ed64b369e14e077adca332c580ebfb181b790cd12da22885ca804",
+        "reviewed_at": 1798048344,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxonbVq6x9cK5oqNZR4AaABAg.AelhUhGtsGXAeli9YBsgQL",
+        "video": "39ZSjvPYi8U",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 313,
-      "write": 850,
-      "moderation_write": 450
+      "read": 325,
+      "write": 1000,
+      "moderation_write": 500
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
-      "replied": 0,
-      "deleted": 0,
+      "reviewed_no_reply": 5,
+      "replied": 2,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 313,
-      "write_units": 850,
-      "moderation_write_units": 450
+      "read_units": 325,
+      "write_units": 1000,
+      "moderation_write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkUxVVZUVlBSRTB4VDBSSk5VNTZXWE5OVkdNMVRsUm5lRTVVYXpSTmVsVTBUV3ByTTA1cGQybFdWMlF6Wkd0a01tVkdhekZWUjFaVVdUQm9VR1ZGV2pSaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa01sSXpXalJYVkZaUldsWk9hbE5GT1RSU2JtaHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -155090,23 +155168,23 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 12,
-            "conversation.model_criticism_keep": 75,
-            "conversation.model_reply": 30,
-            "conversation.draft_anchor_mismatch": 10,
-            "conversation.insufficient_reply_quality": 21,
-            "conversation.model_no_reply_needed": 58,
+            "conversation.model_criticism_keep": 77,
+            "conversation.model_reply": 33,
+            "conversation.draft_anchor_mismatch": 11,
+            "conversation.insufficient_reply_quality": 22,
+            "conversation.model_no_reply_needed": 59,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 81,
-            "conversation.model_delete": 22,
+            "conversation.model_banter_keep": 82,
+            "conversation.model_delete": 23,
             "conversation.moderation_unconfirmed": 8,
             "conversation.review_unconfirmed": 8,
             "conversation.model_uncertain_keep": 7,
-            "other.removed": 14,
+            "other.removed": 15,
             "nested.model_criticism_keep": 5,
             "nested.model_banter_keep": 6,
-            "conversation.ready": 9,
-            "conversation.sent": 9,
+            "conversation.ready": 11,
+            "conversation.sent": 11,
             "nested.model_delete": 1,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
@@ -155416,7 +155494,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798044481.4197607
+      "next_media_attempt": 1798050036.2086897,
+      "long_review_attempt_at": 1798048356.2086892
     },
     {
       "video_id": 1084353,
@@ -198782,7 +198861,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 53
+      "classified_attempts": 59
     },
     "weekly": {
       "since": "2026-12-21",
@@ -198792,9 +198871,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "ai_unavailable",
-      "scanned": 556,
-      "unclassified": 18,
+      "status": "invalid_classifications",
+      "scanned": 561,
+      "unclassified": 19,
       "ambiguous": 88,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -198868,6 +198947,18 @@
           ]
         },
         {
+          "title": "باشگاه استقلال خوزستان",
+          "videos": 6,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 1,
+          "examples": [
+            "48Pn7rcatgw",
+            "HwOKDxYAWtQ",
+            "YHXz4yMbNZ0"
+          ]
+        },
+        {
           "title": "باشگاه فولاد",
           "videos": 6,
           "required": 0,
@@ -198889,18 +198980,6 @@
             "EVWkEteYA_4",
             "HkT-X8Koc1o",
             "Q1OqOA7PiUo"
-          ]
-        },
-        {
-          "title": "باشگاه استقلال خوزستان",
-          "videos": 5,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "48Pn7rcatgw",
-            "HwOKDxYAWtQ",
-            "b7Ob44QjsiU"
           ]
         }
       ],
@@ -198943,17 +199022,17 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 27
+          "related": 28
         },
         {
           "id": "PLbkRMdNrkiSE",
           "title": "نشست‌های خبری فوتبال ایران",
-          "related": 7
+          "related": 8
         },
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 63
+          "related": 64
         },
         {
           "id": "PLc20gneNt7W0",
@@ -198966,7 +199045,7 @@
           "related": 8
         }
       ],
-      "queued": 23,
+      "queued": 29,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -205742,7 +205821,65 @@
         "title": "نشست خبری خلیفه اصل سرمربی استقلال خوزستان پس از تساوی با مس شهربابک",
         "published_at": "2026-12-23T17:38:46Z",
         "generation": 4,
-        "signature": "914ecfda533d42d22120308341725fed3f0fb756ae44bddfca47790e047eec85"
+        "signature": "914ecfda533d42d22120308341725fed3f0fb756ae44bddfca47790e047eec85",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [
+            "استقلال خوزستان"
+          ],
+          "topic": "press"
+        }
+      },
+      "cpQ4zcLfync": {
+        "title": "سامان فلاح: از هواداران ملوان تشکر می‌کنم؛ زمانی که به اعتمادبه‌نفس نیاز داشتم، از من حمایت کردند",
+        "published_at": "2026-12-23T17:50:12Z",
+        "generation": 4,
+        "signature": "76a2ba1dc97bf22b6fc42f1ee4ec398cf37913fc839bac22055f7aff05ee80fe",
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 1
+      },
+      "XbvX3JtXpjY": {
+        "title": "کارشناسی داوری ملوان - استقلال با غلامرضا جباری",
+        "published_at": "2026-12-23T17:50:09Z",
+        "generation": 4,
+        "signature": "df6d93b541c4744696af424976482b231bc3fff298994988364e7ad0b8202cf9",
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 1
+      },
+      "rZauyx6zQPI": {
+        "title": "آخرین وضعیت نقل و انتقالات استقلال؛",
+        "published_at": "2026-12-23T17:50:02Z",
+        "generation": 4,
+        "signature": "e45a8ed81f5548f582572d9dfa23b7b7670b54031d3208c69081431cfa206729",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
+      },
+      "0lczwSZXWDQ": {
+        "title": "حرکت غیر منتظره‌ای از شجاع!",
+        "published_at": "2026-12-23T17:49:48Z",
+        "generation": 4,
+        "signature": "5293fec75a028edd9cfc0c24165a138845e7f560b5d95a773ade10e0e7eac51e",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "6cz5CfBzL74": {
+        "title": "سامان فلاح: برای سحرخیزان بیشتر از خودم خوشحالم؛ او یکی از بهترین مهاجمان ایران است.",
+        "published_at": "2026-12-23T17:49:41Z",
+        "generation": 4,
+        "signature": "fe8ace3fac3513b3ab8988acfef804c8703dccf79dc68f4916534bc385d428a3",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -206245,15 +206382,6 @@
     }
   },
   "instagram_cover_pending": {
-    "6cz5CfBzL74": {
-      "source_id": "instagram:DhTAoHgtp8M",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958297018_4568793396714996_6960958723572493584_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU5MDQ0NjAzNTA1MDI1MjE1MzU2MzUzNjUzMzk3Njc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=GbJlh9PuOowQ7kNvwFTdEri&_nc_oc=AdoF2RJn8iOi59DPTY2rFDOyf_4sUjtrmy_VlCq3nH5z0PQ66w6xiKjouQcashbGBDn7GBONLJoNdsPb9Ddl1ypf&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=VCqBzaAT89IR3iXyS7WgOQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUCcJYUSduGA5pYqfiG0cENREEgVNKKF0kJCvTfntDIiA&oe=6B31D854",
-      "sha256": "0af19406ac0b5e4b65b6dbbb44dfe31fd71ee698e909c7be00fd4362b8862898",
-      "created_at": 1798048162.920256,
-      "checks": 1,
-      "next_check": 1798049528.496594,
-      "sending": true
-    },
     "0lczwSZXWDQ": {
       "source_id": "instagram:DhTDF6ctJ8_",
       "url": "https://scontent-den2-1.cdninstagram.com/v/t51.71878-15/966532394_924507614040721_8333901755733819737_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1ODYwMTI4OTY4NjQ5MDk0MzIwMzgxOTgwNzAyMDkxOTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=MTxqsKZLAnYQ7kNvwHtA7S4&_nc_oc=Adp74sg4eO2KWmC7uu6m2z9Za3TCOUgiA5ma6_KiF3qmcmoXrav4jS3VCzN38mc_8mc&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=3fwWbMC2NCS2tcANvxhtZg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUml8NMG9Ncua78a8lQKBiJ5tb2aztOUzREbH01a2h1XQ&oe=6B31E91A",
