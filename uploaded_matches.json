@@ -114600,7 +114600,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "آخرین وضعیت نقل و انتقالات استقلال؛",
       "priority_summary": false,
@@ -114703,7 +114703,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T18:01:56.480531+00:00",
+    "finished_at": "2026-12-23T21:34:08.780326+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -114736,6 +114736,14 @@
         "quality_or_format_rejected": 614,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 19,
+      "short": 16,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1798048185.367146,
@@ -155124,39 +155132,114 @@
         "reply_id": "UgxonbVq6x9cK5oqNZR4AaABAg.AelhUhGtsGXAeli9YBsgQL",
         "video": "39ZSjvPYi8U",
         "reply_basis": "conversation"
+      },
+      "Ugx-3clk4tCJ5hydrFN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "de1e1622af28e0c7f9544a992c8d747189d9804026f69686ea37cbb1839db1fa",
+        "reviewed_at": 1798049072,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKAfg5jTMoyRYBiAN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "f00845429090abaa6cf83f85837f1e5c0f48a471091129a2bf9acb381e28af6f",
+        "reviewed_at": 1798049072,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgxvszNaqaFdLUKpDKN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "46c571e1fe9cd34e14ed946ebd2b3174fc540f468dd30a2fe75fdd927cac744c",
+        "reviewed_at": 1798049072,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgzzsQABONXgGgjWmFF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2af753d1acc2bc6d8abd33a901c4774406812bf96deb0008f83ba39d27dc674b",
+        "reviewed_at": 1798049072,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxHzKX6aO0VaL_-hD94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "982346724df20aad6326060292d3a6f10a7e6e57ce2df6569bacabf4481e93e8",
+        "reviewed_at": 1798049072,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzu6c_1yrz8EV80i9l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "283171f07284dcfe28d44cf846e30b9f91a4065bdb18900c373f38188d23e0b1",
+        "reviewed_at": 1798049073,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxIszhAI5oIUxQx5BZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "022146a2872879874ef8aa9c7415ac5719a8af375b5c121efc30b2c083c0c495",
+        "reviewed_at": 1798049073,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgwQ7G5a4ufCPTHWsIl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e721bb138eecef34a50e37772587d89b54edc5678e3c4d3c099f5ae9099b259a",
+        "reviewed_at": 1798049073,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzyB_SbZ3Ib_NNyZl14AaABAg.Ael8mAoa1qnAeliTVzxG7A": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d1e4ae11671365fd6aa28e57786d629f8dd83e2b5a7e160b3c98fd3865e2bd45",
+        "reviewed_at": 1798049074,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 325,
+      "read": 335,
       "write": 1000,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
-      "replied": 2,
-      "deleted": 1,
+      "reviewed_no_reply": 9,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 2,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 325,
+      "read_units": 335,
       "write_units": 1000,
       "moderation_write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU1NlRYcE9hbU13VFhwQk5FMTZRWE5OVkdNMVRucHJNMDE2VFRKT2VsRjZUVVJuZWsxRGQybFdWMlEwVTBoR1NXVnRNV2hYVnpsdVpHa3hhVlJGU25kalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NXTlZhRFppVjBaYVlqSmtNa3hYU2sxUmJrSjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -155223,20 +155306,20 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 12,
-            "conversation.model_criticism_keep": 77,
+            "conversation.model_criticism_keep": 80,
             "conversation.model_reply": 33,
             "conversation.draft_anchor_mismatch": 11,
             "conversation.insufficient_reply_quality": 22,
-            "conversation.model_no_reply_needed": 59,
+            "conversation.model_no_reply_needed": 60,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 82,
-            "conversation.model_delete": 23,
-            "conversation.moderation_unconfirmed": 8,
-            "conversation.review_unconfirmed": 8,
+            "conversation.model_banter_keep": 83,
+            "conversation.model_delete": 26,
+            "conversation.moderation_unconfirmed": 11,
+            "conversation.review_unconfirmed": 11,
             "conversation.model_uncertain_keep": 7,
             "other.removed": 15,
-            "nested.model_criticism_keep": 5,
+            "nested.model_criticism_keep": 6,
             "nested.model_banter_keep": 6,
             "conversation.ready": 11,
             "conversation.sent": 11,
@@ -155520,7 +155603,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798049038.9149559
+      "next_media_attempt": 1798050758.440183,
+      "long_review_attempt_at": 1798049078.4401824
     },
     {
       "video_id": 1084361,
@@ -198996,7 +199080,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 561,
       "unclassified": 19,
       "ambiguous": 88,
@@ -206514,15 +206598,6 @@
       "created_at": 1798048171.8426018,
       "checks": 1,
       "next_check": 1798049528.496594
-    },
-    "rZauyx6zQPI": {
-      "source_id": "instagram:DhTBr1aNcmp",
-      "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958137302_1755744902787502_2784799313038388934_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU5NTA5OTUyMzAwODkzNzIzNjEyNDkzMzQ2MDkwNDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=uv7FsfdZtmIQ7kNvwHyV6iu&_nc_oc=AdqsNzpz9O0jqpZ3FQYD6i4b-eiG4h4CQUDKN3az_wNS3ccRDv0UEGGfTDM-jUmS0F4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=KP7y5gVgcecVxSnXrn7Vow&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVh81s6uvHe96Sq0BcyjGfq7Jn_tSEBddBXCqQ79T_k4A&oe=6B31DBA6",
-      "sha256": "a895a9fca699cf5a4b48eecf9ac15e55fe5986f658670c1b447e8f458f4fcd2b",
-      "created_at": 1798048178.9175065,
-      "checks": 1,
-      "next_check": 1798050241.8973048,
-      "sending": true
     },
     "XbvX3JtXpjY": {
       "source_id": "instagram:DhTE4mItb6o",
