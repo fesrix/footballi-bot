@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-22 → 2026-12-20
-- Tracked videos: 607
+- Tracked videos: 612
 - Queue size: 3
 - Uploads today: 41
 
@@ -15,25 +15,25 @@
 
 ### Videos
 - Found 4 new website candidates and 0 new Instagram candidates.
-- Published 5 videos.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 15 videos: Waiting for editorial approval.
+- Telegram review, 17 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 614 videos: The file did not pass the video quality or format checks.
 - Telegram review, 320 videos: Declined during Telegram review.
 - Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 8 new comments; reviewed 8.
-- Sent 2 replies, removed 1 comments, and kept 5 without a reply.
+- Found 9 new comments; reviewed 9.
+- Sent 0 replies, removed 0 comments, and kept 9 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 220 | 1871582 | 831516.0 | 1901 |
+| SHORTS | 225 | 1871582 | 831516.0 | 1901 |
 | VIDEO | 347 | 334358 | 573892.0 | 624 |
 | SUMMARY | 19 | 44465 | 159434.0 | 85 |
 | POSHTE_KHAT | 12 | 5746 | 14315.0 | 14 |
@@ -54,10 +54,9 @@
 - Candidates with an Analytics adjustment: 0
 - main: 238 mature samples, preferred Tehran times: 16:30
 - short: 169 mature samples, preferred Tehran times: 11:30, 18:00
-- Published at 21:19 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-23
+- Mode: auto | Status: ready | Tehran date: 2026-12-23
 - Public uploads indexed: 561 | Awaiting classification: 19 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 29
 - Additions today: 6 (0 archive, 6 new)
