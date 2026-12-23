@@ -113342,7 +113342,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "آنالیز جالب مادربزرگ ملوانی از وضعیت تیم و حضور قطبی پس از جدایی مازیار زارع",
       "priority_summary": false,
@@ -113447,7 +113447,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T12:31:29.877231+00:00",
+    "finished_at": "2026-12-23T16:01:46.922985+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -113478,6 +113478,14 @@
         "quality_or_format_rejected": 591,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 11,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1798027334.169958,
@@ -152870,20 +152878,60 @@
         "reviewed_at": 1798027670,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz_rTg-tU_5Ong4w4F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a45cacbec2d26fcd4fc3d36e3e1623727c14e8b32e5944550fe35c0dbdb01033",
+        "reviewed_at": 1798029120,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1lhj89AM0LcIE0ER4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b49291e16b4f554500a2125988c20c072979a9e2d19ab24aa5118b87f2c7b49e",
+        "reviewed_at": 1798029120,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwXQKd3XuyD0DnLf_94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "3b6901c7e0b82197e1b0ad69e8165f5234a593e5e1039b51f828f5c39c2d4c24",
+        "reviewed_at": 1798029120,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwqmhFGPjeyGJ5WEJF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9fc8ca6e44ac699765060837db83c7838cbcb2beb54d7ac8df344e503528dbdf",
+        "reviewed_at": 1798029120,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1O258jBWl_4Ov6jR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "29b8e1413a1354cbfee34f1ad9d97f0efa5192c280a6a6c6e49f3ab9fa461e3a",
+        "reviewed_at": 1798029121,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 126,
+      "read": 134,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -152895,14 +152943,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 126,
+      "read_units": 134,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1cVVURk5SRUUxVFdwVmQwNVVSWE5OVkdNMVRucEZNazVFVlhkTlJHdDVUbFJCTVUxVGQybFdWMlExVW01V1UxbHNRWGhWU0dOMFUyMDFibEl3VmxOU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1IyUldTbWxWUkVaUlpIa3hTMkp0WkVoU1ZrcEhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1VWF6Tk5hbXMwVG5wWk5FMXFaM05OVkdNMVRucEJNVTlVWTNsUFZHY3pUbXBuZVU5RGQybFdWMlEwVFZaYU5WUXhXVE5OZWxwNFdERk9kbVZGVm5WbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pObmVGWnViRkJXYW1ONlRtNUdabFV5T1RSU1Z6VTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -152969,14 +153017,14 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 9,
-            "conversation.model_criticism_keep": 55,
+            "conversation.model_criticism_keep": 56,
             "conversation.model_reply": 15,
             "conversation.draft_anchor_mismatch": 4,
             "conversation.insufficient_reply_quality": 13,
-            "conversation.model_no_reply_needed": 23,
+            "conversation.model_no_reply_needed": 25,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 55,
+            "conversation.model_banter_keep": 57,
             "conversation.model_delete": 15,
             "conversation.moderation_unconfirmed": 7,
             "conversation.review_unconfirmed": 7,
@@ -152996,7 +153044,7 @@
       }
     }
   },
-  "last_successful_run_slot": 998904,
+  "last_successful_run_slot": 998905,
   "footballi_recent_publications": {
     "1084254": 1798029085.6719983,
     "1084253": 1798029085.6719983,
@@ -195174,7 +195222,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 36
+      "classified_attempts": 37
     },
     "weekly": {
       "since": "2026-12-21",
@@ -195184,9 +195232,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "ready",
-      "scanned": 539,
-      "unclassified": 5,
+      "status": "invalid_classifications",
+      "scanned": 540,
+      "unclassified": 6,
       "ambiguous": 88,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -201987,6 +202035,14 @@
           ],
           "topic": "other"
         }
+      },
+      "bNbvVIB6FZY": {
+        "title": "صحبت‌های ایمان عالمی، مربی پیکان قبل از دیدار مقابل سپاهان",
+        "published_at": "2026-12-23T12:09:04Z",
+        "generation": 4,
+        "signature": "444b781fe461514346c345da10df5c11eda3e91f6c55b523e9e8903fe76be7c0",
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -202488,17 +202544,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "qEqcYE_4Ymo": {
-      "source_id": "instagram:DhSimt7Nqe1",
-      "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/978679153_1196405046659194_4999708979169266029_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODQ1ODQwODQ0NzU1MTQxMzE5MTIwOTI2Nzk4MDU4NTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=hkR3aq41p8YQ7kNvwHVvG7i&_nc_oc=AdrH7twy6S0M0q1EICyG711c2nsfZcxI2YEaLh_4ki4FP8n7sHRIlErJ43bo_arVyIghEwuCQlYJhIGpCg4WR_4x&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=9C6gMk_EYpAKtbCV2NO4pw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQXjUs_i8AWljImPl0DIIjzFOZfcs1gqx3FQ9uhEm0cVMg&oe=6B31A3ED",
-      "sha256": "8a389a41bb3ffc1e34cb4d7bc9d030f5c954834acf44616cee235f24495d586a",
-      "created_at": 1798027334.169953,
-      "checks": 2,
-      "next_check": 1798030299.0331886,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
