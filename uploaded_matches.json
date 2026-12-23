@@ -1625,7 +1625,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 436,
+      "attempt_count": 437,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1696,7 +1696,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 311,
+      "attempt_count": 312,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1751,7 +1751,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 60,
+      "attempt_count": 61,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1797,7 +1797,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797949764.401428,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "download_failures": 2,
@@ -1829,7 +1829,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797944520.029597,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "download_failures": 2,
@@ -4979,7 +4979,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084209,
+  "max_seen_video_id": 1084214,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -112878,14 +112878,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T13:02:51.616655+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-23T10:01:28.577010+00:00",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -112897,39 +112897,12 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "8222a829aea73c0f",
+      "revision": "28290f5f6990a780",
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "13:07"
-    },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 313,
-        "editorial_approval_missing": 10,
-        "quality_or_format_rejected": 569,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 6,
-    "daily_uploads": {
-      "main": 5,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
-    },
-    "end_screen_video_ids": [
-      "J3ZByYahs-c"
-    ]
+      ]
+    }
   },
   "last_short_upload_timestamp": 1798018303.933803,
   "learning": {
@@ -152136,6 +152109,10 @@
   },
   "last_successful_run_slot": 998899,
   "footballi_recent_publications": {
+    "1084214": 1798020085.5723445,
+    "1084213": 1798020085.5723445,
+    "1084212": 1798020085.5723445,
+    "1084211": 1798020085.5723445,
     "1084209": 1798018293.5709696,
     "1084208": 1798018293.5709696,
     "1084207": 1798016494.6716821,
@@ -152231,11 +152208,7 @@
     "1083995": 1797886921.8988206,
     "1083994": 1797886921.8988206,
     "1083993": 1797886921.8988206,
-    "1083992": 1797886921.8988206,
-    "1083991": 1797886921.8988206,
-    "1083984": 1797884515.9656427,
-    "1083978": 1797881485.5555813,
-    "1083976": 1797881485.5555813
+    "1083992": 1797886921.8988206
   },
   "live_fixtures": {
     "fixtures": [
@@ -152247,7 +152220,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152258,7 +152231,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152269,7 +152242,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152280,7 +152253,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152291,7 +152264,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152302,7 +152275,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152313,7 +152286,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152324,7 +152297,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       },
       {
@@ -152335,16 +152308,151 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+        "fetched_at": "2026-12-23T13:31:07.551314+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T13:01:06.264966+03:30",
+    "fetched_at": "2026-12-23T13:31:07.551314+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084214,
+      "published_at": 1798018974.0,
+      "discovered_at": 1798020086.2308886,
+      "url": "https://footballi.net/video/1084214/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D8%B2-%D9%86%D8%AD%D9%88%D9%87-%D8%A8%D9%84%DB%8C%D8%AA-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "انتقاد هوادار ملوان از نحوه بلیت فروشی بازی با استقلال",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | استقلال,ملوان بندرانزلی,بلیت فروشی,مصاحبه,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-67585ef7-f7d5-46fb-8425-7f3632b87cf5.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/pei0iKiCzaaQtBFy93EyTK1jdnEkGbQvgRcDtb2F.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084214/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D8%B2-%D9%86%D8%AD%D9%88%D9%87-%D8%A8%D9%84%DB%8C%D8%AA-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798018974.0,
+      "source_first_seen_at": 1798020085.5723445,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798020086.2310634,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084213,
+      "published_at": 1798018939.0,
+      "discovered_at": 1798020087.0476332,
+      "url": "https://footballi.net/video/1084213/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%DA%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA-%D8%A7%D9%88%D8%B6%D8%A7%D8%B9-%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7-%D9%82%D8%B7%D8%A8%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA-%D8%B4%D9%88%D8%AF-%D9%BE%D8%B3-%DA%86%D8%B1%D8%A7-%D8%A8%D9%87-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A2%D9%85%D8%AF",
+      "title": "هواداران ملوان: اگر قرار نیست اوضاع تیم با قطبی درست شود پس چرا به ملوان آمد",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | استقلال,ملوان بندرانزلی,افشین قطبی,مصاحبه,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-672f0fe0-402f-45a2-8366-1121474db604.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/cF1JWeEeWv5M9PIpSlwSpIasEvcIWg87DRwIisPf.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084213/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%DA%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA-%D8%A7%D9%88%D8%B6%D8%A7%D8%B9-%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7-%D9%82%D8%B7%D8%A8%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA-%D8%B4%D9%88%D8%AF-%D9%BE%D8%B3-%DA%86%D8%B1%D8%A7-%D8%A8%D9%87-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A2%D9%85%D8%AF",
+      "source_published_at": 1798018939.0,
+      "source_first_seen_at": 1798020085.5723445,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798020087.0478039,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084212,
+      "published_at": 1798018893.0,
+      "discovered_at": 1798020087.6879532,
+      "url": "https://footballi.net/video/1084212/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%DA%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA-%D8%A7%D9%88%D8%B6%D8%A7%D8%B9-%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7-%D9%82%D8%B7%D8%A8%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA-%D8%B4%D9%88%D8%AF-%D9%BE%D8%B3-%DA%86%D8%B1%D8%A7-%D8%A8%D9%87-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A2%D9%85%D8%AF",
+      "title": "هواداران ملوان: اگر قرار نیست اوضاع تیم با قطبی درست شود پس چرا به ملوان آمد",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | استقلال,ملوان بندرانزلی,افشین قطبی,مصاحبه,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-672f0fe0-402f-45a2-8366-1121474db604.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/cF1JWeEeWv5M9PIpSlwSpIasEvcIWg87DRwIisPf.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084212/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%DA%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D9%86%DB%8C%D8%B3%D8%AA-%D8%A7%D9%88%D8%B6%D8%A7%D8%B9-%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7-%D9%82%D8%B7%D8%A8%DB%8C-%D8%AF%D8%B1%D8%B3%D8%AA-%D8%B4%D9%88%D8%AF-%D9%BE%D8%B3-%DA%86%D8%B1%D8%A7-%D8%A8%D9%87-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A2%D9%85%D8%AF",
+      "source_published_at": 1798018893.0,
+      "source_first_seen_at": 1798020085.5723445,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798020087.6881075,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084211,
+      "published_at": null,
+      "discovered_at": 1798020088.0025737,
+      "url": "https://footballi.net/video/1084211/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D8%B1%D8%AF%D8%B3%D8%A7%D9%84-%DA%86%D8%A7%D8%A8%DA%A9%D8%B3%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "title": "گفت و گو با هواداران خردسال چابکسری استقلال پیش از تقابل با ملوان",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا |",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-f7678b81-597a-4340-a3e5-cbe624f96cc1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/CbTYbDqQ12AzL7eAsldMwkC4ApRUxWKOKFPD8Wlr.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084211/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D8%B1%D8%AF%D8%B3%D8%A7%D9%84-%DA%86%D8%A7%D8%A8%DA%A9%D8%B3%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "source_published_at": null,
+      "source_first_seen_at": 1798020085.5723445,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798020088.0027573,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084199,
+      "published_at": 1798020044.0,
+      "discovered_at": 1798020088.5767972,
+      "url": "https://footballi.net/video/1084199/%D8%AA%D9%85%D8%A7%D9%85-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-27-2026",
+      "title": "تمام گلهای هفته شانزدهم لیگ برتر انگلیس 27-2026",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | منچستریونایتد,لیگ برتر انگلیس,لیورپول,تاتنهام,آرسنال,چلسی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-3f91b6e1-ce59-4aa4-be7a-988e0b2d05b3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/6gfIBqBRNY8EFybjQb2Q7RPU5Tw2PZ9XWhAh0UT6.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084199/%D8%AA%D9%85%D8%A7%D9%85-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-27-2026",
+      "source_published_at": 1798020044.0,
+      "source_first_seen_at": 1798020085.5723445,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798020088.5769696,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084209,
       "published_at": 1798016778.0,
@@ -152486,7 +152594,7 @@
       "discovery_timestamp": 1798016495.6187506,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798016576.072914
     },
@@ -152515,7 +152623,7 @@
       "discovery_timestamp": 1798014693.4441388,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798014743.9623091
     },
@@ -152544,7 +152652,7 @@
       "discovery_timestamp": 1798009281.113707,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "long_review_attempt_at": 1798011110.3967187
     },
@@ -191206,7 +191314,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=J3ZByYahs-c\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/J3ZByYahs-c/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=J3ZByYahs-c\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/J3ZByYahs-c/monetization",
         "video_id": "J3ZByYahs-c"
       },
       "footballi:1083953": {
@@ -191293,8 +191400,7 @@
         "card": "پیشنهاد انتشار\nتمام گلهای هفته هفدهم لالیگا 27-2026\nhttps://footballi.net/video/1084186/%D8%AA%D9%85%D8%A7%D9%85-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AF%D9%87%D9%85-%D9%84%D8%A7%D9%84%DB%8C%DA%AF%D8%A7-27-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798009234.0\nویدیوی اصلی | 550 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3120,
         "decided_at": "2026-12-23T10:01:01.038010+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1084189": {
         "status": "rejected",
@@ -191306,8 +191412,7 @@
         "card": "پیشنهاد انتشار\nنیکو پاز جوان آینده دار تیم ملی آرژانتین و کومو\nhttps://footballi.net/video/1084189/%D9%86%DB%8C%DA%A9%D9%88-%D9%BE%D8%A7%D8%B2-%D8%AC%D9%88%D8%A7%D9%86-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AF%D8%A7%D8%B1-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A2%D8%B1%DA%98%D8%A7%D9%86%D8%AA%DB%8C%D9%86-%D9%88-%DA%A9%D9%88%D9%85%D9%88\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798014621.0\nویدیوی اصلی | 389 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3122,
         "decided_at": "2026-12-23T10:01:01.038110+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "instagram:DhR3OjUNZ_n": {
         "status": "published",
@@ -191340,8 +191445,16 @@
         "card": "پیشنهاد انتشار\nبازی‌های فراموش نشدنی و برتر سال 2026\nhttps://footballi.net/video/1084196/%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4-%D9%86%D8%B4%D8%AF%D9%86%DB%8C-%D9%88-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798016451.0\nویدیوی اصلی | 713 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3126,
         "decided_at": "2026-12-23T10:01:01.038185+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1084214": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "0146797874d418fe189c43ee5d6ac682",
+        "generation": 1,
+        "sha256": "4149908e45caf2bce43c8785b52f9c8ad3580eac99c2c9339e7ca596bbbd9c2b",
+        "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nانتقاد هوادار ملوان از نحوه بلیت فروشی بازی با استقلال\nhttps://footballi.net/video/1084214/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A7%D8%B2-%D9%86%D8%AD%D9%88%D9%87-%D8%A8%D9%84%DB%8C%D8%AA-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798018974.0\nویدیوی اصلی | 124 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798020061.038196,
@@ -191350,11 +191463,7 @@
       "2DF2DE9D099E",
       "1FE08D283B8F"
     ],
-    "receipts": {
-      "3138": "رد شد.",
-      "3147": "رد شد.",
-      "3148": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
