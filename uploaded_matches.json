@@ -1875,12 +1875,28 @@
       "discovery_timestamp": 1798042868.3757918,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798066599.8100164,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 176.543,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-23T16:15:53+00:00",
+        "duration_seconds": 176.543,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -115204,7 +115220,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش جالب سامان فلاح به بازسازی زمان‌بر ورزشگاه آزادی!",
       "priority_summary": false,
@@ -115271,7 +115287,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T23:31:15.339855+00:00",
+    "finished_at": "2026-12-24T03:01:30.048986+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -115302,6 +115318,14 @@
         "quality_or_format_rejected": 617,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 4,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798066561.386577,
@@ -157301,20 +157325,68 @@
         "reviewed_at": 1798067343,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzTFSIDu5Neo43qoVF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c958c0745bd98ce046c5a022b46b3e9d8893c5733cb8a2e960cd9de2486f6943",
+        "reviewed_at": 1798068696,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwqn3s2uoL0kAUl3hZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "67bff00e835ad360782fcd4f1ba5efb19b799e883f4134c5e65e43fd478bcdf0",
+        "reviewed_at": 1798068696,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwBmHkNbUfYzyvJMwN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "376e3096440516b3f8b10fd73cccaab410073d48731821368c1c6087639ce0aa",
+        "reviewed_at": 1798068696,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyE5kVGZfp42pSMT2J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "82c0a3fddc8dcc55f7ba5a5d8eba5cb160bed396d8751aba7446801f04c68faa",
+        "reviewed_at": 1798068697,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzIJMiuZNbETC8P2YB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9e0786ad2ddd449d37c7fa5d69c82625a5a4826f73f752afb4867745b21b468e",
+        "reviewed_at": 1798068697,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyX8zijuaulQcf9HC54AaABAg.Aem6BxSVsnBAemJPglWuuq": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "0d22bbe12fa72bcec65344b4ea0fedf9f3e580d07f4bb0a81e1b9c2b895e5e03",
+        "reviewed_at": 1798068697,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 543,
+      "read": 551,
       "write": 1650,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -157326,14 +157398,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 543,
+      "read_units": 551,
       "write_units": 1650,
       "moderation_write_units": 800
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1VVp6Qk9lbFV5VDBScmVFNUVSWE5OVkdNMVRucEZNVTlFVVROT1ZGazBUMVJGTUUxVGQybFdWMlExV1ROQ1RsRXlUa1ZXUjJSNVlWUkNRMkZzV2pGaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FtTkZNVVJaTUZKVldqTktjRTFGU25GV2JsWnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1RVFYaE5SRmw0VG1wamQwMXFSWE5OVkdNMVRucEJNRTFFUlhkT2FrVXlUbnBCZVUxVGQybFdWMlEwVkVaT2NsRXhVbWxQVldSVlRrVmFkRlV3VW5sVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RWVXlkRVJXUjBrMVVqRlJNRkp0TVZSU1NFcExUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -157400,20 +157472,20 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 15,
-            "conversation.model_criticism_keep": 131,
+            "conversation.model_criticism_keep": 133,
             "conversation.model_reply": 55,
             "conversation.draft_anchor_mismatch": 22,
             "conversation.insufficient_reply_quality": 36,
-            "conversation.model_no_reply_needed": 117,
+            "conversation.model_no_reply_needed": 118,
             "conversation.draft_club_only": 8,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 120,
+            "conversation.model_banter_keep": 122,
             "conversation.model_delete": 34,
             "conversation.moderation_unconfirmed": 13,
             "conversation.review_unconfirmed": 13,
             "conversation.model_uncertain_keep": 10,
             "other.removed": 21,
-            "nested.model_criticism_keep": 8,
+            "nested.model_criticism_keep": 9,
             "nested.model_banter_keep": 11,
             "conversation.ready": 19,
             "conversation.sent": 18,
@@ -199105,7 +199177,7 @@
         "video_id": "8jhYjOIQH5M"
       },
       "footballi:1084344": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "ffe3b5a0393221e1c3f5485975a242af",
         "generation": 1,
@@ -199121,7 +199193,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084351": {
         "status": "published",
@@ -201283,22 +201357,22 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-24",
-      "attempts": 5,
-      "added": 5,
-      "new_added": 4,
+      "attempts": 6,
+      "added": 6,
+      "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 28
+      "classified_attempts": 29
     },
     "weekly": {
       "since": "2026-12-21",
-      "new_added": 10,
+      "new_added": 11,
       "archive_added": 1
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
       "status": "ready",
-      "scanned": 569,
+      "scanned": 570,
       "unclassified": 2,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -201463,7 +201537,7 @@
         {
           "id": "PLc20gneNt7W0",
           "title": "خلاصه بازی‌ها",
-          "related": 9
+          "related": 10
         },
         {
           "id": "PLeTruie5PVSg",
@@ -201472,14 +201546,14 @@
         }
       ],
       "queued": 0,
-      "verified_missing": 0,
+      "verified_missing": 1,
       "missing_examples": [],
-      "added_today": 5,
+      "added_today": 6,
       "archive_added_today": 1,
-      "new_added_today": 4,
+      "new_added_today": 5,
       "weekly": {
         "since": "2026-12-21",
-        "new_added": 10,
+        "new_added": 11,
         "archive_added": 1
       }
     },
@@ -208491,6 +208565,19 @@
         "signature": "32c63c005311b8f42a04c1c910c7c407da3e43154b83a80eaa6cb39e37969c23",
         "checked_day": "2026-12-24",
         "invalid_attempts": 1
+      },
+      "t45i_38pYHQ": {
+        "title": "خلاصه و حواشی دیدار نفت مسجدسلیمان - هوادار از زاویه دوربین فوتبالی",
+        "published_at": "2026-12-23T23:11:03Z",
+        "generation": 4,
+        "signature": "fa9fae1b6069fff248824080e34cfa4bcec871f02abf19f3af836cc24f0a3993",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "نفت مسجدسلیمان"
+          ],
+          "topic": "highlights"
+        }
       }
     },
     "scan": {
@@ -208938,7 +209025,8 @@
         "EwjkpTf5-R4": true,
         "JhNxw89NznA": true,
         "tbt5dx1P_nU": true,
-        "8riIHTGIjMw": true
+        "8riIHTGIjMw": true,
+        "t45i_38pYHQ": true
       },
       "PLeTruie5PVSg": {
         "pegOqCoFyYo": true,
@@ -209030,17 +209118,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "8jhYjOIQH5M": {
-      "source_id": "instagram:DhTdnx2Ttyx",
-      "url": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/982914156_4795878517363202_6728926025285489226_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1ODcxNzk2NjEyMzg1MDkyOTE0ODIzNjU5MjY3OTg5NDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=x7Dc8BwQK24Q7kNvwE2eseW&_nc_oc=AdqrrW_IgW9HsjBSeE4FqkSdtlZGT2lMUoxxDupeZVwrnt_pe9_cxbtZ0qeB7bdv4MY&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=6_c6PMYORkDA9RCOA0gTlg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXlg0bVB0hnuYR2XlcA8XgoQKwuocBR2rsmGxRDBedZpQ&oe=6B3220D9",
-      "sha256": "b4a3ac0510e1636b6d80e5d8254ac56b620cd552122836561445ac091b0c63f4",
-      "created_at": 1798066561.3865721,
-      "checks": 2,
-      "next_check": 1798069883.7921605,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
