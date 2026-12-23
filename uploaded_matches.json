@@ -114403,7 +114403,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T17:40:29.775450+00:00",
+    "finished_at": "2026-12-23T21:11:01.580006+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 5,
     "rejected_by_reason": {},
@@ -114424,6 +114424,24 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 320,
+        "editorial_approval_missing": 18,
+        "quality_or_format_rejected": 614,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 19,
+      "short": 12,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1798042943.715731,
@@ -154718,22 +154736,46 @@
         "reviewed_at": 1798047456,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwS6ToP_OxCu3ioByJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "8adf5a283587b100bbc7dae205cc5e462bdc9b8917a540495b44f248a97e356a",
+        "reviewed_at": 1798047674,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxXXqFsfDdoxQ1WlJR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "53d0c5fa47f7d59747dd80196465462c196d99f5a1f7b7dc9ddfabbf98d8c7a6",
+        "reviewed_at": 1798047674,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzoMDLnHq9xkJhTNT94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6a4e687ff272e1fc9f3a6c8860f95e2f2a3e2a8c139717c4ae2450a9344f4bb9",
+        "reviewed_at": 1798047674,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 305,
+      "read": 313,
       "write": 850,
       "moderation_write": 450
     },
     "last_run": {
-      "discovered": 24,
-      "reviewed": 24,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 20,
-      "replied": 2,
-      "deleted": 2,
+      "reviewed_no_reply": 3,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -154743,14 +154785,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 305,
+      "read_units": 313,
       "write_units": 850,
       "moderation_write_units": 450
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVZYaFBWR3N3VDBSSmVrMXFTWE5OVkdNMVRtcFJlRTVVUlRWUFZGRTBUV3BOZVUxcGQybFdWMlF6VWpBeGNsTXdSbTVUVlRGelZIcGtjMkpwTVdGV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1NGUlhkRXhSVjJSS1ZGZDRVRTR5ZUhWTVZuQlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTkUxVVZUVlBSRTB4VDBSSk5VNTZXWE5OVkdNMVRsUm5lRTVVYXpSTmVsVTBUV3ByTTA1cGQybFdWMlF6Wkd0a01tVkdhekZWUjFaVVdUQm9VR1ZGV2pSaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa01sSXpXalJYVkZaUldsWk9hbE5GT1RSU2JtaHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -154821,10 +154863,10 @@
             "conversation.model_reply": 30,
             "conversation.draft_anchor_mismatch": 10,
             "conversation.insufficient_reply_quality": 21,
-            "conversation.model_no_reply_needed": 56,
+            "conversation.model_no_reply_needed": 58,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 80,
+            "conversation.model_banter_keep": 81,
             "conversation.model_delete": 22,
             "conversation.moderation_unconfirmed": 8,
             "conversation.review_unconfirmed": 8,
@@ -155533,7 +155575,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798042971.1336427
+      "next_media_attempt": 1798049384.058322,
+      "long_review_attempt_at": 1798047704.0583217
     },
     {
       "video_id": 1084336,
@@ -196491,14 +196534,21 @@
         "generation": 1,
         "sha256": "0f209ada9ece927f8c510ca92abe575778280b06391881d55542c1d4974b41e9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری ملوان - استقلال با غلامرضا جباری\nhttps://www.instagram.com/p/DhTE4mItb6o/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798044255.0\nشورت | 154 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری ملوان - استقلال با غلامرضا جباری\nhttps://www.instagram.com/p/DhTE4mItb6o/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798044255.0\nشورت | 154 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3267
       }
     },
     "updated_at": 1798047074.1842725,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "4A837377A8E3",
+      "61F9FE3A8534",
+      "4A9E4847539E",
+      "F1A1509017DF",
+      "FE9A9F4C2EBA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 5
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -198625,7 +198675,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 52
+      "classified_attempts": 53
     },
     "weekly": {
       "since": "2026-12-21",
@@ -198635,9 +198685,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "invalid_classifications",
-      "scanned": 555,
-      "unclassified": 17,
+      "status": "ai_unavailable",
+      "scanned": 556,
+      "unclassified": 18,
       "ambiguous": 88,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -205580,6 +205630,12 @@
         "signature": "b96a775febb5124b92f9a13cde6d6a0cbb058b06f6e85452d5483f52643eb39b",
         "checked_day": "2026-12-23",
         "invalid_attempts": 1
+      },
+      "YHXz4yMbNZ0": {
+        "title": "نشست خبری خلیفه اصل سرمربی استقلال خوزستان پس از تساوی با مس شهربابک",
+        "published_at": "2026-12-23T17:38:46Z",
+        "generation": 4,
+        "signature": "914ecfda533d42d22120308341725fed3f0fb756ae44bddfca47790e047eec85"
       }
     },
     "scan": {
