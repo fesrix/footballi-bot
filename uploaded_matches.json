@@ -1857,12 +1857,37 @@
       "discovery_timestamp": 1798044453.0929222,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798048356.2086892,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هواداران",
+      "fixture_id": "31a220489083d30a",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-24T03:40:31.058385+03:30",
+      "home_team": "نفت مسجدسلیمان",
+      "away_team": "هوادار",
+      "competition": "جام آزادگان",
+      "kickoff_at": "2026-12-23T21:40:31.058385+03:30",
+      "duration_seconds": 373.039,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-23T16:45:08+00:00",
+        "duration_seconds": 373.039,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084339,
@@ -114738,7 +114763,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سامان فلاح: از هواداران ملوان تشکر می‌کنم؛ زمانی که به اعتمادبه‌نفس نیاز داشتم، از من حمایت کردند",
       "priority_summary": false,
@@ -114767,7 +114792,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T18:11:04.532314+00:00",
+    "finished_at": "2026-12-23T21:41:39.627755+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -114798,6 +114823,14 @@
         "quality_or_format_rejected": 615,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 19,
+      "short": 16,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1798048185.367146,
@@ -155261,20 +155294,36 @@
         "reviewed_at": 1798049074,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz6Y5y7K4l60dogEvt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "618ff41c47adca53cd9f04d0d89caeca127a1269e983a4676d857c3230bfcbc7",
+        "reviewed_at": 1798049514,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyUre0CEpAeQ9pjqHB4AaABAg.AelcqppmrdhAelkFjZLGX3": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f92fc0197329f096790ff7cce0512503c574291e82dca336968e9663050989fc",
+        "reviewed_at": 1798049514,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 335,
+      "read": 343,
       "write": 1000,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 9,
-      "reviewed": 9,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 9,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -155286,14 +155335,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 335,
+      "read_units": 343,
       "write_units": 1000,
       "moderation_write_units": 500
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU1NlRYcE9hbU13VFhwQk5FMTZRWE5OVkdNMVRucHJNMDE2VFRKT2VsRjZUVVJuZWsxRGQybFdWMlEwVTBoR1NXVnRNV2hYVnpsdVpHa3hhVlJGU25kalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NXTlZhRFppVjBaYVlqSmtNa3hYU2sxUmJrSjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVdURk9SRmw0VDFSWk5VMVVZM05OVkdNMVRucGpORTVxVlRCT2FrVTFUbXByZUU1NWQybFdWMlEwV1c1R1VHVnBNWGROZWxGNlVsaE5lV0pZVWsxT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FXTlZPVFpNV0VGNlRrUk9SbU42U25Sa1JYY3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -155367,14 +155416,14 @@
             "conversation.model_no_reply_needed": 60,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 83,
+            "conversation.model_banter_keep": 84,
             "conversation.model_delete": 26,
             "conversation.moderation_unconfirmed": 11,
             "conversation.review_unconfirmed": 11,
             "conversation.model_uncertain_keep": 7,
             "other.removed": 15,
             "nested.model_criticism_keep": 6,
-            "nested.model_banter_keep": 6,
+            "nested.model_banter_keep": 7,
             "conversation.ready": 11,
             "conversation.sent": 11,
             "nested.model_delete": 1,
@@ -196954,7 +197003,7 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1084354": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2d8c49e84867204648ff4329acd1684f",
         "generation": 1,
@@ -196970,7 +197019,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084368": {
         "status": "waiting",
@@ -206657,15 +206708,6 @@
       "created_at": 1798048185.3671415,
       "checks": 1,
       "next_check": 1798050241.8973048
-    },
-    "cpQ4zcLfync": {
-      "source_id": "instagram:DhS_4vptlVD",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/972856273_1879640096268332_3769441188843070925_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1ODU4NzE5MDYwMDgxNTkzOTE1NzQ3ODQ1NzEwNzU1MDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=UWE5jrCWZ-MQ7kNvwHZu4zl&_nc_oc=Adr5uwxP-Io0aXCR8-41PQ17R7m42LcCi-GkvYFT4eCZI44RqvnauXbuV65-JeGGN2HVb_PmZHT1Ys4ACSlpdk8L&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=f6lgYYSoNETsV34p4KKc1Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUE4hp5JbXEZW0f00zWZo5aek4PtEHX-aJWTjnIG7roYQ&oe=6B31C7FE",
-      "sha256": "f8114723aab3d0000ec6e0a1fe90216bc1e6af4508670f5a6b47ff7eb9a17166",
-      "created_at": 1798048192.8597596,
-      "checks": 1,
-      "next_check": 1798050693.6726024,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
