@@ -1861,12 +1861,28 @@
       "discovery_timestamp": 1798048916.480489,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798049078.4401824,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 413.713,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-23T17:49:40+00:00",
+        "duration_seconds": 413.713,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -114713,7 +114729,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "کارشناسی داوری ملوان - استقلال با غلامرضا جباری",
       "priority_summary": false,
@@ -114855,7 +114871,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T18:31:40.970042+00:00",
+    "finished_at": "2026-12-23T22:02:20.473314+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -114886,6 +114902,14 @@
         "quality_or_format_rejected": 615,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 20,
+      "short": 16,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798048185.367146,
@@ -155421,12 +155445,68 @@
         "reviewed_at": 1798049889,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugxq6qoN7emmPv7APwF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "50b62f44fdc0463cfdb7b45628b2b004a41b3819ed791991da3ca527ddfe5f74",
+        "reviewed_at": 1798050752,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyCyYbYBNo_UZuEvyx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "5b597813019537d0754e90fe3aad3cdb223e41f3c3600814df74d4f262d066cc",
+        "reviewed_at": 1798050752,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyKZ_Q6aP2TScNH2ZR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d36b6c3fe2cba77c538d1169fdc5b6907ee211c881326c3afa8557d0dafd56ef",
+        "reviewed_at": 1798050752,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz9h5TlN4uBB0U55X54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d8c7b3398b054be5f0e2b42502fb5e83a065956fba00bc15a2fb5e3e962194b4",
+        "reviewed_at": 1798050752,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx7POpejju6YrobUnp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bcc2b0c3507a41b1227867979737508cc53c4e8255f65995a57672006edd5e32",
+        "reviewed_at": 1798050753,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxMXYwdYtX5U7uZMTR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "52446d7e53e85d9c90055dda0116d6d47356aabb0dd8f6fff6ae379fda5388b5",
+        "reviewed_at": 1798050753,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzDWFc6NM4Twp9ojI94AaABAg.AeZ9-PAFi9oAeliSrd2ETn": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "8d6b1045037ea327df6264d1436d56fe87570e53867e1d6208792f5aedabab47",
+        "reviewed_at": 1798050753,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 353,
+      "read": 361,
       "write": 1100,
       "moderation_write": 600
     },
@@ -155434,9 +155514,9 @@
       "discovered": 7,
       "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 7,
       "replied": 0,
-      "deleted": 2,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -155446,14 +155526,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 353,
+      "read_units": 361,
       "write_units": 1100,
       "moderation_write_units": 600
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1Nlp6Sk9hbXN6VFZSQmVFNTZVWE5OVkdNMVRucFpNMDlFV1RKUFZHTjRUVVJGTTA1RGQybFdWMlEwVkVoU2FGRnJXblZUUlRGMFVtcHNWbHBZV25GV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RXUkhSa05TYlRWSlZGY3hSMDlXVm14a2JYQlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVUxcVdUTk5WRWw0VG1wWmQwOVVUWE5OVkdNMVRucFZlVTVxWTNoTmFrVXlUbXBCTlUxNWQybFdWMlExV1cxT2MxUlRNVFprYTFwUFRVWTVTbU5HV21aYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FWa3llRTVNV0hBeVVtczBkMWd3YkhkV2JEbHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -155520,11 +155600,11 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 12,
-            "conversation.model_criticism_keep": 80,
-            "conversation.model_reply": 34,
-            "conversation.draft_anchor_mismatch": 12,
-            "conversation.insufficient_reply_quality": 23,
-            "conversation.model_no_reply_needed": 63,
+            "conversation.model_criticism_keep": 83,
+            "conversation.model_reply": 35,
+            "conversation.draft_anchor_mismatch": 13,
+            "conversation.insufficient_reply_quality": 24,
+            "conversation.model_no_reply_needed": 65,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
             "conversation.model_banter_keep": 85,
@@ -155541,7 +155621,7 @@
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
             "conversation.draft_fact": 1,
-            "nested.model_uncertain_keep": 3,
+            "nested.model_uncertain_keep": 4,
             "conversation.draft_risk": 2,
             "result.model_criticism_keep": 1,
             "conversation.invalid_or_missing": 4
@@ -197137,7 +197217,7 @@
         "video_id": "qofZA8qMjok"
       },
       "footballi:1084368": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "6062a867d16276e3ecea811f99d376f3",
         "generation": 1,
@@ -197153,7 +197233,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798049819.4831657,
@@ -199291,7 +199373,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 60
+      "classified_attempts": 61
     },
     "weekly": {
       "since": "2026-12-21",
@@ -199301,9 +199383,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "ready",
-      "scanned": 562,
-      "unclassified": 19,
+      "status": "invalid_classifications",
+      "scanned": 563,
+      "unclassified": 20,
       "ambiguous": 88,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -206323,6 +206405,14 @@
           ],
           "topic": "other"
         }
+      },
+      "70yFmuZkdcA": {
+        "title": "نشست خبری سرآسیایی مربی ذوب آهن قبل از بازی با خیبر",
+        "published_at": "2026-12-23T18:25:44Z",
+        "generation": 4,
+        "signature": "f652b5f5bb029787214e4fb6b71d5de819f8342a857064f25a981d319f6fa2c3",
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -206824,17 +206914,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "XbvX3JtXpjY": {
-      "source_id": "instagram:DhTE4mItb6o",
-      "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/982574818_1899554588129597_9206976488904904743_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODYwOTE3MDYxNjAwODM2MDExNzkzMTQ1NDExNDI3NzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=f6MRTA1DVWwQ7kNvwFEhGmx&_nc_oc=AdocD_BNTxJWSiVPVSD5m-O36pReWs5IGr6RYpKxugRY_Fn7wrgaxufebYPVMeaOT_sWRe5jCPPyMlz2Z0CS-dS3&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=QUpolOUm6yYq5fe71z_pLg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUp7aDkupn9Plepof2aTBv0gnlfjclNcog5YW-13RQocg&oe=6B31D0EA",
-      "sha256": "0f209ada9ece927f8c510ca92abe575778280b06391881d55542c1d4974b41e9",
-      "created_at": 1798048185.3671415,
-      "checks": 2,
-      "next_check": 1798051933.7547212,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
