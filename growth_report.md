@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-21 → 2026-12-19
 - Tracked videos: 578
-- Queue size: 4
-- Uploads today: 7
+- Queue size: 3
+- Uploads today: 8
 
 ## This run at a glance
 
@@ -14,14 +14,14 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 0 new website candidates and 2 new Instagram candidates.
+- Published 1 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 15 videos: Waiting for editorial approval.
+- Sent 2 Telegram review cards.
+- Telegram review, 16 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 564 videos: The file did not pass the video quality or format checks.
-- Telegram review, 306 videos: Declined during Telegram review.
+- Telegram review, 307 videos: Declined during Telegram review.
 
 ### Comments
 - Found 0 new comments; reviewed 0.
@@ -32,8 +32,8 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 211 | 1703203 | 752628.0 | 1781 |
-| VIDEO | 327 | 327960 | 567092.0 | 620 |
+| SHORTS | 211 | 1703060 | 752617.0 | 1782 |
+| VIDEO | 327 | 327945 | 567083.0 | 620 |
 | SUMMARY | 19 | 44448 | 159376.0 | 85 |
 | POSHTE_KHAT | 12 | 5012 | 12001.0 | 12 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -42,6 +42,12 @@
 
 ## Uploads today
 - Regular long videos: 4; Shorts: 3; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open KLI83GKGhAQ in Studio](https://studio.youtube.com/video/KLI83GKGhAQ/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 9
@@ -53,6 +59,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 215 mature samples, preferred Tehran times: 16:30
 - short: 151 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 03:44 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-23
