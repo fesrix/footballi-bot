@@ -113802,7 +113802,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T15:43:22.600875+00:00",
+    "finished_at": "2026-12-23T19:16:35.362359+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 6,
     "rejected_by_reason": {},
@@ -113825,6 +113825,24 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 7,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 318,
+        "editorial_approval_missing": 20,
+        "quality_or_format_rejected": 608,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1798030915.801123,
@@ -114042,7 +114060,44 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "Ugw_JmyOlH64_4pQ91N4AaABAg": {
+        "parent": "Ugw_JmyOlH64_4pQ91N4AaABAg",
+        "video": "EVYvPoICqeo",
+        "hash": "87b44d8006fb6aff7c41eb19c1851446bee9bbb395e3185b015017d5556f9c29",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798042023.1227083
+      },
+      "UgyH-IbjiDHvQEJOtlh4AaABAg": {
+        "parent": "UgyH-IbjiDHvQEJOtlh4AaABAg",
+        "video": "EVYvPoICqeo",
+        "hash": "e08a2b4b9626de579e776d3221f2d8ce5708e1285fc31faf7665f3943398dbb7",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798042023.1227682
+      },
+      "UgwibccDi7iN1w4tfod4AaABAg": {
+        "parent": "UgwibccDi7iN1w4tfod4AaABAg",
+        "video": "btZR210Afh0",
+        "hash": "70b3f92b9f3f069be407c310d5d013175fdf6e929667e6678298db7a0e4ec392",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798042023.1229432
+      },
+      "UgxJrZQUf8KWJFXKckN4AaABAg": {
+        "parent": "UgxJrZQUf8KWJFXKckN4AaABAg",
+        "video": "qEqcYE_4Ymo",
+        "hash": "b6cda6b020510599b53493db94282e31a3918797b9da7ff25f9e3c1393bfa799",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798042023.122994
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -153615,34 +153670,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 221,
+      "read": 229,
       "write": 450,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 4,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 4,
+      "ai_retries": 4,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 4,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 221,
+      "read_units": 229,
       "write_units": 450,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1RVl6Qk9hbFV3VFVScmVFNXFZM05OVkdNMVRucFpNRTU2VVRKT1ZGRjNUMVJGTWs1NWQybFdWMlEwV1dwUk1WVllhRFpSTUZKNlRsZE9ZVXhYUlRWbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FVNUVWbEpsU0hCRVVraE5NVmt4YjNSWlZHdzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTUUxRVNYZE5SRlV6VGtSRk5FNVVTWE5OVkdNMVRucFJkMDFxUVhkT1ZHTXdUVlJuTVUxcGQybFdWMlEyV1ZWM05WbFZWbHBWTUZFMVV6TmFlRTVZU2xGYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2FGUkViR2hTVm14VVVrUnNUR1J1UlRGamJFSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -153732,7 +153789,8 @@
             "conversation.draft_fact": 1,
             "nested.model_uncertain_keep": 2,
             "conversation.draft_risk": 1,
-            "result.model_criticism_keep": 1
+            "result.model_criticism_keep": 1,
+            "conversation.invalid_or_missing": 4
           }
         }
       }
@@ -154030,7 +154088,9 @@
       "discovery_timestamp": 1798040602.1478395,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084326,
@@ -154658,7 +154718,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798037552.197359
+      "next_media_attempt": 1798042512.98144,
+      "long_review_attempt_at": 1798040832.9814396
     },
     {
       "video_id": 1084289,
@@ -194959,14 +195020,23 @@
         "generation": 1,
         "sha256": "0e275c0788b9c488da8bc24cbd4d829f80409af1a2a6425333c8159326069152",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nقدردانی سهراب از ابوالفضل زمانی!\nhttps://www.instagram.com/p/DhS4dK4NuRj/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798037510.0\nشورت | 44 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nقدردانی سهراب از ابوالفضل زمانی!\nhttps://www.instagram.com/p/DhS4dK4NuRj/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798037510.0\nشورت | 44 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3222
       }
     },
     "updated_at": 1798038576.70386,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "603EEE197B0C",
+      "87C74C1FC227",
+      "9D864C25DFAF",
+      "E00D9B514943",
+      "3C4A39498FAE",
+      "0BAB4367BF67",
+      "929A0AAC6042"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 7
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -197087,7 +197157,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 42
+      "classified_attempts": 43
     },
     "weekly": {
       "since": "2026-12-21",
@@ -197098,8 +197168,8 @@
       "mode": "auto",
       "date": "2026-12-23",
       "status": "invalid_classifications",
-      "scanned": 545,
-      "unclassified": 10,
+      "scanned": 546,
+      "unclassified": 11,
       "ambiguous": 88,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -203949,6 +204019,14 @@
         "published_at": "2026-12-23T15:15:21Z",
         "generation": 4,
         "signature": "5c9806ee31351dc75920c070a476b60b59b134b05ad74c5ceda48eeef7a02ecb",
+        "checked_day": "2026-12-23",
+        "invalid_attempts": 1
+      },
+      "jsUMvd6l-vI": {
+        "title": "نشست خبری فدای سرمربی نیروی زمینی بعد از بازی با پالایش بندرعباس",
+        "published_at": "2026-12-23T15:35:23Z",
+        "generation": 4,
+        "signature": "b9f83bdb4767c575b33e6746f7b981813c3bb51c9b12718ab50903275ea21f10",
         "checked_day": "2026-12-23",
         "invalid_attempts": 1
       }
