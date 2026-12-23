@@ -1615,7 +1615,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 413,
+      "attempt_count": 414,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1686,7 +1686,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 288,
+      "attempt_count": 289,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1741,7 +1741,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 37,
+      "attempt_count": 38,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1787,7 +1787,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797981169.5958095,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -109721,13 +109721,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T03:16:49.833972+03:30",
+    "finished_at": "2026-12-23T03:32:27.999380+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -109746,11 +109744,11 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 304,
-        "editorial_approval_missing": 17,
+        "telegram_rejected": 306,
+        "editorial_approval_missing": 15,
         "quality_or_format_rejected": 564,
         "missing_audio": 7
       }
@@ -147641,16 +147639,16 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 341,
+      "read": 347,
       "write": 300,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 1,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -147661,14 +147659,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 341,
+      "read_units": 347,
       "write_units": 300,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1VVFYbE5hbEY1VGxSTk5VOUVaM05OVkdNMVRtcFJNVTFFU1hsT1JFa3hUWHByTkU5RGQybFdWMlEwWkd4V1ZWRlhaRkZVYlVvMFZHcE9iRlZyY0RaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb01sWldVa0phTVVKUFdXNW9UMDB5VmxOVGJuQkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU5VVRUTk9WRVY1VDFSamVrOVVTWE5OVkdNMVRsUnJOVTE2WXpGTlZFazFUbnBOTlUxcGQybFdWMlExVXpCa2NXTXlXbXBhUm1jelZGVnJlV0ZGWkhGUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RGSXljSHBhYlU1clYwUmtUbE5VU205U01uQkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147850,7 +147848,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147861,7 +147859,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147872,7 +147870,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147883,7 +147881,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147894,7 +147892,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147905,7 +147903,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147916,7 +147914,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147927,7 +147925,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       },
       {
@@ -147938,11 +147936,11 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+        "fetched_at": "2026-12-23T03:31:41.942685+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T03:14:35.915078+03:30",
+    "fetched_at": "2026-12-23T03:31:41.942685+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -148259,7 +148257,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797973468.842311
+      "next_media_attempt": 1797985834.8435056,
+      "long_review_attempt_at": 1797984154.8435051
     },
     {
       "video_id": 1084133,
@@ -148286,7 +148285,7 @@
       "discovery_timestamp": 1797969686.9651427,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "long_review_attempt_at": 1797983224.8197463
     },
@@ -148315,7 +148314,7 @@
       "discovery_timestamp": 1797967886.513452,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "long_review_attempt_at": 1797982365.2103388
     },
@@ -186484,8 +186483,7 @@
         "card": "پیشنهاد انتشار\nهمه گلهای فرمین لوپز در سال 2026\nhttps://footballi.net/video/1084132/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D9%85%DB%8C%D9%86-%D9%84%D9%88%D9%BE%D8%B2-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797967203.0\nویدیوی اصلی | 841 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3076,
         "decided_at": "2026-12-23T00:01:36.199113+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1084133": {
         "status": "rejected",
@@ -186497,22 +186495,14 @@
         "card": "پیشنهاد انتشار\nبه‌ یادماندنی‌ ترین بازی‌ های برفی در تاریخ بوندسلیگا\nhttps://footballi.net/video/1084133/%D8%A8%D9%87-%DB%8C%D8%A7%D8%AF%D9%85%D8%A7%D9%86%D8%AF%D9%86%DB%8C-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%81%DB%8C-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%A8%D9%88%D9%86%D8%AF%D8%B3%D9%84%DB%8C%DA%AF%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797968714.0\nویدیوی اصلی | 601 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3080,
         "decided_at": "2026-12-23T00:01:36.199004+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797984096.1991258,
-    "keyboard_codes": [
-      "E7855E2C42E6",
-      "7F25EBECA89B"
-    ],
-    "receipts": {
-      "3082": "رد شد.",
-      "3083": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
