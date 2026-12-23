@@ -109854,7 +109854,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "بیرانوند: شجاع باید غرورش را زیر پا بگذارد و سکوت کند!",
       "priority_summary": false,
@@ -109883,7 +109883,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T01:31:30.569670+00:00",
+    "finished_at": "2026-12-23T05:01:44.413616+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109914,6 +109914,14 @@
         "quality_or_format_rejected": 564,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 5,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797984962.596702,
@@ -147828,20 +147836,28 @@
         "reviewed_at": 1797987718,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxpbYGv1h-R_zk0zLx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "96ef2393baef8f69ba45f18dba23d6c531ef6aec5676cc52e900c693e0cd1ee4",
+        "reviewed_at": 1797989512,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 377,
+      "read": 385,
       "write": 300,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -147853,14 +147869,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 377,
+      "read_units": 385,
       "write_units": 300,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVUxNmF6Uk9WRkV3VGxSUmVFMTZWWE5OVkdNMVRucFZlazlVWnpGT1JGRXhUa1JGZWs1VGQybFdWMlEyWTBWV1ZWRnJSVEZrTWpnd1RVaFdXbGRyYkRaaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2QxSldVa05SVkZZellucFJkMlJXYkdGVFdIQnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVUxRVVUQk9SR3N3VDFSbmVFNXFZM05OVkdNMVRucEpkMDVFVVRCUFZGRTFUMFJGTWs1NWQybFdWMlF6V1d4YVdsVkVSbk5UVkVJMFdrWkNVMkY2UWpaWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2FWWnNiRkZOVjNoS1RVaG9hMVZHU25KTlNIQmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147928,10 +147944,11 @@
           "2026-12-23": {
             "nested.model_no_reply_needed": 1,
             "conversation.model_criticism_keep": 2,
-            "conversation.model_reply": 1,
+            "conversation.model_reply": 2,
             "conversation.draft_anchor_mismatch": 1,
-            "conversation.insufficient_reply_quality": 1,
-            "conversation.model_no_reply_needed": 1
+            "conversation.insufficient_reply_quality": 2,
+            "conversation.model_no_reply_needed": 1,
+            "conversation.draft_club_only": 1
           }
         }
       }
@@ -148175,7 +148192,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797983549.2610288
+      "next_media_attempt": 1797991196.4470084,
+      "long_review_attempt_at": 1797989516.4470077
     },
     {
       "video_id": 1084165,
@@ -196105,17 +196123,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "McwUXYC6yQs": {
-      "source_id": "instagram:DhRH9B_tUoa",
-      "url": "https://scontent-mia3-3.cdninstagram.com/v/t51.71878-15/958295820_2389462365182477_2087250404760460974_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODA1OTcxOTU5Mzc3MzU5NDQzNDE0NDc3MzI4MTQwMDM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=-5dvviEQGH4Q7kNvwHS1Bxm&_nc_oc=Adpfq56kYw98Ul9M1laqYCJqXle50R5hxY4lKvEln-jBeec1qBVVK_tM6ovaMM3iBw8&_nc_zt=23&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_gid=UpDNhUUcBXQSTea-p2DomA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXbhxcpj_uBvhbMh74jZds5aikF_OjsrMFHGX5Zq8YlnA&oe=6B30D49F",
-      "sha256": "af1c0af798374e35ba9e6bf2197105295e89383380ceafd2eebf1d9756af0ad6",
-      "created_at": 1797984962.5966976,
-      "checks": 3,
-      "next_check": 1797990699.6655316,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
