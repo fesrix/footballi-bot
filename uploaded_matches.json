@@ -114034,7 +114034,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سهراب: زمین برای هردو تیم بد بود؛",
       "priority_summary": false,
@@ -114100,7 +114100,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T16:33:22.553082+00:00",
+    "finished_at": "2026-12-23T20:03:34.775303+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -114131,6 +114131,14 @@
         "quality_or_format_rejected": 611,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 14,
+      "short": 12,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1798042943.715731,
@@ -154064,20 +154072,36 @@
         "reviewed_at": 1798043114,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz685jLsI-1jQcJCSJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "bce186021693fca3292cfea9d8ecc24b76e3de4ba380ef20fa0c02f7c61ac685",
+        "reviewed_at": 1798043625,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxtCO3dEYDNA1ZScYJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8ba76a9cbfc960b6b4404eee27469ed42458c53de3bc7fccd8b922e6f5b93248",
+        "reviewed_at": 1798043625,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 249,
+      "read": 257,
       "write": 500,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 11,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 11,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -154089,14 +154113,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 249,
+      "read_units": 257,
       "write_units": 500,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5RVNYaE9lbGt3VFVSamVrNTZWWE5OVkdNMVRucEJORTFxUlROT2FsRjNUbnBOTTA1VGQybFdWMlF6V0hwQ1NreFZOWFZPYmxaQ1lWWmFRbVZFVmt4VmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1prMUZhM1JVYlRReVpGVkdjRlpyUmpST1ZYUlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVp6Qk5hbWQ1VFhwUk1rNXFVWE5OVkdNMVRtcHJNRTlFVVhsUFJFbDZUa1JaTWs1RGQybFdWMlF6VTJ4TmVWTlZVbHBWVjBwd1ZFVlNVVTF1U210VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MxVjZTa3BTUm14U1dXMXNUVkpHUVhsamJWSlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -154163,11 +154187,11 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 12,
-            "conversation.model_criticism_keep": 66,
+            "conversation.model_criticism_keep": 67,
             "conversation.model_reply": 23,
             "conversation.draft_anchor_mismatch": 7,
             "conversation.insufficient_reply_quality": 17,
-            "conversation.model_no_reply_needed": 40,
+            "conversation.model_no_reply_needed": 41,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
             "conversation.model_banter_keep": 73,
@@ -154754,7 +154778,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798039917.4787016
+      "next_media_attempt": 1798045309.2301283,
+      "long_review_attempt_at": 1798043629.2301278
     },
     {
       "video_id": 1084316,
@@ -197535,7 +197560,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 551,
       "unclassified": 13,
       "ambiguous": 88,
@@ -204957,15 +204982,6 @@
       "created_at": 1798042928.825127,
       "checks": 1,
       "next_check": 1798044284.6202629
-    },
-    "g2XvCqa8R44": {
-      "source_id": "instagram:DhS962-NgtE",
-      "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/958781334_2588489461640639_5786825392063525948_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODU3ODUzOTgwNjg1Mzk1NjExNTc4MzM0ODM3MTcyNzA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=fZ5PxXy8wAMQ7kNvwH5cajz&_nc_oc=AdrfMBgbPl3ZZVBX9iNGIuXCi4zBTepvzWxiesKBjz8_Ry7Y0pw24cMmLe1Cl8OaajOzbPTlxlO16uDTvJZMGrQi&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=B5d4qfVzPi9XOO8zyQ3hjg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUNv7BJ9iXHQONe9ybxQpHfVSddN51k9L7PwheYCyJJgw&oe=6B31B7E8",
-      "sha256": "071dd974677ad6b73995146b942d6afbd1553315c89e2f62b28f40e761eb8d7a",
-      "created_at": 1798042937.607182,
-      "checks": 1,
-      "next_check": 1798044808.6136339,
-      "sending": true
     },
     "39ZSjvPYi8U": {
       "source_id": "instagram:DhS6IWhtpVh",
