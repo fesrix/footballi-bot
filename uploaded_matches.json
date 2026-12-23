@@ -109817,7 +109817,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "حرف آخر بیرو برای پوشیدن پیراهن استقلال؛",
       "priority_summary": false,
@@ -109883,7 +109883,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T01:01:38.099474+00:00",
+    "finished_at": "2026-12-23T04:31:51.991732+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -109914,6 +109914,14 @@
         "quality_or_format_rejected": 564,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 5,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797984962.596702,
@@ -147804,20 +147812,44 @@
         "reviewed_at": 1797985898,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzPbEvH1ULgKYVvdCN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "4094ea50b36aff5e7e0ecbd530bdd8ffc64581c8922364f68a57b6fc80d7348a",
+        "reviewed_at": 1797987718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzSUxGTngM01DORHFl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "1baf50341211946d1c606e45183269b58eb7a12b9137d0aeedf3f3a1f053ce41",
+        "reviewed_at": 1797987718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxZ-rqGfO4XVIXqmsN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "221a40aa7f1ebb73c2cdb99bc0b3a4549ff813b74a4c3802defdf9260e4b87d1",
+        "reviewed_at": 1797987718,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 369,
+      "read": 377,
       "write": 300,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -147829,14 +147861,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 369,
+      "read_units": 377,
       "write_units": 300,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs5RVRUSk9SRkY2VFVSRmVrMUVXWE5OVkdNMVRucFpORTE2V1RCT1JFMTNUVlJOZDA1cGQybFdWMlF6VGxWc2VscFVWbEJPVjNCSlZVZE9hR1J0TVZsYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOak1WTllUbXhPVlRneFlXdG9VVmt5UmpKaVZtaHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVUxNmF6Uk9WRkV3VGxSUmVFMTZWWE5OVkdNMVRucFZlazlVWnpGT1JGRXhUa1JGZWs1VGQybFdWMlEyWTBWV1ZWRnJSVEZrTWpnd1RVaFdXbGRyYkRaaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2QxSldVa05SVkZZellucFJkMlJXYkdGVFdIQnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147903,7 +147935,11 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 1,
-            "conversation.model_criticism_keep": 1
+            "conversation.model_criticism_keep": 2,
+            "conversation.model_reply": 1,
+            "conversation.draft_anchor_mismatch": 1,
+            "conversation.insufficient_reply_quality": 1,
+            "conversation.model_no_reply_needed": 1
           }
         }
       }
@@ -148176,7 +148212,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1797980544.6492383
+      "next_media_attempt": 1797989403.0108757,
+      "long_review_attempt_at": 1797987723.0108752
     },
     {
       "video_id": 1084161,
@@ -196067,15 +196104,6 @@
     }
   },
   "instagram_cover_pending": {
-    "22Zj4EEGhbc": {
-      "source_id": "instagram:DhRGOn7taYM",
-      "url": "https://scontent-msp1-1.cdninstagram.com/v/t51.71878-15/958233006_4775861089360074_3534366971019093437_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODA1MjEzMjQ2Njk1OTg4NDE4MDIwOTk0NTE0NzkxNjE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=3UeEkDit3JwQ7kNvwHAn_UB&_nc_oc=AdrLloBfNNOX8iwOkYFNVYpugfuhc4aTn_xYG2XTdaWhYiv6jiXnMHfpb-P6UIzdLw8&_nc_zt=23&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_gid=QTjWBU33SR9kAnxI8pcu1w&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVdLQHPfUiS6eDtNbzxfxIKvFQ-bjncQILr_a2V5LAywg&oe=6B30F607",
-      "sha256": "f8df2d212801afb5321b2b889a53585aea3312250f00c5e0c7337d8ac31f66d6",
-      "created_at": 1797984956.6719785,
-      "checks": 2,
-      "next_check": 1797988905.083341,
-      "sending": true
-    },
     "McwUXYC6yQs": {
       "source_id": "instagram:DhRH9B_tUoa",
       "url": "https://scontent-mia3-3.cdninstagram.com/v/t51.71878-15/958295820_2389462365182477_2087250404760460974_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODA1OTcxOTU5Mzc3MzU5NDQzNDE0NDc3MzI4MTQwMDM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=-5dvviEQGH4Q7kNvwHS1Bxm&_nc_oc=Adpfq56kYw98Ul9M1laqYCJqXle50R5hxY4lKvEln-jBeec1qBVVK_tM6ovaMM3iBw8&_nc_zt=23&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_gid=UpDNhUUcBXQSTea-p2DomA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXbhxcpj_uBvhbMh74jZds5aikF_OjsrMFHGX5Zq8YlnA&oe=6B30D49F",
