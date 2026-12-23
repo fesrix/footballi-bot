@@ -2992,6 +2992,22 @@ def long_review_candidate(item, state, *, first_attempt=False):
             and not originals.review_prohibited(item))
 
 
+def long_review_order(item, now):
+    """Prefer time-sensitive first attempts without repeatedly jumping the retry queue."""
+    stamp = _fresh_item_timestamp(item)
+    age = now - stamp.timestamp() if stamp else float("inf")
+    attempted = item.get("long_review_attempt_at") or 0
+    due_at = item.get("next_media_attempt") or 0
+    priority = 2
+    if not attempted and 0 <= age <= 4 * 3600:
+        title = normalize_persian(item.get("title") or item.get("source_title") or "")
+        if originals.source_press_conference(item) or "نشست خبری" in title:
+            priority = 0
+        elif item.get("slow_review_transfer") is True:
+            priority = 1
+    return (priority, attempted, due_at)
+
+
 def process_long_review(state, transfer_deadline):
     """Spend the otherwise idle transfer slot on at most one due, unapproved source."""
     if not originals.originals_only() or telegram.preview_only():
@@ -3005,8 +3021,8 @@ def process_long_review(state, transfer_deadline):
     due = (c for c in state.get("originals_waiting", [])
            if float(c.get("next_media_attempt") or 0) <= time.time()
            and telegram.source_id(c) not in used and long_review_candidate(c, state))
-    item = min(due, key=lambda c: (c.get("long_review_attempt_at", 0), c.get("next_media_attempt", 0)),
-               default=None)
+    ordering_now = time.time()
+    item = min(due, key=lambda c: long_review_order(c, ordering_now), default=None)
     if not item or transfer_deadline - time.monotonic() < 150:
         return
     key = telegram.source_id(item)
