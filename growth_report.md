@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-22 → 2026-12-20
 - Tracked videos: 597
 - Queue size: 3
-- Uploads today: 26
+- Uploads today: 31
 
 ## This run at a glance
 
@@ -14,20 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 6 new website candidates and 0 new Instagram candidates.
+- Published 5 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 20 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 14 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 609 videos: The file did not pass the video quality or format checks.
-- Telegram review, 318 videos: Declined during Telegram review.
+- Telegram review, 611 videos: The file did not pass the video quality or format checks.
+- Telegram review, 320 videos: Declined during Telegram review.
 - Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 7 new comments; reviewed 7.
-- Sent 1 replies, removed 0 comments, and kept 6 without a reply.
-- 4 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 7 new comments; reviewed 11.
+- Sent 0 replies, removed 0 comments, and kept 11 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -42,7 +42,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 13; Shorts: 8; priority uploads: 5.
+- Regular long videos: 14; Shorts: 12; priority uploads: 5.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open BnSvgCJ1chA in Studio](https://studio.youtube.com/video/BnSvgCJ1chA/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 9
@@ -54,11 +60,12 @@
 - Candidates with an Analytics adjustment: 0
 - main: 238 mature samples, preferred Tehran times: 16:30
 - short: 169 mature samples, preferred Tehran times: 11:30, 18:00
+- Published at 19:52 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-23
-- Public uploads indexed: 546 | Awaiting classification: 11 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 19
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-23
+- Public uploads indexed: 551 | Awaiting classification: 13 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 23
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 0 archive, 6 new
 - Archive demand check: deferred (HttpError)
@@ -68,7 +75,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 11 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 12 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 27 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 7 related videos
