@@ -113298,7 +113298,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T11:56:25.910259+00:00",
+    "finished_at": "2026-12-23T15:27:09.809975+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -113319,6 +113319,24 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 317,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 586,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 10,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798018303.933803,
@@ -152679,20 +152697,36 @@
         "reviewed_at": 1798026424,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwLIclqSq5oPrBgRmF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "6ac19ac25fcf164ac2b09434efd6689efb34f624e53b8f3745e4d1529b4f7634",
+        "reviewed_at": 1798027039,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxi-qTmxqkXXLU53l54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bb96277472f657f83103a4b6926ecaa57a5e029194d6f86b4a26384f53950c85",
+        "reviewed_at": 1798027039,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 102,
+      "read": 110,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -152704,14 +152738,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 102,
+      "read_units": 110,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA1cVNYZE5SRmw0VFVSck0wMUVTWE5OVkdNMVRucGpNazFxUVhkT2FrVjNUMVJqZDAxcGQybFdWMlExV1ROb1VsZFhVbTFVTWpBd1dUSlNRbU5yTUROVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FtVkdSbHBhUjFwUVlsUlNhbHBGUm5sVVZHUlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWsxNlRUUlBSRkV3VFhwUk5FMUVaM05OVkdNMVRucFplazE2WnpST1JGRjZUa1JuZDA5RGQybFdWMlEyWWtkMGJWTlZXa1ZSZWxVMFVWZFdhRk13U21sU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2MyRXlXa3BTYTFKRVRsUm9RbHBYUmt4UmJVcEhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -152778,10 +152812,10 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 9,
-            "conversation.model_criticism_keep": 54,
-            "conversation.model_reply": 14,
-            "conversation.draft_anchor_mismatch": 3,
-            "conversation.insufficient_reply_quality": 12,
+            "conversation.model_criticism_keep": 55,
+            "conversation.model_reply": 15,
+            "conversation.draft_anchor_mismatch": 4,
+            "conversation.insufficient_reply_quality": 13,
             "conversation.model_no_reply_needed": 23,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
@@ -153063,7 +153097,9 @@
       "discovery_timestamp": 1798026985.7238607,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084245,
@@ -153090,7 +153126,9 @@
       "discovery_timestamp": 1798026985.9102256,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -153343,7 +153381,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798026912.2794313
+      "next_media_attempt": 1798028723.548809,
+      "long_review_attempt_at": 1798027043.5488083
     },
     {
       "video_id": 1084228,
@@ -192774,16 +192813,18 @@
         "generation": 1,
         "sha256": "8a389a41bb3ffc1e34cb4d7bc9d030f5c954834acf44616cee235f24495d586a",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nآنالیز جالب مادربزرگ ملوانی از وضعیت تیم و حضور قطبی پس از جدایی مازیار زارع\nhttps://www.instagram.com/p/DhSimt7Nqe1/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798026000.0\nشورت | 164 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآنالیز جالب مادربزرگ ملوانی از وضعیت تیم و حضور قطبی پس از جدایی مازیار زارع\nhttps://www.instagram.com/p/DhSimt7Nqe1/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798026000.0\nشورت | 164 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3176
       }
     },
     "updated_at": 1798026178.999063,
     "keyboard_codes": [
+      "8019F0E913FD",
       "A312D410EB50"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
