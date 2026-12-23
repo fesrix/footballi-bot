@@ -1789,12 +1789,27 @@
       "discovery_timestamp": 1797981169.5958095,
       "attempt_count": 4,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1797984402.8176305
+      "verified_is_short": false,
+      "duration_seconds": 347.24,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T23:12:01+00:00",
+        "duration_seconds": 347.24,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -109735,7 +109750,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T00:08:31.317084+00:00",
+    "finished_at": "2026-12-23T03:38:45.767873+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -109756,6 +109771,24 @@
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 307,
+        "editorial_approval_missing": 16,
+        "quality_or_format_rejected": 564,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 4,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1797974264.355711,
@@ -147635,7 +147668,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 347,
+      "read": 353,
       "write": 300,
       "moderation_write": 0
     },
@@ -147655,14 +147688,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 347,
+      "read_units": 353,
       "write_units": 300,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU5VVRUTk9WRVY1VDFSamVrOVVTWE5OVkdNMVRsUnJOVTE2WXpGTlZFazFUbnBOTlUxcGQybFdWMlExVXpCa2NXTXlXbXBhUm1jelZGVnJlV0ZGWkhGUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RGSXljSHBhYlU1clYwUmtUbE5VU205U01uQkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -186550,7 +186583,7 @@
         "video_id": "aUvohSRjrsA"
       },
       "footballi:1084168": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "5ba602528d4c502c7d1d02f9cfe7b5ee",
         "generation": 1,
@@ -186566,7 +186599,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084132": {
         "status": "rejected",
@@ -186621,16 +186656,18 @@
         "generation": 1,
         "sha256": "af1c0af798374e35ba9e6bf2197105295e89383380ceafd2eebf1d9756af0ad6",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبیرانوند: شجاع باید غرورش را زیر پا بگذارد و سکوت کند!\nhttps://www.instagram.com/p/DhRH9B_tUoa/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797978525.0\nشورت | 50 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبیرانوند: شجاع باید غرورش را زیر پا بگذارد و سکوت کند!\nhttps://www.instagram.com/p/DhRH9B_tUoa/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1797978525.0\nشورت | 50 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3092
       }
     },
     "updated_at": 1797984476.1067433,
     "keyboard_codes": [
-      "3F0CA552FD94"
+      "B4B52CFFBA5A",
+      "833A4D664083"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
