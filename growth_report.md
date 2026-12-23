@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
@@ -24,10 +24,9 @@
 - Telegram review, 320 videos: Declined during Telegram review.
 
 ### Comments
-- Found 20 new comments; reviewed 12.
-- Sent 0 replies, removed 0 comments, and kept 12 without a reply.
-- 8 still in the queue; 8 queued for AI retry in this run; 0 processing errors.
-- The AI did not return usable decisions. Affected comments stay queued for retry.
+- Found 18 new comments; reviewed 26.
+- Sent 1 replies, removed 1 comments, and kept 24 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -50,7 +49,7 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-20 | Revision: bf3d7bc5653d4ff9
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 238 mature samples, preferred Tehran times: 17:00
 - short: 169 mature samples, preferred Tehran times: 12:00, 18:00
@@ -58,9 +57,9 @@
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-24
 - Public uploads indexed: 565 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 11
-- Additions today: 2 (1 archive, 1 new)
-- Additions this week: 1 archive, 7 new
+- Memberships still to check or add: 0
+- Additions today: 5 (1 archive, 4 new)
+- Additions this week: 1 archive, 10 new
 - Archive demand check: deferred (HttpError)
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=120XXxaj-Uc)
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 11 related videos
