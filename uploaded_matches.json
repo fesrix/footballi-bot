@@ -113447,7 +113447,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T12:54:55.027553+00:00",
+    "finished_at": "2026-12-23T16:25:42.492061+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -113468,6 +113468,24 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 318,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 596,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 11,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1798027334.169958,
@@ -152900,20 +152918,68 @@
         "reviewed_at": 1798029121,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw3AUhwH4efziyfwDB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b8c191c354bd14ae279eb00a053990ec67f99d5e7ef1e34f44739ea0880c4d1d",
+        "reviewed_at": 1798030549,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx36WgDU-dbuoPZo_h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "ae6b242f78a3db52719b692a77d5a0cbb17ceb8db0af7669d55c72b4642b9af7",
+        "reviewed_at": 1798030549,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxE0G0UjhHEcbywk094AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d67f97bec4b818fcafb283da642047926c9a495ced68556f7a7e8f39345b12fe",
+        "reviewed_at": 1798030549,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzyB_SbZ3Ib_NNyZl14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6bd43fa07a887f3675e02c57048ae3f8e225fad172ad305ded6304341e0afd6d",
+        "reviewed_at": 1798030549,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzc5Ht9CauSprxjN2R4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8382440be5a381223770d90fd71a5412121e6ffddc4798867f346fcea2a05280",
+        "reviewed_at": 1798030550,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgySKx5Rtux6BaHZqAd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c31164644b6ec0365a9fa76912f53c8064dd61c24e4b5d4ea10a171c4b3063a7",
+        "reviewed_at": 1798030550,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 134,
+      "read": 142,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -152925,14 +152991,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 134,
+      "read_units": 142,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1VWF6Tk5hbXMwVG5wWk5FMXFaM05OVkdNMVRucEJNVTlVWTNsUFZHY3pUbXBuZVU5RGQybFdWMlEwVFZaYU5WUXhXVE5OZWxwNFdERk9kbVZGVm5WbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pObmVGWnViRkJXYW1ONlRtNUdabFV5T1RSU1Z6VTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxNldYbE5lbFUxVGxSRk1VNXFWWE5OVkdNMVRtcHJlazVxU1hwT1ZHc3hUVlJWTWs1VGQybFdWMlEwWkRGT1psUkdPSGhqVkdocVRqSTVhMlJHUW0xa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb00xVXhPVTFZZWtaNFQwZE5NMkl5VWpCVlIxb3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -153000,13 +153066,13 @@
           "2026-12-23": {
             "nested.model_no_reply_needed": 9,
             "conversation.model_criticism_keep": 56,
-            "conversation.model_reply": 15,
-            "conversation.draft_anchor_mismatch": 4,
-            "conversation.insufficient_reply_quality": 13,
+            "conversation.model_reply": 17,
+            "conversation.draft_anchor_mismatch": 5,
+            "conversation.insufficient_reply_quality": 15,
             "conversation.model_no_reply_needed": 25,
             "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 57,
+            "conversation.model_banter_keep": 61,
             "conversation.model_delete": 15,
             "conversation.moderation_unconfirmed": 7,
             "conversation.review_unconfirmed": 7,
@@ -153020,7 +153086,8 @@
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
             "conversation.draft_fact": 1,
-            "nested.model_uncertain_keep": 2
+            "nested.model_uncertain_keep": 2,
+            "conversation.draft_risk": 1
           }
         }
       }
@@ -153273,7 +153340,9 @@
       "discovery_timestamp": 1798030492.6538868,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084266,
@@ -153358,7 +153427,9 @@
       "discovery_timestamp": 1798030493.648329,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084255,
@@ -153385,7 +153456,9 @@
       "discovery_timestamp": 1798030495.0275161,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -193287,14 +193360,17 @@
         "generation": 1,
         "sha256": "33df95b4648112c8dfd564659f798d9d0d14021d25e0bc6ed1664b4ea44712c2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاقدام زیبای پیام حیدری در قبال توپ‌جمع‌کن بازی ملوان و استقلال\nhttps://www.instagram.com/p/DhSpmJXNgB5/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798029657.0\nشورت | 16 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاقدام زیبای پیام حیدری در قبال توپ‌جمع‌کن بازی ملوان و استقلال\nhttps://www.instagram.com/p/DhSpmJXNgB5/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798029657.0\nشورت | 16 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3187
       }
     },
     "updated_at": 1798027294.5740826,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E2880674093F"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -195412,7 +195488,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 540,
       "unclassified": 6,
       "ambiguous": 88,
