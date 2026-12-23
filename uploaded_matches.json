@@ -1621,7 +1621,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 416,
+      "attempt_count": 417,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1692,7 +1692,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 291,
+      "attempt_count": 292,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1747,7 +1747,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 40,
+      "attempt_count": 41,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -109883,14 +109883,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T03:46:09.358737+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-23T04:01:29.868434+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 2,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -109903,20 +109903,14 @@
     },
     "learning": {
       "revision": "4ea6c118aa6ba3c6",
-      "changes": [],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "03:46"
-    },
-    "publication_routes": {
-      "telegram_review": 2
+      "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 307,
-        "editorial_approval_missing": 14,
+        "telegram_rejected": 308,
+        "editorial_approval_missing": 13,
         "quality_or_format_rejected": 564,
         "missing_audio": 7
       }
@@ -147810,12 +147804,20 @@
         "reviewed_at": 1797984973,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyfa3wXbCykAf_UHrR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2091fa79dabf26c19df0fed4f75609694743d08351e97877735387c71272225a",
+        "reviewed_at": 1797985898,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-22",
-      "read": 361,
+      "read": 369,
       "write": 300,
       "moderation_write": 0
     },
@@ -147835,14 +147837,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 361,
+      "read_units": 369,
       "write_units": 300,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5VVFUQlBSR014VFZSQk1VOUVVWE5OVkdNMVRucGpOVTFFVVRST2VsVjRUVVJWTkU1RGQybFdWMlF6WVd4R2EyRnJhRTFSTURFMVYydGpOR0V6Vm5wUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NWVlhVbkZUUlhoRVZGaHNZVko2YUhKa1dFNURUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs5RVRUSk9SRkY2VFVSRmVrMUVXWE5OVkdNMVRucFpORTE2V1RCT1JFMTNUVlJOZDA1cGQybFdWMlF6VGxWc2VscFVWbEJPVjNCSlZVZE9hR1J0TVZsYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOak1WTllUbXhPVlRneFlXdG9VVmt5UmpKaVZtaHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -147908,7 +147910,8 @@
             "conversation.draft_filler": 1
           },
           "2026-12-23": {
-            "nested.model_no_reply_needed": 1
+            "nested.model_no_reply_needed": 1,
+            "conversation.model_criticism_keep": 1
           }
         }
       }
@@ -148027,7 +148030,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148038,7 +148041,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148049,7 +148052,7 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148060,7 +148063,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148071,7 +148074,7 @@
         "kickoff_at": "2026-12-23T14:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148082,7 +148085,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148093,7 +148096,7 @@
         "kickoff_at": "2026-12-23T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148104,7 +148107,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       },
       {
@@ -148115,11 +148118,11 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+        "fetched_at": "2026-12-23T04:01:00.701742+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T03:45:30.688876+03:30",
+    "fetched_at": "2026-12-23T04:01:00.701742+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -148349,7 +148352,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1797975682.8837516
+      "next_media_attempt": 1797987581.7151744,
+      "long_review_attempt_at": 1797985901.715174
     },
     {
       "video_id": 1084151,
@@ -148376,7 +148380,7 @@
       "discovery_timestamp": 1797974154.3719497,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "download_failures": 1,
       "long_review_attempt_at": 1797984982.9014232
     },
@@ -186741,20 +186745,14 @@
         "card": "پیشنهاد انتشار\nعلیرضا بیرانوند: حتی یک بی احترامی به هیچ هوادار پرسپولیس نکردم\nhttps://footballi.net/video/1084151/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%A8%DB%8C%D8%B1%D8%A7%D9%86%D9%88%D9%86%D8%AF-%D8%AD%D8%AA%DB%8C-%DB%8C%DA%A9-%D8%A8%DB%8C-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85%DB%8C-%D8%A8%D9%87-%D9%87%DB%8C%DA%86-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%86%DA%A9%D8%B1%D8%AF%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1797973366.0\nویدیوی اصلی | 175 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3099,
         "decided_at": "2026-12-23T00:30:55.301108+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1797985855.3011353,
-    "keyboard_codes": [
-      "C83D25458398"
-    ],
-    "receipts": {
-      "3101": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -188861,7 +188859,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-23",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 530,
       "unclassified": 4,
       "ambiguous": 88,
@@ -195537,7 +195535,7 @@
       },
       "McwUXYC6yQs": {
         "title": "بیرانوند: شجاع باید غرورش را زیر پا بگذارد و سکوت کند!",
-        "published_at": "2026-12-23T00:16:01Z",
+        "published_at": "2026-12-23T00:16:24Z",
         "generation": 4,
         "signature": "e52186515f5750aa644f1dafa33e7f2619e3321e177f41bd6e2f75a8195c82c1",
         "checked_day": "2026-12-23",
