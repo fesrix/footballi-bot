@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-22 → 2026-12-20
 - Tracked videos: 616
 - Queue size: 3
-- Uploads today: 45
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
@@ -24,9 +24,10 @@
 - Telegram review, 320 videos: Declined during Telegram review.
 
 ### Comments
-- Found 18 new comments; reviewed 26.
-- Sent 3 replies, removed 0 comments, and kept 23 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 20 new comments; reviewed 12.
+- Sent 0 replies, removed 0 comments, and kept 12 without a reply.
+- 8 still in the queue; 8 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
@@ -41,29 +42,29 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 21; Shorts: 16; priority uploads: 8.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 9
+- Fixture source: ok | Iranian fixtures: 3
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-20 | Revision: bf3d7bc5653d4ff9
-- Updated profiles: none
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 238 mature samples, preferred Tehran times: 16:30
-- short: 169 mature samples, preferred Tehran times: 11:30, 18:00
+- main: 238 mature samples, preferred Tehran times: 17:00
+- short: 169 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-23
-- Public uploads indexed: 565 | Awaiting classification: 21 | Reviewed against archive decisions: 141 | Ambiguous: 88 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 31
-- Additions today: 6 (0 archive, 6 new)
-- Additions this week: 0 archive, 6 new
+- Mode: auto | Status: ready | Tehran date: 2026-12-24
+- Public uploads indexed: 565 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 11
+- Additions today: 2 (1 archive, 1 new)
+- Additions this week: 1 archive, 7 new
 - Archive demand check: deferred (HttpError)
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=120XXxaj-Uc)
-- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 49 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 11 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 50 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 11 related videos
@@ -71,7 +72,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 8 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 29 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 9 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 64 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 66 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 9 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLeTruie5PVSg) فوتبال برتر · 8 related videos
 - باشگاه صنعت نفت · 12 related, 3 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=BNS2ZzR-vGw)
