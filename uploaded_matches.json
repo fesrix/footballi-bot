@@ -1635,7 +1635,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 442,
+      "attempt_count": 443,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1706,7 +1706,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 317,
+      "attempt_count": 318,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1761,7 +1761,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 66,
+      "attempt_count": 67,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1783,6 +1783,38 @@
           "outcome": "pending"
         }
       }
+    },
+    {
+      "video_id": 1084231,
+      "published_at": 1798024253.0,
+      "discovered_at": 1798025487.6426196,
+      "url": "https://footballi.net/video/1084231/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D8%B9%D8%A7%D9%84%D9%85%DB%8C%D8%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "title": "صحبت‌های ایمان عالمی، مربی پیکان قبل از دیدار مقابل سپاهان",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,سپاهان,پیکان,ایمان عالمی,نشست خبری,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-75db14ec-bcba-46f1-820c-ecb87643053d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ZgQdHitmfo3Owz7EHQO8ZVnWXr884qzrSXUAXG8t.jpg",
+      "site_views": 37,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084231/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D8%B9%D8%A7%D9%84%D9%85%DB%8C%D8%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source_published_at": 1798024253.0,
+      "source_first_seen_at": 1798025486.6859417,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798025487.6427767,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "download_failures": 1,
+      "next_media_attempt": 1798027474.005204
     }
   ],
   "organized_playlist_vids": [
@@ -4937,7 +4969,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084235,
+  "max_seen_video_id": 1084242,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -113266,15 +113298,15 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T15:05:16.818084+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-23T15:16:57.812284+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "review_download_failed": 1
+      "download_failed": 1
     },
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -113282,41 +113314,32 @@
     },
     "live_scores": {
       "status": "ok",
-      "fixtures": 10,
+      "fixtures": 11,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "15:07"
+      "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 317,
-        "editorial_approval_missing": 10,
-        "quality_or_format_rejected": 579,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 584,
         "missing_audio": 7
       }
     },
     "queue_size": 4,
     "daily_uploads": {
-      "main": 9,
+      "main": 10,
       "short": 6,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 1
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "Es-OSsrbh4c"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798018303.933803,
   "learning": {
@@ -152668,20 +152691,28 @@
         "reviewed_at": 1798025723,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzFORxxOsEHnMc6EIZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "5a8c2764e492e1ec13234f8731073664ef3ff5eba39962662971efc82010b9f1",
+        "reviewed_at": 1798026424,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 94,
+      "read": 102,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -152693,14 +152724,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 94,
+      "read_units": 102,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTkU5RVdYaFBWRmt3VG1wSk1rNTZXWE5OVkdNMVRucG5ORTVxUlRWT2FsRXlUV3BaTTA1cGQybFdWMlEyVm01YVVVNVZaRXBpTWtwRllsVXhkRnBVVGpaaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1YyUnNRVEZTTUd4MldXdFNkRlJYTVd4Tk0zQnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA1cVNYZE5SRmw0VFVSck0wMUVTWE5OVkdNMVRucGpNazFxUVhkT2FrVjNUMVJqZDAxcGQybFdWMlExV1ROb1VsZFhVbTFVTWpBd1dUSlNRbU5yTUROVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FtVkdSbHBhUjFwUVlsUlNhbHBGUm5sVVZHUlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -152768,11 +152799,11 @@
           "2026-12-23": {
             "nested.model_no_reply_needed": 9,
             "conversation.model_criticism_keep": 54,
-            "conversation.model_reply": 13,
+            "conversation.model_reply": 14,
             "conversation.draft_anchor_mismatch": 3,
-            "conversation.insufficient_reply_quality": 11,
+            "conversation.insufficient_reply_quality": 12,
             "conversation.model_no_reply_needed": 23,
-            "conversation.draft_club_only": 5,
+            "conversation.draft_club_only": 6,
             "conversation.draft_missing_text": 2,
             "conversation.model_banter_keep": 53,
             "conversation.model_delete": 15,
@@ -152796,6 +152827,11 @@
   },
   "last_successful_run_slot": 998903,
   "footballi_recent_publications": {
+    "1084242": 1798026204.7662356,
+    "1084241": 1798026204.7662356,
+    "1084239": 1798026204.7662356,
+    "1084238": 1798026204.7662356,
+    "1084237": 1798026204.7662356,
     "1084235": 1798025486.6859417,
     "1084231": 1798025486.6859417,
     "1084230": 1798025486.6859417,
@@ -152890,24 +152926,19 @@
     "1084042": 1797939125.9851856,
     "1084041": 1797939125.9851856,
     "1084040": 1797939125.9851856,
-    "1084038": 1797937306.089245,
-    "1084031": 1797933723.4337907,
-    "1084020": 1797933723.4337907,
-    "1084015": 1797928282.0556977,
-    "1084013": 1797926502.125097,
-    "1084010": 1797926502.125097
+    "1084038": 1797937306.089245
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "57adefe2951e9442",
+        "fixture_id": "6ddcea584b9dae21",
         "home_team": "مس شهر بابک",
         "away_team": "استقلال خوزستان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-23T15:00:00+03:30",
+        "kickoff_at": "2026-12-23T15:13:04.336582+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
@@ -152918,7 +152949,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
@@ -152929,51 +152960,51 @@
         "kickoff_at": "2026-12-23T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "d1a01adfec90e376",
+        "fixture_id": "cc98158bab7cc9c6",
         "home_team": "نیروی زمینی",
         "away_team": "پالایش نفت بندرعباس",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T15:00:54.472259+03:30",
+        "kickoff_at": "2026-12-23T15:13:04.336582+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "30c525019c107b3e",
+        "fixture_id": "13f3e4e9b99cba0c",
         "home_team": "کارا گستر",
         "away_team": "فولاد خوزستان ب",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T15:00:54.472259+03:30",
+        "kickoff_at": "2026-12-23T15:13:04.336582+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "4987d221cb12e260",
+        "fixture_id": "28f705400beb1338",
         "home_team": "نفت و گاز گچساران",
         "away_team": "مس رفسنجان",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T15:00:00+03:30",
+        "kickoff_at": "2026-12-23T15:13:04.336582+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "d4640aea9bd30285",
+        "fixture_id": "7abe1413b6aaac89",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "هوادار",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T15:00:00+03:30",
+        "kickoff_at": "2026-12-23T15:13:04.336582+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
@@ -152984,7 +153015,7 @@
         "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
@@ -152995,27 +153026,183 @@
         "kickoff_at": "2026-12-23T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "782286ca0c83b565",
+        "fixture_id": "04ff49535e2810bd",
+        "home_team": "مس شهر بابک",
+        "away_team": "استقلال خوزستان",
+        "competition": "",
+        "kickoff_at": "2026-12-23T15:15:00+03:30",
+        "status": "finished",
+        "source_url": "https://footballi.net/live-scores",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
+        "parser_version": 1
+      },
+      {
+        "fixture_id": "b3b5578e4f6a8243",
         "home_team": "نیروی زمینی",
         "away_team": "پالایش نفت بندرعباس",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-23T15:00:00+03:30",
+        "kickoff_at": "2026-12-23T15:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+        "fetched_at": "2026-12-23T15:13:04.336582+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-23T15:00:54.472259+03:30",
+    "fetched_at": "2026-12-23T15:13:04.336582+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084242,
+      "published_at": 1798025993.0,
+      "discovered_at": 1798026205.931828,
+      "url": "https://footballi.net/video/1084242/%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C%D8%8C-%D8%B3%D9%88%DA%98%D9%87-%D8%AA%D8%B4%D9%88%DB%8C%D9%82-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "title": "افشین قطبی، سوژه تشویق هواداران ملوان",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,افشین قطبی,حواشی,ورزشگاه سیروس قایقران,هواداران ملوان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-53c7ab3d-8296-4cf2-8a5b-959bccbc69d4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/hnsDh6NzMzH6QPQHE3tPgnDSJBnvrpMIKotfczec.jpg",
+      "site_views": 37,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084242/%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D9%82%D8%B7%D8%A8%DB%8C%D8%8C-%D8%B3%D9%88%DA%98%D9%87-%D8%AA%D8%B4%D9%88%DB%8C%D9%82-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "source_published_at": 1798025993.0,
+      "source_first_seen_at": 1798026204.7662356,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798026205.9319851,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1084241,
+      "published_at": 1798025942.0,
+      "discovered_at": 1798026206.4148252,
+      "url": "https://footballi.net/video/1084241/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%B1%D9%88%D8%B3-%D9%82%D8%A7%DB%8C%D9%82%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%85%D9%86-%D8%B2%D9%85%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87",
+      "title": "حال و هوای ورزشگاه سیروس قایقران و چمن زمین مسابقه",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,استقلال,ملوان بندرانزلی,سیروس قایقران,لیگ برتر ایران",
+      "source_editorial_description": "حال و هوای ورزشگاه سیروس قایقران و چمن زمین مسابقه در آستانه بازی ملوان - استقلال",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-d664cf1b-da9b-4eb5-bec8-b801acd555c1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/nofhlb1pR1V7EcI0VkVIULkTRWPUyWlZqVNbUYGS.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084241/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%B1%D9%88%D8%B3-%D9%82%D8%A7%DB%8C%D9%82%D8%B1%D8%A7%D9%86-%D9%88-%DA%86%D9%85%D9%86-%D8%B2%D9%85%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87",
+      "source_published_at": 1798025942.0,
+      "source_first_seen_at": 1798026204.7662356,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798026206.415141,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1084239,
+      "published_at": 1798025749.0,
+      "discovered_at": 1798026206.6729736,
+      "url": "https://footballi.net/video/1084239/%D8%AE%D9%88%D8%B4-%D9%88-%D8%A8%D8%B4-%D9%85%D9%87%D8%AF%DB%8C-%D9%85%D9%87%D8%AF%DB%8C-%D9%BE%D9%88%D8%B1-%D8%A8%D8%A7-%D8%B1%D9%88%D8%B2%D8%A8%D9%87-%DA%86%D8%B4%D9%85%DB%8C",
+      "title": "خوش و بش مهدی مهدی پور با روزبه چشمی",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,استقلال,ملوان بندرانزلی,مهدی مهدی‌‌پور,روزبه چشمی",
+      "source_editorial_description": "هافبک سابق استقلال ، امروز در لباس ملوان باید مقابل تیم سابقش به میدان برود",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-a6321f2b-0a13-4047-8d27-b801e65ea635.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3RQyk1lArsjnInk2dW9WFWwlRU9h9njgzWXEZR2J.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084239/%D8%AE%D9%88%D8%B4-%D9%88-%D8%A8%D8%B4-%D9%85%D9%87%D8%AF%DB%8C-%D9%85%D9%87%D8%AF%DB%8C-%D9%BE%D9%88%D8%B1-%D8%A8%D8%A7-%D8%B1%D9%88%D8%B2%D8%A8%D9%87-%DA%86%D8%B4%D9%85%DB%8C",
+      "source_published_at": 1798025749.0,
+      "source_first_seen_at": 1798026204.7662356,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798026206.673251,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1084238,
+      "published_at": 1798025697.0,
+      "discovered_at": 1798026207.0680192,
+      "url": "https://footballi.net/video/1084238/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D8%B2%D9%85%DB%8C%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "title": "ورود بازیکنان استقلال به زمین و گرم کردن قبل از مسابقه با ملوان",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,استقلال,ملوان بندرانزلی,گرم کردن,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-c804d3d7-f38d-45e2-9716-c3f61f8e8717.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/krO1SDGgf1pYX5e5kvE2Y2hpKPx1hTnxRUqljFGR.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084238/%D9%88%D8%B1%D9%88%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D8%B2%D9%85%DB%8C%D9%86-%D9%88-%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86",
+      "source_published_at": 1798025697.0,
+      "source_first_seen_at": 1798026204.7662356,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798026207.0681992,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1084237,
+      "published_at": 1798025605.0,
+      "discovered_at": 1798026207.3317206,
+      "url": "https://footballi.net/video/1084237/%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D9%85%D8%A8%DB%8C%D9%86%D8%A7-%D9%85%DB%8C%D8%B1%D8%B2%D8%A7%D9%BE%D9%88%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%DA%A9%D8%B3%D8%A8-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D9%84%DB%8C%D8%B4-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D9%87%D8%A7%D9%86",
+      "title": "مصاحبه مبینا میرزاپور پس از کسب مدال طلای کشتی آلیش قهرمانی جهان",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | کشتی,مصاحبه,منهای فوتبالی,کشتی آلیش بانوان,مبینا میرزاپور",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-3f030cbe-0caf-41bf-b323-3f227aa3765f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/wimIhzZjOSfLzNVqylkAtpIDTquR2h79lt8NRS3l.jpg",
+      "site_views": 44,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084237/%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D9%85%D8%A8%DB%8C%D9%86%D8%A7-%D9%85%DB%8C%D8%B1%D8%B2%D8%A7%D9%BE%D9%88%D8%B1-%D9%BE%D8%B3-%D8%A7%D8%B2-%DA%A9%D8%B3%D8%A8-%D9%85%D8%AF%D8%A7%D9%84-%D8%B7%D9%84%D8%A7%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D9%84%DB%8C%D8%B4-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D9%87%D8%A7%D9%86",
+      "source_published_at": 1798025605.0,
+      "source_first_seen_at": 1798026204.7662356,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798026207.331903,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1084235,
       "published_at": 1798024532.0,
@@ -153044,33 +153231,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1084231,
-      "published_at": 1798024253.0,
-      "discovered_at": 1798025487.6426196,
-      "url": "https://footballi.net/video/1084231/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D8%B9%D8%A7%D9%84%D9%85%DB%8C%D8%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
-      "title": "صحبت‌های ایمان عالمی، مربی پیکان قبل از دیدار مقابل سپاهان",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,سپاهان,پیکان,ایمان عالمی,نشست خبری,لیگ برتر ایران",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-75db14ec-bcba-46f1-820c-ecb87643053d.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ZgQdHitmfo3Owz7EHQO8ZVnWXr884qzrSXUAXG8t.jpg",
-      "site_views": 37,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084231/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D8%B9%D8%A7%D9%84%D9%85%DB%8C%D8%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
-      "source_published_at": 1798024253.0,
-      "source_first_seen_at": 1798025486.6859417,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798025487.6427767,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1084230,
@@ -153418,8 +153578,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798023233.1777442,
-      "long_review_attempt_at": 1798022028.4821234,
+      "next_media_attempt": 1798028113.8349214,
+      "long_review_attempt_at": 1798026433.8349211,
       "download_failures": 1
     },
     {
@@ -192460,7 +192620,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=Es-OSsrbh4c\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/Es-OSsrbh4c/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=Es-OSsrbh4c\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/Es-OSsrbh4c/monetization",
         "video_id": "Es-OSsrbh4c"
       },
       "footballi:1084222": {
@@ -192513,18 +192672,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
     "updated_at": 1798026178.999063,
     "keyboard_codes": [],
-    "receipts": {
-      "3171": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -194626,7 +194781,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 33
+      "classified_attempts": 34
     },
     "weekly": {
       "since": "2026-12-21",
@@ -194637,7 +194792,7 @@
       "mode": "auto",
       "date": "2026-12-23",
       "status": "ready",
-      "scanned": 536,
+      "scanned": 537,
       "unclassified": 5,
       "ambiguous": 88,
       "ambiguous_examples": [
@@ -194767,7 +194922,7 @@
         {
           "id": "PLUEj4mlXDI-o",
           "title": "باشگاه فجر سپاسی",
-          "related": 6
+          "related": 7
         },
         {
           "id": "PLVFhsEwnUYY4",
@@ -194787,12 +194942,12 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 26
+          "related": 27
         },
         {
           "id": "PLbkRMdNrkiSE",
           "title": "نشست‌های خبری فوتبال ایران",
-          "related": 6
+          "related": 7
         },
         {
           "id": "PLc1DV-r4ubgE",
@@ -194810,7 +194965,7 @@
           "related": 8
         }
       ],
-      "queued": 13,
+      "queued": 16,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -201401,6 +201556,19 @@
         "classification": {
           "clubs": [],
           "topic": "other"
+        }
+      },
+      "Es-OSsrbh4c": {
+        "title": "نشست خبری رجب زاده سرمربی فجرسپاسی قبل از بازی با شمس آذر",
+        "published_at": "2026-12-23T11:38:09Z",
+        "generation": 4,
+        "signature": "c3c16b8b2f37de8dc34dfdf6e8820d8f1793b2bec684e3aab2ef3aece3188e1c",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [
+            "فجر سپاسی"
+          ],
+          "topic": "press"
         }
       }
     },
