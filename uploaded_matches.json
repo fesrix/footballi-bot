@@ -1797,12 +1797,28 @@
       "discovery_timestamp": 1797982282.094587,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1797989516.4470077,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 249.34,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-22T23:12:52+00:00",
+        "duration_seconds": 249.34,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084084,
@@ -112756,7 +112772,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "اشک های علیرضا بیرانوند روی آنتن زنده برای پدرش",
       "priority_summary": false,
@@ -112785,7 +112801,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-23T09:31:35.866021+00:00",
+    "finished_at": "2026-12-23T13:02:51.616655+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -112825,6 +112841,14 @@
         "quality_or_format_rejected": 569,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 5,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798018303.933803,
@@ -151792,20 +151816,132 @@
         "reviewed_at": 1798016571,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzVJtjct1_CLVYjk1d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d65f7158f2be7d7515a139324645df9d59bc1d54005651661dc2547655c4b69f",
+        "reviewed_at": 1798018387,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy62vLxxKMMCJr06Ql4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "a7a6eda7c2f6cd8f74e2bdc1d63260518f93fe7eb1327051672f4dbaba77e741",
+        "reviewed_at": 1798018387,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyKDdQvCrgMTnCtgsh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ebb98e9f25056918a5820fdd7c5b1b72268b34affd75829b7ce0e0dd1ae9034e",
+        "reviewed_at": 1798018387,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyDRhAlMaz_gZjmoQV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "02a7661c0f201c88e44c6af1adba1a0f36524b56860944d5108f88936b976048",
+        "reviewed_at": 1798018387,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwDUDdxXIxQ3B-oM954AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "43ad300c9c8cdb5bb4ab15fc29946f839139d718a87856dd49d74bb5ad6e4648",
+        "reviewed_at": 1798018388,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz4Q7e5tG1CDgnkcKB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "47a1e1576403b9828e0bd96f5659a2b357f3f9ad43d8c05e31b00d399ee3fe07",
+        "reviewed_at": 1798018388,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgynERVxe44ULS99T6t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "dff13c8d2eea054e8656da8db26644383b9d63a2bd510cdc3ea490c0d1ae4156",
+        "reviewed_at": 1798018388,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyg5XbBg2q9vgcLHwt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "62d53b621cbe74c52d14b32019c97fe943e3b59c31fe403708c8fc6a6065af7f",
+        "reviewed_at": 1798018388,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxHhs-4sAj3s4zOaqB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "545a27d11a9500f6a2bc3f1c9eff49e20c439a884c03a2173ed70809f217086d",
+        "reviewed_at": 1798018390,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx0-bi0W1TIRH-FWSF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6dc5f408101c1ea836dd7207b8a5c6b210062b2733156e6ef7e2613be2872624",
+        "reviewed_at": 1798018390,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwCNXGjG9e7A9t83mp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "34bf211adb41419d047838fa35d579565ead972e913b172c6bcc27693e621f1e",
+        "reviewed_at": 1798018391,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugya2kYF3iVXtxD9QrF4AaABAg.Aeke57anxI3Aekn7JgFHeN": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "c23d4d8d72b99d6276c87807437d02d53141e8365acac24901e4bf7d639cb7e0",
+        "reviewed_at": 1798018391,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzDp_aSopt-hpEyAfN4AaABAg.AekVdqdcPoYAeknqVfk1bv": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "37e79a573a19bf6590f587ce278aba9ec4274b851728408ec53912fa52c10ad0",
+        "reviewed_at": 1798018391,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwPQXbUnkMOf7uXgUB4AaABAg.Aejbv3W7wQaAeknH8FdYLv": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "054b5357678377bf310c023379eca0d2c03b2cba1700adf84a61c1716e3660f7",
+        "reviewed_at": 1798018391,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 28,
+      "read": 39,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 14,
+      "reviewed": 14,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 14,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -151817,14 +151953,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 28,
+      "read_units": 39,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVNUVlBWRlV3VGxSUk5FMUVaM05OVkdNMVRtcHJkMDFxYXpWT1ZGRXhUa1JuZDA5RGQybFdWMlExVDFad2VVeFZVa3hXUlZac1pVUlNTRk5WVWt0bFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOck5WZHVTWFJTUlhSVlVsZFdORTVGWkVwU1JYQTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVp6Rk9SRlV3VG5wVk1VOUVaM05OVkdNMVRtcG5kMDlFVlRCT1ZGRXpUbFJWTkU5RGQybFdWMlEwVDFSQ2JsZ3hPSGRPVkVaR1dWaENSMlZxUm5wUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pObk5VMUhaR1pZZWtFeFRWVldhR05GV2paTldFNURUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -151891,26 +152027,28 @@
           },
           "2026-12-23": {
             "nested.model_no_reply_needed": 9,
-            "conversation.model_criticism_keep": 38,
-            "conversation.model_reply": 8,
+            "conversation.model_criticism_keep": 42,
+            "conversation.model_reply": 10,
             "conversation.draft_anchor_mismatch": 3,
-            "conversation.insufficient_reply_quality": 7,
-            "conversation.model_no_reply_needed": 16,
-            "conversation.draft_club_only": 2,
+            "conversation.insufficient_reply_quality": 9,
+            "conversation.model_no_reply_needed": 19,
+            "conversation.draft_club_only": 3,
             "conversation.draft_missing_text": 2,
-            "conversation.model_banter_keep": 40,
+            "conversation.model_banter_keep": 42,
             "conversation.model_delete": 11,
             "conversation.moderation_unconfirmed": 6,
             "conversation.review_unconfirmed": 6,
             "conversation.model_uncertain_keep": 6,
             "other.removed": 5,
             "nested.model_criticism_keep": 4,
-            "nested.model_banter_keep": 2,
+            "nested.model_banter_keep": 3,
             "conversation.ready": 1,
             "conversation.sent": 1,
             "nested.model_delete": 1,
             "nested.moderation_unconfirmed": 1,
-            "nested.review_unconfirmed": 1
+            "nested.review_unconfirmed": 1,
+            "conversation.draft_fact": 1,
+            "nested.model_uncertain_keep": 2
           }
         }
       }
@@ -190970,7 +191108,7 @@
         "result": "رد شد."
       },
       "footballi:1084169": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "b9b2fed6f5803816ee0f4a09004b184d",
         "generation": 1,
@@ -190986,7 +191124,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1083953": {
         "status": "rejected",
@@ -193225,7 +193365,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 27
+      "classified_attempts": 28
     },
     "weekly": {
       "since": "2026-12-21",
@@ -193236,7 +193376,7 @@
       "mode": "auto",
       "date": "2026-12-23",
       "status": "ready",
-      "scanned": 530,
+      "scanned": 531,
       "unclassified": 4,
       "ambiguous": 88,
       "ambiguous_examples": [
@@ -193409,7 +193549,7 @@
           "related": 8
         }
       ],
-      "queued": 11,
+      "queued": 12,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -199938,6 +200078,17 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "EVYvPoICqeo": {
+        "title": "اشک های علیرضا بیرانوند روی آنتن زنده برای پدرش",
+        "published_at": "2026-12-23T09:32:00Z",
+        "generation": 4,
+        "signature": "e3674fb5444205f7ae27673bc9682ab5c2348617dfeba83a89a1a39a27d05959",
+        "checked_day": "2026-12-23",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -200439,17 +200590,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "EVYvPoICqeo": {
-      "source_id": "instagram:DhR3OjUNZ_n",
-      "url": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/961419273_945571865250073_6175607611799895308_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1ODI2NzYzMTc4ODMzNTA3OTE4MTU1NTE1MDI4NjAwMTM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=u0bpdwShoUwQ7kNvwHmSN00&_nc_oc=AdqRRdXj65t7Ud2F7ut2ZMdzNEWlXOyrErSNfFFwjXAZVl__ICFMSI245tOTmP-cK6pJdxnEodhTGYhcQlkJ9knE&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=yCbkFvyTAY6C31P5Nc6ZAg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXafJM4326ZJ1-zzcsW6-C3nIPrFoe5tT9C-CNUctfjUQ&oe=6B3168CD",
-      "sha256": "2f01ac257f801962542caec87209a2109ec0273d1ba0f38bf375e88cf0a7cd90",
-      "created_at": 1798018303.933795,
-      "checks": 1,
-      "next_check": 1798019566.8529503,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
