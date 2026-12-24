@@ -1745,7 +1745,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 534,
+      "attempt_count": 535,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1816,7 +1816,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 409,
+      "attempt_count": 410,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1871,7 +1871,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 158,
+      "attempt_count": 159,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1917,14 +1917,61 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798124522.7490754,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798126944.4958246
+      "verified_is_short": false,
+      "duration_seconds": 767.266,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T15:01:16+00:00",
+        "duration_seconds": 767.266,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084530,
+      "published_at": 1798122271.0,
+      "discovered_at": 1798122697.7867963,
+      "url": "https://footballi.net/video/1084530/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
+      "title": "نشست خبری رحمتی سرمربی گل گهر قبل از بازی با فولاد",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,فولاد خوزستان,نشست خبری,سیدمهدی رحمتی,گل گهر,گل گهر سیرجان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-9449d256-ce61-4ef6-8fb9-e6762ce8d6d3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/odXSLgmxikVoOP7BZRiCQm8zazlyou7sfDLZapIh.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084530/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
+      "source_published_at": 1798122271.0,
+      "source_first_seen_at": 1798122694.911353,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798122697.7869322,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "awaiting_file_and_ai",
+      "download_failures": 1,
+      "long_review_attempt_at": 1798126343.2162273,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1
     }
   ],
   "organized_playlist_vids": [
@@ -5312,7 +5359,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084551,
+  "max_seen_video_id": 1084558,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -119371,11 +119418,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T19:01:50.551766+03:30",
+    "finished_at": "2026-12-24T19:36:04.455897+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -119394,7 +119443,7 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 334,
@@ -119403,7 +119452,7 @@
         "missing_audio": 7
       }
     },
-    "queue_size": 4,
+    "queue_size": 5,
     "daily_uploads": {
       "main": 16,
       "short": 10,
@@ -163578,22 +163627,120 @@
         "reviewed_at": 1798126318,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw-8N4LPdt_54IIDiR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "bd897b3b9103067e1c9a482fffbfcba1adeca2f7f793065500d572acbccd7039",
+        "reviewed_at": 1798128371,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy8NfhaBVSJskayfyt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "fe3735da14da02b594bc21bcae11bd9631f3918b82406962abf38f9c5ac8465b",
+        "reviewed_at": 1798128371,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgxchMHswWJ3M1Z1GW54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "97bc0668bdbb838fbc97f9ba992c47603cb7130854883dae7bbce9d6242c449f",
+        "reviewed_at": 1798128372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyVrj0H2tnuLl7_ek54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c567588e1dbbe3c3b40e31cf620cf057a315040f18bce2152bad8814570354fc",
+        "reviewed_at": 1798128372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx8dciJ1uuxNxqejnJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "fd5076874a499d40620db0301951176c393213142102fc929ae4607dab5a5030",
+        "reviewed_at": 1798128372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxbPYZ800gi3tZ-bb14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5ce3eb08c3bff41d488ecca5730cbda2a050acc6976558989296deb788a451a4",
+        "reviewed_at": 1798128372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw5795NrgXmoZG_dLt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "896997f345876a816579c85be83ed15b9b0b90724ed87a8d6fe9edf49a329f78",
+        "reviewed_at": 1798128372,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxGAmtTaWnzwdKJa1h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5ac1d50e2cf4e4db083db69a6136125b1a7fd64f560dc96e4a7d6b6273d836a9",
+        "reviewed_at": 1798128376,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy7BBp5uAzarKT-9U54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "62e67bfbf54f2ceaa5155d855d2425eefccf937d9a5083924d3cb588946e5101",
+        "reviewed_at": 1798128376,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzNLpTPvTbmScKpFdt4AaABAg.Aenw_3XKAgnAeo2zVHU_IU": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2acce56e856e51e46abb9fc84d0d566129336272604f2b005fe7c75e3c872b12",
+        "reviewed_at": 1798128376,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwx6OyMvze-Y8_XV4Z4AaABAg.AenReWcrUrxAeo3EZBCxVE": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "d1f7f06e5a366df7e495e1bce08f59958da638e319f7c03f1aecb0359b7d81ce",
+        "reviewed_at": 1798128377,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgzZ4jwZSkHPtf29TiN4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "65b8380b1f04c453e41329c9a7ba260f5a943a1c6cb13634401add54691ffef9",
+        "reviewed_at": 1798128378,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 277,
-      "write": 650,
-      "moderation_write": 150
+      "read": 288,
+      "write": 700,
+      "moderation_write": 200
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 12,
+      "reviewed": 12,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 11,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -163603,14 +163750,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 277,
-      "write_units": 650,
-      "moderation_write_units": 150
+      "read_units": 288,
+      "write_units": 700,
+      "moderation_write_units": 200
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTAxRVdUUk5SR042VDBSTk1VNTZVWE5OVkdNMVRucGpkMDVxWjNkT2VrMDBUWHBWTTA1RGQybFdWMlF6V2pKU2QxcHVhRTVrUlhSTFlXa3hjVnBXUW5OalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JscElRbTFsUlRFd1V6QndjVXhYY0d4VlIzaDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVU5RVRYbE5hbU41VFhwWk1rNTZXWE5OVkdNMVRucFZORTE2U1hsT2VrbDZUbXBaTTA1cGQybFdWMlEyVGxoa2FsRlZWbEpWTUZWNlVteGFhbEpIYnpGa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1XUXlUa0pTVmtaVVVsUk9SMVp0VGtWaGFsWXdUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -163706,27 +163853,27 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 41,
-            "conversation.model_criticism_keep": 51,
-            "conversation.model_no_reply_needed": 84,
+            "conversation.model_banter_keep": 46,
+            "conversation.model_criticism_keep": 53,
+            "conversation.model_no_reply_needed": 85,
             "conversation.model_reply": 32,
             "conversation.draft_club_only": 3,
             "conversation.insufficient_reply_quality": 19,
-            "conversation.model_delete": 15,
-            "other.removed": 6,
+            "conversation.model_delete": 17,
+            "other.removed": 7,
             "conversation.draft_anchor_mismatch": 14,
             "conversation.review_performance_context": 3,
             "nested.model_uncertain_keep": 3,
             "nested.model_no_reply_needed": 9,
-            "conversation.moderation_unconfirmed": 10,
-            "conversation.review_unconfirmed": 10,
+            "conversation.moderation_unconfirmed": 11,
+            "conversation.review_unconfirmed": 11,
             "conversation.draft_filler": 2,
             "conversation.ready": 13,
             "conversation.sent": 12,
-            "nested.model_banter_keep": 7,
-            "nested.model_delete": 2,
-            "nested.moderation_unconfirmed": 1,
-            "nested.review_unconfirmed": 1,
+            "nested.model_banter_keep": 8,
+            "nested.model_delete": 3,
+            "nested.moderation_unconfirmed": 2,
+            "nested.review_unconfirmed": 2,
             "result.model_banter_keep": 1,
             "result.model_criticism_keep": 2,
             "nested.model_reply": 1,
@@ -163743,6 +163890,7 @@
   },
   "last_successful_run_slot": 998959,
   "footballi_recent_publications": {
+    "1084558": 1798128244.5064566,
     "1084551": 1798126297.2431772,
     "1084550": 1798125633.9376295,
     "1084541": 1798124521.7122402,
@@ -163841,62 +163989,90 @@
     "1084351": 1798043908.0903323,
     "1084350": 1798043908.0903323,
     "1084348": 1798043908.0903323,
-    "1084345": 1798042867.2129467,
-    "1084344": 1798042867.2129467
+    "1084345": 1798042867.2129467
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "81123980af57ed62",
+        "fixture_id": "c8bf34cd3ea6d693",
         "home_team": "فجر سپاسی",
         "away_team": "شمس آذر قزوین",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T19:01:13.870066+03:30",
+        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:01:13.870066+03:30",
+        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "2caf8e418cc5d07e",
+        "fixture_id": "d1f7cf24af11d33a",
         "home_team": "ذوب آهن",
         "away_team": "خیبر خرم آباد",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T19:01:13.870066+03:30",
+        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:01:13.870066+03:30",
+        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "32c9be641b008a92",
+        "fixture_id": "6c28e0aa49e5a25e",
         "home_team": "پیکان",
         "away_team": "سپاهان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T19:01:13.870066+03:30",
+        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:01:13.870066+03:30",
+        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "ff90d709db25d3cc",
+        "fixture_id": "8e2864bc924951e5",
         "home_team": "جزیره قشم",
         "away_team": "آریو اسلامشهر",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-24T19:01:13.870066+03:30",
+        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:01:13.870066+03:30",
+        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-24T19:01:13.870066+03:30",
+    "fetched_at": "2026-12-24T19:33:30.884238+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084558,
+      "published_at": 1798127710.0,
+      "discovered_at": 1798128244.9325569,
+      "url": "https://footballi.net/video/1084558/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "title": "صحبت های سرآسیایی مربی تیم ذوب آهن پس از شکست مقابل خیبر خرم آباد",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,ذوب آهن,خیبر خرم آباد,مجتبی سرآسیایی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-cdad7e6f-2e10-4e94-9c1e-3ac1e3551c1d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/FJmhuZw60KQsTGDQS2kooheKRzMnYda8v7LdxXTi.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084558/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D8%A2%D8%B3%DB%8C%D8%A7%DB%8C%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B0%D9%88%D8%A8-%D8%A2%D9%87%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "source_published_at": 1798127710.0,
+      "source_first_seen_at": 1798128244.5064566,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798128244.9327965,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798129559.7342012
+    },
     {
       "video_id": 1084550,
       "published_at": 1798125415.0,
@@ -164041,35 +164217,6 @@
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
       "next_media_attempt": 1798124531.806705
-    },
-    {
-      "video_id": 1084530,
-      "published_at": 1798122271.0,
-      "discovered_at": 1798122697.7867963,
-      "url": "https://footballi.net/video/1084530/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
-      "title": "نشست خبری رحمتی سرمربی گل گهر قبل از بازی با فولاد",
-      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,فولاد خوزستان,نشست خبری,سیدمهدی رحمتی,گل گهر,گل گهر سیرجان",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-9449d256-ce61-4ef6-8fb9-e6762ce8d6d3.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/odXSLgmxikVoOP7BZRiCQm8zazlyou7sfDLZapIh.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084530/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%DA%AF%D9%84-%DA%AF%D9%87%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%81%D9%88%D9%84%D8%A7%D8%AF",
-      "source_published_at": 1798122271.0,
-      "source_first_seen_at": 1798122694.911353,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798122697.7869322,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "long_review_attempt_at": 1798126343.2162273
     },
     {
       "video_id": 1084528,
@@ -207254,7 +207401,7 @@
         "video_id": "2WYECmNnVt0"
       },
       "footballi:1084541": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "bc43b6e7d339efe501924caab47990a8",
         "generation": 1,
@@ -207270,7 +207417,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084532": {
         "status": "published",
@@ -207310,20 +207459,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
     "updated_at": 1798128203.6801517,
-    "keyboard_codes": [
-      "88763CE2338C"
-    ],
-    "receipts": {
-      "3485": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
