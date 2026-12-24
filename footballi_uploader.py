@@ -538,6 +538,8 @@ def verified_reel_caption(candidate, record, *, held):
 def missing_reel_fact(candidate, card, *, held):
     """Only a verified Instagram Short can use this last-resort authoring path."""
     caption = verified_reel_caption(candidate, card, held=held)
+    if caption and (fact := source_packaging.reel_followup_fact(caption, publication_source_title(candidate))):
+        return fact
     if caption and source_packaging.speaker_quote_title(publication_source_title(candidate), caption) == "":
         return ""
     return source_packaging.reel_title_fact(caption) if caption else ""
@@ -550,6 +552,8 @@ def automatic_instagram_title(candidate, record, *, held=False):
         return ""
     title = publication_source_title(candidate)
     lead = source_packaging.instagram_caption_headline(caption)
+    if source_packaging.reel_followup_fact(caption, title):
+        return ""  # Send the verified factual line to the bounded AI recovery.
     extension = record.get("title_caption_extension")
     if held and isinstance(extension, str) and extension and len(caption + extension) <= 5000:
         # Re-derive from the official text at use time. Never trust a cached draft.
@@ -2047,6 +2051,11 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             return False
         candidate.pop("instagram_caption_hold", None)
         candidate.pop("instagram_caption_retry_at", None)
+        if not (owner_title or recovered_title) and not footballi_show(candidate):
+            recovery_fact = source_packaging.reel_followup_fact(
+                candidate["instagram_raw_caption"], publication_source_title(candidate))
+            if recovery_fact:
+                recovered_title = recovery_fact
         if (not (owner_title or recovered_title) and not footballi_show(candidate)
                 and source_packaging.speaker_quote_title(publication_source_title(candidate),
                                                         candidate["instagram_raw_caption"]) == ""):
