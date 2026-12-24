@@ -1935,12 +1935,27 @@
       "discovery_timestamp": 1798129481.3096113,
       "attempt_count": 4,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798131215.0151572
+      "verified_is_short": false,
+      "duration_seconds": 827.994,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T16:19:32+00:00",
+        "duration_seconds": 827.994,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084550,
@@ -119787,7 +119802,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش حجت احمدی به حاشیه جنجالی",
       "priority_summary": false,
@@ -119854,7 +119869,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T16:53:43.981996+00:00",
+    "finished_at": "2026-12-24T20:25:49.584658+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119894,6 +119909,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 20,
+      "short": 14,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798131233.906324,
@@ -164283,20 +164306,68 @@
         "reviewed_at": 1798130554,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx2dMLx8Rjl1GqGMhV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "0142299a12bbed43b26db234a6fcf320efbbda52c132e6dcc40a0c7a6eadd78c",
+        "reviewed_at": 1798131368,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwlUOj1mMn526PVC5h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "56c34660a2e96379418acabae5a3018ed51735db08b68a42c5a092944ce34c1a",
+        "reviewed_at": 1798131368,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwJLM31tDk17O3kDfZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e3d4366d465f71deca0969a39ec16bef7b5a997a7acd9630de02ed1f154288cf",
+        "reviewed_at": 1798131369,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyXj8iqMlGr2wM2Wbl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "62bb9a7f29746aa542c8e1b53b8373e5c9dad24ff622f2b38e4d0471e049dd14",
+        "reviewed_at": 1798131369,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyveLfs_RNfYjRD6n14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d31c1a549382a28ca84bd5b6cc56861d3d834f62067d65e6f1249af7aa891f16",
+        "reviewed_at": 1798131369,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwsolp5XRBqLZof4j14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "871cf785d442b1a24260be214473ea45d7d57c3f930100970bcb545e8af4e589",
+        "reviewed_at": 1798131369,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 323,
+      "read": 331,
       "write": 800,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -164308,14 +164379,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 323,
+      "read_units": 331,
       "write_units": 800,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVNURk9lazB4VFVSbk0wNVVRWE5OVkdNMVRtcHJkMDFxVlROTmVsVjNUMFJqTVUxRGQybFdWMlEwV2xkR1RHVnJTa2RXTURsTllWWldOa3hVVm1sWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JGbFZkRFpSYTFwWVZEQjRjRlpZYjNST1YwcGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVp6Qk9WRlUxVDFSbmQwNVVZM05OVkdNMVRtcG5kMDlFVVRGT1ZHczFUMFJCTVU1NWQybFdWMlEwVlZadmVGWlVXbFZWYkZvMFVsaEtjVkpZVmxoaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VsZHFSbFpPYkZKVFZtNW9SbU50Y0Vaa1ZtUnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -164411,15 +164482,15 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 50,
-            "conversation.model_criticism_keep": 59,
-            "conversation.model_no_reply_needed": 86,
-            "conversation.model_reply": 34,
+            "conversation.model_banter_keep": 51,
+            "conversation.model_criticism_keep": 60,
+            "conversation.model_no_reply_needed": 89,
+            "conversation.model_reply": 35,
             "conversation.draft_club_only": 4,
-            "conversation.insufficient_reply_quality": 20,
+            "conversation.insufficient_reply_quality": 21,
             "conversation.model_delete": 18,
             "other.removed": 8,
-            "conversation.draft_anchor_mismatch": 14,
+            "conversation.draft_anchor_mismatch": 15,
             "conversation.review_performance_context": 3,
             "nested.model_uncertain_keep": 3,
             "nested.model_no_reply_needed": 9,
@@ -208138,7 +208209,7 @@
         "video_id": "vTqOwgNMBZg"
       },
       "footballi:1084565": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "679251b6174d5e48fc24616ca36febfc",
         "generation": 1,
@@ -208154,7 +208225,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhVckAZtT6H": {
         "status": "published",
@@ -210460,7 +210533,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 57
+      "classified_attempts": 59
     },
     "weekly": {
       "since": "2026-12-21",
@@ -210470,9 +210543,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "ready",
-      "scanned": 598,
-      "unclassified": 11,
+      "status": "invalid_classifications",
+      "scanned": 600,
+      "unclassified": 12,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -210644,7 +210717,7 @@
           "related": 8
         }
       ],
-      "queued": 19,
+      "queued": 20,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -217968,6 +218041,25 @@
           ],
           "topic": "press"
         }
+      },
+      "fzoQBaKHmkg": {
+        "title": "حاجی عیدی: بازیکن سپاهان هستم و تمرکزم روی این تیم است",
+        "published_at": "2026-12-24T16:55:42Z",
+        "generation": 4,
+        "signature": "dc653ddac661a987ffb981a2810848850fd0bc873518814970af0c3d05ae315c",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
+      },
+      "-_s7Aty-gNc": {
+        "title": "واکنش حجت احمدی به حاشیه جنجالی",
+        "published_at": "2026-12-24T16:54:10Z",
+        "generation": 4,
+        "signature": "d09ba0c1b55265856ddd25e30b4bdc3c028a3ee030b7ae9a035503782800d969",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -218516,15 +218608,6 @@
       "created_at": 1798130027.1286743,
       "checks": 1,
       "next_check": 1798131442.1357546
-    },
-    "-_s7Aty-gNc": {
-      "source_id": "instagram:DhVn7qGNU_I",
-      "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/961618600_1806441207856756_7989348750675387758_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTMyNjI2MjYwODc0NDM5MjEyMTI3MDcxMjUwMzA1MTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=JOeU0nXsqcUQ7kNvwGrth7r&_nc_oc=Adoj2bzaNsHKYwirqRZzqlL7jLIICqzdpInDZChBBkgyB8tzbuuMcGk8KsXYUQAj4x5zVRAi7m1IZ1BO4S9la4cP&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=393go3gkI9FD3I0K7cEdVw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXsxZWrkcCJBx2X7UMot9tdnaf9qKxxJ3D2ODcyJXWWdQ&oe=6B333350",
-      "sha256": "4c8e7d46c4737ead0833077c58749aaf43645e4e58174946940c8e1db6916a0a",
-      "created_at": 1798131233.9063184,
-      "checks": 1,
-      "next_check": 1798132544.7002902,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
