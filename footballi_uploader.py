@@ -3008,7 +3008,7 @@ def long_review_order(item, now):
     return (priority, attempted, due_at)
 
 
-def process_long_review(state, transfer_deadline):
+def process_long_review(state, transfer_deadline, handoff=None):
     """Spend the otherwise idle transfer slot on at most one due, unapproved source."""
     if not originals.originals_only() or telegram.preview_only():
         return
@@ -3072,6 +3072,9 @@ def process_long_review(state, transfer_deadline):
         if key in telegram.review_state(state)["items"]:
             reviewer.refresh_keyboard(state)
             save_state(state)
+            if (handoff and result == "complete" and not item.get("is_short")
+                    and not item.get("verified_is_short") and exact_source_retry_url(item)):
+                handoff.stage(key, telegram.review_state(state)["items"][key], os.path.join(directory, "review.mp4"))
 
 
 def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False, prefetched_review=None):
@@ -3345,16 +3348,21 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
     return trusted_staged
 
 
-def process_large_media():
+def process_large_media(*, handoff=None):
     """Process one eligible transfer after the ordinary workflow stages."""
     if telegram.preview_only():
         print("[LARGE-MEDIA] Skipped: Telegram is in preview mode.")
         return
     state = load_state()
+    if handoff is None and os.getenv("FOOTBALLI_DROPBOX_BUNDLE"):
+        import dropbox_review
+        handoff = dropbox_review.from_environment(state, save_state)
+    if handoff:
+        handoff.prune(state.get("telegram_review", {}).get("items", {}))
     quota_key = get_quota_reset_key()
     if blocked := platform_upload_block(state, quota_key):
         print(f"[LARGE-MEDIA] Not attempted: {blocked}.")
-        return process_long_review(state, time.monotonic() + large_media.TRANSFER_SECONDS)
+        return process_long_review(state, time.monotonic() + large_media.TRANSFER_SECONDS, handoff)
     now = datetime.now(ZoneInfo("Asia/Tehran"))
     policy = state.get("learning") or build_policy(state, now)
     uploaded = set(state["uploaded_urls"])
@@ -3376,6 +3384,14 @@ def process_large_media():
         if publication_block(item, item.get("category", "VIDEO"), state, policy, now):
             continue
 
+        if handoff and exact_source_retry_url(item):
+            card = state["telegram_review"]["items"][identity[0]]
+            with tempfile.TemporaryDirectory(prefix="footballi-local-", dir=os.getenv("RUNNER_TEMP")) as directory:
+                if handoff.restore(identity[0], card, os.path.join(directory, "video.mp4")):
+                    publish_large_file(state, item, identity, directory, policy, uploaded, seen)
+                    handoff.prune(state["telegram_review"]["items"])
+                    return
+
         referer = item.get("source_url") or item["url"]
         try:
             representation = large_media.probe(identity[1], referer)
@@ -3389,10 +3405,10 @@ def process_large_media():
         if representation and representation.size > large_media.MAX_BYTES:
             print("[LARGE-MEDIA] Approved source exceeds the 1 GiB transfer cap.")
         if checked >= 3:
-            return process_long_review(state, transfer_deadline)
+            return process_long_review(state, transfer_deadline, handoff)
     else:
         print("[LARGE-MEDIA] No approved large-file retry was ready to download.")
-        return process_long_review(state, transfer_deadline)
+        return process_long_review(state, transfer_deadline, handoff)
 
     with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
         path = os.path.join(directory, "video.mp4")
@@ -3405,23 +3421,27 @@ def process_large_media():
             retain_media_retry(item, state, "large_download_failed", priority=priority)
             return
         print(f"[LARGE-MEDIA] Downloaded {representation.size:,} bytes; rechecking the usual publication gates.")
-        deadline = time.monotonic() + PUBLISHING_BUDGET_SECONDS
-        quota_key = get_quota_reset_key()
-        if platform_upload_block(state, quota_key):
-            return
-        youtube = get_youtube_client()
-        if not youtube:
-            return
-        try:
-            channel = fetch_channel_existing_videos(youtube, state, max_items=180)
-            known_titles = {normalize_persian(t).lower()
-                            for t in state["uploaded_titles"] + state["seen_raw_titles"]}
-            known_titles.update(normalize_persian(row["title"]).lower() for row in channel)
-            priority_now = is_priority_item(item, state, datetime.now(ZoneInfo("Asia/Tehran")))
-            process_queue(youtube, state, policy, quota_key, known_titles, uploaded, seen, directory,
-                          deadline, priority_only=originals.originals_only() or priority_now, prefetched=identity)
-        finally:
-            save_state(state)
+        return publish_large_file(state, item, identity, directory, policy, uploaded, seen)
+
+
+def publish_large_file(state, item, identity, directory, policy, uploaded, seen):
+    deadline = time.monotonic() + PUBLISHING_BUDGET_SECONDS
+    quota_key = get_quota_reset_key()
+    if platform_upload_block(state, quota_key):
+        return
+    youtube = get_youtube_client()
+    if not youtube:
+        return
+    try:
+        channel = fetch_channel_existing_videos(youtube, state, max_items=180)
+        known_titles = {normalize_persian(t).lower()
+                        for t in state["uploaded_titles"] + state["seen_raw_titles"]}
+        known_titles.update(normalize_persian(row["title"]).lower() for row in channel)
+        priority_now = is_priority_item(item, state, datetime.now(ZoneInfo("Asia/Tehran")))
+        process_queue(youtube, state, policy, quota_key, known_titles, uploaded, seen, directory,
+                      deadline, priority_only=originals.originals_only() or priority_now, prefetched=identity)
+    finally:
+        save_state(state)
 
 
 def main():
