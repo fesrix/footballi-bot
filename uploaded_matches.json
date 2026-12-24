@@ -119460,7 +119460,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T16:24:41.817698+00:00",
+    "finished_at": "2026-12-24T19:55:30.349989+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
@@ -119481,6 +119481,24 @@
     "learning": {
       "revision": "7edc3e3a3b92c16d",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 4,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 334,
+        "editorial_approval_missing": 15,
+        "quality_or_format_rejected": 648,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 18,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798120988.921934,
@@ -163755,20 +163773,44 @@
         "reviewed_at": 1798128855,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw6gOi-DPk_EkKi_DF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "01e9eaf5a700802609f6af406965f1d22695ee3ba4f65f918683a881602fb5a4",
+        "reviewed_at": 1798129539,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzEUeEcy1A6WxpBViN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "604df1973522e95041fb227c08de210702858daf95b8ed1a8865a497c96279cd",
+        "reviewed_at": 1798129539,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwhdK1FcxiIJcaMpcJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "88e36a1c26f73cc9ebbe1273da221b219e5af986e1e2311ac3c62f2b2142bc67",
+        "reviewed_at": 1798129539,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 296,
+      "read": 304,
       "write": 700,
       "moderation_write": 200
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -163780,14 +163822,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 296,
+      "read_units": 304,
       "write_units": 700,
       "moderation_write_units": 200
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVU1RVl6QlBSRlUxVFhwck5FMVVSWE5OVkdNMVRucEpNRTU2VVRST1ZHdDZUMVJuZUUxVGQybFdWMlF6VGpBMVIyRldSa1JUUjFaNVdrVmFiVTVZVGpaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak0xUnJXbkJWVlU1SldsaEthMUp0V1RGak0zQkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVZYZE9hazE1VFhwWmVFOVVaM05OVkdNMVRucEZNRTVVUVRKTmVrbDZUbXBGTlU5RGQybFdWMlEyVG0xYVdWTkZNVkJTYm14NFkwaEdOR1JZYTNoVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1scHNhRWxVVlRsSFpWaEdkMk5ZYURGbFZFWlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -163883,12 +163925,12 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 46,
-            "conversation.model_criticism_keep": 53,
+            "conversation.model_banter_keep": 47,
+            "conversation.model_criticism_keep": 54,
             "conversation.model_no_reply_needed": 85,
-            "conversation.model_reply": 32,
-            "conversation.draft_club_only": 3,
-            "conversation.insufficient_reply_quality": 19,
+            "conversation.model_reply": 33,
+            "conversation.draft_club_only": 4,
+            "conversation.insufficient_reply_quality": 20,
             "conversation.model_delete": 17,
             "other.removed": 7,
             "conversation.draft_anchor_mismatch": 14,
@@ -164126,7 +164168,9 @@
       "discovery_timestamp": 1798129481.8176754,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -164475,7 +164519,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798124531.806705
+      "next_media_attempt": 1798131224.9393096,
+      "long_review_attempt_at": 1798129544.9393091
     },
     {
       "video_id": 1084528,
@@ -207759,14 +207804,20 @@
         "generation": 1,
         "sha256": "ca8b60c92f3f544718c9c5a8cd2805dae70c8ad746a250fc2a21389135f90b1e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nوقتی حتی سرمربی هم کلافه شد؛\nhttps://www.instagram.com/p/DhVjrDatLhh/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798127313.0\nشورت | 56 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nوقتی حتی سرمربی هم کلافه شد؛\nhttps://www.instagram.com/p/DhVjrDatLhh/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798127313.0\nشورت | 56 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3491
       }
     },
     "updated_at": 1798128203.6801517,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B6A0923E009C",
+      "0064B24FFA2D",
+      "C493EE4C3E88",
+      "679251B6174D"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -209920,7 +209971,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 52
+      "classified_attempts": 53
     },
     "weekly": {
       "since": "2026-12-21",
@@ -209930,9 +209981,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "ready",
-      "scanned": 593,
-      "unclassified": 9,
+      "status": "invalid_classifications",
+      "scanned": 594,
+      "unclassified": 10,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -217377,6 +217428,14 @@
           ],
           "topic": "press"
         }
+      },
+      "vTqOwgNMBZg": {
+        "title": "نشست خبری رحمتی سرمربی گل گهر قبل از بازی با فولاد",
+        "published_at": "2026-12-24T16:15:16Z",
+        "generation": 4,
+        "signature": "a6b2557a3f600926c48deabc736a8d4c37ee93ccfbd7cb4f112aa8fd4d37c9c4",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
       }
     },
     "scan": {
