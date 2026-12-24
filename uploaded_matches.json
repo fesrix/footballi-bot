@@ -119099,11 +119099,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T13:52:26.611256+00:00",
+    "finished_at": "2026-12-24T17:25:05.308851+03:30",
     "new_web_candidates": 8,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -119120,6 +119122,24 @@
     "learning": {
       "revision": "7edc3e3a3b92c16d",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 0,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 334,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 642,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798117545.10855,
@@ -163020,41 +163040,55 @@
         "reviewed_at": 1798117563,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz3-CvgjpedrkqALjt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "1d35c56e73017080acfab89c12cb9af995f03118e2bc15d4471a9c177dd31d5d",
+        "reviewed_at": 1798120512,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz5_5FF3eggRYJ80lB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d142b77e1b5389afa375140d844e966315c66370595383494a22bb28f6ffbe3a",
+        "reviewed_at": 1798120512,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 208,
+      "read": 216,
       "write": 550,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 8,
-      "ai_retries": 8,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 208,
+      "read_units": 216,
       "write_units": 550,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWsxNlp6SlBSR040VFVSck1rNVVRWE5OVkdNMVRtcFplazlFV1RST2VrVjNUMVJaTVUxRGQybFdWMlEyVXpGa1JWVXdaek5PTUhjeFZGY3hRMWt5T1VSU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RGWXdVbFJUUkdNelZFUldUbUpWU21waU1FNUhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1cVozZE9SRmswVDBSbk1VNUVSWE5OVkdNMVRtcFJNazlFUVRCT2FtYzBUMFJWTUUxVGQybFdWMlEwVTFaQ2VWUnROVWxqUmxwUFQxVTVWbEl5Um1GVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NsVklTazlpYTJoM1ZtczBOVlF4VmtoWlZuQlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -163150,9 +163184,9 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 32,
+            "conversation.model_banter_keep": 33,
             "conversation.model_criticism_keep": 38,
-            "conversation.model_no_reply_needed": 68,
+            "conversation.model_no_reply_needed": 69,
             "conversation.model_reply": 31,
             "conversation.draft_club_only": 3,
             "conversation.insufficient_reply_quality": 19,
@@ -163366,7 +163400,9 @@
       "discovery_timestamp": 1798120343.8601608,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084523,
@@ -163393,7 +163429,9 @@
       "discovery_timestamp": 1798120344.0853117,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084519,
@@ -163420,7 +163458,9 @@
       "discovery_timestamp": 1798120344.7713192,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084514,
@@ -163447,7 +163487,9 @@
       "discovery_timestamp": 1798120345.4699197,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798121700.5230932
     },
     {
       "video_id": 1084513,
@@ -163474,7 +163516,9 @@
       "discovery_timestamp": 1798120346.6112123,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -163551,7 +163595,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798120394.4934316
+      "next_media_attempt": 1798122197.8405824,
+      "long_review_attempt_at": 1798120517.8405817
     },
     {
       "video_id": 1084511,
