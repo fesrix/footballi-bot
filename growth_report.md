@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-23 → 2026-12-21
-- Tracked videos: 654
+- Tracked videos: 655
 - Queue size: 3
 - Uploads today: 39
 
@@ -14,25 +14,25 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 1 new website candidates and 3 new Instagram candidates.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 11 videos: Waiting for editorial approval.
+- Sent 5 Telegram review cards.
+- Telegram review, 15 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 649 videos: The file did not pass the video quality or format checks.
 - Telegram review, 334 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 239 | 1957097 | 872273.0 | 1959 |
+| SHORTS | 240 | 1957097 | 872273.0 | 1959 |
 | VIDEO | 375 | 337463 | 577396.0 | 629 |
 | SUMMARY | 19 | 44485 | 159482.0 | 85 |
 | POSHTE_KHAT | 12 | 5978 | 14625.0 | 15 |
@@ -53,7 +53,6 @@
 - Candidates with an Analytics adjustment: 0
 - main: 247 mature samples, preferred Tehran times: 17:00
 - short: 180 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 21:01 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-24
