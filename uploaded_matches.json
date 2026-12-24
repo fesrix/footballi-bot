@@ -1953,12 +1953,37 @@
       "discovery_timestamp": 1798128244.9327965,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798133982.6703823,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "interview:صحبت های",
+      "fixture_id": "bdec29b166d2b507",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-25T03:19:09.724407+03:30",
+      "home_team": "ذوب آهن",
+      "away_team": "خیبر خرم آباد",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-24T21:19:09.724407+03:30",
+      "duration_seconds": 322.022,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T15:55:10+00:00",
+        "duration_seconds": 322.022,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084582,
@@ -120380,7 +120405,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش ساکت الهامی به پیشنهاد احتمالی بارسلونا به بازیکن پیکان؛ واقعی یا هوش مصنوعی؟",
       "priority_summary": false,
@@ -120409,7 +120434,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T17:49:28.932620+00:00",
+    "finished_at": "2026-12-24T21:21:37.429624+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -120448,6 +120473,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 24,
+      "short": 19,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798134575.889456,
@@ -164973,12 +165006,20 @@
         "reviewed_at": 1798134448,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx22oslThSGvmFDgMN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b4666495b707fdd693bbc5fc5252fd0961bc0dbd693e67c37d25048c2d1ad194",
+        "reviewed_at": 1798134704,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 373,
+      "read": 381,
       "write": 800,
       "moderation_write": 250
     },
@@ -164998,14 +165039,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 373,
+      "read_units": 381,
       "write_units": 800,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1cVVYcFBSRUYzVFhwTk5VMTZVWE5OVkdNMVQwUkJNazVFVFRSTlJFRjZUWHByZWs1RGQybFdWMlExV1ZWT1NXUnFUa3BqYmxwS1UwWkJNbVJxYUVoV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FGRXdhREpOTUd4NVpHdHNTVlZFV2pKUFJXUlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDAxVVl6Sk5SRkUwVDBSUk5FOUVaM05OVkdNMVQwUkJlRTU2V1hkT1JHYzBUa1JuTkU5RGQybFdWMlF6VWtaV1JWcElhRmxUV0doU1RUQkpkR0l3TURWT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1JWWlZVbXRsUm1oS1pVWkZlbEZwTVhaVVZHc3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -165101,7 +165142,7 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 55,
+            "conversation.model_banter_keep": 56,
             "conversation.model_criticism_keep": 62,
             "conversation.model_no_reply_needed": 92,
             "conversation.model_reply": 37,
@@ -209061,7 +209102,7 @@
         "video_id": "phsVpN7JUH0"
       },
       "footballi:1084558": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "764997f94ec38dbaf3d6100b99bdf949",
         "generation": 1,
@@ -209077,7 +209118,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084582": {
         "status": "approved",
@@ -211258,7 +211301,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 66
+      "classified_attempts": 68
     },
     "weekly": {
       "since": "2026-12-21",
@@ -211268,9 +211311,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "ready",
-      "scanned": 607,
-      "unclassified": 12,
+      "status": "invalid_classifications",
+      "scanned": 609,
+      "unclassified": 13,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -211286,7 +211329,7 @@
       "proposed": [
         {
           "title": "باشگاه صنعت نفت",
-          "videos": 12,
+          "videos": 13,
           "required": 0,
           "reason": "managed_by_archive",
           "demand_signals": 4,
@@ -211419,12 +211462,12 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 35
+          "related": 36
         },
         {
           "id": "PLbkRMdNrkiSE",
           "title": "نشست‌های خبری فوتبال ایران",
-          "related": 14
+          "related": 15
         },
         {
           "id": "PLc1DV-r4ubgE",
@@ -211442,7 +211485,7 @@
           "related": 8
         }
       ],
-      "queued": 30,
+      "queued": 32,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -218868,6 +218911,27 @@
           ],
           "topic": "other"
         }
+      },
+      "HYkVUQjxxwk": {
+        "title": "واکنش ساکت الهامی به پیشنهاد احتمالی بارسلونا به بازیکن پیکان؛ واقعی یا هوش مصنوعی؟",
+        "published_at": "2026-12-24T17:50:01Z",
+        "generation": 4,
+        "signature": "22894d93d81f57aa8bb7f7a7cf9105bb047f3c542122e87d95726d5ae967bc4d",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
+      },
+      "CwouukXBZYs": {
+        "title": "کنفرانس خبری سعید دقیقی پیش از بازی برابر صنعت نفت",
+        "published_at": "2026-12-24T17:48:33Z",
+        "generation": 4,
+        "signature": "e16f668eb1253972e7df86b65997129fb1b727c9f242845fd1b2079b5f431182",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "صنعت نفت"
+          ],
+          "topic": "press"
+        }
       }
     },
     "scan": {
@@ -219424,15 +219488,6 @@
       "created_at": 1798134325.9807236,
       "checks": 1,
       "next_check": 1798135631.0482004
-    },
-    "HYkVUQjxxwk": {
-      "source_id": "instagram:DhVvVQ_NQqe",
-      "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958165967_40905499879065462_573969436005075620_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTM1ODgwODY3OTcxMzQzODExODU1Njc0MDcyMDM2Njk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=XbljTLmLMKcQ7kNvwEUqMgS&_nc_oc=AdrQotxATQmaA82zzmY6DNgwhYFIQxyZBcP9ILjF74bL6SPLDGPz4HwSu67dfiIV-8U&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=8BDEkdaUiW2zQbwB79poJg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXGei-_G9OCapHcCvJapWmbYUZ56ZVDUVa-Sz-GxRvRGQ&oe=6B333B84",
-      "sha256": "996353e803386e1c7f78657698e42415d2692e42ee4d17ee248d25f357da91d1",
-      "created_at": 1798134575.8894508,
-      "checks": 1,
-      "next_check": 1798135892.4851277,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
