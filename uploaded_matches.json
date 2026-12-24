@@ -118217,7 +118217,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "شوخی بیژن طاهری با آرش افشین؛",
       "priority_summary": false,
@@ -118320,7 +118320,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T09:14:21.192099+00:00",
+    "finished_at": "2026-12-24T12:46:47.403937+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -118361,6 +118361,14 @@
         "quality_or_format_rejected": 624,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 7,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798103683.520966,
@@ -161651,41 +161659,50 @@
         "reviewed_at": 1798103084,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwh0IlKX71RFLEmCZt4AaABAg": {
+        "status": "replied",
+        "reason": "BANTER_KEEP",
+        "hash": "0a4a69440abac55211d50f4d66c6760d026b3a0907d4ece223debde12fe20ec4",
+        "reviewed_at": 1798103819,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "Ugwh0IlKX71RFLEmCZt4AaABAg.AenMV0yMGIGAenMyKPhda6",
+        "video": "22Zj4EEGhbc",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 54,
-      "write": 300,
+      "read": 66,
+      "write": 350,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 9,
-      "reviewed": 9,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 9,
-      "replied": 0,
+      "reviewed_no_reply": 0,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
-      "retries": 8,
-      "ai_retries": 8,
+      "retries": 0,
+      "ai_retries": 0,
       "archive_pages": 3,
       "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [
-        "ai_unavailable"
-      ],
+      "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 54,
-      "write_units": 300,
+      "read_units": 66,
+      "write_units": 350,
       "moderation_write_units": 50
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNlozbE9WRVV4VFhwck5VMXFWWE5OVkdNMVRtcG5lazlFU1RGTlZGVjZUMVJyZVU1VGQybFdWMlF6VlhwTmQxTklTbTFVYkd0NFYwUkdSMVo2VlRCYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1ZFMTZRa2xqYlZwUFYxUkdXVTFWV2xoT1ZGSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1VVVUTk9hbFV6VFdwak5FMVVXWE5OVkdNMVRtcGpNVTVFWXpKT1ZHTjVUbnBuZUU1cGQybFdWMlF6WVc1d2NGRjVNVFpWZWs1V1ZFUnNSRTVFVWpCaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NXVnRiRVJNV0hCVVRURldUVTlWVFRCT1NGSnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -161784,7 +161801,7 @@
             "conversation.model_banter_keep": 18,
             "conversation.model_criticism_keep": 27,
             "conversation.model_no_reply_needed": 44,
-            "conversation.model_reply": 19,
+            "conversation.model_reply": 20,
             "conversation.draft_club_only": 1,
             "conversation.insufficient_reply_quality": 11,
             "conversation.model_delete": 13,
@@ -161796,8 +161813,8 @@
             "conversation.moderation_unconfirmed": 9,
             "conversation.review_unconfirmed": 9,
             "conversation.draft_filler": 2,
-            "conversation.ready": 8,
-            "conversation.sent": 7,
+            "conversation.ready": 9,
+            "conversation.sent": 8,
             "nested.model_banter_keep": 3,
             "nested.model_delete": 1,
             "nested.moderation_unconfirmed": 1,
@@ -162026,7 +162043,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798102926.9624846
+      "next_media_attempt": 1798105515.5376089,
+      "long_review_attempt_at": 1798103835.5376086
     },
     {
       "video_id": 1084453,
@@ -206189,7 +206207,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 31
+      "classified_attempts": 35
     },
     "weekly": {
       "since": "2026-12-21",
@@ -206199,9 +206217,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "ready",
-      "scanned": 572,
-      "unclassified": 3,
+      "status": "invalid_classifications",
+      "scanned": 576,
+      "unclassified": 4,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -206373,7 +206391,7 @@
           "related": 8
         }
       ],
-      "queued": 0,
+      "queued": 3,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -213427,6 +213445,47 @@
           ],
           "topic": "other"
         }
+      },
+      "R5hgxCw8Rzo": {
+        "title": "شوخی مهدی‌پور با چشمی؛",
+        "published_at": "2026-12-24T09:15:06Z",
+        "generation": 4,
+        "signature": "8b9f1fbfa823f1e25ff44ccd074da0ceedc36b89edfaa82347cab473ea6e3b00",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "u-KI54uH-Ug": {
+        "title": "شوخی بیژن طاهری با آرش افشین؛",
+        "published_at": "2026-12-24T09:14:43Z",
+        "generation": 4,
+        "signature": "0311317ae4f2f5a7da54a9763afd2ef4ff4ced91cc9c8a373024c13fe45af076",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "uD2MuCNOjqU": {
+        "title": "صحبت‌های جنجالی پیروز: با ۱۰ هم بروم داخل دعوا، باید برنده شوم!",
+        "published_at": "2026-12-24T09:14:34Z",
+        "generation": 4,
+        "signature": "33eed3724ce4a16ac5a69abb4e6fdbd5268251fe27f971963e8106adc212bedb",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "0lyxO_ev5FA": {
+        "title": "حواشی بازی ملوان 1-3 استقلال از زاویه دوربین فوتبالی",
+        "published_at": "2026-12-24T09:13:40Z",
+        "generation": 4,
+        "signature": "6333ef4bc5d9298d3f76328d77cf8e7b3ed5716a2e1a15ad835a0b022df34627",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -213968,15 +214027,6 @@
     }
   },
   "instagram_cover_pending": {
-    "u-KI54uH-Ug": {
-      "source_id": "instagram:DhUii5wN7vO",
-      "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/964456713_1173169445123856_8939523819053556930_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTAyMTA5NjIyMzQ4ODk3NDE3NDA1NzIwODExOTQ3NzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=S10_M1Uk8RQQ7kNvwG__LQn&_nc_oc=Ado9ITk-QLvh4ggCBo4tZQicv21gGyh-T1R_7u5BqYRtklrZRh1K1mnngXXa98OfXvbVEh4kk1pWmEjYEF2Ch7Hj&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=needvfSzSkt3c13g2Mo8sw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUYdbtGjEzH-PuX5IWPhtZSkFOddvSLGcRDbwfXm8FHrQ&oe=6B32B835",
-      "sha256": "85aded32485c7c446391590f780b50da44cd3312b5240beb0f1614420c86af6b",
-      "created_at": 1798103670.453869,
-      "checks": 1,
-      "next_check": 1798105000.6409116,
-      "sending": true
-    },
     "uD2MuCNOjqU": {
       "source_id": "instagram:DhUgAzmtp4S",
       "url": "https://instagram.faus1-1.fna.fbcdn.net/v/t51.71878-15/958331469_2012271576413745_3684938088468204202_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTAwOTk1NzA2NjM1MDA5ODE4NDk0NTc5MjI5MjU0NDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=wlTbtjrTI10Q7kNvwGtrtVn&_nc_oc=AdofVdJM1lGpp74niam4AmMYDa5VCrerK4sfkMTR3-mt9hevXgSgCkrc9XVuw9Rw8O8StKec6hxQ7_YMqtwI2xY4&_nc_zt=23&_nc_ht=instagram.faus1-1.fna&_nc_gid=grUJFgIk2_QbDaFacst7Ow&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWpRWIeWltkl5rxtJnZpg9_dKyBKpiFkj-FFL19kbNeDg&oe=6B32ACA4",
