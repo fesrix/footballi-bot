@@ -1705,7 +1705,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 504,
+      "attempt_count": 506,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1776,7 +1776,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 379,
+      "attempt_count": 381,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1831,7 +1831,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 128,
+      "attempt_count": 130,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2804,7 +2804,7 @@
     "count": 7
   },
   "last_upload_timestamp": 1798071046.101726,
-  "last_apify_check": 1798081321.6359599,
+  "last_apify_check": 1798097503.100798,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -5149,7 +5149,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084439,
+  "max_seen_video_id": 1084443,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -115356,9 +115356,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T10:33:06.345371+03:30",
-    "new_web_candidates": 3,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-24T07:31:20.233258+00:00",
+    "new_web_candidates": 2,
+    "new_instagram_candidates": 3,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -115377,24 +115377,6 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 323,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 620,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 6,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798066561.386577,
@@ -158309,6 +158291,8 @@
   },
   "last_successful_run_slot": 998942,
   "footballi_recent_publications": {
+    "1084443": 1798097479.543603,
+    "1084441": 1798097479.543603,
     "1084439": 1798095696.6573324,
     "1084438": 1798095696.6573324,
     "1084437": 1798095696.6573324,
@@ -158406,9 +158390,7 @@
     "1084242": 1798026204.7662356,
     "1084241": 1798026204.7662356,
     "1084239": 1798026204.7662356,
-    "1084238": 1798026204.7662356,
-    "1084237": 1798026204.7662356,
-    "1084235": 1798025486.6859417
+    "1084238": 1798026204.7662356
   },
   "live_fixtures": {
     "fixtures": [
@@ -158420,7 +158402,7 @@
         "kickoff_at": "2026-12-24T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T10:31:05.054700+03:30",
+        "fetched_at": "2026-12-24T11:00:55.159793+03:30",
         "parser_version": 1
       },
       {
@@ -158431,7 +158413,7 @@
         "kickoff_at": "2026-12-24T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T10:31:05.054700+03:30",
+        "fetched_at": "2026-12-24T11:00:55.159793+03:30",
         "parser_version": 1
       },
       {
@@ -158442,27 +158424,221 @@
         "kickoff_at": "2026-12-24T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T10:31:05.054700+03:30",
+        "fetched_at": "2026-12-24T11:00:55.159793+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "0489fd8908dd1f20",
+        "fixture_id": "88058c2e8b4a8fd3",
         "home_team": "جزیره قشم",
         "away_team": "آریو اسلامشهر",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-24T10:31:05.054700+03:30",
+        "kickoff_at": "2026-12-24T11:00:55.159793+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T10:31:05.054700+03:30",
+        "fetched_at": "2026-12-24T11:00:55.159793+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-24T10:31:05.054700+03:30",
+    "fetched_at": "2026-12-24T11:00:55.159793+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 0,
+      "published_at": 1798093079.0,
+      "discovered_at": 1798097503.0999355,
+      "url": "https://www.instagram.com/p/DhUii5wN7vO/",
+      "title": "شوخی بیژن طاهری با آرش افشین؛",
+      "description": "📌 شوخی بیژن طاهری با آرش افشین؛ \nبچه بودیم عکس‌هایت را جمع می‌کردیم!\n\n#استقلال#ملوان",
+      "instagram_raw_caption": "📌 شوخی بیژن طاهری با آرش افشین؛ \nبچه بودیم عکس‌هایت را جمع می‌کردیم!\n\n#استقلال#ملوان",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 23, 2026. May be an image of one or more people, people playing football, sports equipment and text.",
+        "hashtags": [
+          "استقلال",
+          "ملوان"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29590329610586087"
+        }
+      },
+      "mp4_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM1FBUWly6LeaPdpbAFUhsvH-qBX9NrY6tS1aLEA-tq2tfdsbn8OgXfsufp66Pf-v-rh56dmzFRtT5j4EuSQ0A0_iPTNW0JDT9b_5E.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=Wjt4ejPIEREQ7kNvwGiXfem&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc0MDU3MTc3NDUyODE0MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9c9ae40e775e98cc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zRkVERjk2Nzg2NTU0Q0NFOEIxQkVCOTA0MkQ3NkNEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI5NTU3NTAzQ0Q5MTRFNTU5QjY5RUU4RkIxMzE2REYzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYqp2lzsKXBhUCKAJDMywXQDgzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=needvfSzSkt3c13g2Mo8sw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzUm5YgV61vVd6LPBZHjQekIH2EDaaDAfNArZZ9ev7R-4pVJbuTXIq9azyEBYBfX238C43p1S6ohJURRLoS57MgPiuoU8sJf9I57yyrbv533zY-aavVO_ekF9mg&oh=00_AQXifBr_XCr369VUkb-ZevC5Wz8tcBSHXLl9Q-mgOl2j4A&oe=6B2EA5E8",
+      "poster_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/964456713_1173169445123856_8939523819053556930_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTAyMTA5NjIyMzQ4ODk3NDE3NDA1NzIwODExOTQ3NzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=S10_M1Uk8RQQ7kNvwG__LQn&_nc_oc=Ado9ITk-QLvh4ggCBo4tZQicv21gGyh-T1R_7u5BqYRtklrZRh1K1mnngXXa98OfXvbVEh4kk1pWmEjYEF2Ch7Hj&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=needvfSzSkt3c13g2Mo8sw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUYdbtGjEzH-PuX5IWPhtZSkFOddvSLGcRDbwfXm8FHrQ&oe=6B32B835",
+      "instagram_cover": {
+        "source_id": "instagram:DhUii5wN7vO",
+        "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/964456713_1173169445123856_8939523819053556930_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTAyMTA5NjIyMzQ4ODk3NDE3NDA1NzIwODExOTQ3NzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=S10_M1Uk8RQQ7kNvwG__LQn&_nc_oc=Ado9ITk-QLvh4ggCBo4tZQicv21gGyh-T1R_7u5BqYRtklrZRh1K1mnngXXa98OfXvbVEh4kk1pWmEjYEF2Ch7Hj&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=needvfSzSkt3c13g2Mo8sw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUYdbtGjEzH-PuX5IWPhtZSkFOddvSLGcRDbwfXm8FHrQ&oe=6B32B835"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhUii5wN7vO",
+        "video_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM1FBUWly6LeaPdpbAFUhsvH-qBX9NrY6tS1aLEA-tq2tfdsbn8OgXfsufp66Pf-v-rh56dmzFRtT5j4EuSQ0A0_iPTNW0JDT9b_5E.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=Wjt4ejPIEREQ7kNvwGiXfem&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc0MDU3MTc3NDUyODE0MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9c9ae40e775e98cc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zRkVERjk2Nzg2NTU0Q0NFOEIxQkVCOTA0MkQ3NkNEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI5NTU3NTAzQ0Q5MTRFNTU5QjY5RUU4RkIxMzE2REYzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYqp2lzsKXBhUCKAJDMywXQDgzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=needvfSzSkt3c13g2Mo8sw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzUm5YgV61vVd6LPBZHjQekIH2EDaaDAfNArZZ9ev7R-4pVJbuTXIq9azyEBYBfX238C43p1S6ohJURRLoS57MgPiuoU8sJf9I57yyrbv533zY-aavVO_ekF9mg&oh=00_AQXifBr_XCr369VUkb-ZevC5Wz8tcBSHXLl9Q-mgOl2j4A&oe=6B2EA5E8",
+        "audio_url": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m78/AQMuADS4MchLKJUOjttVFXcIXIw1_ARav_wAiaSYeradbaQ18frg5h5o7qj3QXDfsW6yumxOOuF3QKgUSh_RHd6dlKfKLqsMJDBqpU4.mp4?_nc_cat=100&_nc_sid=9ca052&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=BolyN9kmN4oQ7kNvwEAmCeA&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNzQwNTcxNzc0NTI4MTQwLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI0LCJiaXRyYXRlIjo3ODM3OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=needvfSzSkt3c13g2Mo8sw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U03jKqGFdLQc_wT7UjFup44fFc0u7WmpWeo0rtXrEzIkVElTk_VrgoAgfor2NdAuDYggvH_RUtRypu07m0VZgJxjyR8H3groKT3QWqGdyoICv7jn1S7szbnc8AM&oh=00_AQUXTLx15zBzWgV4YmAZrUQYl9Zm4ECkRm5MkL9OEg8gsQ&oe=6B2E99C9",
+        "audio_id": "29590329610586087"
+      },
+      "site_views": 158216,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhUii5wN7vO/",
+      "source_published_at": 1798093079.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798097503.1002235,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798091784.0,
+      "discovered_at": 1798097503.100326,
+      "url": "https://www.instagram.com/p/DhUgAzmtp4S/",
+      "title": "صحبت‌های جنجالی پیروز: با ۱۰ هم بروم داخل دعوا، باید برنده شوم!",
+      "description": "📌 صحبت‌های جنجالی پیروز: با ۱۰ هم بروم داخل دعوا، باید برنده شوم!\n\n#پیروزقربانی#آلومینیوم_اراک",
+      "instagram_raw_caption": "📌 صحبت‌های جنجالی پیروز: با ۱۰ هم بروم داخل دعوا، باید برنده شوم!\n\n#پیروزقربانی#آلومینیوم_اراک",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 23, 2026. May be an image of text.",
+        "hashtags": [
+          "پیروزقربانی",
+          "آلومینیوم_اراک"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29454918150795258"
+        }
+      },
+      "mp4_url": "https://instagram.faus1-1.fna.fbcdn.net/o1/v/t2/f2/m86/AQPERgxRmf7BlsvNlJnFU2oIo-BCe2EVoecB_UlbmWyHDz_xLI0dZYyjrKJhOigHNwEiBO1dniB45UbDCRUliwS38xm2ZG9bWWj7cq4.mp4?_nc_cat=108&_nc_oc=AdpUfs8LkM7-t5mq_XwiKQK-mq4HNHEgFLEB8Yx79FIZKY1EGtLUVy_SqG4pnNylIn1zp_iPZYcQlwBModNdTxRE&_nc_sid=5e9851&_nc_ht=instagram.faus1-1.fna.fbcdn.net&_nc_ohc=8W7clCH-B2wQ7kNvwEjXuK2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0OTQ1NzQ0MjkyNTQ5NiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo4MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3159fd49a8bf9305&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84MThGNDQ1QjFDREU0NzRCQTgyNjQ4MEIxNThENjlCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM4MjAxNDBCNTVDMjRGNURCM0IyMTkwQzIwQjg3Q0IwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwrs3ey4TJBhUCKAJDMywXQFQu6XjU_fQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=grUJFgIk2_QbDaFacst7Ow&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwjDkA4_1VXkkfb3qLKEVM-Dbc0HkaBl3tYOtpYcifT5S1YfKjwkOAFoUPT7xBiOyrFUjdBe9J2STAXbI5suueTiwagkci3NKSrs6U9c9DdbOq95QSc8p3GNVOg&oh=00_AQV1Kk3AcDrMeq6Wds4DYf6O3F0UF_nEJFA8BnaCpiCpsA&oe=6B2EA4E9",
+      "poster_url": "https://instagram.faus1-1.fna.fbcdn.net/v/t51.71878-15/958331469_2012271576413745_3684938088468204202_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTAwOTk1NzA2NjM1MDA5ODE4NDk0NTc5MjI5MjU0NDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=wlTbtjrTI10Q7kNvwGtrtVn&_nc_oc=AdofVdJM1lGpp74niam4AmMYDa5VCrerK4sfkMTR3-mt9hevXgSgCkrc9XVuw9Rw8O8StKec6hxQ7_YMqtwI2xY4&_nc_zt=23&_nc_ht=instagram.faus1-1.fna&_nc_gid=grUJFgIk2_QbDaFacst7Ow&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWpRWIeWltkl5rxtJnZpg9_dKyBKpiFkj-FFL19kbNeDg&oe=6B32ACA4",
+      "instagram_cover": {
+        "source_id": "instagram:DhUgAzmtp4S",
+        "url": "https://instagram.faus1-1.fna.fbcdn.net/v/t51.71878-15/958331469_2012271576413745_3684938088468204202_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTAwOTk1NzA2NjM1MDA5ODE4NDk0NTc5MjI5MjU0NDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=wlTbtjrTI10Q7kNvwGtrtVn&_nc_oc=AdofVdJM1lGpp74niam4AmMYDa5VCrerK4sfkMTR3-mt9hevXgSgCkrc9XVuw9Rw8O8StKec6hxQ7_YMqtwI2xY4&_nc_zt=23&_nc_ht=instagram.faus1-1.fna&_nc_gid=grUJFgIk2_QbDaFacst7Ow&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWpRWIeWltkl5rxtJnZpg9_dKyBKpiFkj-FFL19kbNeDg&oe=6B32ACA4"
+      },
+      "site_views": 130076,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhUgAzmtp4S/",
+      "source_published_at": 1798091784.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798097503.1004484,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798092594.0,
+      "discovered_at": 1798097503.1006005,
+      "url": "https://www.instagram.com/p/DhUhoxwt6OU/",
+      "title": "شوخی مهدی‌پور با چشمی؛",
+      "description": "📌 شوخی مهدی‌پور با چشمی؛ \nروزبه فن بزن نیست!\n\n#استقلال#ملوان",
+      "instagram_raw_caption": "📌 شوخی مهدی‌پور با چشمی؛ \nروزبه فن بزن نیست!\n\n#استقلال#ملوان",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 23, 2026. May be an image of one or more people, people playing football, sports equipment and text.",
+        "hashtags": [
+          "استقلال",
+          "ملوان"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "41367252812873017"
+        }
+      },
+      "mp4_url": "https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m367/AQPgaE1i5Dpy7-Tq7PWsOwIZK1WuWxPJvWpthjZlL0QJYf8TBpt02BrqR7N-giJakiKosIvyHDRgZuvJXaLAVWJDx8kRoB0HLO-nkfY.mp4?_nc_cat=106&_nc_sid=9ca052&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=58Kkd_JM-cAQ7kNvwHjV1T8&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0NjAxNDQ3NzQ2ODM0OTk5LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI5LCJiaXRyYXRlIjoxMzcyMDMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Fo2v4B-Bts23w-5fsmwfwA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=UzcbZt0g1LTMV6UGaz1vJ_vkM12qfnDjU7nNOpsXAxxe4265JFTixgjrhj65RdO1OnGiddkNWEYkwNaDlxKi7NavjOnUW4pfHKME0xe7XOoFH6CZHPOoFGJety8&oh=00_AQXElwFOwj9bQg4y07CSGpXygWtc5YQQRbwb84E_Hzz-Qw&oe=6B32AF73",
+      "poster_url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/958166432_1192812423207686_6559350209180087090_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTAxNzEwMTkxMjI4NjEwMDQ2MDE0NDgwMTM1MDE2Mzk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=v3l4lkUuvfsQ7kNvwEJxVNU&_nc_oc=AdpvN0ow8nRpsD02XSMlwA1wluQmzXkKU0TTavA-WK3IiaBqPOn8YeX44GjBHsYV2gI&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Fo2v4B-Bts23w-5fsmwfwA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVbfO6saRa7tpT9--LNglwyu3vPwqou83guW8gEfLqU0g&oe=6B32AA67",
+      "instagram_cover": {
+        "source_id": "instagram:DhUhoxwt6OU",
+        "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/958166432_1192812423207686_6559350209180087090_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTAxNzEwMTkxMjI4NjEwMDQ2MDE0NDgwMTM1MDE2Mzk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=v3l4lkUuvfsQ7kNvwEJxVNU&_nc_oc=AdpvN0ow8nRpsD02XSMlwA1wluQmzXkKU0TTavA-WK3IiaBqPOn8YeX44GjBHsYV2gI&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Fo2v4B-Bts23w-5fsmwfwA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVbfO6saRa7tpT9--LNglwyu3vPwqou83guW8gEfLqU0g&oe=6B32AA67"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhUhoxwt6OU",
+        "video_url": "https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m367/AQPgaE1i5Dpy7-Tq7PWsOwIZK1WuWxPJvWpthjZlL0QJYf8TBpt02BrqR7N-giJakiKosIvyHDRgZuvJXaLAVWJDx8kRoB0HLO-nkfY.mp4?_nc_cat=106&_nc_sid=9ca052&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=58Kkd_JM-cAQ7kNvwHjV1T8&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0NjAxNDQ3NzQ2ODM0OTk5LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI5LCJiaXRyYXRlIjoxMzcyMDMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Fo2v4B-Bts23w-5fsmwfwA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=UzcbZt0g1LTMV6UGaz1vJ_vkM12qfnDjU7nNOpsXAxxe4265JFTixgjrhj65RdO1OnGiddkNWEYkwNaDlxKi7NavjOnUW4pfHKME0xe7XOoFH6CZHPOoFGJety8&oh=00_AQXElwFOwj9bQg4y07CSGpXygWtc5YQQRbwb84E_Hzz-Qw&oe=6B32AF73",
+        "audio_url": "https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m78/AQOONZMCzDNVSO4o-GDlGxBEVzuPqa6OHX_4ycMJLbwFSy5BViUsNpeziqYE5RRaXAG1DpU_qXesnaXdv3WtVr8l6gAaUnAhA2ia60o.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=g7E1mJa80psQ7kNvwHIAuEz&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo0NjAxNDQ3NzQ2ODM0OTk5LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI5LCJiaXRyYXRlIjo3Nzg4NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=Fo2v4B-Bts23w-5fsmwfwA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U5NJV-uRAxi04s1IwaExBEd42947kFLMw1g45XSN9nggHORcFuIJGs1zaiDgJ6CG-PcTcGr3EwtpeaPjkc8mc9Y0ojf3tNEGb1Oc-ug2N34TvqpzNzxlWImmqVg&oh=00_AQWfIPywnrPAOR9bTAHLShh6VU6Vg0wjrNrYv3h6deasIw&oe=6B2EBD0A",
+        "audio_id": "41367252812873017"
+      },
+      "site_views": 122826,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhUhoxwt6OU/",
+      "source_published_at": 1798092594.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798097503.1007717,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084443,
+      "published_at": 1798097112.0,
+      "discovered_at": 1798097479.9109633,
+      "url": "https://footballi.net/video/1084443/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%84%D9%82%D8%A8-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF%DB%8C%D9%90-%D9%85%D8%A7%D9%84%D8%AF%DB%8C%D9%86%DB%8C",
+      "title": "صحبت های رضا شاهرودی درباره لقب شاهرودیِ مالدینی",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | پائولو مالدینی,تیم ملی ایران,رضا شاهرودی,علی‌‎اکبر استاداسدی,برمودا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-e6d53893-5499-43c5-976d-b2d1a08dfd59.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/GfLeR8f2fDy2xhKrYtR5tqkNCxJh0IiPYnotjmGl.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084443/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%84%D9%82%D8%A8-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF%DB%8C%D9%90-%D9%85%D8%A7%D9%84%D8%AF%DB%8C%D9%86%DB%8C",
+      "source_published_at": 1798097112.0,
+      "source_first_seen_at": 1798097479.543603,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798097479.9111593,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1084441,
+      "published_at": 1798096218.0,
+      "discovered_at": 1798097480.2330325,
+      "url": "https://footballi.net/video/1084441/%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF%DB%8C-%D8%A7%DA%AF%D8%B1-%D8%A7%D9%84%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%85-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D9%86-500-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D9%88%D8%AF",
+      "title": "رضا شاهرودی: اگر الان بازی می کردم قیمت من 500 میلیارد بود",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | تیم ملی ایران,رضا شاهرودی,مصاحبه,علی‌‎اکبر استاداسدی,برمودا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-a533a517-6d72-48bd-ae7e-52be90f6978b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/YgAEBmYk5B1h8YvDz8z1v6qaTyX0p38Vb6XxYkHx.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084441/%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF%DB%8C-%D8%A7%DA%AF%D8%B1-%D8%A7%D9%84%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%85-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D9%86-500-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%A8%D9%88%D8%AF",
+      "source_published_at": 1798096218.0,
+      "source_first_seen_at": 1798097479.543603,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798097480.2332232,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084439,
       "published_at": 1798095331.0,
@@ -200159,6 +200335,15 @@
         "evidence": "حواشی قبل یا بعد بازی\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
         "card": "پیشنهاد انتشار\nحواشی بازی ملوان 1-3 استقلال از زاویه دوربین فوتبالی\nhttps://footballi.net/video/1084432/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-1-3-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798091633.0\nویدیوی اصلی | 773 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3353
+      },
+      "instagram:DhUgAzmtp4S": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "02cbdf9aa466d4c85ec0cc00f566c97c",
+        "generation": 1,
+        "sha256": "5ffd9b8f6c44b993d8262d8e86e252bff849e9bb476c2ec56ab65a306cc7042c",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nصحبت‌های جنجالی پیروز: با ۱۰ هم بروم داخل دعوا، باید برنده شوم!\nhttps://www.instagram.com/p/DhUgAzmtp4S/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798091784.0\nشورت | 81 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798070872.3854876,
