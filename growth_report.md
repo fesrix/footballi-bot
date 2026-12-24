@@ -17,17 +17,17 @@
 - Found 3 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 14 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 15 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 623 videos: The file did not pass the video quality or format checks.
+- Telegram review, 624 videos: The file did not pass the video quality or format checks.
 - Telegram review, 323 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 47 new comments; reviewed 47.
-- Sent 4 replies, removed 1 comments, and kept 43 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 11 new comments; reviewed 3.
+- Sent 1 replies, removed 0 comments, and kept 2 without a reply.
+- 8 still in the queue; 8 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
@@ -49,11 +49,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-21 | Revision: e3381b06935a1f85
+- Data through: 2026-12-21 | Revision: af74a95b0ca2b798
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 242 mature samples, preferred Tehran times: 17:00
-- short: 170 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 245 mature samples, preferred Tehran times: 17:00
+- short: 171 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-24
