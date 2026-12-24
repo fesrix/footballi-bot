@@ -1795,7 +1795,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 556,
+      "attempt_count": 557,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1866,7 +1866,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 431,
+      "attempt_count": 432,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1921,7 +1921,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 180,
+      "attempt_count": 181,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5445,7 +5445,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084604,
+  "max_seen_video_id": 1084610,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -120832,13 +120832,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T23:03:59.168506+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-24T20:01:35.711414+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -120857,22 +120855,14 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 337,
+        "telegram_rejected": 338,
         "editorial_approval_missing": 9,
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 27,
-      "short": 23,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1798139384.835947,
@@ -166131,6 +166121,9 @@
   },
   "last_successful_run_slot": 998967,
   "footballi_recent_publications": {
+    "1084610": 1798142494.6840627,
+    "1084606": 1798142494.6840627,
+    "1084605": 1798142494.6840627,
     "1084604": 1798140694.710144,
     "1084602": 1798140694.710144,
     "1084600": 1798139365.0770493,
@@ -166227,64 +166220,90 @@
     "1084383": 1798054286.624303,
     "1084380": 1798054286.624303,
     "1084376": 1798052606.7138264,
-    "1084375": 1798052606.7138264,
-    "1084374": 1798050700.6894279,
-    "1084372": 1798049463.929145,
-    "1084371": 1798048914.5640342
+    "1084375": 1798052606.7138264
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "9ca3dbb3b0dbcc75",
+        "fixture_id": "9621839a2c2ff9f4",
         "home_team": "فجر سپاسی",
         "away_team": "شمس آذر قزوین",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T23:01:06.226484+03:30",
+        "kickoff_at": "2026-12-24T23:31:05.855115+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T23:01:06.226484+03:30",
+        "fetched_at": "2026-12-24T23:31:05.855115+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "16d5ebc4d3613dfc",
+        "fixture_id": "34067fb6e1d62569",
         "home_team": "ذوب آهن",
         "away_team": "خیبر خرم آباد",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T23:01:06.226484+03:30",
+        "kickoff_at": "2026-12-24T23:31:05.855115+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T23:01:06.226484+03:30",
+        "fetched_at": "2026-12-24T23:31:05.855115+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "687b6d0320af1605",
+        "fixture_id": "dd42fc328235d20d",
         "home_team": "پیکان",
         "away_team": "سپاهان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T23:01:06.226484+03:30",
+        "kickoff_at": "2026-12-24T23:31:05.855115+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T23:01:06.226484+03:30",
+        "fetched_at": "2026-12-24T23:31:05.855115+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "327133b3df6aaddd",
+        "fixture_id": "76c7af5ccb940850",
         "home_team": "جزیره قشم",
         "away_team": "آریو اسلامشهر",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-24T23:01:06.226484+03:30",
+        "kickoff_at": "2026-12-24T23:31:05.855115+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T23:01:06.226484+03:30",
+        "fetched_at": "2026-12-24T23:31:05.855115+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-24T23:01:06.226484+03:30",
+    "fetched_at": "2026-12-24T23:31:05.855115+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084605,
+      "published_at": 1798141344.0,
+      "discovered_at": 1798142495.7111695,
+      "url": "https://footballi.net/video/1084605/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-3-%D8%AF%DB%8C",
+      "title": "عملکرد لژیونرها در هفته اخیر (3 دی)",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | لژیونر,فوتبال 120,امیر عابدزاده,عملکرد,عملکرد لژیونرها,رضا غندی‌پور",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-76291bd0-6413-4524-ac1e-fec2a4563693.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Q11EiVbwq0gPxNPp180T2iHfYveGrlIjeNKGen9W.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084605/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-3-%D8%AF%DB%8C",
+      "source_published_at": 1798141344.0,
+      "source_first_seen_at": 1798142494.6840627,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798142495.7113745,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798142525.9236553
+    },
     {
       "video_id": 1084604,
       "published_at": 1798140227.0,
@@ -166339,7 +166358,7 @@
       "discovery_timestamp": 1798140695.2052934,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798140870.9208333
     },
@@ -210350,20 +210369,14 @@
         "card": "پیشنهاد انتشار\nخارج از دید؛ مرور حواشی و اتفاقات هفته (3 دی)\nhttps://footballi.net/video/1084602/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%85%D8%B1%D9%88%D8%B1-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%87%D9%81%D8%AA%D9%87-3-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798139739.0\nویدیوی اصلی | 483 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3593,
         "decided_at": "2026-12-24T20:00:59.740827+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798142459.7408617,
-    "keyboard_codes": [
-      "FD336FBB41A9"
-    ],
-    "receipts": {
-      "3595": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -212505,7 +212518,9 @@
     "footballi:1084529": "excluded_content",
     "footballi:1084538": "excluded_content",
     "footballi:1084551": "excluded_content",
-    "footballi:1084563": "excluded_content"
+    "footballi:1084563": "excluded_content",
+    "footballi:1084610": "excluded_programme",
+    "footballi:1084606": "excluded_programme"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
@@ -220786,8 +220801,9 @@
       "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958340433_1036226062294900_2967709470449445104_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTM5ODI5Nzk2NzkzMzg3NjM0OTMwNjcyOTQyMzM4MTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=iAKZNVrxHAAQ7kNvwGPtqSy&_nc_oc=AdqB_sEcl4q1FKx-o8NN-CK67e9oTZuwcRXEtPSksD9pgZK47ala_5E0bBrP8wRJSz4&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=WDwO7XeN7fYqn7G8t22MfQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXy1X-Rl39GmzGTN2H_BMg0w7dbTK1r04MiIbndsxscSg&oe=6B333453",
       "sha256": "8e227e477e857a7fa8a47c611b784bd3687c403cf7b556983a74042703a9c506",
       "created_at": 1798139384.8359425,
-      "checks": 2,
-      "next_check": 1798142033.4969065
+      "checks": 3,
+      "next_check": 1798143727.9826312,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
