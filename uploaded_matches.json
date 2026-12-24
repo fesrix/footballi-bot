@@ -1961,12 +1961,28 @@
       "discovery_timestamp": 1798123218.367063,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798129544.9393091,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 304.171,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T14:34:32+00:00",
+        "duration_seconds": 304.171,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -119555,7 +119571,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "بهتاش فریبا: قایدی ایران‌بیا نیست!",
       "priority_summary": false,
@@ -119658,7 +119674,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T16:31:46.341212+00:00",
+    "finished_at": "2026-12-24T20:07:28.746681+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119698,6 +119714,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 18,
+      "short": 13,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798130032.680288,
@@ -163996,22 +164020,81 @@
         "reviewed_at": 1798129539,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgytzFuTkC9s4jQr4b94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a2638932b0fa7834d81e40cf52f2b2ad1be5369fd553800be5549d73cae5c801",
+        "reviewed_at": 1798130258,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxC_KJqcOrzVgNbf9Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d06393b4d3930ca418844d890b0bcc4d51642c4b9e99017d54698323df54ad75",
+        "reviewed_at": 1798130258,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxb_JZxB1VbAS3GfTZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "86b31bbd5155bb072118fb3352e1ec87f2e0e25d291ea2475b7897c436feb344",
+        "reviewed_at": 1798130259,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzv90gXkIXE84nWOT94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "32c112d51d09bd1e7d9fd37fe9e42967bbbaf28ab21e91f820f1c2067e58476b",
+        "reviewed_at": 1798130259,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyR929YRdzH0qPWSHp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "1ae359eaf7cebca36ad28b19d48f5c0e0981115fe319a51a3e32e41ed7bf07fd",
+        "reviewed_at": 1798130259,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxKX_x_EhfI0uvXoAl4AaABAg": {
+        "status": "replied",
+        "reason": "BANTER_KEEP",
+        "hash": "c7ba7501c5d395f137c078ce42cfd15b6b5ad4ef4033dc784f5b5d433636d951",
+        "reviewed_at": 1798130260,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgxKX_x_EhfI0uvXoAl4AaABAg.Aeo957TdKB0Aeo9P3E1diT",
+        "video": "qEqcYE_4Ymo",
+        "reply_basis": "conversation"
+      },
+      "Ugw5liIQuOIVB_pSOJB4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "0ac18fc409e383bd93c385e7eabdd8162a07ba3a82227279c6ac149e91f9d3c0",
+        "reviewed_at": 1798130261,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 304,
-      "write": 700,
-      "moderation_write": 200
+      "read": 315,
+      "write": 800,
+      "moderation_write": 250
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
-      "replied": 0,
-      "deleted": 0,
+      "reviewed_no_reply": 5,
+      "replied": 1,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -164021,14 +164104,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 304,
-      "write_units": 700,
-      "moderation_write_units": 200
+      "read_units": 315,
+      "write_units": 800,
+      "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVZYZE9hazE1VFhwWmVFOVVaM05OVkdNMVRucEZNRTVVUVRKTmVrbDZUbXBGTlU5RGQybFdWMlEyVG0xYVdWTkZNVkJTYm14NFkwaEdOR1JZYTNoVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1scHNhRWxVVlRsSFpWaEdkMk5ZYURGbFZFWlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVVl6Qk9ha0V3VGxSbmQwMTZZM05OVkdNMVRucEJlRTU2VVRKTlJGRXhUMFJCZWs1NWQybFdWMlEwWXpOU1RtSllhR0ZPTTJ3d1kyMDVNV0p0Y0hKVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2VtUkZNWFJsUm04elpWaFNlV0l6Vm5WaGJYUlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -164124,14 +164207,14 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 47,
-            "conversation.model_criticism_keep": 54,
+            "conversation.model_banter_keep": 49,
+            "conversation.model_criticism_keep": 57,
             "conversation.model_no_reply_needed": 85,
-            "conversation.model_reply": 33,
+            "conversation.model_reply": 34,
             "conversation.draft_club_only": 4,
             "conversation.insufficient_reply_quality": 20,
-            "conversation.model_delete": 17,
-            "other.removed": 7,
+            "conversation.model_delete": 18,
+            "other.removed": 8,
             "conversation.draft_anchor_mismatch": 14,
             "conversation.review_performance_context": 3,
             "nested.model_uncertain_keep": 3,
@@ -164139,8 +164222,8 @@
             "conversation.moderation_unconfirmed": 11,
             "conversation.review_unconfirmed": 11,
             "conversation.draft_filler": 2,
-            "conversation.ready": 13,
-            "conversation.sent": 12,
+            "conversation.ready": 14,
+            "conversation.sent": 13,
             "nested.model_banter_keep": 8,
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
@@ -207931,7 +208014,7 @@
         "video_id": "M8qVA0iNGIs"
       },
       "footballi:1084536": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "eea40e3edccac6c442d600a5946de660",
         "generation": 1,
@@ -207947,7 +208030,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084566": {
         "status": "waiting",
@@ -210121,7 +210206,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 53
+      "classified_attempts": 56
     },
     "weekly": {
       "since": "2026-12-21",
@@ -210132,8 +210217,8 @@
       "mode": "auto",
       "date": "2026-12-24",
       "status": "invalid_classifications",
-      "scanned": 594,
-      "unclassified": 10,
+      "scanned": 597,
+      "unclassified": 11,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -210305,7 +210390,7 @@
           "related": 8
         }
       ],
-      "queued": 15,
+      "queued": 17,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -217586,6 +217671,36 @@
         "signature": "a6b2557a3f600926c48deabc736a8d4c37ee93ccfbd7cb4f112aa8fd4d37c9c4",
         "checked_day": "2026-12-24",
         "invalid_attempts": 1
+      },
+      "M8qVA0iNGIs": {
+        "title": "وقتی حتی سرمربی هم کلافه شد؛",
+        "published_at": "2026-12-24T16:34:09Z",
+        "generation": 4,
+        "signature": "5b17fe792544e555f83ae28a9f5e6ace838dff799a09db43c94b42a67cf0c0f2",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "s59dftsKmF0": {
+        "title": "واکنش قلعه‌نویی به انتقال احتمالی سردار به استقلال: قطعاً کیفیت لیگ افزایش پیدا می‌کند",
+        "published_at": "2026-12-24T16:34:01Z",
+        "generation": 4,
+        "signature": "377f7393e70e814c655fce4c16cdc75fa8f2e7f6d14caf8f008eca2ee6f6e99c",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
+      },
+      "bfJehVyLMaY": {
+        "title": "بهتاش فریبا: قایدی ایران‌بیا نیست!",
+        "published_at": "2026-12-24T16:33:53Z",
+        "generation": 4,
+        "signature": "b3e7404c2a3a67a765b6d2fd4e397728f38bd2494eae75ce0e521eab19e3266c",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -218127,15 +218242,6 @@
     }
   },
   "instagram_cover_pending": {
-    "bfJehVyLMaY": {
-      "source_id": "instagram:DhVckAZtT6H",
-      "url": "https://scontent-lax7-1.cdninstagram.com/v/t51.82787-15/966321704_1224849950226396_7629883486353947955_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTI3NjI1ODc3OTE1MjAwNzEyMjQ4NDk5NDY4OTMwNjM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=vefu1p1N6NkQ7kNvwHasG24&_nc_oc=AdqW9R6XCbR1FHqRpvy1-YOQWc_nj3ISfGB7RqPm5ExRfOqYIkRGqlh2t--W54j5CSGlZjmfO55ekA5m2xeV4zFL&_nc_zt=23&_nc_ht=scontent-lax7-1.cdninstagram.com&_nc_gid=LJVm39J-G5KPkG2wVbUFEA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQVnk21qW2NjU9cY3To32E2un0bcPnkhPyNdcOJv1O-WNg&oe=6B33137E",
-      "sha256": "e1b13312115849a2bceb26f3a2ec02312b852744f5404e3015c56c92af2c5f14",
-      "created_at": 1798130020.2155027,
-      "checks": 1,
-      "next_check": 1798131442.1357546,
-      "sending": true
-    },
     "s59dftsKmF0": {
       "source_id": "instagram:DhVbAC3tjT_",
       "url": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/958686294_1204005662281749_3816523912027794118_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTI2OTM4OTQ4MjM0MTYzMTE4NzY4NDk0NzY5ODMwNTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=uz4qj-RpeZcQ7kNvwGKPajT&_nc_oc=AdqJfmeXruCG5GjzxOGxTl_6ul8qbNN6N5ncb_cFFhgbuNjEL3n87uPnj_dLHvh6TcWPqJ7-GeDwyrY8R2-JUAZU&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=7tW8AalErNdcw--XDJXJGA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUjFR05MT-kcDvPgfQSogamZgAzzfWiOWnyc_VmkGJUzQ&oe=6B330AED",
