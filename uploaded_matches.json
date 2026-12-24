@@ -1937,12 +1937,28 @@
       "discovery_timestamp": 1798125634.596227,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798130571.1028857,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 711.077,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T15:16:55+00:00",
+        "duration_seconds": 711.077,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -119696,7 +119712,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش قلعه‌نویی به انتقال احتمالی سردار به استقلال: قطعاً کیفیت لیگ افزایش پیدا می‌کند",
       "priority_summary": false,
@@ -119913,7 +119929,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T17:01:30.602413+00:00",
+    "finished_at": "2026-12-24T20:31:44.423642+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119944,6 +119960,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 21,
+      "short": 14,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798131233.906324,
@@ -164386,15 +164410,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 331,
+      "read": 339,
       "write": 800,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -164406,14 +164430,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 331,
+      "read_units": 339,
       "write_units": 800,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVp6Qk9WRlUxVDFSbmQwNVVZM05OVkdNMVRtcG5kMDlFVVRGT1ZHczFUMFJCTVU1NWQybFdWMlEwVlZadmVGWlVXbFZWYkZvMFVsaEtjVkpZVmxoaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1VsZHFSbFpPYkZKVFZtNW9SbU50Y0Vaa1ZtUnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxVVdUVk9lazEzVFdwck5VOUVhM05OVkdNMVRtcGplRTVxYXpOTmVrRjVUMVJyTkU5VGQybFdWMlExVkhwb1VGUnVhRXhqYkVwSVpHMDRlVnByVG5kTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VFOUZPVTlsUlhSNVZXdGtNbUo2U20xUk0wRjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -208383,7 +208407,7 @@
         "video_id": "-_s7Aty-gNc"
       },
       "footballi:1084550": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2fe5c27b25a96e942a34806175cd25de",
         "generation": 1,
@@ -208399,7 +208423,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798131197.8432233,
@@ -210560,7 +210586,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 59
+      "classified_attempts": 60
     },
     "weekly": {
       "since": "2026-12-21",
@@ -210570,8 +210596,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "invalid_classifications",
-      "scanned": 600,
+      "status": "ready",
+      "scanned": 601,
       "unclassified": 12,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -210634,6 +210660,18 @@
           ]
         },
         {
+          "title": "باشگاه پیکان",
+          "videos": 8,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 1,
+          "examples": [
+            "1DmUxNJzezE",
+            "1eSDqyjrW1g",
+            "3y8p6aFCyK4"
+          ]
+        },
+        {
           "title": "باشگاه استقلال خوزستان",
           "videos": 7,
           "required": 0,
@@ -210643,18 +210681,6 @@
             "48Pn7rcatgw",
             "HwOKDxYAWtQ",
             "YHXz4yMbNZ0"
-          ]
-        },
-        {
-          "title": "باشگاه پیکان",
-          "videos": 7,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "1DmUxNJzezE",
-            "1eSDqyjrW1g",
-            "3y8p6aFCyK4"
           ]
         },
         {
@@ -210721,12 +210747,12 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 33
+          "related": 34
         },
         {
           "id": "PLbkRMdNrkiSE",
           "title": "نشست‌های خبری فوتبال ایران",
-          "related": 12
+          "related": 13
         },
         {
           "id": "PLc1DV-r4ubgE",
@@ -210744,7 +210770,7 @@
           "related": 8
         }
       ],
-      "queued": 20,
+      "queued": 22,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -218087,6 +218113,19 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "BJGTxFguw10": {
+        "title": "نشست خبری ساکت الهامی سرمربی پیکان پس از تساوی با سپاهان",
+        "published_at": "2026-12-24T17:00:09Z",
+        "generation": 4,
+        "signature": "9fc19a6b4fb6d2191ee205b80ed2488896ce8259092858c9e673bad0aded85a2",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "پیکان"
+          ],
+          "topic": "press"
+        }
       }
     },
     "scan": {
@@ -218627,17 +218666,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "s59dftsKmF0": {
-      "source_id": "instagram:DhVbAC3tjT_",
-      "url": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/958686294_1204005662281749_3816523912027794118_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTI2OTM4OTQ4MjM0MTYzMTE4NzY4NDk0NzY5ODMwNTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=uz4qj-RpeZcQ7kNvwGKPajT&_nc_oc=AdqJfmeXruCG5GjzxOGxTl_6ul8qbNN6N5ncb_cFFhgbuNjEL3n87uPnj_dLHvh6TcWPqJ7-GeDwyrY8R2-JUAZU&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=7tW8AalErNdcw--XDJXJGA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUjFR05MT-kcDvPgfQSogamZgAzzfWiOWnyc_VmkGJUzQ&oe=6B330AED",
-      "sha256": "91b99e6967087eb5f836fad15c11e192bdb32d7210a37e94da7cb5fc388f25e8",
-      "created_at": 1798130027.1286743,
-      "checks": 2,
-      "next_check": 1798132899.5774474,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
