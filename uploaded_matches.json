@@ -1905,12 +1905,28 @@
       "discovery_timestamp": 1798110090.7250495,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798112742.0132778,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 219.386,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T10:53:59+00:00",
+        "duration_seconds": 219.386,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -118806,7 +118822,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "داماد فیروز علیه فیروز!",
       "priority_summary": false,
@@ -118949,7 +118965,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T12:18:25.620569+00:00",
+    "finished_at": "2026-12-24T15:49:16.370272+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -118980,6 +118996,14 @@
         "quality_or_format_rejected": 635,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 12,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798113753.869388,
@@ -162647,20 +162671,36 @@
         "reviewed_at": 1798112732,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy5gEaYBXnX9DCq-Nx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "7e4268c7b365c9481b5ded8a844c1416a08a96c19eb77155567951d641445ec7",
+        "reviewed_at": 1798114763,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxGXUbRW9x6VUd3m9d4AaABAg.Aee2Wft34zRAenEC8xMEFg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3b7800fbcb2ea41ed2598de111ea27e0a3cb500a38d12abd0f0262a1f3a406e3",
+        "reviewed_at": 1798114763,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 144,
+      "read": 152,
       "write": 550,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -162672,14 +162712,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 144,
+      "read_units": 152,
       "write_units": 550,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5VVVYZE9SRUV3VGxSVmQwMTZZM05OVkdNMVRucGpOVTVFUVRCTlJGRXhUbFJCZWs1NWQybFdWMlEyV2tWd1JGWXdXbEJhYmtsM1dWZDBORlJzVm1GYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2ExTnJUbGhTYXpsdFkycENhR0V6YUU5V1ZuQnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs5VVNUTk9SRkY0VGxSVk1FMVVSWE5OVkdNMVRucFpOVTFxWXpCT1JFVXhUbFJSZUUxVGQybFdWMlEwVVRJeFdsWnVWbTVPVkVveldtMXdNMDlWYkhaUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1JHSldiRmRrVjJNeFRXNWtiV0Z1WXpWVFZ6ZzFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -162777,7 +162817,7 @@
           "2026-12-24": {
             "conversation.model_banter_keep": 28,
             "conversation.model_criticism_keep": 34,
-            "conversation.model_no_reply_needed": 58,
+            "conversation.model_no_reply_needed": 59,
             "conversation.model_reply": 31,
             "conversation.draft_club_only": 3,
             "conversation.insufficient_reply_quality": 19,
@@ -162792,7 +162832,7 @@
             "conversation.draft_filler": 2,
             "conversation.ready": 12,
             "conversation.sent": 11,
-            "nested.model_banter_keep": 5,
+            "nested.model_banter_keep": 6,
             "nested.model_delete": 2,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
@@ -205781,7 +205821,7 @@
         "video_id": "orAdT7O_8BQ"
       },
       "footballi:1084474": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "df54ba22625085600da1cc0cd1378b01",
         "generation": 1,
@@ -205797,7 +205837,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhUudT1tlAk": {
         "status": "waiting",
@@ -207959,7 +208001,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 43
+      "classified_attempts": 44
     },
     "weekly": {
       "since": "2026-12-21",
@@ -207969,9 +208011,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "ready",
-      "scanned": 584,
-      "unclassified": 6,
+      "status": "invalid_classifications",
+      "scanned": 585,
+      "unclassified": 7,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -215320,6 +215362,14 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "CNDUYDAY5zI": {
+        "title": "سعید اخباری: رقم پیشنهادی پرسپولیس به سگوندو خیلی بیشتر از چادرملو بود",
+        "published_at": "2026-12-24T12:05:47Z",
+        "generation": 4,
+        "signature": "52b0270bb9ae5c1344b610ec74747261bf7ced77d22b1e4c0aad40ae1e78b2c0",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -215868,15 +215918,6 @@
       "created_at": 1798113746.018504,
       "checks": 1,
       "next_check": 1798115016.2818313
-    },
-    "orAdT7O_8BQ": {
-      "source_id": "instagram:DhVFlChtykw",
-      "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.71878-15/969802688_3033593643662815_2581446552323851677_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTE3NTE3NDcxMDcwMDMzNjMwMTY0ODE5NzY5ODIwODU0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=YoLyPVYF4BgQ7kNvwH1rkZr&_nc_oc=AdrX_fj8pucXXwGcKNcQLrdZObH78caK4efG3U7tAFdtHHvv8fR0rK2rrHOq5718Gc8&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=T-F8nrn3OyZnQ4v4sF-nuw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVdrd5JdIViSPzMGwtDPLGyB1skeNdDCEoAvpgoPK1ERA&oe=6B32EFC2",
-      "sha256": "7958825c945089c95d61cce84613d62b05fe2e31f610320399e86a81e3d51b08",
-      "created_at": 1798113753.869383,
-      "checks": 1,
-      "next_check": 1798115949.8377144,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
