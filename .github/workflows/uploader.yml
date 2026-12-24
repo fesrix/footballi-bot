@@ -284,6 +284,8 @@ jobs:
         id: large-media
         if: ${{ !cancelled() && steps.uploader.outcome == 'success' }}
         env:
+          FOOTBALLI_DROPBOX_LIVE: ${{ vars.FOOTBALLI_DROPBOX_LIVE == 'true' && github.repository == 'fesrix/footballi-bot' && github.ref == 'refs/heads/main' && github.workflow_ref == 'fesrix/footballi-bot/.github/workflows/uploader.yml@refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && vars.FOOTBALLI_ORIGINALS_ONLY == 'true' && vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY != 'true' }}
+          FOOTBALLI_DROPBOX_BUNDLE: ${{ vars.FOOTBALLI_DROPBOX_LIVE == 'true' && github.repository == 'fesrix/footballi-bot' && github.ref == 'refs/heads/main' && github.workflow_ref == 'fesrix/footballi-bot/.github/workflows/uploader.yml@refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && vars.FOOTBALLI_ORIGINALS_ONLY == 'true' && vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY != 'true' && secrets.FOOTBALLI_DROPBOX_BUNDLE || '' }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
