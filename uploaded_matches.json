@@ -1747,7 +1747,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 535,
+      "attempt_count": 536,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1818,7 +1818,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 410,
+      "attempt_count": 411,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1873,7 +1873,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 159,
+      "attempt_count": 160,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1919,14 +1919,30 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798122697.7869322,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798126343.2162273,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 308.508,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T14:24:31+00:00",
+        "duration_seconds": 308.508,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -5319,7 +5335,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084558,
+  "max_seen_video_id": 1084561,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -7041,7 +7057,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -7499,7 +7515,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -8397,7 +8413,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -8855,7 +8871,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -9753,7 +9769,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -10211,7 +10227,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -10669,7 +10685,7 @@
             }
           }
         ],
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -25888,7 +25904,7 @@
         ],
         "video_id": "xRmWpp-FcK8",
         "source": "youtube",
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -25905,7 +25921,7 @@
         "category": "SHORTS",
         "published_at": "2026-11-15T14:32:02Z",
         "recent_statistics": {
-          "viewCount": 11987,
+          "viewCount": 11986,
           "likeCount": 102,
           "commentCount": 15
         },
@@ -34144,7 +34160,7 @@
           "commentCount": 17
         },
         "format_source": "published_metadata",
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -34603,7 +34619,7 @@
           "commentCount": 30
         },
         "format_source": "published_metadata",
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -35471,7 +35487,7 @@
           "commentCount": 4
         },
         "format_source": "published_metadata",
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -38050,7 +38066,7 @@
           "likeCount": 9,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -38744,7 +38760,7 @@
           "likeCount": 85,
           "commentCount": 21
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -39897,7 +39913,7 @@
           "likeCount": 5,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -40801,7 +40817,7 @@
           "likeCount": 49,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -41663,7 +41679,7 @@
           "likeCount": 8,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -45690,7 +45706,7 @@
           "likeCount": 14,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -46089,11 +46105,11 @@
         "source": "instagram",
         "published_at": "2026-11-26T15:04:53Z",
         "recent_statistics": {
-          "viewCount": 6946,
+          "viewCount": 6945,
           "likeCount": 61,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -46496,7 +46512,7 @@
           "likeCount": 21,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -46899,7 +46915,7 @@
           "likeCount": 38,
           "commentCount": 26
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -47302,7 +47318,7 @@
           "likeCount": 103,
           "commentCount": 25
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -47705,7 +47721,7 @@
           "likeCount": 50,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -48838,7 +48854,7 @@
           "likeCount": 7,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -49227,7 +49243,7 @@
           "likeCount": 63,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -49616,7 +49632,7 @@
           "likeCount": 33,
           "commentCount": 24
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -50005,7 +50021,7 @@
           "likeCount": 28,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -50394,7 +50410,7 @@
           "likeCount": 118,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -51018,7 +51034,7 @@
           "likeCount": 217,
           "commentCount": 34
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -51393,7 +51409,7 @@
           "likeCount": 20,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -51891,7 +51907,7 @@
           "likeCount": 23,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -52266,7 +52282,7 @@
           "likeCount": 4,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -52641,7 +52657,7 @@
           "likeCount": 15,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -53016,7 +53032,7 @@
           "likeCount": 80,
           "commentCount": 17
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -53391,7 +53407,7 @@
           "likeCount": 98,
           "commentCount": 20
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -53766,7 +53782,7 @@
           "likeCount": 152,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -54348,7 +54364,7 @@
           "likeCount": 15,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -54709,7 +54725,7 @@
           "likeCount": 9,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -56342,7 +56358,7 @@
           "likeCount": 105,
           "commentCount": 39
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -56689,7 +56705,7 @@
           "likeCount": 27,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -57036,7 +57052,7 @@
           "likeCount": 37,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -57369,7 +57385,7 @@
           "likeCount": 19,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -58655,7 +58671,7 @@
           "likeCount": 10,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -58974,7 +58990,7 @@
           "likeCount": 6,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -59584,7 +59600,7 @@
           "likeCount": 87,
           "commentCount": 23
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -60395,7 +60411,7 @@
           "likeCount": 42,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -60714,7 +60730,7 @@
           "likeCount": 109,
           "commentCount": 37
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -61033,7 +61049,7 @@
           "likeCount": 45,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -61352,7 +61368,7 @@
           "likeCount": 165,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -61653,11 +61669,11 @@
         "source": "instagram",
         "published_at": "2026-12-03T08:33:17Z",
         "recent_statistics": {
-          "viewCount": 63079,
+          "viewCount": 63081,
           "likeCount": 265,
           "commentCount": 48
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -62488,7 +62504,7 @@
           "likeCount": 21,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -62793,7 +62809,7 @@
           "likeCount": 28,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -63373,7 +63389,7 @@
           "commentCount": 2
         },
         "source": "youtube",
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -63678,7 +63694,7 @@
           "likeCount": 8,
           "commentCount": 28
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -64218,7 +64234,7 @@
           "likeCount": 138,
           "commentCount": 15
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -64523,7 +64539,7 @@
           "likeCount": 109,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -64828,7 +64844,7 @@
           "likeCount": 89,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -65270,7 +65286,7 @@
           "likeCount": 34,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -65779,7 +65795,7 @@
           "likeCount": 21,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -66070,7 +66086,7 @@
           "likeCount": 12,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -66361,7 +66377,7 @@
           "likeCount": 14,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -66842,7 +66858,7 @@
           "likeCount": 7,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -67284,7 +67300,7 @@
           "likeCount": 34,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -67575,7 +67591,7 @@
           "likeCount": 113,
           "commentCount": 61
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -67866,7 +67882,7 @@
           "likeCount": 10,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -68157,7 +68173,7 @@
           "likeCount": 8,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -68862,7 +68878,7 @@
           "likeCount": 59,
           "commentCount": 70
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -69678,7 +69694,7 @@
           "likeCount": 130,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -69969,7 +69985,7 @@
           "likeCount": 43,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -70260,7 +70276,7 @@
           "likeCount": 95,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -70551,7 +70567,7 @@
           "likeCount": 59,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -70842,7 +70858,7 @@
           "likeCount": 8,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -71133,7 +71149,7 @@
           "likeCount": 519,
           "commentCount": 164
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -71908,7 +71924,7 @@
           "likeCount": 313,
           "commentCount": 33
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -72199,7 +72215,7 @@
           "likeCount": 137,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -72490,7 +72506,7 @@
           "likeCount": 70,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -72781,7 +72797,7 @@
           "likeCount": 82,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -73058,7 +73074,7 @@
           "likeCount": 285,
           "commentCount": 55
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -73349,7 +73365,7 @@
           "likeCount": 63,
           "commentCount": 29
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -73651,7 +73667,7 @@
           "likeCount": 75,
           "commentCount": 18
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -74216,7 +74232,7 @@
           "likeCount": 19,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -74999,7 +75015,7 @@
           "likeCount": 26,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -75276,7 +75292,7 @@
           "likeCount": 5,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -75553,7 +75569,7 @@
           "likeCount": 104,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -75830,7 +75846,7 @@
           "likeCount": 493,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -76107,7 +76123,7 @@
           "likeCount": 66,
           "commentCount": 20
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -76384,7 +76400,7 @@
           "likeCount": 9,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -77144,7 +77160,7 @@
           "likeCount": 48,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -77742,7 +77758,7 @@
           "likeCount": 14,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -78041,7 +78057,7 @@
           "likeCount": 101,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -78636,7 +78652,7 @@
           "likeCount": 25,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -78885,7 +78901,7 @@
           "likeCount": 161,
           "commentCount": 26
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -79134,7 +79150,7 @@
           "likeCount": 119,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -79383,7 +79399,7 @@
           "likeCount": 129,
           "commentCount": 12
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -79628,11 +79644,11 @@
         "source": "instagram",
         "published_at": "2026-12-08T05:02:43Z",
         "recent_statistics": {
-          "viewCount": 57597,
+          "viewCount": 57596,
           "likeCount": 507,
           "commentCount": 155
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -79863,11 +79879,11 @@
         "source": "instagram",
         "published_at": "2026-12-08T12:10:18Z",
         "recent_statistics": {
-          "viewCount": 126404,
+          "viewCount": 126401,
           "likeCount": 393,
           "commentCount": 18
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -80102,7 +80118,7 @@
           "likeCount": 82,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -80337,7 +80353,7 @@
           "likeCount": 206,
           "commentCount": 38
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -80572,7 +80588,7 @@
           "likeCount": 262,
           "commentCount": 31
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -80807,7 +80823,7 @@
           "likeCount": 4,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -81038,11 +81054,11 @@
         "source": "instagram",
         "published_at": "2026-12-08T21:33:20Z",
         "recent_statistics": {
-          "viewCount": 167333,
-          "likeCount": 2647,
+          "viewCount": 167339,
+          "likeCount": 2648,
           "commentCount": 887
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -81277,7 +81293,7 @@
           "likeCount": 2367,
           "commentCount": 111
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -81523,7 +81539,7 @@
           "likeCount": 12,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -81744,7 +81760,7 @@
           "likeCount": 45,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -82135,7 +82151,7 @@
           "likeCount": 12,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -82373,7 +82389,7 @@
           "likeCount": 98,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -82566,7 +82582,7 @@
           "likeCount": 264,
           "commentCount": 22
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -82759,7 +82775,7 @@
           "likeCount": 30,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -82952,7 +82968,7 @@
           "likeCount": 31,
           "commentCount": 15
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -83195,7 +83211,7 @@
           "likeCount": 35,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -83388,7 +83404,7 @@
           "likeCount": 35,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -83606,7 +83622,7 @@
           "likeCount": 56,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -83799,7 +83815,7 @@
           "likeCount": 15,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -83992,7 +84008,7 @@
           "likeCount": 73,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -84381,7 +84397,7 @@
           "likeCount": 17,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -84610,7 +84626,7 @@
           "likeCount": 47,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -84842,7 +84858,7 @@
           "likeCount": 14,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -85244,7 +85260,7 @@
           "likeCount": 176,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -85621,7 +85637,7 @@
           "likeCount": 12,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -85825,7 +85841,7 @@
           "likeCount": 154,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -86004,7 +86020,7 @@
           "likeCount": 257,
           "commentCount": 23
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -86183,7 +86199,7 @@
           "likeCount": 198,
           "commentCount": 46
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -86362,7 +86378,7 @@
           "likeCount": 79,
           "commentCount": 101
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -86541,7 +86557,7 @@
           "likeCount": 74,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -86716,11 +86732,11 @@
         "source": "instagram",
         "published_at": "2026-12-12T19:21:48Z",
         "recent_statistics": {
-          "viewCount": 2800,
+          "viewCount": 2799,
           "likeCount": 38,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -86899,7 +86915,7 @@
           "likeCount": 65,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -87480,7 +87496,7 @@
           "likeCount": 165,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -87659,7 +87675,7 @@
           "likeCount": 256,
           "commentCount": 142
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -87933,7 +87949,7 @@
           "likeCount": 144,
           "commentCount": 12
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -88094,11 +88110,11 @@
         "source": "instagram",
         "published_at": "2026-12-13T05:01:49Z",
         "recent_statistics": {
-          "viewCount": 17405,
+          "viewCount": 17406,
           "likeCount": 291,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -88288,7 +88304,7 @@
           "likeCount": 172,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -88453,7 +88469,7 @@
           "likeCount": 69,
           "commentCount": 37
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -88618,7 +88634,7 @@
           "likeCount": 51,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -88783,7 +88799,7 @@
           "likeCount": 6,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -89182,7 +89198,7 @@
           "likeCount": 99,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -89642,7 +89658,7 @@
           "likeCount": 12,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -90062,11 +90078,11 @@
         "source": "instagram",
         "published_at": "2026-12-14T21:51:13Z",
         "recent_statistics": {
-          "viewCount": 16498,
+          "viewCount": 16492,
           "likeCount": 110,
           "commentCount": 14
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -90379,7 +90395,7 @@
           "likeCount": 32,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -90526,11 +90542,11 @@
         "source": "instagram",
         "published_at": "2026-12-15T04:39:39Z",
         "recent_statistics": {
-          "viewCount": 38560,
+          "viewCount": 38618,
           "likeCount": 345,
           "commentCount": 33
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -90667,7 +90683,7 @@
           "likeCount": 38,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -90814,11 +90830,11 @@
         "source": "instagram",
         "published_at": "2026-12-15T05:32:33Z",
         "recent_statistics": {
-          "viewCount": 17864,
+          "viewCount": 17865,
           "likeCount": 179,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -90955,7 +90971,7 @@
           "likeCount": 50,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -91092,7 +91108,7 @@
           "likeCount": 122,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -91490,11 +91506,11 @@
         "source": "instagram",
         "published_at": "2026-12-15T11:01:35Z",
         "recent_statistics": {
-          "viewCount": 10925,
+          "viewCount": 10921,
           "likeCount": 118,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -92372,7 +92388,7 @@
           "likeCount": 9,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -92654,7 +92670,7 @@
           "likeCount": 325,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -92802,7 +92818,7 @@
           "likeCount": 63,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93063,11 +93079,11 @@
         "source": "instagram",
         "published_at": "2026-12-17T12:41:20Z",
         "recent_statistics": {
-          "viewCount": 4767,
+          "viewCount": 4768,
           "likeCount": 73,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93172,11 +93188,11 @@
         "source": "instagram",
         "published_at": "2026-12-17T12:41:12Z",
         "recent_statistics": {
-          "viewCount": 31125,
+          "viewCount": 31177,
           "likeCount": 115,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93410,7 +93426,7 @@
           "likeCount": 8,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93668,11 +93684,11 @@
         "source": "instagram",
         "published_at": "2026-12-17T16:32:09Z",
         "recent_statistics": {
-          "viewCount": 8474,
-          "likeCount": 59,
+          "viewCount": 8524,
+          "likeCount": 60,
           "commentCount": 54
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93781,7 +93797,7 @@
           "likeCount": 59,
           "commentCount": 15
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93886,11 +93902,11 @@
         "source": "instagram",
         "published_at": "2026-12-17T16:52:22Z",
         "recent_statistics": {
-          "viewCount": 21056,
-          "likeCount": 754,
+          "viewCount": 21102,
+          "likeCount": 755,
           "commentCount": 25
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -93999,7 +94015,7 @@
           "likeCount": 45,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -94250,7 +94266,7 @@
           "likeCount": 95,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -94359,7 +94375,7 @@
           "likeCount": 245,
           "commentCount": 20
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -94543,7 +94559,7 @@
           "likeCount": 16,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -94634,11 +94650,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-18T09:03:35Z",
         "recent_statistics": {
-          "viewCount": 34195,
+          "viewCount": 34196,
           "likeCount": 281,
           "commentCount": 27
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -94958,7 +94974,7 @@
           "likeCount": 8,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95103,7 +95119,7 @@
           "likeCount": 19,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95219,11 +95235,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T17:02:21Z",
         "recent_statistics": {
-          "viewCount": 15380,
+          "viewCount": 15387,
           "likeCount": 174,
           "commentCount": 28
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95318,7 +95334,7 @@
           "likeCount": 121,
           "commentCount": 11
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95438,7 +95454,7 @@
           "likeCount": 8,
           "commentCount": 0
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95558,7 +95574,7 @@
           "likeCount": 11,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95703,7 +95719,7 @@
           "likeCount": 5,
           "commentCount": 6
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95794,11 +95810,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:10Z",
         "recent_statistics": {
-          "viewCount": 11559,
+          "viewCount": 11551,
           "likeCount": 165,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95889,11 +95905,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:09Z",
         "recent_statistics": {
-          "viewCount": 9420,
+          "viewCount": 9426,
           "likeCount": 128,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -95984,11 +96000,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:07Z",
         "recent_statistics": {
-          "viewCount": 12317,
+          "viewCount": 12318,
           "likeCount": 103,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96079,11 +96095,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T19:21:01Z",
         "recent_statistics": {
-          "viewCount": 10224,
+          "viewCount": 10198,
           "likeCount": 61,
           "commentCount": 4
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96249,11 +96265,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T21:22:16Z",
         "recent_statistics": {
-          "viewCount": 17057,
+          "viewCount": 17028,
           "likeCount": 211,
           "commentCount": 14
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96419,11 +96435,11 @@
         "source": "instagram",
         "published_at": "2026-12-18T23:02:09Z",
         "recent_statistics": {
-          "viewCount": 46060,
+          "viewCount": 46088,
           "likeCount": 893,
           "commentCount": 173
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96554,7 +96570,7 @@
           "likeCount": 36,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96660,7 +96676,7 @@
           "likeCount": 371,
           "commentCount": 36
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96877,7 +96893,7 @@
           "likeCount": 4,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -96983,7 +96999,7 @@
           "likeCount": 41,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97085,11 +97101,11 @@
         "source": "footballi_web",
         "published_at": "2026-12-19T16:35:20Z",
         "recent_statistics": {
-          "viewCount": 1792,
+          "viewCount": 1793,
           "likeCount": 22,
           "commentCount": 3
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97195,7 +97211,7 @@
           "likeCount": 20,
           "commentCount": 5
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97317,11 +97333,11 @@
         "source": "instagram",
         "published_at": "2026-12-19T17:44:41Z",
         "recent_statistics": {
-          "viewCount": 8164,
+          "viewCount": 8159,
           "likeCount": 98,
           "commentCount": 11
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97398,11 +97414,11 @@
         "source": "instagram",
         "published_at": "2026-12-19T17:44:35Z",
         "recent_statistics": {
-          "viewCount": 11240,
+          "viewCount": 11235,
           "likeCount": 95,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97479,11 +97495,11 @@
         "source": "instagram",
         "published_at": "2026-12-19T19:27:01Z",
         "recent_statistics": {
-          "viewCount": 24122,
+          "viewCount": 24124,
           "likeCount": 308,
           "commentCount": 48
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97614,7 +97630,7 @@
           "likeCount": 28,
           "commentCount": 2
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97677,11 +97693,11 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:39Z",
         "recent_statistics": {
-          "viewCount": 39294,
-          "likeCount": 401,
+          "viewCount": 39308,
+          "likeCount": 402,
           "commentCount": 25
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97734,11 +97750,11 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:30Z",
         "recent_statistics": {
-          "viewCount": 48926,
+          "viewCount": 48978,
           "likeCount": 443,
           "commentCount": 51
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97791,11 +97807,11 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:20Z",
         "recent_statistics": {
-          "viewCount": 9650,
-          "likeCount": 110,
+          "viewCount": 9724,
+          "likeCount": 111,
           "commentCount": 10
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97848,11 +97864,11 @@
         "source": "instagram",
         "published_at": "2026-12-20T10:56:10Z",
         "recent_statistics": {
-          "viewCount": 83211,
+          "viewCount": 83264,
           "likeCount": 574,
           "commentCount": 202
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -97909,7 +97925,7 @@
           "likeCount": 7,
           "commentCount": 8
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98011,7 +98027,7 @@
           "likeCount": 180,
           "commentCount": 19
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98050,11 +98066,11 @@
         "source": "instagram",
         "published_at": "2026-12-21T08:39:53Z",
         "recent_statistics": {
-          "viewCount": 4884,
+          "viewCount": 4883,
           "likeCount": 132,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98172,7 +98188,7 @@
           "likeCount": 14,
           "commentCount": 9
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98275,7 +98291,7 @@
           "likeCount": 44,
           "commentCount": 7
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98329,11 +98345,11 @@
         "source": "instagram",
         "published_at": "2026-12-21T20:22:30Z",
         "recent_statistics": {
-          "viewCount": 11976,
+          "viewCount": 11973,
           "likeCount": 154,
           "commentCount": 13
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98387,11 +98403,11 @@
         "source": "instagram",
         "published_at": "2026-12-21T21:03:00Z",
         "recent_statistics": {
-          "viewCount": 20293,
+          "viewCount": 20299,
           "likeCount": 235,
           "commentCount": 36
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -98430,11 +98446,11 @@
         "source": "instagram",
         "published_at": "2026-12-21T21:02:43Z",
         "recent_statistics": {
-          "viewCount": 21948,
+          "viewCount": 21950,
           "likeCount": 190,
           "commentCount": 1
         },
-        "last_synced_at": "2026-12-24T16:03:21.250420+00:00",
+        "last_synced_at": "2026-12-24T16:12:55.930403+00:00",
         "period_start": "2026-09-23",
         "period_end": "2026-12-21",
         "metrics": {
@@ -99493,7 +99509,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-23T22:55:01Z",
         "recent_statistics": {
-          "viewCount": 1444,
+          "viewCount": 1453,
           "likeCount": 18,
           "commentCount": 7
         }
@@ -99508,9 +99524,9 @@
         "source": "instagram",
         "published_at": "2026-12-23T22:56:23Z",
         "recent_statistics": {
-          "viewCount": 4561,
+          "viewCount": 4605,
           "likeCount": 69,
-          "commentCount": 4
+          "commentCount": 3
         }
       },
       "t45i_38pYHQ": {
@@ -99523,7 +99539,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-23T23:11:03Z",
         "recent_statistics": {
-          "viewCount": 73,
+          "viewCount": 77,
           "likeCount": 0,
           "commentCount": 0
         }
@@ -99568,7 +99584,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T09:13:40Z",
         "recent_statistics": {
-          "viewCount": 1279,
+          "viewCount": 1283,
           "likeCount": 16,
           "commentCount": 6
         }
@@ -99583,9 +99599,9 @@
         "source": "instagram",
         "published_at": "2026-12-24T09:22:16Z",
         "recent_statistics": {
-          "viewCount": 5750,
-          "likeCount": 105,
-          "commentCount": 13
+          "viewCount": 5905,
+          "likeCount": 106,
+          "commentCount": 14
         }
       },
       "R5hgxCw8Rzo": {
@@ -99598,8 +99614,8 @@
         "source": "instagram",
         "published_at": "2026-12-24T09:15:06Z",
         "recent_statistics": {
-          "viewCount": 4654,
-          "likeCount": 50,
+          "viewCount": 4762,
+          "likeCount": 53,
           "commentCount": 1
         }
       },
@@ -99613,8 +99629,8 @@
         "source": "instagram",
         "published_at": "2026-12-24T09:14:43Z",
         "recent_statistics": {
-          "viewCount": 5464,
-          "likeCount": 79,
+          "viewCount": 5597,
+          "likeCount": 80,
           "commentCount": 2
         }
       },
@@ -99628,8 +99644,8 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T11:34:01Z",
         "recent_statistics": {
-          "viewCount": 1536,
-          "likeCount": 34,
+          "viewCount": 1577,
+          "likeCount": 37,
           "commentCount": 5
         }
       },
@@ -99658,7 +99674,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T11:43:59Z",
         "recent_statistics": {
-          "viewCount": 267,
+          "viewCount": 282,
           "likeCount": 5,
           "commentCount": 0
         }
@@ -99703,7 +99719,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T12:03:12Z",
         "recent_statistics": {
-          "viewCount": 8,
+          "viewCount": 26,
           "likeCount": 0,
           "commentCount": 0
         }
@@ -99718,8 +99734,8 @@
         "source": "instagram",
         "published_at": "2026-12-24T12:02:56Z",
         "recent_statistics": {
-          "viewCount": 4581,
-          "likeCount": 76,
+          "viewCount": 4828,
+          "likeCount": 77,
           "commentCount": 8
         }
       },
@@ -99733,9 +99749,9 @@
         "source": "instagram",
         "published_at": "2026-12-24T12:02:52Z",
         "recent_statistics": {
-          "viewCount": 6313,
-          "likeCount": 190,
-          "commentCount": 19
+          "viewCount": 6625,
+          "likeCount": 196,
+          "commentCount": 20
         }
       },
       "KIEryT58HTA": {
@@ -99748,8 +99764,8 @@
         "source": "instagram",
         "published_at": "2026-12-24T12:02:46Z",
         "recent_statistics": {
-          "viewCount": 2569,
-          "likeCount": 51,
+          "viewCount": 2707,
+          "likeCount": 53,
           "commentCount": 1
         }
       },
@@ -99793,8 +99809,8 @@
         "source": "instagram",
         "published_at": "2026-12-24T13:06:01Z",
         "recent_statistics": {
-          "viewCount": 1073,
-          "likeCount": 11,
+          "viewCount": 1149,
+          "likeCount": 12,
           "commentCount": 4
         }
       },
@@ -99808,8 +99824,8 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T14:01:48Z",
         "recent_statistics": {
-          "viewCount": 32,
-          "likeCount": 1,
+          "viewCount": 37,
+          "likeCount": 2,
           "commentCount": 0
         }
       },
@@ -99823,7 +99839,7 @@
         "source": "instagram",
         "published_at": "2026-12-24T14:03:35Z",
         "recent_statistics": {
-          "viewCount": 288,
+          "viewCount": 315,
           "likeCount": 5,
           "commentCount": 0
         }
@@ -99838,7 +99854,7 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T14:36:26Z",
         "recent_statistics": {
-          "viewCount": 61,
+          "viewCount": 67,
           "likeCount": 2,
           "commentCount": 0
         }
@@ -99853,16 +99869,31 @@
         "source": "footballi_web",
         "published_at": "2026-12-24T15:24:32Z",
         "recent_statistics": {
-          "viewCount": 22,
+          "viewCount": 29,
           "likeCount": 3,
+          "commentCount": 0
+        }
+      },
+      "pAhH4RpjmOk": {
+        "snapshots": [],
+        "video_id": "pAhH4RpjmOk",
+        "title": "نشست خبری رجب زاده سرمربی فجرسپاسی پس از تساوی با شمس آذر",
+        "category": "VIDEO",
+        "format": "main",
+        "format_source": "published_metadata",
+        "source": "footballi_web",
+        "published_at": "2026-12-24T16:12:14Z",
+        "recent_statistics": {
+          "viewCount": 0,
+          "likeCount": 0,
           "commentCount": 0
         }
       }
     },
-    "last_sync_at": "2026-12-24T16:03:21.250420+00:00",
+    "last_sync_at": "2026-12-24T16:12:55.930403+00:00",
     "period_start": "2026-09-23",
     "period_end": "2026-12-21",
-    "video_count": 643,
+    "video_count": 644,
     "last_row_count": 192,
     "format_report_through": "2026-12-21",
     "file_format_report_through": "2026-11-16",
@@ -119417,15 +119448,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T19:36:04.455897+03:30",
+    "finished_at": "2026-12-24T19:44:08.370072+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -119439,35 +119468,26 @@
     },
     "learning": {
       "revision": "7edc3e3a3b92c16d",
-      "changes": [],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "19:41"
+      "changes": []
     },
     "telegram_proposals": {
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 334,
-        "editorial_approval_missing": 10,
+        "editorial_approval_missing": 11,
         "quality_or_format_rejected": 647,
         "missing_audio": 7
       }
     },
-    "queue_size": 5,
+    "queue_size": 4,
     "daily_uploads": {
-      "main": 16,
+      "main": 17,
       "short": 10,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 1
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "pAhH4RpjmOk"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798120988.921934,
   "learning": {
@@ -163733,22 +163753,30 @@
         "reviewed_at": 1798128378,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwx6OyMvze-Y8_XV4Z4AaABAg.AenReWcrUrxAeo69sJrMIs": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7bf31e0b4d01f594518f20f16a1633e0fd83504f392f41a1187bd64f7007eae3",
+        "reviewed_at": 1798128855,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 288,
+      "read": 296,
       "write": 700,
       "moderation_write": 200
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 11,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -163758,14 +163786,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 288,
+      "read_units": 296,
       "write_units": 700,
       "moderation_write_units": 200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVU5RVRYbE5hbU41VFhwWk1rNTZXWE5OVkdNMVRucFZORTE2U1hsT2VrbDZUbXBaTTA1cGQybFdWMlEyVGxoa2FsRlZWbEpWTUZWNlVteGFhbEpIYnpGa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1XUXlUa0pTVmtaVVVsUk9SMVp0VGtWaGFsWXdUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVU1RVl6QlBSRlUxVFhwck5FMVVSWE5OVkdNMVRucEpNRTU2VVRST1ZHdDZUMVJuZUUxVGQybFdWMlF6VGpBMVIyRldSa1JUUjFaNVdrVmFiVTVZVGpaVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak0xUnJXbkJWVlU1SldsaEthMUp0V1RGak0zQkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -163889,7 +163917,7 @@
             "conversation.stale": 1,
             "conversation.model_uncertain_keep": 9,
             "conversation.invalid_or_missing": 40,
-            "nested.model_criticism_keep": 3,
+            "nested.model_criticism_keep": 4,
             "result.model_no_reply_needed": 1
           }
         }
@@ -163898,6 +163926,7 @@
   },
   "last_successful_run_slot": 998960,
   "footballi_recent_publications": {
+    "1084561": 1798128816.1969006,
     "1084558": 1798128244.5064566,
     "1084551": 1798126297.2431772,
     "1084550": 1798125633.9376295,
@@ -163996,62 +164025,90 @@
     "1084352": 1798044452.184796,
     "1084351": 1798043908.0903323,
     "1084350": 1798043908.0903323,
-    "1084348": 1798043908.0903323,
-    "1084345": 1798042867.2129467
+    "1084348": 1798043908.0903323
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "c8bf34cd3ea6d693",
+        "fixture_id": "8258aedc5b05d4d4",
         "home_team": "فجر سپاسی",
         "away_team": "شمس آذر قزوین",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
+        "kickoff_at": "2026-12-24T19:43:04.299026+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
+        "fetched_at": "2026-12-24T19:43:04.299026+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "d1f7cf24af11d33a",
+        "fixture_id": "58b03a6c18468c3f",
         "home_team": "ذوب آهن",
         "away_team": "خیبر خرم آباد",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
+        "kickoff_at": "2026-12-24T19:43:04.299026+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
+        "fetched_at": "2026-12-24T19:43:04.299026+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "6c28e0aa49e5a25e",
+        "fixture_id": "d944ba2c5a1fa4c2",
         "home_team": "پیکان",
         "away_team": "سپاهان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
+        "kickoff_at": "2026-12-24T19:43:04.299026+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
+        "fetched_at": "2026-12-24T19:43:04.299026+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "8e2864bc924951e5",
+        "fixture_id": "4e52acc9da53b775",
         "home_team": "جزیره قشم",
         "away_team": "آریو اسلامشهر",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-24T19:33:30.884238+03:30",
+        "kickoff_at": "2026-12-24T19:43:04.299026+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T19:33:30.884238+03:30",
+        "fetched_at": "2026-12-24T19:43:04.299026+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-24T19:33:30.884238+03:30",
+    "fetched_at": "2026-12-24T19:43:04.299026+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084561,
+      "published_at": 1798128624.0,
+      "discovered_at": 1798128816.4305189,
+      "url": "https://footballi.net/video/1084561/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D8%AD%D8%B1%D9%85-%D9%86%D9%88%DB%8C%D8%AF%DA%A9%DB%8C%D8%A7-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%A7-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
+      "title": "نشست خبری محرم نویدکیا سرمربی سپاهان پس از تساوی با پیکان",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,سپاهان,پیکان,محرم نویدکیا,نشست خبری",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/24/tus-b6752525-4ddf-4cf7-96b7-1b37cb99f71f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/h2JYWDd9pQIQA4ljteojlq3MJgyLmwLSv0Cbyz5K.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084561/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D9%85%D8%AD%D8%B1%D9%85-%D9%86%D9%88%DB%8C%D8%AF%DA%A9%DB%8C%D8%A7-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AA%D8%B3%D8%A7%D9%88%DB%8C-%D8%A8%D8%A7-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
+      "source_published_at": 1798128624.0,
+      "source_first_seen_at": 1798128816.1969006,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798128816.4307477,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798128844.5121422
+    },
     {
       "video_id": 1084558,
       "published_at": 1798127710.0,
@@ -207427,7 +207484,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=pAhH4RpjmOk\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/pAhH4RpjmOk/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=pAhH4RpjmOk\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/pAhH4RpjmOk/monetization",
         "video_id": "pAhH4RpjmOk"
       },
       "footballi:1084532": {
@@ -207452,7 +207508,7 @@
         "video_id": "AdexBSNXAFk"
       },
       "footballi:1084530": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "88763ce2338c05eaa1bab821357a9c67",
         "generation": 1,
@@ -207468,7 +207524,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798128203.6801517,
@@ -209628,7 +209686,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 51
+      "classified_attempts": 52
     },
     "weekly": {
       "since": "2026-12-21",
@@ -209639,7 +209697,7 @@
       "mode": "auto",
       "date": "2026-12-24",
       "status": "ready",
-      "scanned": 592,
+      "scanned": 593,
       "unclassified": 9,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -209769,7 +209827,7 @@
         {
           "id": "PLUEj4mlXDI-o",
           "title": "باشگاه فجر سپاسی",
-          "related": 8
+          "related": 9
         },
         {
           "id": "PLVFhsEwnUYY4",
@@ -209789,12 +209847,12 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 31
+          "related": 32
         },
         {
           "id": "PLbkRMdNrkiSE",
           "title": "نشست‌های خبری فوتبال ایران",
-          "related": 10
+          "related": 11
         },
         {
           "id": "PLc1DV-r4ubgE",
@@ -209812,7 +209870,7 @@
           "related": 8
         }
       ],
-      "queued": 12,
+      "queued": 15,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -217069,6 +217127,19 @@
         "classification": {
           "clubs": [
             "خیبر"
+          ],
+          "topic": "press"
+        }
+      },
+      "pAhH4RpjmOk": {
+        "title": "نشست خبری رجب زاده سرمربی فجرسپاسی پس از تساوی با شمس آذر",
+        "published_at": "2026-12-24T16:12:14Z",
+        "generation": 4,
+        "signature": "85d3473a46cc5532303918873e2e20f382e0084b0302eaa65f38eaf02a623267",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "فجر سپاسی"
           ],
           "topic": "press"
         }
