@@ -29,6 +29,17 @@ APP = "0zhaf1avpqu1m4a"
 BACKOFF = "dropbox_review_retry_at"
 
 
+def decode_bundle(raw):
+    bundle = json.loads(base64.b64decode(raw, validate=True))
+    if (bundle["app"] != APP or set(bundle["scopes"]) != SCOPES
+            or not all(isinstance(bundle[k], str) and bundle[k] for k in ("account", "refresh"))):
+        raise ValueError
+    key = base64.b64decode(bundle["key"], validate=True)
+    if len(key) != 32:
+        raise ValueError
+    return bundle, key
+
+
 def from_environment(state, save):
     """Only a retry timestamp belongs in runner state. Never pass credentials to children."""
     raw = os.environ.pop("FOOTBALLI_DROPBOX_BUNDLE", "")
@@ -38,13 +49,7 @@ def from_environment(state, save):
         if time.time() < float(state.get(BACKOFF, 0)):
             print("[HANDOFF] Respecting storage backoff; normal media path remains available.")
             return None
-        bundle = json.loads(base64.b64decode(raw, validate=True))
-        if (bundle["app"] != APP or set(bundle["scopes"]) != SCOPES
-                or not all(isinstance(bundle[k], str) and bundle[k] for k in ("account", "refresh"))):
-            return None
-        key = base64.b64decode(bundle["key"], validate=True)
-        if len(key) != 32:
-            return None
+        bundle, key = decode_bundle(raw)
 
         def persist(seconds):
             state[BACKOFF] = int(time.time()) + seconds + 1
@@ -219,13 +224,15 @@ class BasicReview:
         if (self.attempted or not re.fullmatch("footballi:[0-9]+", source)
                 or card.get("preview") is not False or card["status"] != "waiting" or not card.get("message_id")):
             return False
+        return self._store(self.label(source, card), card["sha256"], path)
+
+    def _store(self, label, expected_digest, path):
         size = os.stat(path).st_size
         total = size + 28
         if not large_media.MIN_BYTES <= size or total > CAP:
             return False
         self.attempted = True
         rows, free = self.inventory()
-        label = self.label(source, card)
         if (free - total < RESERVE or total + sum(r["size"] for r in rows) > CAP
                 or any(r["name"].startswith("fb1-" + label) for r in rows)
                 or shutil.disk_usage(Path(path).parent).free < total + large_media.DISK_RESERVE):
@@ -240,7 +247,7 @@ class BasicReview:
                 out.write(enc.update(block))
             out.write(enc.finalize())
             out.write(enc.tag)
-            if out.tell() != total or digest.hexdigest() != card["sha256"]:
+            if out.tell() != total or digest.hexdigest() != expected_digest:
                 return False
             checksum = self.content_hash(out)
             auth = self.mac("file", label, str(created), total, checksum)
@@ -262,7 +269,9 @@ class BasicReview:
         if (self.attempted or not source.startswith("footballi:") or card.get("status") != "approved"
                 or not telegram.owner_approval(source, card)):
             return False
-        label = self.label(source, card)
+        return self._read(self.label(source, card), card["sha256"], target)
+
+    def _read(self, label, expected_digest, target):
         rows, _ = self.inventory()
         matches = [(row, info[1]) for row in rows if (info := self.identify(row)) and info[0] == label]
         if len(matches) != 1:
@@ -290,11 +299,11 @@ class BasicReview:
                     digest.update(plain)
                     out.write(plain)
                 dec.finalize_with_tag(src.read(16))
-            if (digest.hexdigest() != card["sha256"] or pending.stat().st_size != size
+            if (digest.hexdigest() != expected_digest or pending.stat().st_size != size
                     or not 0 <= time.time() - created < TTL):
                 return False
             pending.replace(target)
-        print("[HANDOFF] Approved review file verified locally.")
+        print("[HANDOFF] File verified locally.")
         return True
 
     @optional
