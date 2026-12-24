@@ -119070,7 +119070,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "تارتار: هر بار خواستیم روی ابوالفضل جلالی حساب کنیم، مصدوم شد یا سرما خورد!",
       "priority_summary": false,
@@ -119099,7 +119099,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T13:31:21.150597+00:00",
+    "finished_at": "2026-12-24T17:05:16.156847+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119132,6 +119132,14 @@
         "quality_or_format_rejected": 638,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798117545.10855,
@@ -119349,7 +119357,80 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "Ugy9OBe_GKr9r4Wf8ZF4AaABAg": {
+        "parent": "Ugy9OBe_GKr9r4Wf8ZF4AaABAg",
+        "video": "fvgSd3Xt8Vo",
+        "hash": "5c52296912ee9d611c473f2e7acf90a540d1d3d1ddd24a8472d121bd3fe6a7f3",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.5201633
+      },
+      "UgyHng8NbnK-CwPnvAp4AaABAg": {
+        "parent": "UgyHng8NbnK-CwPnvAp4AaABAg",
+        "video": "T49cKfHjWsk",
+        "hash": "87602cf2a2383c68cec7a08ead7bae8ca74fda789dee072f85a0bc0aa5b4f9d0",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.5202303
+      },
+      "Ugwtu1ss1uP6yAxumwd4AaABAg": {
+        "parent": "Ugwtu1ss1uP6yAxumwd4AaABAg",
+        "video": "T49cKfHjWsk",
+        "hash": "46975a65958f5d9464b89b4818e50d2a2079b76cd3b63d83c751e79f48ceec3f",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.520305
+      },
+      "Ugwcb3kRyclapfLliLt4AaABAg": {
+        "parent": "Ugwcb3kRyclapfLliLt4AaABAg",
+        "video": "fvgSd3Xt8Vo",
+        "hash": "bf5f11b792a15d4000c17879531fc9df5c1ffd281694c0bb45944bd66b5cbc1e",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.5204425
+      },
+      "Ugyylq7gHm4-c5e3__l4AaABAg": {
+        "parent": "Ugyylq7gHm4-c5e3__l4AaABAg",
+        "video": "orAdT7O_8BQ",
+        "hash": "acf933811b96f772cd6e617dba8b7d06626591386a31a51a03b6d0098505c74d",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.5205212
+      },
+      "UgyZVgCo8-0CocaZzl54AaABAg": {
+        "parent": "UgyZVgCo8-0CocaZzl54AaABAg",
+        "video": "T49cKfHjWsk",
+        "hash": "0cc1ccc2457d2b682e9f3a62f8d5aa94abebf7c23328f6f7230f9198447f5481",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.5206003
+      },
+      "Ugyjiucw7-sQglgPb0N4AaABAg": {
+        "parent": "Ugyjiucw7-sQglgPb0N4AaABAg",
+        "video": "bs5DTl7CqLs",
+        "hash": "fd5236ab04b02791db6c2cc2b966da429e14c6966aafdc23ff3b236de0b840f6",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.520646
+      },
+      "UgzaKq-JI7_Sy_M2SQR4AaABAg": {
+        "parent": "UgzaKq-JI7_Sy_M2SQR4AaABAg",
+        "video": "orAdT7O_8BQ",
+        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798120546.5206678
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -162964,34 +163045,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 198,
+      "read": 208,
       "write": 550,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 8,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
+      "retries": 8,
+      "ai_retries": 8,
       "archive_pages": 3,
-      "remaining": 0,
+      "remaining": 8,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 198,
+      "read_units": 208,
       "write_units": 550,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5VWF6Rk5WRUV3VGxSTk0wOUVSWE5OVkdNMVRtcGpOVTlVVlhoTlJGRXhUWHBqTkUxVGQybFdWMlF6VkVWUmRFNHlSblJYYm14S1ZrWkNOR1JYVGpOYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1RWSkRNRE5aVnpGaFpWVnNWVlZJYURGWk0yUnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWsxNlp6SlBSR040VFVSck1rNVVRWE5OVkdNMVRtcFplazlFV1RST2VrVjNUMVJaTVUxRGQybFdWMlEyVXpGa1JWVXdaek5PTUhjeFZGY3hRMWt5T1VSU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RGWXdVbFJUUkdNelZFUldUbUpWU21waU1FNUhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -163114,7 +163197,7 @@
             "nested.thread_reply_not_addressable": 1,
             "conversation.stale": 1,
             "conversation.model_uncertain_keep": 9,
-            "conversation.invalid_or_missing": 32,
+            "conversation.invalid_or_missing": 40,
             "nested.model_criticism_keep": 3,
             "result.model_no_reply_needed": 1
           }
@@ -166566,8 +166649,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 12,
-      "next_media_attempt": 1798117679.2902393,
-      "long_review_attempt_at": 1798110475.3773842
+      "next_media_attempt": 1798121031.8420134,
+      "long_review_attempt_at": 1798119351.8420126
     },
     {
       "video_id": 1084123,
@@ -216370,17 +216453,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "wOr2-hJyTKQ": {
-      "source_id": "instagram:DhVLnnLtY4X",
-      "url": "https://scontent-bos5-1.cdninstagram.com/v/t51.71878-15/958289237_1678978806695717_5631123393690721849_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTIwMTczOTc4Nzk2MzkyNzExODA5MDUyODc5MjAxOTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=nG1MJFZmVu4Q7kNvwGFhon4&_nc_oc=Adp-0FLqu2MYuEq-Fmk-wAwBDDqGpZ5FFYQ90OND1YjEx3z9xtlGRbbQvRLDECqL1_MrX4kEJDGgEB7HihpJovlx&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=YmQNjyzzgTveHvxibHpzpg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQW5n1-IWHh33UmJjDnBAByWBN7o7FsZ3Zv_NMKlM9_KTg&oe=6B32E375",
-      "sha256": "c7f444a6639a9cb89d3ffc65de48df1f3a5b182886185fd877b5881d7d37e850",
-      "created_at": 1798117545.1085458,
-      "checks": 2,
-      "next_check": 1798120510.13855,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
