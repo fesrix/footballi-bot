@@ -15,7 +15,7 @@ import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlsplit
 from originals_policy import source_key, official_reel, prohibited, review_prohibited
-from source_packaging import instagram_caption_headline
+from source_packaging import instagram_caption_headline, speaker_quote_title
 
 from ai_tasks import TASKS
 from config import (
@@ -975,6 +975,27 @@ def log_profile_row(key, published_at, reason):
     print(f"[APIFY] Official Reel {code} published={stamp} decision={reason}")
 
 
+def _observe_held_caption(state, key, raw):
+    """Use only an additive edit observed on a normal official scan, never replace approved copy."""
+    card = state.get("telegram_review", {}).get("items", {}).get(key, {})
+    if (card.get("status") != "approved" or not card.get("instagram_title_required")
+            or card.get("instagram_editorial_title")):
+        return
+    card.pop("title_caption_extension", None)
+    for item in state.get("pending_queue", []):
+        if (not item.get("instagram_title_hold") or not official_reel(item)
+                or source_key(item.get("url", "")) != key or source_key(item.get("source_url") or item["url"]) != key):
+            continue
+        old = item.get("instagram_raw_caption")
+        if (isinstance(old, str) and old.strip() and isinstance(raw, str)
+                and len(old) < len(raw) <= 5000 and raw.startswith(old)
+                and not re.search(r"https?:|www\.|@", raw, re.I)
+                and speaker_quote_title(item.get("title", ""), raw)
+                and not review_prohibited(item, raw)):
+            card["title_caption_extension"] = raw[len(old):]
+        return
+
+
 def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url="", fetch_status=None) -> list:
     if fetch_status is not None:
         fetch_status["outcome"] = "unavailable"
@@ -1126,6 +1147,8 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                           else known.get(key) or ("seen_media" if video_url in seen_mp4s
                           else "duplicate_row" if key in returned_keys else ""))
                 if reason:
+                    if originals_review and reason == "queued":
+                        _observe_held_caption(state, key, item.get("caption"))
                     log_profile_row(key, published_at, reason)
                     continue
             raw_caption = item.get("caption")

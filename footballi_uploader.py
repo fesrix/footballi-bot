@@ -550,6 +550,12 @@ def automatic_instagram_title(candidate, record, *, held=False):
         return ""
     title = publication_source_title(candidate)
     lead = source_packaging.instagram_caption_headline(caption)
+    extension = record.get("title_caption_extension")
+    if held and isinstance(extension, str) and extension and len(caption + extension) <= 5000:
+        # Re-derive from the official text at use time. Never trust a cached draft.
+        extended = source_packaging.speaker_quote_title(title, caption + extension)
+        if extended is not None:
+            return extended
     quote = source_packaging.speaker_quote_title(title, caption)
     if quote is not None:
         return quote

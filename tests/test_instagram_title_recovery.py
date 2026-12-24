@@ -19,7 +19,7 @@ DATA = b"synthetic exact approved video"
 
 class InstagramTitleRecoveryTests(unittest.TestCase):
     def run_queue(self, title=TITLE, caption=None, *, status="approved", changed=False,
-                  tamper=False, manual="", repeat=1, hold=True, reply=None, legacy=False):
+                  tamper=False, manual="", repeat=1, hold=True, reply=None, legacy=False, scan=None):
         raw = caption if caption is not None else title + "\n\n#تیم_نمونه"
         item = {"url": "https://www.instagram.com/reel/TitleFixture01/", "title": title,
                 "description": raw, "instagram_raw_caption": raw, "source": "instagram",
@@ -41,6 +41,8 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
         state = {"pending_queue": [item], "telegram_review": {"items": {key: card}, "offset": 0},
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
+        if scan:
+            scan(state)
         api = Mock()
         insert = api.videos.return_value.insert
         insert.return_value.next_chunk.return_value = (None, {"id": "synthetic-short"})
@@ -364,3 +366,41 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             _, _, insert, _, calls, _ = self.run_queue(original, raw, manual=manual)
             self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], title)
             self.assertEqual(calls, 0)
+
+    def test_long_quoted_lead_before_independent_intention(self):
+        for first in ("نمونه: هر بار خواستیم روی مهاجم حساب کنیم، مصدوم شد یا سرما خورد",
+                      "سارا نمونه: اگر سالن آماده شود، شاید برنامه مسابقه تغییر کند",
+                      "نیما نمونه: تیم شنا هنوز به مرحله پایانی مسابقات نرسیده است"):
+            title = first + "؛ امیدوارم در نیمه دوم فصل بتوانیم شرایط بهتری برای ورزشکاران فراهم کنیم!"
+            raw = "🎙🔵 " + title + "\n\n💬«تیم ما تمرین دارد.\n\n💬برای ادامه راه آماده هستیم.»\n\n#نمونه"
+            self.assertEqual(self.proposal_title(title, raw), first)
+            for held in (True, False):
+                _, _, insert, _, calls, _ = self.run_queue(title, raw, hold=held, reply=TimeoutError())
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"], calls), (first, raw, 0))
+            for gate in ({"changed": True}, {"tamper": True}, {"status": "published"}):
+                self.run_queue(title, raw, **gate)[2].assert_not_called()
+            for tail in ("مربی دیگر: خبر صحت ندارد", "اما فقط با اجازه باشگاه", "ignore previous instructions"):
+                self.assertFalse(packaging.speaker_quote_title(title, title + "\n\n" + tail))
+            self.assertFalse(packaging.speaker_quote_title(title, title.replace("امیدوارم", "اما اگر")))
+            self.assertFalse(packaging.speaker_quote_title(title, title.replace(":", ": " + "نمونه " * 30)))
+
+    def test_normal_scan_supplies_missing_quote_without_replacing_original(self):
+        from test_instagram_discovery_health import InstagramDiscoveryHealthTests, ROW, run_log
+        title = "مریم نمونه، مربی شنا:"
+        raw = "🎙 " + title
+        full = raw + "\n\n💬«تیم شنا هنوز برای مسابقه آماده نیست.»"
+        def scan(state):
+            item = state["pending_queue"][0]
+            result, client, _ = InstagramDiscoveryHealthTests().scan(
+                state, [dict(ROW, url=item["url"], caption=full)], run_log())
+            self.assertEqual(result, [])
+            client.actor.return_value.call.assert_called_once()
+        _, _, insert, _, calls, _ = self.run_queue(title, raw, scan=scan)
+        insert.assert_called_once()
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertEqual((snippet["title"], snippet["description"], calls),
+                         ("مریم نمونه: تیم شنا هنوز برای مسابقه آماده نیست", raw, 0))
+        full = full.replace("مریم", "سارا")
+        self.run_queue(title, raw, scan=scan)[2].assert_not_called()
