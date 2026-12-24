@@ -1903,12 +1903,28 @@
       "discovery_timestamp": 1798110089.5522635,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798112327.8335154,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 270.737,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T10:59:30+00:00",
+        "duration_seconds": 270.737,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084474,
@@ -118666,7 +118682,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "تارتار: از بیفوما انتظار بیشتری داشتم؛ او در روزهای سخت کنار تیم نبود!",
       "priority_summary": false,
@@ -118845,7 +118861,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T12:02:09.636969+00:00",
+    "finished_at": "2026-12-24T15:33:41.993613+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -118886,6 +118902,14 @@
         "quality_or_format_rejected": 632,
         "missing_audio": 8
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 11,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798113753.869388,
@@ -162558,15 +162582,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 138,
+      "read": 144,
       "write": 550,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -162578,14 +162602,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 138,
+      "read_units": 144,
       "write_units": 550,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU5VVVYbE5lbFV6VDBSQmVFMUVUWE5OVkdNMVRucHJOVTVFU1hwT1ZHTTBUVVJGZDAxNWQybFdWMlF6V1dzNWIxZHVRa1JsVm1SNllWVmFUMU5zVlRGUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2FWUXlhR0ZqUlU0MVZqTk9jRkpyTlV0V1ZGWkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5VVVYZE9SRUV3VGxSVmQwMTZZM05OVkdNMVRucGpOVTVFUVRCTlJGRXhUbFJCZWs1NWQybFdWMlEyV2tWd1JGWXdXbEJhYmtsM1dWZDBORlJzVm1GYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2ExTnJUbGhTYXpsdFkycENhR0V6YUU5V1ZuQnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -205467,7 +205491,7 @@
         "video_id": "9eN8l3_ndRI"
       },
       "footballi:1084476": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e446b3c2595b5be361a9aeacd55cba35",
         "generation": 1,
@@ -205483,7 +205507,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084483": {
         "status": "published",
@@ -207756,7 +207782,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 38
+      "classified_attempts": 43
     },
     "weekly": {
       "since": "2026-12-21",
@@ -207767,7 +207793,7 @@
       "mode": "auto",
       "date": "2026-12-24",
       "status": "ready",
-      "scanned": 579,
+      "scanned": 584,
       "unclassified": 6,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -207940,7 +207966,7 @@
           "related": 8
         }
       ],
-      "queued": 3,
+      "queued": 6,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -215062,6 +215088,61 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "vYkShFLjfq4": {
+        "title": "مهدی تارتار: چاره ای به جز جذب سگوندو برای دفاع چپ نداشتیم",
+        "published_at": "2026-12-24T12:03:12Z",
+        "generation": 4,
+        "signature": "d10b186fd87afb95c086415aafdee5597d6b5a231c15ada54c25658add2c032e",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "vFY9CntFqrs": {
+        "title": "سعید اخباری: اتفاقات تلخ فصل گذشته کار را برای ما سخت کرد",
+        "published_at": "2026-12-24T12:03:45Z",
+        "generation": 4,
+        "signature": "21f1024acc3572f736130755df7d931c1845d9f7f36874b3b172e706a9feb136",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "bs5DTl7CqLs": {
+        "title": "اخباری: از تارتار خواستم سگوندا را جذب نکند، اما به حرفم گوش نکرد!",
+        "published_at": "2026-12-24T12:02:56Z",
+        "generation": 4,
+        "signature": "cd9afd73c55acb6c78ed076a4e37d8f5f3ba2d5e262f8598da8cbc5b089b340b",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "orAdT7O_8BQ": {
+        "title": "داماد فیروز علیه فیروز!",
+        "published_at": "2026-12-24T12:02:52Z",
+        "generation": 4,
+        "signature": "715ae2ad533209717038553f3b4cc4a5937f237831159eb4a8766d6648eb7a41",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "KIEryT58HTA": {
+        "title": "تارتار: از بیفوما انتظار بیشتری داشتم؛ او در روزهای سخت کنار تیم نبود!",
+        "published_at": "2026-12-24T12:02:46Z",
+        "generation": 4,
+        "signature": "50d03255f602b83e82d8e9acbf899d698bc5f9b4f8223ad6f089d8797cd94541",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -215603,15 +215684,6 @@
     }
   },
   "instagram_cover_pending": {
-    "KIEryT58HTA": {
-      "source_id": "instagram:DhVFwvPtouY",
-      "url": "https://scontent-den2-1.cdninstagram.com/v/t51.71878-15/958519513_2441742796573817_334232517216135656_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTE3NTk3ODY0MTI5NjI4MDExNDgzNTIzNzgxODk1MDk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=tKkHvDBj4e8Q7kNvwGu4TfL&_nc_oc=AdovOxm_NWL2bzbjj3oiY2j53jbKV61pLwl4lCZcSJJPQNqTh-5JjdsknnFBUB_x_GBWTAiETpIGJCHmV4_FbrVR&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=RQOKLnyT2KJ72y_bsfOs7g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVEHqr66kXcMxJ-3jJCUhfteLU1sck27M8EWcTmnpaffw&oe=6B32EE94",
-      "sha256": "0a970c3547571e234c1cd83ce780d6caf33a375cc9e8a97e3881a7a4eb15b094",
-      "created_at": 1798113737.9857256,
-      "checks": 1,
-      "next_check": 1798115016.2818313,
-      "sending": true
-    },
     "bs5DTl7CqLs": {
       "source_id": "instagram:DhU4IW5tf6I",
       "url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/983238421_994337203555722_887168987639800093_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTExNjAyOTExODY0Mzg0ODEyMTA3MDkwMDUyMzk5NDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=3zsfR4POflcQ7kNvwHl4zRV&_nc_oc=AdqrMwPma07GoWMRMJe8d9Si4thDQWW19GLelb4wqsP3hB3zevqmK9REVq_HXX8LeRyN1WfkFj8VqAUun7adQYua&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=XSzI-z9WpLHnGYRVHNioeQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVuVIV3BqxMt0Js_EGvf32Nl7rH1O0Q4uOhsK586rJwAA&oe=6B32DCCA",
