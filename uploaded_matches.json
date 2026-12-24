@@ -2003,12 +2003,28 @@
       "discovery_timestamp": 1798131223.9819136,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798133516.943246,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 534.834,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T16:43:18+00:00",
+        "duration_seconds": 534.834,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084558,
@@ -120248,7 +120264,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "نویدکیا: مخالف برگزاری دربی در نقش جهان هستم",
       "priority_summary": false,
@@ -120314,7 +120330,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T17:44:18.992407+00:00",
+    "finished_at": "2026-12-24T21:17:18.918743+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -120351,6 +120367,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 23,
+      "short": 18,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798134325.980729,
@@ -164868,39 +164892,47 @@
         "reviewed_at": 1798133978,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxsRbnNh2Oz3rYmve94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "fa42311c2407d7849dade0e6c3703a60774d723f020831325f758ba00c5efd18",
+        "reviewed_at": 1798134448,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 365,
+      "read": 373,
       "write": 800,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 365,
+      "read_units": 373,
       "write_units": 800,
       "moderation_write_units": 250
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1cVVYcFBSRUYzVFhwTk5VMTZVWE5OVkdNMVQwUkJNazVFVFRSTlJFRjZUWHByZWs1RGQybFdWMlExV1ZWT1NXUnFUa3BqYmxwS1UwWkJNbVJxYUVoV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FGRXdhREpOTUd4NVpHdHNTVlZFV2pKUFJXUlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -164999,12 +165031,12 @@
             "conversation.model_banter_keep": 55,
             "conversation.model_criticism_keep": 62,
             "conversation.model_no_reply_needed": 92,
-            "conversation.model_reply": 36,
+            "conversation.model_reply": 37,
             "conversation.draft_club_only": 4,
-            "conversation.insufficient_reply_quality": 22,
+            "conversation.insufficient_reply_quality": 23,
             "conversation.model_delete": 18,
             "other.removed": 8,
-            "conversation.draft_anchor_mismatch": 16,
+            "conversation.draft_anchor_mismatch": 17,
             "conversation.review_performance_context": 3,
             "nested.model_uncertain_keep": 3,
             "nested.model_no_reply_needed": 9,
@@ -208873,7 +208905,7 @@
         "video_id": "Ne6LP0g5A9g"
       },
       "footballi:1084572": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "bdabdb20b5ffc822b82320a583793644",
         "generation": 1,
@@ -208889,7 +208921,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhVvBw6NtFI": {
         "status": "published",
@@ -211165,7 +211199,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 63
+      "classified_attempts": 66
     },
     "weekly": {
       "since": "2026-12-21",
@@ -211176,7 +211210,7 @@
       "mode": "auto",
       "date": "2026-12-24",
       "status": "ready",
-      "scanned": 604,
+      "scanned": 607,
       "unclassified": 12,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -211301,7 +211335,7 @@
         {
           "id": "PLTXsLYfXedMU",
           "title": "باشگاه سپاهان",
-          "related": 9
+          "related": 10
         },
         {
           "id": "PLUEj4mlXDI-o",
@@ -211349,7 +211383,7 @@
           "related": 8
         }
       ],
-      "queued": 26,
+      "queued": 30,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -218740,6 +218774,41 @@
           ],
           "topic": "press"
         }
+      },
+      "sMB8S9CFYAI": {
+        "title": "نویدکیا: مخالف برگزاری دربی در نقش جهان هستم",
+        "published_at": "2026-12-24T17:45:52Z",
+        "generation": 4,
+        "signature": "0d393c7e408b91e69da81d8b1912c45b82d82f59f9fc943fdaf1ef83b12bb10a",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "phsVpN7JUH0": {
+        "title": "پورموسوی: هدفمان پیروزی مقابل نساجی در آخرین بازی نیم‌فصل است",
+        "published_at": "2026-12-24T17:45:44Z",
+        "generation": 4,
+        "signature": "5d5c134908e3a8869013f9387ea27ee9f9b76f8d5abb9b4904b6efd549dee62e",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "DTJn1dilSQc": {
+        "title": "ماجرای رفت‌وآمد عجیب ساکت الهامی به رختکن در جریان دیدار سپاهان و پیکان!",
+        "published_at": "2026-12-24T17:45:40Z",
+        "generation": 4,
+        "signature": "70faeac0cb456893f6a82eaa3ec86ed26130da6961134f55fe2dcd0396e42985",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "سپاهان"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -219288,15 +219357,6 @@
       "created_at": 1798133487.9860966,
       "checks": 1,
       "next_check": 1798134694.6560125
-    },
-    "sMB8S9CFYAI": {
-      "source_id": "instagram:DhVvBw6NtFI",
-      "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.71878-15/958424953_1885997522542293_147937637519469683_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTM1NzQ2ODU2NjE0NzQwMDE0NDA0ODk0MjgxNjI5MDM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=deH78BTVf6cQ7kNvwEZl4hP&_nc_oc=AdrYtP6eopuIYmdPZdmfmASd-562_125adyoZvcozJ74dBKcRUoZUcQYYSkJhqoXysGARO7diXrurE0tAdU0WG6m&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=zmW0ILGERLGUAWsAz093JQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXZAfX_6e9mebt1jwjBWu96U8kvmKcr3TcfLczNOagfzQ&oe=6B3328FA",
-      "sha256": "482bf3dcbfa96b03df79bf9effba4a271589c9846f75db32d24e32d040cc81ea",
-      "created_at": 1798134318.3425117,
-      "checks": 1,
-      "next_check": 1798135631.0482004,
-      "sending": true
     },
     "DTJn1dilSQc": {
       "source_id": "instagram:DhVwC3ENleo",
