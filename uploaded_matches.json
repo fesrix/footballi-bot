@@ -1963,12 +1963,28 @@
       "discovery_timestamp": 1798130410.2406912,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798136256.7981558,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 179.513,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T16:36:27+00:00",
+        "duration_seconds": 179.513,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -120598,7 +120614,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "پنالتی از دست‌رفته سپاهان، حاشیه‌های تازه‌ای را رقم زد",
       "priority_summary": false,
@@ -120670,7 +120686,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T19:04:54.877788+00:00",
+    "finished_at": "2026-12-24T22:35:41.058556+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -120707,6 +120723,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 26,
+      "short": 21,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1798139112.055169,
@@ -165606,21 +165630,37 @@
         "reply_id": "UgyiTRS-KBk_aVGw3rR4AaABAg.AeoMrUfD819AeoQ0usrE-s",
         "video": "sMB8S9CFYAI",
         "reply_basis": "conversation"
+      },
+      "Ugybx2xvctdIE67OY0V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f52142abc2508ee57aee7f4794cbf965000643d6ca8d99736c203feb11aeaf5f",
+        "reviewed_at": 1798139152,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz-aB8cip7XJ9Fpnpd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "80e9e0cfad93a8f7c0ca07695e6c94455f4a4d42ded51160bc9c234f5fe92747",
+        "reviewed_at": 1798139153,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 437,
+      "read": 445,
       "write": 900,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 30,
-      "reviewed": 30,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 28,
-      "replied": 2,
+      "reviewed_no_reply": 2,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -165631,14 +165671,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 437,
+      "read_units": 445,
       "write_units": 900,
       "moderation_write_units": 250
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxNll6QlBSRUV6VDBSWk5FMTZZM05OVkdNMVRucEJlazU2VVRSTlJHTTBUbXBuZWs1NWQybFdWMlEyV2pGb1RsSjZaRWxSYWxZd1drWmpkMUpIT1U5UmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JsZEZNVWhPTUdoRFRsaFNhMVo2UWtWaU1EVkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxcVFUSk9WRVY2VDFSSk0wMUVVWE5OVkdNMVRtcHJlVTFFV1RGTlZFMDFUV3BqZDA1RGQybFdWMlEwVWtkR1dtVkVXbVpQV0dNeVUyNVJkMVZyTldoT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1JWbFdiRFJPYkRnMVpIcGFTMlJFUWxOVWJVVXhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -165734,9 +165774,9 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 67,
+            "conversation.model_banter_keep": 68,
             "conversation.model_criticism_keep": 76,
-            "conversation.model_no_reply_needed": 101,
+            "conversation.model_no_reply_needed": 102,
             "conversation.model_reply": 39,
             "conversation.draft_club_only": 4,
             "conversation.insufficient_reply_quality": 23,
@@ -209904,7 +209944,7 @@
         "video_id": "JkT2mucz69s"
       },
       "footballi:1084570": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "1c2756a886f59ce6bf952d7a9d6e8e22",
         "generation": 1,
@@ -209920,7 +209960,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084597": {
         "status": "rejected",
@@ -212117,7 +212159,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 71
+      "classified_attempts": 73
     },
     "weekly": {
       "since": "2026-12-21",
@@ -212128,7 +212170,7 @@
       "mode": "auto",
       "date": "2026-12-24",
       "status": "ready",
-      "scanned": 612,
+      "scanned": 614,
       "unclassified": 15,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -212248,12 +212290,12 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 50
+          "related": 51
         },
         {
           "id": "PLTXsLYfXedMU",
           "title": "باشگاه سپاهان",
-          "related": 10
+          "related": 11
         },
         {
           "id": "PLUEj4mlXDI-o",
@@ -212301,7 +212343,7 @@
           "related": 8
         }
       ],
-      "queued": 32,
+      "queued": 36,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -219775,6 +219817,32 @@
         "signature": "410803a9f500f7f525e382f39aa9470216523a42f44db2f7a1e21e75f1e2adda",
         "checked_day": "2026-12-24",
         "invalid_attempts": 1
+      },
+      "3WTsYE8mP-Q": {
+        "title": "پنالتی از دست‌رفته سپاهان، حاشیه‌های تازه‌ای را رقم زد",
+        "published_at": "2026-12-24T19:05:34Z",
+        "generation": 4,
+        "signature": "09e5ae08119bc3bb0a50ae8f2e97d1f89ff166df5aed08e7600b8c34ead9ab2f",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "سپاهان"
+          ],
+          "topic": "other"
+        }
+      },
+      "JkT2mucz69s": {
+        "title": "واکنش حاجی‌عیدی به احتمال پیوستن به پرسپولیس!",
+        "published_at": "2026-12-24T19:05:27Z",
+        "generation": 4,
+        "signature": "22f4dee85bb8aef785a09cc13910dc4eb4faa89ede7264765eccde34515bf3be",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -220316,15 +220384,6 @@
     }
   },
   "instagram_cover_pending": {
-    "3WTsYE8mP-Q": {
-      "source_id": "instagram:DhV0F1XN5Eu",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/968985067_29764726713181557_3220817082049362903_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTM3OTczODQ1ODE2NTU1MDE3MjUxNzAzMjU5MDk4NDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=V2OSrX94fDIQ7kNvwGVVuTS&_nc_oc=AdqOhQqLzfDRQw4NzA7Uep18d4p9NMm9JKn4HTr-FtdNZSz8_CShyDWqKgHQR724VTe6bHR3r3-REL1QxIsZjxpN&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=pdF5KeZRV9hOlI6hjPiy7Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWyCElELcXILorrvH5CeoF6RG4EIi7MArFB153sCx5Ibg&oe=6B3330F4",
-      "sha256": "b6b1caf405bf20230943c46606d0dacf064201a0f243808dc8f33638f500817c",
-      "created_at": 1798139104.2299194,
-      "checks": 1,
-      "next_check": 1798140335.4420576,
-      "sending": true
-    },
     "JkT2mucz69s": {
       "source_id": "instagram:DhVzgbYNNys",
       "url": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/958332148_1484036903230571_5686097566479506251_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTM3NzE2NzkzNjgzODgyODI5NjMwMzczODE2NjExNDYy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=UmAK4mi18moQ7kNvwE8XwwZ&_nc_oc=Adqa_rT_iOLMblIjW3dCczN3nQNQz0yIPMNBbOUbyV95grDuqhhNVatiCXfZRwAVbU6JK65vhxXd4LJjYJIQURli&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=YWtxf07o83nzwgwS1Ops-Q&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVXJs0REcuby8Gp5k5bPNookuYYCI-xTWPqqMy432t6iQ&oe=6B334DEA",
