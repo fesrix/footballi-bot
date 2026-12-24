@@ -1735,7 +1735,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 524,
+      "attempt_count": 525,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1806,7 +1806,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 399,
+      "attempt_count": 400,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1861,7 +1861,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 148,
+      "attempt_count": 149,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1929,15 +1929,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798117013.502216,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 55.9,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-24T12:17:06+00:00",
+        "duration_seconds": 55.9,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -119094,7 +119107,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T16:32:22.987602+03:30",
+    "finished_at": "2026-12-24T13:05:36.010517+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119108,31 +119121,13 @@
     },
     "live_scores": {
       "status": "ok",
-      "fixtures": 5,
+      "fixtures": 4,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
     "learning": {
       "revision": "7edc3e3a3b92c16d",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 334,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 637,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 13,
-      "short": 8,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798113753.869388,
@@ -163221,62 +163216,51 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "59a4f3c5469706e4",
+        "fixture_id": "0664b0d377d543ab",
         "home_team": "فجر سپاسی",
         "away_team": "شمس آذر قزوین",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T16:31:42.108978+03:30",
+        "kickoff_at": "2026-12-24T16:35:16.589588+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T16:31:42.108978+03:30",
+        "fetched_at": "2026-12-24T16:35:16.589588+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "2ea226964036a13a",
+        "fixture_id": "24e69900a47f2dec",
         "home_team": "ذوب آهن",
         "away_team": "خیبر خرم آباد",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T16:31:42.108978+03:30",
+        "kickoff_at": "2026-12-24T16:35:16.589588+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T16:31:42.108978+03:30",
+        "fetched_at": "2026-12-24T16:35:16.589588+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "6d756fc3886ad440",
+        "fixture_id": "e24aeb3e2aad1c8c",
         "home_team": "پیکان",
         "away_team": "سپاهان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T16:30:00+03:30",
+        "kickoff_at": "2026-12-24T16:35:16.589588+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T16:31:42.108978+03:30",
+        "fetched_at": "2026-12-24T16:35:16.589588+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "bda32b0bd9c1d895",
+        "fixture_id": "7bae91224968a822",
         "home_team": "جزیره قشم",
         "away_team": "آریو اسلامشهر",
         "competition": "جام آزادگان",
-        "kickoff_at": "2026-12-24T16:31:42.108978+03:30",
+        "kickoff_at": "2026-12-24T16:35:16.589588+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T16:31:42.108978+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "b6121f4b6849414d",
-        "home_team": "فجر سپاسی",
-        "away_team": "شمس آذر قزوین",
-        "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-24T16:30:00+03:30",
-        "status": "scheduled",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T16:31:42.108978+03:30",
+        "fetched_at": "2026-12-24T16:35:16.589588+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-24T16:31:42.108978+03:30",
+    "fetched_at": "2026-12-24T16:35:16.589588+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -206170,7 +206154,7 @@
         "video_id": "tkXKyWWFeqw"
       },
       "instagram:DhVLnnLtY4X": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "10e218e499bbd03b235afbe8fc822dcf",
         "generation": 1,
@@ -206186,21 +206170,20 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "تارتار: هر بار خواستیم روی ابوالفضل جلالی حساب کنیم، مصدوم شد یا سرما خورد!",
           "sha256": "c7f444a6639a9cb89d3ffc65de48df1f3a5b182886185fd877b5881d7d37e850",
           "button_id": "10e218e499bbd03b235afbe8fc822dcf"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       }
     },
     "updated_at": 1798117508.7226171,
     "keyboard_codes": [],
-    "receipts": {
-      "3458": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
