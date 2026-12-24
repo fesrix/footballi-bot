@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -33,10 +33,10 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 247 | 1957097 | 872273.0 | 1959 |
-| VIDEO | 380 | 337463 | 577396.0 | 629 |
+| SHORTS | 247 | 1956935 | 872240.0 | 1959 |
+| VIDEO | 380 | 337457 | 577400.0 | 629 |
 | SUMMARY | 19 | 44485 | 159482.0 | 85 |
-| POSHTE_KHAT | 12 | 5978 | 14625.0 | 15 |
+| POSHTE_KHAT | 12 | 5976 | 14597.0 | 15 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3892 | 10632.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
