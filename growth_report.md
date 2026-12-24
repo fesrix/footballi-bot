@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-23 → 2026-12-21
 - Tracked videos: 637
 - Queue size: 3
-- Uploads today: 21
+- Uploads today: 22
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 636 videos: The file did not pass the video quality or format checks.
 - Telegram review, 334 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 0 comments, and kept 5 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -43,6 +43,12 @@
 ## Uploads today
 - Regular long videos: 13; Shorts: 8; priority uploads: 0.
 
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open tkXKyWWFeqw in Studio](https://studio.youtube.com/video/tkXKyWWFeqw/editor)
+
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 5
 - Match-day candidates: 0 | Priority approved: 0
@@ -53,9 +59,10 @@
 - Candidates with an Analytics adjustment: 0
 - main: 247 mature samples, preferred Tehran times: 17:00
 - short: 180 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 16:11 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-24
+- Mode: auto | Status: ready | Tehran date: 2026-12-24
 - Public uploads indexed: 586 | Awaiting classification: 8 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 6
 - Additions today: 6 (1 archive, 5 new)
