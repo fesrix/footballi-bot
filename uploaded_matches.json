@@ -115356,7 +115356,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T07:31:20.233258+00:00",
+    "finished_at": "2026-12-24T11:02:39.733159+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
@@ -115377,6 +115377,24 @@
     "learning": {
       "revision": "bf3d7bc5653d4ff9",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 323,
+        "editorial_approval_missing": 12,
+        "quality_or_format_rejected": 622,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 6,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798066561.386577,
@@ -200366,17 +200384,21 @@
         "generation": 1,
         "sha256": "58dda6db150a2de08b3a29a63075985e8427b962d9dd5d3eea58c180e8912141",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nشوخی مهدی‌پور با چشمی؛\nhttps://www.instagram.com/p/DhUhoxwt6OU/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798092594.0\nشورت | 30 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nشوخی مهدی‌پور با چشمی؛\nhttps://www.instagram.com/p/DhUhoxwt6OU/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798092594.0\nشورت | 30 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3357
       }
     },
     "updated_at": 1798070872.3854876,
     "keyboard_codes": [
+      "A855C46EDDD3",
+      "E6F9EB7EF9D7",
+      "02CBDF9AA466",
       "B70C13F9FB83",
       "D8C3E6EFBBB9"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 5
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -202525,183 +202547,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "ready",
-      "scanned": 572,
-      "unclassified": 3,
-      "ambiguous": 103,
-      "ambiguous_examples": [
-        "-DgTwm6SzPc",
-        "-zc73CByBso",
-        "0Msky5bEflQ",
-        "0h3I0TjoEAQ",
-        "120XXxaj-Uc"
-      ],
-      "archive_reviewed": 141,
-      "archive_complete": true,
-      "unknown_format": 52,
-      "archive_analytics": "deferred (HttpError)",
-      "proposed": [
-        {
-          "title": "باشگاه صنعت نفت",
-          "videos": 12,
-          "required": 0,
-          "reason": "managed_by_archive",
-          "demand_signals": 3,
-          "examples": [
-            "4zgErPxvMmE",
-            "6-6pDj7r-Fg",
-            "BNS2ZzR-vGw"
-          ]
-        },
-        {
-          "title": "مصاحبه‌های فوتبال ایران | Shorts",
-          "videos": 5,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 2,
-          "examples": [
-            "5A8yyByGDhc",
-            "N8Vk-1c2Vic",
-            "OawsusTUJ_0"
-          ]
-        },
-        {
-          "title": "باشگاه ذوب آهن",
-          "videos": 3,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 2,
-          "examples": [
-            "6x1xTAsYM3o",
-            "Qf5fgvIgYI8",
-            "nfwnT5E57s8"
-          ]
-        },
-        {
-          "title": "خلاصه بازی | باشگاه پرسپولیس",
-          "videos": 2,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 2,
-          "examples": [
-            "1DmUxNJzezE",
-            "8riIHTGIjMw"
-          ]
-        },
-        {
-          "title": "باشگاه استقلال خوزستان",
-          "videos": 7,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "48Pn7rcatgw",
-            "HwOKDxYAWtQ",
-            "YHXz4yMbNZ0"
-          ]
-        },
-        {
-          "title": "باشگاه پیکان",
-          "videos": 7,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "1DmUxNJzezE",
-            "1eSDqyjrW1g",
-            "3y8p6aFCyK4"
-          ]
-        },
-        {
-          "title": "باشگاه فولاد",
-          "videos": 6,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "EyfelH_EgpU",
-            "JhNxw89NznA",
-            "R8GM_ysMCkU"
-          ]
-        },
-        {
-          "title": "باشگاه چادرملو",
-          "videos": 6,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "EVWkEteYA_4",
-            "HkT-X8Koc1o",
-            "Q1OqOA7PiUo"
-          ]
-        }
-      ],
-      "existing_targets": [
-        {
-          "id": "PLQv9XAlsEx8o",
-          "title": "باشگاه تراکتور",
-          "related": 11
-        },
-        {
-          "id": "PLSBYmn6QjpY0",
-          "title": "باشگاه پرسپولیس",
-          "related": 50
-        },
-        {
-          "id": "PLTXsLYfXedMU",
-          "title": "باشگاه سپاهان",
-          "related": 8
-        },
-        {
-          "id": "PLUEj4mlXDI-o",
-          "title": "باشگاه فجر سپاسی",
-          "related": 7
-        },
-        {
-          "id": "PLVFhsEwnUYY4",
-          "title": "مصاحبه | باشگاه استقلال",
-          "related": 11
-        },
-        {
-          "id": "PLVTpmU9t8LYo",
-          "title": "باشگاه ملوان",
-          "related": 13
-        },
-        {
-          "id": "PLWDpa-dX3tDo",
-          "title": "باشگاه آلومینیوم اراک",
-          "related": 8
-        },
-        {
-          "id": "PLYpSSuFpmCkA",
-          "title": "مصاحبه‌های فوتبال ایران",
-          "related": 29
-        },
-        {
-          "id": "PLbkRMdNrkiSE",
-          "title": "نشست‌های خبری فوتبال ایران",
-          "related": 9
-        },
-        {
-          "id": "PLc1DV-r4ubgE",
-          "title": "باشگاه استقلال",
-          "related": 66
-        },
-        {
-          "id": "PLc20gneNt7W0",
-          "title": "خلاصه بازی‌ها",
-          "related": 10
-        },
-        {
-          "id": "PLeTruie5PVSg",
-          "title": "فوتبال برتر",
-          "related": 8
-        }
-      ],
-      "queued": 0,
-      "verified_missing": 0,
-      "missing_examples": [],
+      "status": "deferred (YouTube HTTP 403)",
       "added_today": 6,
       "archive_added_today": 1,
       "new_added_today": 5,
