@@ -1703,7 +1703,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 489,
+      "attempt_count": 490,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1774,7 +1774,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 364,
+      "attempt_count": 365,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1829,7 +1829,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 113,
+      "attempt_count": 114,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1842,6 +1842,54 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084359,
+      "published_at": 1798045846.0,
+      "discovered_at": 1798048153.717102,
+      "url": "https://footballi.net/video/1084359/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "title": "حواشی تقابل مس شهربابک - استقلال خوزستان از زاویه دوربین فوتبالی",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | اختصاصی,حواشی,استقلال خوزستان,مس شهربابک,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-3b8d886c-27da-4386-833b-28087bb53f4b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1wqMEQMWhdDvvz1UVB6sppgYPMzL210Pq8dq8Pdy.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084359/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
+      "source_published_at": 1798045846.0,
+      "source_first_seen_at": 1798047628.8786924,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798048153.717292,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "slow_review_transfer": true,
+      "long_review_attempt_at": 1798070519.0569277,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 372.706,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-23T17:10:46+00:00",
+        "duration_seconds": 372.706,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -115299,7 +115347,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T03:31:37.910012+03:30",
+    "finished_at": "2026-12-24T03:38:28.804892+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -115322,16 +115370,16 @@
       "changes": []
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 323,
-        "editorial_approval_missing": 9,
+        "editorial_approval_missing": 8,
         "quality_or_format_rejected": 617,
         "missing_audio": 7
       }
     },
-    "queue_size": 3,
+    "queue_size": 4,
     "daily_uploads": {
       "main": 5,
       "short": 1,
@@ -157481,22 +157529,30 @@
         "reviewed_at": 1798070509,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugxrt0aV2qN-6M5Qi654AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "a72defc002924c8ef404280020fdaea2c75ae75216bc0b5c7d16a97402c69f37",
+        "reviewed_at": 1798070916,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-23",
-      "read": 562,
+      "read": 570,
       "write": 1700,
       "moderation_write": 850
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 11,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -157506,14 +157562,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 562,
+      "read_units": 570,
       "write_units": 1700,
       "moderation_write_units": 850
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxcVNUTk9la2w1VFZSSk5FOVVTWE5OVkdNMVRtcHJlVTFxWXpOTmFrbDRUV3BuTlUxcGQybFdWMlEwVG0xd2RsSklRbXhYYlZaR1drVk9VazR5VlhwT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pObk1tRnRPVVZqUjFaaFdsVldhMUV4UlROYVZFMHhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxcVRUQlBSR040VG5wWmQwMXFXWE5OVkdNMVRtcG5lVTE2VVRST2VrVXpUbXBCZVU1cGQybFdWMlEwVDFSa2FGTXlUbEpPZWxZMVZXNW9OV0V5VmxOaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pObk5VNHlSa3haTVVVelRsaHNVMlZJYkhKYVZrcHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -157612,11 +157668,12 @@
             "conversation.model_banter_keep": 2,
             "conversation.model_criticism_keep": 3,
             "conversation.model_no_reply_needed": 5,
-            "conversation.model_reply": 1,
+            "conversation.model_reply": 2,
             "conversation.draft_club_only": 1,
-            "conversation.insufficient_reply_quality": 1,
+            "conversation.insufficient_reply_quality": 2,
             "conversation.model_delete": 1,
-            "other.removed": 1
+            "other.removed": 1,
+            "conversation.draft_anchor_mismatch": 1
           }
         }
       }
@@ -157735,7 +157792,7 @@
         "kickoff_at": "2026-12-24T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T03:31:05.210744+03:30",
+        "fetched_at": "2026-12-24T03:37:58.056722+03:30",
         "parser_version": 1
       },
       {
@@ -157746,7 +157803,7 @@
         "kickoff_at": "2026-12-24T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T03:31:05.210744+03:30",
+        "fetched_at": "2026-12-24T03:37:58.056722+03:30",
         "parser_version": 1
       },
       {
@@ -157757,11 +157814,11 @@
         "kickoff_at": "2026-12-24T16:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-24T03:31:05.210744+03:30",
+        "fetched_at": "2026-12-24T03:37:58.056722+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-24T03:31:05.210744+03:30",
+    "fetched_at": "2026-12-24T03:37:58.056722+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -157938,35 +157995,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1084359,
-      "published_at": 1798045846.0,
-      "discovered_at": 1798048153.717102,
-      "url": "https://footballi.net/video/1084359/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
-      "title": "حواشی تقابل مس شهربابک - استقلال خوزستان از زاویه دوربین فوتبالی",
-      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | اختصاصی,حواشی,استقلال خوزستان,مس شهربابک,لیگ برتر ایران",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/23/tus-3b8d886c-27da-4386-833b-28087bb53f4b.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1wqMEQMWhdDvvz1UVB6sppgYPMzL210Pq8dq8Pdy.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084359/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AA%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A7%D9%88%DB%8C%D9%87-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C",
-      "source_published_at": 1798045846.0,
-      "source_first_seen_at": 1798047628.8786924,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798048153.717292,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "slow_review_transfer": true,
-      "long_review_attempt_at": 1798070519.0569277
     },
     {
       "video_id": 1084353,
@@ -199337,7 +199365,7 @@
         "video_id": "t45i_38pYHQ"
       },
       "footballi:1084359": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "3792322092c0f8af2c55242a4ff49e22",
         "generation": 1,
@@ -199353,20 +199381,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798070872.3854876,
-    "keyboard_codes": [
-      "3792322092C0"
-    ],
-    "receipts": {
-      "3348": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -201514,7 +201538,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 571,
       "unclassified": 3,
       "ambiguous": 103,
