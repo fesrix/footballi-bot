@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-23 → 2026-12-21
 - Tracked videos: 645
-- Queue size: 3
-- Uploads today: 29
+- Queue size: 4
+- Uploads today: 33
 
 ## This run at a glance
 
@@ -14,18 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 3 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 5 Telegram review cards.
-- Telegram review, 15 videos: Waiting for editorial approval.
+- Found 3 new website candidates and 0 new Instagram candidates.
+- Published 4 videos.
+- 5 videos in the publishing queue at the end of the regular pass.
+- Sent 1 Telegram review cards.
+- Telegram review, 12 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 648 videos: The file did not pass the video quality or format checks.
+- Telegram review, 649 videos: The file did not pass the video quality or format checks.
 - Telegram review, 334 videos: Declined during Telegram review.
+- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 3 new comments; reviewed 3.
-- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
+- Found 7 new comments; reviewed 7.
+- Sent 1 replies, removed 1 comments, and kept 5 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +43,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 18; Shorts: 10; priority uploads: 1.
+- Regular long videos: 18; Shorts: 13; priority uploads: 1.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open 1VruugLD_cg in Studio](https://studio.youtube.com/video/1VruugLD_cg/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
@@ -53,11 +61,12 @@
 - Candidates with an Analytics adjustment: 0
 - main: 247 mature samples, preferred Tehran times: 17:00
 - short: 180 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 20:08 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-24
-- Public uploads indexed: 594 | Awaiting classification: 10 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 15
+- Public uploads indexed: 597 | Awaiting classification: 11 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 17
 - Additions today: 6 (1 archive, 5 new)
 - Additions this week: 1 archive, 11 new
 - Archive demand check: deferred (HttpError)
