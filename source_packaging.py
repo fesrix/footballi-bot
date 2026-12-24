@@ -441,11 +441,45 @@ _CONTEXT_SHIFT = re.compile(
 )
 
 
+def _attributed_lead(title, caption):
+    """Keep the complete first statement before an independent future intention."""
+    if (len(caption) > 5000 or contains_source_instruction(caption)
+            or _PROSE_INSTRUCTION.search(caption) or _SHORT_HARD_CORRECTION.search(caption)
+            or re.search(r"[<>\x00\u202a-\u202e\u2066-\u2069]|جعلی|صحت ندارد|واقعیت ندارد|اصلاحیه|تکذیب|به نقل از", caption)):
+        return ""
+    lead, _, tail = caption.replace("\r\n", "\n").partition("\n\n")
+    lead = " ".join(lead.split()).lstrip("🎙️📌💬🔴🔵🟢⚽🎤🗣 ")
+    if (specific_instagram_title(title) and title != lead
+            and not (len(title) == 95 and lead.startswith(title))):
+        return ""
+    if len(lead) <= YOUTUBE_TITLE_LIMIT or _PROMOTION.search(lead):
+        return ""
+    m = re.fullmatch(
+        r"([آ-ی‌]+(?: [آ-ی‌]+){0,3}) *[:：] *([^؛;:.!?؟…«»]+)[؛;] *"
+        r"(?:امیدوارم|امیدواریم|امید دارم|امید داریم|قصد داریم|تلاش می‌کنیم) [^؛;:.!?؟…«»]+[.!]?", lead)
+    if not m or re.search(r"\b(?:اگر|از|به|در|گفت|نگفت|شاید|اما|برای|و|خبر|نظر|درباره|طبق|ادعا)\b", m[1]):
+        return ""
+    claim = m[2].strip()
+    prose = re.sub(r"#[\w‌]+", "", tail).strip()
+    if (len(words(claim)) < 4 or _CONTEXT_SHIFT.search(lead[m.end(2):])
+            or re.search(r"[:：]|\b(?:گفت|نگفت|توضیح داد|اصلاح می‌کنم|مشروط|مگر|به شرط|در صورت|اگر)\b", prose)
+            or re.match(r"^[^آ-ی]*(?:اما|ولی|بلکه|البته|منظورم)\b", prose)
+            or prose.count("«") != prose.count("»") or prose.count("«") > 1
+            or re.match(r"^(?:او|وی|این بازیکن|این تیم|ایشان) ", claim)
+            or re.match(r"^(?:اگر|در صورت|به شرط) [^،]+$", claim)
+            or not (_declarative_headline(claim) or re.search(r" (?:ن?خورد|ن?خوردند|ن?رسید|ن?رسیدند)$", claim))):
+        return ""
+    result = f"{m[1]}: {claim}"
+    return result if specific_instagram_title(result) else ""
+
+
 def speaker_quote_title(title, caption):
     """None for ordinary headlines, empty for an unresolved speaker-only header."""
     if not isinstance(caption, str) or not isinstance(title, str):
         return None
     lead = instagram_caption_headline(caption)
+    if extracted := _attributed_lead(title, caption):
+        return extracted
     header = _SPEAKER_HEADER.fullmatch(lead)
     if (not header or _prose_key(title.rstrip(" :：")) != _prose_key(lead[:-1])
             or re.search(r"\b(?:درباره|خطاب|پس|قبل|بعد|از|به|در|اگر|که|و|با|گفت|نگفت|شاید|برای)\b", lead)
