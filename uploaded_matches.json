@@ -119665,7 +119665,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "وقتی حتی سرمربی هم کلافه شد؛",
       "priority_summary": false,
@@ -119732,7 +119732,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T16:40:10.240712+00:00",
+    "finished_at": "2026-12-24T20:12:22.121654+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -119765,6 +119765,14 @@
         "quality_or_format_rejected": 649,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 19,
+      "short": 13,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798130032.680288,
@@ -164122,22 +164130,54 @@
         "reviewed_at": 1798130261,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxW2UUIr57BvFDwqm54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e2be48fc9dab605bc7669080c7a68b2d83aa58182d50b35430231e2c28e70502",
+        "reviewed_at": 1798130553,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyf7HQUMyT_87eXSct4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "304266a25054770cf08531fbfea048a6083add006273561860d5b8e8d4203b0a",
+        "reviewed_at": 1798130553,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyUn6TKfSAzti4giwZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6dc22fb136aefcf9def9a31aa8cd8197d088890fea6e54b89650391811d09314",
+        "reviewed_at": 1798130553,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwci8ZG1jka5XC98bh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "50dd7a8d8881cd4f9c46ed123afe88cde9a773e89dbae11316a6716c7ec9a878",
+        "reviewed_at": 1798130554,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 315,
+      "read": 323,
       "write": 800,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 4,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -164147,14 +164187,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 315,
+      "read_units": 323,
       "write_units": 800,
       "moderation_write_units": 250
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVVl6Qk9ha0V3VGxSbmQwMTZZM05OVkdNMVRucEJlRTU2VVRKTlJGRXhUMFJCZWs1NWQybFdWMlEwWXpOU1RtSllhR0ZPTTJ3d1kyMDVNV0p0Y0hKVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2VtUkZNWFJsUm04elpWaFNlV0l6Vm5WaGJYUlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVNURk9lazB4VFVSbk0wNVVRWE5OVkdNMVRtcHJkMDFxVlROTmVsVjNUMFJqTVUxRGQybFdWMlEwV2xkR1RHVnJTa2RXTURsTllWWldOa3hVVm1sWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JGbFZkRFpSYTFwWVZEQjRjRlpZYjNST1YwcGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -164250,9 +164290,9 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 49,
-            "conversation.model_criticism_keep": 57,
-            "conversation.model_no_reply_needed": 85,
+            "conversation.model_banter_keep": 50,
+            "conversation.model_criticism_keep": 59,
+            "conversation.model_no_reply_needed": 86,
             "conversation.model_reply": 34,
             "conversation.draft_club_only": 4,
             "conversation.insufficient_reply_quality": 20,
@@ -164718,7 +164758,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798125768.6603508
+      "next_media_attempt": 1798132251.102886,
+      "long_review_attempt_at": 1798130571.1028857
     },
     {
       "video_id": 1084540,
@@ -210338,7 +210379,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 56
+      "classified_attempts": 57
     },
     "weekly": {
       "since": "2026-12-21",
@@ -210348,8 +210389,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "invalid_classifications",
-      "scanned": 597,
+      "status": "ready",
+      "scanned": 598,
       "unclassified": 11,
       "ambiguous": 103,
       "ambiguous_examples": [
@@ -210436,6 +210477,18 @@
           ]
         },
         {
+          "title": "باشگاه شمس آذر",
+          "videos": 6,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 1,
+          "examples": [
+            "1VruugLD_cg",
+            "MW3dG4P4lqw",
+            "Qf5fgvIgYI8"
+          ]
+        },
+        {
           "title": "باشگاه فولاد",
           "videos": 6,
           "required": 0,
@@ -210445,18 +210498,6 @@
             "EyfelH_EgpU",
             "JhNxw89NznA",
             "R8GM_ysMCkU"
-          ]
-        },
-        {
-          "title": "باشگاه چادرملو",
-          "videos": 6,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "EVWkEteYA_4",
-            "HkT-X8Koc1o",
-            "Q1OqOA7PiUo"
           ]
         }
       ],
@@ -210499,12 +210540,12 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 32
+          "related": 33
         },
         {
           "id": "PLbkRMdNrkiSE",
           "title": "نشست‌های خبری فوتبال ایران",
-          "related": 11
+          "related": 12
         },
         {
           "id": "PLc1DV-r4ubgE",
@@ -210522,7 +210563,7 @@
           "related": 8
         }
       ],
-      "queued": 17,
+      "queued": 19,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -217833,6 +217874,19 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "1VruugLD_cg": {
+        "title": "نشست خبری وریا غفوری سرمربی شمس آذر پس از تساوی با فجر سپاسی",
+        "published_at": "2026-12-24T16:38:53Z",
+        "generation": 4,
+        "signature": "ada9dda51403664c664fefe1f7779b2dd8ad1e2bef3bc6288b292bf1e71caa1b",
+        "checked_day": "2026-12-24",
+        "classification": {
+          "clubs": [
+            "شمس آذر"
+          ],
+          "topic": "press"
+        }
       }
     },
     "scan": {
@@ -218381,15 +218435,6 @@
       "created_at": 1798130027.1286743,
       "checks": 1,
       "next_check": 1798131442.1357546
-    },
-    "M8qVA0iNGIs": {
-      "source_id": "instagram:DhVjrDatLhh",
-      "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/964814857_1178327781691430_3353106682775701750_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTMwNzUyOTM3OTAzNTIzMzI5NjI1NTYxOTk3MDk2OTQ0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=lFPhXCeClrcQ7kNvwGKO225&_nc_oc=AdoyTtjvaZR09zpYRJfwrEgJjr-M-yR8ZgiHreedlpyU1ZzDTRJw240GZPqh-zBAw9YH7HTV-kNTcJEDByuZZP8g&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=QgV-eKyj8MPyW7NJU1fDXg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUUlRZbtThWD48yT4pX9t7XcaE4StNgBssjyfQ6VJfCuA&oe=6B330A77",
-      "sha256": "ca8b60c92f3f544718c9c5a8cd2805dae70c8ad746a250fc2a21389135f90b1e",
-      "created_at": 1798130032.6802828,
-      "checks": 1,
-      "next_check": 1798131735.6513164,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
