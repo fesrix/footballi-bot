@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-23 → 2026-12-21
 - Tracked videos: 627
 - Queue size: 3
-- Uploads today: 11
+- Uploads today: 13
 
 ## This run at a glance
 
@@ -14,21 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 5 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 9 new website candidates and 4 new Instagram candidates.
+- Published 2 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 12 videos: Waiting for editorial approval.
-- Telegram review, 7 videos: Missing audio.
-- Telegram review, 624 videos: The file did not pass the video quality or format checks.
-- Telegram review, 332 videos: Declined during Telegram review.
-- Retry, 3 events: The file could not be downloaded for review. The video stayed queued.
+- Sent 2 Telegram review cards.
+- Telegram review, 19 videos: Waiting for editorial approval.
+- Telegram review, 8 videos: Missing audio.
+- Telegram review, 626 videos: The file did not pass the video quality or format checks.
+- Telegram review, 333 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 15 new comments; reviewed 15.
-- Sent 0 replies, removed 0 comments, and kept 15 without a reply.
-- 8 still in the queue; 8 queued for AI retry in this run; 0 processing errors.
-- The AI did not return usable decisions. Affected comments stay queued for retry.
+- Found 7 new comments; reviewed 15.
+- Sent 2 replies, removed 1 comments, and kept 12 without a reply.
+- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
@@ -43,7 +42,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 7; Shorts: 4; priority uploads: 0.
+- Regular long videos: 8; Shorts: 5; priority uploads: 0.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open cKRLHNM20v0 in Studio](https://studio.youtube.com/video/cKRLHNM20v0/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 4
@@ -55,10 +60,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 247 mature samples, preferred Tehran times: 17:00
 - short: 180 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 15:03 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-24
-- Public uploads indexed: 576 | Awaiting classification: 4 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-24
+- Public uploads indexed: 578 | Awaiting classification: 6 | Reviewed against archive decisions: 141 | Ambiguous: 103 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 3
 - Additions today: 6 (1 archive, 5 new)
 - Additions this week: 1 archive, 11 new
