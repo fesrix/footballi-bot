@@ -118760,7 +118760,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "اخباری: از تارتار خواستم سگوندا را جذب نکند، اما به حرفم گوش نکرد!",
       "priority_summary": false,
@@ -118978,7 +118978,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T12:31:32.713681+00:00",
+    "finished_at": "2026-12-24T16:01:56.026539+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119009,6 +119009,14 @@
         "quality_or_format_rejected": 636,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798113753.869388,
@@ -162692,20 +162700,60 @@
         "reviewed_at": 1798114763,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwVwE5QgdY3mv5KNv54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a70ce25300e76c2531603419985709886b16f8fc75243bb16c69d41314808f37",
+        "reviewed_at": 1798115525,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwjExzxtRPZWWQv2wp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "757eed29ac5c79435895059c11e74d3d5813707419326d6a10bc8af8d173fddb",
+        "reviewed_at": 1798115525,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzKxlSgSqPlE5eOCcx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7fa512b518480f7e604251929a08388e42fbe865e26f2b1586c58c7d7cc6912c",
+        "reviewed_at": 1798115525,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz0t6JEtk7G-xjMt8B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "89f29f47a80cf937790234a0fc2786a1cf25a58a02e8b2ffdd9e2280b6891d7c",
+        "reviewed_at": 1798115526,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyKAo3b5v3gAJF3MaR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c7997254e4d1d28e3d174a27dc8264597ab7fe0d0226e588dd336c7377a98c9b",
+        "reviewed_at": 1798115526,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 152,
+      "read": 160,
       "write": 550,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -162717,14 +162765,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 152,
+      "read_units": 160,
       "write_units": 550,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs5VVNUTk9SRkY0VGxSVk1FMVVSWE5OVkdNMVRucFpOVTFxWXpCT1JFVXhUbFJSZUUxVGQybFdWMlEwVVRJeFdsWnVWbTVPVkVveldtMXdNMDlWYkhaUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1JHSldiRmRrVjJNeFRXNWtiV0Z1WXpWVFZ6ZzFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVU1VVJUSk5WR042VGxSRk5VNUVhM05OVkdNMVRucFZNVTFVV1hoT2VrMHhUVlJyTUU5VGQybFdWMlF6WlVSQk1XRXphRXRsVjI5M1RsYzFNVmxxWkdGVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa05FMUVWbkpsUlhBMVlXcEJNV0p1Vm1sT01YQlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -162820,9 +162868,9 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 28,
-            "conversation.model_criticism_keep": 34,
-            "conversation.model_no_reply_needed": 59,
+            "conversation.model_banter_keep": 30,
+            "conversation.model_criticism_keep": 35,
+            "conversation.model_no_reply_needed": 61,
             "conversation.model_reply": 31,
             "conversation.draft_club_only": 3,
             "conversation.insufficient_reply_quality": 19,
@@ -163302,7 +163350,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798113344.226866
+      "next_media_attempt": 1798117221.6371884,
+      "long_review_attempt_at": 1798115541.637188
     },
     {
       "video_id": 1084486,
@@ -208036,7 +208085,7 @@
       "added": 6,
       "new_added": 5,
       "archive_added": 1,
-      "classified_attempts": 44
+      "classified_attempts": 45
     },
     "weekly": {
       "since": "2026-12-21",
@@ -208047,8 +208096,8 @@
       "mode": "auto",
       "date": "2026-12-24",
       "status": "invalid_classifications",
-      "scanned": 585,
-      "unclassified": 7,
+      "scanned": 586,
+      "unclassified": 8,
       "ambiguous": 103,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -215405,6 +215454,14 @@
         "signature": "52b0270bb9ae5c1344b610ec74747261bf7ced77d22b1e4c0aad40ae1e78b2c0",
         "checked_day": "2026-12-24",
         "invalid_attempts": 1
+      },
+      "tI1jAadMlss": {
+        "title": "سعید اخباری: تاریخ و بزرگی پرسپولیس بر هیچکس پوشیده نیست",
+        "published_at": "2026-12-24T12:24:04Z",
+        "generation": 4,
+        "signature": "1b332a0d858f09ffe48a0daa067dfc71154213df2e2c1fa94721c05465342818",
+        "checked_day": "2026-12-24",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -215945,17 +216002,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "bs5DTl7CqLs": {
-      "source_id": "instagram:DhU4IW5tf6I",
-      "url": "https://scontent-phl2-1.cdninstagram.com/v/t51.71878-15/983238421_994337203555722_887168987639800093_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTExNjAyOTExODY0Mzg0ODEyMTA3MDkwMDUyMzk5NDY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=3zsfR4POflcQ7kNvwHl4zRV&_nc_oc=AdqrMwPma07GoWMRMJe8d9Si4thDQWW19GLelb4wqsP3hB3zevqmK9REVq_HXX8LeRyN1WfkFj8VqAUun7adQYua&_nc_zt=23&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_gid=XSzI-z9WpLHnGYRVHNioeQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVuVIV3BqxMt0Js_EGvf32Nl7rH1O0Q4uOhsK586rJwAA&oe=6B32DCCA",
-      "sha256": "1f9edaa3234ca6089c2412fcd67afda704be2d7f8cd5c635c9b41ca3e8f7ad22",
-      "created_at": 1798113746.018504,
-      "checks": 2,
-      "next_check": 1798116710.638553,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
