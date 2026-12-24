@@ -804,6 +804,64 @@ def _review_topic(lead):
     return ""
 
 
+def _reel_authoring_caption_safe(caption):
+    """Treat the full official caption as data, and reject contradictory/injected inputs."""
+    return (isinstance(caption, str) and 0 < len(caption) <= 5000
+            and not contains_source_instruction(caption)
+            and not _PROSE_INSTRUCTION.search(caption)
+            and not _SHORT_HARD_CORRECTION.search(caption)
+            and not re.search(r"[<>\x00\ud800-\udfff\u202a-\u202e\u2066-\u2069]", caption)
+            and not re.search(r"\b(?:اصلاحیه|خبر جعلی|نقل قول جعلی|واقعیت ندارد|صحت ندارد)\b", caption))
+
+
+def reel_followup_fact(caption, title):
+    """A dangling hook is not a title: recover a literal, independent factual line."""
+    if not _reel_authoring_caption_safe(caption):
+        return ""
+    lines = list(description_lines(caption))
+    if len(lines) < 2:
+        return ""
+    lead, fact, *rest = lines
+    if (not lead.endswith(("؛", ";", ":", "："))
+            or (not generic_instagram_title(title) and _prose_key(title) != _prose_key(lead))
+            or not re.match(r"^(?:وقتی|لحظه[‌ ]ای|ببینید|ببینیم|این هم|این صحنه|ماجرا از این قرار|چرا)\b", lead)
+            or len(words(fact)) < 5 or not specific_instagram_title(fact)
+            or _PROMOTION.search(fact) or re.match(r"^(?:او|وی|این|آن|اما|ولی|اگر|شاید|البته|بلکه)\b", fact)
+            or re.search(r"[«»؟?]", fact) or not fact.endswith((".", "!"))
+            or any(not re.match(r"^(?:به نظر شما|نظر شما|شما|آیا شما)\b", line) or not line.endswith(("؟", "?"))
+                   for line in rest)):
+        return ""
+    # No truncation or rewording of the factual line.
+    return fact
+
+
+def _indirect_report_title(lead):
+    """Compress an indirect report into its named speaker and neutral reported topic.
+
+    The topic is copied intact. Never transform reported speech into a direct
+    quotation or present a disputed story as an established event.
+    """
+    match = re.fullmatch(
+        r"(?P<actor>[آ-ی‌]+(?:[ ،]+[آ-ی‌]+){1,9}) (?:درباره(?:ٔ|‌ی)?|در مورد) "
+        r"(?P<topic>[آ-ی‌]+(?: [آ-ی‌]+){1,12}) "
+        r"(?:گفت|اظهار کرد|توضیح داد|عنوان کرد|بیان کرد|تأکید کرد|تاکید کرد) که "
+        r"(?P<statement>[^«»؟?<>]+)[.!]", lead)
+    if not match:
+        return ""
+    actor, topic, statement = (match[k].strip(" ،") for k in ("actor", "topic", "statement"))
+    if (_short_scope_risk(actor) or _short_scope_risk(topic) or not _short_topic_phrase(topic)
+            or re.search(r"\b(?:اگر|شاید|گویا|احتمالا|احتمالاً|به نقل از|مدعی|نگفت|نکرد)\b", actor)
+            or re.match(r"^(?:او|وی|آنها|این|آن)(?: |$)", actor)
+            or not statement or not _complete_title_clause(statement)):
+        return ""
+    uncertainty = re.search(r"اطلاعی ندارد|بی[‌ ]اطلاع|مشخص نیست|معلوم نیست|نامشخص|قطعی نیست|تردید|نمی[‌ ]داند", statement)
+    if uncertainty:
+        title = f"اظهارنظر {actor} درباره خبر {topic}" if "خبر" in statement and not topic.startswith("خبر ") else f"اظهارنظر {actor} درباره {topic}"
+    else:
+        title = f"اظهارنظر {actor} درباره {topic}"
+    return title if specific_instagram_title(title) else ""
+
+
 def reel_title_fact(caption):
     """Preserve source paragraphs and join soft wraps within the lead."""
     if (not isinstance(caption, str) or len(caption) > 5000 or contains_source_instruction(caption)
@@ -819,7 +877,8 @@ def reel_title_fact(caption):
     if (re.search(r"[\u202a-\u202e\u2066-\u2069]", caption)
             or re.search(r"\b(?:اصلاحیه|خبر جعلی|نقل قول جعلی|واقعیت ندارد|صحت ندارد)\b", caption)):
         return ""
-    title = _review_topic(lead) or _review_statement(lead, rest)
+    title = (reel_followup_fact(caption, instagram_caption_headline(caption))
+             or _indirect_report_title(lead) or _review_topic(lead) or _review_statement(lead, rest))
     # A whole reporting sentence can also stand on its own. Never cut
     # a long unrecognised narrative at a character limit or internal comma.
     if (not title and re.fullmatch(r"[آ-ی‌ ،]+ (?:توضیح داد|صحبت کرد|گزارش داد|خبر داد|پاسخ داد)[.!]", lead)
@@ -872,6 +931,19 @@ def validated_reel_draft(draft, fact):
             return draft
     if fact.startswith("نظر ") and draft == "دیدگاه " + fact.removeprefix("نظر "):
         return draft
+    if fact.startswith("اظهارنظر "):
+        actor, sep, topic = fact.removeprefix("اظهارنظر ").partition(" درباره ")
+        if sep:
+            # Drop only an explicit role suffix, never a person's name or
+            # any part of the reported topic. Let the model select the frame.
+            actors = [actor]
+            role = re.fullmatch(r"([آ-ی‌]+(?: [آ-ی‌]+){1,3}),? (?:سرمربی|مربی|بازیکن|مدیرعامل|رئیس|رییس|کاپیتان|کارشناس|پیشکسوت|داور)(?: [آ-ی‌]+){0,6}", actor)
+            if role:
+                actors.append(role[1])
+            permissible = {f"{frame} {person} درباره {topic}"
+                           for person in actors for frame in ("اظهارنظر", "صحبت‌های", "توضیحات", "توضیح", "نظر")}
+            if draft in permissible:
+                return draft
     if fact.startswith("ادعای ") and draft == fact.replace(" درباره پرداخت ", " در مورد پرداخت ", 1):
         return draft
     return ""

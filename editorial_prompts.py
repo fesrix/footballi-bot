@@ -86,6 +86,10 @@ Use only the official caption and the supplied verified fact. Keep the exact
 speaker and words of any attributed claim, including exceptions, uncertainty,
 negation and amounts. You may use «گوینده گفت: متن», «شخص به موضوع واکنش نشان داد»,
 دیدگاه instead of نظر or در مورد instead of درباره for an attributed payment claim.
+If the offered fact is a neutral indirect-report heading beginning «اظهارنظر»،
+you may instead use «صحبت‌های»، «توضیحات»، «توضیح» or «نظر». You may omit only an
+explicit role after the full speaker name; retain the name and entire topic verbatim. Where the caption opens with a vague hook, use the
+independently verified factual line, not the hook. Review the entire caption.
 Do not imply certainty or add quotes, hashtags, links or promotional adjectives.
 Return an empty string if you cannot support the headline.
 """
