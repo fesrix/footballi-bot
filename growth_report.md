@@ -18,14 +18,14 @@
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
+- Telegram review, 9 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 624 videos: The file did not pass the video quality or format checks.
-- Telegram review, 328 videos: Declined during Telegram review.
+- Telegram review, 330 videos: Declined during Telegram review.
 
 ### Comments
-- Found 2 new comments; reviewed 10.
-- Sent 1 replies, removed 0 comments, and kept 9 without a reply.
+- Found 10 new comments; reviewed 10.
+- Sent 0 replies, removed 0 comments, and kept 10 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -49,7 +49,7 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-21 | Revision: 7edc3e3a3b92c16d
-- Updated profiles: short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 247 mature samples, preferred Tehran times: 17:00
 - short: 180 mature samples, preferred Tehran times: 12:00, 18:00
