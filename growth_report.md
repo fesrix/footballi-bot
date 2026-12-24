@@ -2,23 +2,23 @@
 
 - Analytics window: 2026-09-23 → 2026-12-21
 - Tracked videos: 667
-- Queue size: 3
+- Queue size: 4
 - Uploads today: 0
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Failed. Open the Sync YouTube Analytics step log for the error.
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
 - **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 1 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- 4 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 649 videos: The file did not pass the video quality or format checks.
 - Telegram review, 340 videos: Declined during Telegram review.
