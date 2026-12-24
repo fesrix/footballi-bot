@@ -1915,12 +1915,28 @@
       "discovery_timestamp": 1798119079.853943,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798121018.046671,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 343.009,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-24T13:16:38+00:00",
+        "duration_seconds": 343.009,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -119222,7 +119238,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش تارتار به صحبت‌های اخباری درباره جذب سگوندو؛ چاره‌ای جز جذب او نداشتیم!",
       "priority_summary": false,
@@ -119251,7 +119267,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-24T14:31:39.370305+00:00",
+    "finished_at": "2026-12-24T18:05:34.604968+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -119284,6 +119300,14 @@
         "quality_or_format_rejected": 643,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 14,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798120988.921934,
@@ -163218,39 +163242,137 @@
         "reviewed_at": 1798120854,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyxBnG7SLAjHL9rdnB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "bca91b3378f2213142f3251a83131ecd601af9ac4c01acc8f658107bf31140f3",
+        "reviewed_at": 1798122939,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxw4VGHsa1uXpQwe4x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ce17eec7aa5fd4c9f12d9354f34e7671f65b2343bc94abb82537701afb5e83a7",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxvpEPe9ERPFrdnySV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "aff31eba9ac7875e5dda7aed677439522bb22d0536cd23f669c461d26d8cceef",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy2nxd1l3t-87NeAG14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "69eac5b515e689aaa4edc6ca494c662136d70684a997e966e2ab82ac0af876d1",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgyA6pHEy5gu90l6eXN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "75b6a84b7fe7cfa9a1012d275f3c4ed1c683f7b21462e3974ae654f7a937ee10",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_performance_context"
+      },
+      "Ugy9hL3JPyAn5emK3HB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "cffc62f9b95ebf645cff677fa0b4faba4942c6ddcc2dfc8797e6c052d7d6caf6",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz5h0ZzMf8268y_fLB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "589ca5dc3ea7b97898910ac5f027a65e1335539424c82413939ac7b1f31ab9b1",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxeeM9IeaxeoOgwl7J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c254fea0254ac8226941b2fbb7c348b68195ce291e8be619e50793cd31c3099e",
+        "reviewed_at": 1798122940,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw8tPq8Zgm7mL_B_Np4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e6fa6cf5245a4a546f59e928670923594d97ef39d8ae13131bd878fed33617b1",
+        "reviewed_at": 1798122943,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwhVR2DD2mtOkl_HTx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3a0ae9495859b5d04bae88339fbdd4e43db0ed9e82f8dd1f1e19568a9edde667",
+        "reviewed_at": 1798122944,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwu68XgScaLN17WDyx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "147166ce0b47005a80fb398d4a2ec0e7a3625c8c88aa3ad9f61a9c89d13075c8",
+        "reviewed_at": 1798122944,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxI3vBjgviM9w3GwBF4AaABAg.AenkWJ8_Iw_AenwNET8KC9": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a095d719018b5546a2784ac4cd6cce4a2ecf3795e97cafe2f08bcfc4d949053d",
+        "reviewed_at": 1798122944,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-24",
-      "read": 237,
+      "read": 245,
       "write": 650,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 12,
+      "reviewed": 12,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 12,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 237,
+      "read_units": 245,
       "write_units": 650,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZWs5VVkzcE5WRUV3VFVSWmQwMVVTWE5OVkdNMVRrUk5OVTU2VFhoTlJGRjNUbXBCZUUxcGQybFdWMlEyVjI1U05GSXhWVEpTYTBwd1lWaENSR1JJWkV0U2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1lXUklhRWhXVkZwSFVXMXNjR05GVGpCa01IQkhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -163346,24 +163468,24 @@
             "conversation.edited": 1
           },
           "2026-12-24": {
-            "conversation.model_banter_keep": 34,
-            "conversation.model_criticism_keep": 38,
-            "conversation.model_no_reply_needed": 77,
+            "conversation.model_banter_keep": 36,
+            "conversation.model_criticism_keep": 43,
+            "conversation.model_no_reply_needed": 80,
             "conversation.model_reply": 32,
             "conversation.draft_club_only": 3,
             "conversation.insufficient_reply_quality": 19,
-            "conversation.model_delete": 14,
+            "conversation.model_delete": 15,
             "other.removed": 6,
             "conversation.draft_anchor_mismatch": 14,
-            "conversation.review_performance_context": 2,
+            "conversation.review_performance_context": 3,
             "nested.model_uncertain_keep": 3,
             "nested.model_no_reply_needed": 9,
-            "conversation.moderation_unconfirmed": 9,
-            "conversation.review_unconfirmed": 9,
+            "conversation.moderation_unconfirmed": 10,
+            "conversation.review_unconfirmed": 10,
             "conversation.draft_filler": 2,
             "conversation.ready": 13,
             "conversation.sent": 12,
-            "nested.model_banter_keep": 6,
+            "nested.model_banter_keep": 7,
             "nested.model_delete": 2,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
@@ -206755,7 +206877,7 @@
         "video_id": "VFs6X_21qnY"
       },
       "footballi:1084511": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "aabd246c55f55993a2c4dc8f757655a2",
         "generation": 1,
@@ -206771,7 +206893,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798122651.6267073,
@@ -208939,7 +209063,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-24",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 590,
       "unclassified": 9,
       "ambiguous": 103,
@@ -216333,7 +216457,7 @@
       },
       "92qUgYMWL-k": {
         "title": "واکنش تارتار به صحبت‌های اخباری درباره جذب سگوندو؛ چاره‌ای جز جذب او نداشتیم!",
-        "published_at": "2026-12-24T14:03:07Z",
+        "published_at": "2026-12-24T14:03:35Z",
         "generation": 4,
         "signature": "d40a0df1b3e8e7dc22d11ee6830aee8bf5d164dac067a2dee8368831b56cd1e5",
         "checked_day": "2026-12-24",
@@ -216889,17 +217013,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "92qUgYMWL-k": {
-      "source_id": "instagram:DhVSHsBNngZ",
-      "url": "https://scontent-phx1-1.cdninstagram.com/v/t51.71878-15/968998979_1724993369009722_3215073977454859073_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTIzMDMzMjI4Mjg5NDM2MTExNzc5NjIwNDg0NjE3ODQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=jptGgJkefDoQ7kNvwG1gy7v&_nc_oc=AdoXyKaYIEq9fezQdOINWRaj7Sv30pVBVMP6wMEJFcBgDKTeogiD28g6sfqHQz89n5g&_nc_zt=23&_nc_ht=scontent-phx1-1.cdninstagram.com&_nc_gid=s31q8OrZg3m3FWwBKYiYkQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUGK2LGMnbYLO2Evnn71YOps_w49mDoY1TcvxK3sEc1xw&oe=6B3306F2",
-      "sha256": "f8b7db725cdc7ebfdeb9aa08f1a46e7f8d5e79fc0785de108ad26a600dbeec17",
-      "created_at": 1798120988.9219294,
-      "checks": 2,
-      "next_check": 1798124128.9039931,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
