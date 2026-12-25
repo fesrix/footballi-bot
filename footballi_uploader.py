@@ -1129,9 +1129,9 @@ def fetch_channel_existing_videos(youtube, state: dict, max_items: int = 120) ->
             for row in videos:
                 row["owner_tag_scan_complete"] = True
     except HttpError as e:
-        if "quotaExceeded" in str(e):
-            state["quota_exhausted_date"] = get_quota_reset_key()
-            print("⏸️ [QUOTA-PAUSE] Google Cloud daily API quota (10,000 units) is full until midnight Pacific quota reset.")
+        if "quotaExceeded" in str(e) or "dailyLimitExceeded" in str(e):
+            note_quota_exhausted(state, get_quota_reset_key(), "data_read")
+            print("⏸️ [QUOTA-PAUSE] Google Cloud API quota exhausted; queue preserved pending a recheck or reset.")
         else:
             print(f"[WARN] Could not index channel videos: {e}")
     except Exception as e:
@@ -1741,10 +1741,73 @@ def retain_media_retry(item, state, reason, *, priority=False):
 
 def platform_upload_block(state, quota_key):
     if state.get("quota_exhausted_date") == quota_key:
-        return "YouTube API quota reached until midnight Pacific"
+        return "YouTube API quota reached; awaiting recheck or midnight Pacific reset"
     if time.time() < float(state.get("upload_limit_cooldown_until", 0)):
         return "YouTube rejected uploads because of the channel limit"
     return ""
+
+
+QUOTA_PROBE_INTERVAL = 2 * 3600
+QUOTA_PROBE_MANUAL_INTERVAL = 5 * 60
+QUOTA_PROBE_CHANNEL_ID = "UCPGCQK4sFYpENnqfP_ssCtoQ"
+
+
+def note_quota_exhausted(state, quota_key, origin):
+    state["quota_exhausted_date"] = quota_key
+    previous = state.get("quota_exhausted_origin") or {}
+    # A read failure must not erase a known failed video insert: the upload
+    # allowance may be exhausted separately from ordinary read requests.
+    if previous.get("date") != quota_key or previous.get("kind") != "video_insert":
+        state["quota_exhausted_origin"] = {"date": quota_key, "kind": origin}
+
+
+def probe_youtube_quota(state, quota_key, *, force=False, now=None):
+    """One read-only owner-channel probe per interval, never a dummy upload."""
+    blocked = state.get("quota_exhausted_date") == quota_key
+    if not (blocked or force) or telegram.preview_only():
+        return None, False
+    now = time.time() if now is None else now
+    previous = state.get("youtube_quota_probe") or {}
+    elapsed = now - float(previous.get("checked_at") or 0)
+    interval = QUOTA_PROBE_MANUAL_INTERVAL if force else QUOTA_PROBE_INTERVAL
+    if previous.get("date") == quota_key and 0 <= elapsed < interval:
+        print(f"[QUOTA-PROBE] Recent check: {previous.get('status', 'unknown')}; next check in {math.ceil((interval-elapsed)/60)} min.")
+        return None, False
+    status = {"date": quota_key, "checked_at": now, "status": "checking"}
+    state["youtube_quota_probe"] = status
+    save_state(state)
+    try:
+        youtube = get_youtube_client()
+        rows = youtube.channels().list(part="id", mine=True, maxResults=1).execute(num_retries=0).get("items", [])
+        if len(rows) != 1 or rows[0].get("id") != QUOTA_PROBE_CHANNEL_ID:
+            status["status"] = "owner_channel_unverified"
+            print("[QUOTA-PROBE] Owner channel could not be verified; no pause cleared.")
+            return None, True
+        origin = state.get("quota_exhausted_origin") or {}
+        if blocked and origin.get("date") == quota_key and origin.get("kind") == "video_insert":
+            status["status"] = "reads_available_upload_unverified"
+            print("[QUOTA-PROBE] Reads available, but a prior video insert hit quota; upload pause retained.")
+            return None, True
+        if blocked:
+            state["quota_exhausted_date"] = ""
+            state.pop("quota_exhausted_origin", None)
+        status["status"] = "read_available"
+        print("[QUOTA-PROBE] Owner-channel read succeeded; ordinary publication gates may resume. Upload allowance is not proven.")
+        return youtube, True
+    except HttpError as exc:
+        if any(reason in str(exc) for reason in ("quotaExceeded", "dailyLimitExceeded")):
+            note_quota_exhausted(state, quota_key, "data_read")
+            status["status"] = "quota_exhausted"
+            print("[QUOTA-PROBE] API still reports quota exhaustion; queue remains paused.")
+        else:
+            status["status"] = f"http_{exc.resp.status}"
+            print(f"[QUOTA-PROBE] HTTP {exc.resp.status}; no pause cleared.")
+    except Exception as exc:
+        status["status"] = "unavailable"
+        print(f"[QUOTA-PROBE] Check unavailable ({type(exc).__name__}); no pause cleared.")
+    finally:
+        save_state(state)
+    return None, True
 
 
 def routine_maintenance_due(state, task, *, routine, now=None):
@@ -1775,7 +1838,7 @@ def note_maintenance_quota(state, exc):
         # uploads if the failing request is known to be a Data API call.
         uri = getattr(exc, "uri", "") or ""
         if "/youtube/v3/" in uri:
-            state["quota_exhausted_date"] = get_quota_reset_key()
+            note_quota_exhausted(state, get_quota_reset_key(), "data_read")
         return True
     return False
 
@@ -2712,12 +2775,12 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             print(f"[QUOTA-SHIELD] YouTube channel limit; retry in {retry_minutes} minutes.")
             save_state(state)
             return False
-        elif "quotaExceeded" in err_str:
+        elif "quotaExceeded" in err_str or "dailyLimitExceeded" in err_str:
             if approval_card:
                 approval_card["status"] = "approved"
                 telegram.set_notice(approval_card, "سهمیهٔ یوتیوب تمام شده است. بعد از بازنشانی دوباره تلاش می‌شود.")
-            state["quota_exhausted_date"] = quota_key
-            print("⏸️ [QUOTA-GUARD] Daily API quota reached! Holding queue until midnight Pacific quota reset.")
+            note_quota_exhausted(state, quota_key, "video_insert")
+            print("⏸️ [QUOTA-GUARD] Video insertion quota reached; queue preserved until reset.")
             save_state(state)
             return False
         else:
@@ -3715,7 +3778,11 @@ def main():
     youtube = None
     youtube_auth_failed = False
     channel_videos = []
-    if state.get("quota_exhausted_date") != quota_key:
+    probe_attempted = False
+    if os.getenv("FOOTBALLI_QUOTA_RECHECK") == "true" or os.getenv("FOOTBALLI_FORCE_QUOTA_CHECK") == "true":
+        youtube, probe_attempted = probe_youtube_quota(state, quota_key,
+                                      force=os.getenv("FOOTBALLI_FORCE_QUOTA_CHECK") == "true")
+    if not probe_attempted and state.get("quota_exhausted_date") != quota_key:
         try:
             youtube = get_youtube_client()
         except RefreshError:
