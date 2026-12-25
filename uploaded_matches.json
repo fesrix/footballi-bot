@@ -5746,7 +5746,7 @@
     ]
   },
   "upload_limit_cooldown_until": 0,
-  "quota_exhausted_date": "2026-12-24",
+  "quota_exhausted_date": "2026-12-25",
   "ignored_comments": [
     "Ugw5ZaxiQdlW7pHOmMZ4AaABAg",
     "UgwTF3URMe5YGb717GF4AaABAg",
@@ -126152,7 +126152,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش پیام نیازمند به احتمال بازگشت طارمی و نوراللهی به پرسپولیس",
       "priority_summary": false,
@@ -126371,7 +126371,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T18:58:59.749544+00:00",
+    "finished_at": "2026-12-25T22:30:23.415981+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -126402,6 +126402,14 @@
         "quality_or_format_rejected": 676,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 23,
+      "short": 18,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798223557.364825,
@@ -126664,6 +126672,108 @@
         "error": "ai_missing_or_invalid",
         "attempts": 1,
         "retry_at": 1798225602.2720351
+      },
+      "UgzOAN0s8LJCBA4moVl4AaABAg": {
+        "parent": "UgzOAN0s8LJCBA4moVl4AaABAg",
+        "video": "X0kpHEaZ2ak",
+        "hash": "a6514f440b3799468c1d14f923b81ea75b7dbb5795cfc78e44f9a713b5c333b1",
+        "status": "pending"
+      },
+      "UgwfrS5vIE9Eg6u5M854AaABAg": {
+        "parent": "UgwfrS5vIE9Eg6u5M854AaABAg",
+        "video": "1ZINbGlcyi4",
+        "hash": "acac4c2170df4c5514d0548dbd1566a76741a82a92a7086508835ddb2bff8c7e",
+        "status": "pending"
+      },
+      "Ugw7TO3BxwEswtSxnqx4AaABAg": {
+        "parent": "Ugw7TO3BxwEswtSxnqx4AaABAg",
+        "video": "OmNk9STVkIg",
+        "hash": "d25d6b60e494eb485d29e19f55fb3076c6cbdf28b71ca0678aea0b95c1b15a0e",
+        "status": "pending"
+      },
+      "Ugwz1L2nuIjb5IwveKx4AaABAg": {
+        "parent": "Ugwz1L2nuIjb5IwveKx4AaABAg",
+        "video": "vJfjLG2pXn0",
+        "hash": "6c685845849de1c85762b7171f1f529aad42ae6f1a1c82fdd724c60dec8d9fff",
+        "status": "pending"
+      },
+      "UgyB5kEkPp2tzf3xY_F4AaABAg": {
+        "parent": "UgyB5kEkPp2tzf3xY_F4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "63a2fbb95f9bf37d1ea61899c06b90ebf8f484c8afdccf30fd988aaf9fc4cbfb",
+        "status": "pending"
+      },
+      "UgwffFi6DIPuxbo6ALx4AaABAg": {
+        "parent": "UgwffFi6DIPuxbo6ALx4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "84d07c2ef2349006168e229c852bcf33bf342af62f26076397f12453f96a0a79",
+        "status": "pending"
+      },
+      "Ugxoq1MFkoxZXz9f2nZ4AaABAg": {
+        "parent": "Ugxoq1MFkoxZXz9f2nZ4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "129eddde677c6b1c94c5b0d3c1efca21bbd92bc093ea324bfda9fc80f5db6475",
+        "status": "pending"
+      },
+      "UgyFzQkWHQJSaxrCE7x4AaABAg": {
+        "parent": "UgyFzQkWHQJSaxrCE7x4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "8ba9265c85649aa012ad52f02ed641463730585f2600dfff6299e58e9050d01b",
+        "status": "pending"
+      },
+      "Ugyk30D3cvLEZSc0fWl4AaABAg": {
+        "parent": "Ugyk30D3cvLEZSc0fWl4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "a64158d2d308a4876bc1fc041907d62b2967a828dbed8f224cabd36ff57deeb5",
+        "status": "pending"
+      },
+      "UgzzmaL74Vw1QPQ0sUx4AaABAg": {
+        "parent": "UgzzmaL74Vw1QPQ0sUx4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "d76d42d2d249cdecbcdc026213b0b5a2a5f32325fc6338edc8333829fa435ac5",
+        "status": "pending"
+      },
+      "Ugy0CiQoVcUzh66gXdF4AaABAg": {
+        "parent": "Ugy0CiQoVcUzh66gXdF4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "67f7a61faf6b7f00a5ce99d873801e93b9717a0aeee8b214b6eb9387b26d5cb4",
+        "status": "pending"
+      },
+      "Ugwt_szBqnbTID9lswR4AaABAg": {
+        "parent": "Ugwt_szBqnbTID9lswR4AaABAg",
+        "video": "SmRHUTwPZpI",
+        "hash": "ebf2a16e079c0a6e65fa27c88fbeb3ae1639ce20c5fd7cca4a501e9333571d67",
+        "status": "pending"
+      },
+      "UgxBgKJxcOb1H6miWyR4AaABAg": {
+        "parent": "UgxBgKJxcOb1H6miWyR4AaABAg",
+        "video": "ak-_TxsogAs",
+        "hash": "1612fd962de18dc5a8df024095255863ce3cb604fad9e1f98d742f4335a913e7",
+        "status": "pending"
+      },
+      "UgycnVhKs0lByUJSYk94AaABAg": {
+        "parent": "UgycnVhKs0lByUJSYk94AaABAg",
+        "video": "7oAskxEyabw",
+        "hash": "1f7a2579c7b41ac9088dba98f3811d6061f757e2429c455867db6eafd617a90c",
+        "status": "pending"
+      },
+      "UgzkhRLzR1fo91Ol2z54AaABAg": {
+        "parent": "UgzkhRLzR1fo91Ol2z54AaABAg",
+        "video": "X0kpHEaZ2ak",
+        "hash": "8ad121291b47dd44e9863b6dedca7b62bc34620dda286d937d75ced45b1f0e3c",
+        "status": "pending"
+      },
+      "UgzbvIzwAydU8L15scB4AaABAg.Aeqv8M77D1wAeqyhbSKhjX": {
+        "parent": "UgzbvIzwAydU8L15scB4AaABAg",
+        "video": "vJfjLG2pXn0",
+        "hash": "587c923daeb6bfa81c159498e6d8a08b07315b5b05cbdd3423696f8b611026c3",
+        "status": "pending"
+      },
+      "Ugze8pOoppjR9_Ze3x94AaABAg.Aeqr1WeszQJAeqyk79cwSp": {
+        "parent": "Ugze8pOoppjR9_Ze3x94AaABAg",
+        "video": "ak-_TxsogAs",
+        "hash": "fe3acd2c269c8f4e0947c7d306fd3f4c0bfeeac386128209efac3f144e296c67",
+        "status": "pending"
       }
     },
     "records": {
@@ -178690,12 +178800,12 @@
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 565,
+      "read": 569,
       "write": 1700,
       "moderation_write": 1000
     },
     "last_run": {
-      "discovered": 0,
+      "discovered": 17,
       "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
@@ -178704,17 +178814,19 @@
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
-      "remaining": 5,
+      "archive_pages": 0,
+      "remaining": 22,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "youtube_daily_quota"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 565,
+      "read_units": 569,
       "write_units": 1700,
       "moderation_write_units": 1000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
     "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5RVRUUlBSRVV4VGxSRmVFMXFhM05OVkdNMVRtcHJORTE2WnpSTlZGVXhUVlJGZVU5VGQybFdWMlF6VjFaWmRHVnRWbFZUTUZKNFVXMDFWMWRyWkRKWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1dsWnBNVFphVmxKTVVraEdRMkpzV21GU00xcGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
@@ -179067,7 +179179,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798225216.6290777
+      "next_media_attempt": 1798226907.9160004,
+      "long_review_attempt_at": 1798225227.9159997
     },
     {
       "video_id": 0,
@@ -227617,183 +227730,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "invalid_classifications",
-      "scanned": 662,
-      "unclassified": 24,
-      "ambiguous": 110,
-      "ambiguous_examples": [
-        "-DgTwm6SzPc",
-        "-zc73CByBso",
-        "0Msky5bEflQ",
-        "0h3I0TjoEAQ",
-        "0lyxO_ev5FA"
-      ],
-      "archive_reviewed": 141,
-      "archive_complete": true,
-      "unknown_format": 52,
-      "archive_analytics": "deferred (HttpError)",
-      "proposed": [
-        {
-          "title": "باشگاه صنعت نفت",
-          "videos": 14,
-          "required": 0,
-          "reason": "managed_by_archive",
-          "demand_signals": 4,
-          "examples": [
-            "4zgErPxvMmE",
-            "6-6pDj7r-Fg",
-            "BNS2ZzR-vGw"
-          ]
-        },
-        {
-          "title": "مصاحبه‌های فوتبال ایران | Shorts",
-          "videos": 5,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 2,
-          "examples": [
-            "5A8yyByGDhc",
-            "N8Vk-1c2Vic",
-            "OawsusTUJ_0"
-          ]
-        },
-        {
-          "title": "باشگاه ذوب آهن",
-          "videos": 3,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 2,
-          "examples": [
-            "6x1xTAsYM3o",
-            "Qf5fgvIgYI8",
-            "nfwnT5E57s8"
-          ]
-        },
-        {
-          "title": "خلاصه بازی | باشگاه پرسپولیس",
-          "videos": 2,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 2,
-          "examples": [
-            "1DmUxNJzezE",
-            "8riIHTGIjMw"
-          ]
-        },
-        {
-          "title": "باشگاه پیکان",
-          "videos": 10,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "1DmUxNJzezE",
-            "1eSDqyjrW1g",
-            "3y8p6aFCyK4"
-          ]
-        },
-        {
-          "title": "باشگاه استقلال خوزستان",
-          "videos": 7,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "48Pn7rcatgw",
-            "HwOKDxYAWtQ",
-            "YHXz4yMbNZ0"
-          ]
-        },
-        {
-          "title": "باشگاه فولاد",
-          "videos": 7,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "EyfelH_EgpU",
-            "JhNxw89NznA",
-            "R8GM_ysMCkU"
-          ]
-        },
-        {
-          "title": "باشگاه شمس آذر",
-          "videos": 6,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "1VruugLD_cg",
-            "MW3dG4P4lqw",
-            "Qf5fgvIgYI8"
-          ]
-        }
-      ],
-      "existing_targets": [
-        {
-          "id": "PLQv9XAlsEx8o",
-          "title": "باشگاه تراکتور",
-          "related": 11
-        },
-        {
-          "id": "PLSBYmn6QjpY0",
-          "title": "باشگاه پرسپولیس",
-          "related": 56
-        },
-        {
-          "id": "PLTXsLYfXedMU",
-          "title": "باشگاه سپاهان",
-          "related": 13
-        },
-        {
-          "id": "PLUEj4mlXDI-o",
-          "title": "باشگاه فجر سپاسی",
-          "related": 10
-        },
-        {
-          "id": "PLVFhsEwnUYY4",
-          "title": "مصاحبه | باشگاه استقلال",
-          "related": 11
-        },
-        {
-          "id": "PLVTpmU9t8LYo",
-          "title": "باشگاه ملوان",
-          "related": 13
-        },
-        {
-          "id": "PLWDpa-dX3tDo",
-          "title": "باشگاه آلومینیوم اراک",
-          "related": 9
-        },
-        {
-          "id": "PLYpSSuFpmCkA",
-          "title": "مصاحبه‌های فوتبال ایران",
-          "related": 38
-        },
-        {
-          "id": "PLbkRMdNrkiSE",
-          "title": "نشست‌های خبری فوتبال ایران",
-          "related": 16
-        },
-        {
-          "id": "PLc1DV-r4ubgE",
-          "title": "باشگاه استقلال",
-          "related": 70
-        },
-        {
-          "id": "PLc20gneNt7W0",
-          "title": "خلاصه بازی‌ها",
-          "related": 10
-        },
-        {
-          "id": "PLeTruie5PVSg",
-          "title": "فوتبال برتر",
-          "related": 8
-        }
-      ],
-      "queued": 33,
-      "verified_missing": 0,
-      "missing_examples": [],
+      "status": "deferred (YouTube HTTP 403)",
       "added_today": 6,
       "archive_added_today": 0,
       "new_added_today": 6,
@@ -236414,17 +236351,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "MTkrde5uzYQ": {
-      "source_id": "instagram:DhYZLCENZOi",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/958296605_1624089256429858_4256132097792435425_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDEwNTc3MzM2OTYyNzU1NDEwMjAzMzM3MzczNTY3MzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=AK1SKeSCsVoQ7kNvwE5BR6H&_nc_oc=AdrQUmwbnKpR5Na83hjEo8JUa8yw6573T4fwbnIDILosrXiaV8Q6Or0pO6dNxUAFu6qnAJj2LJfkZQztlpzOX5me&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=lWCrspe7Hfo-1Y7Mov_WLw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXivbJTpZwGrmCvOyRhvfFHURVfej_b5FWY8lRIWWpojw&oe=6B34959F",
-      "sha256": "86ffd864c3d0ef389f8a503c72f5df18d6073473ed0dec9a30423b0bd539f522",
-      "created_at": 1798223557.36482,
-      "checks": 2,
-      "next_check": 1798226417.695083,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
