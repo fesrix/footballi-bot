@@ -2015,12 +2015,27 @@
       "discovery_timestamp": 1798217417.6648552,
       "attempt_count": 5,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798218998.1143286
+      "verified_is_short": false,
+      "duration_seconds": 465.665,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T16:45:37+00:00",
+        "duration_seconds": 465.665,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084819,
@@ -124958,7 +124973,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش حسین کنعانی به احتمال حضور سردار آزمون در استقلال",
       "priority_summary": false,
@@ -124987,7 +125002,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T17:17:34.126077+00:00",
+    "finished_at": "2026-12-25T20:48:37.591232+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -125024,6 +125039,14 @@
         "quality_or_format_rejected": 664,
         "missing_audio": 7
       }
+    },
+    "queue_size": 8,
+    "daily_uploads": {
+      "main": 9,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1798219066.795774,
@@ -176230,22 +176253,57 @@
         "reviewed_at": 1798218560,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw8Nq0JqNe4aXQ-Eh54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1edd4bd6bc17caa3f1686990fd083e286fdd442f4da121f77819ec3959f81c18",
+        "reviewed_at": 1798219124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxWE46C_CNDckn1wwF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1edd4bd6bc17caa3f1686990fd083e286fdd442f4da121f77819ec3959f81c18",
+        "reviewed_at": 1798219124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxF9CsJ64N4x_6YhAp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f173be0a021ad75fca475d7843ea091c109883c1eba267fbc13c25d57e157a87",
+        "reviewed_at": 1798219124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwmxBmMn5bOXetE9GV4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "3f4317bd9485ec108ac28e1fe5d33e2e84eaa5727be43ff26ea083b1acfaacb8",
+        "reviewed_at": 1798219126,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwmxBmMn5bOXetE9GV4AaABAg.AeqnKIshQdKAeqntvGC8YD",
+        "video": "AigsJOxF8rM",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 432,
-      "write": 1400,
+      "read": 442,
+      "write": 1450,
       "moderation_write": 850
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
-      "replied": 0,
-      "deleted": 1,
+      "reviewed_no_reply": 3,
+      "replied": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -176255,14 +176313,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 432,
-      "write_units": 1400,
+      "read_units": 442,
+      "write_units": 1450,
       "moderation_write_units": 850
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxVVRUSk5ha2w2VDFSUmQwMXFVWE5OVkdNMVRtcFJlRTE2V1hsTmFrMDFUa1JCZVU1RGQybFdWMlEyVlRCM05XSlZWbkpoUjI4MFVsaEtlV0ZVV25SaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZGUkViSFJTVjNSdllXcG9SbU51U25CT2JURnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA5VVdURlBWR016VFhwTmQwOUVUWE5OVkdNMVRsUmpOVTVxVlRWT2VtTjZUWHBCTkUxNWQybFdWMlEwVFVkT2FXSkhWa0poYmtvd1pXdEtOVlI2VVhSUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pObmQxa3lTbk5hVlVaeFkyNVNObEZ1YkZCT1F6RkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -176391,8 +176449,8 @@
             "result.model_delete": 1
           },
           "2026-12-25": {
-            "conversation.model_criticism_keep": 195,
-            "conversation.model_banter_keep": 154,
+            "conversation.model_criticism_keep": 196,
+            "conversation.model_banter_keep": 156,
             "conversation.model_delete": 47,
             "conversation.moderation_unconfirmed": 35,
             "conversation.review_unconfirmed": 34,
@@ -176400,7 +176458,7 @@
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
             "conversation.model_no_reply_needed": 111,
-            "conversation.model_reply": 35,
+            "conversation.model_reply": 36,
             "conversation.draft_anchor_mismatch": 16,
             "conversation.insufficient_reply_quality": 24,
             "conversation.model_uncertain_keep": 14,
@@ -176408,11 +176466,11 @@
             "nested.model_banter_keep": 23,
             "conversation.review_performance_context": 11,
             "tactics.model_criticism_keep": 1,
-            "conversation.ready": 10,
+            "conversation.ready": 11,
             "reporting_feedback.model_reply": 1,
             "reporting_feedback.ready": 1,
             "other.removed": 17,
-            "conversation.sent": 10,
+            "conversation.sent": 11,
             "reporting_feedback.sent": 1,
             "nested.model_delete": 12,
             "result.model_delete": 1,
@@ -222507,7 +222565,7 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1084829": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "1853c003847da681c5161d4ffc520fb1",
         "generation": 1,
@@ -222523,7 +222581,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084811": {
         "status": "approved",
@@ -224859,7 +224919,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 35
+      "classified_attempts": 36
     },
     "weekly": {
       "since": "2026-12-21",
@@ -224869,9 +224929,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "ready",
-      "scanned": 637,
-      "unclassified": 9,
+      "status": "invalid_classifications",
+      "scanned": 638,
+      "unclassified": 10,
       "ambiguous": 110,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -232858,6 +232918,14 @@
         "signature": "93df2f8d98703308ced30e770e34e2961f76fcc206408bd2cecf436f6caea472",
         "checked_day": "2026-12-25",
         "invalid_attempts": 1
+      },
+      "SmRHUTwPZpI": {
+        "title": "واکنش حسین کنعانی به احتمال حضور سردار آزمون در استقلال",
+        "published_at": "2026-12-25T17:18:12Z",
+        "generation": 4,
+        "signature": "98e87959cff05a400ac3ad00748eddecdeb9f24a2aa8ca7a657dd9eaba696a25",
+        "checked_day": "2026-12-25",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -233430,17 +233498,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "SmRHUTwPZpI": {
-      "source_id": "instagram:DhYPtFhNaRK",
-      "url": "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/967977794_1052109520540921_2076981656827734219_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA2NDEzMzA3NDQ5NDUzODE0NTE5NzIwNjcwMDg1MTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=VHvf7dbfrsMQ7kNvwFUDO3E&_nc_oc=AdoxfAWgqmAGmVwajl_z5oR9A4ZC1qEqBPFhghGPPmbKzwZjRT78Ag5_JHRGqNdMMDo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=gMzeB_jsOLHGCNN-GwfgvQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXfDQk9exqQQmgqaakFuu6pas38HyzpgfOec0pAPCVlZw&oe=6B34778D",
-      "sha256": "827103f2bd8b8aac7675ef96b43a414096d284ae23730fd9f3cd5a9e6492a3ad",
-      "created_at": 1798219066.7957697,
-      "checks": 1,
-      "next_check": 1798220311.9668126,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
