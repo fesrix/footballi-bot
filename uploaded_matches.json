@@ -1891,7 +1891,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 641,
+      "attempt_count": 642,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1962,7 +1962,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 516,
+      "attempt_count": 517,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2017,7 +2017,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 265,
+      "attempt_count": 266,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2063,7 +2063,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798215881.3550436,
-      "attempt_count": 16,
+      "attempt_count": 17,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "download_failures": 1,
@@ -2110,7 +2110,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798224311.0759916,
-      "attempt_count": 12,
+      "attempt_count": 13,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2162,7 +2162,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798224311.0763164,
-      "attempt_count": 12,
+      "attempt_count": 13,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2192,7 +2192,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798215880.8355296,
-      "attempt_count": 12,
+      "attempt_count": 13,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "slow_review_transfer": true,
@@ -2246,7 +2246,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798226076.639894,
-      "attempt_count": 11,
+      "attempt_count": 12,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2297,7 +2297,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798227422.3333402,
-      "attempt_count": 7,
+      "attempt_count": 8,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3347,7 +3347,7 @@
     "count": 0
   },
   "last_upload_timestamp": 1798224730.118818,
-  "last_apify_check": 1798227422.3334577,
+  "last_apify_check": 1798237563.0949278,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6010,7 +6010,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084887,
+  "max_seen_video_id": 1084891,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -126603,9 +126603,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T01:32:01.469661+03:30",
-    "new_web_candidates": 2,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-25T22:26:40.868827+00:00",
+    "new_web_candidates": 1,
+    "new_instagram_candidates": 6,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -126624,24 +126624,6 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 346,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 682,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 9,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798223557.364825,
@@ -179241,6 +179223,7 @@
   },
   "last_successful_run_slot": 999020,
   "footballi_recent_publications": {
+    "1084891": 1798237600.1809518,
     "1084887": 1798236087.4598825,
     "1084886": 1798236087.4598825,
     "1084884": 1798234284.385495,
@@ -179339,17 +179322,305 @@
     "1084724": 1798200122.3181224,
     "1084722": 1798200122.3181224,
     "1084720": 1798200122.3181224,
-    "1084718": 1798200122.3181224,
-    "1084713": 1798198288.6620455
+    "1084718": 1798200122.3181224
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T01:31:04.751301+03:30",
+    "fetched_at": "2026-12-26T01:56:05.248111+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 0,
+      "published_at": 1798230810.0,
+      "discovered_at": 1798237563.0928693,
+      "url": "https://www.instagram.com/p/DhYpKXOt8F4/",
+      "title": "افشاگری محبی: همه از مصاحبه محمودی ناراحت بودیم اما باید به او کمک کنیم چون تازه اول راه است!",
+      "description": "📌افشاگری محبی: همه از مصاحبه محمودی ناراحت بودیم اما باید به او کمک کنیم چون تازه اول راه است!\n\n#پرسپولیس",
+      "instagram_raw_caption": "📌افشاگری محبی: همه از مصاحبه محمودی ناراحت بودیم اما باید به او کمک کنیم چون تازه اول راه است!\n\n#پرسپولیس",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be an image of football, sports equipment, stadium and text.",
+        "hashtags": [
+          "پرسپولیس"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29515926998066667"
+        }
+      },
+      "mp4_url": "https://scontent-atl3-1.cdninstagram.com/o1/v/t2/f2/m86/AQODQVhswfhEzcRtfeKe2Ss-gY0BVDARk26QYdCSeEOHI1lbh_KX-l-UDgAGpnEXVFiew8zm50vFJMCnyOKN2GreRJAagSh3FAcSH8w.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ohc=fE3SyxkKzfYQ7kNvwF3Dry-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczNDQ5NzM2NDc3MzE5NSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1f467e8d82093588&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTBBRDBDMTIwNUI0MkY2QTgxQ0Y5MUQxMEUxQjJCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0M0NkE5MzQzQzNDOTQ4ODhCQUY0NUIzM0U1MkUwQkNEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWpdS0hOGUBhUCKAJDMywXQEhGp--dsi0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=K6WAkBZ0ZbaJVbPaiqUegw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3eYBXAv09y8TCcQhjzlH20V88MeMkcIZUrfkzOJwXHqeS0rC_YyZhU-df08qfHMO9DsQt1mRwICOMnsvcU_MX7V6DU6zqwDlyntcgBW1HgyaE3k5adcrK1jkXc&oh=00_AQW8voFGTXqKN1sXQeCPsrVwSJEXl9e62JIEQX6APjcoyg&oe=6B30B48D",
+      "poster_url": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/964761837_1712881993641004_5136964019143335932_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE3NjA5NjExOTIxMDM2MDE3MzQ0OTgwMjE0Mzk3OTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=Lj5rD88N8fwQ7kNvwFFEzfa&_nc_oc=AdqqVMbXjQpH881aoYNtzM8gC3Zto0NFbdi6NsUSf4MNuaQL3oyNPY9eWw_uqm7Nh9Iy_ScG8I-i_B3-q_mHn58J&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=K6WAkBZ0ZbaJVbPaiqUegw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVjtfbgdXomqIt-GTgUUxQed1XIaraZ6ky6UeX-SUdgKA&oe=6B34AAFE",
+      "instagram_cover": {
+        "source_id": "instagram:DhYpKXOt8F4",
+        "url": "https://scontent-atl3-1.cdninstagram.com/v/t51.71878-15/964761837_1712881993641004_5136964019143335932_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE3NjA5NjExOTIxMDM2MDE3MzQ0OTgwMjE0Mzk3OTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=Lj5rD88N8fwQ7kNvwFFEzfa&_nc_oc=AdqqVMbXjQpH881aoYNtzM8gC3Zto0NFbdi6NsUSf4MNuaQL3oyNPY9eWw_uqm7Nh9Iy_ScG8I-i_B3-q_mHn58J&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=K6WAkBZ0ZbaJVbPaiqUegw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVjtfbgdXomqIt-GTgUUxQed1XIaraZ6ky6UeX-SUdgKA&oe=6B34AAFE"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhYpKXOt8F4",
+        "video_url": "https://scontent-atl3-1.cdninstagram.com/o1/v/t2/f2/m86/AQODQVhswfhEzcRtfeKe2Ss-gY0BVDARk26QYdCSeEOHI1lbh_KX-l-UDgAGpnEXVFiew8zm50vFJMCnyOKN2GreRJAagSh3FAcSH8w.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ohc=fE3SyxkKzfYQ7kNvwF3Dry-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczNDQ5NzM2NDc3MzE5NSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1f467e8d82093588&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTBBRDBDMTIwNUI0MkY2QTgxQ0Y5MUQxMEUxQjJCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0M0NkE5MzQzQzNDOTQ4ODhCQUY0NUIzM0U1MkUwQkNEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWpdS0hOGUBhUCKAJDMywXQEhGp--dsi0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=K6WAkBZ0ZbaJVbPaiqUegw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3eYBXAv09y8TCcQhjzlH20V88MeMkcIZUrfkzOJwXHqeS0rC_YyZhU-df08qfHMO9DsQt1mRwICOMnsvcU_MX7V6DU6zqwDlyntcgBW1HgyaE3k5adcrK1jkXc&oh=00_AQW8voFGTXqKN1sXQeCPsrVwSJEXl9e62JIEQX6APjcoyg&oe=6B30B48D",
+        "audio_url": "https://scontent-atl3-2.cdninstagram.com/o1/v/t2/f2/m78/AQOX6BPufiVhBukn_HQ60cXh7QdBwBjfuHTlmj6wfsMEFdsVQCAc0P-1SoQ1qCIZraAFFNoYk6HBID3L03gw0_CCW_B2KpGp-YmMIuM.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_ohc=7cCRW2vNZbMQ7kNvwEJexmV&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNzM0NDk3MzY0NzczMTk1LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ4LCJiaXRyYXRlIjo0NTkzMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=K6WAkBZ0ZbaJVbPaiqUegw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U9SPq6fY9kGY7xfNgSONlXZXViZTSNqmaxHakzqq0rhoKyHIZQabSX7jF8YGAIDM_TYM2Z3kIwDwf4k4jtejnslaydE3VfepvdToa14DXIWdFltO7zXa0G9PN_Y&oh=00_AQVDzXHpB7LHtwU20AskPtQEKnxaG1RIgdSJi8EAiMabWw&oe=6B30DA9B",
+        "audio_id": "29515926998066667"
+      },
+      "site_views": 208526,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhYpKXOt8F4/",
+      "source_published_at": 1798230810.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798237563.0931659,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798228350.0,
+      "discovered_at": 1798237563.0932908,
+      "url": "https://www.instagram.com/p/DhYkexUtqSE/",
+      "title": "قاسم عبدالصمدی: هیچ ناراحتی از کسی ندارم و با فیروز کریمی هم صحبت کردم",
+      "description": "🎙️ قاسم عبدالصمدی: هیچ ناراحتی از کسی ندارم و با فیروز کریمی هم صحبت کردم\n\n#پرسپولیس",
+      "instagram_raw_caption": "🎙️ قاسم عبدالصمدی: هیچ ناراحتی از کسی ندارم و با فیروز کریمی هم صحبت کردم\n\n#پرسپولیس",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be an image of one or more people, stadium and text.",
+        "hashtags": [
+          "پرسپولیس"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29904459125855149"
+        }
+      },
+      "mp4_url": "https://scontent-lga3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNAp968A9UiQAheSiOJQPg_ALHzhhj40l3KPAuZ6mAZ32Yz2neBqtPiyg7Fu3auDhZmjE6X1TidfuWMIFF0kAjf-NbYUC2GztX2-QU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_ohc=Tg243xwhHMgQ7kNvwEi1TqL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE4ODk4NjEzMzcxMjQ1MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=772c06a39d46fa19&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RTk3MUFBRUM3RDE0NDY4QTdERERGNTNGOTlFNUM5Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzMzhFRTAwNzcwQTREMDU4MUQ5QzI5N0NGOTlDQ0Q1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEuaSCjdicBBUCKAJDMywXQDz3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=7qcGQhsJVeU-oGaS9i18Hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwXkykfcN5y7vGojAtKnHG617asjvDTIDRJNoW9UfzCog7OhmMIjjDNj-xmITy2DkV5-3cPap21oyo12ttzbtpO1XLEiIwF3y14DQvhkwj7H-AJoSRMrqYMs11U&oh=00_AQWi6f9DxR2TApZhp4nKEwB-JeqWGv66_x7ZFnzKAZwKQA&oe=6B30E7A7",
+      "poster_url": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/958137320_1487075329604375_5753964784684322852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE1NTUwODI5NDA2NzMzMjExODg5ODY3MjcwNDU3MjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=N6t3wt7XIDEQ7kNvwF117Hj&_nc_oc=AdoT0baRm7wfxBBCeybptbqBs_o4o-ihgw96KyPg9bSqqvT43PS-Qjw9dkY6nxf_WVw&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=7qcGQhsJVeU-oGaS9i18Hg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXRwswG_C1r0f1aWVijQSE_gcjcIY64WfZj1PIM7FH_9w&oe=6B34B3EB",
+      "instagram_cover": {
+        "source_id": "instagram:DhYkexUtqSE",
+        "url": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/958137320_1487075329604375_5753964784684322852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE1NTUwODI5NDA2NzMzMjExODg5ODY3MjcwNDU3MjQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=N6t3wt7XIDEQ7kNvwF117Hj&_nc_oc=AdoT0baRm7wfxBBCeybptbqBs_o4o-ihgw96KyPg9bSqqvT43PS-Qjw9dkY6nxf_WVw&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=7qcGQhsJVeU-oGaS9i18Hg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXRwswG_C1r0f1aWVijQSE_gcjcIY64WfZj1PIM7FH_9w&oe=6B34B3EB"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhYkexUtqSE",
+        "video_url": "https://scontent-lga3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNAp968A9UiQAheSiOJQPg_ALHzhhj40l3KPAuZ6mAZ32Yz2neBqtPiyg7Fu3auDhZmjE6X1TidfuWMIFF0kAjf-NbYUC2GztX2-QU.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_ohc=Tg243xwhHMgQ7kNvwEi1TqL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE4ODk4NjEzMzcxMjQ1MCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=772c06a39d46fa19&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RTk3MUFBRUM3RDE0NDY4QTdERERGNTNGOTlFNUM5Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzMzhFRTAwNzcwQTREMDU4MUQ5QzI5N0NGOTlDQ0Q1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaEuaSCjdicBBUCKAJDMywXQDz3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=7qcGQhsJVeU-oGaS9i18Hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwXkykfcN5y7vGojAtKnHG617asjvDTIDRJNoW9UfzCog7OhmMIjjDNj-xmITy2DkV5-3cPap21oyo12ttzbtpO1XLEiIwF3y14DQvhkwj7H-AJoSRMrqYMs11U&oh=00_AQWi6f9DxR2TApZhp4nKEwB-JeqWGv66_x7ZFnzKAZwKQA&oe=6B30E7A7",
+        "audio_url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m78/AQNyEM9EFwNcsyykYbWNTFRYnRQD7XlN3ogb1btilSlmu4fjWpupTy-tprovx51YWjJ48F2E9fSgZnPd7tKUdUtUJf8Z6ZlXk4xhZ9s.mp4?_nc_cat=109&_nc_sid=9ca052&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=8bI3dJQ3awwQ7kNvwE4S8yq&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMTg4OTg2MTMzNzEyNDUwLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI4LCJiaXRyYXRlIjo0ODk1MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=7qcGQhsJVeU-oGaS9i18Hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U-JFatLbHnWF_yrPQUkojFc4uRmWLoAXLLIwI8WMraZs5tVt5UChelFqCyja32yxbOtfq3VHb-L9g9kjMMOAQwXvZsyMMFyq7RP9FOkrOsAvmqz_2663HkMpHrg&oh=00_AQXjg2mzGaFcuI3mnZy1cWUgmU-tTijvy33Y29IOmw_hzQ&oe=6B30DF86",
+        "audio_id": "29904459125855149"
+      },
+      "site_views": 146356,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhYkexUtqSE/",
+      "source_published_at": 1798228350.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798237563.0935507,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798228460.0,
+      "discovered_at": 1798237563.0936828,
+      "url": "https://www.instagram.com/p/DhYkuZ9t7UT/",
+      "title": "واکنش محبی به مردود شدن گلش؛",
+      "description": "📌واکنش محبی به مردود شدن گلش؛ \nبه‌نظرم سالم بود!\n\n#محمد_مهدی_محبی #پرسپولیس",
+      "instagram_raw_caption": "📌واکنش محبی به مردود شدن گلش؛ \nبه‌نظرم سالم بود!\n\n#محمد_مهدی_محبی #پرسپولیس",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be an image of sports equipment and text.",
+        "hashtags": [
+          "محمد_مهدی_محبی",
+          "پرسپولیس"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "30267897979468573"
+        }
+      },
+      "mp4_url": "https://scontent-xxc1-1.cdninstagram.com/o1/v/t2/f2/m86/AQNHd-sbGkiQj9ova5onc4guonJxtadNULvel5sM_WcI_u2js_SHFbxcmmMfPQqvMOze9XfQK2fNXsLVEXftMVg_lA4iANiW8Rcuf_Y.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_ohc=-rA6-MYT__EQ7kNvwEtTsy4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjIxODA5MTQ0OTA4MzU5MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwid2F0Y2hfdGltZV9zIjoyNjEzNzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2e9fbcd0b0c164ad&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FQTFFQjM4OUJENUU0MURCOTQ3Q0U1NzE5RDJGNTdEMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I0QkI5QTk0MzkxNjQ3QjI5RjRGRDQ3QkY4MUU4MDMxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQm7eO9dXwBxUCKAJDMywXQDjMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=y-r58nzD_TEu7iJZFscEIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U68yePc9glQo7ig0vjnTuTXSujVBBt637FwQ5YTxQ54_rm3ix2OHhzlg2edhMvs6rWN2wLL-mMaWb2bnet-NauenI9d0g4ONQKYAfEc_TzVGpBfRNZiFevvMTl8&oh=00_AQVUEAZryf-7H4ViAMP_ebOXzgZDs7DufpzLYMeWW3lbLw&oe=6B30B2A8",
+      "poster_url": "https://scontent-xxc1-1.cdninstagram.com/v/t51.71878-15/958298563_1203426875472115_665826866269310759_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE1NjU4MjcyMzgyNjk2MzIyMTgwOTE3NTI0MTY4OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=1jn7hkhKxZwQ7kNvwH3u5Ho&_nc_oc=AdrKem-xyNeeH6WpG20QRWkBxZPqC-OSHDL73Q7fxuJPzkicmbA50tcJ70m14nd3ZbWcBOisCja0XxAUR8mAmRes&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=y-r58nzD_TEu7iJZFscEIQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVedOz0CqQDy_ga25DGVFRzvNiCK1njyglFIcyhChbTdA&oe=6B34CEC9",
+      "instagram_cover": {
+        "source_id": "instagram:DhYkuZ9t7UT",
+        "url": "https://scontent-xxc1-1.cdninstagram.com/v/t51.71878-15/958298563_1203426875472115_665826866269310759_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE1NjU4MjcyMzgyNjk2MzIyMTgwOTE3NTI0MTY4OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=1jn7hkhKxZwQ7kNvwH3u5Ho&_nc_oc=AdrKem-xyNeeH6WpG20QRWkBxZPqC-OSHDL73Q7fxuJPzkicmbA50tcJ70m14nd3ZbWcBOisCja0XxAUR8mAmRes&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=y-r58nzD_TEu7iJZFscEIQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVedOz0CqQDy_ga25DGVFRzvNiCK1njyglFIcyhChbTdA&oe=6B34CEC9"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhYkuZ9t7UT",
+        "video_url": "https://scontent-xxc1-1.cdninstagram.com/o1/v/t2/f2/m86/AQNHd-sbGkiQj9ova5onc4guonJxtadNULvel5sM_WcI_u2js_SHFbxcmmMfPQqvMOze9XfQK2fNXsLVEXftMVg_lA4iANiW8Rcuf_Y.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_ohc=-rA6-MYT__EQ7kNvwEtTsy4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjIxODA5MTQ0OTA4MzU5MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwid2F0Y2hfdGltZV9zIjoyNjEzNzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2e9fbcd0b0c164ad&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FQTFFQjM4OUJENUU0MURCOTQ3Q0U1NzE5RDJGNTdEMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I0QkI5QTk0MzkxNjQ3QjI5RjRGRDQ3QkY4MUU4MDMxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQm7eO9dXwBxUCKAJDMywXQDjMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=y-r58nzD_TEu7iJZFscEIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U68yePc9glQo7ig0vjnTuTXSujVBBt637FwQ5YTxQ54_rm3ix2OHhzlg2edhMvs6rWN2wLL-mMaWb2bnet-NauenI9d0g4ONQKYAfEc_TzVGpBfRNZiFevvMTl8&oh=00_AQVUEAZryf-7H4ViAMP_ebOXzgZDs7DufpzLYMeWW3lbLw&oe=6B30B2A8",
+        "audio_url": "https://scontent-xxc1-1.cdninstagram.com/o1/v/t2/f2/m78/AQNpUefun1duEerWqr6l8dnu5ux58uv6omYamo2kYOxlXDYjIcweP2khn6gfWJ2KLv14Q5Z2pdnC0chDZI1oBPSB539Zwo721xO2rQU.mp4?_nc_cat=100&_nc_sid=9ca052&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_ohc=hMXCUvzV82kQ7kNvwEtVo8O&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMjE4MDkxNDQ5MDgzNTkyLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI0LCJ3YXRjaF90aW1lX3MiOjI2MTM3MywiYml0cmF0ZSI6NDgzNTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=y-r58nzD_TEu7iJZFscEIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U3bvlKvg3QrF4OtUfj2DHXfGfUxYt5XkAPrfWypgyGKCDj0iFPWruLnUCKsn1govNE0sOtoCvHTeYvNLbJ9U_g9mpFFCSiD9VlAL64iEAZlGUuLKJkiWHtp7Y5M&oh=00_AQV_NwFTfNqabQPfaWclNkf8heza85T1K8p5-ZjsHxRU-g&oe=6B30C7A9",
+        "audio_id": "30267897979468573"
+      },
+      "site_views": 51785,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhYkuZ9t7UT/",
+      "source_published_at": 1798228460.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798237563.0938964,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798231747.0,
+      "discovered_at": 1798237563.094004,
+      "url": "https://www.instagram.com/p/DhYrCYENGiH/",
+      "title": "پورموسوی: تا زمان پرداخت مطالبات، در تمرینات شرکت نمی‌کنیم",
+      "description": "🎙پورموسوی: تا زمان پرداخت مطالبات، در تمرینات شرکت نمی‌کنیم\n\nسرمربی صنعت نفت آبادان اعلام کرد در صورت پرداخت نشدن مطالبات بازیکنان، تمرینات تیم را متوقف خواهند کرد. او گفت امروز هم تنها به حرمت مردم آبادان مقابل حریف به میدان رفتند و مشکلات مالی باشگاه به تیم لطمه زده است.\n\n💬 به نظر شما ادامه این وضعیت چه تأثیری بر آینده صنعت نفت آبادان خواهد داشت؟\n\n#صنعت_نفت_آبادان #پورموسوی",
+      "instagram_raw_caption": "🎙پورموسوی: تا زمان پرداخت مطالبات، در تمرینات شرکت نمی‌کنیم\n\nسرمربی صنعت نفت آبادان اعلام کرد در صورت پرداخت نشدن مطالبات بازیکنان، تمرینات تیم را متوقف خواهند کرد. او گفت امروز هم تنها به حرمت مردم آبادان مقابل حریف به میدان رفتند و مشکلات مالی باشگاه به تیم لطمه زده است.\n\n💬 به نظر شما ادامه این وضعیت چه تأثیری بر آینده صنعت نفت آبادان خواهد داشت؟\n\n#صنعت_نفت_آبادان #پورموسوی",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be a meme of football and text.",
+        "hashtags": [
+          "صنعت_نفت_آبادان",
+          "پورموسوی"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29332531643095595"
+        }
+      },
+      "mp4_url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m367/AQPhWKf27yreAS0cT-Qlrd6ubdtt51Th9aKzKdgcj_e6Q2o0ANOD846ktNE82chiuTUES7Qe-nOAbi1saKupZgANh2LsOhOJIE_aUXA.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=R49Elolx31UQ7kNvwHkJJqi&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNTY5MTAwMTcwMjQ1MzAxLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjY3LCJiaXRyYXRlIjo4NzUyMDcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=dV4_i2qGNsUQx-1ou8E2KQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=U_Sd6WmtbWDxvMSWsGWXov525zwJbrP3CiR44_A7jl4mVsIg4nV3UruDkrhU1wXvavUekU5mvpgOavHF9RkefplBfwoUYBj3O9IXmqvSb32H_KbYUvll0-xzJuA&oh=00_AQXqRX1j6ay4L3xkU550jx0X0YyV5O9_upXfsZk21V7alA&oe=6B34D10E",
+      "poster_url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/961575000_1734014218395102_4815269172301447927_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDE4NDM0MzM1Mzc4MDM1OTI1NjkxMDA0NzY5MTE5Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=GCQtRRbOXEgQ7kNvwHbxDg6&_nc_oc=Adpv-Bw8XBocN5pNOnfGY742mEvSeAGXwEokAmZnfDCdTpzeMjrqncMcuu9mmNENpEu2at9gTzYK0q7EBEEl0hql&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=dV4_i2qGNsUQx-1ou8E2KQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUmYteMaEM7zRNlZl162FLXihinzB5g3xY1otYWE-R9Iw&oe=6B34B880",
+      "instagram_cover": {
+        "source_id": "instagram:DhYrCYENGiH",
+        "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/961575000_1734014218395102_4815269172301447927_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDE4NDM0MzM1Mzc4MDM1OTI1NjkxMDA0NzY5MTE5Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=GCQtRRbOXEgQ7kNvwHbxDg6&_nc_oc=Adpv-Bw8XBocN5pNOnfGY742mEvSeAGXwEokAmZnfDCdTpzeMjrqncMcuu9mmNENpEu2at9gTzYK0q7EBEEl0hql&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=dV4_i2qGNsUQx-1ou8E2KQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUmYteMaEM7zRNlZl162FLXihinzB5g3xY1otYWE-R9Iw&oe=6B34B880"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhYrCYENGiH",
+        "video_url": "https://scontent-lga3-3.cdninstagram.com/o1/v/t2/f2/m367/AQPhWKf27yreAS0cT-Qlrd6ubdtt51Th9aKzKdgcj_e6Q2o0ANOD846ktNE82chiuTUES7Qe-nOAbi1saKupZgANh2LsOhOJIE_aUXA.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_ohc=R49Elolx31UQ7kNvwHkJJqi&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNTY5MTAwMTcwMjQ1MzAxLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjY3LCJiaXRyYXRlIjo4NzUyMDcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=dV4_i2qGNsUQx-1ou8E2KQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=U_Sd6WmtbWDxvMSWsGWXov525zwJbrP3CiR44_A7jl4mVsIg4nV3UruDkrhU1wXvavUekU5mvpgOavHF9RkefplBfwoUYBj3O9IXmqvSb32H_KbYUvll0-xzJuA&oh=00_AQXqRX1j6ay4L3xkU550jx0X0YyV5O9_upXfsZk21V7alA&oe=6B34D10E",
+        "audio_url": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m78/AQNampa5xODzzk0-kMkA96srUozjVEsfFYbFEC9syjdBjPeEFEqyZ72lhYwgoFiB2a3qFCXVFZKqfqwqW7n8iKyxQI0bn8x6jiORpkE.mp4?_nc_cat=108&_nc_sid=9ca052&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=smeIEIAx1d8Q7kNvwFeXq7A&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNTY5MTAwMTcwMjQ1MzAxLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjY3LCJiaXRyYXRlIjo1OTIzMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=dV4_i2qGNsUQx-1ou8E2KQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U_DjqWm6dRNf0rqKzooaa19PfGTqeWhNfULPXzjbidZCHINmMoXwqiCq5dPXpP-IismhqJnwaDW-GTPZDs0nB1dB_4g5KYyMRy1fQGvvYX8MrFG9z3donbjuCuY&oh=00_AQWI_PliDmLX26ZDDvULu3ONId8jCbQHDCGpLVpiRlW56Q&oe=6B30C775",
+        "audio_id": "29332531643095595"
+      },
+      "site_views": 69500,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhYrCYENGiH/",
+      "source_published_at": 1798231747.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798237563.0942411,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798234878.0,
+      "discovered_at": 1798237563.0943508,
+      "url": "https://www.instagram.com/p/DhYw-3rt0Li/",
+      "title": "دیس‌بک پورموسوی به دقیقی!",
+      "description": "📌دیس‌بک پورموسوی به دقیقی!\n\n💬سرمربی صنعت نفت به صحبت‌های روز گذشته سعید دقیقی واکنش نشان داد و به‌نوعی پاسخ او را داد.\n\n#سعید_دقیقی #پورموسوی #صنعت_نفت_آبادان #نساجی",
+      "instagram_raw_caption": "📌دیس‌بک پورموسوی به دقیقی!\n\n💬سرمربی صنعت نفت به صحبت‌های روز گذشته سعید دقیقی واکنش نشان داد و به‌نوعی پاسخ او را داد.\n\n#سعید_دقیقی #پورموسوی #صنعت_نفت_آبادان #نساجی",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be a meme of one or more people and text.",
+        "hashtags": [
+          "سعید_دقیقی",
+          "پورموسوی",
+          "صنعت_نفت_آبادان",
+          "نساجی"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "30102375676039305"
+        }
+      },
+      "mp4_url": "https://scontent-lax3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNJ2KcS61r44XCxjrE8ggzXQln_rLJcW_lxTB_S1AOD6hCzRahUKNkpEzainPvq5txYhRY-vDYsY9cNi4RFmwO00_5wCjRHAVZXbDs.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_ohc=Du2dMC5G6AEQ7kNvwGoHBRl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTk3NDMwOTI5ODY2NTU0LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjg2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9dbf8becc4491abc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NTU0MDM1QkUzNDQ0RTkwQUVERTkzQTYwQjczQjhEMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q3Njc2MjI1QzBBOTRBMjRBRDhGODBCNEI5NjREN0E4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0_JnEj8rFAxUCKAJDMywXQFWYo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Q0Q-GWDLUGYtQug_fygETQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5H1H2fRcXy5EB5_4trOuF-YwtDfwvyVF7YNZJ7XfXq0odKvnsbAtguovlf6wLz0McdREUu1hdcXQMhe9w-XWhueOqVK14vPiZvvWjuf-RdFRdC5sQg2T9dHhqs&oh=00_AQWhmsYOe8ucIAY-9lSZMfloMNf8zvNZdqzLkvK0Zor2qQ&oe=6B30E421",
+      "poster_url": "https://scontent-lax3-1.cdninstagram.com/v/t51.71878-15/966321397_1188058453590599_5013744724420403408_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDIxMDQ5MDcwMzgyMzU4Njk5NzQzMTIzOTg2NjUyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=ldRs85cObbIQ7kNvwFXM9mZ&_nc_oc=Ado0h51usUJy0jvEXcfWIzc438oTsZWWrEYO5P_AwTKbQMoqDBtbtUa-ehDtpK7wFpK870QENE9MGo8-PSSQsB90&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=Q0Q-GWDLUGYtQug_fygETQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVfmEwYKMkk-PisvYra4ZyjVmpjngpwdlq25CzMfOcDKQ&oe=6B34D38F",
+      "instagram_cover": {
+        "source_id": "instagram:DhYw-3rt0Li",
+        "url": "https://scontent-lax3-1.cdninstagram.com/v/t51.71878-15/966321397_1188058453590599_5013744724420403408_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDIxMDQ5MDcwMzgyMzU4Njk5NzQzMTIzOTg2NjUyMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=ldRs85cObbIQ7kNvwFXM9mZ&_nc_oc=Ado0h51usUJy0jvEXcfWIzc438oTsZWWrEYO5P_AwTKbQMoqDBtbtUa-ehDtpK7wFpK870QENE9MGo8-PSSQsB90&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=Q0Q-GWDLUGYtQug_fygETQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVfmEwYKMkk-PisvYra4ZyjVmpjngpwdlq25CzMfOcDKQ&oe=6B34D38F"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhYw-3rt0Li",
+        "video_url": "https://scontent-lax3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNJ2KcS61r44XCxjrE8ggzXQln_rLJcW_lxTB_S1AOD6hCzRahUKNkpEzainPvq5txYhRY-vDYsY9cNi4RFmwO00_5wCjRHAVZXbDs.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_ohc=Du2dMC5G6AEQ7kNvwGoHBRl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTk3NDMwOTI5ODY2NTU0LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjg2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9dbf8becc4491abc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NTU0MDM1QkUzNDQ0RTkwQUVERTkzQTYwQjczQjhEMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q3Njc2MjI1QzBBOTRBMjRBRDhGODBCNEI5NjREN0E4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0_JnEj8rFAxUCKAJDMywXQFWYo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Q0Q-GWDLUGYtQug_fygETQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5H1H2fRcXy5EB5_4trOuF-YwtDfwvyVF7YNZJ7XfXq0odKvnsbAtguovlf6wLz0McdREUu1hdcXQMhe9w-XWhueOqVK14vPiZvvWjuf-RdFRdC5sQg2T9dHhqs&oh=00_AQWhmsYOe8ucIAY-9lSZMfloMNf8zvNZdqzLkvK0Zor2qQ&oe=6B30E421",
+        "audio_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m78/AQPaxMLR-aBbAk_emhmI02hxmeYM4CfjNl_O1KUt597t_ieiwdWvNUcAd94GfoxGJ0yQe9_vIFGLfKBnrseWznzWcGMYkY75_PisqNc.mp4?_nc_cat=104&_nc_sid=9ca052&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=ps5mhRrb0coQ7kNvwGqQeaU&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo5OTc0MzA5Mjk4NjY1NTQsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6ODYsImJpdHJhdGUiOjQ4MTI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=Q0Q-GWDLUGYtQug_fygETQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U7osgFYBrpiFXFVbRmGlqIzePvD-K_IGAq6Pp2JOK05qgfudOISaQXxMpxRMZRs8hhwPsNCn0a2Q29MzbI03KNd0QF4-5muHH2h_mVFyU4gvB_vBseOAlM675o8&oh=00_AQVz5ugWSdOwDMjWdgdJsPIk6gTrZcqkEnHhTAhh6gJOlQ&oe=6B30D101",
+        "audio_id": "30102375676039305"
+      },
+      "site_views": 25521,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhYw-3rt0Li/",
+      "source_published_at": 1798234878.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798237563.0945976,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798231158.0,
+      "discovered_at": 1798237563.0947006,
+      "url": "https://www.instagram.com/p/DhYp6fctHOc/",
+      "title": "از تارتار تا پیام نیازمند؛",
+      "description": "💬از تارتار تا پیام نیازمند؛ \nهمه می‌خواهند آزادی آماده شود!\n\n#مهدی_تارتار #پیام_نیازمند #پرسپولیس",
+      "instagram_raw_caption": "💬از تارتار تا پیام نیازمند؛ \nهمه می‌خواهند آزادی آماده شود!\n\n#مهدی_تارتار #پیام_نیازمند #پرسپولیس",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be an image of newsroom, stadium and text.",
+        "hashtags": [
+          "مهدی_تارتار",
+          "پیام_نیازمند",
+          "پرسپولیس"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "40773502482264535"
+        }
+      },
+      "mp4_url": "https://scontent-det1-1.cdninstagram.com/o1/v/t2/f2/m86/AQMqEGWVXHXwWPvLKPlXweSFREujEHtEMJa9WnW9lr3UJlcVjSd3tB1JgmMSr1Vu_tpE5POeodfMiXfAz1_fhstzrZxM_5fk5iTbmu0.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_ohc=a3Q5oZbUd3oQ7kNvwFcKico&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM2NjY0MzMyMjE5ODg3NCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b98f085e71834e8b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMEZGMUQwNjlFQjA0QTcyQUIzNDFBRjBDNEM0RUZCNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY4RTM2OTNCQkNCMzQxNzI5OEIxMDZGNkRCNzM3MzI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07Yicjr3tBBUCKAJDMywXQFBVT987ZFoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=lDZJwFyo-XdDiqPUUlXZdQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1DyM_krgi6mPWGZlYwqB9aJ3HiZya3GuaFlWKKjPkUmiUZtm7S7U1Jcqf-DWkpLEQgkOUEgSrCW2f85InLT85VkRcyr0-MSuvzrztyPm2kYQal7qsGyl8_yWMI&oh=00_AQU6Mfju3kYIPC28tV9AV2tOvnUIykFE_37V5gsFicXohw&oe=6B30E7AC",
+      "poster_url": "https://scontent-det1-1.cdninstagram.com/v/t51.71878-15/959082308_1181071374633130_2413814235334239645_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE3OTQwMzQ3ODY5Mjc2NDEzNjY2NDM2NjU1MzIxNzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=CYhGo3fsY4MQ7kNvwGpWRMh&_nc_oc=AdozvrRN8dej71rSfUCyWfKlWspcYJKyeJxTPRxgMqxvqhua2oI6zfCsVjJFHBXX878&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=lDZJwFyo-XdDiqPUUlXZdQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQU2uCHoMgEhS3-JNoEVsXHweEWIoAlA-WByaIJv_0KrNA&oe=6B34C388",
+      "instagram_cover": {
+        "source_id": "instagram:DhYp6fctHOc",
+        "url": "https://scontent-det1-1.cdninstagram.com/v/t51.71878-15/959082308_1181071374633130_2413814235334239645_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE3OTQwMzQ3ODY5Mjc2NDEzNjY2NDM2NjU1MzIxNzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=CYhGo3fsY4MQ7kNvwGpWRMh&_nc_oc=AdozvrRN8dej71rSfUCyWfKlWspcYJKyeJxTPRxgMqxvqhua2oI6zfCsVjJFHBXX878&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=lDZJwFyo-XdDiqPUUlXZdQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQU2uCHoMgEhS3-JNoEVsXHweEWIoAlA-WByaIJv_0KrNA&oe=6B34C388"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhYp6fctHOc",
+        "video_url": "https://scontent-det1-1.cdninstagram.com/o1/v/t2/f2/m86/AQMqEGWVXHXwWPvLKPlXweSFREujEHtEMJa9WnW9lr3UJlcVjSd3tB1JgmMSr1Vu_tpE5POeodfMiXfAz1_fhstzrZxM_5fk5iTbmu0.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_ohc=a3Q5oZbUd3oQ7kNvwFcKico&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM2NjY0MzMyMjE5ODg3NCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b98f085e71834e8b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMEZGMUQwNjlFQjA0QTcyQUIzNDFBRjBDNEM0RUZCNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY4RTM2OTNCQkNCMzQxNzI5OEIxMDZGNkRCNzM3MzI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa07Yicjr3tBBUCKAJDMywXQFBVT987ZFoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=lDZJwFyo-XdDiqPUUlXZdQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1DyM_krgi6mPWGZlYwqB9aJ3HiZya3GuaFlWKKjPkUmiUZtm7S7U1Jcqf-DWkpLEQgkOUEgSrCW2f85InLT85VkRcyr0-MSuvzrztyPm2kYQal7qsGyl8_yWMI&oh=00_AQU6Mfju3kYIPC28tV9AV2tOvnUIykFE_37V5gsFicXohw&oe=6B30E7AC",
+        "audio_url": "https://scontent-det1-1.cdninstagram.com/o1/v/t2/f2/m78/AQNOMgvqBJhWf8mcK-ITxQk9zViFmdfrET-vZzNHYygESML5y1HlcY_reOylj3OO7PftsQfT80eGb_5456ix5DlYnjdE3afCOsR6Qrk.mp4?_nc_cat=104&_nc_sid=9ca052&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_ohc=20o-zkisR8MQ7kNvwFptuwJ&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMzY2NjQzMzIyMTk4ODc0LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjY1LCJiaXRyYXRlIjo1MzMxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=lDZJwFyo-XdDiqPUUlXZdQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U9pStuaoEO0aM2aGNrFXeLlHoJzcCcZwIuyrb60RxkJByE164y_pSr2zsjaYqX3PnvDkMvSEHNpL76Comu8mYfTa41deOV4Adp8VqArdPNIm1bQki_1imUEbEDg&oh=00_AQVX3kdIcaj1PTHaPhkhjBa5u86OZ5xsNPIL8D2uzjKVgA&oe=6B30B7E5",
+        "audio_id": "40773502482264535"
+      },
+      "site_views": 41613,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhYp6fctHOc/",
+      "source_published_at": 1798231158.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798237563.0949008,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084887,
       "published_at": 1798235444.0,
@@ -225827,6 +226098,15 @@
           "route": "telegram_review"
         },
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+      },
+      "instagram:DhYpKXOt8F4": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "ba6109d5d3058782e0079bcf8bae678c",
+        "generation": 1,
+        "sha256": "437a3fdf085b2f2e96a0fc181f6d27c39b640881b9439d040f34346139f88c18",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nافشاگری محبی: همه از مصاحبه محمودی ناراحت بودیم اما باید به او کمک کنیم چون تازه اول راه است!\nhttps://www.instagram.com/p/DhYpKXOt8F4/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798230810.0\nشورت | 49 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798227534.1596026,
@@ -228068,7 +228348,8 @@
     "footballi:1084877": "excluded_content",
     "footballi:1084883": "excluded_programme",
     "footballi:1084884": "excluded_programme",
-    "footballi:1084886": "excluded_programme"
+    "footballi:1084886": "excluded_programme",
+    "footballi:1084891": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
