@@ -2041,12 +2041,28 @@
       "discovery_timestamp": 1798213675.3898594,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798217006.5691445,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 419.352,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T15:34:57+00:00",
+        "duration_seconds": 419.352,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -124726,7 +124742,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T16:50:18.360090+00:00",
+    "finished_at": "2026-12-25T20:21:09.419820+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -124747,6 +124763,24 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 342,
+        "editorial_approval_missing": 33,
+        "quality_or_format_rejected": 662,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 7,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1798213739.126335,
@@ -175872,20 +175906,52 @@
         "reviewed_at": 1798216984,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzvZ89yHfDBmCtGoTF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "ca0abed7ecab10caf71534b37cbda2868184d7249894a141a2c264eebd1650a5",
+        "reviewed_at": 1798217474,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxwYPAa3UfyFsSLw2x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2c8b7c409005e77d37eac14e39b5f24e6d6f33640e270356535bea9af3be5c65",
+        "reviewed_at": 1798217475,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyeqBlNWe_eHXjbfH54AaABAg.AepxDmCLlr_AeqkgY9J14M": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "19892753c6ca0a43fc3954e2023e8194fa94057b4850fea594995e33ae9c27a1",
+        "reviewed_at": 1798217475,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxu6yTKjVMiYZAdBER4AaABAg.AepwWgHzMRcAeqkZ3u_ZYn": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b3760d0df714e2ae562ef9a11ada895ce21104366721d8dec0882380a135a20b",
+        "reviewed_at": 1798217475,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 397,
+      "read": 405,
       "write": 1350,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -175897,14 +175963,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 397,
+      "read_units": 405,
       "write_units": 1350,
       "moderation_write_units": 800
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVVUSk9la2t6VDFSak5FOVVZM05OVkdNMVRtcHJNRTVFV1ROTmFtTTFUbnBuTlU1NWQybFdWMlEyWWxWemVGTXpTbFZXYW1SS1ZucE9SbFpHY0VOaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2RGTjZSa3hqYkZKWFRqQnNXRTB3VmxWWGEwcHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxNldUQlBSRTE1VFhwQk1rOVVSWE5OVkdNMVRtcG5lazVxVVRSTmVrbDZUVVJaTlUxVGQybFdWMlEwV25wS2NXUlhWa1JYUkVVd1QxZGFXVm93V2pCT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JrMXRjREZhVlU1WlRWUlJOVnBzYUc1U2JsRXhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -176034,7 +176100,7 @@
           },
           "2026-12-25": {
             "conversation.model_criticism_keep": 195,
-            "conversation.model_banter_keep": 151,
+            "conversation.model_banter_keep": 152,
             "conversation.model_delete": 46,
             "conversation.moderation_unconfirmed": 35,
             "conversation.review_unconfirmed": 34,
@@ -176042,9 +176108,9 @@
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
             "conversation.model_no_reply_needed": 111,
-            "conversation.model_reply": 34,
+            "conversation.model_reply": 35,
             "conversation.draft_anchor_mismatch": 16,
-            "conversation.insufficient_reply_quality": 23,
+            "conversation.insufficient_reply_quality": 24,
             "conversation.model_uncertain_keep": 13,
             "nested.model_criticism_keep": 18,
             "nested.model_banter_keep": 22,
@@ -176062,8 +176128,8 @@
             "result.review_unconfirmed": 1,
             "nested.moderation_unconfirmed": 6,
             "nested.review_unconfirmed": 6,
-            "nested.model_no_reply_needed": 26,
-            "conversation.draft_club_only": 3,
+            "nested.model_no_reply_needed": 28,
+            "conversation.draft_club_only": 4,
             "result.model_banter_keep": 1,
             "conversation.draft_length": 2,
             "result.model_reply": 3,
@@ -176276,7 +176342,9 @@
       "discovery_timestamp": 1798217418.360071,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084824,
@@ -222006,7 +222074,7 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1084792": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "9028038e7d59dad4e4974153e728ac94",
         "generation": 1,
@@ -222022,7 +222090,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084819": {
         "status": "waiting",
@@ -222041,16 +222111,18 @@
         "generation": 1,
         "sha256": "cb9f160f31edd9e00eb0df084909ef44fa67bf9430049a145a76efb3946915d0",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nخلیلی: تارتار بزودی لیست بازیکنان مورد نیاز را به مدیریت خواهد داد\nhttps://footballi.net/video/1084829/%D8%AE%D9%84%DB%8C%D9%84%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%B2%D9%88%D8%AF%DB%8C-%D9%84%DB%8C%D8%B3%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D9%88%D8%B1%D8%AF-%D9%86%DB%8C%D8%A7%D8%B2-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798217137.0\nویدیوی اصلی | 466 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nخلیلی: تارتار بزودی لیست بازیکنان مورد نیاز را به مدیریت خواهد داد\nhttps://footballi.net/video/1084829/%D8%AE%D9%84%DB%8C%D9%84%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%B2%D9%88%D8%AF%DB%8C-%D9%84%DB%8C%D8%B3%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%85%D9%88%D8%B1%D8%AF-%D9%86%DB%8C%D8%A7%D8%B2-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%AF%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798217137.0\nویدیوی اصلی | 466 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3719
       }
     },
     "updated_at": 1798217380.525672,
     "keyboard_codes": [
-      "9028038E7D59"
+      "1853C003847D",
+      "F95B33819CBD"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
