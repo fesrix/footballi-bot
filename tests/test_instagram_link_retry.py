@@ -4,6 +4,7 @@ import tempfile
 import time
 import unittest
 from datetime import datetime, timezone
+from pathlib import Path
 from unittest.mock import Mock, patch
 from urllib.parse import parse_qs, urlsplit
 
@@ -98,6 +99,50 @@ class InstagramLinkRetryTests(unittest.TestCase):
         originals.repartition_queue(self.state, prepared, approvals={})
         self.assertEqual(self.state["pending_queue"], [])
         self.assertFalse(telegram.approvals_for(self.state))
+
+    def test_direct_reel_gets_private_card_during_youtube_quota_pause(self):
+        file = Path(self.directory.name) / "state.json"
+        with patch.object(uploader, "STATE_FILE", str(file)):
+            state = uploader.load_state()
+            self.owner.register_link(state, URL, 1)
+            web_url = "https://footballi.net/video/1084887/example"
+            self.owner.register_link(state, web_url, 3)
+            state["quota_exhausted_date"] = uploader.get_quota_reset_key()
+            uploader.save_state(state)
+            def fetch(current, **kw):
+                if kw.get("refresh_url"):
+                    return scrapers.fetch_instagram_reels(current, **kw)
+                return []
+            def download(item, path, *_args, **kwargs):
+                Path(path).write_bytes(b"review fixture")
+                return item["mp4_url"]
+            def send(record):
+                record["message_id"] = 55
+                return 1
+            with patch.object(uploader.telegram.TelegramReview,"from_env",return_value=self.owner), \
+                 patch.object(self.owner,"poll"), patch.object(self.owner,"flush_receipts"), \
+                 patch.object(self.owner,"flush_notices"), patch.object(self.owner,"refresh_keyboard"), \
+                 patch.object(self.owner,"send_preview_probe"), patch.object(self.owner,"send_card",side_effect=send) as card_sent, \
+                 patch.object(ImpitHttpClient,"send_request",side_effect=fake_apify(time.time())) as transport, \
+                 patch.object(uploader,"fetch_instagram_reels",side_effect=fetch), \
+                 patch.object(uploader,"get_youtube_client",side_effect=AssertionError("quota-blocked API")) as youtube, \
+                 patch.object(uploader,"extract_video_page_details",side_effect=AssertionError("website publication request")), \
+                 patch.object(uploader,"fetch_live_fixtures",return_value=[]), \
+                 patch.object(uploader,"crawl_footballi_videos",return_value=[]), \
+                 patch.object(uploader,"download_candidate",side_effect=download), \
+                 patch.object(uploader,"get_exact_video_dimensions",return_value=(1080,1920,60)), \
+                 patch.object(uploader.media_utils,"inspect_audio_file",return_value=(None,-4)), \
+                 patch.object(uploader.originals,"audit_with_ai",return_value="approved"):
+                uploader.main()
+                saved = uploader.load_state()
+            youtube.assert_not_called()
+            card_sent.assert_called_once()
+            self.assertEqual(transport.call_count,5)
+            self.assertEqual(saved["telegram_review"]["items"][self.key]["status"],"waiting")
+            self.assertEqual(saved["telegram_review"]["items"][self.key]["message_id"],55)
+            self.assertIn(originals.source_key(web_url),saved["telegram_review"]["link_requests"])
+            self.assertNotIn(self.key,saved["telegram_review"]["link_requests"])
+            self.assertFalse(telegram.approvals_for(saved))
 
     def test_real_sdk_rate_limit_retains_both_authenticated_links(self):
         with patch.object(ImpitHttpClient, "send_request", side_effect=fake_apify(self.now, limited=True)) as transport, \
