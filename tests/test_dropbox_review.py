@@ -98,6 +98,48 @@ class FakeDropbox:
         return Reply(row)
 
 
+class MultiDropbox(FakeDropbox):
+    """Multiple isolated encrypted revisions, without a network or real account."""
+    def __init__(self, folder):
+        super().__init__(folder)
+        self.files = {}
+        self.n = 0
+
+    def entries(self):
+        return [row for row, body in self.files.values()]
+
+    def post(self, url, *, headers, data, stream, allow_redirects, timeout):
+        route = url.rsplit("/", 1)[1]
+        if route not in {"finish", "delete_v2", "download"} or route == self.fail:
+            return super().post(url, headers=headers, data=data, stream=stream,
+                                allow_redirects=allow_redirects, timeout=timeout)
+        assert not allow_redirects and timeout == (3,8)
+        self.calls.append(route)
+        if route == "delete_v2":
+            arg = json.loads(data)
+            row, _ = self.files[arg["path"]]
+            assert arg["parent_rev"] == row["rev"]
+            del self.files[arg["path"]]
+            return Reply({})
+        arg = json.loads(headers["Dropbox-API-Arg"])
+        if route == "download":
+            row, body = next((r,b) for r,b in self.files.values() if arg["path"] == "rev:"+r["rev"])
+            return Reply(headers={"Dropbox-API-Result":json.dumps(row)},content=body)
+        assert arg["cursor"]["offset"] == len(self.buf)
+        self.buf.extend(data)
+        commit = arg["commit"]
+        assert commit["mode"] == "add" and commit["strict_conflict"] and not commit["autorename"]
+        self.n += 1
+        body = bytes(self.buf)
+        row = {".tag":"file","id":f"id:fake{self.n}","rev":f"rev{self.n}","path_lower":commit["path"],
+               "name":commit["path"][1:],"size":len(body),
+               "content_hash":hashlib.sha256(b"".join(hashlib.sha256(body[i:i+4194304]).digest()
+                                                       for i in range(0,len(body),4194304))).hexdigest()}
+        assert not any(r["name"] == row["name"] for r in self.entries())
+        self.files[row["id"]] = (row, body)
+        return Reply(row)
+
+
 def client(session, key=KEY):
     return db.BasicReview("test-app","test-refresh","owner",key,eligibility_confirmed=True,session=session)
 
@@ -251,6 +293,88 @@ class Tests(unittest.TestCase):
             self.store.rows.write_text(json.dumps([row]))
             client(self.store).prune({})
             self.assertEqual(self.store.calls.count("delete_v2"),1)
+
+    def test_three_cached_approved_uploads_before_uncached_origin(self):
+        store = MultiDropbox(self.root)
+        items, cards, payloads = [], {}, {}
+        # The first eligible approved file is uncached. It must not cause
+        # an origin download before the next three already-reviewed files.
+        for n in range(4):
+            body = DATA + bytes([n])*32
+            item, _, _ = fixture.state_with_approval(hashlib.sha256(body).hexdigest())
+            item["url"] = f"https://footballi.net/video/{123450+n}"
+            item["mp4_url"] = f"https://vod.cdnboks.com/clip{n}.mp4"
+            item["title"] = f"گفتگو با مربی درباره مسابقه {n}"
+            item["exact_mp4"] = True
+            item["video_id"] = 123450+n
+            source = bot.telegram.source_id(item)
+            card = fixture.owner_card(item, hashlib.sha256(body).hexdigest())
+            items.append(item)
+            cards[source] = card
+            payloads[source] = body
+        self.state["pending_queue"] = items
+        self.state["telegram_review"]["items"] = cards
+        writer = client(store)
+        for item in items[1:]:
+            source = bot.telegram.source_id(item)
+            self.file.write_bytes(payloads[source])
+            waiting = dict(cards[source],status="waiting")
+            self.assertTrue(writer.stage(source,waiting,self.file))
+        self.assertEqual(writer.transfers,3)
+        source = bot.telegram.source_id(items[0])
+        self.file.write_bytes(payloads[source])
+        self.assertFalse(writer.stage(source,dict(cards[source],status="waiting"),self.file))
+        self.assertEqual(len(store.entries()),3)
+        self.assertLessEqual(len(store.calls),48)
+        self.assertFalse(any(DATA[:128] in body for _,body in store.files.values()))
+        reader = client(store)
+        youtube = Mock()
+        insert = youtube.videos.return_value.insert
+        insert.return_value.next_chunk.side_effect = [(None,{"id":f"mock-upload-{n}"}) for n in range(1,4)]
+        with patch.object(bot,"load_state",return_value=self.state), patch.object(bot,"save_state"), \
+             patch.object(large_media,"probe") as probe, patch.object(large_media,"download") as origin, \
+             patch.object(bot,"get_youtube_client",return_value=youtube), \
+             patch.object(bot,"fetch_channel_existing_videos",return_value=[]), \
+             patch.object(bot,"MediaFileUpload",side_effect=lambda path,**kw:Path(path).read_bytes()), \
+             patch.object(bot,"get_exact_video_dimensions",return_value=(1280,720,240)), \
+             patch.object(bot.media_utils,"inspect_audio_file",return_value=(None,-1)), \
+             patch.object(bot,"call_generate_seo",return_value={"title":"گفتگو با مربی"}), \
+             patch.object(bot,"call_prepare_thumbnail",return_value=None), \
+             patch.object(bot,"add_video_to_playlists"):
+            bot.process_large_media(handoff=reader)
+        probe.assert_not_called()
+        origin.assert_not_called()
+        self.assertEqual(insert.call_count,3)
+        self.assertEqual([x.kwargs["media_body"] for x in insert.call_args_list],
+                         [payloads[f"footballi:{123450+n}"] for n in range(1,4)])
+        self.assertEqual([cards[f"footballi:{123450+n}"]["status"] for n in range(4)],
+                         ["approved","published","published","published"])
+        self.assertEqual(reader.transfers,3)
+        self.assertFalse(store.entries())
+
+    def test_cached_batch_stops_after_uncertain_upload_or_quota(self):
+        for result in ("upload_uncertain","quota"):
+            with self.subTest(result=result):
+                item, card, state = fixture.state_with_approval(DIGEST)
+                item["exact_mp4"]=True
+                other = dict(item,url="https://footballi.net/video/123459",
+                             mp4_url="https://vod.cdnboks.com/other.mp4")
+                state["pending_queue"].append(other)
+                state["telegram_review"]["items"][bot.telegram.source_id(other)] = fixture.owner_card(other,DIGEST)
+                handoff = Mock()
+                handoff.restore.return_value=True
+                def publication(*args, **kwargs):
+                    if result=="quota":
+                        state["quota_exhausted_date"]=bot.get_quota_reset_key()
+                    else:
+                        card["status"]="upload_uncertain"
+                with patch.object(bot,"load_state",return_value=state), patch.object(bot,"save_state"), \
+                     patch.object(bot,"publish_large_file",side_effect=publication) as publish, \
+                     patch.object(large_media,"probe") as probe:
+                    bot.process_large_media(handoff=handoff)
+                handoff.restore.assert_called_once()
+                publish.assert_called_once()
+                probe.assert_not_called()
 
     def test_error_preserves_approved_source_fallback(self):
         self.store.fail="get_space_usage"
