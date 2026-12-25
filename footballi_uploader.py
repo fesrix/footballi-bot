@@ -3411,31 +3411,14 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
     return trusted_staged
 
 
-def process_large_media(*, handoff=None):
-    """Process one eligible transfer after the ordinary workflow stages."""
-    if telegram.preview_only():
-        print("[LARGE-MEDIA] Skipped: Telegram is in preview mode.")
-        return
-    state = load_state()
-    if handoff is None and os.getenv("FOOTBALLI_DROPBOX_BUNDLE"):
-        import dropbox_review
-        handoff = dropbox_review.from_environment(state, save_state)
-    if handoff:
-        handoff.prune(state.get("telegram_review", {}).get("items", {}))
-    quota_key = get_quota_reset_key()
-    if blocked := platform_upload_block(state, quota_key):
-        print(f"[LARGE-MEDIA] Not attempted: {blocked}.")
-        return process_long_review(state, time.monotonic() + large_media.TRANSFER_SECONDS, handoff)
-    now = datetime.now(ZoneInfo("Asia/Tehran"))
-    policy = state.get("learning") or build_policy(state, now)
-    uploaded = set(state["uploaded_urls"])
-    sources = {originals.source_key(url) for url in uploaded}
-    seen = set(state["seen_mp4s"])
-    checked = 0
-    transfer_deadline = time.monotonic() + large_media.TRANSFER_SECONDS
-    for item in state["pending_queue"]:
+def eligible_approved_transfers(state, policy, uploaded, seen, tried):
+    """Recheck approval, identity, timing and source holds after every publication."""
+    for item in list(state["pending_queue"]):
+        now = datetime.now(ZoneInfo("Asia/Tehran"))
         identity = approved_large_media_retry(item, state)
-        if not identity or identity[0] in sources or item["url"] in uploaded or identity[1] in seen:
+        sources = {originals.source_key(url) for url in uploaded}
+        if (not identity or identity[0] in tried or identity[0] in sources
+                or item["url"] in uploaded or identity[1] in seen):
             continue
         priority = is_priority_item(item, state, now)
         next_attempt = timestamp(item.get("next_media_attempt"))
@@ -3446,15 +3429,69 @@ def process_large_media(*, handoff=None):
             continue
         if publication_block(item, item.get("category", "VIDEO"), state, policy, now):
             continue
+        yield item, identity, priority
 
-        if handoff and exact_source_retry_url(item):
+
+def process_large_media(*, handoff=None):
+    """Publish up to three approved cached files first; keep one bounded origin transfer."""
+    if telegram.preview_only():
+        print("[LARGE-MEDIA] Skipped: Telegram is in preview mode.")
+        return
+    state = load_state()
+    transfer_deadline = time.monotonic() + large_media.TRANSFER_SECONDS
+    publication_deadline = transfer_deadline + PUBLISHING_BUDGET_SECONDS
+    if handoff is None and os.getenv("FOOTBALLI_DROPBOX_BUNDLE"):
+        import dropbox_review
+        handoff = dropbox_review.from_environment(state, save_state)
+    if handoff:
+        handoff.prune(state.get("telegram_review", {}).get("items", {}))
+    quota_key = get_quota_reset_key()
+    if blocked := platform_upload_block(state, quota_key):
+        print(f"[LARGE-MEDIA] Not attempted: {blocked}.")
+        return process_long_review(state, transfer_deadline, handoff)
+    now = datetime.now(ZoneInfo("Asia/Tehran"))
+    policy = state.get("learning") or build_policy(state, now)
+    uploaded = set(state["uploaded_urls"])
+    seen = set(state["seen_mp4s"])
+    tried = set()
+    cached = scanned = 0
+
+    # A slow uncached candidate must not hold back files already verified in
+    # Dropbox. One storage client enforces its original 90s/48-request budget.
+    if handoff:
+        stop = False
+        for item, identity, priority in eligible_approved_transfers(state, policy, uploaded, seen, tried):
+            if (cached >= 3 or scanned >= 6 or transfer_deadline - time.monotonic() < 150
+                    or platform_upload_block(state, get_quota_reset_key())):
+                break
+            if not exact_source_retry_url(item):
+                continue
+            scanned += 1
             card = state["telegram_review"]["items"][identity[0]]
             with tempfile.TemporaryDirectory(prefix="footballi-local-", dir=os.getenv("RUNNER_TEMP")) as directory:
-                if handoff.restore(identity[0], card, os.path.join(directory, "video.mp4")):
-                    publish_large_file(state, item, identity, directory, policy, uploaded, seen)
-                    handoff.prune(state["telegram_review"]["items"])
-                    return
+                if not handoff.restore(identity[0], card, os.path.join(directory, "video.mp4")):
+                    continue
+                tried.add(identity[0])
+                cached += 1
+                print(f"[LARGE-MEDIA] Cached approved file {identity[0]} ready for publication ({cached}/3).")
+                publish_large_file(state, item, identity, directory, policy, uploaded, seen,
+                                   deadline=publication_deadline)
+                # Reconciliation must finish before continuing after an
+                # ambiguous upload or global API failure. No same-run retry.
+                outcome = state["telegram_review"]["items"][identity[0]].get("status")
+                if outcome in {"approved", "upload_uncertain"}:
+                    stop = True
+                    break
+        if cached:
+            handoff.prune(state["telegram_review"]["items"])
+            print(f"[LARGE-MEDIA] Processed {cached} cached approved files.")
+        if stop or cached >= 3 or platform_upload_block(state, get_quota_reset_key()):
+            return
 
+    if transfer_deadline - time.monotonic() < 150:
+        return
+    checked = 0
+    for item, identity, priority in eligible_approved_transfers(state, policy, uploaded, seen, tried):
         referer = item.get("source_url") or item["url"]
         try:
             representation = large_media.probe(identity[1], referer)
@@ -3484,11 +3521,15 @@ def process_large_media(*, handoff=None):
             retain_media_retry(item, state, "large_download_failed", priority=priority)
             return
         print(f"[LARGE-MEDIA] Downloaded {representation.size:,} bytes; rechecking the usual publication gates.")
-        return publish_large_file(state, item, identity, directory, policy, uploaded, seen)
+        return publish_large_file(state, item, identity, directory, policy, uploaded, seen,
+                                  deadline=publication_deadline)
 
 
-def publish_large_file(state, item, identity, directory, policy, uploaded, seen):
-    deadline = time.monotonic() + PUBLISHING_BUDGET_SECONDS
+def publish_large_file(state, item, identity, directory, policy, uploaded, seen, *, deadline=None):
+    deadline = min(float("inf") if deadline is None else deadline,
+                   time.monotonic() + PUBLISHING_BUDGET_SECONDS)
+    if deadline - time.monotonic() < MIN_TIME_TO_START_CANDIDATE:
+        return
     quota_key = get_quota_reset_key()
     if platform_upload_block(state, quota_key):
         return
