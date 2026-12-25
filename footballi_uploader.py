@@ -1208,6 +1208,8 @@ def curate_channel_playlists(youtube, state, channel_videos, *, max_new=2, max_o
 
 def run_playlists_only():
     state = load_state()
+    if not routine_maintenance_due(state, "static_archive", routine=False):
+        return
     youtube = get_youtube_client()
     channel = youtube.channels().list(part="snippet", mine=True).execute()["items"][0]
     print(f"[PLAYLIST] Channel: https://www.youtube.com/channel/{channel['id']}")
@@ -1745,6 +1747,39 @@ def platform_upload_block(state, quota_key):
     return ""
 
 
+def routine_maintenance_due(state, task, *, routine, now=None):
+    """Keep delayed analytics and archive sweeps out of repeated upload runs."""
+    if state.get("quota_exhausted_date") == get_quota_reset_key():
+        print(f"[MAINTENANCE] {task}: YouTube API quota exhausted; deferred until reset.")
+        return False
+    if not routine:
+        return True
+    now = time.time() if now is None else now
+    records = state.setdefault("routine_maintenance", {})
+    last = records.get(task, {})
+    try:
+        elapsed = now - float(last.get("attempt_at", 0))
+    except (TypeError, ValueError):
+        elapsed = 4 * 3600
+    interval = 4 * 3600 if last.get("complete") else 3600
+    if 0 <= elapsed < interval:
+        print(f"[MAINTENANCE] {task}: recent run; skipped redundant sweep.")
+        return False
+    records[task] = {"attempt_at": now, "complete": False}
+    return True
+
+
+def note_maintenance_quota(state, exc):
+    if isinstance(exc, HttpError) and any(reason in str(exc) for reason in ("quotaExceeded", "dailyLimitExceeded")):
+        # Analytics API has a different quota from Data API; only pause
+        # uploads if the failing request is known to be a Data API call.
+        uri = getattr(exc, "uri", "") or ""
+        if "/youtube/v3/" in uri:
+            state["quota_exhausted_date"] = get_quota_reset_key()
+        return True
+    return False
+
+
 def queued_programme_hold(item, route):
     if route == "manual_link" or not programme_hold_enabled():
         return False
@@ -1773,7 +1808,7 @@ def skip_queue_duplicate(state, candidate, review, kind):
 
 
 def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls, seen_mp4s,
-                  media_directory, deadline, *, priority_only, trusted_only=False, prefetched=None):
+                  media_directory, deadline, *, priority_only, trusted_only=False, prefetched=None, source_filter=None):
     if telegram.preview_only() or platform_upload_block(state, quota_key):
         return
     video_file = os.path.join(media_directory, "video.mp4")
@@ -1788,6 +1823,8 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         forced = [item for item in state["pending_queue"] if telegram.force_approved_url(state, item)]
         queue = ([item for item in queue if item not in forced] if not priority_only else
                  [*forced, *(item for item in queue if item not in forced)])
+    if source_filter is not None:
+        queue = [item for item in queue if telegram.source_id(item) in source_filter]
     if prefetched:
         queue = [item for item in queue if approved_large_media_retry(item, state) == prefetched]
     if trusted_only:
@@ -3432,8 +3469,32 @@ def eligible_approved_transfers(state, policy, uploaded, seen, tried):
         yield item, identity, priority
 
 
+def poll_late_review_decisions(state, reviewer, deadline):
+    """Drain decisions that arrived while this run was preparing the files."""
+    if (not reviewer or not originals.originals_only() or telegram.preview_only()
+            or deadline - time.monotonic() < 45):
+        return set()
+    records = state.get("telegram_review", {}).get("items", {})
+    if not any(r.get("status") == "waiting" and r.get("message_id")
+               or r.get("status") == "approved" and r.get("instagram_title_required")
+               and not r.get("instagram_editorial_title") for r in records.values()):
+        return set()
+    before = {key: (r.get("status"), bool(r.get("instagram_editorial_title"))) for key, r in records.items()}
+    reviewer.poll(state, lambda: telegram.checkpoint(state, save_state),
+                  retry_handler=lambda: preinsert_recovery.request(state, get_youtube_client))
+    ready = {key for key, r in records.items() if r.get("status") == "approved"
+             and before.get(key) != ("approved", bool(r.get("instagram_editorial_title")))}
+    if ready:
+        originals.repartition_queue(state, approvals=telegram.approvals_for(state),
+                                    rejected=telegram.rejected_sources(state))
+        save_state(state)
+        print(f"[TELEGRAM] {len(ready)} additional approvals ready in this run.")
+    reviewer.flush_receipts(state, min(deadline, time.monotonic() + 15))
+    return ready
+
+
 def process_large_media(*, handoff=None):
-    """Publish up to three approved cached files first; keep one bounded origin transfer."""
+    """Publish up to three approved transfers, cached first, under one deadline."""
     if telegram.preview_only():
         print("[LARGE-MEDIA] Skipped: Telegram is in preview mode.")
         return
@@ -3445,6 +3506,11 @@ def process_large_media(*, handoff=None):
         handoff = dropbox_review.from_environment(state, save_state)
     if handoff:
         handoff.prune(state.get("telegram_review", {}).get("items", {}))
+    if os.getenv("FOOTBALLI_LATE_REVIEW_POLL") == "true":
+        reviewer = telegram.TelegramReview.from_env()
+        ready = poll_late_review_decisions(state, reviewer, transfer_deadline)
+        if ready and not platform_upload_block(state, get_quota_reset_key()):
+            publish_late_regular_approvals(state, ready, transfer_deadline)
     quota_key = get_quota_reset_key()
     if blocked := platform_upload_block(state, quota_key):
         print(f"[LARGE-MEDIA] Not attempted: {blocked}.")
@@ -3490,39 +3556,94 @@ def process_large_media(*, handoff=None):
 
     if transfer_deadline - time.monotonic() < 150:
         return
-    checked = 0
+    checked = origin_attempts = 0
+    # An uncached approved file must not monopolize future executions. Share
+    # the original deadline and a maximum of three total transfers/probes.
     for item, identity, priority in eligible_approved_transfers(state, policy, uploaded, seen, tried):
+        if (cached + origin_attempts >= 3 or checked >= 3
+                or transfer_deadline - time.monotonic() < 150
+                or platform_upload_block(state, get_quota_reset_key())):
+            break
         referer = item.get("source_url") or item["url"]
+        checked += 1
         try:
             representation = large_media.probe(identity[1], referer)
         except large_media.Throttled as error:
             defer_throttled_media(item, error)
             save_state(state)
             return
-        checked += 1
-        if representation and large_media.MIN_BYTES <= representation.size <= large_media.MAX_BYTES:
-            break
-        if representation and representation.size > large_media.MAX_BYTES:
-            print("[LARGE-MEDIA] Approved source exceeds the 1 GiB transfer cap.")
-        if checked >= 3:
-            return process_long_review(state, transfer_deadline, handoff)
-    else:
+        if not representation or not large_media.MIN_BYTES <= representation.size <= large_media.MAX_BYTES:
+            if representation and representation.size > large_media.MAX_BYTES:
+                print("[LARGE-MEDIA] Approved source exceeds the 1 GiB transfer cap.")
+            continue
+        origin_attempts += 1
+        tried.add(identity[0])
+        with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
+            path = os.path.join(directory, "video.mp4")
+            print(f"[LARGE-MEDIA] Video {item.get('video_id', 'unknown')}: starting download ({representation.size:,} bytes) ({cached + origin_attempts}/3).")
+            result = transfer_media(item, identity[1], referer, path, representation,
+                                          max_seconds=transfer_deadline - time.monotonic())
+            if result != "complete":
+                print(f"[LARGE-MEDIA] Transfer stopped ({result}); partial file discarded.")
+                state.setdefault("last_run", {}).setdefault("media_retries", {})
+                retain_media_retry(item, state, "large_download_failed", priority=priority)
+                if result == "rate_limited" or media_throttled(item):
+                    return
+                continue
+            print(f"[LARGE-MEDIA] Downloaded {representation.size:,} bytes; rechecking the usual publication gates.")
+            publish_large_file(state, item, identity, directory, policy, uploaded, seen,
+                               deadline=publication_deadline)
+            outcome = state["telegram_review"]["items"][identity[0]].get("status")
+            if outcome in {"approved", "upload_uncertain"} or platform_upload_block(state, get_quota_reset_key()):
+                return
+    if not origin_attempts:
         print("[LARGE-MEDIA] No approved large-file retry was ready to download.")
-        return process_long_review(state, transfer_deadline, handoff)
+        process_long_review(state, transfer_deadline, handoff)
+        if os.getenv("FOOTBALLI_LATE_REVIEW_POLL") == "true":
+            ready = poll_late_review_decisions(state, telegram.TelegramReview.from_env(), transfer_deadline)
+            if ready and not platform_upload_block(state, get_quota_reset_key()):
+                publish_late_regular_approvals(state, ready, transfer_deadline)
+                # Only use remaining cache budget; never re-download a newly
+                # reviewed large file just to wait for an immediate approval.
+                if handoff:
+                    for item, identity, priority in eligible_approved_transfers(state, policy, uploaded, seen, tried):
+                        if cached >= 3 or transfer_deadline - time.monotonic() < 150 or platform_upload_block(state, get_quota_reset_key()):
+                            break
+                        if identity[0] not in ready or not exact_source_retry_url(item):
+                            continue
+                        card = state["telegram_review"]["items"][identity[0]]
+                        with tempfile.TemporaryDirectory(prefix="footballi-local-", dir=os.getenv("RUNNER_TEMP")) as directory:
+                            if not handoff.restore(identity[0], card, os.path.join(directory, "video.mp4")):
+                                continue
+                            cached += 1
+                            print(f"[LARGE-MEDIA] Same-run approval: {identity[0]} restored from review cache.")
+                            publish_large_file(state, item, identity, directory, policy, uploaded, seen, deadline=publication_deadline)
+                            if card.get("status") in {"approved", "upload_uncertain"}:
+                                break
+                    handoff.prune(state["telegram_review"]["items"])
 
-    with tempfile.TemporaryDirectory(prefix="footballi-large-", dir=os.getenv("RUNNER_TEMP")) as directory:
-        path = os.path.join(directory, "video.mp4")
-        print(f"[LARGE-MEDIA] Video {item.get('video_id', 'unknown')}: starting download ({representation.size:,} bytes).")
-        result = transfer_media(item, identity[1], referer, path, representation,
-                                      max_seconds=transfer_deadline - time.monotonic())
-        if result != "complete":
-            print(f"[LARGE-MEDIA] Transfer stopped ({result}); partial file discarded.")
-            state.setdefault("last_run", {}).setdefault("media_retries", {})
-            retain_media_retry(item, state, "large_download_failed", priority=priority)
-            return
-        print(f"[LARGE-MEDIA] Downloaded {representation.size:,} bytes; rechecking the usual publication gates.")
-        return publish_large_file(state, item, identity, directory, policy, uploaded, seen,
-                                  deadline=publication_deadline)
+
+def publish_late_regular_approvals(state, ready, deadline):
+    """Only newly received ordinary approvals; large transfers stay isolated."""
+    selected = {telegram.source_id(item) for item in state.get("pending_queue", [])
+                if telegram.source_id(item) in ready and not approved_large_media_retry(item, state)}
+    if not selected or deadline - time.monotonic() < 150:
+        return
+    youtube = get_youtube_client()
+    if not youtube:
+        return
+    quota_key = get_quota_reset_key()
+    channel = fetch_channel_existing_videos(youtube, state, max_items=180)
+    reconcile_telegram_uploads(state, channel)
+    if platform_upload_block(state, quota_key):
+        return
+    titles = {normalize_persian(t).lower() for t in state["uploaded_titles"] + state["seen_raw_titles"]}
+    titles.update(normalize_persian(row["title"]).lower() for row in channel)
+    policy = state.get("learning") or build_policy(state, datetime.now(timezone.utc))
+    with tempfile.TemporaryDirectory(prefix="footballi-late-review-") as directory:
+        process_queue(youtube, state, policy, quota_key, titles, set(state["uploaded_urls"]), set(state["seen_mp4s"]),
+                      directory, min(deadline, time.monotonic() + 180), priority_only=True, source_filter=selected)
+    save_state(state)
 
 
 def publish_large_file(state, item, identity, directory, policy, uploaded, seen, *, deadline=None):
@@ -3741,6 +3862,11 @@ def main():
                     process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                                   seen_mp4s, media_directory, deadline, priority_only=True)
                     reviewer.flush_notices(state, min(deadline, time.monotonic() + 27))
+            if os.getenv("FOOTBALLI_LATE_REVIEW_POLL") == "true":
+                ready = poll_late_review_decisions(state, reviewer, deadline)
+                if ready and youtube and not platform_upload_block(state, quota_key):
+                    process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
+                                  seen_mp4s, media_directory, deadline, priority_only=True, source_filter=ready)
             reviewer.refresh_keyboard(state)
 
         platform_block = platform_upload_block(state, quota_key)
@@ -3750,7 +3876,14 @@ def main():
             process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                           seen_mp4s, media_directory, deadline, priority_only=False)
             if deadline - time.monotonic() >= 60 and not platform_upload_block(state, quota_key):
-                curate_channel_playlists(youtube, state, channel_videos)
+                routine = os.getenv("FOOTBALLI_ROUTINE_MAINTENANCE") == "true"
+                if routine_maintenance_due(state, "static_archive", routine=routine):
+                    if routine:
+                        save_state(state)
+                    curate_channel_playlists(youtube, state, channel_videos)
+                    if routine:
+                        state["routine_maintenance"]["static_archive"]["complete"] = True
+                        save_state(state)
         if youtube and not telegram.preview_only() and not platform_upload_block(state, quota_key):
             try:
                 instagram_cover.process(youtube, state, media_directory, deadline, save_state,

@@ -150,6 +150,59 @@ def state_with_approval(digest):
                          "FOOTBALLI_DESCRIPTION_PILOT": "false"})
 @patch.multiple(large_media, MIN_BYTES=1, SPAN_BYTES=768 * 1024, DISK_RESERVE=0)
 class LargeMediaQueueTests(unittest.TestCase):
+    def test_approved_origin_batch_continues_after_one_failed_file(self):
+        item, card, state = state_with_approval(hashlib.sha256(PAYLOAD).hexdigest())
+        items = [item]
+        for n in range(1,4):
+            row = dict(item, url=f"https://footballi.net/video/{1079847+n}",
+                       mp4_url=f"https://vod.cdnboks.com/source{n}.mp4", title=f"مصاحبه مربی {n}")
+            items.append(row)
+            state["telegram_review"]["items"][uploader.telegram.source_id(row)] = owner_card(row, hashlib.sha256(PAYLOAD).hexdigest())
+        state["pending_queue"] = items
+        def publish(state, item, identity, *args, **kwargs):
+            state["telegram_review"]["items"][identity[0]]["status"] = "published"
+        with patch.object(uploader, "load_state", return_value=state), patch.object(uploader,"save_state"), \
+             patch.object(large_media,"probe",return_value=large_media.Representation(len(PAYLOAD), ETAG)) as probe, \
+             patch.object(uploader,"transfer_media",side_effect=["time_limit","complete","complete"]) as transfer, \
+             patch.object(uploader,"publish_large_file",side_effect=publish) as published:
+            uploader.process_large_media()
+        self.assertEqual((probe.call_count, transfer.call_count, published.call_count),(3,3,2))
+        self.assertEqual(card["status"],"approved")
+        self.assertGreater(item["next_media_attempt"],time.time())
+        self.assertEqual([state["telegram_review"]["items"][uploader.telegram.source_id(row)]["status"] for row in items],
+                         ["approved","published","published","approved"])
+
+    def test_late_telegram_confirmation_moves_file_into_approved_queue(self):
+        item, card, state = state_with_approval(hashlib.sha256(PAYLOAD).hexdigest())
+        card.update(status="waiting", message_id=123)
+        card.pop("approval")
+        state["pending_queue"] = []
+        state["originals_waiting"] = [item]
+        state["telegram_review"].update(offset=0, updated_at=time.time())
+        reviewer = uploader.telegram.TelegramReview("fixture",91)
+        update = {"update_id":1,"message":{"message_id":999,"from":{"id":91},"chat":{"id":91,"type":"private"},
+                                                   "text":"تأیید " + card["button_id"][:12].upper()}}
+        with patch.object(reviewer,"call",return_value=[update]), patch.object(reviewer,"flush_receipts"), patch.object(uploader,"save_state"):
+            ready = uploader.poll_late_review_decisions(state, reviewer, time.monotonic()+300)
+        self.assertEqual(ready,{"footballi:1079847"})
+        self.assertEqual(card["status"],"approved")
+        self.assertEqual(len(state["pending_queue"]),1)
+        self.assertEqual(card["approval"]["sha256"],hashlib.sha256(PAYLOAD).hexdigest())
+
+    def test_routine_maintenance_cooldown_does_not_block_manual_or_quota_reset(self):
+        state = {}
+        now = 100000.0
+        self.assertTrue(uploader.routine_maintenance_due(state,"analytics",routine=True,now=now))
+        self.assertFalse(uploader.routine_maintenance_due(state,"analytics",routine=True,now=now+120))
+        self.assertTrue(uploader.routine_maintenance_due(state,"analytics",routine=False,now=now+120))
+        state["routine_maintenance"]["analytics"]["complete"] = True
+        self.assertFalse(uploader.routine_maintenance_due(state,"analytics",routine=True,now=now+3*3600))
+        self.assertTrue(uploader.routine_maintenance_due(state,"analytics",routine=True,now=now+4*3600))
+        state["quota_exhausted_date"] = uploader.get_quota_reset_key()
+        self.assertFalse(uploader.routine_maintenance_due(state,"dynamic_playlists",routine=False,now=now+4*3600))
+        state["quota_exhausted_date"] = "previous-day"
+        self.assertTrue(uploader.routine_maintenance_due(state,"dynamic_playlists",routine=True,now=now+4*3600))
+
     def test_sparse_interview_description_ignores_page_promotion_in_both_packaging_paths(self):
         source = "https://footballi.net/video/123451"
         key = "footballi:123451"

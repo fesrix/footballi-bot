@@ -290,10 +290,13 @@ def leave_for_review(queue, state, video_id, save):
 
 
 def main():
-    from footballi_uploader import get_youtube_client, load_state, save_state
+    from footballi_uploader import get_youtube_client, load_state, save_state, routine_maintenance_due
 
     try:
-        process(load_state(), get_youtube_client, save_state)
+        state = load_state()
+        if not routine_maintenance_due(state, "new_upload_playlists", routine=False):
+            return
+        process(state, get_youtube_client, save_state)
     except (ReviewRequired, RuntimeError, subprocess.SubprocessError, KeyError, TypeError, *DATA_ERRORS) as exc:
         print(f"[NEW-PLAYLISTS] Deferred ({type(exc).__name__}).")
 

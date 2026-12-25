@@ -208,13 +208,6 @@ jobs:
           python growth_report.py
           python footballi_uploader.py --audit-originals-queue
 
-      - name: Sync YouTube Analytics
-        id: analytics
-        if: steps.slot.outputs.live == 'true' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply
-        env:
-          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-        run: timeout --kill-after=5s 90s python -u analytics.py
-
       - name: Process video queue
         id: uploader
         if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
@@ -234,7 +227,9 @@ jobs:
           FOOTBALLI_DESCRIPTION_PILOT: ${{ vars.FOOTBALLI_DESCRIPTION_PILOT }}
           FOOTBALLI_ORIGINALS_ONLY: ${{ vars.FOOTBALLI_ORIGINALS_ONLY }}
           FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          FOOTBALLI_ROUTINE_MAINTENANCE: "true"
           FOOTBALLI_LARGE_MEDIA_STAGE: "true"
+          FOOTBALLI_LATE_REVIEW_POLL: "true"
           FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
@@ -243,44 +238,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           timeout --kill-after=5s 595s python -u footballi_uploader.py
 
-      - name: Review YouTube comments
-        id: comments
-        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
-        env:
-          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ARVAN_BASE_URL: ${{ vars.ARVAN_BASE_URL || 'https://ai.najafivip.ir/v1' }}
-          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
-        run: timeout --kill-after=5s 235s python -u comment_manager.py
-
-      - name: Curate public playlists
-        if: steps.slot.outputs.live == 'true' && inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply
-        timeout-minutes: 5
-        env:
-          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-        run: python -u footballi_uploader.py --playlists-only
-
-      - name: Review smart playlists
-        id: dynamic_playlists
-        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' }}
-        env:
-          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
-          FOOTBALLI_DYNAMIC_PLAYLISTS: ${{ inputs.dynamic_playlists_report && 'report' || inputs.dynamic_playlists_apply && 'auto' || vars.FOOTBALLI_DYNAMIC_PLAYLISTS || 'report' }}
-        run: timeout --kill-after=5s 110s python -u dynamic_playlists.py
-
-      - name: Send weekly long-video analytics to Telegram
-        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && (github.event_name == 'schedule' || inputs.scheduled) && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply && vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT == 'true' }}
-        env:
-          FOOTBALLI_TELEGRAM_WEEKLY_REPORT: ${{ vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT }}
-          FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
-          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
-        run: timeout --kill-after=5s 110s python -u telegram_weekly_analytics.py
-
-      - name: Process one approved or pre-review video retry
+      - name: Process approved video batch and pre-review retries
         id: large-media
         if: ${{ !cancelled() && steps.uploader.outcome == 'success' }}
         env:
@@ -302,7 +260,54 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
           FOOTBALLI_TELEGRAM_CHECKPOINT: "true"
+          FOOTBALLI_LATE_REVIEW_POLL: "true"
         run: timeout --kill-after=5s 2220s python -u footballi_uploader.py --process-large-media
+
+      - name: Review YouTube comments
+        id: comments
+        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_BASE_URL: ${{ vars.ARVAN_BASE_URL || 'https://ai.najafivip.ir/v1' }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+        run: timeout --kill-after=5s 235s python -u comment_manager.py
+
+      - name: Curate public playlists
+        if: steps.slot.outputs.live == 'true' && inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply
+        timeout-minutes: 5
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: python -u footballi_uploader.py --playlists-only
+
+      - name: Sync YouTube Analytics
+        id: analytics
+        if: steps.slot.outputs.live == 'true' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply
+        env:
+          FOOTBALLI_ROUTINE_MAINTENANCE: "true"
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: timeout --kill-after=5s 90s python -u analytics.py
+
+      - name: Review smart playlists
+        id: dynamic_playlists
+        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' }}
+        env:
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ARVAN_API_KEY: ${{ secrets.ARVAN_API_KEY }}
+          FOOTBALLI_ROUTINE_MAINTENANCE: ${{ !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply && !inputs.playlists_only }}
+          FOOTBALLI_DYNAMIC_PLAYLISTS: ${{ inputs.dynamic_playlists_report && 'report' || inputs.dynamic_playlists_apply && 'auto' || vars.FOOTBALLI_DYNAMIC_PLAYLISTS || 'report' }}
+        run: timeout --kill-after=5s 110s python -u dynamic_playlists.py
+
+      - name: Send weekly long-video analytics to Telegram
+        if: ${{ !cancelled() && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && (github.event_name == 'schedule' || inputs.scheduled) && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply && vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT == 'true' }}
+        env:
+          FOOTBALLI_TELEGRAM_WEEKLY_REPORT: ${{ vars.FOOTBALLI_TELEGRAM_WEEKLY_REPORT }}
+          FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_REVIEWER_ID: ${{ secrets.TELEGRAM_REVIEWER_ID }}
+        run: timeout --kill-after=5s 110s python -u telegram_weekly_analytics.py
 
       - name: Assign confirmed new uploads to approved playlists
         if: ${{ !cancelled() && github.ref == 'refs/heads/main' && steps.slot.outputs.live == 'true' && steps.setup.outcome == 'success' && !inputs.playlists_only && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
