@@ -125489,7 +125489,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "کنعانی‌زادگان: از نیم‌فصل دوم در خدمت تیم خواهم بود",
       "priority_summary": false,
@@ -125666,7 +125666,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T18:02:05.434900+00:00",
+    "finished_at": "2026-12-25T21:33:01.055105+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -125703,6 +125703,14 @@
         "quality_or_format_rejected": 673,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 15,
+      "short": 16,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798221763.07754,
@@ -177581,21 +177589,64 @@
         "reviewed_at": 1798221606,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwqejRur4KbfBcecod4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "no_matching_evidence",
+        "hash": "1ba50fe4dfaac4e777bfb1e1e26e6d8d6585b39427b0613d7172fbb26db7fc11",
+        "reviewed_at": 1798221793,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyixphx0HRWLi9nSjp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "eb59a8ff571dd0b4a649cda7b8aaeed3eff6eb697d92abd3041eed1a58df63ae",
+        "reviewed_at": 1798221793,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwQR0mBO3gLfQXC9Wl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "089e2e0b9cd43c53278074748eec60a8e3ad067e42c09d4a1f6c73bcfef2170c",
+        "reviewed_at": 1798221793,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyT24nspltSItacFE94AaABAg.AeqgDkZQMSGAeqseXWEw0U": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e6f1cccf218a4fe22c53ee8c75b142a87689e6a51ce2f3d7de0e0f6f84997dc7",
+        "reviewed_at": 1798221794,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwGC8XnHMPjL1JtUD54AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "29463b659878fca712bab023ba9a60d6dd75a9740a336beb32b5f8d74fe5b3df",
+        "reviewed_at": 1798221796,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwGC8XnHMPjL1JtUD54AaABAg.Aeqsi3lzZiLAeqsznwchsV",
+        "video": "oVweMO6-5o4",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 496,
-      "write": 1550,
+      "read": 506,
+      "write": 1600,
       "moderation_write": 950
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 12,
-      "replied": 0,
+      "reviewed_no_reply": 4,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -177606,14 +177657,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 496,
-      "write_units": 1550,
+      "read_units": 506,
+      "write_units": 1600,
       "moderation_write_units": 950
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1RVkzcE5SRTE2VGxSQk1VMUVXWE5OVkdNMVQwUkJNRTU2VFhkTmVrMHhUVVJWZDA1cGQybFdWMlEwVFZaU05XRkdjSEJSYkdoS1pVUktOVlZZV2xCT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pObmVGWkliRzlYYld4RFYwVnNORTF1YkZKa2F6Z3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU1cVNUQk9lbU4zVGxSck5VMXFTWE5OVkdNMVRucHJNazFxVVROT2VrRXhUMVJyZVUxcGQybFdWMlF6WlZabk5GcEhWbXBPYmxrd1YxUktkVk13WkdobFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa05WZEVhR3RhVjAweVpHcFNXazF0TlV4U01rWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -177743,27 +177794,27 @@
           },
           "2026-12-25": {
             "conversation.model_criticism_keep": 213,
-            "conversation.model_banter_keep": 179,
+            "conversation.model_banter_keep": 180,
             "conversation.model_delete": 52,
             "conversation.moderation_unconfirmed": 39,
             "conversation.review_unconfirmed": 38,
             "conversation.invalid_or_missing": 23,
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
-            "conversation.model_no_reply_needed": 123,
-            "conversation.model_reply": 39,
+            "conversation.model_no_reply_needed": 124,
+            "conversation.model_reply": 40,
             "conversation.draft_anchor_mismatch": 17,
             "conversation.insufficient_reply_quality": 27,
             "conversation.model_uncertain_keep": 15,
             "nested.model_criticism_keep": 22,
-            "nested.model_banter_keep": 25,
+            "nested.model_banter_keep": 26,
             "conversation.review_performance_context": 11,
             "tactics.model_criticism_keep": 1,
-            "conversation.ready": 11,
+            "conversation.ready": 12,
             "reporting_feedback.model_reply": 1,
             "reporting_feedback.ready": 1,
             "other.removed": 19,
-            "conversation.sent": 11,
+            "conversation.sent": 12,
             "reporting_feedback.sent": 1,
             "nested.model_delete": 13,
             "result.model_delete": 1,
@@ -177783,7 +177834,9 @@
             "result.model_no_reply_needed": 1,
             "nested.model_reply": 2,
             "nested.thread_reply_not_addressable": 2,
-            "nested.invalid_or_missing": 1
+            "nested.invalid_or_missing": 1,
+            "news.model_reply": 1,
+            "news.no_matching_evidence": 1
           }
         }
       }
@@ -178787,7 +178840,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798210464.0872872
+      "next_media_attempt": 1798223489.26158,
+      "long_review_attempt_at": 1798221809.2615795
     },
     {
       "video_id": 1084754,
@@ -226379,7 +226433,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 46
+      "classified_attempts": 51
     },
     "weekly": {
       "since": "2026-12-21",
@@ -226390,8 +226444,8 @@
       "mode": "auto",
       "date": "2026-12-25",
       "status": "invalid_classifications",
-      "scanned": 648,
-      "unclassified": 16,
+      "scanned": 653,
+      "unclassified": 20,
       "ambiguous": 110,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -226563,7 +226617,7 @@
           "related": 8
         }
       ],
-      "queued": 29,
+      "queued": 30,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -234480,6 +234534,49 @@
         "signature": "366c1a8158719587ac6e7cb6585d2a05ce110643fc2164ecd50836ef89800a30",
         "checked_day": "2026-12-25",
         "invalid_attempts": 1
+      },
+      "MyS6p3hm1Ik": {
+        "title": "کنعانی: دوست داریم مهدی طارمی به پرسپولیس برگردد",
+        "published_at": "2026-12-25T18:03:01Z",
+        "generation": 4,
+        "signature": "cc76c5034d38d69b730b3f35534194853c1383585ed3a3ae5e57c13904e52323",
+        "checked_day": "2026-12-25",
+        "invalid_attempts": 1
+      },
+      "3t6NsAHbIIw": {
+        "title": "تیکدری: ابوالفضل جلالی مثل برادر من است",
+        "published_at": "2026-12-25T18:02:52Z",
+        "generation": 4,
+        "signature": "f4f31149796fa41922b825be0faefe5073bfc176c9c3b1affb5e8226a1ed3c30",
+        "checked_day": "2026-12-25",
+        "invalid_attempts": 1
+      },
+      "cyU1FZzCOKM": {
+        "title": "توصیه کنعانی‌زادگان به بازیکنان جوان پرسپولیس",
+        "published_at": "2026-12-25T18:02:46Z",
+        "generation": 4,
+        "signature": "639693991f8542bb11280d979a78744b6fe7f0e638787a0ba04d6f6cf19f7207",
+        "checked_day": "2026-12-25",
+        "invalid_attempts": 1
+      },
+      "K0kbxgqNu18": {
+        "title": "خدابنده‌لو: از حضور احمد نوراللهی در پرسپولیس استقبال می‌کنیم",
+        "published_at": "2026-12-25T18:02:43Z",
+        "generation": 4,
+        "signature": "ed2a3d7d84afd03918991ef3d6b7c5379dad4385b7a1796c6a02bcfcf8599ab7",
+        "checked_day": "2026-12-25",
+        "invalid_attempts": 1
+      },
+      "bc3PtK6YiB4": {
+        "title": "کنعانی‌زادگان: از نیم‌فصل دوم در خدمت تیم خواهم بود",
+        "published_at": "2026-12-25T18:02:32Z",
+        "generation": 4,
+        "signature": "f2268780014f191dd6c3c88c5504d13b89ae3913e13e773f005ea00ce15395ec",
+        "checked_day": "2026-12-25",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -235053,15 +235150,6 @@
     }
   },
   "instagram_cover_pending": {
-    "bc3PtK6YiB4": {
-      "source_id": "instagram:DhYTCKhN_wL",
-      "url": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/972858930_1560373729235575_4525853626814807173_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA3ODc3NTY5MTkwMTk2MzI4Nzk5NTcxMjY2Mzg0Mzg2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=T_TExi-pngAQ7kNvwEuj39U&_nc_oc=AdoBVKqBrIbuY3GcSxaH5_nqf1K8FOLqq-7HtWc7Snfy4lnMVSlVoX12tLCQyB9Z9uY&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=W-4q60ddBvuyCur708lJSw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXB0IjPCks1VOV0gD7RMZhFC4KuCPSgEIPUs1Y739SC9w&oe=6B3484A4",
-      "sha256": "a112a99f04e16fe887039bfe2a13679cac33f2855caab31aa9f200e86d9dff36",
-      "created_at": 1798221733.855395,
-      "checks": 1,
-      "next_check": 1798222975.885097,
-      "sending": true
-    },
     "cyU1FZzCOKM": {
       "source_id": "instagram:DhYSCWxtQug",
       "url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/964751605_1696969508500979_9014695668703123791_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA3NDM5MDgwNjkyNDE5MjM0OTUzODU4NzA2NTAwNTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=aMlHIFS3RysQ7kNvwFTk8lX&_nc_oc=AdpOjpRuGThiNB6WCoYr35hvU6UDC0xyaFxLSscFOxkzqFVTLfnK4MjlHDtv4NoiBkOtAfk3Q1pGbQwQdp2QsAIn&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=rf6S88BTw-BW6M0ZGF5kAA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQVxddDsyUgQBdQDFJMG4Y1LA6r9uWwzhgd-OaJzfoRelQ&oe=6B346A09",
