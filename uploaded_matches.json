@@ -125639,7 +125639,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "خدابنده‌لو: از حضور احمد نوراللهی در پرسپولیس استقبال می‌کنیم",
       "priority_summary": false,
@@ -125742,7 +125742,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T18:09:17.401435+00:00",
+    "finished_at": "2026-12-25T21:39:38.224544+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -125773,6 +125773,14 @@
         "quality_or_format_rejected": 675,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 15,
+      "short": 16,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798221763.07754,
@@ -177694,21 +177702,45 @@
         "reply_id": "UgwGC8XnHMPjL1JtUD54AaABAg.Aeqsi3lzZiLAeqsznwchsV",
         "video": "oVweMO6-5o4",
         "reply_basis": "conversation"
+      },
+      "Ugy9by3GK8noWUexXIB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "7ead02f0e5d10657700e3f2be0ef8202b41678184de216391e3e479e54ec3e01",
+        "reviewed_at": 1798222186,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwp23i55guHuFOY-Qh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2aba63c79499999a88d8f0fcd35caaf65d5be504aab118c901273017438eba53",
+        "reviewed_at": 1798222186,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxfobdLnU_TG2h04V54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e207e710b0ed034aa3e3e20aed950f1b2c6b5b4dd1e7203103ac71253f767ea7",
+        "reviewed_at": 1798222186,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 506,
+      "read": 514,
       "write": 1600,
       "moderation_write": 950
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
-      "replied": 1,
+      "reviewed_no_reply": 3,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -177719,14 +177751,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 506,
+      "read_units": 514,
       "write_units": 1600,
       "moderation_write_units": 950
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU1cVNUQk9lbU4zVGxSck5VMXFTWE5OVkdNMVRucHJNazFxVVROT2VrRXhUMVJyZVUxcGQybFdWMlF6WlZabk5GcEhWbXBPYmxrd1YxUktkVk13WkdobFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa05WZEVhR3RhVjAweVpHcFNXazF0TlV4U01rWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVNUUk5hbFY2VFdwQmVVOUVZM05OVkdNMVRucGpORTFxWjNsT1ZFMTVUVVJKTkU1NWQybFdWMlF6V0hwS05XSnFhRFJWTURSMFZVaGtabEpZVVRWUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1prMXViSFZQU0doVVZHa3hVV1F4T1Vaa1JHeERUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -177856,14 +177888,14 @@
           },
           "2026-12-25": {
             "conversation.model_criticism_keep": 213,
-            "conversation.model_banter_keep": 180,
+            "conversation.model_banter_keep": 182,
             "conversation.model_delete": 52,
             "conversation.moderation_unconfirmed": 39,
             "conversation.review_unconfirmed": 38,
             "conversation.invalid_or_missing": 23,
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
-            "conversation.model_no_reply_needed": 124,
+            "conversation.model_no_reply_needed": 125,
             "conversation.model_reply": 40,
             "conversation.draft_anchor_mismatch": 17,
             "conversation.insufficient_reply_quality": 27,
@@ -178678,7 +178710,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798212136.8404908
+      "next_media_attempt": 1798223872.1640768,
+      "long_review_attempt_at": 1798222192.1640763
     },
     {
       "video_id": 1084776,
@@ -226580,7 +226613,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 653,
       "unclassified": 20,
       "ambiguous": 110,
@@ -235294,15 +235327,6 @@
       "created_at": 1798221741.9149718,
       "checks": 1,
       "next_check": 1798222975.885097
-    },
-    "K0kbxgqNu18": {
-      "source_id": "instagram:DhYVIOYt7bM",
-      "url": "https://instagram.fmem1-2.fna.fbcdn.net/v/t51.71878-15/958295424_1674141397521110_8708375802529020876_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA4Nzk4ODI1NDEyNzgyMDIyMzI2NTIzNTA5Nzk0MTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=sRjBGtRMv3QQ7kNvwFgdpVB&_nc_oc=AdqyEAQc7An_8M14zwOWY3PJzq-7SK3LgNXVZZxUrrqCJJUOzVlv2t7L9X94tb_wreFEiWm7GfaRj7aZh8qLEsfS&_nc_zt=23&_nc_ht=instagram.fmem1-2.fna&_nc_gid=tzbljYPEudyiW73kG-NQtQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUH9K1-zaxliKLAHVJNRCw0WwE2OtxK50rQuPPzoohs-Q&oe=6B347AEB",
-      "sha256": "9dffaddcfedbf58aa56791369a62c2505a3d92fb33b58d38b18ea85c6e548425",
-      "created_at": 1798221749.0032122,
-      "checks": 1,
-      "next_check": 1798223372.9575446,
-      "sending": true
     },
     "3t6NsAHbIIw": {
       "source_id": "instagram:DhYUIoxttQp",
