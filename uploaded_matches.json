@@ -2055,12 +2055,28 @@
       "discovery_timestamp": 1798214821.2783756,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798223267.8430264,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 140.14,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T16:05:08+00:00",
+        "duration_seconds": 140.14,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -125806,7 +125822,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "تیکدری: ابوالفضل جلالی مثل برادر من است",
       "priority_summary": false,
@@ -126060,7 +126076,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T18:32:29.155844+00:00",
+    "finished_at": "2026-12-25T22:02:51.144562+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -126097,6 +126113,14 @@
         "quality_or_format_rejected": 676,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 18,
+      "short": 18,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798223557.364825,
@@ -178228,22 +178252,62 @@
         "reviewed_at": 1798223254,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyK4L-RehBCkMbeWol4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "123e093a8cb8223b5f5a3538ae20f3afbb78f5ae99d51e4cc8c290a9562afb0c",
+        "reviewed_at": 1798223579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxmdD2OvkZrk4D24oJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e4fb4afee03c84413703f390fd09e5839d86147495a51c443993a762b0fe33fa",
+        "reviewed_at": 1798223579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxw-ybJIKyqmDJF-nR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f5ac878f531259df4af8a88ab0fb854b54ef7bc07444594c0dbf129c5ee67f61",
+        "reviewed_at": 1798223579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyWHtSC89f3QS7iobh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c0466a05a95e73bce2f3b4b8ba62b90376486d603ae5ae6ee8e32bfce64676e7",
+        "reviewed_at": 1798223579,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugze8pOoppjR9_Ze3x94AaABAg.Aeqr1WeszQJAeqvrTZiBbb": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6a62535f832a79ddf388dc584d6e9a1e190a51c2656a7698ecc7fa9e23f9f8d0",
+        "reviewed_at": 1798223579,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 541,
+      "read": 549,
       "write": 1700,
       "moderation_write": 1000
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 5,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -178253,14 +178317,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 541,
+      "read_units": 549,
       "write_units": 1700,
       "moderation_write_units": 1000
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTUU5RVZUVk9lbU16VDBSVmVrNTZXWE5OVkdNMVRucFJORTVVYXpOT2VtTTBUbFJOTTA1cGQybFdWMlExWlVVME5WWldjRzFaTTA1MVkwVk9hVlJ0V214TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc05GUnFiRlpYYlZwcVl6STFkMUV5U2s5YWJWVjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5RVp6Uk9WRkUwVDFSSk0wNTZUWE5OVkdNMVRucEZORTlFWnpGT1JHYzFUV3BqTTAxNWQybFdWMlF6WWxaV2QxVXhXa3RWU0dONlRGZEdRbHBWYURWTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RGWllRbFJXYTNCUlpIcE5kRmxWUm14VFNHdDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -178390,7 +178454,7 @@
           },
           "2026-12-25": {
             "conversation.model_criticism_keep": 215,
-            "conversation.model_banter_keep": 195,
+            "conversation.model_banter_keep": 199,
             "conversation.model_delete": 53,
             "conversation.moderation_unconfirmed": 39,
             "conversation.review_unconfirmed": 38,
@@ -178403,7 +178467,7 @@
             "conversation.insufficient_reply_quality": 27,
             "conversation.model_uncertain_keep": 15,
             "nested.model_criticism_keep": 22,
-            "nested.model_banter_keep": 29,
+            "nested.model_banter_keep": 30,
             "conversation.review_performance_context": 11,
             "tactics.model_criticism_keep": 1,
             "conversation.ready": 13,
@@ -224782,7 +224846,7 @@
         "video_id": "MTkrde5uzYQ"
       },
       "footballi:1084805": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "cb0c6f3a7181cd6ee1d16f6b2f8ef3bf",
         "generation": 1,
@@ -224798,7 +224862,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084809": {
         "status": "waiting",
@@ -227070,7 +227136,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 55
+      "classified_attempts": 56
     },
     "weekly": {
       "since": "2026-12-21",
@@ -227080,8 +227146,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "invalid_classifications",
-      "scanned": 657,
+      "status": "ready",
+      "scanned": 658,
       "unclassified": 22,
       "ambiguous": 110,
       "ambiguous_examples": [
@@ -227201,7 +227267,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 55
+          "related": 56
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -227254,7 +227320,7 @@
           "related": 8
         }
       ],
-      "queued": 31,
+      "queued": 33,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -235254,6 +235320,19 @@
         "signature": "b12cd7fb76c1adf2a3696fa1c81bde643c390d8864bfbefa373ffdb9f1500810",
         "checked_day": "2026-12-25",
         "invalid_attempts": 1
+      },
+      "MTkrde5uzYQ": {
+        "title": "واکنش پیام نیازمند به احتمال بازگشت طارمی و نوراللهی به پرسپولیس",
+        "published_at": "2026-12-25T18:32:58Z",
+        "generation": 4,
+        "signature": "bf3a46cf42917fc6d34f4105ab879e22d0595c09883e7c900f64fc1e381c89b6",
+        "checked_day": "2026-12-25",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -235827,15 +235906,6 @@
     }
   },
   "instagram_cover_pending": {
-    "3t6NsAHbIIw": {
-      "source_id": "instagram:DhYUIoxttQp",
-      "url": "https://scontent-xxc1-1.cdninstagram.com/v/t51.71878-15/958340513_1877878953336794_8961154009512501432_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA4MzYxODU0NDI3NjUyMTI0NjIxMTU3NjEyNjQ4NzU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=V5MQbQKaQMUQ7kNvwGJkhKg&_nc_oc=AdrmOEgavd7V2FstI_dDLbv-2ktMur_V4aFjyaquw3vED9DgzQ6ClgfC1Mtzf0z8_JXbsgZhvqj7JS5v8N0Q1QSn&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=q_VuDhRB5lWD8h9ZaPApMQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQX5-ft09_etNKIHBDMe3E85pKB6uoh5SxN6e6WcvnxEbg&oe=6B347A85",
-      "sha256": "3d3a4027c0428f84ea372e9aeef5797008fcadf3caad30fbe85ffbbe40a80357",
-      "created_at": 1798221755.5577335,
-      "checks": 2,
-      "next_check": 1798224765.5651937,
-      "sending": true
-    },
     "MyS6p3hm1Ik": {
       "source_id": "instagram:DhYRoP9NlET",
       "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958164734_1840856787344475_6565252231452404982_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA3MjU5Njc3NzM1NzU4NzE5NDM2OTI1MzY5OTI4MzE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=Y2Q2-POZ_L8Q7kNvwF8e5Bh&_nc_oc=AdqIgd3IbkF9_RrrZ1VK3YV69WbT2zH9FiWeo_jKLmmboUS1eBVGRTo3NVbf7Lj-yKIo_jOy5n5eG7IH3EIKJun6&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=mNds0uAqHQc7vOiAOXDpDA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXC1jBnbCF-lBp3xEd4UkkUDvLvDn9ff5uvv-ivBy43Nw&oe=6B34767D",
