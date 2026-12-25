@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-24 → 2026-12-22
 - Tracked videos: 694
-- Queue size: 3
-- Uploads today: 29
+- Queue size: 8
+- Uploads today: 33
 
 ## This run at a glance
 
@@ -14,19 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 5 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 8 Telegram review cards.
-- Telegram review, 38 videos: Waiting for editorial approval.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 4 videos.
+- 10 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 27 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 666 videos: The file did not pass the video quality or format checks.
-- Telegram review, 342 videos: Declined during Telegram review.
+- Telegram review, 667 videos: The file did not pass the video quality or format checks.
+- Telegram review, 343 videos: Declined during Telegram review.
 
 ### Comments
-- Found 24 new comments; reviewed 24.
-- Sent 0 replies, removed 1 comments, and kept 23 without a reply.
-- 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 16 new comments; reviewed 8.
+- Sent 0 replies, removed 0 comments, and kept 8 without a reply.
+- 8 still in the queue; 8 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
@@ -41,7 +42,14 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 13; Shorts: 11; priority uploads: 5.
+- Regular long videos: 13; Shorts: 12; priority uploads: 6.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open IYUtrxr2zL8 in Studio](https://studio.youtube.com/video/IYUtrxr2zL8/editor)
+- [Open 3P1Z4S_9Ofw in Studio](https://studio.youtube.com/video/3P1Z4S_9Ofw/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 3
@@ -53,11 +61,12 @@
 - Candidates with an Analytics adjustment: 0
 - main: 251 mature samples, preferred Tehran times: 17:00
 - short: 185 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 21:26 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-25
-- Public uploads indexed: 644 | Awaiting classification: 13 | Reviewed against archive decisions: 141 | Ambiguous: 110 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 27
+- Public uploads indexed: 646 | Awaiting classification: 14 | Reviewed against archive decisions: 141 | Ambiguous: 110 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 29
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 1 archive, 17 new
 - Archive demand check: deferred (HttpError)
@@ -65,7 +74,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 55 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 13 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 9 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 10 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 11 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 9 related videos
