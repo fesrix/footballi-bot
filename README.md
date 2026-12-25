@@ -73,8 +73,15 @@ providers or deterministic source choices keep the upload path moving.
 The regular queue keeps its 105-second per-source download limit. A retry for
 an already-approved Footballi website video can move to a separate stage when
 the CDN confirms a size of at least 48 MiB using a strong ETag. The stage runs
-after the ordinary queue, comments, playlists, and digest. It checks up to three
-eligible sources and transfers at most one per workflow run.
+after the ordinary queue, comments, playlists, and digest. When the optional
+owner-enabled Dropbox Basic handoff is available, approved exact files are
+checked for cache hits before any late-stage origin transfer. Up to three
+cached files can be verified and published in one run; at most six eligible
+cache lookups and one fallback origin transfer are attempted. A cache miss or
+unavailable storage does not prevent normal retry. The original source,
+approval, rate-limit and quota checks still apply. If no approved origin is
+ready, the worker can review up to three due official website files within
+the same 28-minute transfer budget.
 
 Transfers accept 48 MiB through 1 GiB, reserve 256 MiB of free disk beyond the
 file size, and allow up to 48 requests in 28 minutes. An interrupted response
@@ -83,9 +90,13 @@ changed validator, unexpected range, or encoding aborts the transfer.
 Publishing then uses the normal queue to check the approval hash, audio,
 dimensions, duration, duplicates, publication timing, and quota.
 
-Transfer files live only in the current runner's temporary directory. A fresh
-runner starts at byte zero. No transfer files or raw approval state are saved
-as GitHub Actions artifacts or cache entries. The existing Git state save and
+Partial transfers live only in the current runner's temporary directory; a fresh
+runner starts a new source transfer at byte zero. Complete approved-review
+handoff files may be temporarily encrypted in the dedicated owner-enabled
+Dropbox Basic App Folder (1 GB aggregate cap, 500 MB free-space reserve, 24-hour
+reuse TTL, up to three operations within 48 requests and 90 seconds per worker).
+No transfer files or raw approval state are saved as GitHub Actions artifacts or
+cache entries. The existing Git state save and
 Telegram checkpoint are still used for bot state. A run that reaches the late
 stage may occupy the serialized workflow for longer than one half-hour slot,
 so a later scheduled run can wait even though the current run's ordinary
