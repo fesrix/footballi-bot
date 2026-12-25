@@ -66,6 +66,7 @@ import media_utils
 import instagram_cover
 import instagram_audio
 import new_upload_playlists
+from dynamic_playlists import CHANNEL_ID as QUOTA_PROBE_CHANNEL_ID
 import packaging_pilot
 import scrapers
 import originals_policy as originals
@@ -1749,7 +1750,6 @@ def platform_upload_block(state, quota_key):
 
 QUOTA_PROBE_INTERVAL = 2 * 3600
 QUOTA_PROBE_MANUAL_INTERVAL = 5 * 60
-QUOTA_PROBE_CHANNEL_ID = "UCPGCQK4sFYpENnqfP_ssCtoQ"
 
 
 def note_quota_exhausted(state, quota_key, origin):
@@ -1778,10 +1778,10 @@ def probe_youtube_quota(state, quota_key, *, force=False, now=None):
     save_state(state)
     try:
         youtube = get_youtube_client()
-        rows = youtube.channels().list(part="id", mine=True, maxResults=1).execute(num_retries=0).get("items", [])
+        rows = youtube.channels().list(part="id", mine=True).execute(num_retries=0).get("items", [])
         if len(rows) != 1 or rows[0].get("id") != QUOTA_PROBE_CHANNEL_ID:
             status["status"] = "owner_channel_unverified"
-            print("[QUOTA-PROBE] Owner channel could not be verified; no pause cleared.")
+            print(f"[QUOTA-PROBE] Owner channel could not be verified (returned {len(rows)} channels); no pause cleared.")
             return None, True
         origin = state.get("quota_exhausted_origin") or {}
         if blocked and origin.get("date") == quota_key and origin.get("kind") == "video_insert":

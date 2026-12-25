@@ -29,6 +29,11 @@ class YoutubeOAuthRecoveryTests(unittest.TestCase):
         propose.assert_called_once()
         prepare.assert_not_called()
 
+    def test_quota_probe_uses_the_same_channel_as_the_existing_playlist_owner_guard(self):
+        import dynamic_playlists
+        self.assertEqual(uploader.QUOTA_PROBE_CHANNEL_ID, dynamic_playlists.CHANNEL_ID)
+        self.assertEqual(uploader.QUOTA_PROBE_CHANNEL_ID, "UCPGCQK4sFYpENqfP_ssCtoQ")
+
     def test_quota_probe_is_bounded_and_recovers_read_pause(self):
         day = uploader.get_quota_reset_key()
         state = {"quota_exhausted_date": day, "upload_limit_cooldown_until": 9999999999}
@@ -37,7 +42,7 @@ class YoutubeOAuthRecoveryTests(unittest.TestCase):
         check = youtube.channels.return_value.list.return_value.execute
         error = uploader.HttpError(SimpleNamespace(status=403, reason="Forbidden"),
             b'{"error":{"message":"Quota exhausted","errors":[{"reason":"quotaExceeded"}]}}')
-        check.side_effect = [error, {"items":[{"id":uploader.QUOTA_PROBE_CHANNEL_ID}]}]
+        check.side_effect = [error, {"items":[{"id":"UCPGCQK4sFYpENqfP_ssCtoQ"}]}]
         with patch.object(uploader,"save_state"), patch.object(uploader,"get_youtube_client",return_value=youtube) as connect, \
              patch.dict("os.environ",{"FOOTBALLI_TELEGRAM_PREVIEW_ONLY":"false"}):
             self.assertEqual(uploader.probe_youtube_quota(state,day,now=now),(None,True))
@@ -61,7 +66,7 @@ class YoutubeOAuthRecoveryTests(unittest.TestCase):
             state = {"quota_exhausted_date":day}
             uploader.note_quota_exhausted(state,day,"video_insert")
             uploader.note_quota_exhausted(state,day,"data_read")
-            check.return_value = {"items":[{"id":uploader.QUOTA_PROBE_CHANNEL_ID}]}
+            check.return_value = {"items":[{"id":"UCPGCQK4sFYpENqfP_ssCtoQ"}]}
             self.assertEqual(uploader.probe_youtube_quota(state,day,now=100000),(None,True))
             self.assertEqual(state["quota_exhausted_date"],day)
             self.assertEqual(state["youtube_quota_probe"]["status"],"reads_available_upload_unverified")
@@ -96,7 +101,7 @@ class YoutubeOAuthRecoveryTests(unittest.TestCase):
             state["quota_exhausted_date"] = uploader.get_quota_reset_key()
             uploader.save_state(state)
             youtube = Mock()
-            youtube.channels.return_value.list.return_value.execute.return_value = {"items":[{"id":uploader.QUOTA_PROBE_CHANNEL_ID}]}
+            youtube.channels.return_value.list.return_value.execute.return_value = {"items":[{"id":"UCPGCQK4sFYpENqfP_ssCtoQ"}]}
             with patch.object(uploader,"get_youtube_client",return_value=youtube) as connect:
                 uploader.main()
                 saved = uploader.load_state()
