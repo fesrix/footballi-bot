@@ -209541,7 +209541,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606918,
+    "offset": 141606919,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -226412,23 +226412,29 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1084895": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "f59c9d49fb537007176c17a13f9fee13",
         "generation": 1,
         "sha256": "f83645a5bd20c31dcbe4067e6f4aed123736541fad120b4fa2c0d5129c937f1b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nتبریک کریسمس بازیکنان لیورپول\nhttps://footballi.net/video/1084895/%D8%AA%D8%A8%D8%B1%DB%8C%DA%A9-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D9%84%DB%8C%D9%88%D8%B1%D9%BE%D9%88%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798239880.0\nشورت | 135 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 3918
+        "message_id": 3918,
+        "decided_at": "2026-12-25T23:31:02.758493+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798239805.7734928,
+    "updated_at": 1798241462.7585294,
     "keyboard_codes": [
       "F59C9D49FB53"
     ],
-    "receipts": {},
+    "receipts": {
+      "3920": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
