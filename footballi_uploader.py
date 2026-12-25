@@ -1629,7 +1629,10 @@ def download_candidate(top, path, state, deadline, *, max_seconds=105, exact_exc
                 top.pop("instagram_audio_muxed", None)
             return url
         if allow_slow_review and url == exact_source_retry_url(top):
-            failure_options["review_size_range"] = (128 * large_media.MIB, large_media.MAX_BYTES)
+            # Speed, not file size, determines whether a review is slow.
+            # The long worker still enforces the exact-source and 1 GiB limits.
+            failure_options["review_size_range"] = (3_001, large_media.MAX_BYTES)
+            failure_options["max_bytes"] = large_media.MAX_BYTES
         if media_utils.download_file(url, path, referer=source_url, max_seconds=min(max_seconds, remaining),
                                      **failure_options):
             if was_muxed and media_utils.inspect_audio_file(path)[0]:
@@ -3060,7 +3063,16 @@ def long_review_order(item, now):
 
 
 def process_long_review(state, transfer_deadline, handoff=None):
-    """Spend the otherwise idle transfer slot on at most one due, unapproved source."""
+    """Use one shared transfer budget for up to three due review files."""
+    for _ in range(3):
+        if transfer_deadline - time.monotonic() < 150:
+            break
+        if not process_one_long_review(state, transfer_deadline, handoff):
+            break
+
+
+def process_one_long_review(state, transfer_deadline, handoff=None):
+    """Attempt one eligible exact source; stop on throttling or no due work."""
     if not originals.originals_only() or telegram.preview_only():
         return
     reviewer = telegram.TelegramReview.from_env()
@@ -3095,7 +3107,7 @@ def process_long_review(state, transfer_deadline, handoff=None):
     if reason:
         retain_media_retry(item, state, reason)
         telegram.checkpoint(state, save_state)
-        return
+        return True
     with tempfile.TemporaryDirectory(prefix="footballi-review-", dir=os.getenv("RUNNER_TEMP")) as directory:
         try:
             representation = large_media.probe(url, source, review=True)
@@ -3106,7 +3118,7 @@ def process_long_review(state, transfer_deadline, handoff=None):
         except large_media.SourceUnavailable:
             retain_media_retry(item, state, "review_source_unreachable")
             telegram.checkpoint(state, save_state)
-            return
+            return True
         if representation and representation.size < large_media.MIN_BYTES:
             representation = None
         print(f"[LONG-REVIEW] {key} starting {'ranges' if representation else 'full transfer'}")
@@ -3126,6 +3138,8 @@ def process_long_review(state, transfer_deadline, handoff=None):
             if (handoff and result == "complete" and not item.get("is_short")
                     and not item.get("verified_is_short") and exact_source_retry_url(item)):
                 handoff.stage(key, telegram.review_state(state)["items"][key], os.path.join(directory, "review.mp4"))
+        # Retry-After may apply to an entire source host, not only this item.
+        return result != "rate_limited"
 
 
 def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trusted_only=False, prefetched_review=None):
@@ -3134,7 +3148,6 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
     trusted_staged = 0
     extended_used = False
     reel_refresh_used = False
-    slow_deferred = False
     def review_order(item):
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
         record = items.get(telegram.source_id(item), {})
@@ -3243,7 +3256,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                         episode = ""  # Fresh bytes always need the owner's review.
                         candidate["instagram_private_review_required"] = True
                         candidate["alternate_mp4_url"] = ""
-            elif (not slow_deferred and not record and not episode and not trusted_only
+            elif (not record and not episode and not trusted_only
                   and not telegram.preview_only() and originals.originals_only()
                   and os.getenv("FOOTBALLI_LARGE_MEDIA_STAGE") == "true"
                   and not safe_int(candidate.get("download_failures"))
@@ -3253,8 +3266,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 except media_utils.SlowReviewTransfer:
                     candidate["slow_review_transfer"] = True
                     candidate["next_media_attempt"] = time.time()  # Join behind older due transfers.
-                    slow_deferred = True
-                    print(f"[LONG-REVIEW] {key} slow large transfer deferred; continuing ordinary review.")
+                    print(f"[LONG-REVIEW] {key} slow source transfer deferred; continuing ordinary review.")
                     save_state(state)
                     continue
             else:
