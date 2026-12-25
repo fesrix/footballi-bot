@@ -303,3 +303,44 @@ def ai_free_copyright_audit(title: str, desc: str = "", source_type: str = "WEB"
 
 def ai_rank_and_filter_candidates(candidates: list) -> list:
     return candidates or []
+
+
+def author_full_reel_title(caption):
+    """At most two economical requests, no retry chain, exact evidence + review."""
+    if not source_packaging.full_reel_caption_eligible(caption):
+        return ""
+    from editorial_prompts import REEL_FULL_DRAFT, REEL_FULL_VERIFY
+    gemini = os.environ.get("GEMINI_API_KEY", "").strip()
+    arvan = os.environ.get("ARVAN_API_KEY", "").strip()
+
+    def call(prompt, payload):
+        try:
+            if gemini:
+                url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent"
+                response = requests.post(url, headers={"x-goog-api-key": gemini}, json={
+                    "systemInstruction": {"parts": [{"text": prompt}]},
+                    "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
+                    "generationConfig": {"temperature": 0.1, "maxOutputTokens": 512,
+                                         "responseMimeType": "application/json"},
+                }, timeout=8)
+                raw = response.json()["candidates"][0]["content"]["parts"][0]["text"] if response.status_code == 200 else ""
+            elif arvan:
+                response = requests.post(f"{ARVAN_BASE_URL}/chat/completions",
+                    headers={"Authorization": f"Bearer {arvan}", "Content-Type": "application/json"},
+                    json={"model": ARVAN_FALLBACK_MODELS[0], "messages": [
+                        {"role": "system", "content": prompt},
+                        {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
+                        "temperature": 0.1, "max_completion_tokens": 512},
+                    allow_redirects=False, timeout=8)
+                raw = response.json()["choices"][0]["message"]["content"] if response.status_code == 200 else ""
+            else:
+                return None
+            return json.loads(raw)
+        except Exception:
+            return None
+
+    offer = source_packaging.check_full_reel_draft(call(REEL_FULL_DRAFT, {"official_caption": caption}), caption)
+    if not offer:
+        return ""
+    review = call(REEL_FULL_VERIFY, {"official_caption": caption, **offer})
+    return offer["title"] if isinstance(review, dict) and review.get("supported") is True else ""
