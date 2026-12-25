@@ -550,7 +550,7 @@ def full_reel_attempt_key(candidate, card, *, held):
     caption = verified_reel_caption(candidate, card, held=held)
     if not source_packaging.full_reel_caption_eligible(caption):
         return ""
-    key = hashlib.sha256(("full-caption-v1:" + card["sha256"] + ":" + caption).encode("utf-8")).hexdigest()
+    key = hashlib.sha256(("full-caption-v2:" + card["sha256"] + ":" + caption).encode("utf-8")).hexdigest()
     return key if candidate.get("full_reel_attempt_key") != key else ""
 
 
