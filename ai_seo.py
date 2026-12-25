@@ -306,16 +306,22 @@ def ai_rank_and_filter_candidates(candidates: list) -> list:
 
 
 def author_full_reel_title(caption):
-    """At most two economical requests, no retry chain, exact evidence + review."""
+    """Use at most three economical calls; alternate only after a failed stage."""
     if not source_packaging.full_reel_caption_eligible(caption):
         return ""
     from editorial_prompts import REEL_FULL_DRAFT, REEL_FULL_VERIFY
     gemini = os.environ.get("GEMINI_API_KEY", "").strip()
     arvan = os.environ.get("ARVAN_API_KEY", "").strip()
+    providers = (["Gemini"] if gemini else []) + (["Arvan"] if arvan else [])
+    remaining = 3
 
-    def call(prompt, payload):
+    def call(provider, stage, prompt, payload):
+        nonlocal remaining
+        if remaining <= 0:
+            return None
+        remaining -= 1
         try:
-            if gemini:
+            if provider == "Gemini":
                 url = f"{PROTO}generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent"
                 response = requests.post(url, headers={"x-goog-api-key": gemini}, json={
                     "systemInstruction": {"parts": [{"text": prompt}]},
@@ -323,8 +329,7 @@ def author_full_reel_title(caption):
                     "generationConfig": {"temperature": 0.1, "maxOutputTokens": 512,
                                          "responseMimeType": "application/json"},
                 }, timeout=8)
-                raw = response.json()["candidates"][0]["content"]["parts"][0]["text"] if response.status_code == 200 else ""
-            elif arvan:
+            else:
                 response = requests.post(f"{ARVAN_BASE_URL}/chat/completions",
                     headers={"Authorization": f"Bearer {arvan}", "Content-Type": "application/json"},
                     json={"model": ARVAN_FALLBACK_MODELS[0], "messages": [
@@ -332,15 +337,36 @@ def author_full_reel_title(caption):
                         {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}],
                         "temperature": 0.1, "max_completion_tokens": 512},
                     allow_redirects=False, timeout=8)
-                raw = response.json()["choices"][0]["message"]["content"] if response.status_code == 200 else ""
-            else:
+            if response.status_code != 200:
+                print(f"[REEL-TITLE-AI] {stage} {provider}: HTTP {response.status_code}")
                 return None
-            return json.loads(raw)
-        except Exception:
+            data = response.json()
+            raw = (data["candidates"][0]["content"]["parts"][0]["text"] if provider == "Gemini"
+                   else data["choices"][0]["message"]["content"])
+            result = json.loads(raw)
+            if not isinstance(result, dict):
+                print(f"[REEL-TITLE-AI] {stage} {provider}: invalid JSON object")
+                return None
+            return result
+        except Exception as exc:
+            print(f"[REEL-TITLE-AI] {stage} {provider}: {type(exc).__name__}")
             return None
 
-    offer = source_packaging.check_full_reel_draft(call(REEL_FULL_DRAFT, {"official_caption": caption}), caption)
-    if not offer:
+    for provider in providers:
+        offer = source_packaging.check_full_reel_draft(
+            call(provider, "draft", REEL_FULL_DRAFT, {"official_caption": caption}), caption)
+        if not offer:
+            print(f"[REEL-TITLE-AI] draft {provider}: no supported headline")
+            continue
+        # A verifier's explicit rejection is authoritative; only invalid or absent
+        # decisions may use the remaining call on the alternate provider.
+        for verifier in [provider] + [other for other in providers if other != provider]:
+            if not remaining:
+                break
+            review = call(verifier, "verify", REEL_FULL_VERIFY, {"official_caption": caption, **offer})
+            if isinstance(review, dict) and isinstance(review.get("supported"), bool):
+                print(f"[REEL-TITLE-AI] verify {verifier}: {'supported' if review['supported'] else 'rejected'}")
+                return offer["title"] if review["supported"] else ""
+            print(f"[REEL-TITLE-AI] verify {verifier}: unavailable or invalid decision")
         return ""
-    review = call(REEL_FULL_VERIFY, {"official_caption": caption, **offer})
-    return offer["title"] if isinstance(review, dict) and review.get("supported") is True else ""
+    return ""
