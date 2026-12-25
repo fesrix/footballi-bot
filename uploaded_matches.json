@@ -1861,7 +1861,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 621,
+      "attempt_count": 622,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1932,7 +1932,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 496,
+      "attempt_count": 497,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1987,7 +1987,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 245,
+      "attempt_count": 246,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2054,16 +2054,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798220598.2658844,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 26.433,
       "full_reel_attempt_key": "bb21f7585fccc207c71b20856f307f77a0710ceb4975eefc7a64c78c1dd44885",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-25T17:19:14+00:00",
+        "duration_seconds": 26.433,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 0,
@@ -2110,7 +2123,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798220598.2660706,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2160,7 +2173,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798220598.266221,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2215,7 +2228,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798220598.2663674,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2270,7 +2283,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798218485.2423503,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_review_media_refresh_attempted": true,
@@ -125721,7 +125734,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T21:29:49.428484+03:30",
+    "finished_at": "2026-12-25T18:02:05.434900+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -125742,24 +125755,6 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 343,
-        "editorial_approval_missing": 24,
-        "quality_or_format_rejected": 670,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 8,
-    "daily_uploads": {
-      "main": 15,
-      "short": 12,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1798221200.485454,
@@ -177952,40 +177947,40 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "7d80cbed5a14f96d",
+        "fixture_id": "bca0fde56abc839e",
         "home_team": "نساجی مازندران",
         "away_team": "صنعت نفت آبادان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T21:29:10.517784+03:30",
+        "kickoff_at": "2026-12-25T21:31:44.191037+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T21:29:10.517784+03:30",
+        "fetched_at": "2026-12-25T21:31:44.191037+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "4ebb46c9808eb482",
+        "fixture_id": "981f23a580366035",
         "home_team": "پرسپولیس",
         "away_team": "چادرملو اردکان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T21:29:10.517784+03:30",
+        "kickoff_at": "2026-12-25T21:31:44.191037+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T21:29:10.517784+03:30",
+        "fetched_at": "2026-12-25T21:31:44.191037+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "4a8c3e8e7a607234",
+        "fixture_id": "b07f4820fb240e18",
         "home_team": "فولاد خوزستان",
         "away_team": "گل گهر سیرجان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T21:29:10.517784+03:30",
+        "kickoff_at": "2026-12-25T21:31:44.191037+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T21:29:10.517784+03:30",
+        "fetched_at": "2026-12-25T21:31:44.191037+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-25T21:29:10.517784+03:30",
+    "fetched_at": "2026-12-25T21:31:44.191037+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -224050,7 +224045,7 @@
         "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "instagram:DhYTCKhN_wL": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "4047176ab1b809e9ab181430ddf63fa2",
         "generation": 1,
@@ -224066,14 +224061,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "کنعانی‌زادگان: از نیم‌فصل دوم در خدمت تیم خواهم بود",
           "sha256": "a112a99f04e16fe887039bfe2a13679cac33f2855caab31aa9f200e86d9dff36",
           "button_id": "4047176ab1b809e9ab181430ddf63fa2"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:DhYSCWxtQug": {
         "status": "approved",
@@ -224192,13 +224188,7 @@
     },
     "updated_at": 1798221696.6405404,
     "keyboard_codes": [],
-    "receipts": {
-      "3794": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "3795": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "3796": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "3797": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "3798": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
