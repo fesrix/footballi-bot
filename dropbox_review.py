@@ -113,7 +113,7 @@ class BasicReview:
         self.session = session or requests.Session()
         self.token = None
         self.remaining, self.seconds = 48, 90
-        self.attempted = False
+        self.transfers = 0
         self.retry_after = 0
         self.on_throttle = on_throttle
 
@@ -221,7 +221,7 @@ class BasicReview:
 
     @optional
     def stage(self, source, card, path):
-        if (self.attempted or not re.fullmatch("footballi:[0-9]+", source)
+        if (self.transfers >= 3 or not re.fullmatch("footballi:[0-9]+", source)
                 or card.get("preview") is not False or card["status"] != "waiting" or not card.get("message_id")):
             return False
         return self._store(self.label(source, card), card["sha256"], path)
@@ -231,12 +231,12 @@ class BasicReview:
         total = size + 28
         if not large_media.MIN_BYTES <= size or total > CAP:
             return False
-        self.attempted = True
         rows, free = self.inventory()
         if (free - total < RESERVE or total + sum(r["size"] for r in rows) > CAP
                 or any(r["name"].startswith("fb1-" + label) for r in rows)
                 or shutil.disk_usage(Path(path).parent).free < total + large_media.DISK_RESERVE):
             return False
+        self.transfers += 1
         nonce, created = os.urandom(12), int(time.time())
         enc = self.cipher(label, created, size, nonce, True)
         digest = hashlib.sha256()
@@ -266,7 +266,7 @@ class BasicReview:
 
     @optional
     def restore(self, source, card, target):
-        if (self.attempted or not source.startswith("footballi:") or card.get("status") != "approved"
+        if (self.transfers >= 3 or not source.startswith("footballi:") or card.get("status") != "approved"
                 or not telegram.owner_approval(source, card)):
             return False
         return self._read(self.label(source, card), card["sha256"], target)
@@ -281,7 +281,7 @@ class BasicReview:
         if (not 0 <= time.time()-created < TTL or not large_media.MIN_BYTES <= size or row["size"] > CAP
                 or shutil.disk_usage(Path(target).parent).free < 2*row["size"] + large_media.DISK_RESERVE):
             return False
-        self.attempted = True
+        self.transfers += 1
         with tempfile.TemporaryDirectory(dir=Path(target).parent) as tmp:
             pending = Path(tmp)/"pending"
             with tempfile.TemporaryFile(dir=tmp) as src, pending.open("xb") as out:
