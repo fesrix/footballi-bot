@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-24 → 2026-12-22
 - Tracked videos: 713
 - Queue size: 9
-- Uploads today: 48
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -14,13 +14,13 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
+- Found 4 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 9 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 678 videos: The file did not pass the video quality or format checks.
+- Telegram review, 681 videos: The file did not pass the video quality or format checks.
 - Telegram review, 346 videos: Declined during Telegram review.
 
 ### Comments
@@ -42,7 +42,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 23; Shorts: 18; priority uploads: 7.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 3
