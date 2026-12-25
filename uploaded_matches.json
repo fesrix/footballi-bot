@@ -1795,7 +1795,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 583,
+      "attempt_count": 584,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1866,7 +1866,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 458,
+      "attempt_count": 459,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1921,7 +1921,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 207,
+      "attempt_count": 208,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1987,12 +1987,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798147963.022104,
-      "attempt_count": 23,
+      "attempt_count": 24,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": true,
+      "duration_seconds": 24.567,
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-24T20:53:41+00:00",
+        "duration_seconds": 24.567,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084643,
@@ -2017,7 +2033,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798169517.6976643,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2047,7 +2063,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798169518.9493163,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2100,7 +2116,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.383646,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2150,7 +2166,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.3838577,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2202,7 +2218,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.3840861,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2254,7 +2270,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.3842747,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2305,7 +2321,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.384453,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2351,7 +2367,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.3845909,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -123872,7 +123888,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T11:02:27.377728+03:30",
+    "finished_at": "2026-12-25T08:01:50.682665+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -123891,26 +123907,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "7edc3e3a3b92c16d",
-      "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 340,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 650,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 12,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      "revision": "6ec6cfd73f123e23",
+      "changes": [
+        "main",
+        "short"
+      ]
     }
   },
   "last_short_upload_timestamp": 1798139384.835947,
@@ -170242,7 +170243,7 @@
         "kickoff_at": "2026-12-25T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T11:01:25.941887+03:30",
+        "fetched_at": "2026-12-25T11:31:25.244403+03:30",
         "parser_version": 1
       },
       {
@@ -170253,7 +170254,7 @@
         "kickoff_at": "2026-12-25T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T11:01:25.941887+03:30",
+        "fetched_at": "2026-12-25T11:31:25.244403+03:30",
         "parser_version": 1
       },
       {
@@ -170264,11 +170265,11 @@
         "kickoff_at": "2026-12-25T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T11:01:25.941887+03:30",
+        "fetched_at": "2026-12-25T11:31:25.244403+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-25T11:01:25.941887+03:30",
+    "fetched_at": "2026-12-25T11:31:25.244403+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -170299,7 +170300,7 @@
       "discovery_timestamp": 1798183911.7461143,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1084644,
@@ -214451,7 +214452,7 @@
         "result": "رد شد."
       },
       "instagram:DhWGxwDTM56": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "632c9011afaa91c32106a573390e4ea3",
         "generation": 1,
@@ -214467,7 +214468,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhWVmu3thcQ": {
         "status": "approved",
@@ -214639,9 +214642,7 @@
     "keyboard_codes": [
       "60AF2E97A96C"
     ],
-    "receipts": {
-      "3641": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -216832,7 +216833,8 @@
     "footballi:1084641": "excluded_content",
     "footballi:1084676": "excluded_content",
     "footballi:1084677": "excluded_content",
-    "footballi:1084678": "excluded_content"
+    "footballi:1084678": "excluded_content",
+    "footballi:1084684": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
