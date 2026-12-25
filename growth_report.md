@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-24 → 2026-12-22
 - Tracked videos: 681
-- Queue size: 3
-- Uploads today: 15
+- Queue size: 4
+- Uploads today: 17
 
 ## This run at a glance
 
@@ -14,18 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 25 videos: Waiting for editorial approval.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
+- 5 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 24 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 656 videos: The file did not pass the video quality or format checks.
 - Telegram review, 342 videos: Declined during Telegram review.
+- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Found 8 new comments; reviewed 8.
+- Sent 0 replies, removed 1 comments, and kept 7 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +43,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 3; Shorts: 9; priority uploads: 3.
+- Regular long videos: 3; Shorts: 10; priority uploads: 3.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open 0P-tY0gZ3bA in Studio](https://studio.youtube.com/video/0P-tY0gZ3bA/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 3
@@ -53,6 +61,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 251 mature samples, preferred Tehran times: 17:00
 - short: 185 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 19:23 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-25
