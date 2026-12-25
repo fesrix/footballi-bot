@@ -2,7 +2,7 @@
 
 - Analytics window: 2026-09-24 → 2026-12-22
 - Tracked videos: 713
-- Queue size: 15
+- Queue size: 16
 - Uploads today: 0
 
 ## This run at a glance
@@ -17,8 +17,8 @@
 - Found 0 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 15 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 682 videos: The file did not pass the video quality or format checks.
 - Telegram review, 346 videos: Declined during Telegram review.
