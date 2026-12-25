@@ -2019,12 +2019,27 @@
       "discovery_timestamp": 1798216601.0432894,
       "attempt_count": 6,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798219071.9738674
+      "verified_is_short": false,
+      "duration_seconds": 241.308,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T16:24:41+00:00",
+        "duration_seconds": 241.308,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084832,
@@ -125046,7 +125061,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش عمران زاده به شعار هواداران پرسپولیس",
       "priority_summary": false,
@@ -125075,7 +125090,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T17:23:49.323908+00:00",
+    "finished_at": "2026-12-25T20:55:01.616103+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -125112,6 +125127,14 @@
         "quality_or_format_rejected": 665,
         "missing_audio": 7
       }
+    },
+    "queue_size": 7,
+    "daily_uploads": {
+      "main": 10,
+      "short": 11,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1798219066.795774,
@@ -176353,39 +176376,136 @@
         "reply_id": "UgwmxBmMn5bOXetE9GV4AaABAg.AeqnKIshQdKAeqntvGC8YD",
         "video": "AigsJOxF8rM",
         "reply_basis": "conversation"
+      },
+      "Ugw-_OwYswx8BMzloCJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "23f2ccfb35978c373c28b41cae9f5ff012d05e658d482864fdf30e0fea282d8c",
+        "reviewed_at": 1798219507,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwOZqAft6wM3goQ9OZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "48512cdcf82159597e0612262a9823671641e754e671c51144af9ac74dd1923c",
+        "reviewed_at": 1798219507,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzJgBAbiu00-HqrTqN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b6922eb40b330b41ccdcc51707396fade9103ce2c7c047357901cdceabf1ae68",
+        "reviewed_at": 1798219508,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxr2q_uXW7miaO3TFZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a22769916b479f3e9ebbf4e43d96a9e311a15ac9de4fce79f3125f75ce6e17a7",
+        "reviewed_at": 1798219508,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyFkyxDcEh8qfK-WdJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "ca98c8e2399a2e51bbd9453ffe0429cdaffaed28a6c30485cd2d202ad8d64741",
+        "reviewed_at": 1798219508,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "Ugxk77orUOOHp_zzlGV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ddae15a323d464668b024ea13d35d3d988e07b6b9d5a0954c556f0184fd0e6c7",
+        "reviewed_at": 1798219509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwA8k5GtoB5txUxzn54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "72c806bf2799841688ecb4151a1542d5f63d3e3e82721627091b58ea6409589b",
+        "reviewed_at": 1798219509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwX6SseMizpaNnhvM14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3ff2b94d07901d893739c0fff1c52ddd44a91d41431801c9e4069b396a7433d1",
+        "reviewed_at": 1798219509,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwuifuExJ_7VlbLa_J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ac0342a069520c7a959d7537d741a278f58b09ea40a38071981c408604f77c29",
+        "reviewed_at": 1798219511,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzcQDIY8jorte3uz2Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "b146d3c17786596a66fe02e4e2dde3a5a62cc3c27e963734200118ac73e6c884",
+        "reviewed_at": 1798219511,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwuzn52XCkEd2rRmrF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5498e3772e0ea9b9a9cdf05fac450cbfc594f575a36109fb7c35c5a42525b792",
+        "reviewed_at": 1798219512,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzpUlecDUFCtz9zcvl4AaABAg.Aeq-4RtzrzQAeqoUIgRHA0": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "bceeee51c5f7cf0bb436c7ea51975770c68dd936f5c43689fa49badf68d7dc4f",
+        "reviewed_at": 1798219512,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 442,
+      "read": 451,
       "write": 1450,
       "moderation_write": 850
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 12,
+      "reviewed": 12,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
-      "replied": 1,
+      "reviewed_no_reply": 12,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 442,
+      "read_units": 451,
       "write_units": 1450,
       "moderation_write_units": 850
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTTA5VVdURlBWR016VFhwTmQwOUVUWE5OVkdNMVRsUmpOVTVxVlRWT2VtTjZUWHBCTkUxNWQybFdWMlEwVFVkT2FXSkhWa0poYmtvd1pXdEtOVlI2VVhSUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pObmQxa3lTbk5hVlVaeFkyNVNObEZ1YkZCT1F6RkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -176514,18 +176634,18 @@
             "result.model_delete": 1
           },
           "2026-12-25": {
-            "conversation.model_criticism_keep": 196,
-            "conversation.model_banter_keep": 156,
-            "conversation.model_delete": 47,
-            "conversation.moderation_unconfirmed": 35,
-            "conversation.review_unconfirmed": 34,
+            "conversation.model_criticism_keep": 200,
+            "conversation.model_banter_keep": 158,
+            "conversation.model_delete": 48,
+            "conversation.moderation_unconfirmed": 36,
+            "conversation.review_unconfirmed": 35,
             "conversation.invalid_or_missing": 16,
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
-            "conversation.model_no_reply_needed": 111,
-            "conversation.model_reply": 36,
+            "conversation.model_no_reply_needed": 114,
+            "conversation.model_reply": 37,
             "conversation.draft_anchor_mismatch": 16,
-            "conversation.insufficient_reply_quality": 24,
+            "conversation.insufficient_reply_quality": 25,
             "conversation.model_uncertain_keep": 14,
             "nested.model_criticism_keep": 18,
             "nested.model_banter_keep": 23,
@@ -176550,8 +176670,8 @@
             "result.model_reply": 3,
             "result.no_matching_evidence": 3,
             "conversation.draft_fact": 1,
-            "nested.model_uncertain_keep": 3,
-            "conversation.draft_risk": 1,
+            "nested.model_uncertain_keep": 4,
+            "conversation.draft_risk": 2,
             "result.model_no_reply_needed": 1,
             "nested.model_reply": 2,
             "nested.thread_reply_not_addressable": 2
@@ -222592,7 +222712,7 @@
         "video_id": "ECeEgvOH4RU"
       },
       "footballi:1084819": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "f95b33819cbde3e1496c59701b0017a0",
         "generation": 1,
@@ -222608,7 +222728,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084829": {
         "status": "published",
@@ -224971,7 +225093,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 36
+      "classified_attempts": 38
     },
     "weekly": {
       "since": "2026-12-21",
@@ -224982,8 +225104,8 @@
       "mode": "auto",
       "date": "2026-12-25",
       "status": "invalid_classifications",
-      "scanned": 638,
-      "unclassified": 10,
+      "scanned": 640,
+      "unclassified": 11,
       "ambiguous": 110,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -232978,6 +233100,25 @@
         "signature": "98e87959cff05a400ac3ad00748eddecdeb9f24a2aa8ca7a657dd9eaba696a25",
         "checked_day": "2026-12-25",
         "invalid_attempts": 1
+      },
+      "ak-_TxsogAs": {
+        "title": "واکنش عمران زاده به شعار هواداران پرسپولیس",
+        "published_at": "2026-12-25T17:24:21Z",
+        "generation": 4,
+        "signature": "fa32c70957a75b3151f046d2d6d494f5f57667306be4da2758c08492908b4b78",
+        "checked_day": "2026-12-25",
+        "invalid_attempts": 1
+      },
+      "rjwcFYhjbEc": {
+        "title": "خلیلی: تارتار بزودی لیست بازیکنان مورد نیاز را به مدیریت خواهد داد",
+        "published_at": "2026-12-25T17:22:55Z",
+        "generation": 4,
+        "signature": "58d3f3e3e7ed8d877318ceb7a08850837c1d9d9a0d9f7dafc09478aadfe053b8",
+        "checked_day": "2026-12-25",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -233550,17 +233691,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "ak-_TxsogAs": {
-      "source_id": "instagram:DhYQV06tlzM",
-      "url": "https://scontent-phx1-1.cdninstagram.com/v/t51.71878-15/961934196_1179634185054193_8628611075507139535_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDA2NjkzMjc0NzI5NTk0ODIyMzAzOTY5Mjc1NzQxMjU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=UK8TbGJpakgQ7kNvwFh0C_F&_nc_oc=AdpBRjMJnLzulzb3yryEUMk2RkCKkPVvkokT4E0O_epzy315PcPBUxqjlodhJFRQfZPzmnrzf6CS3UvrYF06MIUM&_nc_zt=23&_nc_ht=scontent-phx1-1.cdninstagram.com&_nc_gid=7pX93OV37rP-UlpoyQUm5g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWG964SYRKfBNXCctc_78kBPuwkYPx4KZbRQHHm70OCBA&oe=6B34779F",
-      "sha256": "6d6ae5340149252cd3941234024d97c585b0fcd0a136b1017317c22bf7c7818c",
-      "created_at": 1798219446.6931894,
-      "checks": 1,
-      "next_check": 1798220695.7384815,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
