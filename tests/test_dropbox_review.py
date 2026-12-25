@@ -294,6 +294,44 @@ class Tests(unittest.TestCase):
             client(self.store).prune({})
             self.assertEqual(self.store.calls.count("delete_v2"),1)
 
+    def test_late_approval_of_new_long_review_uploads_from_cache_in_same_worker(self):
+        state, item = fixture.LargeMediaQueueTests().review_state()
+        item.update(learning_factor=1, category="VIDEO")
+        reviewer = bot.telegram.TelegramReview("fixture",91)
+        youtube = Mock()
+        insert = youtube.videos.return_value.insert
+        insert.return_value.next_chunk.return_value = None, {"id":"mock-same-run"}
+        def transfer(url, referer, path, *args, **kwargs):
+            Path(path).write_bytes(DATA)
+            return "complete"
+        def poll(state, persist, **kwargs):
+            card = state["telegram_review"]["items"][bot.telegram.source_id(item)]
+            reviewer.record_decision(card,"a")
+            persist()
+        with patch.dict(os.environ,{"FOOTBALLI_LATE_REVIEW_POLL":"true"}), \
+             patch.object(bot,"load_state",return_value=state), patch.object(bot,"save_state"), \
+             patch.object(bot.telegram.TelegramReview,"from_env",return_value=reviewer), \
+             patch.object(reviewer,"call",return_value={"message_id":123}), \
+             patch.object(reviewer,"poll",side_effect=poll) as decisions, patch.object(reviewer,"flush_receipts"), \
+             patch.object(reviewer,"refresh_keyboard"), patch.object(reviewer,"send_preview_probe"), \
+             patch.object(bot,"extract_video_page_details",return_value=item.copy()), \
+             patch.object(bot.originals,"audit_with_ai",return_value="approved"), \
+             patch.object(bot.media_utils,"inspect_audio_file",return_value=(None,-1)), \
+             patch.object(bot,"get_exact_video_dimensions",return_value=(1280,720,245)), \
+             patch.object(large_media,"probe",return_value=large_media.Representation(len(DATA),fixture.ETAG)), \
+             patch.object(large_media,"download",side_effect=transfer) as download, \
+             patch.object(bot,"get_youtube_client",return_value=youtube), patch.object(bot,"fetch_channel_existing_videos",return_value=[]), \
+             patch.object(bot,"MediaFileUpload",side_effect=lambda path,**kw:Path(path).read_bytes()), \
+             patch.object(bot,"call_generate_seo",return_value={"title":item["title"]}), \
+             patch.object(bot,"call_prepare_thumbnail",return_value=None),patch.object(bot,"add_video_to_playlists"):
+            bot.process_large_media(handoff=client(self.store))
+        decisions.assert_called_once()
+        download.assert_called_once()
+        insert.assert_called_once()
+        self.assertEqual(insert.call_args.kwargs["media_body"],DATA)
+        self.assertEqual(state["telegram_review"]["items"][bot.telegram.source_id(item)]["status"],"published")
+        self.assertFalse(self.store.entries())
+
     def test_three_cached_approved_uploads_before_uncached_origin(self):
         store = MultiDropbox(self.root)
         items, cards, payloads = [], {}, {}
