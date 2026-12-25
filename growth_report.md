@@ -14,19 +14,20 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 3 new Instagram candidates.
 - Published 0 videos.
 - 5 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 33 videos: Waiting for editorial approval.
+- Sent 3 Telegram review cards.
+- Telegram review, 36 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 662 videos: The file did not pass the video quality or format checks.
+- Telegram review, 663 videos: The file did not pass the video quality or format checks.
 - Telegram review, 342 videos: Declined during Telegram review.
 - Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
+- Retry, 1 events: Review source policy hold.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 1 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -56,7 +57,7 @@
 - short: 185 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-25
+- Mode: auto | Status: ready | Tehran date: 2026-12-25
 - Public uploads indexed: 637 | Awaiting classification: 9 | Reviewed against archive decisions: 141 | Ambiguous: 110 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 27
 - Additions today: 6 (0 archive, 6 new)
