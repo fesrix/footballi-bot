@@ -1807,7 +1807,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 584,
+      "attempt_count": 585,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1878,7 +1878,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 459,
+      "attempt_count": 460,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1933,7 +1933,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 208,
+      "attempt_count": 209,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2002,15 +2002,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.383646,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 56.767,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-24T23:03:30+00:00",
+        "duration_seconds": 56.767,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 0,
@@ -2057,7 +2070,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.3840861,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2106,7 +2119,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798164161.3845909,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5646,7 +5659,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084687,
+  "max_seen_video_id": 1084690,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -124002,14 +124015,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T11:33:09.776774+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-25T08:31:34.428944+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 6,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -124021,35 +124034,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "6ec6cfd73f123e23",
+      "revision": "4faf6612fb26d76e",
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "11:32"
-    },
-    "publication_routes": {
-      "telegram_review": 6
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 341,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 650,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 6,
-    "daily_uploads": {
-      "main": 0,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798185767.699816,
@@ -172408,6 +172397,7 @@
   },
   "last_successful_run_slot": 998992,
   "footballi_recent_publications": {
+    "1084690": 1798187493.6829123,
     "1084687": 1798183911.3566236,
     "1084678": 1798180294.6183765,
     "1084677": 1798178492.290806,
@@ -172506,8 +172496,7 @@
     "1084494": 1798114704.460356,
     "1084493": 1798113728.72435,
     "1084492": 1798113728.72435,
-    "1084491": 1798113728.72435,
-    "1084490": 1798112598.565831
+    "1084491": 1798113728.72435
   },
   "live_fixtures": {
     "fixtures": [
@@ -172519,7 +172508,7 @@
         "kickoff_at": "2026-12-25T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T11:31:25.244403+03:30",
+        "fetched_at": "2026-12-25T12:01:04.921293+03:30",
         "parser_version": 1
       },
       {
@@ -172530,7 +172519,7 @@
         "kickoff_at": "2026-12-25T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T11:31:25.244403+03:30",
+        "fetched_at": "2026-12-25T12:01:04.921293+03:30",
         "parser_version": 1
       },
       {
@@ -172541,16 +172530,43 @@
         "kickoff_at": "2026-12-25T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T11:31:25.244403+03:30",
+        "fetched_at": "2026-12-25T12:01:04.921293+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-25T11:31:25.244403+03:30",
+    "fetched_at": "2026-12-25T12:01:04.921293+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084690,
+      "published_at": 1798187235.0,
+      "discovered_at": 1798187493.9411213,
+      "url": "https://footballi.net/video/1084690/%D8%A7%D8%B2-%D8%AA%D9%88%D9%87%DB%8C%D9%86-%D9%81%DB%8C%D8%B1%D9%88%D8%B2-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%AA%D8%AF%D8%A7%D8%B1%DA%A9%D8%A7%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4%DA%AF%D8%B1-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "از توهین فیروز کریمی به مسئول تدارکات پرسپولیس تا گزارشگر جنجالی بازی ملوان و استقلال",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | پرسپولیس,استقلال,مهدی شریفی,فیروز کریمی,ورزش و مردم",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/25/tus-1acd2dfd-6d6b-409d-a0f3-e4f27de6469e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/nGArqkV9T3061K2T7Z3N1ZDXMAjnOlgD4fUC5z0G.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084690/%D8%A7%D8%B2-%D8%AA%D9%88%D9%87%DB%8C%D9%86-%D9%81%DB%8C%D8%B1%D9%88%D8%B2-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%AA%D8%AF%D8%A7%D8%B1%DA%A9%D8%A7%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7-%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4%DA%AF%D8%B1-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798187235.0,
+      "source_first_seen_at": 1798187493.6829123,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798187493.9412813,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084687,
       "published_at": 1798182274.0,
@@ -216749,7 +216765,7 @@
         "video_id": "Sdqkf4N4YUo"
       },
       "instagram:DhWVmu3thcQ": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "1e2bf3c73ae34dd523b0f6db5bf60ed8",
         "generation": 1,
@@ -216765,14 +216781,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "علی شجاعی درون دروازه خیبر؛ تکرار ماجرای مازیار زارع بعد از ۱۲ سال",
           "sha256": "f22f3b5d3e46ff2af0378a2f4e58f30d5ce0ddf8da0979510371a170d801d923",
           "button_id": "1e2bf3c73ae34dd523b0f6db5bf60ed8"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:DhWXTqoNZdE": {
         "status": "approved",
@@ -216944,11 +216961,7 @@
     },
     "updated_at": 1798187457.7746263,
     "keyboard_codes": [],
-    "receipts": {
-      "3647": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "3648": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "3649": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
@@ -219139,7 +219152,8 @@
     "footballi:1084676": "excluded_content",
     "footballi:1084677": "excluded_content",
     "footballi:1084678": "excluded_content",
-    "footballi:1084684": "excluded_content"
+    "footballi:1084684": "excluded_content",
+    "footballi:1084682": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
