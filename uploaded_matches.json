@@ -1997,12 +1997,28 @@
       "discovery_timestamp": 1798207294.2063663,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "download_failures": 1,
       "long_review_attempt_at": 1798210948.2714548,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 158.725,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T13:40:04+00:00",
+        "duration_seconds": 158.725,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -124305,7 +124321,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش حنیف عمران‌زاده به شعار هواداران پرسپولیس درباره دویدن او پشت سر مهدی طارمی!",
       "priority_summary": false,
@@ -124334,7 +124350,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T15:19:17.620218+00:00",
+    "finished_at": "2026-12-25T18:55:33.735588+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -124373,6 +124389,14 @@
         "quality_or_format_rejected": 656,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 2,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1798187520.586743,
@@ -175167,22 +175191,70 @@
         "reviewed_at": 1798210943,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxEtoXPZhl4_e1JJxh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "03fe9047968340beea0c2b8bcdd205d4ef4d7388f99604a8aa70f6c34eef4d12",
+        "reviewed_at": 1798212342,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxtufK-A_-B04cXilt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "341440b8db555ee7a54fcb60b58a3f77f673b43dfa363e9d44e9a9fb3b93a396",
+        "reviewed_at": 1798212343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxku7whOjSwoEUmawt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "da55a631ab781f6bbf9428bb6354238c4690f3ed516b122600bd2a764d951828",
+        "reviewed_at": 1798212343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxz0sPvkhqnzDmJgFx4AaABAg.AemMUxUGTGzAeq8wQi_7cN": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ca172124ffdbd135086f18891f998199b62e676f0f6f47ea7521f60528dce884",
+        "reviewed_at": 1798212343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxApOiB7YW4EMNkOFJ4AaABAg.AelVY7kAEQgAeq8jMYhvz7": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "49676364f3010ddb9fac4567a37d7cc04a65ec50c0e6adddea3ed1f7d7b197d8",
+        "reviewed_at": 1798212343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzUR8Ri31AvNfNhKzx4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "924b037474997446c61f197d6e158352755d60f1855a59824c4a444659de455e",
+        "reviewed_at": 1798212344,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 329,
-      "write": 1200,
-      "moderation_write": 700
+      "read": 338,
+      "write": 1250,
+      "moderation_write": 750
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 5,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -175192,14 +175264,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 329,
-      "write_units": 1200,
-      "moderation_write_units": 700
+      "read_units": 338,
+      "write_units": 1250,
+      "moderation_write_units": 750
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1NmEzZE5hbEUxVG5wVk1FNTZVWE5OVkdNMVQwUkJNMDlVUVhsT1JHc3pUbFJSTTA1RGQybFdWMlEwV2pCR1ZGWlVRbXBTVkVac1UwUkdkbVJIT1ZwV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JsRldUbFpOUjA1R1RWZFdTVTFYT1RCaU1XeFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDAxNldUUk5SR2QzVFVSUmQwOVVRWE5OVkdNMVQwUkJlazVxWjNkUFJFRjNUa1JCTlUxRGQybFdWMlEyWWxZNVJtTkhkRmhXVjNONFpGZGtTbEV5YUdGbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2RGZ3dWbmRoTVdSV1lYcEdNVm93YkVSaFJuQTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -175328,9 +175400,9 @@
             "result.model_delete": 1
           },
           "2026-12-25": {
-            "conversation.model_criticism_keep": 191,
-            "conversation.model_banter_keep": 137,
-            "conversation.model_delete": 44,
+            "conversation.model_criticism_keep": 192,
+            "conversation.model_banter_keep": 139,
+            "conversation.model_delete": 45,
             "conversation.moderation_unconfirmed": 35,
             "conversation.review_unconfirmed": 34,
             "conversation.invalid_or_missing": 16,
@@ -175342,13 +175414,13 @@
             "conversation.insufficient_reply_quality": 19,
             "conversation.model_uncertain_keep": 12,
             "nested.model_criticism_keep": 17,
-            "nested.model_banter_keep": 17,
+            "nested.model_banter_keep": 19,
             "conversation.review_performance_context": 11,
             "tactics.model_criticism_keep": 1,
             "conversation.ready": 9,
             "reporting_feedback.model_reply": 1,
             "reporting_feedback.ready": 1,
-            "other.removed": 14,
+            "other.removed": 15,
             "conversation.sent": 9,
             "reporting_feedback.sent": 1,
             "nested.model_delete": 11,
@@ -220726,7 +220798,7 @@
         "video_id": "vJfjLG2pXn0"
       },
       "footballi:1084749": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "29a0f717f7422bd6a5b27b2e349a239b",
         "generation": 1,
@@ -220742,7 +220814,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798211918.9940457,
@@ -222977,7 +223051,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 27
+      "classified_attempts": 28
     },
     "weekly": {
       "since": "2026-12-21",
@@ -222988,7 +223062,7 @@
       "mode": "auto",
       "date": "2026-12-25",
       "status": "ready",
-      "scanned": 629,
+      "scanned": 630,
       "unclassified": 6,
       "ambiguous": 110,
       "ambiguous_examples": [
@@ -223108,7 +223182,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 54
+          "related": 55
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -223161,7 +223235,7 @@
           "related": 8
         }
       ],
-      "queued": 23,
+      "queued": 25,
       "verified_missing": 0,
       "missing_examples": [],
       "added_today": 6,
@@ -230893,6 +230967,19 @@
         "signature": "0b7dd72fc5d9feaa394684617057c26761a0b4f726e2e61f9fd24f33a096807c",
         "checked_day": "2026-12-25",
         "invalid_attempts": 1
+      },
+      "vJfjLG2pXn0": {
+        "title": "واکنش حنیف عمران‌زاده به شعار هواداران پرسپولیس درباره دویدن او پشت سر مهدی طارمی!",
+        "published_at": "2026-12-25T15:19:49Z",
+        "generation": 4,
+        "signature": "7d8323c83e57aef3e88a9ce013fdb35e14eb8543b582a39fa60c62de51752cd6",
+        "checked_day": "2026-12-25",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -231465,17 +231552,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "vJfjLG2pXn0": {
-      "source_id": "instagram:DhX_fapNHJm",
-      "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/964236411_2347978525776602_32457517351116298_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA1OTk5MjgyNDk0MDM2MDI5NDEyMjE3NzU5MTcwOTI1NjY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=9ynp8A8Dtm4Q7kNvwEimLdk&_nc_oc=Adop2wCyCCs0O0K2aVNfmE1OnS413vLt509a3-OMH5r_jzCgfCRZGJKt63mulN5erpP_aBd26x7vN5nQuEqhUX6q&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=Wi1ikgbRVPwtQebHleTu1g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQUSLgffT-yc3DdxvWp3EMpkZDxouwtqtQE322khmzXI4A&oe=6B344D11",
-      "sha256": "e6bdf7cfa7371c0b8580697f1234d0123c8136fcbe436653feb09851ca7a9d6c",
-      "created_at": 1798211965.6669166,
-      "checks": 1,
-      "next_check": 1798213527.6373067,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
