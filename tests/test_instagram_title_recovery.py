@@ -19,7 +19,7 @@ DATA = b"synthetic exact approved video"
 
 class InstagramTitleRecoveryTests(unittest.TestCase):
     def run_queue(self, title=TITLE, caption=None, *, status="approved", changed=False,
-                  tamper=False, manual="", repeat=1, hold=True, reply=None, legacy=False, scan=None):
+                  tamper=False, manual="", repeat=1, hold=True, reply=None, legacy=False, scan=None, arvan=False):
         raw = caption if caption is not None else title + "\n\n#تیم_نمونه"
         item = {"url": "https://www.instagram.com/reel/TitleFixture01/", "title": title,
                 "description": raw, "instagram_raw_caption": raw, "source": "instagram",
@@ -50,7 +50,7 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             Path(tmp, "video.mp4").write_bytes(b"changed" if changed else DATA)
             stack.enter_context(patch.dict(os.environ, {"FOOTBALLI_ORIGINALS_ONLY": "true",
                 "FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "false", "FOOTBALLI_TELEGRAM_CHECKPOINT": "false",
-                "FOOTBALLI_PACKAGING_PILOT": "false", "GEMINI_API_KEY": "fixture", "ARVAN_API_KEY": ""}))
+                "FOOTBALLI_PACKAGING_PILOT": "false", "GEMINI_API_KEY": "fixture", "ARVAN_API_KEY": "fixture" if arvan else ""}))
             for name in ("save_state", "MediaFileUpload", "add_video_to_playlists"):
                 stack.enter_context(patch.object(uploader, name))
             for name, result in {"publication_block": "", "get_exact_video_dimensions": (1080,1920,16),
@@ -67,7 +67,7 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                     raise value
                 response = Mock(status_code=200)
                 content = {"parts":[{"text":json.dumps(value if isinstance(value, dict) else {"written_title":value})}]}
-                response.json.return_value = {"candidates":[{"content":content}]}
+                response.json.return_value = ({"candidates":[{"content":content}]} if "generativelanguage.googleapis.com" in url else {"choices":[{"message":{"content":content["parts"][0]["text"]}}]})
                 return response
             post = stack.enter_context(patch.object(uploader.ai_seo.requests, "post", side_effect=provider))
             for turn in range(repeat):
@@ -229,6 +229,57 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             _,_,insert,_,calls,_ = self.run_queue(packaging.instagram_caption_headline(raw),raw,reply=[offer,{"supported":True}],**gate)
             insert.assert_not_called()
             self.assertEqual(calls,0)
+
+    def test_full_caption_alternate_provider_is_bounded_and_only_for_failed_stage(self):
+        raw = ("🎙️ مهدی نمونه درباره وضعیت تیم در پایان مسابقه گفت که بازیکنان جوانی که به تیم می‌آیند، سختی زیادی کشیده‌اند. "
+               "به آن‌ها گفتم قدر جایگاهی که دارند را بدانند.\n\n#تیم")
+        title = "مهدی نمونه: بازیکنان جوانی که به تیم می‌آیند، سختی زیادی کشیده‌اند"
+        good = {"written_title": title, "evidence": [raw.split("\n")[0]]}
+        def response(value, gemini):
+            if isinstance(value, Exception):
+                return value
+            r = Mock(status_code=200)
+            message = json.dumps(value, ensure_ascii=False)
+            r.json.return_value = ({"candidates": [{"content": {"parts": [{"text": message}]}}]} if gemini
+                                   else {"choices": [{"message": {"content": message}}]})
+            return r
+        for steps, expected in (
+            ([(TimeoutError(), True), (good, False), ({"supported": True}, False)], title),
+            ([({"written_title": "موضوع ویدیو: تیم"}, True), (good, False), ({"supported": True}, False)], title),
+            ([(good, True), (TimeoutError(), True), ({"supported": True}, False)], title),
+            ([(good, True), ({"supported": False}, True)], ""),
+            ([(TimeoutError(), True), (good, False), ({"supported": False}, False)], ""),
+            ([(TimeoutError(), True), (TimeoutError(), False)], ""),
+            ([(good, True), ({"supported": True}, True)], title),
+        ):
+            with self.subTest(steps=steps), patch.dict(os.environ, {"GEMINI_API_KEY":"fixture", "ARVAN_API_KEY":"fixture"}), patch.object(
+                    uploader.ai_seo.requests, "post", side_effect=[response(value, gemini) for value, gemini in steps]) as post:
+                self.assertEqual(uploader.ai_seo.author_full_reel_title(raw), expected)
+                self.assertEqual(post.call_count, len(steps))
+                for call, (_, gemini) in zip(post.call_args_list, steps):
+                    self.assertEqual("generativelanguage.googleapis.com" in call.args[0], gemini)
+                    self.assertEqual(call.kwargs["timeout"], 8)
+                    if not gemini:
+                        self.assertEqual(call.kwargs["json"]["model"], "GPT-4o-mini")
+                        self.assertFalse(call.kwargs["allow_redirects"])
+
+    def test_approved_held_reel_recovers_from_previous_authoring_failure(self):
+        raw = ("🎙️ مهدی نمونه درباره وضعیت تیم در پایان مسابقه گفت که بازیکنان جوانی که به تیم می‌آیند، سختی زیادی کشیده‌اند. "
+               "به آن‌ها گفتم قدر جایگاهی که دارند را بدانند.\n\n#تیم")
+        title = "مهدی نمونه: بازیکنان جوانی که به تیم می‌آیند، سختی زیادی کشیده‌اند"
+        offer = {"written_title": title, "evidence": [raw.split("\n")[0]]}
+        def old_attempt(state):
+            item = state["pending_queue"][0]
+            card = state["telegram_review"]["items"][uploader.telegram.source_id(item)]
+            item["full_reel_attempt_key"] = hashlib.sha256(("full-caption-v1:" + card["sha256"] + ":" + raw).encode()).hexdigest()
+        _, card, insert, downloads, calls, _ = self.run_queue(
+            packaging.instagram_caption_headline(raw), raw, hold=True, arvan=True,
+            reply=[TimeoutError(), offer, {"supported": True}], repeat=2, scan=old_attempt)
+        self.assertEqual((downloads, calls), (1, 3))
+        insert.assert_called_once()
+        self.assertEqual(card["status"], "published")
+        snippet = insert.call_args.kwargs["body"]["snippet"]
+        self.assertEqual((snippet["title"], snippet["description"]), (title, raw))
 
     def test_bounded_provider_and_attribution(self):
         fact = "ادعای مدیر باشگاه درباره پرداخت ۱۲ هزار یورو به بازیکن نمونه"
