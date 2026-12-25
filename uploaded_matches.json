@@ -126501,7 +126501,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T19:14:59.023205+00:00",
+    "finished_at": "2026-12-25T22:45:14.266026+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -126522,6 +126522,24 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 344,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 678,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 7,
+    "daily_uploads": {
+      "main": 23,
+      "short": 18,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798223557.364825,
@@ -225566,19 +225584,17 @@
         "generation": 1,
         "sha256": "e474344ab017a3e619daf6b095fee4469e20432d5939273e89cae474b58dde81",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nموضوع ویدیو: چادرملو و پرسپولیس\nhttps://www.instagram.com/p/DhYeW2QtlLG/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798225145.0\nشورت | 30 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nموضوع ویدیو: چادرملو و پرسپولیس\nhttps://www.instagram.com/p/DhYeW2QtlLG/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798225145.0\nشورت | 30 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3867
       }
     },
     "updated_at": 1798226061.954591,
     "keyboard_codes": [
-      "E47A01FE39FD",
-      "F34B9E600E90",
-      "C297E007B600",
-      "651B318397A5"
+      "FD0113D912E9"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -227831,7 +227847,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 663,
       "unclassified": 25,
       "ambiguous": 110,
