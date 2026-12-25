@@ -814,6 +814,41 @@ def _reel_authoring_caption_safe(caption):
             and not re.search(r"\b(?:اصلاحیه|خبر جعلی|نقل قول جعلی|واقعیت ندارد|صحت ندارد)\b", caption))
 
 
+def full_reel_caption_eligible(caption):
+    """Only substantive, safe official prose warrants an AI recovery attempt."""
+    return (_reel_authoring_caption_safe(caption)
+            and not instagram_caption_headline(caption).endswith((":", "："))
+            and sum(len(words(line)) for line in description_lines(caption)
+                    if not line.endswith(("؟", "?"))) >= 12)
+
+
+def check_full_reel_draft(result, caption):
+    """Require literal evidence, not just model confidence or a topic label."""
+    if not full_reel_caption_eligible(caption) or not isinstance(result, dict):
+        return None
+    title, evidence = result.get("written_title"), result.get("evidence")
+    if (not specific_instagram_title(title) or title != title.strip()
+            or len(words(title)) < 5 or re.search(r"[#@<>\r\n؟?«»]|https?://", title)
+            or not isinstance(evidence, list) or not 1 <= len(evidence) <= 3):
+        return None
+    for quote in evidence:
+        if (not isinstance(quote, str) or quote != quote.strip() or len(quote) < 15
+                or len(quote) > 1000 or len(words(quote)) < 4 or quote not in caption
+                or quote.endswith(("؟", "?")) or quote.startswith(("#", "@"))):
+            return None
+    # Evidence may include separate attribution and statement passages. Content
+    # words/numerals must be traceable, while limited natural editorial glue is OK.
+    normalized = lambda value: set(words(_prose_key(value)))
+    support = normalized(" ".join(evidence))
+    glue = set("از به در با برای و که این آن هم درباره واکنش نظر توضیح توضیحات صحبت های گفته گفت می گوید بعد پیش قبل پس است بود شد".split())
+    novel = normalized(title) - support - glue
+    if novel or re.search(r"\b(?:ویدیوی فوتبالی|موضوع ویدیو|موضوع کلیپ)\b", title):
+        return None
+    # Literal evidence alone cannot prove attribution, negation, or relevance.
+    # A separate full-caption semantic check is required before publication.
+    return {"title": title, "evidence": evidence}
+
+
 def reel_followup_fact(caption, title):
     """A dangling hook is not a title: recover a literal, independent factual line."""
     if not _reel_authoring_caption_safe(caption):

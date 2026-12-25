@@ -57,12 +57,16 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                                  "download_candidate": item["mp4_url"], "call_prepare_thumbnail": None}.items():
                 stack.enter_context(patch.object(uploader, name, return_value=result))
             stack.enter_context(patch.object(uploader.media_utils, "inspect_audio_file", return_value=("",-1.4)))
+            responses = iter(reply) if isinstance(reply, list) else None
+            self.payloads = []
             def provider(url, **kwargs):
                 self.payload = kwargs["json"]
-                if isinstance(reply, Exception):
-                    raise reply
+                self.payloads.append(self.payload)
+                value = next(responses) if responses is not None else reply
+                if isinstance(value, Exception):
+                    raise value
                 response = Mock(status_code=200)
-                content = {"parts":[{"text":json.dumps({"written_title":reply})}]}
+                content = {"parts":[{"text":json.dumps(value if isinstance(value, dict) else {"written_title":value})}]}
                 response.json.return_value = {"candidates":[{"content":content}]}
                 return response
             post = stack.enter_context(patch.object(uploader.ai_seo.requests, "post", side_effect=provider))
@@ -177,6 +181,54 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
         for raw in captions:
             self.assertFalse(packaging.reel_title_fact(raw),raw)
             self.assertFalse(packaging.reel_followup_fact(raw,packaging.instagram_caption_headline(raw)))
+
+    def test_full_caption_ai_authors_non_template_stories(self):
+        cases = (
+            ("📝۱۲ سال بعد از بازی تیم سفید و مهار پنالتی توسط علی نمونه، دوباره اتفاق نادری در لیگ افتاد و بازیکنی از سر ناچاری سنگربان تیمش شد!\n\n💬البته حسن نمونه مثل علی موفق نبود و نتوانست پنالتی را مهار کند.\n\n#تیم",
+             "حسن نمونه نتوانست پنالتی را مهار کند",
+             ["حسن نمونه مثل علی موفق نبود و نتوانست پنالتی را مهار کند."]),
+            ("🎙️مربی نمونه، سرمربی باشگاه آبی، درباره احتمال انتقال بازیکن نمونه به تیم سبز صحبت کرد و معتقد است جدایی او در نیم فصل به سود هیچ کدام از دو باشگاه نیست.\n\n💬مربی نمونه: اگر بازیکن نمونه در نیم فصل دوم در باشگاه آبی باشد، به نفع هر دو تیم است\n\n#تیم",
+             "مربی نمونه: جدایی بازیکن نمونه به سود هیچ کدام از دو باشگاه نیست",
+             ["مربی نمونه، سرمربی باشگاه آبی، درباره احتمال انتقال بازیکن نمونه به تیم سبز صحبت کرد و معتقد است جدایی او در نیم فصل به سود هیچ کدام از دو باشگاه نیست."]),
+            ("🎙️مربی نمونه، سرمربی باشگاه آبی، در گفت‌وگویی درباره حواشی دیدار مقابل تیم سبز و رفتار هواداران صحبت کرد.\n\n💬«با علی نمونه رابطه بسیار خوبی دارم؛ او پسر فوتبالی من است.»\n\n#تیم",
+             "مربی نمونه: علی نمونه پسر فوتبالی من است",
+             ["مربی نمونه، سرمربی باشگاه آبی، در گفت‌وگویی درباره حواشی دیدار مقابل تیم سبز و رفتار هواداران صحبت کرد.",
+              "با علی نمونه رابطه بسیار خوبی دارم؛ او پسر فوتبالی من است."]),
+        )
+        for raw, title, evidence in cases:
+            for held in (False, True):
+                with self.subTest(title=title, held=held):
+                    offer = {"written_title":title, "evidence":evidence}
+                    item,card,insert,downloads,calls,_ = self.run_queue(
+                        packaging.instagram_caption_headline(raw),raw,hold=held,
+                        reply=[offer,{"supported":True}],repeat=2)
+                    self.assertEqual((downloads,calls),(1,2))
+                    insert.assert_called_once()
+                    snippet = insert.call_args.kwargs["body"]["snippet"]
+                    self.assertEqual((snippet["title"],snippet["description"]),(title,raw))
+                    self.assertEqual(card["status"],"published")
+                    self.assertIn(raw,json.loads(self.payloads[0]["contents"][0]["parts"][0]["text"]).values())
+                    self.assertIn(raw,json.loads(self.payloads[1]["contents"][0]["parts"][0]["text"]).values())
+
+    def test_full_caption_ai_rejects_bad_draft_and_semantic_mismatch_once(self):
+        raw = ("مربی نمونه سرمربی باشگاه آبی در گفت‌وگویی درباره وضعیت ورزشکاران و برنامه تمرینات باشگاه و آمادگی بازیکنان در آستانه مسابقات هفته آینده لیگ صحبت کرد.\n\n"
+               "مربی نمونه گفت که علی نمونه در تمرینات تیم سفید شرکت نکرد و هنوز آماده نیست.")
+        title = "مربی نمونه: علی نمونه در تمرینات تیم سفید شرکت نکرد"
+        evidence = ["مربی نمونه گفت که علی نمونه در تمرینات تیم سفید شرکت نکرد و هنوز آماده نیست."]
+        offer = {"written_title":title,"evidence":evidence}
+        for replies,ncalls in (([{"written_title":title.replace("سفید","سبز"),"evidence":evidence}],1),
+                               ([{"written_title":title,"evidence":["متن ساختگی منبع که هرگز وجود ندارد"]}],1),
+                               ([offer,{"supported":False}],2), ([TimeoutError()],1),
+                               ([offer,{"supported":"true"}],2)):
+            _,card,insert,downloads,calls,_ = self.run_queue(packaging.instagram_caption_headline(raw),raw,
+                reply=replies,repeat=2)
+            insert.assert_not_called()
+            self.assertEqual((downloads,calls),(1,ncalls))
+            self.assertIn("/title ",card["notice"])
+        for gate in ({"changed":True},{"tamper":True},{"status":"waiting"}):
+            _,_,insert,_,calls,_ = self.run_queue(packaging.instagram_caption_headline(raw),raw,reply=[offer,{"supported":True}],**gate)
+            insert.assert_not_called()
+            self.assertEqual(calls,0)
 
     def test_bounded_provider_and_attribution(self):
         fact = "ادعای مدیر باشگاه درباره پرداخت ۱۲ هزار یورو به بازیکن نمونه"

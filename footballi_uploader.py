@@ -4,6 +4,7 @@ import re
 import json
 import time
 import inspect
+import hashlib
 from collections import defaultdict
 import subprocess
 import sys
@@ -543,6 +544,14 @@ def missing_reel_fact(candidate, card, *, held):
     if caption and source_packaging.speaker_quote_title(publication_source_title(candidate), caption) == "":
         return ""
     return source_packaging.reel_title_fact(caption) if caption else ""
+
+
+def full_reel_attempt_key(candidate, card, *, held):
+    caption = verified_reel_caption(candidate, card, held=held)
+    if not source_packaging.full_reel_caption_eligible(caption):
+        return ""
+    key = hashlib.sha256(("full-caption-v1:" + card["sha256"] + ":" + caption).encode("utf-8")).hexdigest()
+    return key if candidate.get("full_reel_attempt_key") != key else ""
 
 
 def automatic_instagram_title(candidate, record, *, held=False):
@@ -1830,7 +1839,8 @@ def process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded
         if top.get("instagram_title_hold") and source.startswith("instagram:"):
             if (not telegram.approved_instagram_editorial_title(source, review_item or {})
                     and not automatic_instagram_title(top, review_item, held=True)
-                    and not missing_reel_fact(top, review_item, held=True)):
+                    and not missing_reel_fact(top, review_item, held=True)
+                    and not full_reel_attempt_key(top, review_item, held=True)):
                 telegram.request_instagram_title(top, review_item or {})
                 continue
         if official_instagram_short(top, top.get("verified_is_short") is True, route):
@@ -2045,6 +2055,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     recovered_title = (automatic_instagram_title(candidate, approval_card, held=bool(candidate.get("instagram_title_hold")))
                        if exact_instagram and not owner_title else "")
     recovery_fact = draft = ""
+    full_caption_draft = False
     if exact_instagram:
         if reason := instagram_caption_error(candidate):
             hold_instagram_caption(state, candidate, approval_card, reason)
@@ -2064,7 +2075,7 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         if candidate.get("instagram_title_hold") and not (owner_title or recovered_title):
             # Recompute after any media refresh. Never trust an old Telegram offer.
             recovery_fact = missing_reel_fact(candidate, approval_card, held=True)
-            if not recovery_fact:
+            if not recovery_fact and not full_reel_attempt_key(candidate, approval_card, held=True):
                 telegram.request_instagram_title(candidate, approval_card)
                 return False
             recovered_title = recovery_fact
@@ -2317,6 +2328,28 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             if recovered_title != metadata["title"]:
                 metadata = {**metadata, "title": recovered_title}
                 decision = originals.verify_upload(candidate, video_file, metadata, approvals)
+        if (decision == "approved" and exact_instagram and not (owner_title or recovered_title)
+                and (candidate.get("instagram_title_hold")
+                     or not source_packaging.specific_instagram_title(metadata["title"]))):
+            attempt = full_reel_attempt_key(candidate, approval_card, held=bool(candidate.get("instagram_title_hold")))
+            if attempt and deadline - time.monotonic() < 30:
+                candidate["instagram_title_hold"] = True
+                approval_card["instagram_title_required"] = True
+                print("[TITLE] Full-caption AI deferred to next run (time budget).")
+                save_state(state)
+                return False
+            if attempt:
+                # Persist attempt before provider calls to bound cost across normal retries.
+                candidate["full_reel_attempt_key"] = attempt
+                save_state(state)
+                authored = ai_seo.author_full_reel_title(candidate["instagram_raw_caption"])
+                if authored:
+                    metadata = {**metadata, "title": authored}
+                    recovered_title = authored
+                    full_caption_draft = True
+                    decision = originals.verify_upload(candidate, video_file, metadata, approvals)
+                else:
+                    print("[TITLE] Full-caption AI draft unavailable or unsupported.")
         candidate["originals_decision"] = decision
         if decision != "approved":
             fields = (originals.exclusion_fields(candidate, metadata, video_file, decision)
@@ -2402,7 +2435,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         link_only = (len(lines) == 3 and lines[1] == ""
                      and re.fullmatch(r"#فوتبالی(?: #[\w\u200c]+){0,3}", lines[0]) is not None
                      and lines[2] == format_source_description("", website_canonical_link(candidate)))
-    if exact_instagram and not source_packaging.specific_instagram_title(final_title):
+    if exact_instagram and (not source_packaging.specific_instagram_title(final_title)
+                            or (candidate.get("instagram_title_hold") and not (owner_title or recovered_title))):
         candidate["instagram_title_hold"] = True
         approval_card["instagram_title_required"] = True
         telegram.request_instagram_title(candidate, approval_card)
@@ -2463,6 +2497,8 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
     if website_long:
         reason = "preserved" if final_title == original_title else "source_safe_fallback"
         print(f"[TITLE] basis=website_source_title reason={reason}")
+    elif full_caption_draft:
+        print("[TITLE] basis=full_caption_ai_verified")
     elif recovered_title and not recovery_fact:
         print("[TITLE] basis=official_caption_recovery")
     elif recovery_fact:
