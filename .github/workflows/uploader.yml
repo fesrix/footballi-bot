@@ -15,6 +15,10 @@ on:
         description: "Check Instagram immediately"
         type: boolean
         default: false
+      check_youtube_quota:
+        description: "Check YouTube API quota now (read-only probe)"
+        type: boolean
+        default: false
       dry_run:
         description: "Validate code and state without external writes"
         type: boolean
@@ -173,6 +177,7 @@ jobs:
         env:
           AUTOMATIC: ${{ (github.event_name == 'schedule' || inputs.scheduled) && !inputs.dynamic_playlists_report && !inputs.dynamic_playlists_apply }}
           FORCE_INSTAGRAM: ${{ inputs.force_instagram }}
+          FORCE_QUOTA_CHECK: ${{ inputs.check_youtube_quota }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           python - <<'PY'
@@ -180,7 +185,8 @@ jobs:
           from pathlib import Path
           state = json.loads(Path("uploaded_matches.json").read_text(encoding="utf-8"))
           slot = int(time.time()) // 1800
-          automatic = os.getenv("AUTOMATIC") == "true" and os.getenv("FORCE_INSTAGRAM") != "true"
+          automatic = (os.getenv("AUTOMATIC") == "true" and os.getenv("FORCE_INSTAGRAM") != "true"
+                       and os.getenv("FORCE_QUOTA_CHECK") != "true")
           duplicate = automatic and state.get("last_successful_run_slot") == slot
           dry = os.getenv("DRY_RUN") == "true"
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
@@ -227,6 +233,8 @@ jobs:
           FOOTBALLI_DESCRIPTION_PILOT: ${{ vars.FOOTBALLI_DESCRIPTION_PILOT }}
           FOOTBALLI_ORIGINALS_ONLY: ${{ vars.FOOTBALLI_ORIGINALS_ONLY }}
           FOOTBALLI_TELEGRAM_PREVIEW_ONLY: ${{ vars.FOOTBALLI_TELEGRAM_PREVIEW_ONLY }}
+          FOOTBALLI_QUOTA_RECHECK: "true"
+          FOOTBALLI_FORCE_QUOTA_CHECK: ${{ inputs.check_youtube_quota == true }}
           FOOTBALLI_ROUTINE_MAINTENANCE: "true"
           FOOTBALLI_LARGE_MEDIA_STAGE: "true"
           FOOTBALLI_LATE_REVIEW_POLL: "true"
