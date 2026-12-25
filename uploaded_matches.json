@@ -124257,11 +124257,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T14:57:22.448245+00:00",
+    "finished_at": "2026-12-25T18:28:29.398734+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 2
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -124278,6 +124280,24 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 342,
+        "editorial_approval_missing": 21,
+        "quality_or_format_rejected": 656,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 2,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 2
     }
   },
   "last_short_upload_timestamp": 1798187520.586743,
@@ -175000,20 +175020,76 @@
         "reviewed_at": 1798209271,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwF2dFCZLXo0C0Pjvd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "5e8e18fb0fe4eb0e38df788dd26dc45468800408ad345b2a4cd7fb455c2bd169",
+        "reviewed_at": 1798210717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyVVeQTbdc-ayXwqQ54AaABAg.Aeoq3BekHKeAeq5Exdtm0H": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "b8f0470d580a34fef016c28a92d3bd12aa2d79da4b6c94d98966e18475e159d1",
+        "reviewed_at": 1798210717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgycAiVq-XuDwADC7l54AaABAg.AeocHWt1GckAeq0DTzFOkZ": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "263e88bb6a7b0e448af906e4ac350c952da063618b31bcc044cac676b8731a8f",
+        "reviewed_at": 1798210717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgycAiVq-XuDwADC7l54AaABAg.AeocHWt1GckAeq6OGrlS3f": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "fe55e76705e958e43a88249ba1fe037479f8adf11e32ce942383aa73eba9239d",
+        "reviewed_at": 1798210718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgycAiVq-XuDwADC7l54AaABAg.AeocHWt1GckAeq6RfFX1Q-": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6a2655ae018e311d6fe1ed4fd8908bcfd9b1cbd832dcbda41e2841b744e2fa37",
+        "reviewed_at": 1798210718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgygiBTwj4HNuWSAIHh4AaABAg.AeoZvWNpmpXAeq00uoNn1b": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "3ca06270d791263450e5d3a6dc67feb6b2dd58f08742ab4be81bb0d12383aad6",
+        "reviewed_at": 1798210718,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyMvAPEHccNsEulQeJ4AaABAg.AeoYdCsypNkAepzoCkqdh3": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "67260bf0eb8c50ffe5b50282d3cb392dbead29d881195171ad089dddc2e364c2",
+        "reviewed_at": 1798210718,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 313,
+      "read": 321,
       "write": 1200,
       "moderation_write": 700
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 7,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -175025,14 +175101,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 313,
+      "read_units": 321,
       "write_units": 1200,
       "moderation_write_units": 700
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1VWF6Vk5hbU13VG1wck1VOUVRWE5OVkdNMVQwUkZNVTlVYTNsT2VsRXlUMVJWTkUxRGQybFdWMlExV1Zod2RsZEdVa1ZqZWtaUVltMUdXV0pXVVhobFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FHVnRPVmxXUlZKNlRWVTVkVmxXYUhSV1JFWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1RVJYcE5la1Y0VDBSamVrMTZRWE5OVkdNMVQwUkZNRTFVVFhwTlZFVTBUbnBOZWsxRGQybFdWMlExVFVka1lVMVdiRlJWVmtwTVUyMUdUV0pzUmxKaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmQxb3hiM2hYVms1U1ZXdDBTMWxWZUhWVlZrWnpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -175170,12 +175246,12 @@
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
             "conversation.model_no_reply_needed": 104,
-            "conversation.model_reply": 28,
-            "conversation.draft_anchor_mismatch": 11,
-            "conversation.insufficient_reply_quality": 18,
+            "conversation.model_reply": 29,
+            "conversation.draft_anchor_mismatch": 12,
+            "conversation.insufficient_reply_quality": 19,
             "conversation.model_uncertain_keep": 12,
-            "nested.model_criticism_keep": 14,
-            "nested.model_banter_keep": 16,
+            "nested.model_criticism_keep": 17,
+            "nested.model_banter_keep": 17,
             "conversation.review_performance_context": 11,
             "tactics.model_criticism_keep": 1,
             "conversation.ready": 9,
@@ -175190,7 +175266,7 @@
             "result.review_unconfirmed": 1,
             "nested.moderation_unconfirmed": 6,
             "nested.review_unconfirmed": 6,
-            "nested.model_no_reply_needed": 21,
+            "nested.model_no_reply_needed": 23,
             "conversation.draft_club_only": 3,
             "result.model_banter_keep": 1,
             "conversation.draft_length": 2,
@@ -175377,7 +175453,9 @@
       "discovery_timestamp": 1798210642.0334551,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798211887.0462549
     },
     {
       "video_id": 1084774,
@@ -175404,7 +175482,9 @@
       "discovery_timestamp": 1798210642.448214,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798211907.5010219
     },
     {
       "video_id": 0,
@@ -175684,7 +175764,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798208551.3942962
+      "next_media_attempt": 1798212403.5972412,
+      "long_review_attempt_at": 1798210723.597241
     },
     {
       "video_id": 1084750,
@@ -220473,14 +220554,17 @@
         "generation": 1,
         "sha256": "e6bdf7cfa7371c0b8580697f1234d0123c8136fcbe436653feb09851ca7a9d6c",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nواکنش حنیف عمران‌زاده به شعار هواداران پرسپولیس درباره دویدن او پشت سر مهدی طارمی!\nhttps://www.instagram.com/p/DhX_fapNHJm/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798208924.0\nشورت | 25 ثانیه | 720×1280\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nواکنش حنیف عمران‌زاده به شعار هواداران پرسپولیس درباره دویدن او پشت سر مهدی طارمی!\nhttps://www.instagram.com/p/DhX_fapNHJm/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798208924.0\nشورت | 25 ثانیه | 720×1280\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3677
       }
     },
     "updated_at": 1798207454.5213232,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "5631891A7E08"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -222717,7 +222801,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 629,
       "unclassified": 6,
       "ambiguous": 110,
