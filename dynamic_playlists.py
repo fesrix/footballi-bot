@@ -824,6 +824,8 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
         summary.update(queued=queued, verified_missing=len(checked_missing),
                        missing_examples=checked_missing[:8] if not auto else [])
     except HttpError as exc:
+        from footballi_uploader import note_maintenance_quota
+        note_maintenance_quota(state, exc)
         summary["status"] = f"deferred (YouTube HTTP {exc.resp.status})"
     finally:
         summary.update(added_today=daily["added"], archive_added_today=daily["archive_added"],
@@ -832,14 +834,24 @@ def run(youtube, state, mode, persist, *, now=None, deadline=None):
 
 
 def main():
-    from footballi_uploader import get_youtube_client, load_state, save_state
+    from footballi_uploader import (get_youtube_client, load_state, save_state,
+                                    routine_maintenance_due)
 
     mode = os.getenv("FOOTBALLI_DYNAMIC_PLAYLISTS", "report").strip().lower()
     if mode not in {"report", "auto"}:
         return
     state = load_state()
+    routine = os.getenv("FOOTBALLI_ROUTINE_MAINTENANCE") == "true"
+    if not routine_maintenance_due(state, "dynamic_playlists", routine=routine):
+        return
+    if routine:
+        save_state(state)
     run(get_youtube_client(), state, mode, save_state)
-    print("[DYNAMIC-PLAYLISTS]", json.dumps(state["dynamic_playlists"]["summary"], ensure_ascii=False))
+    summary = state["dynamic_playlists"]["summary"]
+    if routine and summary.get("status") in {"ready", "invalid_classifications"}:
+        state["routine_maintenance"]["dynamic_playlists"]["complete"] = True
+        save_state(state)
+    print("[DYNAMIC-PLAYLISTS]", json.dumps(summary, ensure_ascii=False))
 
 
 if __name__ == "__main__":
