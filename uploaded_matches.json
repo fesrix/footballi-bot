@@ -1819,7 +1819,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 599,
+      "attempt_count": 600,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1890,7 +1890,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 474,
+      "attempt_count": 475,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1945,7 +1945,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 223,
+      "attempt_count": 224,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1958,6 +1958,67 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084746,
+      "published_at": 1798205467.0,
+      "discovered_at": 1798205475.0095446,
+      "url": "https://footballi.net/video/1084746/ورود-بازیکنان-فولاد-و-گل-گهر-به-ورزشگاه-و-گرم-کردن-قبل-از-مسابقه",
+      "title": "ورود بازیکنان فولاد و گل گهر به ورزشگاه و گرم کردن قبل از مسابقه",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,لیگ برتر انگلیس,رامین رضاییان,فولاد خوزستان,حامد لک,گل‌گهر سیرجان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/25/tus-78f71333-60d1-4088-92ad-86732890ff0f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/gsQMDqU8PKLrBa10d3c4ohYR9ubAlqmH1Q3ArY43.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084746/ورود-بازیکنان-فولاد-و-گل-گهر-به-ورزشگاه-و-گرم-کردن-قبل-از-مسابقه",
+      "source_published_at": 1798205467.0,
+      "source_first_seen_at": 1798205474.321375,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798205475.0097136,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "slow_review_transfer": true,
+      "long_review_attempt_at": 1798205526.9868953,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "download_failures": 2,
+      "source_website_title": "ورود بازیکنان فولاد و گل گهر به ورزشگاه و گرم کردن قبل از مسابقه",
+      "source_website_description": "",
+      "source_website_og_description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,لیگ برتر انگلیس,رامین رضاییان,فولاد خوزستان,حامد لک,گل‌گهر سیرجان",
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:ورزشگاه",
+      "fixture_id": "c2dbc4738c85328d",
+      "fixture_relation": "both_teams",
+      "priority_until": "2026-12-25T23:34:20.847230+03:30",
+      "home_team": "فولاد خوزستان",
+      "away_team": "گل گهر سیرجان",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-25T17:34:20.847230+03:30",
+      "duration_seconds": 313.246,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T13:31:07+00:00",
+        "duration_seconds": 313.246,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -5523,7 +5584,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084754,
+  "max_seen_video_id": 1084756,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -124200,12 +124261,12 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T17:33:15.757046+03:30",
-    "new_web_candidates": 7,
+    "finished_at": "2026-12-25T17:35:52.889110+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "review_download_failed": 4
+      "download_failed": 1
     },
     "uploads": {
       "main": 0,
@@ -124229,12 +124290,12 @@
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 342,
-        "editorial_approval_missing": 12,
+        "editorial_approval_missing": 11,
         "quality_or_format_rejected": 656,
         "missing_audio": 7
       }
     },
-    "queue_size": 3,
+    "queue_size": 4,
     "daily_uploads": {
       "main": 2,
       "short": 9,
@@ -174928,34 +174989,34 @@
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 301,
+      "read": 305,
       "write": 1200,
       "moderation_write": 700
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 301,
+      "read_units": 305,
       "write_units": 1200,
       "moderation_write_units": 700
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZDAxNlFYaE5WRTAxVFZSVk0wNUVSWE5OVkdNMVRsUkJlazFFUlhoTmVtdDRUbFJqTUUxVGQybFdWMlEwWWpCc1JtSkVaSFZTTUVaMFlteENSbEZyT1dGa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RsTlZWbk5PTWpWSVVWY3hkVlZGVmtOVU1YQXdUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -175132,6 +175193,7 @@
   },
   "last_successful_run_slot": 999004,
   "footballi_recent_publications": {
+    "1084756": 1798207490.979682,
     "1084754": 1798207292.3082433,
     "1084752": 1798207292.3082433,
     "1084751": 1798207292.3082433,
@@ -175230,46 +175292,45 @@
     "1084551": 1798126297.2431772,
     "1084550": 1798125633.9376295,
     "1084541": 1798124521.7122402,
-    "1084540": 1798124521.7122402,
-    "1084539": 1798124521.7122402
+    "1084540": 1798124521.7122402
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "3422a2ea3470258a",
+        "fixture_id": "ea271dad967e5e80",
         "home_team": "نساجی مازندران",
         "away_team": "صنعت نفت آبادان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T17:31:03.885740+03:30",
+        "kickoff_at": "2026-12-25T17:34:20.847230+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T17:31:03.885740+03:30",
+        "fetched_at": "2026-12-25T17:34:20.847230+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "fd9176614622bf42",
+        "fixture_id": "0fc328c11a3357a7",
         "home_team": "پرسپولیس",
         "away_team": "چادرملو اردکان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T17:31:03.885740+03:30",
+        "kickoff_at": "2026-12-25T17:34:20.847230+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T17:31:03.885740+03:30",
+        "fetched_at": "2026-12-25T17:34:20.847230+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "902c0889b1d7ab04",
+        "fixture_id": "c2dbc4738c85328d",
         "home_team": "فولاد خوزستان",
         "away_team": "گل گهر سیرجان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T17:31:03.885740+03:30",
+        "kickoff_at": "2026-12-25T17:34:20.847230+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T17:31:03.885740+03:30",
+        "fetched_at": "2026-12-25T17:34:20.847230+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-25T17:31:03.885740+03:30",
+    "fetched_at": "2026-12-25T17:34:20.847230+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -175390,35 +175451,6 @@
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
       "next_media_attempt": 1798208594.2201266
-    },
-    {
-      "video_id": 1084746,
-      "published_at": 1798205467.0,
-      "discovered_at": 1798205475.0095446,
-      "url": "https://footballi.net/video/1084746/ورود-بازیکنان-فولاد-و-گل-گهر-به-ورزشگاه-و-گرم-کردن-قبل-از-مسابقه",
-      "title": "ورود بازیکنان فولاد و گل گهر به ورزشگاه و گرم کردن قبل از مسابقه",
-      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,لیگ برتر انگلیس,رامین رضاییان,فولاد خوزستان,حامد لک,گل‌گهر سیرجان",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/25/tus-78f71333-60d1-4088-92ad-86732890ff0f.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/gsQMDqU8PKLrBa10d3c4ohYR9ubAlqmH1Q3ArY43.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084746/ورود-بازیکنان-فولاد-و-گل-گهر-به-ورزشگاه-و-گرم-کردن-قبل-از-مسابقه",
-      "source_published_at": 1798205467.0,
-      "source_first_seen_at": 1798205474.321375,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798205475.0097136,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "slow_review_transfer": true,
-      "long_review_attempt_at": 1798205526.9868953
     },
     {
       "video_id": 1084740,
@@ -220092,7 +220124,7 @@
         "video_id": "6limd5GluWs"
       },
       "footballi:1084746": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "b062cc13c95117c030e04ce84385d4f6",
         "generation": 1,
@@ -220108,20 +220140,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798207454.5213232,
-    "keyboard_codes": [
-      "B062CC13C951"
-    ],
-    "receipts": {
-      "3674": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -222330,7 +222358,8 @@
     "footballi:1084741": "excluded_content",
     "footballi:1084752": "excluded_content",
     "footballi:1084751": "excluded_content",
-    "footballi:1084748": "excluded_content"
+    "footballi:1084748": "excluded_content",
+    "footballi:1084756": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
