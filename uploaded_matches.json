@@ -1817,7 +1817,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 592,
+      "attempt_count": 593,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1888,7 +1888,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 467,
+      "attempt_count": 468,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1943,7 +1943,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 216,
+      "attempt_count": 217,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -1956,6 +1956,61 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1084718,
+      "published_at": 1798198717.0,
+      "discovered_at": 1798200123.4987047,
+      "url": "https://footballi.net/video/1084718/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C%D9%85-%D9%88-%D8%B1%D9%82%DB%8C%D8%A8-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85",
+      "title": "بانوی هوادار پرسپولیس: ما پرسپولیسیم و رقیب نداریم",
+      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | اختصاصی,پرسپولیس,حواشی,هواداران,هواداران پرسپولیس",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/25/tus-b8ecf8e0-185d-4b66-8a79-34ee9361853b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/9mXxkxLviN6LHKrYTqdMUvQQKi85SKO2WMu3CgZH.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084718/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C%D9%85-%D9%88-%D8%B1%D9%82%DB%8C%D8%A8-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85",
+      "source_published_at": 1798198717.0,
+      "source_first_seen_at": 1798200122.3181224,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798200123.498847,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:هوادار",
+      "fixture_id": "0e9879c95e489cf3",
+      "fixture_relation": "home_team",
+      "priority_until": "2026-12-25T22:15:00+03:30",
+      "home_team": "پرسپولیس",
+      "away_team": "چادرملو اردکان",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-25T16:15:00+03:30",
+      "duration_seconds": 147.714,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T11:38:37+00:00",
+        "duration_seconds": 147.714,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -5516,7 +5571,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084724,
+  "max_seen_video_id": 1084727,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -124139,8 +124194,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T15:32:31.460685+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-25T12:16:48.456056+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -124160,24 +124215,6 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 342,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 653,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 2,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798187520.586743,
@@ -174839,6 +174876,7 @@
   },
   "last_successful_run_slot": 999000,
   "footballi_recent_publications": {
+    "1084727": 1798201008.2615047,
     "1084724": 1798200122.3181224,
     "1084722": 1798200122.3181224,
     "1084720": 1798200122.3181224,
@@ -174937,20 +174975,19 @@
     "1084514": 1798120342.9931147,
     "1084513": 1798120342.9931147,
     "1084512": 1798119078.8840265,
-    "1084511": 1798119078.8840265,
-    "1084510": 1798119078.8840265
+    "1084511": 1798119078.8840265
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "1939a042f7d18cb1",
+        "fixture_id": "3df93ff5b9f04931",
         "home_team": "نساجی مازندران",
         "away_team": "صنعت نفت آبادان",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-25T15:31:29.367278+03:30",
+        "kickoff_at": "2026-12-25T15:46:28.477592+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T15:31:29.367278+03:30",
+        "fetched_at": "2026-12-25T15:46:28.477592+03:30",
         "parser_version": 1
       },
       {
@@ -174961,7 +174998,7 @@
         "kickoff_at": "2026-12-25T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T15:31:29.367278+03:30",
+        "fetched_at": "2026-12-25T15:46:28.477592+03:30",
         "parser_version": 1
       },
       {
@@ -174972,7 +175009,7 @@
         "kickoff_at": "2026-12-25T17:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T15:31:29.367278+03:30",
+        "fetched_at": "2026-12-25T15:46:28.477592+03:30",
         "parser_version": 1
       },
       {
@@ -174983,11 +175020,11 @@
         "kickoff_at": "2026-12-25T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-25T15:31:29.367278+03:30",
+        "fetched_at": "2026-12-25T15:46:28.477592+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-25T15:31:29.367278+03:30",
+    "fetched_at": "2026-12-25T15:46:28.477592+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -175021,33 +175058,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1084718,
-      "published_at": 1798198717.0,
-      "discovered_at": 1798200123.4987047,
-      "url": "https://footballi.net/video/1084718/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C%D9%85-%D9%88-%D8%B1%D9%82%DB%8C%D8%A8-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85",
-      "title": "بانوی هوادار پرسپولیس: ما پرسپولیسیم و رقیب نداریم",
-      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | اختصاصی,پرسپولیس,حواشی,هواداران,هواداران پرسپولیس",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/25/tus-b8ecf8e0-185d-4b66-8a79-34ee9361853b.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/9mXxkxLviN6LHKrYTqdMUvQQKi85SKO2WMu3CgZH.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1084718/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C%D9%85-%D9%88-%D8%B1%D9%82%DB%8C%D8%A8-%D9%86%D8%AF%D8%A7%D8%B1%DB%8C%D9%85",
-      "source_published_at": 1798198717.0,
-      "source_first_seen_at": 1798200122.3181224,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798200123.498847,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1084712,
@@ -219584,7 +219594,7 @@
         "video_id": "D6AiY4qvTO4"
       },
       "footballi:1084718": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "eda5f798a7d274bfca229289a23f54a3",
         "generation": 1,
@@ -219600,15 +219610,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1798200982.7300673,
     "keyboard_codes": [],
-    "receipts": {
-      "3669": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0,
     "keyboard_decisions_pending": true
@@ -221808,7 +221817,8 @@
     "footballi:1084713": "excluded_content",
     "footballi:1084711": "excluded_content",
     "footballi:1084722": "excluded_content",
-    "footballi:1084720": "excluded_content"
+    "footballi:1084720": "excluded_content",
+    "footballi:1084727": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
