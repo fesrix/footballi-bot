@@ -3,7 +3,7 @@
 
 This module is deliberately file-based so it can run in a free GitHub Actions
 job without a database or another hosted service. Analytics data is delayed by
-YouTube, so the query ends two days ago and is refreshed on every scheduled run.
+YouTube, so the query ends two days ago and is refreshed periodically during routine runs.
 """
 
 import json
@@ -17,7 +17,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 
-from footballi_uploader import load_state, save_state
+from footballi_uploader import load_state, save_state, routine_maintenance_due, note_maintenance_quota
 from learning import PACIFIC, build_policy, timestamp
 
 
@@ -341,15 +341,28 @@ def _collect_first_three_days(state, service, complete_through):
 
 
 def main() -> int:
+    state = load_state()
+    routine = os.getenv("FOOTBALLI_ROUTINE_MAINTENANCE") == "true"
+    if not routine_maintenance_due(state, "analytics", routine=routine):
+        return 0
+    if routine:
+        save_state(state)
     try:
-        sync_analytics()
+        sync_analytics(state)
+        if routine:
+            state["routine_maintenance"]["analytics"]["complete"] = True
+            save_state(state)
     except AnalyticsUnavailable as exc:
         print(f"[ANALYTICS-SKIP] {exc}")
     except HttpError as exc:
-        print(f"[ANALYTICS-WARN] YouTube Analytics API request failed: {exc}")
+        if note_maintenance_quota(state, exc):
+            save_state(state)
+            print("[ANALYTICS-SKIP] API quota exhausted; maintenance deferred.")
+            return 0
+        print(f"[ANALYTICS-WARN] YouTube Analytics API request failed: HTTP {exc.resp.status}")
         return 1
     except Exception as exc:
-        print(f"[ANALYTICS-WARN] Analytics sync failed: {exc}")
+        print(f"[ANALYTICS-WARN] Analytics sync failed: {type(exc).__name__}")
         return 1
     return 0
 
