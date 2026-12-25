@@ -2007,12 +2007,27 @@
       "discovery_timestamp": 1798214500.1531425,
       "attempt_count": 4,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798216130.5585477
+      "verified_is_short": false,
+      "duration_seconds": 294.628,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T16:00:25+00:00",
+        "duration_seconds": 294.628,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -124634,11 +124649,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-25T16:24:41.889170+00:00",
+    "finished_at": "2026-12-25T20:01:28.323522+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 2
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -124655,6 +124672,24 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 342,
+        "editorial_approval_missing": 30,
+        "quality_or_format_rejected": 660,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 6,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 3
     }
   },
   "last_short_upload_timestamp": 1798213739.126335,
@@ -175676,21 +175711,85 @@
         "reply_id": "UgwXR29UxSD95eIRNqh4AaABAg.AeqgpPI4XaZAeqh3vCSdy7",
         "video": "aRY9Mu8EwT0",
         "reply_basis": "conversation"
+      },
+      "UgwnXFIvOH433fEQTSR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2887b2540620cfff812f32a545740de3944d8ae868a87c72d7d31be49e471802",
+        "reviewed_at": 1798216297,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwK6G6Xg_8PuoBoACB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7263a61681d2d4b2032f5a36ac2a868ab44428a1fce09cc733aff31dd59704be",
+        "reviewed_at": 1798216297,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwlUZimzyrXML1gk3F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d259b207427e0a4ac94d1b9550289e7a000944adf8afb49b8a75e127b2d9d23b",
+        "reviewed_at": 1798216297,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxzpNG5_vDp7pdihB94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "89572f33a1f82a6848f2a5142a5dcded0be5c35cd3737e170b7cb000e2e55d02",
+        "reviewed_at": 1798216297,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxJM4o2_fWgxWA0ORN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8127f46f239036641b1dfb54908a34062551adad26cc2fd19326512bb5ed85ad",
+        "reviewed_at": 1798216297,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxDbQeK9tQAp6W7fzx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ce656c54cf430b45528e292063e2ed808057a2728d49229132b2c0b407d33290",
+        "reviewed_at": 1798216298,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwXR29UxSD95eIRNqh4AaABAg.AeqgpPI4XaZAeqi8RGJ8Vf": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "63c0456e115eb4d875c74319cd1828cf20e0b57b7d16c53a335aa8c68e9a35c6",
+        "reviewed_at": 1798216298,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzsRjw3nq0UUeu9nQd4AaABAg.Aeqc0d_WdEVAeqiCv4shdg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f907f5a87271c588cc384edf82ad7415f2a51f512acde1b4acfd8827605e3e2f",
+        "reviewed_at": 1798216298,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-25",
-      "read": 381,
+      "read": 389,
       "write": 1350,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
-      "replied": 1,
+      "reviewed_no_reply": 8,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -175701,14 +175800,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 381,
+      "read_units": 389,
       "write_units": 1350,
       "moderation_write_units": 800
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1NlJYaFBSR2N6VFhwRmVVMVVXWE5OVkdNMVRucEZNMDFVUlRSUFJHTjZUVlJKZUU1cGQybFdWMlEwWTBoV2FsbHVSbE5ZTTJoYVpWUnNkbGxxV1RKalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2QyUlhUbWxqVmtwbVpVWnNOVTlYT1dsT2FscDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA1NlJURk5SRVV4VFZSVk1FMTZSWE5OVkdNMVRucEJNMDFVVlhkTlZGVjRUbFJSZWsxVGQybFdWMlF6VjJzMVpsTXdXbFpWZVRGeFZGYzFWMkpyTVZwYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1lWUnNPVXhTYkZaVVRGZHdUbUpzV25WVVZteHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -175838,20 +175937,20 @@
           },
           "2026-12-25": {
             "conversation.model_criticism_keep": 195,
-            "conversation.model_banter_keep": 145,
+            "conversation.model_banter_keep": 150,
             "conversation.model_delete": 46,
             "conversation.moderation_unconfirmed": 35,
             "conversation.review_unconfirmed": 34,
             "conversation.invalid_or_missing": 16,
             "result.invalid_or_missing": 2,
             "result.model_criticism_keep": 14,
-            "conversation.model_no_reply_needed": 109,
+            "conversation.model_no_reply_needed": 110,
             "conversation.model_reply": 34,
             "conversation.draft_anchor_mismatch": 16,
             "conversation.insufficient_reply_quality": 23,
             "conversation.model_uncertain_keep": 13,
             "nested.model_criticism_keep": 17,
-            "nested.model_banter_keep": 19,
+            "nested.model_banter_keep": 20,
             "conversation.review_performance_context": 11,
             "tactics.model_criticism_keep": 1,
             "conversation.ready": 10,
@@ -175866,7 +175965,7 @@
             "result.review_unconfirmed": 1,
             "nested.moderation_unconfirmed": 6,
             "nested.review_unconfirmed": 6,
-            "nested.model_no_reply_needed": 25,
+            "nested.model_no_reply_needed": 26,
             "conversation.draft_club_only": 3,
             "result.model_banter_keep": 1,
             "conversation.draft_length": 2,
@@ -176080,7 +176179,9 @@
       "discovery_timestamp": 1798215880.8355296,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798216026.1591306
     },
     {
       "video_id": 1084815,
@@ -176107,7 +176208,9 @@
       "discovery_timestamp": 1798215881.0937555,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1084814,
@@ -176134,7 +176237,9 @@
       "discovery_timestamp": 1798215881.3550436,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798217398.755357
     },
     {
       "video_id": 1084813,
@@ -176161,7 +176266,9 @@
       "discovery_timestamp": 1798215881.8891397,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798217486.1591527
     },
     {
       "video_id": 1084811,
@@ -221600,7 +221707,7 @@
         "video_id": "0P-tY0gZ3bA"
       },
       "footballi:1084803": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "0f2d4338281e78ead8f01e98128cd83b",
         "generation": 1,
@@ -221616,7 +221723,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084781": {
         "status": "published",
@@ -221646,14 +221755,17 @@
         "generation": 1,
         "sha256": "ec54a85665fd6d3b42691978455e89cb05c696813487865f4a1c175e1dfb3a9a",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nعارف غلامی: از نظر تاکتیکی بازی به نفع ما نبود\nhttps://footballi.net/video/1084818/%D8%B9%D8%A7%D8%B1%D9%81-%D8%BA%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B8%D8%B1-%D8%AA%D8%A7%DA%A9%D8%AA%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D9%86%D9%81%D8%B9-%D9%85%D8%A7-%D9%86%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798215783.0\nویدیوی اصلی | 162 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nعارف غلامی: از نظر تاکتیکی بازی به نفع ما نبود\nhttps://footballi.net/video/1084818/%D8%B9%D8%A7%D8%B1%D9%81-%D8%BA%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%B2-%D9%86%D8%B8%D8%B1-%D8%AA%D8%A7%DA%A9%D8%AA%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D9%86%D9%81%D8%B9-%D9%85%D8%A7-%D9%86%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798215783.0\nویدیوی اصلی | 162 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 3707
       }
     },
     "updated_at": 1798214765.2150855,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "3593D8C8F7B4"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -223884,7 +223996,7 @@
       "added": 6,
       "new_added": 6,
       "archive_added": 0,
-      "classified_attempts": 31
+      "classified_attempts": 32
     },
     "weekly": {
       "since": "2026-12-21",
@@ -223894,8 +224006,8 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-25",
-      "status": "invalid_classifications",
-      "scanned": 633,
+      "status": "ready",
+      "scanned": 634,
       "unclassified": 7,
       "ambiguous": 110,
       "ambiguous_examples": [
@@ -231843,6 +231955,17 @@
         "signature": "53f0174da225956714576854bf77cdfe84ccad8c82c867acad97e81c0f630829",
         "checked_day": "2026-12-25",
         "invalid_attempts": 1
+      },
+      "daobfDEYMqg": {
+        "title": "سعید دقیقی: حتی بازیهایی که شکست خوردیم خیلی خوب بودیم",
+        "published_at": "2026-12-25T16:23:42Z",
+        "generation": 4,
+        "signature": "bb1ddbb88cfc634de46efcb623c3791552dd6f7f66eaa886fea8e46880835740",
+        "checked_day": "2026-12-25",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
