@@ -18,16 +18,16 @@
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 650 videos: The file did not pass the video quality or format checks.
-- Telegram review, 341 videos: Declined during Telegram review.
-- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
+- Telegram review, 651 videos: The file did not pass the video quality or format checks.
+- Telegram review, 342 videos: Declined during Telegram review.
 
 ### Comments
-- Found 19 new comments; reviewed 88.
-- Sent 0 replies, removed 2 comments, and kept 86 without a reply.
-- 225 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 10 new comments; reviewed 94.
+- Sent 1 replies, removed 2 comments, and kept 91 without a reply.
+- 141 still in the queue; 2 queued for AI retry in this run; 0 processing errors.
+- The AI did not return usable decisions. Affected comments stay queued for retry.
 
 ## Performance by category
 
