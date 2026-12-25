@@ -2798,7 +2798,7 @@ INSTAGRAM_LINK_MAX_ATTEMPTS = 3
 INSTAGRAM_LINK_EXPIRY = 48 * 3600
 
 
-def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
+def prepare_telegram_link_requests(reviewer, state, media_directory, deadline, *, instagram_only=False):
     """Bind authenticated publishing requests to the actual bytes before queue admission."""
     review = telegram.review_state(state)
     requests = review.get("link_requests", {})
@@ -2809,8 +2809,11 @@ def prepare_telegram_link_requests(reviewer, state, media_directory, deadline):
     for key, request in list(requests.items()):
         if telegram.preview_only() or deadline - time.monotonic() < 210:
             break
+        reel_review = request.get("instagram_review") is True and key.startswith("instagram:")
+        if instagram_only and not reel_review:
+            continue
         old = review["items"].get(key)
-        if request.get("instagram_review") is True and key.startswith("instagram:"):
+        if reel_review:
             now = time.time()
             received = request.setdefault("received_at", now)
             attempts = safe_int(request.get("attempts"))
@@ -3189,7 +3192,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
         discovered = timestamp(item.get("discovery_timestamp") or item.get("discovered_at"))
         record = items.get(telegram.source_id(item), {})
         revision = record.get("status") == "file_changed" and record.get("request_message_id")
-        return (not revision, not footballi_show(item), not originals.editorial_review_topic(item),
+        direct_reel = originals.official_reel(item) and item.get("instagram_private_review_required") is True
+        return (not revision, not direct_reel, not footballi_show(item), not originals.editorial_review_topic(item),
                 discovered.timestamp() if discovered else 0)
 
     waiting = ([prefetched_review[0]] if prefetched_review else
@@ -3820,10 +3824,16 @@ def main():
                 merge_queue([])
             process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                           seen_mp4s, media_directory, deadline, priority_only=True, trusted_only=True)
-        if reviewer and youtube and not platform_upload_block(state, quota_key):
-            requested = prepare_telegram_link_requests(reviewer, state, media_directory, deadline)
-            if requested:
-                merge_queue(requested)
+        if reviewer:
+            can_publish = bool(youtube) and not platform_upload_block(state, quota_key)
+            # Direct Reels produce a private review card, not a YouTube write.
+            # Keep explicit website/force publication requests on their old gate.
+            if can_publish or any(key.startswith("instagram:") and row.get("instagram_review") is True
+                                 for key, row in telegram.review_state(state).get("link_requests", {}).items()):
+                requested = prepare_telegram_link_requests(reviewer, state, media_directory, deadline,
+                                                           instagram_only=not can_publish)
+                if requested:
+                    merge_queue(requested)
         if youtube:
             process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                           seen_mp4s, media_directory, deadline, priority_only=True)
