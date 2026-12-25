@@ -379,7 +379,7 @@ class LargeMediaQueueTests(unittest.TestCase):
                      patch.object(uploader, "get_exact_video_dimensions", return_value=(1280,720,119 if case=="short_duration" else 200)), \
                      patch.object(uploader.media_utils, "inspect_audio_file", return_value=("silent_audio", None)), \
                      patch.object(uploader.originals, "audit_with_ai") as audit:
-                    uploader.process_large_media()
+                    uploader.process_one_long_review(state, time.monotonic()+1680)
                     if case in {"cap", "rejected", "expired"}:
                         refresh.assert_not_called()
                     else:
@@ -470,6 +470,125 @@ class LargeMediaQueueTests(unittest.TestCase):
             self.assertTrue(uploader.approved_large_media_retry(reviewed, saved))
             card["approval"]["sha256"] = "e" * 64
             self.assertIsNone(uploader.approved_large_media_retry(reviewed, saved))
+
+    def test_multiple_slow_sources_defer_in_same_ordinary_run(self):
+        state, base = self.review_state()
+        base.pop("download_failures")
+        candidates = [dict(base, url=f"https://footballi.net/video/{123456+i}",
+                           video_id=str(123456+i),
+                           mp4_url=f"https://vod.cdnboks.com/source{i}.mp4")
+                      for i in range(4)]
+        state["originals_waiting"] = candidates
+        # Both sub-128 MiB slow files and large slow files must get the hint,
+        # even after a previous candidate has yielded.
+        clock = [100.]
+        responses = []
+        for size in (32, 96, 160, 240):
+            def chunks():
+                clock[0] += 21
+                yield b"x" * 256 * 1024
+                self.fail("source should have yielded before its next chunk")
+            r = Mock(status_code=200, headers={"Content-Length": str(size*large_media.MIB)}, history=[])
+            r.iter_content.return_value = chunks()
+            responses.append(r)
+        reviewer = Mock()
+        with tempfile.TemporaryDirectory() as folder, patch.object(uploader, "save_state"), \
+             patch.object(time, "monotonic", side_effect=lambda: clock[0]), \
+             patch.object(uploader.media_utils.requests, "get") as get:
+            get.return_value.__enter__.side_effect = responses
+            uploader.propose_telegram_reviews(reviewer, state, folder, 600)
+            self.assertEqual(get.call_count, 4)
+            self.assertFalse(Path(folder, "review.mp4.part").exists())
+            self.assertFalse(Path(folder, "review.mp4").exists())
+        self.assertTrue(all(c.get("slow_review_transfer") for c in candidates))
+        self.assertTrue(all("download_failures" not in c for c in candidates))
+        reviewer.send_card.assert_not_called()
+
+    def test_partial_read_timeout_immediately_defers_only_exact_review(self):
+        for size_hint in (None, (3001, large_media.MAX_BYTES)):
+            with self.subTest(size_hint=size_hint), tempfile.TemporaryDirectory() as folder, \
+                 patch.object(uploader.media_utils.requests, "get") as get:
+                response = get.return_value.__enter__.return_value
+                response.status_code = 200
+                response.history = []
+                response.headers = {"Content-Length": str(32*large_media.MIB)}
+                def chunks():
+                    yield b"x" * 4096
+                    raise uploader.media_utils.requests.Timeout
+                response.iter_content.return_value = chunks()
+                path = Path(folder, "review.mp4")
+                if size_hint:
+                    with self.assertRaises(uploader.media_utils.SlowReviewTransfer):
+                        uploader.media_utils.download_file(VIDEO_URL, str(path), review_size_range=size_hint)
+                else:
+                    self.assertFalse(uploader.media_utils.download_file(VIDEO_URL, str(path)))
+                self.assertFalse(path.exists())
+                self.assertFalse(Path(str(path)+".part").exists())
+
+    def test_bounded_long_worker_reviews_three_distinct_files_then_next_run(self):
+        state, base = self.review_state()
+        candidates = [dict(base, url=f"https://footballi.net/video/{123456+i}",
+                           video_id=str(123456+i), mp4_url=f"https://vod.cdnboks.com/source{i}.mp4",
+                           next_media_attempt=time.time()-100+i)
+                      for i in range(4)]
+        state["originals_waiting"] = candidates
+        fresh = {row["url"]:row for row in candidates}
+        reviewer = uploader.telegram.TelegramReview("fixture", 91)
+        def download(url, referer, path, *args, **kwargs):
+            Path(path).write_bytes((url.encode()*4096)[:65536])
+            return "complete"
+        with tempfile.TemporaryDirectory() as folder, \
+             patch.object(uploader, "STATE_FILE", str(Path(folder)/"state.json")), \
+             patch.object(uploader, "load_state", return_value=state), \
+             patch.object(uploader.telegram.TelegramReview, "from_env", return_value=reviewer), \
+             patch.object(reviewer, "call", side_effect=[{"message_id":i} for i in range(50,54)]) as send, \
+             patch.object(reviewer, "refresh_keyboard"), \
+             patch.object(uploader, "get_youtube_client", side_effect=AssertionError), \
+             patch.object(uploader, "extract_video_page_details", side_effect=lambda url, **kw: fresh[url].copy()), \
+             patch.object(large_media, "probe", return_value=None), \
+             patch.object(large_media, "download", side_effect=download) as transfer, \
+             patch.object(uploader.originals, "audit_with_ai", return_value="approved"), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None, -1)), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1280,720,240)):
+            uploader.process_large_media()
+            self.assertEqual(transfer.call_count, 3)
+            self.assertEqual(send.call_count, 3)
+            self.assertEqual(len(state["telegram_review"]["items"]), 3)
+            uploader.process_large_media()
+            self.assertEqual(transfer.call_count, 4)
+            self.assertEqual(send.call_count, 4)
+            self.assertEqual(len(state["telegram_review"]["items"]), 4)
+            self.assertTrue(all(c["status"]=="waiting" for c in state["telegram_review"]["items"].values()))
+            self.assertFalse(state["pending_queue"])
+
+    def test_long_worker_stops_at_source_throttle(self):
+        state, base = self.review_state()
+        second = dict(base, url="https://footballi.net/video/123457", video_id="123457",
+                      mp4_url="https://vod.cdnboks.com/second.mp4")
+        state["originals_waiting"].append(second)
+        until = time.time() + 1800
+        with patch.object(uploader.telegram.TelegramReview, "from_env", return_value=Mock()), \
+             patch.object(uploader, "save_state"), \
+             patch.object(uploader, "extract_video_page_details", return_value=base.copy()), \
+             patch.object(large_media, "probe", side_effect=large_media.Throttled(until)) as probe, \
+             patch.object(large_media, "download") as transfer:
+            uploader.process_long_review(state, time.monotonic()+1680)
+        probe.assert_called_once()
+        transfer.assert_not_called()
+        self.assertGreaterEqual(base["next_media_attempt"], until)
+        self.assertNotIn("long_review_attempt_at", second)
+
+    def test_shared_review_deadline_prevents_second_start(self):
+        clock = [100.]
+        state = {}
+        deadline = 1780.
+        def one(*args):
+            clock[0] = 1700.
+            return True
+        with patch.object(time, "monotonic", side_effect=lambda: clock[0]), \
+             patch.object(uploader, "process_one_long_review", side_effect=one) as worker:
+            uploader.process_long_review(state, deadline)
+        worker.assert_called_once_with(state, deadline, None)
 
     def test_progress_is_bounded_and_has_no_urls(self):
         log = io.StringIO()

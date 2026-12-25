@@ -153,13 +153,13 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
     if not clean_u:
         return False
     partial_path = dest_path + ".part"
+    size = received = 0
     try:
         started = time.monotonic()
         headers = {**HEADERS, "Referer": requests.utils.requote_uri(referer)} if referer else HEADERS
         with requests.get(clean_u, headers=headers, stream=True,
                           timeout=(min(10, max_seconds), min(30, max_seconds))) as r:
             r.raise_for_status()
-            size = 0
             if review_size_range and r.status_code == 200 and not r.history and not r.headers.get("Content-Range"):
                 length = r.headers.get("Content-Length", "")
                 if (r.headers.get("Content-Encoding", "identity").lower() == "identity"
@@ -175,11 +175,12 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
                             print("[WARN] Media download exceeded the byte limit.")
                             return False
                         f.write(chunk)
+                        received = f.tell()
                         # Scheduling hint only. No partial bytes survive this transfer.
                         if size:
                             elapsed = time.monotonic() - started
-                            if (elapsed >= 20 and f.tell() < size / 3
-                                    and size * elapsed > 1.5 * max_seconds * f.tell()):
+                            if (elapsed >= 20 and received < size / 3
+                                    and size * elapsed > 1.2 * max_seconds * received):
                                 raise SlowReviewTransfer
         if os.path.getsize(partial_path) <= min_bytes:
             return False
@@ -189,6 +190,11 @@ def download_file(url, dest_path, min_bytes=3_000, *, referer=None, max_seconds=
         raise
     except Exception as exc:
         reason, refreshable = download_failure_reason(exc)
+        # A verified identity response with actual progress need not waste another
+        # short attempt. Header failures, redirects, refusal and throttling retain
+        # ordinary backoff; the independent long worker verifies the full bytes.
+        if size and 0 < received < size and refreshable:
+            raise SlowReviewTransfer from exc
         print(f"[WARN] Media download: {reason}.")
         if failure_report is not None:
             failure_report.append(refreshable)
