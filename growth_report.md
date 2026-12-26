@@ -7,25 +7,25 @@
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Not run in this execution.
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
 - **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Failed. Open the Process one approved large-video retry step log for the error.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 689 videos: The file did not pass the video quality or format checks.
 - Telegram review, 365 videos: Declined during Telegram review.
 
 ### Comments
-- Found 4 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,13 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 1; Shorts: 0; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open pXj-IX_KmxA in Studio](https://studio.youtube.com/video/pXj-IX_KmxA/editor)
+- Regular long videos: 2; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0

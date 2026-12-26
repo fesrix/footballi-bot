@@ -192968,15 +192968,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-26",
-      "read": 608,
+      "read": 614,
       "write": 2250,
       "moderation_write": 1500
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -192988,14 +192988,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 608,
+      "read_units": 614,
       "write_units": 2250,
       "moderation_write_units": 1500
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU5VWF6Qk9SRmt5VFVSUmVVMXFRWE5OVkdNMVRucHJOVTlVVVRCT2FsbDNUa1JKZVUxRGQybFdWMlEyVmxaa1VGbFdWbXhUYWtZeVdXcFpkMkl5Vmt4UmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZsWXdPV2hXVjFaTFRWaGFhVTVxUW5aYVZYUkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5VVozcE5hbXMwVFhwQmVFMTZRWE5OVkdNMVRucGpOVTlFVFhsUFZHZDZUVVJGZWsxRGQybFdWMlEyV1ROa01WTldZM2xqYXpCM1UwZDNNbHBxU1hwUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2FtUXpWa3BXZWtwNVZGUkNTV0pFV20xTmFrMDFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -193207,7 +193207,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999067,
+  "last_successful_run_slot": 999068,
   "footballi_recent_publications": {
     "1085054": 1798322489.0542374,
     "1085053": 1798322489.0542374,
@@ -241309,10 +241309,12 @@
       }
     },
     "updated_at": 1798322700.4027896,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "1F272BC8B1CC"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
