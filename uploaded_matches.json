@@ -1935,7 +1935,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 695,
+      "attempt_count": 696,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2006,7 +2006,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 570,
+      "attempt_count": 571,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2061,7 +2061,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 319,
+      "attempt_count": 320,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5779,6 +5779,7 @@
       "PERSEPOLIS"
     ],
     "SvUafBI8JyQ": [
+      "ESTEGHLAL",
       "SHORTS"
     ],
     "wYAXnRhoTtE": [
@@ -5816,6 +5817,7 @@
       "SHORTS"
     ],
     "NrzB2D2uz2o": [
+      "INTERVIEW",
       "SHORTS"
     ],
     "PCPaHerBZB0": [
@@ -5884,7 +5886,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085012,
+  "max_seen_video_id": 1085016,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130217,13 +130219,7 @@
       "title_experiment": false,
       "learning_revision": "b5d5c80e95b120e5",
       "topic": "",
-      "source_title": "پشت خط/ حمید درخشان: بعید می‌دانم طارمی و نوراللهی به ایران بیایند!",
-      "pending_static": {
-        "keys": [
-          "POSHTE_KHAT"
-        ],
-        "attempts": 0
-      }
+      "source_title": "پشت خط/ حمید درخشان: بعید می‌دانم طارمی و نوراللهی به ایران بیایند!"
     },
     "vY6Miqc6Zgo": {
       "category": "VIDEO",
@@ -130416,14 +130412,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T19:32:13.832322+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-26T20:02:01.931947+03:30",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -130439,35 +130435,26 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "19:34"
-    },
-    "publication_routes": {
-      "telegram_review": 2
+      ]
     },
     "telegram_proposals": {
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 364,
-        "editorial_approval_missing": 7,
+        "editorial_approval_missing": 8,
         "quality_or_format_rejected": 685,
         "missing_audio": 7
       }
     },
-    "queue_size": 4,
+    "queue_size": 3,
     "daily_uploads": {
-      "main": 6,
+      "main": 7,
       "short": 14,
       "priority_summaries": 0,
       "priority_editorial": 1,
       "priority_match_day": 0
-    },
-    "end_screen_video_ids": [
-      "k_tvJGi9Hss"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798300901.889058,
   "learning": {
@@ -191324,6 +191311,9 @@
   },
   "last_successful_run_slot": 999056,
   "footballi_recent_publications": {
+    "1085016": 1798302686.1811254,
+    "1085015": 1798302686.1811254,
+    "1085014": 1798302686.1811254,
     "1085012": 1798300891.903967,
     "1085009": 1798299506.4261246,
     "1085007": 1798299108.8945372,
@@ -191420,19 +191410,45 @@
     "1084791": 1798212718.0290084,
     "1084789": 1798212718.0290084,
     "1084787": 1798212718.0290084,
-    "1084786": 1798211954.41965,
-    "1084784": 1798211954.41965,
-    "1084782": 1798211954.41965,
-    "1084781": 1798211954.41965
+    "1084786": 1798211954.41965
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T19:30:59.485283+03:30",
+    "fetched_at": "2026-12-26T20:00:56.128749+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085014,
+      "published_at": 1798301730.0,
+      "discovered_at": 1798302687.4467185,
+      "url": "https://footballi.net/video/1085014/%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%88%D8%A7%D9%82%D8%B9%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%B9%D9%85%D9%84-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "title": "یزدانی: سپاهان در تکواندو واقعا حرفه‌ای عمل کرده است",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,سپاهان,تکواندو,لیگ برتر تکواندو,منهای فوتبالی,محمدحسین یزدانی",
+      "source_editorial_description": "صحبت های محمدحسین یزدانی، قهرمان وزن مثبت ۸۰ کیلوگرم از تیم تکواندو سپاهان",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-51e47f0e-653f-41f6-af63-ba36ae81b277.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/J5WNUNMxbTgWjGHL3iFDaw6CgFoKS1BNuV5zHcwp.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085014/%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%88%D8%A7%D9%82%D8%B9%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%B9%D9%85%D9%84-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798301730.0,
+      "source_first_seen_at": 1798302686.1811254,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798302687.446967,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798302718.8680897
+    },
     {
       "video_id": 1085012,
       "published_at": 1798300650.0,
@@ -191460,7 +191476,8 @@
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
       "slow_review_transfer": true,
-      "next_media_attempt": 1798300926.6000571
+      "next_media_attempt": 1798304403.7294967,
+      "long_review_attempt_at": 1798302723.7294962
     },
     {
       "video_id": 1085001,
@@ -239063,7 +239080,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=k_tvJGi9Hss\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/k_tvJGi9Hss/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=k_tvJGi9Hss\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/k_tvJGi9Hss/monetization",
         "video_id": "k_tvJGi9Hss"
       },
       "instagram:DhaR7ertRVZ": {
@@ -241369,7 +241385,9 @@
     "footballi:1085004": "excluded_content",
     "footballi:1085002": "excluded_content",
     "instagram:DhaWnVeN--L": "excluded_content",
-    "footballi:1085009": "excluded_content"
+    "footballi:1085009": "excluded_content",
+    "footballi:1085016": "excluded_content",
+    "footballi:1085015": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
@@ -250529,7 +250547,7 @@
   },
   "routine_maintenance": {
     "static_archive": {
-      "attempt_at": 1798288307.2416363,
+      "attempt_at": 1798302719.4002025,
       "complete": true
     },
     "analytics": {
