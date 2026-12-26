@@ -1937,7 +1937,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 696,
+      "attempt_count": 697,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2008,7 +2008,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 571,
+      "attempt_count": 572,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2063,7 +2063,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 320,
+      "attempt_count": 321,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2076,6 +2076,54 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1085014,
+      "published_at": 1798301730.0,
+      "discovered_at": 1798302687.4467185,
+      "url": "https://footballi.net/video/1085014/%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%88%D8%A7%D9%82%D8%B9%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%B9%D9%85%D9%84-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "title": "یزدانی: سپاهان در تکواندو واقعا حرفه‌ای عمل کرده است",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,سپاهان,تکواندو,لیگ برتر تکواندو,منهای فوتبالی,محمدحسین یزدانی",
+      "source_editorial_description": "صحبت های محمدحسین یزدانی، قهرمان وزن مثبت ۸۰ کیلوگرم از تیم تکواندو سپاهان",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-51e47f0e-653f-41f6-af63-ba36ae81b277.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/J5WNUNMxbTgWjGHL3iFDaw6CgFoKS1BNuV5zHcwp.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085014/%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%88%D8%A7%D9%82%D8%B9%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%B9%D9%85%D9%84-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798301730.0,
+      "source_first_seen_at": 1798302686.1811254,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798302687.446967,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "slow_review_transfer": true,
+      "long_review_attempt_at": 1798302848.8496268,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 235.535,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-26T16:15:30+00:00",
+        "duration_seconds": 235.535,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -130453,13 +130501,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T20:02:01.931947+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-26T20:31:40.769061+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -130479,29 +130527,23 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 364,
-        "editorial_approval_missing": 8,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 685,
         "missing_audio": 7
       }
     },
-    "queue_size": 3,
+    "queue_size": 4,
     "daily_uploads": {
-      "main": 7,
+      "main": 8,
       "short": 14,
       "priority_summaries": 0,
       "priority_editorial": 1,
       "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "A1Jj5vKcN14"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798300901.889058,
   "learning": {
@@ -191602,41 +191644,12 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T20:00:56.128749+03:30",
+    "fetched_at": "2026-12-26T20:31:08.274252+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1085014,
-      "published_at": 1798301730.0,
-      "discovered_at": 1798302687.4467185,
-      "url": "https://footballi.net/video/1085014/%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%88%D8%A7%D9%82%D8%B9%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%B9%D9%85%D9%84-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-      "title": "یزدانی: سپاهان در تکواندو واقعا حرفه‌ای عمل کرده است",
-      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,سپاهان,تکواندو,لیگ برتر تکواندو,منهای فوتبالی,محمدحسین یزدانی",
-      "source_editorial_description": "صحبت های محمدحسین یزدانی، قهرمان وزن مثبت ۸۰ کیلوگرم از تیم تکواندو سپاهان",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-51e47f0e-653f-41f6-af63-ba36ae81b277.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/J5WNUNMxbTgWjGHL3iFDaw6CgFoKS1BNuV5zHcwp.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085014/%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%88%D8%A7%D9%82%D8%B9%D8%A7-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D8%B9%D9%85%D9%84-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-      "source_published_at": 1798301730.0,
-      "source_first_seen_at": 1798302686.1811254,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798302687.446967,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "slow_review_transfer": true,
-      "long_review_attempt_at": 1798302848.8496268
-    },
     {
       "video_id": 1085001,
       "published_at": 1798297496.0,
@@ -239306,12 +239319,11 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=A1Jj5vKcN14\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/A1Jj5vKcN14/monetization",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=A1Jj5vKcN14\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/A1Jj5vKcN14/monetization",
         "upload_reconciliation": "website_source_tag_v1",
         "video_id": "A1Jj5vKcN14"
       },
       "footballi:1085014": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "074f238889b0837c05e0e67074a95cf3",
         "generation": 1,
@@ -239327,22 +239339,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798304460.5777998,
-    "keyboard_codes": [
-      "074F238889B0",
-      "E02C5D122155"
-    ],
-    "receipts": {
-      "4044": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-      "4045": "تصمیم این پیشنهاد قبلاً ثبت شده است. منتشر شد: https://www.youtube.com/watch?v=A1Jj5vKcN14\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/A1Jj5vKcN14/monetization"
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
