@@ -196,6 +196,34 @@ def official_reel(candidate):
             and str(metadata.get("ownerUsername", "")).casefold() == "footballiapp")
 
 
+def _refereeing_report_lead(candidate):
+    """Recognize a match narrative followed by explicit officiating analysis.
+
+    This is evidence for *private review*, not evidence of media rights. The
+    independently enforced broadcast and programme exclusions stay in force.
+    """
+    from scrapers import normalize_persian
+    from source_packaging import contains_source_instruction, instagram_caption_headline
+
+    raw = candidate.get("instagram_raw_caption")
+    if (not isinstance(raw, str) or not 0 < len(raw) <= 5000
+            or contains_source_instruction(raw)):
+        return ""
+    lead = normalize_persian(instagram_caption_headline(raw)).casefold()
+    if (not re.match(r"^(?:در جریان|در حین|در طول) (?:بازی|دیدار|مسابقه)\b", lead)
+            or CLIP_TITLE.search(lead) or EXPLICIT_BROADCAST.search(lead)
+            or not re.search(r"\b(?:داور|قضاوت|داوری)\b", lead)
+            or not re.search(r"مردود|خطا|پنالتی|اخراج|آفساید|کارت (?:زرد|قرمز)|تصمیم", lead)):
+        return ""
+    for line in raw.splitlines()[1:]:
+        text = normalize_persian(line).casefold().lstrip("📝💬✍️🎙🎤📌 ")
+        if (re.match(r"^(?:(?:اکثر|برخی|شماری از|تعدادی از) )?کارشناس(?:ان)? داوری\b", text)
+                and re.search(r"\b(?:معتقدند|معتقد است|نظر|گفت|گفتند|اعلام کرد|اعلام کردند|بررسی کردند|بررسی کرد|تحلیل کردند|تحلیل کرد)\b", text)
+                and re.search(r"\b(?:تصمیم|داور|خطا|قضاوت|پنالتی|آفساید|اخراج|مردود|صحیح|اشتباه)\b", text)):
+            return lead
+    return ""
+
+
 def review_prohibited(candidate, *extra):
     """Private review only: generic tags are not proof of retransmitted footage."""
     from scrapers import normalize_persian, is_match_broadcast_footage
@@ -220,18 +248,20 @@ def review_prohibited(candidate, *extra):
         elif isinstance(entry, str):
             primary.append(entry)
     editorial_signal = re.compile(r"مصاحبه|گفت\s*و?\s*گو|صحبت[\s‌]*(?:های|ها)|واکنش|درباره|نشست خبری|کنفرانس خبری|تحلیل|کارشناسی|نظر")
+    referee_lead = _refereeing_report_lead(candidate)
     for value in _text_values(primary):
         text = clean(value)
         editorial = editorial_signal.search(text)
         clip = CLIP_TITLE.search(text)
         if (clip and (not editorial or clip.start() < editorial.start())
-                or is_match_broadcast_footage(text) and not editorial):
+                or is_match_broadcast_footage(text) and not editorial
+                and not (referee_lead and text == referee_lead)):
             return reason
     captions = [candidate.get("description"), candidate.get("instagram_raw_caption"),
                 candidate.get("source_editorial_description")]
     # An interview lead can contextualize a quotation on a later line,
     # but never excuse a standalone highlights/clip heading or disclosure.
-    context = any(editorial_signal.search(clean(value)) for value in _text_values(captions))
+    context = bool(referee_lead) or any(editorial_signal.search(clean(value)) for value in _text_values(captions))
     for value in _text_values(captions):
         prose = re.sub(r"#[^\s#]+", "", value)
         for line in prose.splitlines():
