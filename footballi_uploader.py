@@ -589,6 +589,12 @@ def automatic_instagram_title(candidate, record, *, held=False):
     # The existing event extractor can already resolve some older holds.
     # Do not repeat AI calls or promote its generic topic labels.
     if held:
+        # A previous full-caption attempt may have failed; only recover a
+        # complete neutral source headline, not the rejected model draft.
+        if (candidate.get("full_reel_attempt_key")
+                and not full_reel_attempt_key(candidate, record, held=True)
+                and (fallback := source_packaging.neutral_reel_report_headline(caption))):
+            return fallback
         evidence = source_packaging.short_caption_title_evidence(title, caption)
         return next((t for t in evidence.get("titles", ())
                      if source_packaging.specific_instagram_title(t)), "")
@@ -2455,6 +2461,14 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
                     decision = originals.verify_upload(candidate, video_file, metadata, approvals)
                 else:
                     print("[TITLE] Full-caption AI draft unavailable or unsupported.")
+                    # Independently derive a factual neutral report, never
+                    # publish the unsupported model output.
+                    fallback = source_packaging.neutral_reel_report_headline(candidate["instagram_raw_caption"])
+                    if fallback:
+                        metadata = {**metadata, "title": fallback}
+                        recovered_title = fallback
+                        decision = originals.verify_upload(candidate, video_file, metadata, approvals)
+                        print("[TITLE] Full-caption neutral source fallback.")
         candidate["originals_decision"] = decision
         if decision != "approved":
             fields = (originals.exclusion_fields(candidate, metadata, video_file, decision)

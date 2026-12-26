@@ -815,7 +815,7 @@ _SHORT_SHARED_IMAGE = re.compile(
     r"(?:تصویر|عکس|تصویری|عکسی) منتشر شد که (?P<frame>(?:قاب|تصویر|عکس|نمای) (?:مشترک|دسته[‌ ]جمعی) [آ-ی‌]+(?: [آ-ی‌]+){1,5}) بود"
 )
 _SHORT_HARD_CORRECTION = re.compile(
-    r"تکذیب|تصحیح|منظور|شوخی|طنز|نادرست|اشتباه(?: بود| است)|برخلاف|دروغ|شایع|گمانه|ت[أا]یید نشد"
+    r"تکذیب|تصحیح|منظور|شوخی|طنز|نادرست|اشتباه(?: بود| است)(?![\w‌])|برخلاف|دروغ|شایع|گمانه|ت[أا]یید نشد"
 )
 
 
@@ -871,6 +871,36 @@ def full_reel_caption_eligible(caption):
             and not instagram_caption_headline(caption).endswith((":", "："))
             and sum(len(words(line)) for line in description_lines(caption)
                     if not line.endswith(("؟", "?"))) >= 12)
+
+
+def neutral_reel_report_headline(caption):
+    """Last-resort complete news lead with only an explicit role apposition removed.
+
+    Never shorten the subject matter or quote; a long multi-paragraph interview
+    may still have a self-contained lead. Model authoring is tried first.
+    """
+    if not full_reel_caption_eligible(caption):
+        return ""
+    lead = instagram_caption_headline(caption)
+    if len(lead) <= YOUTUBE_TITLE_LIMIT:
+        return ""
+    match = re.fullmatch(
+        r"(?P<name>[آ-ی‌]+(?: [آ-ی‌]+){1,3})، "
+        r"(?P<role>(?:سرمربی|مربی|بازیکن|مدیرعامل|مدیر|رئیس|رییس|کاپیتان|کارشناس|پیشکسوت|داور)"
+        r"(?: [آ-ی‌]+){1,7})، درباره(?:ٔ|‌ی)? "
+        r"(?P<topic>[آ-ی‌۰-۹0-9]+(?: [آ-ی‌۰-۹0-9]+){1,19}) "
+        r"(?P<verb>صحبت کرد|توضیح داد|اظهار نظر کرد|اظهارنظر کرد)\.", lead)
+    if not match:
+        return ""
+    name, role, topic, verb = (match[k] for k in ("name", "role", "topic", "verb"))
+    if (_short_scope_risk(name + " " + role + " " + topic)
+            or _UNSAFE_CUT.search(topic) or _TITLE_FOLLOWUP_RISK.search(topic)
+            or topic.split()[-1] in _INCOMPLETE_END
+            or re.match(r"^(?:این|آن|همان|او|وی)\b", topic)
+            or any(_LEAD_CONTINUATION.match(line) for line in list(description_lines(caption))[1:])):
+        return ""
+    title = f"{name} درباره {topic} {verb}"
+    return title if specific_instagram_title(title) else ""
 
 
 def check_full_reel_draft(result, caption):
