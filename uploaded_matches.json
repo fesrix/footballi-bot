@@ -214339,7 +214339,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606933,
+    "offset": 141606934,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -231398,14 +231398,21 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhZlbccNms4/\n/title A07E0A660C07 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 3975
+        "instagram_editorial_title": {
+          "title": "نظر اکثر کارشناسان داوری درباره گل مردود محمد محبی",
+          "sha256": "1549891f8def08652e98c2d21cd8390266a2c56bd8bd301d9de1bedbe9f0a07a",
+          "button_id": "a07e0a660c07542f5eb49d9d0342e572"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       }
     },
-    "updated_at": 1798272059.6471047,
+    "updated_at": 1798272560.1793182,
     "keyboard_codes": [],
-    "receipts": {},
+    "receipts": {
+      "3977": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 0
   },
