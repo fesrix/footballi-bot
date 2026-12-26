@@ -1947,7 +1947,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 713,
+      "attempt_count": 714,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2018,7 +2018,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 588,
+      "attempt_count": 589,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2073,7 +2073,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 337,
+      "attempt_count": 338,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5919,7 +5919,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085062,
+  "max_seen_video_id": 1085067,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130930,8 +130930,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T02:31:55.248327+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-27T03:02:54.771377+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -130956,12 +130956,12 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 365,
         "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 689,
+        "quality_or_format_rejected": 693,
         "missing_audio": 7
       }
     },
@@ -193099,20 +193099,84 @@
         "reviewed_at": 1798326128,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyha5uQP_0akF8ESM94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "abee6debdae472b33285f0217ac7174b20b002a50721f1cfc5661c6b6a294a18",
+        "reviewed_at": 1798327992,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwZIs6HJMEbpWo0Jup4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "39bcd73b1bb00099d40f9e5d1173f70ee11efd48562b3d34e135b33fd45e0486",
+        "reviewed_at": 1798327992,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwhgh95cmK4m3hXl0p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "61bdd7efd7ca494dac73b0d5a096589c610aefd2b0f7d26692447c7649b033cf",
+        "reviewed_at": 1798327992,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy3y4zYmGi2sDeNPdh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "9f21657752bfd5c996d1435bf355b1c088454dc62e47fa4c13a22a7ed5bbc14a",
+        "reviewed_at": 1798327992,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugybe2pXj9bC75WluyV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e9d7d3d0897760116ef6999d80e74599a3493b8e80987dbd2ca5d963ced935a1",
+        "reviewed_at": 1798327993,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyCxu_9iMm3gUzJnhp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5213c272f9e085a347b8883533df5b27500e81bfe31402f1efe27d1ccf1f2469",
+        "reviewed_at": 1798327993,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzF0RIdFY7E5rE79Zh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3642c889f180a984c3df5bad0cbffd3dcdf52f9774630ce96d8d927a484e18cf",
+        "reviewed_at": 1798327993,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy_msV2rdTG1sv5aUd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c65360b94fb00a4dfc8e04787d74dd7bc5022a4f03fead714abafb8b225baaf7",
+        "reviewed_at": 1798327993,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-26",
-      "read": 632,
+      "read": 640,
       "write": 2250,
       "moderation_write": 1500
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -193124,14 +193188,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 632,
+      "read_units": 640,
       "write_units": 2250,
       "moderation_write_units": 1500
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVU1cVVUTlBSR04zVDFSUk1FMXFaM05OVkdNMVRucFZNazVFWXpST2VrRTFUa1JSZVU5RGQybFdWMlF6V2xoSk1sZFdWbEZrUjNSUllUTmtZVlZYWkhsUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JHTnFXbHBXVmtJd1lURkNjbVF4Y0ZKYU0wcERUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVUxNlFYZE9SRTB3VG1wak5VNTZaM05OVkdNMVRucEplazFFUVRCTmVsRXlUbnByTTA5RGQybFdWMlF6VlVSc1VVeFdPVmhWYW14RFRrVXhTMVpJWXpGYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1VVOVdRWFJZTVdSVFQxVkpNRlJWY0ZWa2VsWnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -193307,11 +193371,11 @@
           },
           "2026-12-26": {
             "conversation.model_uncertain_keep": 22,
-            "conversation.model_banter_keep": 409,
+            "conversation.model_banter_keep": 410,
             "nested.model_banter_keep": 108,
             "nested.model_no_reply_needed": 66,
-            "conversation.model_criticism_keep": 233,
-            "conversation.model_no_reply_needed": 219,
+            "conversation.model_criticism_keep": 238,
+            "conversation.model_no_reply_needed": 220,
             "conversation.model_delete": 52,
             "conversation.model_reply": 49,
             "conversation.ready": 15,
@@ -193337,14 +193401,20 @@
             "conversation.draft_new_club": 1,
             "conversation.draft_club_only": 3,
             "conversation.draft_risk": 2,
-            "conversation.draft_filler": 1
+            "conversation.draft_filler": 1,
+            "coverage.model_no_reply_needed": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999070,
+  "last_successful_run_slot": 999071,
   "footballi_recent_publications": {
+    "1085067": 1798327884.5803397,
+    "1085066": 1798327884.5803397,
+    "1085065": 1798327884.5803397,
+    "1085064": 1798327884.5803397,
+    "1085063": 1798327884.5803397,
     "1085062": 1798326094.3307686,
     "1085056": 1798324282.41815,
     "1085054": 1798322489.0542374,
@@ -193439,21 +193509,132 @@
     "1084832": 1798217687.128435,
     "1084831": 1798217687.128435,
     "1084829": 1798217417.4052503,
-    "1084828": 1798217417.4052503,
-    "1084824": 1798216598.4234042,
-    "1084823": 1798216598.4234042,
-    "1084822": 1798216598.4234042,
-    "1084821": 1798216598.4234042,
-    "1084820": 1798216598.4234042
+    "1084828": 1798217417.4052503
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T02:31:05.656132+03:30",
+    "fetched_at": "2026-12-27T03:01:00.856458+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085067,
+      "published_at": 1798327702.0,
+      "discovered_at": 1798327885.293901,
+      "url": "https://footballi.net/video/1085067/%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D9%87%DB%8C%D8%A7%D8%AA-%D8%B1%DB%8C%DB%8C%D8%B3%D9%87-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "title": "فریده شجاعی: مشکل مجوز حرفه ای پرسپولیس در هیات رییسه فدراسیون فوتبال بررسی می شود",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | پرسپولیس,فدراسیون فوتبال,فریده شجاعی,مصاحبه,مجوز حرفه‌ای",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-a56848f9-1aae-489e-955a-a96b39684bf0.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/vGyoG5RJzOoR1lBMiPPOT11oHznBxGanrx8tj9SI.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085067/%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D9%85%D8%B4%DA%A9%D9%84-%D9%85%D8%AC%D9%88%D8%B2-%D8%AD%D8%B1%D9%81%D9%87-%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D9%87%DB%8C%D8%A7%D8%AA-%D8%B1%DB%8C%DB%8C%D8%B3%D9%87-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1798327702.0,
+      "source_first_seen_at": 1798327884.5803397,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798327885.2941008,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085066,
+      "published_at": 1798327647.0,
+      "discovered_at": 1798327885.542735,
+      "url": "https://footballi.net/video/1085066/%D8%AA%D9%88%D8%B6%DB%8C%D8%AD%D8%A7%D8%AA-%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B7%D9%84%D8%A8-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%BE%D9%88%D8%B1%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "توضیحات فریده شجاعی درباره طلب منصور پورحیدری از استقلال",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,منصور پورحیدری,فریده شجاعی,مصاحبه",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-12ffca20-f3ee-4f17-b08f-cf745bfc3899.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ee0FqqcYOOGFMEQWG4A8Sv5b3NV32xKCX8WFrtAS.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085066/%D8%AA%D9%88%D8%B6%DB%8C%D8%AD%D8%A7%D8%AA-%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B7%D9%84%D8%A8-%D9%85%D9%86%D8%B5%D9%88%D8%B1-%D9%BE%D9%88%D8%B1%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798327647.0,
+      "source_first_seen_at": 1798327884.5803397,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798327885.542963,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085065,
+      "published_at": 1798327590.0,
+      "discovered_at": 1798327885.7911248,
+      "url": "https://footballi.net/video/1085065/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%D8%A8%D9%87-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D9%88%D8%A7%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "واکنش فریده شجاعی به ورود سازمان بازرسی به پرونده وام چهار میلیون دلاری باشگاه استقلال",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,استقلال,فدراسیون فوتبال,باشگاه استقلال تهران,فریده شجاعی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-46d1139a-5a06-4804-b850-6045b815d596.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/UlMHT9i8RhcsbAZV14l4XWuGoSP2vNjkBxSgI0it.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085065/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D8%A8%D9%87-%D9%88%D8%B1%D9%88%D8%AF-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3%DB%8C-%D8%A8%D9%87-%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D9%88%D8%A7%D9%85-%DA%86%D9%87%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D9%84%D8%A7%D8%B1%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798327590.0,
+      "source_first_seen_at": 1798327884.5803397,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798327885.791344,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085064,
+      "published_at": 1798327524.0,
+      "discovered_at": 1798327886.0430465,
+      "url": "https://footballi.net/video/1085064/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D9%88-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86",
+      "title": "صحبت‌های فریده شجاعی درباره دربی برگشت بانوان و وضعیت تیم ملی فوتبال بانوان",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | پرسپولیس,استقلال,فدراسیون فوتبال,فوتبال بانوان,فریده شجاعی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-be70728c-20bf-4077-886c-4bae090b3a23.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/EncnPxUYvWrX5fbiFOBjoMVNgmttPm2eZeRkpDZH.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085064/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%DB%8C%D8%AF%D9%87-%D8%B4%D8%AC%D8%A7%D8%B9%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1%D8%A8%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D9%88-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86",
+      "source_published_at": 1798327524.0,
+      "source_first_seen_at": 1798327884.5803397,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798327886.0432673,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085062,
       "published_at": 1798325789.0,
@@ -243752,7 +243933,8 @@
     "footballi:1085043": "excluded_content",
     "footballi:1085044": "excluded_content",
     "footballi:1085045": "excluded_content",
-    "footballi:1085056": "excluded_content"
+    "footballi:1085056": "excluded_content",
+    "footballi:1085063": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
