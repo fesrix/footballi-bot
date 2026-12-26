@@ -220888,7 +220888,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606942,
+    "offset": 141606943,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -238080,21 +238080,33 @@
         "video_id": "aKIE3jjTZbc"
       },
       "footballi:1084983": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "642b2b5eff486405a4992bf0ba9c2913",
         "generation": 1,
         "sha256": "b654e60f83d4580d6776a2c47d742d6de50d4b8f8a6c74420e04755109fe3e78",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nساعی: تیم‌داری در تکواندو پول یک بازیکن ذخیره فوتبال هم نمی‌شود!\nhttps://footballi.net/video/1084983/%D8%B3%D8%A7%D8%B9%DB%8C-%D8%AA%DB%8C%D9%85-%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%BE%D9%88%D9%84-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%87%D9%85-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798293579.0\nویدیوی اصلی | 337 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4016
+        "message_id": 4016,
+        "decided_at": "2026-12-26T14:31:07.659790+00:00",
+        "approval": {
+          "sha256": "b654e60f83d4580d6776a2c47d742d6de50d4b8f8a6c74420e04755109fe3e78",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798293684.7764,
+    "updated_at": 1798295467.6598246,
     "keyboard_codes": [
       "642B2B5EFF48"
     ],
-    "receipts": {},
+    "receipts": {
+      "4018": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
