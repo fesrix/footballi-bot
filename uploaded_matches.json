@@ -221666,7 +221666,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606947,
+    "offset": 141606948,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -238935,9 +238935,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhaR7ertRVZ/\n/title 2C5D0AFE0826 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4034
+        "instagram_editorial_title": {
+          "title": "پرویز مظلومی از اشتباهاتش در دربی تاریخی ایمون زاید می‌گوید",
+          "sha256": "4a4a22d986902cbb9b395eecad51670cb5a94c19b6ecec2c50bc79132ca35525",
+          "button_id": "2c5d0afe0826cbddd61ffc9b75564d79"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "instagram:Dhaog2dNQjO": {
         "status": "published",
@@ -238961,9 +238966,11 @@
         "video_id": "8PzEzDTtFqY"
       }
     },
-    "updated_at": 1798299469.072102,
+    "updated_at": 1798300853.009165,
     "keyboard_codes": [],
-    "receipts": {},
+    "receipts": {
+      "4036": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 0
   },
