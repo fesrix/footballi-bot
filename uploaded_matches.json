@@ -1923,7 +1923,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 684,
+      "attempt_count": 685,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1994,7 +1994,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 559,
+      "attempt_count": 560,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2049,7 +2049,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 308,
+      "attempt_count": 309,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5845,7 +5845,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084963,
+  "max_seen_video_id": 1084967,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130059,14 +130059,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T15:32:02.831783+03:30",
+    "finished_at": "2026-12-26T12:31:25.768285+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -130083,27 +130083,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 360,
-        "editorial_approval_missing": 9,
-        "quality_or_format_rejected": 683,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 11,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
     }
   },
   "last_short_upload_timestamp": 1798286806.283856,
@@ -189316,6 +189295,7 @@
   },
   "last_successful_run_slot": 999047,
   "footballi_recent_publications": {
+    "1084967": 1798288285.5760567,
     "1084963": 1798286487.9429612,
     "1084956": 1798282872.1682239,
     "1084941": 1798282872.1682239,
@@ -189414,17 +189394,43 @@
     "1084756": 1798207490.979682,
     "1084754": 1798207292.3082433,
     "1084752": 1798207292.3082433,
-    "1084751": 1798207292.3082433,
-    "1084750": 1798207292.3082433
+    "1084751": 1798207292.3082433
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T15:31:05.050364+03:30",
+    "fetched_at": "2026-12-26T16:00:53.996115+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084967,
+      "published_at": 1798287834.0,
+      "discovered_at": 1798288285.7680588,
+      "url": "https://footballi.net/video/1084967/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D9%81%D9%86%DB%8C-%D8%B3%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%A7%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D9%86%D9%88-%D9%85%D8%A7%D8%B1%D8%AA%DB%8C%D9%86%D8%B2-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B2",
+      "title": "تحلیل فنی سیو تاریخی امیلیانو مارتینز در فینال جام جهانی ۲۰۲۲",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | جام جهانی 2022 قطر,سیو برتر,ویدیوی خارجی,فینال جام جهانی,امیلیانو مارتینز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-7eba7481-842d-4dc9-bb3d-b4913cbf2f97.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/5mI1Kj4fMy5HCqQYbZVz1z5b0hZQ2EZMXNDIyJ9q.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084967/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D9%81%D9%86%DB%8C-%D8%B3%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%A7%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D9%86%D9%88-%D9%85%D8%A7%D8%B1%D8%AA%DB%8C%D9%86%D8%B2-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B2",
+      "source_published_at": 1798287834.0,
+      "source_first_seen_at": 1798288285.5760567,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798288285.7682574,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084963,
       "published_at": 1798286093.0,
@@ -236772,8 +236778,7 @@
         "card": "پیشنهاد انتشار\nبهترین لحظات جود بلینگام در سال 2026\nhttps://footballi.net/video/1084941/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D9%88%D8%AF-%D8%A8%D9%84%DB%8C%D9%86%DA%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798281602.0\nویدیوی اصلی | 495 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3994,
         "decided_at": "2026-12-26T12:06:34.641262+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "instagram:DhZzAIeNu0c": {
         "status": "published",
@@ -236793,7 +236798,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=4ZdXmCzsyoA",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=4ZdXmCzsyoA",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "4ZdXmCzsyoA"
       },
@@ -236806,6 +236810,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمرگبارترین اشتباهات فوتبالی سال ۲۰۲۶؛ قسمت اول\nhttps://footballi.net/video/1084963/%D9%85%D8%B1%DA%AF%D8%A8%D8%A7%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6-%D9%82%D8%B3%D9%85%D8%AA-%D8%A7%D9%88%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798286093.0\nویدیوی اصلی | 599 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4000
+      },
+      "footballi:1084967": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "e4c4146a03df31ff44f0195beacd8fd7",
+        "generation": 1,
+        "sha256": "53493d11aad47652eecf8157ce23a05e0b652b48e355646f7da9dd13a0f8b814",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nتحلیل فنی سیو تاریخی امیلیانو مارتینز در فینال جام جهانی ۲۰۲۲\nhttps://footballi.net/video/1084967/%D8%AA%D8%AD%D9%84%DB%8C%D9%84-%D9%81%D9%86%DB%8C-%D8%B3%DB%8C%D9%88-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%A7%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D9%86%D9%88-%D9%85%D8%A7%D8%B1%D8%AA%DB%8C%D9%86%D8%B2-%D8%AF%D8%B1-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%DB%B2%DB%B0%DB%B2%DB%B2\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798287834.0\nشورت | 49 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798286794.6415052,
