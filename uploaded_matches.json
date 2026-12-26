@@ -2107,12 +2107,27 @@
       "discovery_timestamp": 1798299109.153198,
       "attempt_count": 3,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798300825.9808793
+      "verified_is_short": false,
+      "duration_seconds": 390.323,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-26T15:29:40+00:00",
+        "duration_seconds": 390.323,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -130374,7 +130389,7 @@
       "packaging_outcome": "vetted_source_fallback",
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "پرویز مظلومی از اشتباهاتش در دربی تاریخی ایمون زاید می‌گوید",
       "priority_summary": false,
@@ -130403,7 +130418,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T16:01:32.562115+00:00",
+    "finished_at": "2026-12-26T19:32:13.832322+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -130443,6 +130458,14 @@
         "quality_or_format_rejected": 685,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 6,
+      "short": 14,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798300901.889058,
@@ -238909,7 +238932,7 @@
         "video_id": "B1xXkqabZlg"
       },
       "footballi:1085007": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "1dfb519e311d8606d1f34dcaa70e9cd1",
         "generation": 1,
@@ -238925,7 +238948,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhaR7ertRVZ": {
         "status": "published",
@@ -250374,17 +250399,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "Xvmf2Eh0-CE": {
-      "source_id": "instagram:DhaR7ertRVZ",
-      "url": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/961578652_3480876645433559_7924840648172335768_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDYzNjg2ODIxMzI4MjEzNzE1NDE3Nzg2MDQ0OTg2MzU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=dLrJiHtSV2EQ7kNvwH_ooRV&_nc_oc=AdohYdAoSRzTkcmfb5P2IjUWn2XCaHR0wmA_4bvtIopjS3CcFeF5aFgabR1XO1uqJVGKpMLYD2RdeNAgE8I3cVpM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=JKoi9t1bHoNWXmDd_TEelg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQXrmY9KdjyAWDrJaQjzkyu7gQnSW8BCZSUPBZpvarIVoA&oe=6B359602",
-      "sha256": "4a4a22d986902cbb9b395eecad51670cb5a94c19b6ecec2c50bc79132ca35525",
-      "created_at": 1798300901.8890529,
-      "checks": 1,
-      "next_check": 1798302128.7725601,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
