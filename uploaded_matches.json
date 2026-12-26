@@ -1921,7 +1921,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 679,
+      "attempt_count": 680,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1992,7 +1992,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 554,
+      "attempt_count": 555,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2047,7 +2047,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 303,
+      "attempt_count": 304,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5842,7 +5842,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084935,
+  "max_seen_video_id": 1084939,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130018,7 +130018,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T13:33:29.388601+03:30",
+    "finished_at": "2026-12-26T10:31:29.310383+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -130044,22 +130044,14 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 359,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 360,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 683,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 11,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798272603.193799,
@@ -184880,6 +184872,7 @@
   },
   "last_successful_run_slot": 999044,
   "footballi_recent_publications": {
+    "1084939": 1798281088.851617,
     "1084935": 1798279287.2007918,
     "1084934": 1798277524.5206044,
     "1084927": 1798275686.676468,
@@ -184978,12 +184971,11 @@
     "1084750": 1798207292.3082433,
     "1084749": 1798207292.3082433,
     "1084748": 1798207292.3082433,
-    "1084747": 1798207292.3082433,
-    "1084746": 1798205474.321375
+    "1084747": 1798207292.3082433
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T13:31:04.055626+03:30",
+    "fetched_at": "2026-12-26T14:00:59.421949+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -185014,7 +185006,7 @@
       "discovery_timestamp": 1798279287.9265935,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798279411.1671228
     },
@@ -232266,20 +232258,14 @@
         "card": "پیشنهاد انتشار\nپشت صحنه ویدیوی کریسمس بارسلونا\nhttps://footballi.net/video/1084935/%D9%BE%D8%B4%D8%AA-%D8%B5%D8%AD%D9%86%D9%87-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798278633.0\nویدیوی اصلی | 211 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3988,
         "decided_at": "2026-12-26T10:06:08.220136+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798279568.220163,
-    "keyboard_codes": [
-      "1E99F05FBE33"
-    ],
-    "receipts": {
-      "3990": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -234516,7 +234502,8 @@
     "footballi:1084884": "excluded_programme",
     "footballi:1084886": "excluded_programme",
     "footballi:1084891": "excluded_content",
-    "footballi:1084907": "excluded_content"
+    "footballi:1084907": "excluded_content",
+    "footballi:1084939": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
@@ -243562,8 +243549,9 @@
       "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966321916_3786166231549334_1613434917676797852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDQ0MTE1MjczNjA5NTAzMjM3ODYxNjYyMjQ4ODI2Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=1qZ-_4hNZ40Q7kNvwFx6bAQ&_nc_oc=AdqfNRjAuzvn3ETPSolS1xT4eW1-JqXMBWPLQL4P9nKxaeDwgCDsEbESSBw76PH_HmNhkLma0rrfH5kGF0ah3BlJ&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQXcPXrft4Nb-9uLuS4qhooquF_p3FT8m9Q3IIG9o0yFQw&oe=6B353533",
       "sha256": "1549891f8def08652e98c2d21cd8390266a2c56bd8bd301d9de1bedbe9f0a07a",
       "created_at": 1798272603.193793,
-      "checks": 1,
-      "next_check": 1798280603.3683634
+      "checks": 2,
+      "next_check": 1798282301.476135,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
