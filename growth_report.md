@@ -1,38 +1,38 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-25 → 2026-12-23
-- Tracked videos: 726
+- Tracked videos: 728
 - Queue size: 3
 - Uploads today: 16
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Not run in this execution.
+- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
 - **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Failed. Open the Process one approved large-video retry step log for the error.
+- **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 683 videos: The file did not pass the video quality or format checks.
-- Telegram review, 360 videos: Declined during Telegram review.
+- Telegram review, 361 videos: Declined during Telegram review.
 
 ### Comments
-- Found 23 new comments; reviewed 96.
-- Sent 1 replies, removed 4 comments, and kept 91 without a reply.
-- 260 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
+- Found 17 new comments; reviewed 96.
+- Sent 0 replies, removed 1 comments, and kept 95 without a reply.
+- 181 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 277 | 2228602 | 1012827.0 | 2149 |
+| SHORTS | 279 | 2228602 | 1012827.0 | 2149 |
 | VIDEO | 409 | 368224 | 648812.0 | 678 |
 | SUMMARY | 19 | 44504 | 159504.0 | 85 |
 | POSHTE_KHAT | 12 | 8417 | 19587.0 | 17 |
@@ -41,18 +41,18 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 4; Shorts: 11; priority uploads: 0.
+- Regular long videos: 4; Shorts: 12; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-23 | Revision: 933f31048f7f009b
+- Data through: 2026-12-23 | Revision: b5d5c80e95b120e5
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 252 mature samples, preferred Tehran times: 16:30
-- short: 189 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 255 mature samples, preferred Tehran times: 16:30
+- short: 191 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-26
