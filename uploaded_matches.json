@@ -1921,7 +1921,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 678,
+      "attempt_count": 679,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1992,7 +1992,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 553,
+      "attempt_count": 554,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2047,7 +2047,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 302,
+      "attempt_count": 303,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5842,7 +5842,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084934,
+  "max_seen_video_id": 1084935,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130018,7 +130018,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T13:02:54.540268+03:30",
+    "finished_at": "2026-12-26T10:01:27.926624+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -130044,22 +130044,14 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 358,
+        "telegram_rejected": 359,
         "editorial_approval_missing": 7,
         "quality_or_format_rejected": 683,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 11,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798272603.193799,
@@ -184786,6 +184778,7 @@
   },
   "last_successful_run_slot": 999043,
   "footballi_recent_publications": {
+    "1084935": 1798279287.2007918,
     "1084934": 1798277524.5206044,
     "1084927": 1798275686.676468,
     "1084909": 1798267993.482613,
@@ -184884,17 +184877,45 @@
     "1084749": 1798207292.3082433,
     "1084748": 1798207292.3082433,
     "1084747": 1798207292.3082433,
-    "1084746": 1798205474.321375,
-    "1084745": 1798205474.321375
+    "1084746": 1798205474.321375
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T13:01:24.025317+03:30",
+    "fetched_at": "2026-12-26T13:31:04.055626+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084935,
+      "published_at": 1798278633.0,
+      "discovered_at": 1798279287.926405,
+      "url": "https://footballi.net/video/1084935/%D9%BE%D8%B4%D8%AA-%D8%B5%D8%AD%D9%86%D9%87-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7",
+      "title": "پشت صحنه ویدیوی کریسمس بارسلونا",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | بارسلونا,کریسمس,پشت صحنه,گاوی,لامین یامال,فرمین لوپز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-36592221-504d-4260-a6e4-9e5e1a111e20.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/60Y7E4OjauLqk9eSNX55u6DWh4wVXJBlS8UMlMTp.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084935/%D9%BE%D8%B4%D8%AA-%D8%B5%D8%AD%D9%86%D9%87-%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7",
+      "source_published_at": 1798278633.0,
+      "source_first_seen_at": 1798279287.2007918,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798279287.9265935,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798279402.24511
+    },
     {
       "video_id": 1084934,
       "published_at": 1798277126.0,
@@ -184920,7 +184941,7 @@
       "discovery_timestamp": 1798277524.7743373,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1084927,
@@ -232131,20 +232152,14 @@
         "card": "پیشنهاد انتشار\nلحظات عجیب و باورنکردنی فوتبال\nhttps://footballi.net/video/1084934/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D8%AC%DB%8C%D8%A8-%D9%88-%D8%A8%D8%A7%D9%88%D8%B1%D9%86%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798277126.0\nویدیوی اصلی | 853 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 3983,
         "decided_at": "2026-12-26T10:00:55.994850+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798279255.9948769,
-    "keyboard_codes": [
-      "B0E1AC7BCDE6"
-    ],
-    "receipts": {
-      "3985": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -243427,16 +243442,17 @@
       "url": "https://scontent-det1-1.cdninstagram.com/v/t51.71878-15/959082308_1181071374633130_2413814235334239645_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDE3OTQwMzQ3ODY5Mjc2NDEzNjY2NDM2NjU1MzIxNzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=CYhGo3fsY4MQ7kNvwGpWRMh&_nc_oc=AdozvrRN8dej71rSfUCyWfKlWspcYJKyeJxTPRxgMqxvqhua2oI6zfCsVjJFHBXX878&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=lDZJwFyo-XdDiqPUUlXZdQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQU2uCHoMgEhS3-JNoEVsXHweEWIoAlA-WByaIJv_0KrNA&oe=6B34C388",
       "sha256": "0d72fe91a291c2578ff17e41c6421218e8627cb3bba5b95ef51ab56d52fd6ea0",
       "created_at": 1798272154.701281,
-      "checks": 1,
-      "next_check": 1798278769.0890548
+      "checks": 2,
+      "next_check": 1798280603.3683634,
+      "sending": true
     },
     "o4wuGeMtkLQ": {
       "source_id": "instagram:DhZlbccNms4",
       "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966321916_3786166231549334_1613434917676797852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDQ0MTE1MjczNjA5NTAzMjM3ODYxNjYyMjQ4ODI2Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=1qZ-_4hNZ40Q7kNvwFx6bAQ&_nc_oc=AdqfNRjAuzvn3ETPSolS1xT4eW1-JqXMBWPLQL4P9nKxaeDwgCDsEbESSBw76PH_HmNhkLma0rrfH5kGF0ah3BlJ&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQXcPXrft4Nb-9uLuS4qhooquF_p3FT8m9Q3IIG9o0yFQw&oe=6B353533",
       "sha256": "1549891f8def08652e98c2d21cd8390266a2c56bd8bd301d9de1bedbe9f0a07a",
       "created_at": 1798272603.193793,
-      "checks": 0,
-      "next_check": 0
+      "checks": 1,
+      "next_check": 1798280603.3683634
     }
   },
   "new_upload_playlists": {},
