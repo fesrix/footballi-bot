@@ -1923,7 +1923,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 687,
+      "attempt_count": 688,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1994,7 +1994,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 562,
+      "attempt_count": 563,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2049,7 +2049,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 311,
+      "attempt_count": 312,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5850,7 +5850,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084977,
+  "max_seen_video_id": 1084983,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130144,8 +130144,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T17:01:54.235716+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-26T14:02:06.915956+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -130168,24 +130168,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 363,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 683,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 12,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798286806.283856,
@@ -190268,6 +190250,9 @@
   },
   "last_successful_run_slot": 999051,
   "footballi_recent_publications": {
+    "1084983": 1798293725.366758,
+    "1084980": 1798293725.366758,
+    "1084979": 1798293725.366758,
     "1084977": 1798291876.3936543,
     "1084976": 1798291876.3936543,
     "1084974": 1798290078.9537683,
@@ -190364,19 +190349,70 @@
     "1084765": 1798209111.6147563,
     "1084764": 1798209111.6147563,
     "1084763": 1798209111.6147563,
-    "1084762": 1798209111.6147563,
-    "1084761": 1798209111.6147563,
-    "1084758": 1798209111.6147563,
-    "1084757": 1798209111.6147563
+    "1084762": 1798209111.6147563
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T17:00:48.866047+03:30",
+    "fetched_at": "2026-12-26T17:31:29.828487+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084983,
+      "published_at": 1798293579.0,
+      "discovered_at": 1798293726.177462,
+      "url": "https://footballi.net/video/1084983/%D8%B3%D8%A7%D8%B9%DB%8C-%D8%AA%DB%8C%D9%85-%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%BE%D9%88%D9%84-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%87%D9%85-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "title": "ساعی: تیم‌داری در تکواندو پول یک بازیکن ذخیره فوتبال هم نمی‌شود!",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,تکواندو,هادی ساعی,لیگ برتر تکواندو,منهای فوتبالی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-1ee7474d-3976-4ce1-8abe-ce6fb9f3d857.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/oxB2OjxAU2LtUuxFyaFQinOEk5E7OOjofuikuOka.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084983/%D8%B3%D8%A7%D8%B9%DB%8C-%D8%AA%DB%8C%D9%85-%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D9%BE%D9%88%D9%84-%DB%8C%DA%A9-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%B0%D8%AE%DB%8C%D8%B1%D9%87-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%87%D9%85-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": 1798293579.0,
+      "source_first_seen_at": 1798293725.366758,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798293726.1775808,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1084980,
+      "published_at": 1798292951.0,
+      "discovered_at": 1798293726.718547,
+      "url": "https://footballi.net/video/1084980/%D9%BE%D8%B4%D8%AA-%D8%AE%D8%B7-%D8%AD%D9%85%DB%8C%D8%AF-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%A8%D8%B9%DB%8C%D8%AF-%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D9%85-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D9%88%D8%B1%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D8%A7%DB%8C%D9%86%D8%AF",
+      "title": "پشت خط/ حمید درخشان: بعید می‌دانم طارمی و نوراللهی به ایران بیایند!",
+      "description": "در این قسمت از برنامه پشت خط با حمید درخشان سرمربی اسبق پرسپولیس درباره عملکرد سرخپوشان در نیم فصل اول صحبت کردیم.",
+      "source_editorial_description": "در این قسمت از برنامه پشت خط با حمید درخشان سرمربی اسبق پرسپولیس درباره عملکرد سرخپوشان در نیم فصل اول صحبت کردیم.",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-642e57fb-f254-4285-bf68-430368d2cd27.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/0iGbA5nf2Rjdnk4hveTVJXwqcRRuQOpe9BvLNapi.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084980/%D9%BE%D8%B4%D8%AA-%D8%AE%D8%B7-%D8%AD%D9%85%DB%8C%D8%AF-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%A8%D8%B9%DB%8C%D8%AF-%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D9%85-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D9%88%D8%B1%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D8%A7%DB%8C%D9%86%D8%AF",
+      "source_published_at": 1798292951.0,
+      "source_first_seen_at": 1798293725.366758,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798293726.7187757,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084977,
       "published_at": 1798291864.0,
@@ -190402,7 +190438,7 @@
       "discovery_timestamp": 1798291877.1420012,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798291915.6974814
     },
@@ -237839,15 +237875,30 @@
         "decided_at": "2026-12-26T14:01:24.776370+00:00",
         "result": "رد شد.",
         "notice": "رد شد."
+      },
+      "footballi:1084980": {
+        "status": "approved",
+        "preview": false,
+        "button_id": "0381da3538498ad9c8015180932d892f",
+        "generation": 1,
+        "sha256": "7c655fb3f134633b6c6ee98452a2bc3ed1aec467f45396ef89f0c66cbd864dd1",
+        "evidence": "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد.",
+        "card": "پیشنهاد انتشار\nپُشتِ خَط/ حمید درخشان: بعید می‌دانم طارمی و نوراللهی به ایران بیایند!\nhttps://footballi.net/video/1084980/%D9%BE%D8%B4%D8%AA-%D8%AE%D8%B7-%D8%AD%D9%85%DB%8C%D8%AF-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%A8%D8%B9%DB%8C%D8%AF-%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D9%85-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%88-%D9%86%D9%88%D8%B1%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%DB%8C%D8%A7%DB%8C%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798292951.0\nویدیوی اصلی | 757 ثانیه | 1920×1080\nدلیل پیشنهاد: هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "programme": "POSHTE_KHAT",
+        "approval": {
+          "route": "trusted_show",
+          "sha256": "7c655fb3f134633b6c6ee98452a2bc3ed1aec467f45396ef89f0c66cbd864dd1",
+          "production_evidence": "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true
+        }
       }
     },
     "updated_at": 1798293684.7764,
     "keyboard_codes": [
       "3EAA2525BE38"
     ],
-    "receipts": {
-      "4013": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -240092,7 +240143,8 @@
     "footballi:1084956": "excluded_content",
     "footballi:1084974": "excluded_content",
     "footballi:1084971": "excluded_content",
-    "footballi:1084976": "excluded_content"
+    "footballi:1084976": "excluded_content",
+    "footballi:1084979": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
