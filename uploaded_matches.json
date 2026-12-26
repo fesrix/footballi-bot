@@ -215043,7 +215043,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606935,
+    "offset": 141606936,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -232122,21 +232122,26 @@
         "result": "رد شد."
       },
       "footballi:1084934": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "b0e1ac7bcde63fa6599beadec5a2c3d5",
         "generation": 1,
         "sha256": "f68268a0deaaff770053ef483478998ce9ffcb0facef2819d9c517c898a17176",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nلحظات عجیب و باورنکردنی فوتبال\nhttps://footballi.net/video/1084934/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D8%AC%DB%8C%D8%A8-%D9%88-%D8%A8%D8%A7%D9%88%D8%B1%D9%86%DA%A9%D8%B1%D8%AF%D9%86%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798277126.0\nویدیوی اصلی | 853 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 3983
+        "message_id": 3983,
+        "decided_at": "2026-12-26T10:00:55.994850+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798277478.3665638,
+    "updated_at": 1798279255.9948769,
     "keyboard_codes": [
       "B0E1AC7BCDE6"
     ],
-    "receipts": {},
+    "receipts": {
+      "3985": "رد شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
