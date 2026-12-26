@@ -1931,7 +1931,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 694,
+      "attempt_count": 695,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2002,7 +2002,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 569,
+      "attempt_count": 570,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2057,7 +2057,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 318,
+      "attempt_count": 319,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2125,15 +2125,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798299128.5926018,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 161.833,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-26T11:48:42+00:00",
+        "duration_seconds": 161.833,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": "vetted_source_fallback",
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1085007,
@@ -2158,7 +2171,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798299109.153198,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5958,7 +5971,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085009,
+  "max_seen_video_id": 1085012,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130413,16 +130426,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T19:10:42.521867+03:30",
+    "finished_at": "2026-12-26T16:01:32.562115+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -130438,31 +130449,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "19:08"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 364,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 685,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 5,
-    "daily_uploads": {
-      "main": 6,
-      "short": 13,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798299519.669794,
@@ -191208,6 +191195,7 @@
   },
   "last_successful_run_slot": 999055,
   "footballi_recent_publications": {
+    "1085012": 1798300891.903967,
     "1085009": 1798299506.4261246,
     "1085007": 1798299108.8945372,
     "1085004": 1798299108.8945372,
@@ -191306,17 +191294,43 @@
     "1084786": 1798211954.41965,
     "1084784": 1798211954.41965,
     "1084782": 1798211954.41965,
-    "1084781": 1798211954.41965,
-    "1084780": 1798211954.41965
+    "1084781": 1798211954.41965
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T19:07:56.137866+03:30",
+    "fetched_at": "2026-12-26T19:30:59.485283+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085012,
+      "published_at": 1798300650.0,
+      "discovered_at": 1798300892.561885,
+      "url": "https://footballi.net/video/1085012/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%A8%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%DB%8C%D8%B1%D8%A7%D9%85%D9%88%D9%86-%D9%86%D8%A7%D9%87%DB%8C%D8%AF-%DA%A9%DB%8C%D8%A7%D9%86%DB%8C",
+      "title": "واکنش مهروز ساعی به حواشی پیرامون ناهید کیانی",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,تکواندو,منهای فوتبالی,تیم ملی تکواندو بانوان,مهروز ساعی",
+      "source_editorial_description": "صحبت های مهروز ساعی سرمربی تیم ملی تکواندو بانوان در مراسم رونمایی از جام لیگ برتر تکواندو",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-3ff8635b-c2b0-4e02-be7a-105ff6234333.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/jBkrqxDIMPy7HUTsCamzwMJlHQbmTAYiTv50wjNb.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085012/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%A8%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%DB%8C%D8%B1%D8%A7%D9%85%D9%88%D9%86-%D9%86%D8%A7%D9%87%DB%8C%D8%AF-%DA%A9%DB%8C%D8%A7%D9%86%DB%8C",
+      "source_published_at": 1798300650.0,
+      "source_first_seen_at": 1798300891.903967,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798300892.562077,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085001,
       "published_at": 1798297496.0,
@@ -238919,7 +238933,7 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:DhaR7ertRVZ": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2c5d0afe0826cbddd61ffc9b75564d79",
         "generation": 1,
@@ -238935,14 +238949,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "پرویز مظلومی از اشتباهاتش در دربی تاریخی ایمون زاید می‌گوید",
           "sha256": "4a4a22d986902cbb9b395eecad51670cb5a94c19b6ecec2c50bc79132ca35525",
           "button_id": "2c5d0afe0826cbddd61ffc9b75564d79"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:Dhaog2dNQjO": {
         "status": "published",
@@ -238968,9 +238983,7 @@
     },
     "updated_at": 1798300853.009165,
     "keyboard_codes": [],
-    "receipts": {
-      "4036": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
