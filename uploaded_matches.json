@@ -209873,7 +209873,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606932,
+    "offset": 141606933,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -226894,23 +226894,36 @@
         "result": "رد شد."
       },
       "instagram:DhZlbccNms4": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "a07e0a660c07542f5eb49d9d0342e572",
         "generation": 1,
         "sha256": "1549891f8def08652e98c2d21cd8390266a2c56bd8bd301d9de1bedbe9f0a07a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nموضوع ویدیو: پرسپولیس و چادرملو\nhttps://www.instagram.com/p/DhZlbccNms4/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798262635.0\nشورت | 149 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 3971
+        "message_id": 3971,
+        "decided_at": "2026-12-26T08:00:59.647077+00:00",
+        "approval": {
+          "sha256": "1549891f8def08652e98c2d21cd8390266a2c56bd8bd301d9de1bedbe9f0a07a",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798271163.1519318,
+    "updated_at": 1798272059.6471047,
     "keyboard_codes": [
       "A07E0A660C07"
     ],
-    "receipts": {},
+    "receipts": {
+      "3973": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
