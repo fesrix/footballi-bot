@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-25 → 2026-12-23
 - Tracked videos: 728
-- Queue size: 5
-- Uploads today: 20
+- Queue size: 3
+- Uploads today: 22
 
 ## This run at a glance
 
@@ -15,18 +15,17 @@
 
 ### Videos
 - Found 1 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
-- 5 videos in the publishing queue at the end of the regular pass.
+- Published 2 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 685 videos: The file did not pass the video quality or format checks.
 - Telegram review, 364 videos: Declined during Telegram review.
-- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
-- Found 3 new comments; reviewed 3.
-- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
+- Found 14 new comments; reviewed 14.
+- Sent 0 replies, removed 0 comments, and kept 14 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -42,7 +41,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 6; Shorts: 13; priority uploads: 1.
+- Regular long videos: 6; Shorts: 14; priority uploads: 1.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open k_tvJGi9Hss in Studio](https://studio.youtube.com/video/k_tvJGi9Hss/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -54,7 +59,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 255 mature samples, preferred Tehran times: 16:30
 - short: 191 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 19:08 Tehran | Title style: default | Queue factor: 1
+- Published at 19:34 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-26
