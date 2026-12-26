@@ -126981,7 +126981,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T04:32:02.627568+00:00",
+    "finished_at": "2026-12-26T08:02:16.024873+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -127012,6 +127012,14 @@
         "quality_or_format_rejected": 683,
         "missing_audio": 7
       }
+    },
+    "queue_size": 13,
+    "daily_uploads": {
+      "main": 0,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798255951.40851,
@@ -209727,7 +209735,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606927,
+    "offset": 141606928,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -226407,9 +226415,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhYeW2QtlLG/\n/title FD0113D912E9 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 3933
+        "instagram_editorial_title": {
+          "title": "بابایی: پرسپولیس برای جذب دیگو تورس نامه‌ای به ما نزده است",
+          "sha256": "e474344ab017a3e619daf6b095fee4469e20432d5939273e89cae474b58dde81",
+          "button_id": "fd0113d912e97082749d8e787ac0f858"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "footballi:1084865": {
         "status": "rejected",
@@ -226709,22 +226722,13 @@
         "result": "رد شد."
       }
     },
-    "updated_at": 1798259531.453752,
-    "keyboard_codes": [
-      "622D13B16F40",
-      "5D1E12CD9ABC",
-      "E0C5090917D8",
-      "B6C9735E4B74",
-      "FE1AC61002D5",
-      "14D1110C413D",
-      "C43C9BB5D6D9"
-    ],
+    "updated_at": 1798259538.1376615,
+    "keyboard_codes": [],
     "receipts": {
-      "3948": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+      "3949": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
     },
     "link_requests": {},
-    "keyboard_waiting": 7,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
