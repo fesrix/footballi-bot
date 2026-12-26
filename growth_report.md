@@ -3,29 +3,29 @@
 - Analytics window: 2026-09-25 → 2026-12-23
 - Tracked videos: 728
 - Queue size: 3
-- Uploads today: 22
+- Uploads today: 23
 
 ## This run at a glance
 
-- **Sync YouTube Analytics:** Finished. Details are below or in the step log.
+- **Sync YouTube Analytics:** Not run in this execution.
 - **Process video queue:** Finished. Details are below or in the step log.
 - **Review YouTube comments:** Finished. Details are below or in the step log.
 - **Review smart playlists:** Finished. Details are below or in the step log.
-- **Process one approved large-video retry:** Finished. Details are below or in the step log.
+- **Process one approved large-video retry:** Failed. Open the Process one approved large-video retry step log for the error.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
-- 4 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Found 3 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
+- 3 videos in the publishing queue at the end of the regular pass.
+- Sent 2 Telegram review cards.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 685 videos: The file did not pass the video quality or format checks.
 - Telegram review, 364 videos: Declined during Telegram review.
 
 ### Comments
-- Found 14 new comments; reviewed 14.
-- Sent 0 replies, removed 0 comments, and kept 14 without a reply.
+- Found 17 new comments; reviewed 17.
+- Sent 1 replies, removed 0 comments, and kept 16 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,13 +41,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 6; Shorts: 14; priority uploads: 1.
+- Regular long videos: 7; Shorts: 14; priority uploads: 1.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open k_tvJGi9Hss in Studio](https://studio.youtube.com/video/k_tvJGi9Hss/editor)
+- [Open A1Jj5vKcN14 in Studio](https://studio.youtube.com/video/A1Jj5vKcN14/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -59,12 +59,11 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 255 mature samples, preferred Tehran times: 16:30
 - short: 191 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 19:34 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-26
-- Public uploads indexed: 678 | Awaiting classification: 5 | Reviewed against archive decisions: 141 | Ambiguous: 123 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 12
+- Public uploads indexed: 685 | Awaiting classification: 6 | Reviewed against archive decisions: 141 | Ambiguous: 123 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 4
 - Additions today: 4 (0 archive, 4 new)
 - Additions this week: 1 archive, 21 new
 - Archive demand check: deferred (HttpError)
