@@ -1923,7 +1923,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 686,
+      "attempt_count": 687,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1994,7 +1994,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 561,
+      "attempt_count": 562,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2049,7 +2049,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 310,
+      "attempt_count": 311,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5850,7 +5850,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084974,
+  "max_seen_video_id": 1084977,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130144,7 +130144,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T16:31:27.427466+03:30",
+    "finished_at": "2026-12-26T17:01:54.235716+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -130174,7 +130174,7 @@
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 363,
-        "editorial_approval_missing": 6,
+        "editorial_approval_missing": 7,
         "quality_or_format_rejected": 683,
         "missing_audio": 7
       }
@@ -190061,6 +190061,8 @@
   },
   "last_successful_run_slot": 999050,
   "footballi_recent_publications": {
+    "1084977": 1798291876.3936543,
+    "1084976": 1798291876.3936543,
     "1084974": 1798290078.9537683,
     "1084971": 1798290078.9537683,
     "1084967": 1798288285.5760567,
@@ -190158,18 +190160,46 @@
     "1084762": 1798209111.6147563,
     "1084761": 1798209111.6147563,
     "1084758": 1798209111.6147563,
-    "1084757": 1798209111.6147563,
-    "1084756": 1798207490.979682,
-    "1084754": 1798207292.3082433
+    "1084757": 1798209111.6147563
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T16:30:58.516636+03:30",
+    "fetched_at": "2026-12-26T17:00:48.866047+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084977,
+      "published_at": 1798291864.0,
+      "discovered_at": 1798291877.1418474,
+      "url": "https://footballi.net/video/1084977/سوپرمن-رئال-در-سال-۲۰۲۶-مهارهای-باورنکردنی-کورتوا",
+      "title": "سوپرمن رئال در سال ۲۰۲۶؛ مهارهای باورنکردنی کورتوا",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | رئال مادرید,تیبو کورتوا,سیو برتر,دروازه بان,مهار برتر,یوتیوب",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-3a230da1-39c4-4a0f-8e46-432f848ac78b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/NgpXgCn8apLNrMysjk0uXRr4y157xXPg0hDj8C57.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084977/سوپرمن-رئال-در-سال-۲۰۲۶-مهارهای-باورنکردنی-کورتوا",
+      "source_published_at": 1798291864.0,
+      "source_first_seen_at": 1798291876.3936543,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798291877.1420012,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798293595.6974816,
+      "long_review_attempt_at": 1798291915.6974814
+    },
     {
       "video_id": 1084967,
       "published_at": 1798287834.0,
@@ -239837,7 +239867,8 @@
     "footballi:1084939": "excluded_content",
     "footballi:1084956": "excluded_content",
     "footballi:1084974": "excluded_content",
-    "footballi:1084971": "excluded_content"
+    "footballi:1084971": "excluded_content",
+    "footballi:1084976": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
