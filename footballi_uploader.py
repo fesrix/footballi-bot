@@ -582,6 +582,8 @@ def automatic_instagram_title(candidate, record, *, held=False):
             or legacy_clip):
         title = lead
     if held or not source_packaging.specific_instagram_title(title):
+        if explicit_quote := source_packaging.explicit_caption_quote(caption):
+            return explicit_quote
         if compact := source_packaging.compact_instagram_caption(title, caption):
             return compact
     # The existing event extractor can already resolve some older holds.

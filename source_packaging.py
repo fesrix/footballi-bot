@@ -579,6 +579,57 @@ def direct_reel_quote(passage, caption):
     return title if specific_instagram_title(title) else ""
 
 
+def explicit_caption_quote(caption):
+    """Use a complete, explicitly attributed quote after a matching news lead.
+
+    This is not a summary: keep every word of the statement, including negation
+    and qualifications. Only a separate, clearly marked audience poll or tags
+    may follow it. Ambiguous speakers, corrections and broken quotes abstain.
+    """
+    if (not isinstance(caption, str) or not 0 < len(caption) <= 5000
+            or contains_source_instruction(caption) or _PROSE_INSTRUCTION.search(caption)
+            or re.search(r"[<>\x00\ud800-\udfff\u202a-\u202e\u2066-\u2069]|جعلی|صحت ندارد|واقعیت ندارد|اصلاحیه|به نقل از", caption)):
+        return ""
+    lines = [line.strip() for line in caption.splitlines() if line.strip()]
+    if len(lines) < 2:
+        return ""
+    lead = lines[0].lstrip("🎙️📌📝🎤🔴🔵🟢⚽ ")
+    # The quote must be a labelled speech block, not a quotation attributed
+    # by inference to the first person mentioned in the narrative.
+    match = re.fullmatch(r"[🎤🎙️💬🗣 ]*(?P<speaker>[آ-ی‌]+(?: [آ-ی‌]+){0,3}) *[:：] *«(?P<claim>[^«»؟?<>@#\r\n]{12,500})»[.!]?", lines[1])
+    if (not match or not lead.endswith(".") or "«" in lead or '"' in lead
+            or _PROMOTION.search(lead) or _PROMOTION.search(match["claim"])):
+        return ""
+    speaker, claim = match["speaker"], match["claim"].strip()
+    # Full name at the opening of the prose and the exact same speaker or
+    # surname in the caption's explicit quote block. Require a reporting frame.
+    name = re.match(r"(?P<name>[آ-ی‌]+(?: [آ-ی‌]+){1,3}?)(?=،| پس از | بعد از | پیش از | قبل از | درباره | در گفت[‌ ]و[‌ ]گو | در واکنش )", lead)
+    if (not name or speaker not in (name["name"], name["name"].split()[-1])
+            or not re.search(r"(?:صحبت کرد|توضیح داد|واکنش نشان داد|اظهار کرد|گفت|اعلام کرد|خبر داد|تأکید کرد|تاکید کرد)", lead)
+            or re.search(r"\b(?:اگر|شاید|گویا|مدعی|ادعا|نقل قول|خطاب به|به گفته|نگفت)\b", lead)
+            or _SHORT_HARD_CORRECTION.search(lead.replace("شایعه", ""))
+            or _SHORT_HARD_CORRECTION.search(claim)):
+        return ""
+    # A speculative news introduction is only safe if the literal quote
+    # retains the actual denial/uncertainty. Never convert a rumour to fact.
+    if "شایعه" in lead and not re.search(r"\b(?:نیست|نشد|نشده|نزده|ندارد|نداریم|نکرده|نکردیم|نگرفته|نگرفتیم|نرسیده|نرسید|نمی[‌ ]دانم|اطلاعی ندارم)\b", claim):
+        return ""
+    for line in lines[2:]:
+        if re.fullmatch(r"(?:#[\w‌]+\s*)+", line):
+            continue
+        if re.fullmatch(r"💬\s*(?:به نظر شما|نظر شما|شما|آیا شما) [^«»؟?!.]+[؟?]", line):
+            continue
+        return ""
+    if (not claim.endswith((".", "!")) or ".." in claim or "…" in claim
+            or len(words(claim)) < 4 or re.match(r"^(?:او|وی|ایشان|این|آن|اما|ولی|بلکه|همان|اگر|در صورت|به شرط)\b", claim)
+            or any(not _declarative_headline(part.rstrip(".!"))
+                   and not re.search(r"\b(?:هستیم|نیستیم|هستند|نیستند|داریم|نداریم|دارند|ندارند|بودیم|نبودیم|خواهیم بود|می[‌ ]خواهیم)$", part.rstrip(".!"))
+                   for part in _SENTENCE.split(claim))):
+        return ""
+    result = f"{speaker}: {claim.rstrip('.!')}"
+    return result if specific_instagram_title(result) else ""
+
+
 def compact_instagram_caption(title, caption):
     """Fit a complete, literal official caption without shortening its claim.
 
