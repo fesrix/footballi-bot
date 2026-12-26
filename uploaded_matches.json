@@ -1899,7 +1899,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 673,
+      "attempt_count": 674,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1970,7 +1970,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 548,
+      "attempt_count": 549,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2025,7 +2025,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 297,
+      "attempt_count": 298,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2071,7 +2071,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798215881.3550436,
-      "attempt_count": 48,
+      "attempt_count": 49,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "download_failures": 1,
@@ -2125,16 +2125,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798224311.0763164,
-      "attempt_count": 44,
+      "attempt_count": 45,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 31.533,
       "full_reel_attempt_key": "f72ae2867259c2d51693241643c9fca10fc887efab47032632795d7791748517",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-25T18:28:49+00:00",
+        "duration_seconds": 31.533,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084817,
@@ -2159,7 +2172,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798215880.8355296,
-      "attempt_count": 44,
+      "attempt_count": 45,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "slow_review_transfer": true,
@@ -2213,7 +2226,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798226076.639894,
-      "attempt_count": 43,
+      "attempt_count": 44,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2267,7 +2280,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798237563.0938964,
-      "attempt_count": 32,
+      "attempt_count": 33,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2318,7 +2331,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798237563.0942411,
-      "attempt_count": 32,
+      "attempt_count": 33,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "instagram_audio_muxed": true,
@@ -2372,7 +2385,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798237563.0945976,
-      "attempt_count": 32,
+      "attempt_count": 33,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2424,7 +2437,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798237563.0949008,
-      "attempt_count": 32,
+      "attempt_count": 33,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2474,7 +2487,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798239003.1031554,
-      "attempt_count": 25,
+      "attempt_count": 26,
       "is_short": true,
       "instagram_audio_refresh_attempts": 0,
       "instagram_cover": {
@@ -2511,13 +2524,67 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798239496.6009097,
-      "attempt_count": 24,
+      "attempt_count": 25,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798239609.795319,
       "ai_score": 6,
       "category": "VIDEO",
+      "learning_factor": 1
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798262635.0,
+      "discovered_at": 1798271208.045499,
+      "url": "https://www.instagram.com/p/DhZlbccNms4/",
+      "title": "در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود.",
+      "description": "📝در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود. \n\n💬اکثر کارشناسان داوری معتقدند که تصمیم موعود بنیادی‌فر در این صحنه اشتباه بوده و محبی قبل از به‌ثمر رسیدن گل، هیچ خطایی روی مدافع چادرملو مرتکب نشده است! \n\n✍️بازیکنان و سرمربی پرسپولیس هم نسبت به این تصمیم معترض بودند و در پایان بازی از نحوه قضاوت بنیادی‌فر انتقاد کردند.\n\n#پرسپولیس#چادرملو",
+      "instagram_raw_caption": "📝در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود. \n\n💬اکثر کارشناسان داوری معتقدند که تصمیم موعود بنیادی‌فر در این صحنه اشتباه بوده و محبی قبل از به‌ثمر رسیدن گل، هیچ خطایی روی مدافع چادرملو مرتکب نشده است! \n\n✍️بازیکنان و سرمربی پرسپولیس هم نسبت به این تصمیم معترض بودند و در پایان بازی از نحوه قضاوت بنیادی‌فر انتقاد کردند.\n\n#پرسپولیس#چادرملو",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be an image of football, sports equipment, stadium and text.",
+        "hashtags": [
+          "پرسپولیس",
+          "چادرملو"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "40898371153141563"
+        }
+      },
+      "mp4_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNTFf4Zux3TxkyNRY2QC6UlVi6GpVMebcUgor-dcQUslmqVxpyjDMK6_PFSysXe1ZIDVfuPgRasL4JgmTJKQxlsY_SMvwg7sGBvLvM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=ejI6ZJBgXckQ7kNvwG4C8Ic&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mzc4NjE2MjU4MTU0OTY5OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=641ae55f134d3f72&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RTI4MDMyNTI0NTk0N0ZDOUU5M0M2MzQ3NzNFOUJBM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5REQ1QzE4MzUyODRENjc4RTQyMTk1QTAyMkIxRjgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGyuG71d-5DRUCKAJDMywXQGKbtkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_XJFYQ5L8c1nXs-ayY2HMjT0UqfJaZrhzX9OJ-tIfZsgzv_nglQxHm4vws9xIQwJ2JLi-kF9-Y03CiviHdIcsJStzgf-OfkgfqjjjCP3sxQAPYJjrGUHYm38v4&oh=00_AQUOCBlsU-8v3GA9CqsCEOXUwMSCpA6o_xdPri81w8SfOg&oe=6B315EDC",
+      "poster_url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966321916_3786166231549334_1613434917676797852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDQ0MTE1MjczNjA5NTAzMjM3ODYxNjYyMjQ4ODI2Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=1qZ-_4hNZ40Q7kNvwFx6bAQ&_nc_oc=AdqfNRjAuzvn3ETPSolS1xT4eW1-JqXMBWPLQL4P9nKxaeDwgCDsEbESSBw76PH_HmNhkLma0rrfH5kGF0ah3BlJ&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQXcPXrft4Nb-9uLuS4qhooquF_p3FT8m9Q3IIG9o0yFQw&oe=6B353533",
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhZlbccNms4",
+        "video_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNTFf4Zux3TxkyNRY2QC6UlVi6GpVMebcUgor-dcQUslmqVxpyjDMK6_PFSysXe1ZIDVfuPgRasL4JgmTJKQxlsY_SMvwg7sGBvLvM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=ejI6ZJBgXckQ7kNvwG4C8Ic&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mzc4NjE2MjU4MTU0OTY5OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=641ae55f134d3f72&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RTI4MDMyNTI0NTk0N0ZDOUU5M0M2MzQ3NzNFOUJBM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5REQ1QzE4MzUyODRENjc4RTQyMTk1QTAyMkIxRjgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGyuG71d-5DRUCKAJDMywXQGKbtkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_XJFYQ5L8c1nXs-ayY2HMjT0UqfJaZrhzX9OJ-tIfZsgzv_nglQxHm4vws9xIQwJ2JLi-kF9-Y03CiviHdIcsJStzgf-OfkgfqjjjCP3sxQAPYJjrGUHYm38v4&oh=00_AQUOCBlsU-8v3GA9CqsCEOXUwMSCpA6o_xdPri81w8SfOg&oe=6B315EDC",
+        "audio_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m78/AQNMWwDCIehpiaQ64esWcrnIb6fGi6E_xbos9impDKhSGrBnmh4uVd9CIgbtaSNFzl4VlUNb195J8lPYOemndXM3HprDq3V-2wSaXiM.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=DOr2jZM7J0QQ7kNvwHVz4Bf&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjozNzg2MTYyNTgxNTQ5Njk5LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0OCwiYml0cmF0ZSI6NTUyMDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U2bKO9T9zaIn9DQ--ap7IY93TxUJrkfoMRw30_o66vefJ7hU7t29gUXl9sz2rfRQd9y_cXMG5NudqGN1_UYKAIIyoY-Xz3ZORmXbQZngEVO5cS8oY_wNag288po&oh=00_AQXZpuYJisJnhe8TN8XjUKhA_SYQL7hM0hY-Z_mTP4t91w&oe=6B316086",
+        "audio_id": "40898371153141563"
+      },
+      "site_views": 77148,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhZlbccNms4/",
+      "source_published_at": 1798262635.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798271208.0457351,
+      "attempt_count": 2,
+      "is_short": true,
+      "instagram_audio_refresh_attempts": 0,
+      "instagram_cover": {
+        "source_id": "instagram:DhZlbccNms4",
+        "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966321916_3786166231549334_1613434917676797852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDQ0MTE1MjczNjA5NTAzMjM3ODYxNjYyMjQ4ODI2Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=1qZ-_4hNZ40Q7kNvwFx6bAQ&_nc_oc=AdqfNRjAuzvn3ETPSolS1xT4eW1-JqXMBWPLQL4P9nKxaeDwgCDsEbESSBw76PH_HmNhkLma0rrfH5kGF0ah3BlJ&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQXcPXrft4Nb-9uLuS4qhooquF_p3FT8m9Q3IIG9o0yFQw&oe=6B353533"
+      },
+      "instagram_private_review_required": true,
+      "instagram_review_request_message_id": 3968,
+      "originals_decision": "awaiting_file_and_ai",
+      "ai_score": 6,
+      "category": "SHORTS",
       "learning_factor": 1
     }
   ],
@@ -126981,7 +127048,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T11:17:01.921222+03:30",
+    "finished_at": "2026-12-26T08:01:41.457101+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -127002,24 +127069,6 @@
     "learning": {
       "revision": "4faf6612fb26d76e",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "editorial_approval_missing": 7,
-        "telegram_rejected": 357,
-        "quality_or_format_rejected": 683,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 13,
-    "daily_uploads": {
-      "main": 0,
-      "short": 4,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798255951.40851,
@@ -179722,63 +179771,12 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T11:16:07.856000+03:30",
+    "fetched_at": "2026-12-26T11:31:10.234508+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 0,
-      "published_at": 1798262635.0,
-      "discovered_at": 1798271208.045499,
-      "url": "https://www.instagram.com/p/DhZlbccNms4/",
-      "title": "در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود.",
-      "description": "📝در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود. \n\n💬اکثر کارشناسان داوری معتقدند که تصمیم موعود بنیادی‌فر در این صحنه اشتباه بوده و محبی قبل از به‌ثمر رسیدن گل، هیچ خطایی روی مدافع چادرملو مرتکب نشده است! \n\n✍️بازیکنان و سرمربی پرسپولیس هم نسبت به این تصمیم معترض بودند و در پایان بازی از نحوه قضاوت بنیادی‌فر انتقاد کردند.\n\n#پرسپولیس#چادرملو",
-      "instagram_raw_caption": "📝در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود. \n\n💬اکثر کارشناسان داوری معتقدند که تصمیم موعود بنیادی‌فر در این صحنه اشتباه بوده و محبی قبل از به‌ثمر رسیدن گل، هیچ خطایی روی مدافع چادرملو مرتکب نشده است! \n\n✍️بازیکنان و سرمربی پرسپولیس هم نسبت به این تصمیم معترض بودند و در پایان بازی از نحوه قضاوت بنیادی‌فر انتقاد کردند.\n\n#پرسپولیس#چادرملو",
-      "source_metadata": {
-        "alt": "Video by فوتبالی || footballiapp on December 25, 2026. May be an image of football, sports equipment, stadium and text.",
-        "hashtags": [
-          "پرسپولیس",
-          "چادرملو"
-        ],
-        "ownerUsername": "footballiapp",
-        "ownerFullName": "فوتبالی || footballiapp",
-        "musicInfo": {
-          "artist_name": "footballiapp",
-          "song_name": "Original audio",
-          "uses_original_audio": true,
-          "should_mute_audio": false,
-          "should_mute_audio_reason": "",
-          "audio_id": "40898371153141563"
-        }
-      },
-      "mp4_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNTFf4Zux3TxkyNRY2QC6UlVi6GpVMebcUgor-dcQUslmqVxpyjDMK6_PFSysXe1ZIDVfuPgRasL4JgmTJKQxlsY_SMvwg7sGBvLvM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=ejI6ZJBgXckQ7kNvwG4C8Ic&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mzc4NjE2MjU4MTU0OTY5OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=641ae55f134d3f72&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RTI4MDMyNTI0NTk0N0ZDOUU5M0M2MzQ3NzNFOUJBM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5REQ1QzE4MzUyODRENjc4RTQyMTk1QTAyMkIxRjgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGyuG71d-5DRUCKAJDMywXQGKbtkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_XJFYQ5L8c1nXs-ayY2HMjT0UqfJaZrhzX9OJ-tIfZsgzv_nglQxHm4vws9xIQwJ2JLi-kF9-Y03CiviHdIcsJStzgf-OfkgfqjjjCP3sxQAPYJjrGUHYm38v4&oh=00_AQUOCBlsU-8v3GA9CqsCEOXUwMSCpA6o_xdPri81w8SfOg&oe=6B315EDC",
-      "poster_url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966321916_3786166231549334_1613434917676797852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDQ0MTE1MjczNjA5NTAzMjM3ODYxNjYyMjQ4ODI2Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=1qZ-_4hNZ40Q7kNvwFx6bAQ&_nc_oc=AdqfNRjAuzvn3ETPSolS1xT4eW1-JqXMBWPLQL4P9nKxaeDwgCDsEbESSBw76PH_HmNhkLma0rrfH5kGF0ah3BlJ&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQXcPXrft4Nb-9uLuS4qhooquF_p3FT8m9Q3IIG9o0yFQw&oe=6B353533",
-      "instagram_audio_pair": {
-        "source_id": "instagram:DhZlbccNms4",
-        "video_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNTFf4Zux3TxkyNRY2QC6UlVi6GpVMebcUgor-dcQUslmqVxpyjDMK6_PFSysXe1ZIDVfuPgRasL4JgmTJKQxlsY_SMvwg7sGBvLvM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=ejI6ZJBgXckQ7kNvwG4C8Ic&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mzc4NjE2MjU4MTU0OTY5OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=641ae55f134d3f72&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RTI4MDMyNTI0NTk0N0ZDOUU5M0M2MzQ3NzNFOUJBM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5REQ1QzE4MzUyODRENjc4RTQyMTk1QTAyMkIxRjgxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGyuG71d-5DRUCKAJDMywXQGKbtkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_XJFYQ5L8c1nXs-ayY2HMjT0UqfJaZrhzX9OJ-tIfZsgzv_nglQxHm4vws9xIQwJ2JLi-kF9-Y03CiviHdIcsJStzgf-OfkgfqjjjCP3sxQAPYJjrGUHYm38v4&oh=00_AQUOCBlsU-8v3GA9CqsCEOXUwMSCpA6o_xdPri81w8SfOg&oe=6B315EDC",
-        "audio_url": "https://scontent-lax3-1.cdninstagram.com/o1/v/t2/f2/m78/AQNMWwDCIehpiaQ64esWcrnIb6fGi6E_xbos9impDKhSGrBnmh4uVd9CIgbtaSNFzl4VlUNb195J8lPYOemndXM3HprDq3V-2wSaXiM.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_ohc=DOr2jZM7J0QQ7kNvwHVz4Bf&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjozNzg2MTYyNTgxNTQ5Njk5LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0OCwiYml0cmF0ZSI6NTUyMDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=U2bKO9T9zaIn9DQ--ap7IY93TxUJrkfoMRw30_o66vefJ7hU7t29gUXl9sz2rfRQd9y_cXMG5NudqGN1_UYKAIIyoY-Xz3ZORmXbQZngEVO5cS8oY_wNag288po&oh=00_AQXZpuYJisJnhe8TN8XjUKhA_SYQL7hM0hY-Z_mTP4t91w&oe=6B316086",
-        "audio_id": "40898371153141563"
-      },
-      "site_views": 77148,
-      "source": "instagram",
-      "source_url": "https://www.instagram.com/p/DhZlbccNms4/",
-      "source_published_at": 1798262635.0,
-      "rights_status": "internal_authorized",
-      "content_type": "instagram_reel",
-      "discovery_timestamp": 1798271208.0457351,
-      "attempt_count": 1,
-      "is_short": true,
-      "instagram_audio_refresh_attempts": 0,
-      "instagram_cover": {
-        "source_id": "instagram:DhZlbccNms4",
-        "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/966321916_3786166231549334_1613434917676797852_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDQ0MTE1MjczNjA5NTAzMjM3ODYxNjYyMjQ4ODI2Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=1qZ-_4hNZ40Q7kNvwFx6bAQ&_nc_oc=AdqfNRjAuzvn3ETPSolS1xT4eW1-JqXMBWPLQL4P9nKxaeDwgCDsEbESSBw76PH_HmNhkLma0rrfH5kGF0ah3BlJ&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=p3beIeZTLhjXpeZH1O76hg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQXcPXrft4Nb-9uLuS4qhooquF_p3FT8m9Q3IIG9o0yFQw&oe=6B353533"
-      },
-      "instagram_private_review_required": true,
-      "instagram_review_request_message_id": 3968,
-      "originals_decision": "editorial_approval_missing"
-    },
     {
       "video_id": 1084909,
       "published_at": 1798266647.0,
@@ -226480,7 +226478,7 @@
         "video_id": "SvUafBI8JyQ"
       },
       "instagram:DhYa7HON2MA": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "c297e007b600351a5938e68a34c39ab8",
         "generation": 1,
@@ -226496,13 +226494,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "تارتار: به دنبال جذب طارمی و نوراللهی هستیم",
           "sha256": "4ece714f740bcb0fcadb90438de55ffb109feec5f9ed46bcd3723b316a47367a",
           "button_id": "c297e007b600351a5938e68a34c39ab8"
-        }
+        },
+        "upload_reconciliation": "instagram_caption_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1084852": {
         "status": "rejected",
@@ -226918,9 +226918,7 @@
     "keyboard_codes": [
       "A07E0A660C07"
     ],
-    "receipts": {
-      "3973": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
