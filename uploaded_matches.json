@@ -222598,7 +222598,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606954,
+    "offset": 141606955,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -239959,9 +239959,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhaztIKNdQh/\n/title 4D9A32E03457 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4059
+        "instagram_editorial_title": {
+          "title": "حمید درخشان: برای تمدید قرارداد اورونوف باید از او تست پزشکی بگیرند",
+          "sha256": "15161c23f2316a66b2c436848b7508e7914f881518ffef5b2e85d14d505dcf25",
+          "button_id": "4d9a32e03457456ee83ab67309f14cbc"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "instagram:Dha2lcCN-Tx": {
         "status": "published",
@@ -239998,13 +240003,15 @@
         "result": "رد شد."
       }
     },
-    "updated_at": 1798308379.284058,
+    "updated_at": 1798309844.6960764,
     "keyboard_codes": [
       "7B2C20F6068E",
       "7777D6F4E65D",
       "4D9A32E03457"
     ],
-    "receipts": {},
+    "receipts": {
+      "4060": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
