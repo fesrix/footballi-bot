@@ -130384,7 +130384,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "پارادوکس به سبک مهدی تارتار!",
       "priority_summary": false,
@@ -130413,7 +130413,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T15:38:26.621952+00:00",
+    "finished_at": "2026-12-26T19:10:42.521867+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -130455,6 +130455,14 @@
         "quality_or_format_rejected": 685,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 6,
+      "short": 13,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798299519.669794,
@@ -190932,20 +190940,44 @@
         "reviewed_at": 1798299287,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx9F2MikaMjDjLPRKZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e7f41f1e3fad103e5f4713a8a914aeaa1735b27126481756b40088fecc0c1a3e",
+        "reviewed_at": 1798299657,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxUhOeP8FLMUY6d9jF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "5079c0d2c7b324960b985bfc78726153a578cb5d498c7efbdd881b47ad9faa93",
+        "reviewed_at": 1798299657,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzRIlhRRyr5MSNOqPh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "79ff38375e2318d4c978d55b662d0bad331a2492fd87a46e09123b6df93a9b26",
+        "reviewed_at": 1798299657,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-26",
-      "read": 432,
+      "read": 440,
       "write": 2050,
       "moderation_write": 1400
     },
     "last_run": {
-      "discovered": 21,
-      "reviewed": 21,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 21,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -190957,14 +190989,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 432,
+      "read_units": 440,
       "write_units": 2050,
       "moderation_write_units": 1400
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZWsxcVZYbE9WR2QzVFdwWk1rNUVVWE5OVkdNMVRucE5lVTVVU1RGUFJFRjVUbXBaTUU1RGQybFdWMlExVFd4V05GSkdSa05VYXpVMlRWWnZlVlpXWnpCVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVWWllhRVZWVlVwUFZHNXZlRmRxU2xaWFJGSkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1VWEzaE9hbFV5VGxSak1VNTZWWE5OVkdNMVRucEZNVTlVUlRKT1ZGa3hUbnBWTTA1VGQybFdWMlEyWld4c1RWWXlhSEJrVkVKd1lVVkdVVlF3TlVOV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd05sZFZlRmhoUjJ3eFRVZHNiMUZXUWxCVWEwcFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -191140,11 +191172,11 @@
           },
           "2026-12-26": {
             "conversation.model_uncertain_keep": 16,
-            "conversation.model_banter_keep": 365,
+            "conversation.model_banter_keep": 366,
             "nested.model_banter_keep": 79,
             "nested.model_no_reply_needed": 51,
-            "conversation.model_criticism_keep": 193,
-            "conversation.model_no_reply_needed": 185,
+            "conversation.model_criticism_keep": 194,
+            "conversation.model_no_reply_needed": 186,
             "conversation.model_delete": 47,
             "conversation.model_reply": 35,
             "conversation.ready": 13,
@@ -250327,17 +250359,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "8PzEzDTtFqY": {
-      "source_id": "instagram:Dhaog2dNQjO",
-      "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.71878-15/958331306_3755122727995708_6194882963404457975_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDczNjE5MzM4MzY5NjU5MDE0OTgxODYyOTE3Mzc5OTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=2ZPpUCOAQl4Q7kNvwEYRRh9&_nc_oc=AdqRF7ztYhHDvt6T5BlzKL6PVXCLkrIaLGyrKUJeBh_nRA81QnXZjeW1cVjjOfXjW0xB_3eEQun-m3SwlN2eYlqY&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=c21ududDjZ4SSpezENQNwg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWDInAsBtNVPnu0vXP7UmBBRr4Q61IuF-BGGfjZF0mE9Q&oe=6B35A343",
-      "sha256": "a987a666bfee79a450d92eaa7ded896ef4f72a70f3832c20d730b414c01277d6",
-      "created_at": 1798299519.6697888,
-      "checks": 1,
-      "next_check": 1798300835.3626328,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
