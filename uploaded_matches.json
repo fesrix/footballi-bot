@@ -1921,7 +1921,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 676,
+      "attempt_count": 677,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -1992,7 +1992,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 551,
+      "attempt_count": 552,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2047,7 +2047,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 300,
+      "attempt_count": 301,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5842,7 +5842,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1084909,
+  "max_seen_video_id": 1084927,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130018,8 +130018,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T12:01:19.178094+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-26T09:01:27.388894+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -130042,24 +130042,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 357,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 683,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 11,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798272603.193799,
@@ -184569,6 +184551,7 @@
   },
   "last_successful_run_slot": 999041,
   "footballi_recent_publications": {
+    "1084927": 1798275686.676468,
     "1084909": 1798267993.482613,
     "1084908": 1798264887.1664755,
     "1084907": 1798263103.1991663,
@@ -184667,17 +184650,43 @@
     "1084747": 1798207292.3082433,
     "1084746": 1798205474.321375,
     "1084745": 1798205474.321375,
-    "1084744": 1798205474.321375,
-    "1084743": 1798205474.321375
+    "1084744": 1798205474.321375
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T12:00:47.093818+03:30",
+    "fetched_at": "2026-12-26T12:30:57.822317+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1084927,
+      "published_at": 1798274700.0,
+      "discovered_at": 1798275687.388653,
+      "url": "https://footballi.net/video/1084927/%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "title": "گلهای منتخب لیگ برتر انگلیس در سال 2026",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | منچستریونایتد,منچسترسیتی,لیگ برتر انگلیس,لیورپول,آرسنال,چلسی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/26/tus-91d8a874-03bf-4ed8-a5ee-3583a56cb8c8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/vmNDPHuuIJDcJyjcOpDieV8A19XE7mZGC7TUuRMh.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1084927/%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "source_published_at": 1798274700.0,
+      "source_first_seen_at": 1798275686.676468,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798275687.388865,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1084909,
       "published_at": 1798266647.0,
@@ -231837,6 +231846,15 @@
         },
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "o4wuGeMtkLQ"
+      },
+      "footballi:1084927": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "b111fec7c08c940a0203d84841a89cfc",
+        "generation": 1,
+        "sha256": "5b8090b1469cf8e6c24b7ffac7a13286673e7b6dfce92d30cf05f92b868b41ee",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nگلهای منتخب لیگ برتر انگلیس در سال 2026\nhttps://footballi.net/video/1084927/%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798274700.0\nویدیوی اصلی | 193 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798272560.1793182,
