@@ -214882,7 +214882,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606934,
+    "offset": 141606935,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -231949,23 +231949,29 @@
         "video_id": "o4wuGeMtkLQ"
       },
       "footballi:1084927": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "b111fec7c08c940a0203d84841a89cfc",
         "generation": 1,
         "sha256": "5b8090b1469cf8e6c24b7ffac7a13286673e7b6dfce92d30cf05f92b868b41ee",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nگلهای منتخب لیگ برتر انگلیس در سال 2026\nhttps://footballi.net/video/1084927/%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798274700.0\nویدیوی اصلی | 193 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 3979
+        "message_id": 3979,
+        "decided_at": "2026-12-26T09:31:18.366532+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798272560.1793182,
+    "updated_at": 1798277478.3665638,
     "keyboard_codes": [
       "B111FEC7C08C"
     ],
-    "receipts": {},
+    "receipts": {
+      "3981": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
