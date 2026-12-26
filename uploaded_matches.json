@@ -221827,7 +221827,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606948,
+    "offset": 141606949,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -239130,14 +239130,24 @@
         "video_id": "8PzEzDTtFqY"
       },
       "footballi:1085012": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "e02c5d122155f2c6e224ccc8461bfef7",
         "generation": 1,
         "sha256": "8fac6ee5fc10df6c03c0645ff352ceea27c9efc25a7be45cf42d2cc508b91dcb",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nواکنش مهروز ساعی به حواشی پیرامون ناهید کیانی\nhttps://footballi.net/video/1085012/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%A8%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%DB%8C%D8%B1%D8%A7%D9%85%D9%88%D9%86-%D9%86%D8%A7%D9%87%DB%8C%D8%AF-%DA%A9%DB%8C%D8%A7%D9%86%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798300650.0\nویدیوی اصلی | 292 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4038
+        "message_id": 4038,
+        "decided_at": "2026-12-26T16:35:47.366883+00:00",
+        "approval": {
+          "sha256": "8fac6ee5fc10df6c03c0645ff352ceea27c9efc25a7be45cf42d2cc508b91dcb",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085014": {
         "status": "waiting",
@@ -239150,13 +239160,17 @@
         "message_id": 4041
       }
     },
-    "updated_at": 1798300853.009165,
+    "updated_at": 1798302947.3669176,
     "keyboard_codes": [
+      "074F238889B0",
       "E02C5D122155"
     ],
-    "receipts": {},
+    "receipts": {
+      "4040": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
