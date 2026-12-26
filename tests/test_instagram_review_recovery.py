@@ -128,6 +128,57 @@ class ReelRecoveryTests(unittest.TestCase):
             self.assertEqual(policy.review_prohibited(dict(item,description=raw+suffix,
                                                             instagram_raw_caption=raw+suffix)), "excluded_content")
 
+    def test_refereeing_report_reopens_and_sends_private_review_without_automatic_upload(self):
+        raw = ("📝در جریان بازی پرسپولیس و چادرملو، محمد محبی موفق شد گلزنی کند اما داور این گل را مردود اعلام کرد تا پرسپولیس با برد به رختکن نرود. \n\n"
+               "💬اکثر کارشناسان داوری معتقدند که تصمیم موعود بنیادی‌فر در این صحنه اشتباه بوده و محبی قبل از به‌ثمر رسیدن گل، هیچ خطایی روی مدافع چادرملو مرتکب نشده است! \n\n"
+               "✍️بازیکنان و سرمربی پرسپولیس هم نسبت به این تصمیم معترض بودند و در پایان بازی از نحوه قضاوت بنیادی‌فر انتقاد کردند.\n\n#پرسپولیس#چادرملو")
+        url = "https://www.instagram.com/reel/DhZlbccNms4/"
+        key = "instagram:DhZlbccNms4"
+        row = {"url":url,"caption":raw,"videoUrl":"https://example.invalid/referee.mp4",
+               "ownerUsername":"footballiapp","timestamp":datetime.now(timezone.utc).isoformat()}
+        state = {"pending_queue":[],"originals_waiting":[],"originals_exclusions":{key:"excluded_content"},
+                 "telegram_review":{"items":{}},"seen_mp4s":[]}
+        client=Mock()
+        client.actor.return_value.call.return_value={"defaultDatasetId":"mock"}
+        client.dataset.return_value.iterate_items.return_value=[row]
+        with patch.dict(os.environ,{"APIFY_TOKEN":"fixture"}), patch("apify_client.ApifyClient.with_custom_http_client",return_value=client):
+            candidates=scrapers.fetch_instagram_reels(state,originals_review=True)
+        self.assertEqual(len(candidates),1)
+        item=candidates[0]
+        self.assertEqual(telegram.source_id(item),key)
+        self.assertEqual(policy.prohibited(item),"excluded_content")
+        self.assertEqual(policy.review_prohibited(item),"")
+        policy.repartition_queue(state,candidates,approvals={})
+        self.assertNotIn(key,state["originals_exclusions"])
+        self.assertEqual(state["pending_queue"],[])
+        self.assertEqual(state["originals_waiting"],[item])
+        reviewer=Mock()
+        reviewer.send_card.return_value=True
+        with tempfile.TemporaryDirectory() as directory:
+            def download(candidate,destination,*args,**kwargs):
+                Path(destination).write_bytes(b"referee synthetic media")
+                return candidate["mp4_url"]
+            with patch.object(uploader,"download_candidate",side_effect=download), \
+                 patch.object(uploader,"get_exact_video_dimensions",return_value=(1080,1920,20)), \
+                 patch.object(uploader.media_utils,"inspect_audio_file",return_value=(None,-4)), \
+                 patch.object(policy,"audit_with_ai",return_value="ai_unavailable"), \
+                 patch.object(telegram,"checkpoint"),patch.dict(os.environ,{"FOOTBALLI_TELEGRAM_PREVIEW_ONLY":""}):
+                uploader.propose_telegram_reviews(reviewer,state,directory,time.monotonic()+400)
+        reviewer.send_card.assert_called_once()
+        self.assertEqual(state["telegram_review"]["items"][key]["status"],"waiting")
+        self.assertEqual(telegram.approvals_for(state),{})
+        self.assertEqual(state["pending_queue"],[])
+        for changed in (
+            dict(item,source_metadata={"ownerUsername":"other"}),
+            dict(item,source_metadata={"ownerUsername":"footballiapp","alt":"match footage"}),
+            dict(item,title="گل اول پرسپولیس"),
+            dict(item,instagram_raw_caption=raw.replace("اکثر کارشناسان داوری معتقدند", "هواداران می‌گویند"),description=raw.replace("اکثر کارشناسان داوری معتقدند", "هواداران می‌گویند")),
+            dict(item,description=raw+"\nحاوی تصاویر مسابقه",instagram_raw_caption=raw+"\nحاوی تصاویر مسابقه"),
+            dict(item,description=raw+"\nگل اول پرسپولیس",instagram_raw_caption=raw+"\nگل اول پرسپولیس"),
+            dict(item,description=raw+"\nفوتبال برتر",instagram_raw_caption=raw+"\nفوتبال برتر"),
+        ):
+            self.assertIn(policy.review_prohibited(changed),policy.ARCHIVED_REASONS)
+
     def test_normal_paid_scan_only_reopens_one_demonstrably_soft_recent_exclusion(self):
         cases = [("Example111", "مدیر تیم نمونه درباره تصمیم باشگاه", ["گل_اول"]),
                  ("Example222", "مربی نمونه درباره تصمیم باشگاه", ["گل_اول"]),
