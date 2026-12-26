@@ -2119,13 +2119,29 @@
       "discovery_timestamp": 1798215880.8355296,
       "attempt_count": 45,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798225480.3372114,
       "download_failures": 1,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 232.432,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-25T16:21:30+00:00",
+        "duration_seconds": 232.432,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1084894,
@@ -126733,7 +126749,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "تارتار: به دنبال جذب طارمی و نوراللهی هستیم",
       "priority_summary": false,
@@ -126991,7 +127007,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T08:01:41.457101+00:00",
+    "finished_at": "2026-12-26T11:33:17.640261+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -127031,6 +127047,14 @@
         "quality_or_format_rejected": 683,
         "missing_audio": 7
       }
+    },
+    "queue_size": 7,
+    "daily_uploads": {
+      "main": 1,
+      "short": 10,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798272154.701285,
@@ -226479,7 +226503,7 @@
         "result": "رد شد."
       },
       "footballi:1084817": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "e47a01fe39fdd732f7ee03e4379a48bd",
         "generation": 1,
@@ -226495,7 +226519,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "instagram:DhYeW2QtlLG": {
         "status": "published",
@@ -237957,15 +237983,6 @@
     }
   },
   "instagram_cover_pending": {
-    "8mHB6Z9DhVU": {
-      "source_id": "instagram:DhYa7HON2MA",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.71878-15/967982289_2979109789124989_4958394294376258259_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDExMzQ3NTQ4NzYyMTg4ODEyMDE2NDI3MjI2MTA5MDg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=O1Ma6fRq9mgQ7kNvwG1HSJJ&_nc_oc=Ado0yQU2gMwcHyOndFqWT2_Yg9jGShJXtednxvaQyxFI3YDks7ictz3_m3nkcqHOT3g&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=cIohegp02Td5oUqMrnSq1w&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQW5DIPEAH63BDXbtQGtdHNO8it5x7hsXN7RfwpSgD-8Tg&oe=6B349338",
-      "sha256": "4ece714f740bcb0fcadb90438de55ffb109feec5f9ed46bcd3723b316a47367a",
-      "created_at": 1798272111.0696802,
-      "checks": 1,
-      "next_check": 1798273388.0206468,
-      "sending": true
-    },
     "vaw1nDmcqOM": {
       "source_id": "instagram:DhYeW2QtlLG",
       "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/958331724_1167493455680525_3601444673983057025_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MDEyODU3NTU2MDc2NjE1MDEyMDU0NDQ5ODU3NzI3MDk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=dCjzlhA-CrsQ7kNvwEl2qpL&_nc_oc=AdopGGpZ3hfTLNP_UmiUCgx-IobKQtJ7XCBrxcEpN-Ekb-zNZCNUktoGles3v2ErhXQ37Fo0MFnwGhId4DCNrQZT&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=AFZkMj9Liz8sFHI8KeqGKQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWj4uDOy8bTh1NpDYr0z_xnkslVDXx0SZbyD8H_lat8Ig&oe=6B347E48",
