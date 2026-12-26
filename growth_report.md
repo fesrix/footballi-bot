@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-25 → 2026-12-23
 - Tracked videos: 728
 - Queue size: 3
-- Uploads today: 17
+- Uploads today: 18
 
 ## This run at a glance
 
@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 3 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 1 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
@@ -24,8 +24,8 @@
 - Telegram review, 364 videos: Declined during Telegram review.
 
 ### Comments
-- Found 7 new comments; reviewed 46.
-- Sent 0 replies, removed 2 comments, and kept 44 without a reply.
+- Found 19 new comments; reviewed 19.
+- Sent 0 replies, removed 0 comments, and kept 19 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,13 +41,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 4; Shorts: 12; priority uploads: 1.
+- Regular long videos: 5; Shorts: 12; priority uploads: 1.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open aKIE3jjTZbc in Studio](https://studio.youtube.com/video/aKIE3jjTZbc/editor)
+- [Open vY6Miqc6Zgo in Studio](https://studio.youtube.com/video/vY6Miqc6Zgo/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -59,7 +59,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 255 mature samples, preferred Tehran times: 16:30
 - short: 191 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 17:33 Tehran | Title style: default | Queue factor: 1
+- Published at 18:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-26
