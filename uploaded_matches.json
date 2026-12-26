@@ -1941,7 +1941,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 701,
+      "attempt_count": 702,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2012,7 +2012,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 576,
+      "attempt_count": 577,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2067,7 +2067,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 325,
+      "attempt_count": 326,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2134,16 +2134,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798308232.7900417,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 48.882,
       "full_reel_attempt_key": "8d068d81ef1b6b3b5c611af83e9788d2e6c8442ae4a069310e5154b43fdf6847",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-26T16:51:36+00:00",
+        "duration_seconds": 48.882,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -5958,7 +5971,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085026,
+  "max_seen_video_id": 1085027,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -130769,14 +130782,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-26T21:37:31.042375+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-26T18:31:23.610090+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -130792,31 +130805,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "21:37"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 365,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 685,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 9,
-      "short": 15,
-      "priority_summaries": 0,
-      "priority_editorial": 1,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798308437.673658,
@@ -192101,6 +192090,7 @@
   },
   "last_successful_run_slot": 999060,
   "footballi_recent_publications": {
+    "1085027": 1798309883.3563542,
     "1085026": 1798308088.5407722,
     "1085023": 1798308088.5407722,
     "1085022": 1798306287.1738746,
@@ -192199,12 +192189,11 @@
     "1084797": 1798214499.9644384,
     "1084796": 1798214499.9644384,
     "1084795": 1798214499.9644384,
-    "1084794": 1798213674.389424,
-    "1084792": 1798213674.389424
+    "1084794": 1798213674.389424
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-26T21:36:26.470302+03:30",
+    "fetched_at": "2026-12-26T22:00:53.685202+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -239943,7 +239932,7 @@
         "video_id": "cwkfO-dRSWs"
       },
       "instagram:DhaztIKNdQh": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "4d9a32e03457456ee83ab67309f14cbc",
         "generation": 1,
@@ -239959,14 +239948,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "حمید درخشان: برای تمدید قرارداد اورونوف باید از او تست پزشکی بگیرند",
           "sha256": "15161c23f2316a66b2c436848b7508e7914f881518ffef5b2e85d14d505dcf25",
           "button_id": "4d9a32e03457456ee83ab67309f14cbc"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:Dha2lcCN-Tx": {
         "status": "published",
@@ -240009,9 +239999,7 @@
       "7777D6F4E65D",
       "4D9A32E03457"
     ],
-    "receipts": {
-      "4060": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
@@ -242270,7 +242258,8 @@
     "footballi:1085022": "excluded_content",
     "footballi:1085018": "excluded_content",
     "footballi:1085026": "excluded_content",
-    "footballi:1085023": "excluded_content"
+    "footballi:1085023": "excluded_content",
+    "footballi:1085027": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
