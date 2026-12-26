@@ -219328,7 +219328,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606937,
+    "offset": 141606939,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -236431,24 +236431,37 @@
         "result": "رد شد."
       },
       "footballi:1084941": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "a76b181e7fef7d5e0ad9b91aaf5c7f61",
         "generation": 1,
         "sha256": "7e02bafeb8b57c02d562df8a476bc313556ee80f4adc765ff29ec3172ed6a4ad",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nبهترین لحظات جود بلینگام در سال 2026\nhttps://footballi.net/video/1084941/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AC%D9%88%D8%AF-%D8%A8%D9%84%DB%8C%D9%86%DA%AF%D8%A7%D9%85-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798281602.0\nویدیوی اصلی | 495 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 3994
+        "message_id": 3994,
+        "decided_at": "2026-12-26T12:06:34.641262+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "instagram:DhZzAIeNu0c": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "50e72203c83fbe792891ee321a210606",
         "generation": 1,
         "sha256": "fb3cd0c491b325c1c3e80b7d86e1d07f94cce011a8ed88b8cfba1e383337210f",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nخلیلی: برنامه عروسکی پرسپولیس با نظارت مدیریت انجام شد و مدیران باشگاه به دنبال تعامل با AFC هستند.\nhttps://www.instagram.com/p/DhZzAIeNu0c/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798269487.0\nشورت | 49 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 3996
+        "message_id": 3996,
+        "decided_at": "2026-12-26T12:06:34.641486+00:00",
+        "approval": {
+          "sha256": "fb3cd0c491b325c1c3e80b7d86e1d07f94cce011a8ed88b8cfba1e383337210f",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1084963": {
         "status": "waiting",
@@ -236461,14 +236474,19 @@
         "message_id": 4000
       }
     },
-    "updated_at": 1798279568.220163,
+    "updated_at": 1798286794.6415052,
     "keyboard_codes": [
+      "F4CDC153F9C7",
       "50E72203C83F",
       "A76B181E7FEF"
     ],
-    "receipts": {},
+    "receipts": {
+      "3998": "رد شد.",
+      "3999": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 3,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
