@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-25 → 2026-12-23
 - Tracked videos: 728
-- Queue size: 4
-- Uploads today: 18
+- Queue size: 3
+- Uploads today: 19
 
 ## This run at a glance
 
@@ -14,19 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 4 new website candidates and 3 new Instagram candidates.
+- Published 1 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 3 Telegram review cards.
+- Telegram review, 9 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 684 videos: The file did not pass the video quality or format checks.
+- Telegram review, 685 videos: The file did not pass the video quality or format checks.
 - Telegram review, 364 videos: Declined during Telegram review.
-- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
-- Found 23 new comments; reviewed 23.
-- Sent 0 replies, removed 0 comments, and kept 23 without a reply.
+- Found 21 new comments; reviewed 21.
+- Sent 0 replies, removed 0 comments, and kept 21 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -44,6 +43,12 @@
 ## Uploads today
 - Regular long videos: 5; Shorts: 12; priority uploads: 1.
 
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open B1xXkqabZlg in Studio](https://studio.youtube.com/video/B1xXkqabZlg/editor)
+
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
@@ -54,6 +59,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 255 mature samples, preferred Tehran times: 16:30
 - short: 191 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 19:04 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-26
