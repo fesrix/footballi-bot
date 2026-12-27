@@ -1969,7 +1969,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 764,
+      "attempt_count": 765,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2040,7 +2040,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 639,
+      "attempt_count": 640,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2095,7 +2095,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 388,
+      "attempt_count": 389,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -134570,13 +134570,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T01:43:31.721331+03:30",
+    "finished_at": "2026-12-28T02:01:33.512607+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -134593,10 +134593,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "01:43"
+      ]
     },
     "telegram_proposals": {
       "sent": 0,
@@ -134608,20 +134605,14 @@
         "missing_audio": 7
       }
     },
-    "queue_size": 4,
+    "queue_size": 3,
     "daily_uploads": {
-      "main": 2,
+      "main": 3,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "scxkxeiJibU"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -198686,20 +198677,28 @@
         "reviewed_at": 1798409198,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxsehiixvrK-PCWkiZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "0dc91beedf9d4f2c90425eba34ce073a2381efb6b092200a6bb25e6c6f591821",
+        "reviewed_at": 1798410702,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 279,
+      "read": 287,
       "write": 300,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -198711,14 +198710,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 279,
+      "read_units": 287,
       "write_units": 300,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxNlJUVk9ha1UxVGxSVmVVNTZZM05OVkdNMVRtcFJlazFVYXpKTlZHc3hUbFJKTTA1NWQybFdWMlF6WkRGS2NHUlVSbXhYUkd4SVYxYzVOVmRIT1dGUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa00xVnRiREZOVjFaWlQxVmtXbUl6YkZsaU1YQkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlUxNll6Sk9lbGw0VDFSck0wMUVVWE5OVkdNMVRsUnJlazU2V1ROT2FrVTFUMVJqZDA1RGQybFdWMlF6WTNwQ01HVkZhekZXYms1UldXeFJlbU16U2twalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2VrMUlValJUVkZaWFl6RkNhVlpFVG5wamEyeDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -198935,9 +198934,9 @@
             "conversation.review_unconfirmed": 5,
             "conversation.model_banter_keep": 76,
             "conversation.model_criticism_keep": 42,
-            "conversation.model_reply": 15,
-            "conversation.draft_anchor_mismatch": 10,
-            "conversation.insufficient_reply_quality": 11,
+            "conversation.model_reply": 16,
+            "conversation.draft_anchor_mismatch": 11,
+            "conversation.insufficient_reply_quality": 12,
             "nested.model_no_reply_needed": 14,
             "nested.model_delete": 2,
             "other.removed": 5,
@@ -198954,7 +198953,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999116,
+  "last_successful_run_slot": 999117,
   "footballi_recent_publications": {
     "1085238": 1798408877.3084867,
     "1085232": 1798407085.2074578,
@@ -199059,7 +199058,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T01:42:57.210577+03:30",
+    "fetched_at": "2026-12-28T02:00:56.735539+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -248073,7 +248072,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=scxkxeiJibU\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/scxkxeiJibU/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=scxkxeiJibU\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/scxkxeiJibU/monetization",
         "video_id": "scxkxeiJibU"
       }
     },
