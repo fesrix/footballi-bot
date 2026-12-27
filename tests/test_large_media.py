@@ -189,6 +189,67 @@ class LargeMediaQueueTests(unittest.TestCase):
         self.assertEqual(len(state["pending_queue"]),1)
         self.assertEqual(card["approval"]["sha256"],hashlib.sha256(PAYLOAD).hexdigest())
 
+    def test_late_ordinary_approvals_without_learning_factor_save_receipt_and_continue(self):
+        # Reproduce the actual late-review path: waiting rows have never gone
+        # through ranking, and both are approved during the same worker run.
+        _, _, state = state_with_approval("0" * 64)
+        state["pending_queue"] = []
+        state["originals_waiting"] = []
+        state["telegram_review"] = {"items": {}}
+        reviewer = uploader.telegram.TelegramReview("fixture", 91)
+        bodies, cards = {}, {}
+        for n in range(2):
+            item = dict(url=f"https://footballi.net/video/{1079847+n}",
+                        mp4_url=f"https://vod.cdnboks.com/late{n}.mp4", source="footballi_web",
+                        title=f"گفتگو با مربی درباره مسابقه {n}", description="مصاحبه فوتبالی",
+                        exact_mp4=True, category="VIDEO", is_short=False,
+                        source_published_at=time.time()-60)
+            body = PAYLOAD+bytes([n])
+            key = uploader.telegram.source_id(item)
+            card = owner_card(item, hashlib.sha256(body).hexdigest(), approved=False)
+            state["originals_waiting"].append(item)
+            cards[key] = card
+            bodies[key] = body
+        state["telegram_review"]["items"] = cards
+        def poll(state, persist, **kwargs):
+            for card in cards.values():
+                reviewer.record_decision(card, "a")
+            persist()
+        def download(item, path, *args, **kwargs):
+            Path(path).write_bytes(bodies[uploader.telegram.source_id(item)])
+            return item["mp4_url"]
+        snapshots = []
+        def persist(state):
+            snapshots.append(json.loads(json.dumps(state, allow_nan=False)))
+        youtube = Mock()
+        insert = youtube.videos.return_value.insert
+        insert.return_value.next_chunk.side_effect = [(None, {"id": "mock-late-1"}),
+                                                       (None, {"id": "mock-late-2"})]
+        with patch.dict(os.environ, {"FOOTBALLI_LATE_REVIEW_POLL": "true", "GEMINI_API_KEY": "", "ARVAN_API_KEY": ""}), \
+             patch.object(reviewer, "poll", side_effect=poll), patch.object(reviewer, "flush_receipts"), \
+             patch.object(uploader, "save_state", side_effect=persist), \
+             patch.object(uploader, "get_youtube_client", return_value=youtube), \
+             patch.object(uploader, "fetch_channel_existing_videos", return_value=[]), \
+             patch.object(uploader, "download_candidate", side_effect=download), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1920,1080,240)), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None,-1)), \
+             patch.object(uploader, "MediaFileUpload", side_effect=lambda path, **kwargs: Path(path).read_bytes()), \
+             patch.object(uploader, "call_prepare_thumbnail", return_value=None), \
+             patch.object(uploader, "add_video_to_playlists") as playlists:
+            ready = uploader.poll_late_review_decisions(state, reviewer, time.monotonic()+300)
+            self.assertEqual(ready, set(cards))
+            self.assertTrue(all("learning_factor" not in item for item in state["pending_queue"]))
+            uploader.publish_late_regular_approvals(state, ready, time.monotonic()+300)
+            uploader.publish_late_regular_approvals(state, ready, time.monotonic()+300)
+        self.assertEqual(insert.call_count, 2)
+        self.assertEqual(playlists.call_count, 2)
+        self.assertEqual(state["pending_queue"], [])
+        self.assertEqual(state["last_run"]["learning"]["selected_factor"], 1.0)
+        self.assertTrue(all(card["status"] == "published" for card in cards.values()))
+        self.assertEqual(set(state["published_metadata"]), {"mock-late-1", "mock-late-2"})
+        self.assertTrue(any("mock-late-1" in row.get("published_metadata", {}) for row in snapshots))
+        self.assertEqual(set(snapshots[-1]["published_metadata"]), {"mock-late-1", "mock-late-2"})
+
     def test_routine_maintenance_cooldown_does_not_block_manual_or_quota_reset(self):
         state = {}
         now = 100000.0

@@ -2738,9 +2738,15 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
             state["last_run"].setdefault("end_screen_video_ids", []).append(vid_id)
             print(f"[END-SCREEN] Add Best for viewer and Subscribe in Studio: "
                   f"https://studio.youtube.com/video/{vid_id}/editor")
-        state["last_run"]["learning"].update(title_style=title_style,
-                                             selected_factor=candidate["learning_factor"],
-                                             published_tehran=tehran_now.strftime("%H:%M"))
+        # Late owner approvals move directly from originals_waiting into the
+        # publish queue without ranking. Learning telemetry must not prevent
+        # persisting a confirmed upload or continuing with the next candidate.
+        factor = candidate.get("learning_factor")
+        if type(factor) not in (int, float) or not 0.8 <= factor <= 1.2:
+            factor = 1.0
+        state["last_run"].setdefault("learning", {}).update(
+            title_style=title_style, selected_factor=factor,
+            published_tehran=tehran_now.strftime("%H:%M"))
         state["upload_limit_cooldown_until"] = 0
         state.pop("upload_limit_rejections", None)
         save_state(state)
