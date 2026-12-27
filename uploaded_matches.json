@@ -1957,7 +1957,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 748,
+      "attempt_count": 749,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2028,7 +2028,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 623,
+      "attempt_count": 624,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2083,7 +2083,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 372,
+      "attempt_count": 373,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5958,7 +5958,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085167,
+  "max_seen_video_id": 1085172,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134125,8 +134125,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T19:31:41.124874+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-27T20:01:53.161893+03:30",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -134156,7 +134156,7 @@
       "waiting_by_reason": {
         "editorial_approval_missing": 7,
         "telegram_rejected": 374,
-        "quality_or_format_rejected": 697,
+        "quality_or_format_rejected": 698,
         "missing_audio": 7
       }
     },
@@ -197842,20 +197842,76 @@
         "reviewed_at": 1798387313,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwnXDm1wBhPyQb4Gbh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "ca9b1da49a2916b7ba82817e5382b9932bd6c2091a11281788764e8d32e248e2",
+        "reviewed_at": 1798389123,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwBZLGOWkgDjig-WQh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e8012f189a62a68e386048bece1bcb509e7740ac47a756d1a208391d008ef246",
+        "reviewed_at": 1798389123,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxsHhwODCRx_SFMK1J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "39c708244aff844afd0f99b4646dadb7d0e8dd23040aa43809509c4a89deab94",
+        "reviewed_at": 1798389123,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyWvtb9lEQ92DPnhDN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9e6b9ebef868f3b4c95b3a27ad80c166bff2ec6a5ca98684e744dee16e1ac1ee",
+        "reviewed_at": 1798389124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw-gaHhEtKUHFgS99Z4AaABAg.Aer2VyitrC9AevbwNkzqfH": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a984790e494f06c044e486da779678ca6b032f28951ab63fc7fecb9470ba7a5b",
+        "reviewed_at": 1798389124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwedugXKdXoOm-u6MJ4AaABAg.Aer4z4wrF_OAevmzNK8xEU": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "512990a6b964d2aa23cd555fedaba42686f8b2d000eab984ad54f034fc6d7c91",
+        "reviewed_at": 1798389124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxH9QKrO6Nnk3gJtEV4AaABAg.Aeqr19A3-CYAev1hykqNAW": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "18d046d14cbe169ec46b8e12dedcacbaa714cd3027b088e24217de959cb8a7f3",
+        "reviewed_at": 1798389124,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 144,
+      "read": 154,
       "write": 150,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 7,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -197867,14 +197923,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 144,
+      "read_units": 154,
       "write_units": 150,
       "moderation_write_units": 50
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxNlJYaE9hazE2VFhwWmVFNTZaM05OVkdNMVQwUkplazFVUlRKTmVrMTZUbXBGTTA5RGQybFdWMlExVVROYVlWbHFWbFpWVlRGRlZraE9SMlJZY0V0WGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1JHUnNjR2xPVmxaU1ZGVlNWV013V2pGbGEzQmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxVWF6Uk5lbGw0VFhwQk1rNXFTWE5OVkdNMVQwUkplRTlVWjNwT2FrVjZUVVJaTWsxcGQybFdWMlEyV1RGU1VscFhkR2xOUm5CVFRrWkNTbVF6VmtwalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2FsWkdSbXhoTWtsM1YyeEpNRlZGYkROa1ZXeDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -198089,7 +198145,7 @@
             "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
-            "conversation.model_banter_keep": 62,
+            "conversation.model_banter_keep": 66,
             "conversation.model_criticism_keep": 33,
             "conversation.model_reply": 8,
             "conversation.draft_anchor_mismatch": 5,
@@ -198098,18 +198154,21 @@
             "nested.model_delete": 2,
             "other.removed": 3,
             "conversation.ready": 3,
-            "nested.model_banter_keep": 23,
+            "nested.model_banter_keep": 25,
             "conversation.sent": 3,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1,
-            "nested.model_criticism_keep": 2
+            "nested.model_criticism_keep": 3
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999104,
+  "last_successful_run_slot": 999105,
   "footballi_recent_publications": {
+    "1085172": 1798389079.0089552,
+    "1085171": 1798389079.0089552,
+    "1085169": 1798389079.0089552,
     "1085167": 1798387288.4286463,
     "1085165": 1798385480.531356,
     "1085164": 1798385480.531356,
@@ -198206,19 +198265,45 @@
     "1084904": 1798243303.2821798,
     "1084901": 1798243303.2821798,
     "1084900": 1798243303.2821798,
-    "1084899": 1798243303.2821798,
-    "1084898": 1798243303.2821798,
-    "1084897": 1798241502.7351127,
-    "1084896": 1798241502.7351127
+    "1084899": 1798243303.2821798
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T19:31:01.292341+03:30",
+    "fetched_at": "2026-12-27T20:00:56.019946+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085172,
+      "published_at": 1798388973.0,
+      "discovered_at": 1798389079.7116508,
+      "url": "https://footballi.net/video/1085172/%D8%B1%DB%8C%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%B3%D8%AE%D9%86%DA%AF%D9%88-%D8%AF%D8%A7%D8%B1%D8%AF%D8%8C-%D8%A8%D8%A7-%D8%B3%D8%AE%D9%86%DA%AF%D9%88-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%DA%A9%D9%86%DB%8C%D8%AF",
+      "title": "رییس هیات مدیر پرسپولیس: باشگاه سخنگو دارد، با سخنگو مصاحبه کنید!",
+      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | اختصاصی,پرسپولیس,هیات مدیره پرسپولیس,حسین صابری,رییس هیات مدیره پرسپولیس",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-a6e314be-0628-4aab-b947-6c2f102e7904.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/YnuYvs3HJhBYaUgwjcPWJVl5V7hMt5Zh5I7B62aK.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085172/%D8%B1%DB%8C%DB%8C%D8%B3-%D9%87%DB%8C%D8%A7%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%B3%D8%AE%D9%86%DA%AF%D9%88-%D8%AF%D8%A7%D8%B1%D8%AF%D8%8C-%D8%A8%D8%A7-%D8%B3%D8%AE%D9%86%DA%AF%D9%88-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%DA%A9%D9%86%DB%8C%D8%AF",
+      "source_published_at": 1798388973.0,
+      "source_first_seen_at": 1798389079.0089552,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798389079.7118247,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085157,
       "published_at": 1798381432.0,
@@ -249184,7 +249269,9 @@
     "footballi:1085161": "excluded_content",
     "footballi:1085165": "excluded_content",
     "footballi:1085164": "excluded_content",
-    "footballi:1085167": "excluded_content"
+    "footballi:1085167": "excluded_content",
+    "footballi:1085171": "excluded_content",
+    "footballi:1085169": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
