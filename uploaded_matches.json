@@ -1957,7 +1957,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 744,
+      "attempt_count": 745,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2028,7 +2028,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 619,
+      "attempt_count": 620,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2083,7 +2083,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 368,
+      "attempt_count": 369,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5958,7 +5958,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085152,
+  "max_seen_video_id": 1085157,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134125,12 +134125,12 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T17:34:13.986120+03:30",
+    "finished_at": "2026-12-27T18:02:32.023372+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {
-      "review_download_failed": 1
+      "review_download_failed": 2
     },
     "uploads": {
       "main": 0,
@@ -134153,11 +134153,11 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "editorial_approval_missing": 8,
-        "telegram_rejected": 373,
+        "telegram_rejected": 374,
         "quality_or_format_rejected": 696,
         "missing_audio": 7
       }
@@ -197716,39 +197716,47 @@
         "reviewed_at": 1798380267,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwrjCusHlSZVQhNtlR4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "1be5269564fe67dc9ab934a3de3e29761daebe8c2980c6ef3420d197572372c1",
+        "reviewed_at": 1798381961,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 112,
-      "write": 100,
-      "moderation_write": 0
+      "read": 120,
+      "write": 150,
+      "moderation_write": 50
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 2,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 112,
-      "write_units": 100,
-      "moderation_write_units": 0
+      "read_units": 120,
+      "write_units": 150,
+      "moderation_write_units": 50
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWZVU1VVVURk9ha2t5VDBSak5VMXFhM05OVkdNMVRsUkpNVTVFVlRKTmFsazBUbnByZVU5VGQybFdWMlF6WWxWa2MxTlZSa1pqVm1jMFlXMWtTRlZ0YUZKaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2RGSXllRXBSVlZaNFYwUm9jVm93WkZOaFJrWnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -197960,7 +197968,7 @@
           "2026-12-27": {
             "conversation.model_no_reply_needed": 34,
             "conversation.model_uncertain_keep": 3,
-            "conversation.model_delete": 3,
+            "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
             "conversation.model_banter_keep": 57,
@@ -197970,7 +197978,7 @@
             "conversation.insufficient_reply_quality": 5,
             "nested.model_no_reply_needed": 10,
             "nested.model_delete": 2,
-            "other.removed": 2,
+            "other.removed": 3,
             "conversation.ready": 3,
             "nested.model_banter_keep": 20,
             "conversation.sent": 3,
@@ -197981,8 +197989,11 @@
       }
     }
   },
-  "last_successful_run_slot": 999100,
+  "last_successful_run_slot": 999101,
   "footballi_recent_publications": {
+    "1085157": 1798381893.4085448,
+    "1085155": 1798381893.4085448,
+    "1085154": 1798381893.4085448,
     "1085152": 1798380077.2934747,
     "1085150": 1798380077.2934747,
     "1085146": 1798380077.2934747,
@@ -198079,19 +198090,45 @@
     "1084895": 1798240168.6373715,
     "1084894": 1798239495.5154543,
     "1084891": 1798237600.1809518,
-    "1084887": 1798236087.4598825,
-    "1084886": 1798236087.4598825,
-    "1084884": 1798234284.385495,
-    "1084883": 1798232481.2019825
+    "1084887": 1798236087.4598825
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T17:30:57.608298+03:30",
+    "fetched_at": "2026-12-27T18:01:06.866758+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085157,
+      "published_at": 1798381432.0,
+      "discovered_at": 1798381893.655769,
+      "url": "https://footballi.net/video/1085157/%D8%AE%D8%B1%D9%88%D8%AC-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%AF%D9%88%D9%86-%D8%B5%D8%AD%D8%A8%D8%AA-%D8%A8%D8%A7-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
+      "title": "خروج مهدی تارتار از باشگاه پرسپولیس بدون صحبت با رسانه‌ها",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | اختصاصی,مهدی تارتار,پرسپولیس,نقل و انتقالات,حواشی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-9d93633c-c32a-42b5-ae67-d7bd8aaed4a8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/5atepnvUSQ9x19epXTsBjLT6G1NqBxus8eiuvIzn.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085157/%D8%AE%D8%B1%D9%88%D8%AC-%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%AF%D9%88%D9%86-%D8%B5%D8%AD%D8%A8%D8%AA-%D8%A8%D8%A7-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7",
+      "source_published_at": 1798381432.0,
+      "source_first_seen_at": 1798381893.4085448,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798381893.6560533,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "download_failures": 1,
+      "next_media_attempt": 1798383150.7204175
+    },
     {
       "video_id": 1085152,
       "published_at": 1798379933.0,
@@ -198118,8 +198155,11 @@
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "download_failures": 1,
-      "next_media_attempt": 1798381385.9541135
+      "download_failures": 2,
+      "next_media_attempt": 1798384318.391271,
+      "source_website_title": "پشت خط/ کریم قنبری: سپاهان مثل بارسلونا بازی می‌کند!",
+      "source_website_description": "در این قسمت از برنامه پشت خط با کریم قنبری مربی سابق سپاهان درباره عملکرد زردپوشان اصفهانی در نیم فصل اول لیگ برتر صحبت کردیم.",
+      "source_website_og_description": "در این قسمت از برنامه پشت خط با کریم قنبری مربی سابق سپاهان درباره عملکرد زردپوشان اصفهانی در نیم فصل اول لیگ برتر صحبت کردیم."
     },
     {
       "video_id": 1085146,
@@ -198146,7 +198186,7 @@
       "discovery_timestamp": 1798380078.9092667,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085137,
@@ -246737,15 +246777,10 @@
       }
     },
     "updated_at": 1798381855.5434709,
-    "keyboard_codes": [
-      "2CDBF65BB1E9"
-    ],
-    "receipts": {
-      "4128": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -249023,7 +249058,9 @@
     "footballi:1085113": "excluded_content",
     "footballi:1085134": "excluded_content",
     "footballi:1085138": "excluded_content",
-    "footballi:1085150": "excluded_content"
+    "footballi:1085150": "excluded_content",
+    "footballi:1085155": "excluded_content",
+    "footballi:1085154": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
