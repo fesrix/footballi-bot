@@ -1967,7 +1967,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 763,
+      "attempt_count": 764,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2038,7 +2038,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 638,
+      "attempt_count": 639,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2093,7 +2093,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 387,
+      "attempt_count": 388,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2106,6 +2106,54 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1085238,
+      "published_at": 1798408178.0,
+      "discovered_at": 1798408877.7033384,
+      "url": "https://footballi.net/video/1085238/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D9%87%D8%A7%DA%A9%DB%8C",
+      "title": "گفت و گو با رییس فدراسیون وزنه برداری در حاشیه فینال لیگ هاکی",
+      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | وزنه برداری,سجاد انوشیروانی,هاکی,هاکی روی یخ,فدراسیون وزنه برداری",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-12e3d6df-8f2a-471c-97f3-a592138d2bee.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/2ZCwfiUrUmqt7gbtZLPHD4osPLF5hXaFxB5FJk6S.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085238/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D9%87%D8%A7%DA%A9%DB%8C",
+      "source_published_at": 1798408178.0,
+      "source_first_seen_at": 1798408877.3084867,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798408877.7034743,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "slow_review_transfer": true,
+      "long_review_attempt_at": 1798408931.8000562,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 178.26,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-27T21:49:38+00:00",
+        "duration_seconds": 178.26,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -134525,13 +134573,11 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T01:32:10.265736+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-28T01:43:31.721331+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {
-      "review_download_failed": 1
-    },
+    "media_retries": {},
     "uploads": {
       "main": 0,
       "short": 0,
@@ -134546,23 +134592,23 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "250e33a30a2c1ed2",
+      "revision": "8dfb0eb966e83647",
       "changes": [
         "main",
         "short"
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "editorial_approval_missing": 8,
+        "editorial_approval_missing": 7,
         "telegram_rejected": 374,
         "quality_or_format_rejected": 704,
         "missing_audio": 7
       }
     },
-    "queue_size": 3,
+    "queue_size": 4,
     "daily_uploads": {
       "main": 2,
       "short": 0,
@@ -199007,41 +199053,12 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T01:30:55.416781+03:30",
+    "fetched_at": "2026-12-28T01:42:57.210577+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
-    {
-      "video_id": 1085238,
-      "published_at": 1798408178.0,
-      "discovered_at": 1798408877.7033384,
-      "url": "https://footballi.net/video/1085238/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D9%87%D8%A7%DA%A9%DB%8C",
-      "title": "گفت و گو با رییس فدراسیون وزنه برداری در حاشیه فینال لیگ هاکی",
-      "description": "خلاصه بازی های مهم اروپایی، جهانی و ایران را در وب سایت فوتبالی دنبال کنید | وزنه برداری,سجاد انوشیروانی,هاکی,هاکی روی یخ,فدراسیون وزنه برداری",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-12e3d6df-8f2a-471c-97f3-a592138d2bee.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/2ZCwfiUrUmqt7gbtZLPHD4osPLF5hXaFxB5FJk6S.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085238/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D9%87%D8%A7%DA%A9%DB%8C",
-      "source_published_at": 1798408178.0,
-      "source_first_seen_at": 1798408877.3084867,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798408877.7034743,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing",
-      "slow_review_transfer": true,
-      "long_review_attempt_at": 1798408931.8000562
-    },
     {
       "video_id": 1085211,
       "published_at": 1798399657.0,
@@ -248032,7 +248049,7 @@
         "video_id": "F5o6erghH8Q"
       },
       "footballi:1085238": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "6fe8f9ad87428401968c94b4ddb73df2",
         "generation": 1,
@@ -248048,20 +248065,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798409571.3069124,
-    "keyboard_codes": [
-      "6FE8F9AD8742"
-    ],
-    "receipts": {
-      "4159": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
