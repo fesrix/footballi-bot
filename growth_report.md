@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-25 → 2026-12-23
-- Tracked videos: 739
+- Tracked videos: 740
 - Queue size: 3
 - Uploads today: 2
 
@@ -14,28 +14,28 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 1 new Instagram candidates.
+- Found 2 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
+- Sent 0 Telegram review cards.
 - Telegram review, 11 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 694 videos: The file did not pass the video quality or format checks.
 - Telegram review, 365 videos: Declined during Telegram review.
 
 ### Comments
-- Found 7 new comments; reviewed 7.
-- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 283 | 2228602 | 1012827.0 | 2149 |
-| VIDEO | 415 | 368224 | 648812.0 | 678 |
+| SHORTS | 283 | 2228505 | 1012848.0 | 2150 |
+| VIDEO | 416 | 368220 | 648813.0 | 678 |
 | SUMMARY | 19 | 44504 | 159504.0 | 85 |
-| POSHTE_KHAT | 13 | 8417 | 19587.0 | 17 |
+| POSHTE_KHAT | 13 | 8412 | 19589.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3895 | 10632.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
@@ -49,7 +49,7 @@
 
 ## Publishing decisions from Analytics
 - Data through: 2026-12-23 | Revision: d9ef897e1c6ccac4
-- Updated profiles: main, short
+- Updated profiles: none
 - Candidates with an Analytics adjustment: 0
 - main: 260 mature samples, preferred Tehran times: 16:00
 - short: 195 mature samples, preferred Tehran times: 12:00, 18:30
