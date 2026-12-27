@@ -1957,7 +1957,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 741,
+      "attempt_count": 742,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2028,7 +2028,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 616,
+      "attempt_count": 617,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2083,7 +2083,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 365,
+      "attempt_count": 366,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5958,7 +5958,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085125,
+  "max_seen_video_id": 1085134,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134075,8 +134075,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T16:01:40.648396+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-27T16:31:47.584550+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -197556,21 +197556,40 @@
         "reviewed_at": 1798374711,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzvV-oYjPP4pJZ2fJd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "510af09cbf921c1d4cbb806a502396d276a201528de1031c12ea413556606923",
+        "reviewed_at": 1798376520,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwDTV3ImdiblWKyhb94AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "0b5ce7fc8ad6db4d7ca91927a3be8117f47e1d9dacd65e630cd17f4a3d6b45c6",
+        "reviewed_at": 1798376522,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgwDTV3ImdiblWKyhb94AaABAg.AevU14yYpw_AevV6KXlbc4",
+        "video": "Xvmf2Eh0-CE",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 84,
-      "write": 50,
+      "read": 94,
+      "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
       "reviewed_no_reply": 1,
-      "replied": 0,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -197581,14 +197600,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 84,
-      "write_units": 50,
+      "read_units": 94,
+      "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1RVJUUk5hbEYzVGxSQmVVMTZaM05OVkdNMVRtcGpNRTFVWjNsT1JFRXhUVVJKZWs5RGQybFdWMlEyVXpGSk1WVXpZM1JqVmxaT1ZqSmFSMWRJVWxGYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1RGVnFWbFJrZVRGNFZsVXhXRnByV2xsa1JrSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVFUUk5WR2N6VG5wSk0wNTZVWE5OVkdNMVRtcFZlRTFFWjNoUFJHTXpUV3BqTTA1RGQybFdWMlEyVVZkU1NGSjVNWHBoUlVwdVRVWkthRXhZU2sxTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1FscEZaRWhNV0U1dlVXMWpkMVZ0UlhSamEzZDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -197803,17 +197822,17 @@
             "conversation.model_delete": 2,
             "conversation.moderation_unconfirmed": 1,
             "conversation.review_unconfirmed": 1,
-            "conversation.model_banter_keep": 50,
+            "conversation.model_banter_keep": 51,
             "conversation.model_criticism_keep": 31,
-            "conversation.model_reply": 7,
+            "conversation.model_reply": 8,
             "conversation.draft_anchor_mismatch": 5,
             "conversation.insufficient_reply_quality": 5,
             "nested.model_no_reply_needed": 9,
             "nested.model_delete": 2,
             "other.removed": 2,
-            "conversation.ready": 2,
+            "conversation.ready": 3,
             "nested.model_banter_keep": 20,
-            "conversation.sent": 2,
+            "conversation.sent": 3,
             "nested.moderation_unconfirmed": 1,
             "nested.review_unconfirmed": 1
           }
@@ -197821,8 +197840,9 @@
       }
     }
   },
-  "last_successful_run_slot": 999097,
+  "last_successful_run_slot": 999098,
   "footballi_recent_publications": {
+    "1085134": 1798376497.3817246,
     "1085125": 1798371077.4546034,
     "1085124": 1798371077.4546034,
     "1085119": 1798371077.4546034,
@@ -197921,12 +197941,11 @@
     "1084876": 1798230693.8233595,
     "1084874": 1798230693.8233595,
     "1084873": 1798230693.8233595,
-    "1084865": 1798227074.0946317,
-    "1084864": 1798227074.0946317
+    "1084865": 1798227074.0946317
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T16:01:00.472801+03:30",
+    "fetched_at": "2026-12-27T16:31:06.389308+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -248745,7 +248764,8 @@
     "footballi:1085096": "excluded_content",
     "footballi:1085102": "excluded_content",
     "footballi:1085117": "excluded_content",
-    "footballi:1085113": "excluded_content"
+    "footballi:1085113": "excluded_content",
+    "footballi:1085134": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
