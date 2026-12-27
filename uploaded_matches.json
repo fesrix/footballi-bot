@@ -1957,7 +1957,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 728,
+      "attempt_count": 729,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2028,7 +2028,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 603,
+      "attempt_count": 604,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2083,7 +2083,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 352,
+      "attempt_count": 353,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5958,7 +5958,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085078,
+  "max_seen_video_id": 1085080,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -131253,8 +131253,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T09:31:24.011712+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-27T06:31:54.401191+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -131274,24 +131274,6 @@
     "learning": {
       "revision": "d9ef897e1c6ccac4",
       "changes": []
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 365,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 694,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 6,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -194424,6 +194406,8 @@
   },
   "last_successful_run_slot": 999084,
   "footballi_recent_publications": {
+    "1085080": 1798353113.311941,
+    "1085079": 1798353113.311941,
     "1085078": 1798349478.7905037,
     "1085077": 1798349478.7905037,
     "1085076": 1798335074.1023307,
@@ -194521,18 +194505,70 @@
     "1084842": 1798219918.4105597,
     "1084841": 1798219427.8382294,
     "1084840": 1798219427.8382294,
-    "1084839": 1798219427.8382294,
-    "1084838": 1798219052.9921882,
-    "1084837": 1798219052.9921882
+    "1084839": 1798219427.8382294
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T09:30:55.249268+03:30",
+    "fetched_at": "2026-12-27T10:01:21.823881+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085080,
+      "published_at": 1798353032.0,
+      "discovered_at": 1798353114.1482542,
+      "url": "https://footballi.net/video/1085080/%DA%AF%D9%84%D9%87%D8%A7-%D9%88-%D9%BE%D8%A7%D8%B3-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D8%B1%DA%A9%D9%88%D8%B3-%D8%AA%D9%88%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1-%D9%81%D8%B5%D9%84-27-2026",
+      "title": "گلها و پاس گلهای مارکوس تورام در فصل 27-2026",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | سری آ,اینتر,لیگ ایتالیا,مارکوس تورام,کریستین کیوو",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-a498229f-4ff3-418f-ba7a-9761487aa02d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Yjzi4CCH3zQtuUYa5WouDp82nMDISjPMQKGfqJ0A.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085080/%DA%AF%D9%84%D9%87%D8%A7-%D9%88-%D9%BE%D8%A7%D8%B3-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D8%B1%DA%A9%D9%88%D8%B3-%D8%AA%D9%88%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1-%D9%81%D8%B5%D9%84-27-2026",
+      "source_published_at": 1798353032.0,
+      "source_first_seen_at": 1798353113.311941,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798353114.1484387,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085079,
+      "published_at": 1798351222.0,
+      "discovered_at": 1798353114.400934,
+      "url": "https://footballi.net/video/1085079/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AA%D9%82%D9%84%D8%A8-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%87%D8%B1-%DA%86%D9%87-%D8%AC%D9%84%D9%88%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B1%D9%88%DB%8C%D9%85%D8%8C-%D9%85%D8%B6%D8%AD%DA%A9-%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+      "title": "لحظات تقلب در فوتبال؛ هر چه جلوتر می‌ رویم، مضحک‌ تر می‌شوند!",
+      "description": "برخی بازیکنان سعی می‌کنند در مسابقات پیروز شوند... و برخی دیگر انگار می‌خواهند جایزه بهترین بازیگر اسکار را ببرند! به این مجموعه کمدی خوش آمدید که در آن، لحظات تقلب به تدریج مضحک‌تر و خنده‌دارتر می‌شوند!",
+      "source_editorial_description": "برخی بازیکنان سعی می‌کنند در مسابقات پیروز شوند... و برخی دیگر انگار می‌خواهند جایزه بهترین بازیگر اسکار را ببرند! به این مجموعه کمدی خوش آمدید که در آن، لحظات تقلب به تدریج مضحک‌تر و خنده‌دارتر می‌شوند!",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-0a10d704-2369-4fdb-ad9f-113e65175859.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/7kDHMZgpzqGoSaq77QpM2iEuO1UiJ6VJhxYUF1YB.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085079/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AA%D9%82%D9%84%D8%A8-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%87%D8%B1-%DA%86%D9%87-%D8%AC%D9%84%D9%88%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B1%D9%88%DB%8C%D9%85%D8%8C-%D9%85%D8%B6%D8%AD%DA%A9-%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF",
+      "source_published_at": 1798351222.0,
+      "source_first_seen_at": 1798353113.311941,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798353114.401168,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085070,
       "published_at": 1798328728.0,
@@ -242732,6 +242768,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=thtJTJI-ZbM",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "thtJTJI-ZbM"
+      },
+      "footballi:1085080": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "2b1347a49c925e5ab670b341e82b947a",
+        "generation": 1,
+        "sha256": "a769634f9203858d4e26a227c920dd7c400db4f463891da960d7a5deecaff191",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nگلها و پاس گلهای مارکوس تورام در فصل 27-2026\nhttps://footballi.net/video/1085080/%DA%AF%D9%84%D9%87%D8%A7-%D9%88-%D9%BE%D8%A7%D8%B3-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D8%B1%DA%A9%D9%88%D8%B3-%D8%AA%D9%88%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1-%D9%81%D8%B5%D9%84-27-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798353032.0\nویدیوی اصلی | 742 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798345855.3087838,
