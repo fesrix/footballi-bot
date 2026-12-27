@@ -1959,7 +1959,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 751,
+      "attempt_count": 752,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2030,7 +2030,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 626,
+      "attempt_count": 627,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2085,7 +2085,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 375,
+      "attempt_count": 376,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2098,6 +2098,54 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1085182,
+      "published_at": 1798391125.0,
+      "discovered_at": 1798391530.1891446,
+      "url": "https://footballi.net/video/1085182/%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D8%B4%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "title": "مهروز ساعی: رقابت دختران برای حضور در تیم ملی فشرده است",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,تکواندو,منهای فوتبالی,لیگ برتر تکواندو بانوان,مهروز ساعی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-da9499be-0d9f-4916-a22a-9cc3bfccfdfb.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Q3sPzltGeLSbcDt6efybYL1ulgVUAuqoKCJjiUaJ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085182/%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D8%B4%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798391125.0,
+      "source_first_seen_at": 1798391529.4948792,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798391530.1893036,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "slow_review_transfer": true,
+      "long_review_attempt_at": 1798391579.421736,
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 195.429,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-27T17:05:25+00:00",
+        "duration_seconds": 195.429,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -5964,7 +6012,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085182,
+  "max_seen_video_id": 1085192,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134170,13 +134218,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T20:42:39.637215+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-27T21:01:54.502614+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -134193,35 +134241,26 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "20:42"
+      ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "editorial_approval_missing": 9,
+        "editorial_approval_missing": 8,
         "telegram_rejected": 374,
-        "quality_or_format_rejected": 701,
+        "quality_or_format_rejected": 702,
         "missing_audio": 7
       }
     },
     "queue_size": 4,
     "daily_uploads": {
-      "main": 6,
+      "main": 7,
       "short": 1,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "6P1LOb22TFw"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -198279,6 +198318,8 @@
   },
   "last_successful_run_slot": 999106,
   "footballi_recent_publications": {
+    "1085192": 1798392695.9522178,
+    "1085190": 1798392695.9522178,
     "1085182": 1798391529.4948792,
     "1085178": 1798390873.784152,
     "1085177": 1798390873.784152,
@@ -198376,46 +198417,44 @@
     "1084941": 1798282872.1682239,
     "1084939": 1798281088.851617,
     "1084935": 1798279287.2007918,
-    "1084934": 1798277524.5206044,
-    "1084927": 1798275686.676468,
-    "1084909": 1798267993.482613
+    "1084934": 1798277524.5206044
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T20:41:38.033881+03:30",
+    "fetched_at": "2026-12-27T21:01:05.209258+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1085182,
-      "published_at": 1798391125.0,
-      "discovered_at": 1798391530.1891446,
-      "url": "https://footballi.net/video/1085182/%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D8%B4%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-      "title": "مهروز ساعی: رقابت دختران برای حضور در تیم ملی فشرده است",
-      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,تکواندو,منهای فوتبالی,لیگ برتر تکواندو بانوان,مهروز ساعی",
+      "video_id": 1085190,
+      "published_at": 1798391962.0,
+      "discovered_at": 1798392697.0754044,
+      "url": "https://footballi.net/video/1085190/%D8%AD%D8%B1%DA%A9%D8%AA-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C%DB%8C-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%88-%D8%A8%D8%A7%D8%B2-%D9%87%D9%85-%D8%B6%D8%B1%D8%A8%D9%87-%D8%A2%D8%AE%D8%B1-%D8%A8%D9%87-%D8%AA%DB%8C%D8%B1-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%AE%D9%88%D8%B1%D8%AF",
+      "title": "حرکت تماشایی طارمی و باز هم ضربه آخر به تیر دروازه خورد!",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | مهدی طارمی,لژیونر,الوصل امارات,النصر عربستان,لیگ عربستان",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-da9499be-0d9f-4916-a22a-9cc3bfccfdfb.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/27/tus-e7fd3424-3561-4fd2-a48a-a9473e997dab.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Q3sPzltGeLSbcDt6efybYL1ulgVUAuqoKCJjiUaJ.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/YBFb0etHpZbMrkS8E5MAhvpTTUKk689jYUUpBB5C.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085182/%D9%85%D9%87%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D8%B9%DB%8C-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AF%D8%AE%D8%AA%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D8%B4%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
-      "source_published_at": 1798391125.0,
-      "source_first_seen_at": 1798391529.4948792,
+      "source_url": "https://footballi.net/video/1085190/%D8%AD%D8%B1%DA%A9%D8%AA-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C%DB%8C-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%88-%D8%A8%D8%A7%D8%B2-%D9%87%D9%85-%D8%B6%D8%B1%D8%A8%D9%87-%D8%A2%D8%AE%D8%B1-%D8%A8%D9%87-%D8%AA%DB%8C%D8%B1-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%AE%D9%88%D8%B1%D8%AF",
+      "source_published_at": 1798391962.0,
+      "source_first_seen_at": 1798392695.9522178,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798391530.1893036,
+      "discovery_timestamp": 1798392697.0756674,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "slow_review_transfer": true,
-      "long_review_attempt_at": 1798391579.421736
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1085178,
@@ -247259,11 +247298,10 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=6P1LOb22TFw\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/6P1LOb22TFw/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=6P1LOb22TFw\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/6P1LOb22TFw/monetization",
         "video_id": "6P1LOb22TFw"
       },
       "footballi:1085182": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "618389e20271c99a93a6bf1b7ed6c69b",
         "generation": 1,
@@ -247279,20 +247317,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798392655.477155,
-    "keyboard_codes": [
-      "618389E20271"
-    ],
-    "receipts": {
-      "4138": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -249579,7 +249613,8 @@
     "footballi:1085167": "excluded_content",
     "footballi:1085171": "excluded_content",
     "footballi:1085169": "excluded_content",
-    "footballi:1085173": "excluded_content"
+    "footballi:1085173": "excluded_content",
+    "footballi:1085192": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
