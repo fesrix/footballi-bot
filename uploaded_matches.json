@@ -229520,7 +229520,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606971,
+    "offset": 141606972,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -247180,23 +247180,36 @@
         "result": "رد شد."
       },
       "footballi:1085175": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "f73ea9996d966c0300f6324195283cd8",
         "generation": 1,
         "sha256": "53e9441563709617398f634f56ac2007bbde38b373accc5fcaea94f846f42345",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمبینا نعمت‌زاده: در دور بعدی لیگ تکواندو حضور خواهم داشت\nhttps://footballi.net/video/1085175/%D9%85%D8%A8%DB%8C%D9%86%D8%A7-%D9%86%D8%B9%D9%85%D8%AA-%D8%B2%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D8%AF%D9%88%D8%B1-%D8%A8%D8%B9%D8%AF%DB%8C-%D9%84%DB%8C%DA%AF-%D8%AA%DA%A9%D9%88%D8%A7%D9%86%D8%AF%D9%88-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AE%D9%88%D8%A7%D9%87%D9%85-%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798389684.0\nویدیوی اصلی | 150 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4131
+        "message_id": 4131,
+        "decided_at": "2026-12-27T17:11:31.273779+00:00",
+        "approval": {
+          "sha256": "53e9441563709617398f634f56ac2007bbde38b373accc5fcaea94f846f42345",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798381855.5434709,
+    "updated_at": 1798391491.2738228,
     "keyboard_codes": [
       "F73EA9996D96"
     ],
-    "receipts": {},
+    "receipts": {
+      "4133": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
