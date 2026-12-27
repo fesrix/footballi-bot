@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-25 → 2026-12-23
+- Analytics window: 2026-09-26 → 2026-12-24
 - Tracked videos: 745
 - Queue size: 3
 - Uploads today: 7
@@ -32,12 +32,12 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 284 | 2228505 | 1012848.0 | 2150 |
-| VIDEO | 420 | 368220 | 648813.0 | 678 |
-| SUMMARY | 19 | 44504 | 159504.0 | 85 |
-| POSHTE_KHAT | 13 | 8412 | 19589.0 | 17 |
+| SHORTS | 284 | 2481013 | 1124996.0 | 2309 |
+| VIDEO | 420 | 391662 | 699301.0 | 701 |
+| SUMMARY | 19 | 44511 | 159521.0 | 85 |
+| POSHTE_KHAT | 13 | 8511 | 19726.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3895 | 10632.0 | 13 |
+| VIDEOCAST | 5 | 3897 | 10632.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
@@ -48,14 +48,14 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-23 | Revision: d9ef897e1c6ccac4
-- Updated profiles: none
+- Data through: 2026-12-24 | Revision: 06db023e1c256f0a
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 260 mature samples, preferred Tehran times: 16:00
-- short: 195 mature samples, preferred Tehran times: 12:00, 18:30
+- main: 262 mature samples, preferred Tehran times: 16:00
+- short: 198 mature samples, preferred Tehran times: 12:00, 18:30
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-27
+- Mode: auto | Status: ready | Tehran date: 2026-12-27
 - Public uploads indexed: 695 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 127 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 2 (0 archive, 2 new)
