@@ -225356,7 +225356,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606962,
+    "offset": 141606964,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -242908,34 +242908,44 @@
         "video_id": "thtJTJI-ZbM"
       },
       "footballi:1085080": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "2b1347a49c925e5ab670b341e82b947a",
         "generation": 1,
         "sha256": "a769634f9203858d4e26a227c920dd7c400db4f463891da960d7a5deecaff191",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nگلها و پاس گلهای مارکوس تورام در فصل 27-2026\nhttps://footballi.net/video/1085080/%DA%AF%D9%84%D9%87%D8%A7-%D9%88-%D9%BE%D8%A7%D8%B3-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%85%D8%A7%D8%B1%DA%A9%D9%88%D8%B3-%D8%AA%D9%88%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1-%D9%81%D8%B5%D9%84-27-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798353032.0\nویدیوی اصلی | 742 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4094
+        "message_id": 4094,
+        "decided_at": "2026-12-27T07:02:50.735622+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1085079": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "89ba1a27db216ce6c614132c5abfe959",
         "generation": 1,
         "sha256": "2b432909994c43bf17d34343388f6b1bd48705c543310f32180aa28017610ed6",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nلحظات تقلب در فوتبال؛ هر چه جلوتر می‌ رویم، مضحک‌ تر می‌شوند!\nhttps://footballi.net/video/1085079/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%AA%D9%82%D9%84%D8%A8-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D9%87%D8%B1-%DA%86%D9%87-%D8%AC%D9%84%D9%88%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B1%D9%88%DB%8C%D9%85%D8%8C-%D9%85%D8%B6%D8%AD%DA%A9-%D8%AA%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798351222.0\nویدیوی اصلی | 1826 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4095
+        "message_id": 4095,
+        "decided_at": "2026-12-27T07:02:50.735420+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798345855.3087838,
+    "updated_at": 1798354970.735637,
     "keyboard_codes": [
       "89BA1A27DB21",
       "2B1347A49C92"
     ],
-    "receipts": {},
+    "receipts": {
+      "4097": "رد شد.",
+      "4098": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 2,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
