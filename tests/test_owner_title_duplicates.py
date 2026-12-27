@@ -22,10 +22,10 @@ DIGEST = hashlib.sha256(BYTES).hexdigest()
 
 class OwnerTitleDuplicateTests(unittest.TestCase):
     def run_queue(self, *, status="approved", tamper=False, changed=False, kind=None,
-                  route="telegram_review"):
+                  route="telegram_review", factor=1, missing_learning=False):
         item = {"url": SOURCE, "title": TITLE, "description": OFFICIAL,
                 "source_editorial_description": OFFICIAL, "mp4_url": MEDIA, "source": "footballi_web",
-                "exact_mp4": True, "is_short": False, "learning_factor": 1}
+                "exact_mp4": True, "is_short": False, "learning_factor": factor}
         card = owner_card(item, DIGEST, route=route, approved=status != "waiting")
         card["status"] = status
         if tamper:
@@ -38,6 +38,8 @@ class OwnerTitleDuplicateTests(unittest.TestCase):
         state = {"pending_queue": [item], "telegram_review": {"items": items},
                  "uploaded_urls": [], "seen_mp4s": [], "uploaded_titles": [], "seen_raw_titles": [],
                  "daily_uploads": {}, "last_run": {"uploads": {}, "learning": {}}}
+        if missing_learning:
+            state["last_run"].pop("learning")
         urls = {SOURCE + "/other-slug"} if kind == "source" else set()
         files = {MEDIA if kind == "file" else MEDIA + "?resolved=1"} if kind in {"file", "resolved"} else set()
         youtube = Mock()
@@ -69,6 +71,22 @@ class OwnerTitleDuplicateTests(unittest.TestCase):
                 insert.assert_called_once()
                 self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], TITLE)
                 self.assertEqual(card["status"], "published")
+
+    def test_learning_telemetry_preserves_valid_ranking_and_neutralizes_invalid_values(self):
+        for factor, expected in ((1.15, 1.15), (.8, .8), (None, 1.0),
+                                 (float("nan"), 1.0), (float("inf"), 1.0),
+                                 (True, 1.0), ("1.1", 1.0), (-1, 1.0)):
+            with self.subTest(factor=factor):
+                card, insert, state, _ = self.run_queue(factor=factor)
+                insert.assert_called_once()
+                self.assertEqual(card["status"], "published")
+                self.assertEqual(state["last_run"]["learning"]["selected_factor"], expected)
+
+    def test_missing_learning_summary_does_not_interrupt_confirmed_publication(self):
+        card, insert, state, _ = self.run_queue(missing_learning=True)
+        insert.assert_called_once()
+        self.assertEqual(card["status"], "published")
+        self.assertEqual(state["last_run"]["learning"]["selected_factor"], 1)
 
     def test_stronger_duplicate_signals_still_block(self):
         for kind, reason, downloads in (("source", "source", 0), ("file", "file", 0),
