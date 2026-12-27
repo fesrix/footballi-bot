@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-26 → 2026-12-24
-- Tracked videos: 747
+- Tracked videos: 750
 - Queue size: 3
 - Uploads today: 2
 
@@ -17,15 +17,16 @@
 - Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 704 videos: The file did not pass the video quality or format checks.
 - Telegram review, 374 videos: Declined during Telegram review.
+- Retry, 1 events: The file could not be downloaded for review. The video stayed queued.
 
 ### Comments
-- Found 4 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +34,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 284 | 2481013 | 1124996.0 | 2309 |
-| VIDEO | 422 | 391662 | 699301.0 | 701 |
+| VIDEO | 425 | 391662 | 699301.0 | 701 |
 | SUMMARY | 19 | 44511 | 159521.0 | 85 |
 | POSHTE_KHAT | 13 | 8511 | 19726.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -48,18 +49,18 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-24 | Revision: 250e33a30a2c1ed2
+- Data through: 2026-12-24 | Revision: 8dfb0eb966e83647
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 268 mature samples, preferred Tehran times: 16:00
-- short: 202 mature samples, preferred Tehran times: 12:00, 18:30
+- main: 271 mature samples, preferred Tehran times: 16:00
+- short: 204 mature samples, preferred Tehran times: 12:00, 19:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-27
-- Public uploads indexed: 697 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 127 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-28
+- Public uploads indexed: 700 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
-- Additions today: 2 (0 archive, 2 new)
-- Additions this week: 1 archive, 23 new
+- Additions today: 0 (0 archive, 0 new)
+- Additions this week: 0 archive, 0 new
 - Archive demand check: deferred (HttpError)
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=0lyxO_ev5FA)
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 11 related videos
