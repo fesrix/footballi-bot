@@ -229001,7 +229001,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606969,
+    "offset": 141606970,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -246637,23 +246637,29 @@
         "result": "رد شد."
       },
       "footballi:1085137": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "72b256997d01b736e6148fd1684ac5c4",
         "generation": 1,
         "sha256": "d764d0f06ea90aa4ffa79dad8256f81ee6f5b014b700364cfa54a0f152df6912",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nهولمز جونیور؛ نمایش مهارت‌های خرید جدید منچسترسیتی\nhttps://footballi.net/video/1085137/%D9%87%D9%88%D9%84%D9%85%D8%B2-%D8%AC%D9%88%D9%86%DB%8C%D9%88%D8%B1-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%85%D9%87%D8%A7%D8%B1%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%85%D9%86%DA%86%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%D8%AA%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798376936.0\nویدیوی اصلی | 486 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4122
+        "message_id": 4122,
+        "decided_at": "2026-12-27T14:00:51.565283+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798374653.2934422,
+    "updated_at": 1798380051.565312,
     "keyboard_codes": [
       "72B256997D01"
     ],
-    "receipts": {},
+    "receipts": {
+      "4124": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
