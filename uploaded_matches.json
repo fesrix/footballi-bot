@@ -5884,6 +5884,10 @@
     ],
     "insmJKae7qU": [
       "ESTEGHLAL"
+    ],
+    "pXj-IX_KmxA": [
+      "ESTEGHLAL",
+      "INTERVIEW"
     ]
   },
   "upload_limit_cooldown_until": 0,
@@ -130930,7 +130934,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T01:01:35.097161+00:00",
+    "finished_at": "2026-12-27T04:32:06.281144+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -130954,6 +130958,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 365,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 694,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 2,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798309892.623323,
@@ -193282,20 +193304,76 @@
         "reviewed_at": 1798331541,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyrj2NvSCJvKkwQ2794AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a6c998d150c3c256178c95f58bef1d78db589b0dc3d0bc6b4a3f601ad3b7067a",
+        "reviewed_at": 1798333342,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyot9nRZb4aqP4TwVl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "670160446319fe6f54e85d957818e19cad80a86ede0db535112a3772425b551f",
+        "reviewed_at": 1798333342,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxlvCPunW2El3x31zl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7237c0ad7d7cddfc86bb9d80c1a4ad940e9a9e5de5ef1379d51c5baab89376fe",
+        "reviewed_at": 1798333343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxH-ZnxDbYXM4nxk5F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "90dde24d2a82fad786c6827e9aeaa6690170058d95a480844eb63530cc3206d0",
+        "reviewed_at": 1798333343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzaMQ_vgztxys_h_cl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8a45772b7e34fb7f09368257a2d1c91169c5de09ca9962dfda4a6398fca2be72",
+        "reviewed_at": 1798333343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzzk8rbiHoLyO_YvfV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a0352e5dd515eca490d352b0883c495a4d415448dc48dcbb5d8702943d9c9f25",
+        "reviewed_at": 1798333343,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzGmiw7pVgIrF1vGaB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "436d0f3afaa5d037e4e472e39c8c3fa415a3c0db425c55c6cfc2b71377449116",
+        "reviewed_at": 1798333344,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-26",
-      "read": 658,
+      "read": 666,
       "write": 2250,
       "moderation_write": 1500
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 7,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -193307,14 +193385,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 658,
+      "read_units": 666,
       "write_units": 2250,
       "moderation_write_units": 1500
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxRWF6Rk5SR3N6VFdwck5VOVVVWE5OVkdNMVRucEJkMDlVVlhkUFZHTjVUMVJyTlU1RGQybFdWMlExWkVWMGNrMXRUVEJrZWtaS1ZGaG9SbGxZY0hkVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc01GTXljM2xaZWxJelRWVnNUbVZGVm1obGJrSlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU5VVRYbE9lazE2VFhwck5VNXFaM05OVkdNMVRtcG5OVTE2U1ROTmVrMTZUMVJyTWs5RGQybFdWMlEwVWpKUk5HSldiR2xaTVVaWFlVaGFSMVpxUlRKaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NGcEVhSFJYVjBwcVZWWmFiMlJyV2xkTlZGcHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -193529,14 +193607,14 @@
             "conversation.model_delete": 1,
             "conversation.moderation_unconfirmed": 1,
             "conversation.review_unconfirmed": 1,
-            "conversation.model_banter_keep": 7,
-            "conversation.model_criticism_keep": 1
+            "conversation.model_banter_keep": 10,
+            "conversation.model_criticism_keep": 5
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999073,
+  "last_successful_run_slot": 999074,
   "footballi_recent_publications": {
     "1085070": 1798329693.4889216,
     "1085069": 1798329693.4889216,
@@ -241952,11 +242030,13 @@
         "generation": 1,
         "sha256": "b35ff064582749de0d575197b8145414beb353a0ebdf0abb38e040d4105cd14b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحامد حدادی: سردار آزمون رفیق من است؛ انتقالش به استقلال قطعی شود، به او تبریک می‌گویم\nhttps://www.instagram.com/p/DhbaT_nN6Ti/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798323644.0\nشورت | 27 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحامد حدادی: سردار آزمون رفیق من است؛ انتقالش به استقلال قطعی شود، به او تبریک می‌گویم\nhttps://www.instagram.com/p/DhbaT_nN6Ti/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798323644.0\nشورت | 27 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4081
       }
     },
     "updated_at": 1798322700.4027896,
     "keyboard_codes": [
+      "16FB9785E75E",
       "E6D4AED033A3",
       "49910D011180",
       "3F0287BC45C9",
@@ -241964,7 +242044,7 @@
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4
+    "keyboard_waiting": 5
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -244237,22 +244317,22 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-27",
-      "attempts": 0,
-      "added": 0,
-      "new_added": 0,
+      "attempts": 1,
+      "added": 1,
+      "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 10
+      "classified_attempts": 11
     },
     "weekly": {
       "since": "2026-12-21",
-      "new_added": 21,
+      "new_added": 22,
       "archive_added": 1
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-27",
       "status": "ready",
-      "scanned": 689,
+      "scanned": 690,
       "unclassified": 0,
       "ambiguous": 127,
       "ambiguous_examples": [
@@ -244387,7 +244467,7 @@
         {
           "id": "PLVFhsEwnUYY4",
           "title": "مصاحبه | باشگاه استقلال",
-          "related": 11
+          "related": 12
         },
         {
           "id": "PLVTpmU9t8LYo",
@@ -244402,7 +244482,7 @@
         {
           "id": "PLYpSSuFpmCkA",
           "title": "مصاحبه‌های فوتبال ایران",
-          "related": 38
+          "related": 39
         },
         {
           "id": "PLbkRMdNrkiSE",
@@ -244412,7 +244492,7 @@
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 72
+          "related": 73
         },
         {
           "id": "PLc20gneNt7W0",
@@ -244426,14 +244506,14 @@
         }
       ],
       "queued": 4,
-      "verified_missing": 0,
+      "verified_missing": 1,
       "missing_examples": [],
-      "added_today": 0,
+      "added_today": 1,
       "archive_added_today": 0,
-      "new_added_today": 0,
+      "new_added_today": 1,
       "weekly": {
         "since": "2026-12-21",
-        "new_added": 21,
+        "new_added": 22,
         "archive_added": 1
       }
     },
@@ -252864,7 +252944,7 @@
       },
       "insmJKae7qU": {
         "title": "اهدای مدال و کاپ قهرمانی به بانوان استقلال در لیگ هاکی روی یخ",
-        "published_at": "2026-12-26T20:40:30Z",
+        "published_at": "2026-12-26T20:41:20Z",
         "generation": 4,
         "signature": "c14b396320daa94c9a9119a94e60b115517cba4d02ed7e9672c0fbeaf5da266d",
         "checked_day": "2026-12-27",
@@ -252906,6 +252986,19 @@
         "classification": {
           "clubs": [],
           "topic": "other"
+        }
+      },
+      "pXj-IX_KmxA": {
+        "title": "گفت و گو با سرمربی تیم هاکی روی یخ استقلال پس از قهرمانی در لیگ برتر ایران",
+        "published_at": "2026-12-26T22:06:08Z",
+        "generation": 4,
+        "signature": "399e3e1bf27fab5860e41bcac8e9853175e592341a292461deb87baede857310",
+        "checked_day": "2026-12-27",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "interview"
         }
       }
     },
@@ -253304,7 +253397,8 @@
         "OmNk9STVkIg": true,
         "UBXtcCZUrQE": true,
         "SvUafBI8JyQ": true,
-        "insmJKae7qU": true
+        "insmJKae7qU": true,
+        "pXj-IX_KmxA": true
       },
       "PLQv9XAlsEx8o": {
         "MW3dG4P4lqw": true,
@@ -253410,7 +253504,8 @@
         "ULJ4O-QmDVk": true,
         "CwouukXBZYs": true,
         "jQ3JYsAmqd8": true,
-        "aIelAKqkIKM": true
+        "aIelAKqkIKM": true,
+        "pXj-IX_KmxA": true
       },
       "PLMAF5r2SrEFU": {
         "ZBhclMGMwkA": true,
@@ -253474,7 +253569,8 @@
         "dsgcFgNLa-8": true,
         "oz6WWGbeOag": true,
         "n1vVU2Nxzro": true,
-        "f65lQTekgi4": true
+        "f65lQTekgi4": true,
+        "pXj-IX_KmxA": true
       },
       "PLbkRMdNrkiSE": {
         "pcqCyoOmtOA": true,
@@ -253551,7 +253647,7 @@
   },
   "routine_maintenance": {
     "static_archive": {
-      "attempt_at": 1798317297.3846302,
+      "attempt_at": 1798333323.1165133,
       "complete": true
     },
     "analytics": {
@@ -253559,7 +253655,7 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798317652.8112357,
+      "attempt_at": 1798333346.1299787,
       "complete": true
     }
   }
