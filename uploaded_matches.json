@@ -198233,20 +198233,28 @@
         "reviewed_at": 1798398125,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugw49xyLpg02jrO_VGZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4922364310795b518e46b644f6b8a0a153635974c421497bfb6d04a9514ed6ea",
+        "reviewed_at": 1798400576,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 203,
+      "read": 211,
       "write": 150,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -198258,14 +198266,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 203,
+      "read_units": 211,
       "write_units": 150,
       "moderation_write_units": 50
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVJURk5hbXQ2VFZSck1rOUVSWE5OVkdNMVRucGpORTFVVlhsUFZFMTRUMVJaTkUxVGQybFdWMlEwVlcxc05XTkhORE5TYXpGS1YyMVdkR016U1hsa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1UyRlliSGRpYW1SSFZGVnNZVnBYTVhwamFrb3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1cVp6Uk5WRWsxVGtSRk5FNUVVWE5OVkdNMVRucFpNazlFWjNoTmFtc3dUVlJuTUU1RGQybFdWMlF6VmxkV01WTkhXbWxTVld0MFRVWkdWMkpyVGpOalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1ZscFlWa2xhYlVwR1UxTXdkMVZXV25WUk0yUjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -198481,7 +198489,7 @@
             "conversation.moderation_unconfirmed": 5,
             "conversation.review_unconfirmed": 5,
             "conversation.model_banter_keep": 72,
-            "conversation.model_criticism_keep": 36,
+            "conversation.model_criticism_keep": 37,
             "conversation.model_reply": 10,
             "conversation.draft_anchor_mismatch": 6,
             "conversation.insufficient_reply_quality": 7,
@@ -198501,7 +198509,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999110,
+  "last_successful_run_slot": 999111,
   "footballi_recent_publications": {
     "1085211": 1798399890.9235277,
     "1085208": 1798399890.9235277,
@@ -247579,10 +247587,12 @@
       }
     },
     "updated_at": 1798392655.477155,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "5AFDD6B72015"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
