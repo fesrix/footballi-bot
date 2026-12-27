@@ -1957,7 +1957,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 746,
+      "attempt_count": 747,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2028,7 +2028,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 621,
+      "attempt_count": 622,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2083,7 +2083,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 370,
+      "attempt_count": 371,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -5958,7 +5958,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085161,
+  "max_seen_video_id": 1085165,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134125,11 +134125,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T18:31:44.254648+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-27T19:03:16.704350+03:30",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "review_download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -134154,9 +134156,9 @@
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "editorial_approval_missing": 8,
+        "editorial_approval_missing": 7,
         "telegram_rejected": 374,
-        "quality_or_format_rejected": 696,
+        "quality_or_format_rejected": 697,
         "missing_audio": 7
       }
     },
@@ -197762,20 +197764,84 @@
         "reviewed_at": 1798383728,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyOdvtNKGhxkYe_ghV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e2632885c076b914d47b2757caceb3415183bcaeb935fdba558cfd744a95bae4",
+        "reviewed_at": 1798385608,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz-8FJoazqmh7j99t94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "dea6647d0e5fbe1e13e3f250b7f2f15a129836d6445ef3586fff24e9dc397828",
+        "reviewed_at": 1798385608,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwliOxwZ0SEegDnEtZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "73cf31e16a314e01b909196a565f56fdfacc556e716ef2203ae0655c2889b409",
+        "reviewed_at": 1798385609,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxZOzTUQkRFGXovM-t4AaABAg.AesSssy5tPDAeuz_XiC_KY": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "caddb3188d523293a9ca172fb7aa5ee445f2df6c10bdf3ec4b73097e4f1faca6",
+        "reviewed_at": 1798385609,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx8qkojGKsgGZlPS8J4AaABAg.AesO_XAGHwXAev6396EMEY": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "216f135acc151e566094bd9b873061939dcdca8d643b129e981a1446cb0270a9",
+        "reviewed_at": 1798385609,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx8qkojGKsgGZlPS8J4AaABAg.AesO_XAGHwXAev6JuX9NeT": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ae4eb7afe36aa47af874b80e1cbde0061acc107b8ef355be21b0928590b4c03d",
+        "reviewed_at": 1798385609,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwq8J7FXR49QSe_r-B4AaABAg.AesI8sQBD3aAevVMEq0iWA": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "eb82ac44782696f9af09768007e332257b80a63de866f806073e63db6508115d",
+        "reviewed_at": 1798385610,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwq8J7FXR49QSe_r-B4AaABAg.AesI8sQBD3aAev_UA3EcTG": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c600d1dc06e9b993eb1f268df29703d945a280835b8ef2007bb1bd976d8aa3b8",
+        "reviewed_at": 1798385610,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 128,
+      "read": 136,
       "write": 150,
       "moderation_write": 50
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -197787,14 +197853,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 128,
+      "read_units": 136,
       "write_units": 150,
       "moderation_write_units": 50
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU5VVozcFBSRTB4VGxSUk1VOUVSWE5OVkdNMVQwUkpOVTlFVFRSTmVsVXhUa1JWTkUxVGQybFdWMlEwWkZka1dsVlhWbmxpTVdONFlqQmFjbFJ0Um1salJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb01Wb3hiRkphV0VwMlZucEdkbEp0ZEU5WlYwcDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1VWF6Rk5SRWsxVGxSUk1rOUVaM05OVkdNMVQwUkpNVTlVVlhkTmFtc3hUa1JaTkU5RGQybFdWMlF6VFRGd2JrOVlSVEppVlU1U1ZXdHdUbU51WkZOUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOamVsZHRZelZqVkZwMFVURkdVMU5yTVhsa01VazFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -198009,26 +198075,29 @@
             "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
-            "conversation.model_banter_keep": 59,
+            "conversation.model_banter_keep": 62,
             "conversation.model_criticism_keep": 33,
             "conversation.model_reply": 8,
             "conversation.draft_anchor_mismatch": 5,
             "conversation.insufficient_reply_quality": 5,
-            "nested.model_no_reply_needed": 10,
+            "nested.model_no_reply_needed": 11,
             "nested.model_delete": 2,
             "other.removed": 3,
             "conversation.ready": 3,
-            "nested.model_banter_keep": 20,
+            "nested.model_banter_keep": 22,
             "conversation.sent": 3,
             "nested.moderation_unconfirmed": 1,
-            "nested.review_unconfirmed": 1
+            "nested.review_unconfirmed": 1,
+            "nested.model_criticism_keep": 2
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999102,
+  "last_successful_run_slot": 999103,
   "footballi_recent_publications": {
+    "1085165": 1798385480.531356,
+    "1085164": 1798385480.531356,
     "1085161": 1798383694.3466468,
     "1085157": 1798381893.4085448,
     "1085155": 1798381893.4085448,
@@ -198126,13 +198195,11 @@
     "1084898": 1798243303.2821798,
     "1084897": 1798241502.7351127,
     "1084896": 1798241502.7351127,
-    "1084895": 1798240168.6373715,
-    "1084894": 1798239495.5154543,
-    "1084891": 1798237600.1809518
+    "1084895": 1798240168.6373715
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-27T18:31:04.341366+03:30",
+    "fetched_at": "2026-12-27T19:00:58.890489+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -198195,8 +198262,8 @@
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing",
-      "download_failures": 2,
-      "next_media_attempt": 1798384318.391271,
+      "download_failures": 3,
+      "next_media_attempt": 1798390389.3509457,
       "source_website_title": "پشت خط/ کریم قنبری: سپاهان مثل بارسلونا بازی می‌کند!",
       "source_website_description": "در این قسمت از برنامه پشت خط با کریم قنبری مربی سابق سپاهان درباره عملکرد زردپوشان اصفهانی در نیم فصل اول لیگ برتر صحبت کردیم.",
       "source_website_og_description": "در این قسمت از برنامه پشت خط با کریم قنبری مربی سابق سپاهان درباره عملکرد زردپوشان اصفهانی در نیم فصل اول لیگ برتر صحبت کردیم."
@@ -249100,7 +249167,9 @@
     "footballi:1085150": "excluded_content",
     "footballi:1085155": "excluded_content",
     "footballi:1085154": "excluded_content",
-    "footballi:1085161": "excluded_content"
+    "footballi:1085161": "excluded_content",
+    "footballi:1085165": "excluded_content",
+    "footballi:1085164": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
