@@ -2125,12 +2125,28 @@
       "discovery_timestamp": 1798329693.9665182,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798329923.2945533,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 477.32,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-26T23:41:14+00:00",
+        "duration_seconds": 477.32,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 1085068,
@@ -131069,7 +131085,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "حامد حدادی: سردار آزمون رفیق من است؛ انتقالش به استقلال قطعی شود، به او تبریک می‌گویم",
       "priority_summary": false,
@@ -131136,7 +131152,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-27T04:31:35.356459+00:00",
+    "finished_at": "2026-12-27T08:04:01.162230+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -131176,6 +131192,14 @@
         "quality_or_format_rejected": 694,
         "missing_audio": 7
       }
+    },
+    "queue_size": 6,
+    "daily_uploads": {
+      "main": 3,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -242184,7 +242208,7 @@
         "video_id": "ho2d_z7icZc"
       },
       "footballi:1085069": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "49910d011180deab73841fcc10c3dec2",
         "generation": 1,
@@ -242200,7 +242224,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1085068": {
         "status": "approved",
@@ -253836,17 +253862,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "thtJTJI-ZbM": {
-      "source_id": "instagram:DhbaT_nN6Ti",
-      "url": "https://scontent-det1-1.cdninstagram.com/v/t51.71878-15/958426094_1922146895448272_3747647332579155781_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MDk1NTIxMjE4NzY3MzgyNjE1MjQyNDgwNzYzMzQyNTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=RrLFVUMvFr8Q7kNvwEKG2bS&_nc_oc=Adrr_qpJwE2qLuE-PHgggEe0xBvqzWlCd4AnZ4-m1k1rB4Ji2D63eAuQUNlXZB57-N6Ixs3nCxjwQRCQuKSDNPPn&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=VOIsEYGyl-rrqWupCrBbfw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQYT4sAn57BZzta7CYK3TXETvU5P3gsynStvNiO1t6F1Tg&oe=6B3636D4",
-      "sha256": "b35ff064582749de0d575197b8145414beb353a0ebdf0abb38e040d4105cd14b",
-      "created_at": 1798345904.6275506,
-      "checks": 1,
-      "next_check": 1798347235.025166,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
