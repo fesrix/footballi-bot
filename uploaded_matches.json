@@ -1991,7 +1991,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 804,
+      "attempt_count": 805,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2062,7 +2062,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 679,
+      "attempt_count": 680,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2117,7 +2117,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 428,
+      "attempt_count": 429,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6042,7 +6042,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085344,
+  "max_seen_video_id": 1085348,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -138176,13 +138176,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T18:32:51.925210+03:30",
-    "new_web_candidates": 4,
+    "finished_at": "2026-12-28T15:31:34.167195+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -138195,39 +138195,12 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "fcae662553ff4d64",
+      "revision": "bb3fc27176ea578e",
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "18:36"
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 388,
-        "editorial_approval_missing": 10,
-        "quality_or_format_rejected": 716,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 11,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 2,
-      "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "yUdMgiRQp94"
-    ]
+      ]
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -202912,6 +202885,9 @@
   },
   "last_successful_run_slot": 999150,
   "footballi_recent_publications": {
+    "1085348": 1798471893.2050865,
+    "1085346": 1798471893.2050865,
+    "1085345": 1798471893.2050865,
     "1085344": 1798470084.9907405,
     "1085342": 1798470084.9907405,
     "1085339": 1798470084.9907405,
@@ -203008,19 +202984,101 @@
     "1085096": 1798362124.772575,
     "1085094": 1798360284.533546,
     "1085092": 1798358483.5165758,
-    "1085091": 1798356687.77191,
-    "1085081": 1798355006.547562,
-    "1085080": 1798353113.311941,
-    "1085079": 1798353113.311941
+    "1085091": 1798356687.77191
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T18:31:03.107811+03:30",
+    "fetched_at": "2026-12-28T19:01:02.366265+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085348,
+      "published_at": 1798470783.0,
+      "discovered_at": 1798471893.4052134,
+      "url": "https://footballi.net/video/1085348/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B4%D9%85%D8%B4%DA%A9%DB%8C-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A6%D8%AA-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D9%88-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%DB%8C",
+      "title": "صحبتهای شمشکی عضو هیئت اجرایی کمیته ملی المپیک در پایان مجمع عمومی و انتخاباتی",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,کمیته ملی المپیک,حواشی,بهرام ساوه شمشکی,کمیته ملی المپیک ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-2fcb9ee6-5e06-4bc6-8e8a-4aa6d2c650cc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/STUOblo5sC750eNHZYF9XvJCtoXY8c9YVb2iOo26.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085348/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B4%D9%85%D8%B4%DA%A9%DB%8C-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A6%D8%AA-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%D8%AC%D9%85%D8%B9-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D9%88-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA%DB%8C",
+      "source_published_at": 1798470783.0,
+      "source_first_seen_at": 1798471893.2050865,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798471893.405437,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085346,
+      "published_at": 1798470415.0,
+      "discovered_at": 1798471893.6088908,
+      "url": "https://footballi.net/video/1085346/%D9%88%D9%82%D8%AA%DB%8C-%D8%A8%D8%A7%D8%A8%D8%A7%D9%86%D9%88%D8%A6%D9%84-%D8%A8%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "title": "وقتی بابانوئل به برگزاری مسابقه کمک می‌کند!",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | فوتبال,کریسمس,ویدیوی خارجی,برف,بابانوئل,زمین برفی",
+      "source_editorial_description": "در جریان یک بازی به شدت برفی در لیگ دسته پنجم انگلیس فردی با لباس بابانوئل اقدام به برف‌روبی کرد.",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-afdf64f4-83ce-4e7d-9984-e21baad907dc.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/6mUjm9DkyRk6mDKgESRRld0z2UrTTcs8KYVn58R7.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085346/%D9%88%D9%82%D8%AA%DB%8C-%D8%A8%D8%A7%D8%A8%D8%A7%D9%86%D9%88%D8%A6%D9%84-%D8%A8%D9%87-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "source_published_at": 1798470415.0,
+      "source_first_seen_at": 1798471893.2050865,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798471893.609137,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085345,
+      "published_at": null,
+      "discovered_at": 1798471894.166962,
+      "url": "https://footballi.net/video/1085345/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86%DB%8C-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9",
+      "title": "صحبتهای انوشیروانی رییس فدراسیون وزنه برداری در حاشیه انتخابات کمیته ملی المپیک",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید |",
+      "source_editorial_description": "صحبتهای سجاد انوشیروانی رییس فدراسیون وزنه برداری در حاشیه انتخابات کمیته ملی المپیک",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-fb54ef5d-fd97-4dc6-9204-7d6e1432b574.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/bHUYUovYI6UrpiA9Hx7PjkVF6c8WOFgI6W2XRYD2.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085345/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86%DB%8C-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9",
+      "source_published_at": null,
+      "source_first_seen_at": 1798471893.2050865,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798471894.167167,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085344,
       "published_at": 1798469719.0,
@@ -253224,7 +253282,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=yUdMgiRQp94\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/yUdMgiRQp94/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=yUdMgiRQp94\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/yUdMgiRQp94/monetization",
         "video_id": "yUdMgiRQp94"
       },
       "footballi:1085334": {
@@ -253257,6 +253314,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nآموزش حرکت تکنیکی در بازی FC27\nhttps://footballi.net/video/1085336/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AD%D8%B1%DA%A9%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798468199.0\nشورت | 17 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4274
+      },
+      "footballi:1085345": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "c457e4151dcb962bc24f060339da2209",
+        "generation": 1,
+        "sha256": "37ee91e4bf19d4ba5837ec87ae27402c18b188193117ee59f7008379d65e12c6",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nصحبتهای انوشیروانی رییس فدراسیون وزنه برداری در حاشیه انتخابات کمیته ملی المپیک\nhttps://footballi.net/video/1085345/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D9%88%D8%B4%DB%8C%D8%B1%D9%88%D8%A7%D9%86%DB%8C-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%B2%D9%86%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 351 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798468245.825636,
