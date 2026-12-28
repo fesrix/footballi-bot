@@ -199124,15 +199124,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 17,
+      "read": 23,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -199144,14 +199144,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 17,
+      "read_units": 23,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1VVkzaE5hbXN5VG1wck1VOUVXWE5OVkdNMVRtcFJNVTU2UlhsUFZGa3lUMVJWTkU1cGQybFdWMlExWVhwV1psVklhR2xVVmtGNVYyeEdjVm96U1hwWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2NrNVdPVkZsUjBwT1ZVUktZVlZYY0c1amFrNWhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZDA1NlkzZE5SRWwzVFhwak5FMXFSWE5OVkdNMVRtcEJNMDU2UVhkTmFrRjZUbnBuZVUxVGQybFdWMlEyVmtaS1UwNXRhR2hrYldoSldsUkNlbHB1YnpWYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZWVnNTVEpoUjBZeVlVVm9iRTFJVG0xbGFteHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -199403,7 +199403,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999137,
+  "last_successful_run_slot": 999138,
   "footballi_recent_publications": {
     "1085278": 1798448486.5303726,
     "1085266": 1798446711.3724601,
@@ -248932,10 +248932,12 @@
       }
     },
     "updated_at": 1798448456.5500658,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "9719216A5924"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -251258,7 +251260,7 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-28",
-      "status": "invalid_classifications",
+      "status": "ready",
       "scanned": 703,
       "unclassified": 1,
       "ambiguous": 128,
@@ -251311,6 +251313,17 @@
           ]
         },
         {
+          "title": "نشست خبری | باشگاه استقلال",
+          "videos": 2,
+          "required": 0,
+          "reason": "needs_more_evidence",
+          "demand_signals": 2,
+          "examples": [
+            "1NH2LVmh5do",
+            "e5-06gro4mg"
+          ]
+        },
+        {
           "title": "خلاصه بازی | باشگاه پرسپولیس",
           "videos": 2,
           "required": 0,
@@ -251355,18 +251368,6 @@
             "48Pn7rcatgw",
             "HwOKDxYAWtQ",
             "YHXz4yMbNZ0"
-          ]
-        },
-        {
-          "title": "باشگاه نساجی",
-          "videos": 7,
-          "required": 0,
-          "reason": "needs_more_evidence",
-          "demand_signals": 1,
-          "examples": [
-            "3KS9sLHcHO0",
-            "EwjkpTf5-R4",
-            "FUlV_GrWjIg"
           ]
         }
       ],
@@ -260069,7 +260070,7 @@
       },
       "LyXyokYPvws": {
         "title": "صحبت های سرپرست معاونت ورزش و قهرمانی در حاشیه فینال لیگ هاکی",
-        "published_at": "2026-12-28T05:01:35Z",
+        "published_at": "2026-12-28T05:02:14Z",
         "generation": 4,
         "signature": "87cf2ec6c81a02ae322f94ee8e72c8411ff7bac316376c4efd7ece717f67c32b",
         "checked_day": "2026-12-28",
@@ -260738,7 +260739,7 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798434110.993342,
+      "attempt_at": 1798448836.7746148,
       "complete": true
     }
   }
