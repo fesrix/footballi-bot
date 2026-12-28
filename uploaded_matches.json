@@ -233914,7 +233914,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606989,
+    "offset": 141606990,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -251837,23 +251837,29 @@
         "result": "رد شد."
       },
       "footballi:1085290": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "47c1516d48c1a9f861b64ace47da300d",
         "generation": 1,
         "sha256": "0893e4f7fcfe5e2494b9ad21a4f65b99ef95235d4a5deca426a8a27fa1692358",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nفنونی‌زاده: اورونوف انگیزه کافی برای بازی را ندارد!\nhttps://footballi.net/video/1085290/%D9%81%D9%86%D9%88%D9%86%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D9%88%D8%B1%D9%88%D9%86%D9%88%D9%81-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2%D9%87-%DA%A9%D8%A7%D9%81%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B1%D8%A7-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798453929.0\nویدیوی اصلی | 128 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4208
+        "message_id": 4208,
+        "decided_at": "2026-12-28T12:00:57.701897+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798453869.4938385,
+    "updated_at": 1798459257.701927,
     "keyboard_codes": [
       "47C1516D48C1"
     ],
-    "receipts": {},
+    "receipts": {
+      "4210": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
