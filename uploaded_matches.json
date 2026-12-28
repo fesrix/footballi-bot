@@ -1973,7 +1973,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 784,
+      "attempt_count": 785,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2044,7 +2044,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 659,
+      "attempt_count": 660,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2099,7 +2099,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 408,
+      "attempt_count": 409,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6007,7 +6007,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085259,
+  "max_seen_video_id": 1085260,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134806,7 +134806,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T11:02:43.464200+03:30",
+    "finished_at": "2026-12-28T11:31:47.419758+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -134832,11 +134832,11 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 376,
-        "editorial_approval_missing": 8,
+        "telegram_rejected": 378,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 708,
         "missing_audio": 7
       }
@@ -199087,20 +199087,44 @@
         "reviewed_at": 1798441546,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwKdZwcVayFTrutWaZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "74e2c100b35483a99288e82d3d1a422fc232cee96aedd2fcb5af6357f31b16e3",
+        "reviewed_at": 1798444919,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyEzK5cmkfRxfeybD94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "95ddd9d0e425a06fda5d8330446da551f8d85dfd8291780c0a506b21839d3d10",
+        "reviewed_at": 1798444919,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwf7TfsSPFjR5ScMxV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "47945b987370f58489be670a337c43907fe7826f2ac76c5cb0beea7df4ba31c1",
+        "reviewed_at": 1798444920,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-27",
-      "read": 424,
-      "write": 400,
-      "moderation_write": 200
+      "date": "2026-12-28",
+      "read": 9,
+      "write": 0,
+      "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -199112,14 +199136,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 424,
-      "write_units": 400,
-      "moderation_write_units": 200
+      "read_units": 9,
+      "write_units": 0,
+      "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5VVJYcE9lbU42VFVSSk1FNVVUWE5OVkdNMVRtcGpOVTFVVFROT2VrMTNUV3BSTVUxNWQybFdWMlExWldzeFFsWlhaRXRhTTJkNFRWUlZNMDVyYkZaalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc05sUlZSbFphTUhCdVpVUkZlRTVVWXpKVFZsWjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU5VVdUVk9la2t4VGxSTk5VNXFZM05OVkdNMVRtcFZOVTVxYXpOTmFsVXhUWHByTWs1NWQybFdWMlF6VmxVMVdsTldiM3BoTVVFMVpVZHpNMlJFVlhSYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1ZsUnNiRXBYYWs1eVZVUnNOR0Y2WkRCT1V6RnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -199352,7 +199376,7 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-28": {
-            "conversation.model_reply": 2,
+            "conversation.model_reply": 3,
             "conversation.ready": 1,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 1,
@@ -199361,15 +199385,19 @@
             "conversation.model_delete": 3,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
-            "conversation.model_no_reply_needed": 1,
-            "other.removed": 1
+            "conversation.model_no_reply_needed": 2,
+            "other.removed": 1,
+            "result.model_criticism_keep": 1,
+            "conversation.draft_anchor_mismatch": 1,
+            "conversation.insufficient_reply_quality": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999135,
+  "last_successful_run_slot": 999136,
   "footballi_recent_publications": {
+    "1085260": 1798444896.5678375,
     "1085259": 1798443124.338446,
     "1085257": 1798441275.7862034,
     "1085256": 1798441275.7862034,
@@ -199468,12 +199496,11 @@
     "1085023": 1798308088.5407722,
     "1085022": 1798306287.1738746,
     "1085018": 1798306287.1738746,
-    "1085016": 1798302686.1811254,
-    "1085015": 1798302686.1811254
+    "1085016": 1798302686.1811254
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T11:01:23.998614+03:30",
+    "fetched_at": "2026-12-28T11:31:12.458627+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -199504,7 +199531,7 @@
       "discovery_timestamp": 1798443124.5922573,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085257,
@@ -199531,7 +199558,7 @@
       "discovery_timestamp": 1798441276.182457,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798441445.3589823
     },
@@ -248760,8 +248787,7 @@
         "card": "پیشنهاد انتشار\nفنونی زاده: به نظرم طارمی نباید به پرسپولیس بیاید!\nhttps://footballi.net/video/1085257/%D9%81%D9%86%D9%88%D9%86%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A8%D9%87-%D9%86%D8%B8%D8%B1%D9%85-%D8%B7%D8%A7%D8%B1%D9%85%DB%8C-%D9%86%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%DB%8C%D8%A7%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798440524.0\nویدیوی اصلی | 155 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4177,
         "decided_at": "2026-12-28T08:01:02.303019+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1085259": {
         "status": "rejected",
@@ -248773,22 +248799,14 @@
         "card": "پیشنهاد انتشار\nلحظات بامزه و خنده‌دار ارلینگ هالند!\nhttps://footballi.net/video/1085259/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%A8%D8%A7%D9%85%D8%B2%D9%87-%D9%88-%D8%AE%D9%86%D8%AF%D9%87-%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B1%D9%84%DB%8C%D9%86%DA%AF-%D9%87%D8%A7%D9%84%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798442100.0\nویدیوی اصلی | 560 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4179,
         "decided_at": "2026-12-28T08:01:02.302887+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798444862.3030314,
-    "keyboard_codes": [
-      "5626A208D587",
-      "0CFC0BD837F0"
-    ],
-    "receipts": {
-      "4181": "رد شد.",
-      "4182": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -251088,7 +251106,8 @@
     "footballi:1085229": "excluded_content",
     "footballi:1085232": "excluded_content",
     "footballi:1085244": "excluded_content",
-    "footballi:1085253": "excluded_content"
+    "footballi:1085253": "excluded_content",
+    "footballi:1085260": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
