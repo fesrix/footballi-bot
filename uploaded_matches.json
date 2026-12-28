@@ -134741,7 +134741,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T05:31:33.176144+00:00",
+    "finished_at": "2026-12-28T09:02:38.066107+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -134765,6 +134765,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 374,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 704,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 4,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -199397,7 +199415,10 @@
       "discovery_timestamp": 1798435893.176113,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798437642.3290803,
+      "long_review_attempt_at": 1798435962.32908
     },
     {
       "video_id": 1085211,
@@ -248425,14 +248446,17 @@
         "generation": 1,
         "sha256": "7ef77ca2dc6eb1005cac72741d3a824252fc6da8c47b128fe95535094ff5caed",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاستایل جالب و متفاوت کوکوریا در تعطیلات کریسمس!\nhttps://footballi.net/video/1085250/%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D9%84-%D8%AC%D8%A7%D9%84%D8%A8-%D9%88-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%DA%A9%D9%88%DA%A9%D9%88%D8%B1%DB%8C%D8%A7-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798435800.0\nشورت | 11 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاستایل جالب و متفاوت کوکوریا در تعطیلات کریسمس!\nhttps://footballi.net/video/1085250/%D8%A7%D8%B3%D8%AA%D8%A7%DB%8C%D9%84-%D8%AC%D8%A7%D9%84%D8%A8-%D9%88-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%DA%A9%D9%88%DA%A9%D9%88%D8%B1%DB%8C%D8%A7-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798435800.0\nشورت | 11 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4168
       }
     },
     "updated_at": 1798434048.0440655,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "B9F810F45946"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
