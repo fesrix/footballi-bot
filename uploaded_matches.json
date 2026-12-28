@@ -234503,7 +234503,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607000,
+    "offset": 141607001,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -252593,22 +252593,34 @@
         "video_id": "XwzxUIfyeIo"
       },
       "footballi:1085322": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "6724a1db89e8a864edce72fde2cbd954",
         "generation": 1,
         "sha256": "189da8e3b5d0c737b30ece3f1973599df06c9c529ccccc23e7586c7f14062eed",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nحواشی بازی فرد البرز و سایپا در جام حذفی مرحله سوم\nhttps://footballi.net/video/1085322/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D9%88-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D8%AD%D8%B0%D9%81%DB%8C-%D9%85%D8%B1%D8%AD%D9%84%D9%87-%D8%B3%D9%88%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798464740.0\nویدیوی اصلی | 193 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4250
+        "message_id": 4250,
+        "decided_at": "2026-12-28T13:42:39.375378+00:00",
+        "approval": {
+          "sha256": "189da8e3b5d0c737b30ece3f1973599df06c9c529ccccc23e7586c7f14062eed",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798465291.7003117,
+    "updated_at": 1798465359.3754127,
     "keyboard_codes": [
       "6724A1DB89E8",
       "63F19632D462"
     ],
-    "receipts": {},
+    "receipts": {
+      "4253": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
