@@ -1973,7 +1973,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 780,
+      "attempt_count": 781,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2044,7 +2044,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 655,
+      "attempt_count": 656,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2099,7 +2099,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 404,
+      "attempt_count": 405,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6007,7 +6007,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085250,
+  "max_seen_video_id": 1085251,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -134741,8 +134741,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T09:02:38.066107+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-28T09:31:44.334446+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -134767,12 +134767,12 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 374,
         "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 704,
+        "quality_or_format_rejected": 705,
         "missing_audio": 7
       }
     },
@@ -198973,20 +198973,36 @@
         "reviewed_at": 1798426902,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwprqi_6L_SFmTlkpx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "741b3513e3ea63280ee1c760564a4b1608f63bc4c5da16d9d12352a253bc46b0",
+        "reviewed_at": 1798437717,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgweXt_TOWfP2zkdIGN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e156d67618010dba7fe8f1b67b022002737e8aced45c68a56ed59f26e162f2ff",
+        "reviewed_at": 1798437717,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 392,
+      "read": 400,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -198998,14 +199014,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 392,
+      "read_units": 400,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VWF6Sk5lazEzVDFSRk1FNVVSWE5OVkdNMVRucEZOVTlVV1hwTmVrRTFUVlJSTVUxVGQybFdWMlF6VXpGT1IwMXRlSE5PVmxVMFdWaEtVMkZJYURKaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1RGVXdXWGxpUjNjeFZsUm9hR05zU205bFNGcHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxVVRUTk9hbFY2VFhwRk5VOVVRWE5OVkdNMVRucEZlRTE2WXpKT1ZFMTZUVlJyTlUxRGQybFdWMlEyVTBSQ2NWUnRXVEpTUkZsM1ZESnNiR0l5VVRKUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1NVMUhjRTlhYWxwRlRtcENVR0ZYVm5aYVJGazFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -199242,18 +199258,20 @@
             "conversation.ready": 1,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 1,
-            "conversation.model_banter_keep": 5,
+            "conversation.model_banter_keep": 6,
             "nested.model_banter_keep": 2,
             "conversation.model_delete": 1,
             "conversation.moderation_unconfirmed": 1,
-            "conversation.review_unconfirmed": 1
+            "conversation.review_unconfirmed": 1,
+            "conversation.model_no_reply_needed": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999131,
+  "last_successful_run_slot": 999132,
   "footballi_recent_publications": {
+    "1085251": 1798437678.8126538,
     "1085250": 1798435891.7459545,
     "1085249": 1798435891.7459545,
     "1085244": 1798414313.0679212,
@@ -199352,17 +199370,45 @@
     "1085009": 1798299506.4261246,
     "1085007": 1798299108.8945372,
     "1085004": 1798299108.8945372,
-    "1085002": 1798299108.8945372,
-    "1085001": 1798299108.8945372
+    "1085002": 1798299108.8945372
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T09:01:01.193592+03:30",
+    "fetched_at": "2026-12-28T09:30:51.712865+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085251,
+      "published_at": 1798437000.0,
+      "discovered_at": 1798437679.0068965,
+      "url": "https://footballi.net/video/1085251/%D8%AA%D8%B4%D9%88%DB%8C%D9%82-%D9%81%D8%B1%D8%A7%D9%86%DA%A9-%D9%84%D9%85%D9%BE%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%A9%D8%A7%D9%88%D9%86%D8%AA%D8%B1%DB%8C",
+      "title": "تشویق فرانک لمپارد توسط هواداران چلسی در پایان بازی با کاونتری",
+      "description": "هواداران چلسی در پایان دیدار مقابل کاونتری، با تشویق فرانک لمپارد بار دیگر علاقه و احترام خود را به اسطوره سابق آبی‌های لندن نشان دادند. این استقبال ویژه از لمپارد، یادآور دوران درخشان او در استمفوردبریج و جایگاه ماندگارش در تاریخ باشگاه چلسی بود.",
+      "source_editorial_description": "هواداران چلسی در پایان دیدار مقابل کاونتری، با تشویق فرانک لمپارد بار دیگر علاقه و احترام خود را به اسطوره سابق آبی‌های لندن نشان دادند. این استقبال ویژه از لمپارد، یادآور دوران درخشان او در استمفوردبریج و جایگاه ماندگارش در تاریخ باشگاه چلسی بود.",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-e59ffccf-35a2-4ecc-9d67-36bad2ff97db.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/a3Yk2l0wLanxeUz9hVhd8BOcJxAvKqpvuDQtyHdS.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085251/%D8%AA%D8%B4%D9%88%DB%8C%D9%82-%D9%81%D8%B1%D8%A7%D9%86%DA%A9-%D9%84%D9%85%D9%BE%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D8%B3%D8%B7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%DA%86%D9%84%D8%B3%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%DA%A9%D8%A7%D9%88%D9%86%D8%AA%D8%B1%DB%8C",
+      "source_published_at": 1798437000.0,
+      "source_first_seen_at": 1798437678.8126538,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798437679.007098,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085250,
       "published_at": 1798435800.0,
