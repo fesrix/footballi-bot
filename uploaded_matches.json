@@ -2157,12 +2157,28 @@
       "discovery_timestamp": 1798464903.9176257,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798465021.1135685,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 193.026,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-28T13:32:20+00:00",
+        "duration_seconds": 193.026,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -137817,7 +137833,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "پُشتِ خَط",
       "priority_summary": false,
@@ -137852,7 +137868,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T13:43:08.671993+00:00",
+    "finished_at": "2026-12-28T17:14:10.515395+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -137886,6 +137902,14 @@
         "quality_or_format_rejected": 714,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 8,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -252633,7 +252657,7 @@
         "video_id": "XwzxUIfyeIo"
       },
       "footballi:1085322": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "6724a1db89e8a864edce72fde2cbd954",
         "generation": 1,
@@ -252649,7 +252673,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1085324": {
         "status": "waiting",
@@ -264481,17 +264507,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "XwzxUIfyeIo": {
-      "source_id": "instagram:DhfcbrHsp7S",
-      "url": "https://instagram.fabe1-1.fna.fbcdn.net/v/t51.82787-15/958842267_1728712122197829_2174954036004746681_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjA5MDQzNTkzOTcwNDUzMDE3Mjg3MTIxMTg4NjQ0OTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=h9EcF_eB4qwQ7kNvwFkeyy7&_nc_oc=Ado_A7iFC3DrQhTDSZYQAmL3SZWxRUbxqG0pRTsUXjRntYutOJ8bdpA9ih2tu_MQ7QnevsrMZ-uTD9bQ_F1-xb18&_nc_zt=23&_nc_ht=instagram.fabe1-1.fna&_nc_gid=ML6u9n9VZwnacMMMzwbKew&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYoHFXES658YkY1EKlXVGTydbSlyzVbyT7_aOwu4EwLbw&oe=6B385202",
-      "sha256": "f63e76e4e9d548106404225e46d67840cb41bd3c8e8936704164659d5b1ff730",
-      "created_at": 1798465302.7672787,
-      "checks": 1,
-      "next_check": 1798466644.330975,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
