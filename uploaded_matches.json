@@ -230540,7 +230540,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606979,
+    "offset": 141606980,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -248326,14 +248326,24 @@
         "video_id": "scxkxeiJibU"
       },
       "footballi:1085242": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "64d942cde99ee89fc08ec9a896df64ad",
         "generation": 1,
         "sha256": "9067bb38c5f1148953fe8c1b3d2283e92da616e180c42af9b05be24bfd4ceaf9",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nصحبت های سرپرست معاونت ورزش و قهرمانی در حاشیه فینال لیگ هاکی\nhttps://footballi.net/video/1085242/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D9%BE%D8%B1%D8%B3%D8%AA-%D9%85%D8%B9%D8%A7%D9%88%D9%86%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4-%D9%88-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D9%84%DB%8C%DA%AF-%D9%87%D8%A7%DA%A9%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798411453.0\nویدیوی اصلی | 172 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4162
+        "message_id": 4162,
+        "decided_at": "2026-12-28T05:00:48.044027+00:00",
+        "approval": {
+          "sha256": "9067bb38c5f1148953fe8c1b3d2283e92da616e180c42af9b05be24bfd4ceaf9",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085152": {
         "status": "published",
@@ -248356,13 +248366,16 @@
         "video_id": "gpwQQbwyE3I"
       }
     },
-    "updated_at": 1798409571.3069124,
+    "updated_at": 1798434048.0440655,
     "keyboard_codes": [
       "64D942CDE99E"
     ],
-    "receipts": {},
+    "receipts": {
+      "4165": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
