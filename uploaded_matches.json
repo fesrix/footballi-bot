@@ -138520,7 +138520,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T16:45:18.053674+00:00",
+    "finished_at": "2026-12-28T20:17:17.045837+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -138553,7 +138553,25 @@
     },
     "end_screen_video_ids": [
       "AmnseWlcGJg"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 5,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 390,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 721,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 20,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -202982,16 +203000,16 @@
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 186,
+      "read": 192,
       "write": 150,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 1,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -203002,14 +203020,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 186,
+      "read_units": 192,
       "write_units": 150,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZUU1RVVYaFBSRUUwVFhwbk1VMTZWWE5OVkdNMVRtcEZNRTVFUlRSTlJHZDZUMFJWZWs1VGQybFdWMlEwVTBSU2VHRkVUbGhXUmtwVFpVVlNRazFHVGxWUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NVNUlSbTlOTVdSVlZXeEtORkpGUlhkVk1WRTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSZDA1RVFYbE9lbFV4VG1wcmVVNUVVWE5OVkdNMVRrUkJNRTFFU1ROT1ZGVXlUMVJKTUU1RGQybFdWMlEwVEZaYVNGRnRTalJPYTJ3MFdqRlNVV0ZHVWs5TlZGSkNXVlZHUTFGWFkybEZhSEJXV2pObmRGWnJaRU5aYm1jeVUxaG9ibFpHUW05V1JUUjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -254077,17 +254095,21 @@
         "generation": 1,
         "sha256": "b16e18041792906ffe2bc965600aaf3d682f62b3db94af4c11085e795376d5d6",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمقایسه افتخارات مسی و رونالدو و نیمار\nhttps://footballi.net/video/1085363/%D9%85%D9%82%D8%A7%DB%8C%D8%B3%D9%87-%D8%A7%D9%81%D8%AA%D8%AE%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%DB%8C-%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88-%D9%86%DB%8C%D9%85%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798475840.0\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمقایسه افتخارات مسی و رونالدو و نیمار\nhttps://footballi.net/video/1085363/%D9%85%D9%82%D8%A7%DB%8C%D8%B3%D9%87-%D8%A7%D9%81%D8%AA%D8%AE%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%DB%8C-%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88-%D9%86%DB%8C%D9%85%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798475840.0\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4316
       }
     },
     "updated_at": 1798476261.4245627,
     "keyboard_codes": [
-      "6A7A8CB19083",
-      "CB13AD31FD5C"
+      "3C8A84B49B2D",
+      "540F9981D5D2",
+      "554FC0515976",
+      "44EAAEC91F7B",
+      "52DEE8FA9B3F"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 5,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
