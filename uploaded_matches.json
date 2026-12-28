@@ -139363,7 +139363,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "روایت منیر الحدادی از رفتارهای جالب جنپو و نازون در استقلال",
       "priority_summary": false,
@@ -139466,7 +139466,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T22:32:05.007227+00:00",
+    "finished_at": "2026-12-29T02:02:48.084517+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -139505,6 +139505,14 @@
         "quality_or_format_rejected": 743,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798497135.045972,
@@ -204536,21 +204544,32 @@
         "reviewed_at": 1798496420,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzVs5YF_GN84xuMyTl4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "3a0d05777da67212c1773b72f3c851c83b61c822f54e047aa9cee4752e5c297c",
+        "reviewed_at": 1798497182,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzVs5YF_GN84xuMyTl4AaABAg.Aez4DkvAc86Aez5FMlgXDR",
+        "video": "C0lNJmYVMXw",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 424,
-      "write": 350,
+      "read": 434,
+      "write": 400,
       "moderation_write": 200
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 0,
-      "replied": 0,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -204561,14 +204580,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 424,
-      "write_units": 350,
+      "read_units": 434,
+      "write_units": 400,
       "moderation_write_units": 200
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1VVNUVk5SRlY0VFVSQk5FMXFRWE5OVkdNMVQwUkZNVTFxYTNkT1ZFVjNUVVJuZVUxRGQybFdWMlF6VlRKd1psTXdSa1ZWVkdSNVZHdGtkVkp1VmtkVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1ZHRnNPVXhSVlZKU1RqTktUMUl5TlVka1ZWcFBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUUxcVkzZE9hbEV3VG1wbk5FOVVXWE5OVkdNMVQwUkZlVTU2UVRKT1JGRXlUMFJuTlU1cGQybFdWMlEwV1d4Q1dsZHFaM2ROUjJSd1RUTlNZVXhYU21sTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2FWVkdiR0ZQUkVGM1dqSnJlbVJHYjNSWmJVbDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -204801,10 +204820,10 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-28": {
-            "conversation.model_reply": 18,
-            "conversation.ready": 4,
+            "conversation.model_reply": 19,
+            "conversation.ready": 5,
             "conversation.repeated_batch_reply": 1,
-            "conversation.sent": 4,
+            "conversation.sent": 5,
             "conversation.model_banter_keep": 32,
             "nested.model_banter_keep": 7,
             "conversation.model_delete": 5,
@@ -269190,15 +269209,6 @@
       "created_at": 1798494518.4950392,
       "checks": 2,
       "next_check": 1798497319.2712054
-    },
-    "MBUdFVw6-Zs": {
-      "source_id": "instagram:DhgdNn6t_TL",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/982249514_18649837939016922_6862461017412270269_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjM3NTM0MzQ1MTI3MjM5NTE4NjQ5ODM3OTMzMDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=mlSI9_SmwToQ7kNvwFn9hlK&_nc_oc=AdrTXy2CNSFcMeI0BX0XNMBfP4UZ4DqbN-iFIjkrYHROQJHuMQOu2EDB6Sc_cX0d5qfIU3LQ1jS0uhlD5Aurkb6c&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=6RsbAkbvszID9kdGtL12zQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaZwK_DuXk-XHmgF-sJuC0KQEAWNlRrBziSXYiuL2pBpA&oe=6B38B680",
-      "sha256": "2873697c9aae1bbb4faf8ecbaac6e9d72f410a0b16c54571fbd4c7c0acbfd5f3",
-      "created_at": 1798495498.164885,
-      "checks": 2,
-      "next_check": 1798498359.424663,
-      "sending": true
     },
     "7mlvfAxgPfk": {
       "source_id": "instagram:DhgiDiwNzSR",
