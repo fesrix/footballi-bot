@@ -735,3 +735,27 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             raw = title + "\n«هدف ما ارائه یک بازی هجومی است. " + tail + "»"
             self.assertFalse(packaging._caption_focus(title, raw))
         self.assertFalse(packaging._caption_focus(title, title + "\n#ورزش"))
+
+    def test_full_caption_model_after_verified_header(self):
+        header = "مریم نمونه، مربی شنا:"
+        body = "اگر بودجه امسال تصویب شود، شاید بتوانیم پس از چند سال انتظار و با کمک مجموعه ورزشی شهر، استخر جدید را در مهر افتتاح کنیم."
+        title = "مریم نمونه: اگر بودجه امسال تصویب شود، شاید استخر جدید را در مهر افتتاح کنیم"
+        offer = {"written_title": title, "evidence": [body]}
+        for lead, text in ((header, body), ("مریم نمونه:", "«" + body + "»")):
+            raw = "🎤" + lead + "\n\n💬" + text + "\n\nنظر شما درباره سپیدار چیست؟\n#سپیدار"
+            for held in (False, True):
+                _, _, insert, downloads, calls, _ = self.run_queue(
+                    lead, raw, hold=held, reply=[offer, {"supported": True}], repeat=2)
+                self.assertEqual((downloads, calls), (1, 2))
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"]), (title, raw))
+            for wrong in (title.replace("مریم", "سارا"), title.replace("جدید", "سپیدار")):
+                self.assertIsNone(packaging.check_full_reel_draft(dict(offer, written_title=wrong), raw))
+            bad = dict(offer, written_title="مریم نمونه: استخر جدید را در مهر افتتاح کنیم")
+            self.run_queue(lead, raw, reply=[bad, {"supported": False}])[2].assert_not_called()
+            self.assertEqual(self.run_queue(lead, raw, manual=title)[4], 0)
+        for raw in (header, header + "\nنظر شما چیست؟\n#تیم", "آخرین خبر:\n«" + body + "»",
+                    header + "\n" + body + "\nمربی دیگر: این خبر درست نیست.",
+                    header + "\n" + body + "\nاصلاحیه: اشتباه شد.", "مریم نمونه:\n" + body):
+            self.assertFalse(packaging.full_reel_caption_eligible(raw))

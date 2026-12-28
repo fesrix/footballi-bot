@@ -352,9 +352,13 @@ def author_full_reel_title(caption):
             print(f"[REEL-TITLE-AI] {stage} {provider}: {type(exc).__name__}")
             return None
 
+    payload = {"official_caption": caption}
+    if source_packaging.instagram_caption_headline(caption).endswith((":", "：")):
+        speaker, _ = source_packaging.attributed_reel_body(caption)
+        payload.update(required_title_prefix=speaker + ": ", evidence_source="verbatim body only, exclude poll and tags")
     for provider in providers:
         offer = source_packaging.check_full_reel_draft(
-            call(provider, "draft", REEL_FULL_DRAFT, {"official_caption": caption}), caption)
+            call(provider, "draft", REEL_FULL_DRAFT, payload), caption)
         if not offer:
             print(f"[REEL-TITLE-AI] draft {provider}: no supported headline")
             continue
