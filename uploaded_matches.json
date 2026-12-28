@@ -238216,7 +238216,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607052,
+    "offset": 141607053,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -257123,23 +257123,33 @@
         "notice": "رد شد."
       },
       "instagram:DhgkVvEte62": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "78bdc28c09673f4d698f0ad0924ae6c4",
         "generation": 1,
         "sha256": "09ae8bd79864465f1aa1f95984cc0d2f27f2a004eb8bae7eb708a1ec09cb73b3",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nشرط‌های مهم سردار آزمون برای استقلال؛\nhttps://www.instagram.com/p/DhgkVvEte62/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798496682.0\nشورت | 43 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4444
+        "message_id": 4444,
+        "decided_at": "2026-12-28T22:35:53.091820+00:00",
+        "approval": {
+          "sha256": "09ae8bd79864465f1aa1f95984cc0d2f27f2a004eb8bae7eb708a1ec09cb73b3",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798497349.9147732,
+    "updated_at": 1798497353.0918465,
     "keyboard_codes": [
       "78BDC28C0967",
       "623D59A3B167"
     ],
     "receipts": {
-      "4446": "رد شد."
+      "4447": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
     },
     "link_requests": {},
     "keyboard_waiting": 2,
