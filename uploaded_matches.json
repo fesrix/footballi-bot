@@ -2039,7 +2039,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 842,
+      "attempt_count": 843,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2110,7 +2110,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 717,
+      "attempt_count": 718,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2165,7 +2165,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 466,
+      "attempt_count": 467,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6187,7 +6187,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085453,
+  "max_seen_video_id": 1085455,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -139511,8 +139511,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T02:31:47.294540+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-28T23:31:10.364512+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -139534,24 +139534,6 @@
       "changes": [
         "main"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 405,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 743,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798497365.312641,
@@ -204932,6 +204914,7 @@
   },
   "last_successful_run_slot": 999166,
   "footballi_recent_publications": {
+    "1085455": 1798500669.9892373,
     "1085453": 1798497449.2279093,
     "1085452": 1798497327.4201987,
     "1085451": 1798497123.9391813,
@@ -205030,8 +205013,7 @@
     "1085297": 1798459293.0376952,
     "1085296": 1798459293.0376952,
     "1085290": 1798455697.7214348,
-    "1085289": 1798453911.8456316,
-    "1085286": 1798452111.7858407
+    "1085289": 1798453911.8456316
   },
   "live_fixtures": {
     "fixtures": [
@@ -205043,7 +205025,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T02:31:02.391633+03:30",
+        "fetched_at": "2026-12-29T03:00:52.750552+03:30",
         "parser_version": 1
       },
       {
@@ -205054,16 +205036,43 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T02:31:02.391633+03:30",
+        "fetched_at": "2026-12-29T03:00:52.750552+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T02:31:02.391633+03:30",
+    "fetched_at": "2026-12-29T03:00:52.750552+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085455,
+      "published_at": 1798498944.0,
+      "discovered_at": 1798500670.3642673,
+      "url": "https://footballi.net/video/1085455/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "title": "کارشناسی داوری دیدار پیکان - سپاهان",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | سپاهان,پیکان,کارشناسی داوری,محمدحسین میثاقی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-6f38e7b2-0a60-4644-ae6e-6217eef48589.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/DNmmFqVXCupyzMBWajOHVOa7xvl0duyAhP4MwdEs.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085455/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source_published_at": 1798498944.0,
+      "source_first_seen_at": 1798500669.9892373,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798500670.3644903,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085451,
       "published_at": 1798497037.0,
@@ -257178,6 +257187,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=GGLMuy6XgJQ",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "GGLMuy6XgJQ"
+      },
+      "footballi:1085455": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "44536ed07f17a6b15d1a708d053393ca",
+        "generation": 1,
+        "sha256": "b5c27575a89fb2749ef06ece57c0c398d93a4e06a13ce24b0e5db35fa40df6ae",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nکارشناسی داوری دیدار پیکان - سپاهان\nhttps://footballi.net/video/1085455/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%BE%DB%8C%DA%A9%D8%A7%D9%86-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798498944.0\nویدیوی اصلی | 279 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798497353.0918465,
