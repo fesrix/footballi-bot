@@ -2193,12 +2193,28 @@
       "discovery_timestamp": 1798467536.850396,
       "attempt_count": 2,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798467635.2212656,
       "ai_score": 6,
       "category": "VIDEO",
-      "learning_factor": 1
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 426.693,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-28T14:16:49+00:00",
+        "duration_seconds": 426.693,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -137968,7 +137984,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T14:31:19.923480+00:00",
+    "finished_at": "2026-12-28T18:02:17.699632+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -137992,6 +138008,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 388,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 715,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 10,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -252858,7 +252892,7 @@
         "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085334": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "8144e8416554e52eb99f20aaa9387427",
         "generation": 1,
@@ -252874,7 +252908,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1085336": {
         "status": "waiting",
@@ -252883,12 +252919,13 @@
         "generation": 1,
         "sha256": "3c552cf74ff5857c461b523feeff3c77372ca8d7158d54acb26bdc0cd2cfbfb9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nآموزش حرکت تکنیکی در بازی FC27\nhttps://footballi.net/video/1085336/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AD%D8%B1%DA%A9%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798468199.0\nشورت | 17 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآموزش حرکت تکنیکی در بازی FC27\nhttps://footballi.net/video/1085336/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AD%D8%B1%DA%A9%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-FC27\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798468199.0\nشورت | 17 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4274
       }
     },
     "updated_at": 1798468245.825636,
     "keyboard_codes": [
-      "8144E8416554"
+      "E5267508ED5D"
     ],
     "receipts": {},
     "link_requests": {},
