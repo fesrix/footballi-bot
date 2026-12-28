@@ -236215,7 +236215,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607023,
+    "offset": 141607024,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -254735,14 +254735,21 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhgKrvyNIWB/\n/title 2E7CC56A5EA4 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4341
+        "instagram_editorial_title": {
+          "title": "فراز کمالوند: هدف خیبر بازی هجومی مقابل استقلال است",
+          "sha256": "106601b283e25d9a448d5990c7d528c81a6788cfc7db99d7aba393faeceecf80",
+          "button_id": "2e7cc56a5ea4bfa89e3cf66cb744ccf1"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       }
     },
-    "updated_at": 1798483743.0682333,
+    "updated_at": 1798484329.018801,
     "keyboard_codes": [],
-    "receipts": {},
+    "receipts": {
+      "4343": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 0
   },
