@@ -238114,7 +238114,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607050,
+    "offset": 141607051,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -256997,9 +256997,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhgjiUIteR9/\n/title 13AA414E9C15 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4439
+        "instagram_editorial_title": {
+          "title": "علی علیپور: قول می‌دهم پرسپولیس قهرمان شود",
+          "sha256": "2f895c5b5b92ea821cc72495da86f7e851e96cc0363fd4bec57f38a7608c63a0",
+          "button_id": "13aa414e9c153bdc6e5f9640ea796c7d"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "footballi:1085448": {
         "status": "waiting",
@@ -257012,11 +257017,13 @@
         "message_id": 4440
       }
     },
-    "updated_at": 1798496492.0327327,
+    "updated_at": 1798497090.6136107,
     "keyboard_codes": [
       "623D59A3B167"
     ],
-    "receipts": {},
+    "receipts": {
+      "4442": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
