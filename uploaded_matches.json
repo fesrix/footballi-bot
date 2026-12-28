@@ -201956,20 +201956,36 @@
         "reviewed_at": 1798455824,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzjDTCMkE1UwhKD-OR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "7a52d4b8452c16d2ecdff4768a6c0e4de4c0f22cbf7987d15b8641a2e465b64a",
+        "reviewed_at": 1798459677,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwkg0KNUPt4XlNA3M14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "76626d4dd9ad272a7b47e235c182e0fbdbec1ad80319908d73a873c403058be9",
+        "reviewed_at": 1798459677,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 64,
+      "read": 74,
       "write": 50,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -201981,14 +201997,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 64,
+      "read_units": 74,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcVNURk9ha2w0VDFSRmVFMXFVWE5OVkdNMVQwUkplVTFxVlRKTmFrVTFUVlJGZVU1RGQybFdWMlExVmtSa01XSlVRakZTU0VrMFpWZEdlRTF1YjNsbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZVNHpWblJOU0ZaRlkycG9OVmxZUlhsbGFrbzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1NlozaE5ha2swVDFSUk5FNUVRWE5OVkdNMVQwUkZNMDlFUlhsTmFtYzFUa1JuTUUxRGQybFdWMlF6WkRCc1ZGZ3dVWGRQU0VKS1QwWkdkMU5WT1ZSa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOa00xTldUbVpTUkVFMFkwVnJORlZZUWtwVU1VNHdUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -202221,11 +202237,11 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-28": {
-            "conversation.model_reply": 6,
+            "conversation.model_reply": 7,
             "conversation.ready": 2,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 2,
-            "conversation.model_banter_keep": 9,
+            "conversation.model_banter_keep": 10,
             "nested.model_banter_keep": 2,
             "conversation.model_delete": 3,
             "conversation.moderation_unconfirmed": 2,
@@ -202234,14 +202250,15 @@
             "other.removed": 1,
             "result.model_criticism_keep": 1,
             "conversation.draft_anchor_mismatch": 3,
-            "conversation.insufficient_reply_quality": 3,
-            "conversation.model_criticism_keep": 1
+            "conversation.insufficient_reply_quality": 4,
+            "conversation.model_criticism_keep": 1,
+            "conversation.draft_club_only": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999143,
+  "last_successful_run_slot": 999144,
   "footballi_recent_publications": {
     "1085300": 1798459293.0376952,
     "1085299": 1798459293.0376952,
