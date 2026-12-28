@@ -138739,7 +138739,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T18:46:31.530586+00:00",
+    "finished_at": "2026-12-28T22:16:44.716292+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -138763,6 +138763,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 392,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 729,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 24,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798479695.450501,
@@ -203291,20 +203309,28 @@
         "reviewed_at": 1798482738,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxIlvE8K05zYXDEXqB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "511fca51a8ef04364ec9404aab3de058d4b7d044a1b83633c188ad44a0590d97",
+        "reviewed_at": 1798483623,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 235,
+      "read": 245,
       "write": 250,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -203316,14 +203342,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 235,
+      "read_units": 245,
       "write_units": 250,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcVRUUlBWR00wVG5wRmQwNTZTWE5OVkdNMVQwUkplVTE2WnpWT2VtY3pUVlJCTTAxcGQybFdWMlEwVm1zeFUySnRlSFpVU0hCM1dWUmFTVlF3ZEhoaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1YxUldTblZpUnpsTlpXNUNhRTVyYUZCVE0wWnpUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU5RVJYaE5la0V4VGxSSk1rNTZaM05OVkdNMVQwUkZORTFVUlhwTlJGVXhUV3BaTTA5RGQybFdWMlF6Wkd0YWRVNXJNSFJOTUZveFpHeGthbFl5U2taaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa01sSnROREpVVXpCNlVtNVdNbFl5VGxoWmExWnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -203556,7 +203582,7 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-28": {
-            "conversation.model_reply": 13,
+            "conversation.model_reply": 14,
             "conversation.ready": 4,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 4,
@@ -203568,8 +203594,8 @@
             "conversation.model_no_reply_needed": 8,
             "other.removed": 3,
             "result.model_criticism_keep": 1,
-            "conversation.draft_anchor_mismatch": 5,
-            "conversation.insufficient_reply_quality": 8,
+            "conversation.draft_anchor_mismatch": 6,
+            "conversation.insufficient_reply_quality": 9,
             "conversation.model_criticism_keep": 6,
             "conversation.draft_club_only": 2,
             "conversation.draft_fact": 1,
@@ -254685,14 +254711,17 @@
         "generation": 1,
         "sha256": "106601b283e25d9a448d5990c7d528c81a6788cfc7db99d7aba393faeceecf80",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nفراز کمالوند، سرمربی خیبر خرم‌آباد\nhttps://www.instagram.com/p/DhgKrvyNIWB/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798483329.0\nشورت | 70 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nفراز کمالوند، سرمربی خیبر خرم‌آباد\nhttps://www.instagram.com/p/DhgKrvyNIWB/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798483329.0\nشورت | 70 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4337
       }
     },
     "updated_at": 1798479639.9789238,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "2E7CC56A5EA4"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -257011,7 +257040,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 32
+      "classified_attempts": 51
     },
     "weekly": {
       "since": "2026-12-28",
@@ -257021,9 +257050,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-28",
-      "status": "ai_unavailable",
-      "scanned": 724,
-      "unclassified": 19,
+      "status": "deferred (YouTube HTTP 404)",
+      "scanned": 725,
+      "unclassified": 4,
       "ambiguous": 128,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -257051,9 +257080,9 @@
         },
         {
           "title": "مصاحبه‌های فوتبال ایران | Shorts",
-          "videos": 5,
-          "required": 0,
-          "reason": "needs_more_evidence",
+          "videos": 6,
+          "required": 6,
+          "reason": "recent_demand",
           "demand_signals": 2,
           "examples": [
             "5A8yyByGDhc",
@@ -257141,7 +257170,7 @@
         {
           "id": "PLSBYmn6QjpY0",
           "title": "باشگاه پرسپولیس",
-          "related": 62
+          "related": 63
         },
         {
           "id": "PLTXsLYfXedMU",
@@ -257181,7 +257210,7 @@
         {
           "id": "PLc1DV-r4ubgE",
           "title": "باشگاه استقلال",
-          "related": 77
+          "related": 79
         },
         {
           "id": "PLc20gneNt7W0",
@@ -257194,9 +257223,6 @@
           "related": 8
         }
       ],
-      "queued": 4,
-      "verified_missing": 0,
-      "missing_examples": [],
       "added_today": 0,
       "archive_added_today": 0,
       "new_added_today": 0,
@@ -265877,109 +265903,207 @@
         "title": "حمید عزیزی: این اختلاف نظرها شیرینی مجمع است",
         "published_at": "2026-12-28T17:32:11Z",
         "generation": 4,
-        "signature": "fb86021327cdd8cba2a098dc58b07bbb02416b07bc4971bbad57b4427253757a"
+        "signature": "fb86021327cdd8cba2a098dc58b07bbb02416b07bc4971bbad57b4427253757a",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "s6Ojul8WgT0": {
         "title": "واکنش هاشمی طبا به حواشی بین دبیر و علی نژاد",
         "published_at": "2026-12-28T17:03:30Z",
         "generation": 4,
-        "signature": "316b3735223538c4b9020a8e8301d28767c14c1d101e4bc86854cf577c7768cf"
+        "signature": "316b3735223538c4b9020a8e8301d28767c14c1d101e4bc86854cf577c7768cf",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "7DGC_wDFGZw": {
         "title": "علی قارداشی: اقدامات مثبت علیرضا دبیر بر هیچ کسی پوشیده نیست",
         "published_at": "2026-12-28T17:03:20Z",
         "generation": 4,
-        "signature": "8f73e60977b01218349d70651ba3567ce33dd2dfd7eee721f0add0d40b3ef019"
+        "signature": "8f73e60977b01218349d70651ba3567ce33dd2dfd7eee721f0add0d40b3ef019",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "n-BKybajKnw": {
         "title": "صحبتهای مناف هاشمی نایب رییس کمیته ملی المپیک در حاشیه انتخابات امروز",
         "published_at": "2026-12-28T17:03:04Z",
         "generation": 4,
-        "signature": "ff34aa39003e6c30cef9889e6a13cb4fae8ced67b24db4c9edad56bdb13f1f5e"
+        "signature": "ff34aa39003e6c30cef9889e6a13cb4fae8ced67b24db4c9edad56bdb13f1f5e",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "AmnseWlcGJg": {
         "title": "آیا سربازی مانع استقلالی شدن سردار آزمون می‌شود؟!",
         "published_at": "2026-12-28T16:46:30Z",
         "generation": 4,
-        "signature": "1e019a2d01a801ced65348050bfe4a7e76d6794d4822c5dc96cabcf57bdcb514"
+        "signature": "1e019a2d01a801ced65348050bfe4a7e76d6794d4822c5dc96cabcf57bdcb514",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       },
       "CXNrWoEqcrE": {
         "title": "نشست خبری صادقی سرمربی سایپا پس از برد مقابل فرد البرز",
         "published_at": "2026-12-28T16:16:01Z",
         "generation": 4,
-        "signature": "7d65711393597601a4059c2cb1de8f5b16a2e98608dea3d025033c63fe03514f"
+        "signature": "7d65711393597601a4059c2cb1de8f5b16a2e98608dea3d025033c63fe03514f",
+        "checked_day": "2026-12-28",
+        "invalid_attempts": 1
       },
       "HF_X_XWkdeU": {
         "title": "صحبتهای علیرضا پاکدل عضو هیات اجرایی کمیته ملی المپیک",
         "published_at": "2026-12-28T16:15:35Z",
         "generation": 4,
-        "signature": "9627c474ad391102ec8b9d70a16d865d50c2c1d7b44b336ae916f63689746b06"
+        "signature": "9627c474ad391102ec8b9d70a16d865d50c2c1d7b44b336ae916f63689746b06",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "UXFvxfk5j6c": {
         "title": "تقوی رئیس فدراسیون والیبال: ۲ سال سخت پیش رویمان است",
         "published_at": "2026-12-28T16:15:23Z",
         "generation": 4,
-        "signature": "779ae70ca61c744d3ad9d45d0fedf41339a0f9a03b17b52748a899143c2905b1"
+        "signature": "779ae70ca61c744d3ad9d45d0fedf41339a0f9a03b17b52748a899143c2905b1",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "PP9UK6O3ZBo": {
         "title": "صحبتهای انوشیروانی رییس فدراسیون وزنه برداری در حاشیه انتخابات کمیته ملی المپیک",
         "published_at": "2026-12-28T16:13:52Z",
         "generation": 4,
-        "signature": "070ba01ab3497424e1247f66be301073406a913bd8384614740b24f42f921c4e"
+        "signature": "070ba01ab3497424e1247f66be301073406a913bd8384614740b24f42f921c4e",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "IIHbfT2-s6c": {
         "title": "نشست خبری فراز کمالوند سرمربی خیبر قبل از بازی با استقلال",
         "published_at": "2026-12-28T16:13:44Z",
         "generation": 4,
-        "signature": "5361a67fd3b44c17f8090337d3a347cdadbea50b7876fe4c0c1870f00593c597"
+        "signature": "5361a67fd3b44c17f8090337d3a347cdadbea50b7876fe4c0c1870f00593c597",
+        "checked_day": "2026-12-28",
+        "invalid_attempts": 1
       },
       "puA71Gi_vvY": {
         "title": "خسروی وفا رئیس کمیته ملی المپیک: دبیر سوال هایی داشت که باید جواب داده می شد",
         "published_at": "2026-12-28T16:12:52Z",
         "generation": 4,
-        "signature": "f5661dd7b638baf84a52f2cfb2ab8fb94f71271d299526d95c5fe86b5ecbe58b"
+        "signature": "f5661dd7b638baf84a52f2cfb2ab8fb94f71271d299526d95c5fe86b5ecbe58b",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "BAAsh_Th6Q8": {
         "title": "گفتگوی اختصاصی با ناهید کیانی در حاشیه انتخابات کمیته ملی المپیک",
         "published_at": "2026-12-28T16:11:57Z",
         "generation": 4,
-        "signature": "cd1d582c03612e5d8f4d5bea44258284dfb6712ff7b17fa73623303345e5dbf1"
+        "signature": "cd1d582c03612e5d8f4d5bea44258284dfb6712ff7b17fa73623303345e5dbf1",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "yUdMgiRQp94": {
         "title": "صحبتهای نیک نژاد سرمربی اسمان گلستان پس از شکست مقابل مس رفسنجان",
         "published_at": "2026-12-28T15:06:58Z",
         "generation": 4,
-        "signature": "3796097f0aff5d3da9d4688ef5f4e240116d1bc526741acb2b0377935e07d4e7"
+        "signature": "3796097f0aff5d3da9d4688ef5f4e240116d1bc526741acb2b0377935e07d4e7",
+        "checked_day": "2026-12-28",
+        "invalid_attempts": 1
       },
       "hAfUixkQ27k": {
         "title": "نشست خبری سرمربی فرد البرز بعد از بازی با سایپا",
         "published_at": "2026-12-28T14:33:13Z",
         "generation": 4,
-        "signature": "e87cc0c19ecdaab05be22cd6e20126dd4c6abf5d891f8a7ad9296aa8c01d0432"
+        "signature": "e87cc0c19ecdaab05be22cd6e20126dd4c6abf5d891f8a7ad9296aa8c01d0432",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "RsPjwrca6qU": {
         "title": "حواشی بازی مس رفسنجان و آسمان گلستان در مرحله سوم جام حذفی",
         "published_at": "2026-12-28T13:50:48Z",
         "generation": 4,
-        "signature": "58b9d7a3a74447801de982d8c1bc14528ae1fd6e619edf3fb74fed088ccf235f"
+        "signature": "58b9d7a3a74447801de982d8c1bc14528ae1fd6e619edf3fb74fed088ccf235f",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "MCbd39b0gGM": {
         "title": "حواشی بازی فرد البرز و سایپا در جام حذفی مرحله سوم",
         "published_at": "2026-12-28T13:44:57Z",
         "generation": 4,
-        "signature": "7701e5247141a5ed125bbd5febbc0493020828ddd8c279a667d22a416cb6ea4f"
+        "signature": "7701e5247141a5ed125bbd5febbc0493020828ddd8c279a667d22a416cb6ea4f",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       },
       "XwzxUIfyeIo": {
         "title": "حمید درخشان: طارمی و نوراللهی به پرسپولیس نمی‌آیند! | پُشتِ خَط",
         "published_at": "2026-12-28T13:41:58Z",
         "generation": 4,
-        "signature": "df29edd1e5c97fe1b0b46e9535d578cf18ddd221e41c028d9e866927f542c3dc"
+        "signature": "df29edd1e5c97fe1b0b46e9535d578cf18ddd221e41c028d9e866927f542c3dc",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [
+            "پرسپولیس"
+          ],
+          "topic": "interview"
+        }
       },
       "qasyxlVKntI": {
         "title": "لحظه شمارش آرای هیات اجرایی در انتخابات کمیته ملی المپیک",
         "published_at": "2026-12-28T13:37:20Z",
         "generation": 4,
-        "signature": "cc92db71ca1e22ab32ff1ca70313414b1296819a4aac3e007f3850e6e8dec671"
+        "signature": "cc92db71ca1e22ab32ff1ca70313414b1296819a4aac3e007f3850e6e8dec671",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "qviu_rWOOIE": {
+        "title": "حضور هواداران خیبر مقابل هتل در حمایت از شاگردان کمالوند پیش از بازی با استقلال",
+        "published_at": "2026-12-28T17:41:49Z",
+        "generation": 4,
+        "signature": "3c82c297666bb7e23c8d9c614853e1079b2b73a5291e0f05bbcbd6e9c543319d",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [
+            "استقلال"
+          ],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -266577,7 +266701,7 @@
         "jQ3JYsAmqd8": true
       }
     },
-    "creation_week": "2026-12-21",
+    "creation_week": "2026-12-28",
     "created": {
       "PLWDpa-dX3tDo": {
         "title": "باشگاه آلومینیوم اراک",
@@ -266615,6 +266739,16 @@
         ],
         "first_public_day": "2026-12-23"
       }
+    },
+    "pending": {
+      "group": [
+        "",
+        "interview",
+        "short"
+      ],
+      "minimum": 6,
+      "last_attempt": "2026-12-28",
+      "id": "PLEWmUTE9qgTY"
     }
   },
   "instagram_cover_pending": {},
@@ -266641,7 +266775,7 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798479194.2109463,
+      "attempt_at": 1798483625.2220228,
       "complete": false
     }
   }
