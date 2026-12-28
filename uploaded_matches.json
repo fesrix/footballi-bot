@@ -1973,7 +1973,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 787,
+      "attempt_count": 788,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2044,7 +2044,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 662,
+      "attempt_count": 663,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2099,7 +2099,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 411,
+      "attempt_count": 412,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3206,7 +3206,7 @@
     "count": 5
   },
   "last_upload_timestamp": 1798434098.084976,
-  "last_apify_check": 1798435908.7378304,
+  "last_apify_check": 1798450338.0174901,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -134806,8 +134806,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T12:32:00.571661+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-28T13:02:24.442769+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -134832,11 +134832,11 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 380,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 381,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 708,
         "missing_audio": 7
       }
@@ -199119,20 +199119,28 @@
         "reviewed_at": 1798447688,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxcT8bP47dh0JVqgrd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "32ca3e86a0101ad6f546a6f13d8f326ad9d08b6fed6a1b2eababaac43713663c",
+        "reviewed_at": 1798450353,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 23,
+      "read": 31,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -199144,14 +199152,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 23,
+      "read_units": 31,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZDA1NlkzZE5SRWwzVFhwak5FMXFSWE5OVkdNMVRtcEJNMDU2UVhkTmFrRjZUbnBuZVUxVGQybFdWMlEyVmtaS1UwNXRhR2hrYldoSldsUkNlbHB1YnpWYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZWVnNTVEpoUjBZeVlVVm9iRTFJVG0xbGFteHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -199397,13 +199405,14 @@
             "other.removed": 1,
             "result.model_criticism_keep": 1,
             "conversation.draft_anchor_mismatch": 2,
-            "conversation.insufficient_reply_quality": 2
+            "conversation.insufficient_reply_quality": 2,
+            "conversation.model_criticism_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999138,
+  "last_successful_run_slot": 999139,
   "footballi_recent_publications": {
     "1085278": 1798448486.5303726,
     "1085266": 1798446711.3724601,
@@ -199508,7 +199517,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T12:31:04.085940+03:30",
+    "fetched_at": "2026-12-28T13:01:30.570293+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -199539,7 +199548,7 @@
       "discovery_timestamp": 1798448486.8928318,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing",
+      "originals_decision": "telegram_rejected",
       "slow_review_transfer": true,
       "long_review_attempt_at": 1798448523.5918608
     },
@@ -248930,20 +248939,14 @@
         "card": "پیشنهاد انتشار\nدرگیری و خشونت؛ جنجالی‌ترین لحظات فصل ۲۰۲۶/۲۷\nhttps://footballi.net/video/1085278/%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D9%88-%D8%AE%D8%B4%D9%88%D9%86%D8%AA-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C-%D8%AA%D8%B1%DB%8C%D9%86-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%81%D8%B5%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6-%DB%B2%DB%B7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798448400.0\nویدیوی اصلی | 584 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4198,
         "decided_at": "2026-12-28T09:31:24.280543+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798450284.2805743,
-    "keyboard_codes": [
-      "9719216A5924"
-    ],
-    "receipts": {
-      "4200": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
