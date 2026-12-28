@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-26 → 2026-12-24
 - Tracked videos: 752
 - Queue size: 3
-- Uploads today: 4
+- Uploads today: 5
 
 ## This run at a glance
 
@@ -15,10 +15,10 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
+- Published 1 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 704 videos: The file did not pass the video quality or format checks.
 - Telegram review, 374 videos: Declined during Telegram review.
@@ -43,6 +43,12 @@
 ## Uploads today
 - Regular long videos: 3; Shorts: 0; priority uploads: 1.
 
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open LyXyokYPvws in Studio](https://studio.youtube.com/video/LyXyokYPvws/editor)
+
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
@@ -53,10 +59,11 @@
 - Candidates with an Analytics adjustment: 0
 - main: 275 mature samples, preferred Tehran times: 10:00, 16:00
 - short: 205 mature samples, preferred Tehran times: 12:00, 19:00
+- Published at 08:31 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-28
-- Public uploads indexed: 702 | Awaiting classification: 2 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-28
+- Public uploads indexed: 703 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
