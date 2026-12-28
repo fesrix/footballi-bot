@@ -2017,7 +2017,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 816,
+      "attempt_count": 817,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2088,7 +2088,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 691,
+      "attempt_count": 692,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2143,7 +2143,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 440,
+      "attempt_count": 441,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2212,15 +2212,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798483566.0519083,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 69.567,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-28T18:42:09+00:00",
+        "duration_seconds": 69.567,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -138795,7 +138808,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T22:19:51.015482+03:30",
+    "finished_at": "2026-12-28T18:59:30.309862+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -138819,24 +138832,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 392,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 729,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 24,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 2,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798479695.450501,
@@ -203777,7 +203772,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T22:19:09.782250+03:30",
+    "fetched_at": "2026-12-28T22:28:54.716075+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -254719,7 +254714,7 @@
         "video_id": "qviu_rWOOIE"
       },
       "instagram:DhgKrvyNIWB": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2e7cc56a5ea4bfa89e3cf66cb744ccf1",
         "generation": 1,
@@ -254735,21 +254730,20 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "فراز کمالوند: هدف خیبر بازی هجومی مقابل استقلال است",
           "sha256": "106601b283e25d9a448d5990c7d528c81a6788cfc7db99d7aba393faeceecf80",
           "button_id": "2e7cc56a5ea4bfa89e3cf66cb744ccf1"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       }
     },
     "updated_at": 1798484329.018801,
     "keyboard_codes": [],
-    "receipts": {
-      "4343": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
