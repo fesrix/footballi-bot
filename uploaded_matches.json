@@ -237933,7 +237933,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607043,
+    "offset": 141607047,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -256690,9 +256690,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhgdNn6t_TL/\n/title C030A0CF2C2A عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4414
+        "instagram_editorial_title": {
+          "title": "روایت منیر الحدادی از رفتارهای جالب جنپو و نازون در استقلال",
+          "sha256": "2873697c9aae1bbb4faf8ecbaac6e9d72f410a0b16c54571fbd4c7c0acbfd5f3",
+          "button_id": "c030a0cf2c2ae0bf0ae1f300925e49fb"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "instagram:Dhgdjk8tSAJ": {
         "status": "published",
@@ -256737,34 +256742,46 @@
         "video_id": "cAAB8_bwaFY"
       },
       "footballi:1085441": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "9e03fb993b624ccaddfe135700d7b97a",
         "generation": 1,
         "sha256": "03b5dd9c902f3af8737f3deb8bc43f0cb8929a6fc60f92220d5fe4ba8938da13",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nعلی علیپور: یاسر آسانی فوق العاده است؛ دنیل گرا خیلی تلاش می‌کند\nhttps://footballi.net/video/1085441/%D8%B9%D9%84%DB%8C-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%DB%8C%D8%A7%D8%B3%D8%B1-%D8%A2%D8%B3%D8%A7%D9%86%DB%8C-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA-%D8%AF%D9%86%DB%8C%D9%84-%DA%AF%D8%B1%D8%A7-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AA%D9%84%D8%A7%D8%B4-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798495167.0\nویدیوی اصلی | 168 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4416
+        "message_id": 4416,
+        "decided_at": "2026-12-28T22:03:48.626995+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1085440": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "dd913e877116f1646c7f417d7d933c28",
         "generation": 1,
         "sha256": "0b5510167b279bc31a242ff316c3dae9f1e1326250a1117e81cd1e757cbef610",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nعلی علیپور: بعد از تمرین مسافرکشی می‌کردم\nhttps://footballi.net/video/1085440/%D8%B9%D9%84%DB%8C-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D9%85%D8%B3%D8%A7%D9%81%D8%B1%DA%A9%D8%B4%DB%8C-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798494854.0\nویدیوی اصلی | 194 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4417
+        "message_id": 4417,
+        "decided_at": "2026-12-28T22:03:48.626847+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798494458.557985,
+    "updated_at": 1798495428.6280243,
     "keyboard_codes": [
       "DD913E877116",
       "9E03FB993B62"
     ],
-    "receipts": {},
+    "receipts": {
+      "4419": "رد شد.",
+      "4420": "رد شد.",
+      "4421": "تصمیم این پیشنهاد قبلاً ثبت شده است. رد شد.",
+      "4422": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 2,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
