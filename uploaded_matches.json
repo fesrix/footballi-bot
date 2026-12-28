@@ -2021,7 +2021,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 827,
+      "attempt_count": 828,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2092,7 +2092,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 702,
+      "attempt_count": 703,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2147,7 +2147,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 451,
+      "attempt_count": 452,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2211,15 +2211,28 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798489693.388819,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 74.5,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-28T20:11:03+00:00",
+        "duration_seconds": 74.5,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 0,
@@ -2265,7 +2278,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798489693.3893838,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6227,7 +6240,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085420,
+  "max_seen_video_id": 1085422,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -139197,7 +139210,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T00:06:52.476776+03:30",
+    "finished_at": "2026-12-28T20:43:45.084110+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -139220,24 +139233,6 @@
       "changes": [
         "main"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 397,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 735,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 5,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798488914.636695,
@@ -204251,6 +204246,7 @@
   },
   "last_successful_run_slot": 999161,
   "footballi_recent_publications": {
+    "1085422": 1798490624.440228,
     "1085420": 1798490165.4360213,
     "1085419": 1798489720.4541066,
     "1085418": 1798489720.4541066,
@@ -204349,8 +204345,7 @@
     "1085223": 1798403486.7533169,
     "1085221": 1798403486.7533169,
     "1085211": 1798399890.9235277,
-    "1085208": 1798399890.9235277,
-    "1085203": 1798398104.7184718
+    "1085208": 1798399890.9235277
   },
   "live_fixtures": {
     "fixtures": [
@@ -204362,7 +204357,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T00:05:45.709264+03:30",
+        "fetched_at": "2026-12-29T00:13:13.815088+03:30",
         "parser_version": 1
       },
       {
@@ -204373,16 +204368,43 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T00:05:45.709264+03:30",
+        "fetched_at": "2026-12-29T00:13:13.815088+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T00:05:45.709264+03:30",
+    "fetched_at": "2026-12-29T00:13:13.815088+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085422,
+      "published_at": 1798490617.0,
+      "discovered_at": 1798490625.0838997,
+      "url": "https://footballi.net/video/1085422/واکنش-علی-علیپور-به-حواشی-پیش-آمده-بین-خودش-و-هواداران-پرسپولیس",
+      "title": "واکنش علی علیپور به حواشی پیش آمده بین خودش و هواداران پرسپولیس",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | پرسپولیس,علی علیپور,حواشی,محمدحسین میثاقی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-f30ced35-2953-4ec4-a385-3a069732e6b7.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ZlH420QFenzILFWFuGHDmQ8UsidvQW2KWXXlThZ9.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085422/واکنش-علی-علیپور-به-حواشی-پیش-آمده-بین-خودش-و-هواداران-پرسپولیس",
+      "source_published_at": 1798490617.0,
+      "source_first_seen_at": 1798490624.440228,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798490625.084084,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085420,
       "published_at": 1798490031.0,
@@ -204408,7 +204430,7 @@
       "discovery_timestamp": 1798490166.1470094,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085419,
@@ -255783,7 +255805,7 @@
         "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "instagram:DhgUPW8NK3q": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "94b02f3c4bdaa512b8cec1efafa14053",
         "generation": 1,
@@ -255799,14 +255821,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "اگر توپ دوم وارد محوطه جریمه شود، تصمیم داور چیست؟",
           "sha256": "dbca7fc5d8ebb82ffc21b25b619808935007e7196c56392f6007bc865313d9e9",
           "button_id": "94b02f3c4bdaa512b8cec1efafa14053"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "footballi:1085417": {
         "status": "rejected",
@@ -255838,11 +255861,7 @@
     "keyboard_codes": [
       "0AF38913CF90"
     ],
-    "receipts": {
-      "4382": "رد شد.",
-      "4383": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "4384": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
