@@ -234485,7 +234485,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606999,
+    "offset": 141607000,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -252553,14 +252553,24 @@
         "result": "رد شد."
       },
       "instagram:DhfcbrHsp7S": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "63f19632d46238eb08505788f379fac6",
         "generation": 1,
         "sha256": "f63e76e4e9d548106404225e46d67840cb41bd3c8e8936704164659d5b1ff730",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nموضوع ویدیو: مهدی طارمی و پرسپولیس\nhttps://www.instagram.com/p/DhfcbrHsp7S/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798459025.0\nشورت | 53 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4247
+        "message_id": 4247,
+        "decided_at": "2026-12-28T13:41:31.700278+00:00",
+        "approval": {
+          "sha256": "f63e76e4e9d548106404225e46d67840cb41bd3c8e8936704164659d5b1ff730",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085322": {
         "status": "waiting",
@@ -252573,13 +252583,16 @@
         "message_id": 4250
       }
     },
-    "updated_at": 1798464851.4197826,
+    "updated_at": 1798465291.7003117,
     "keyboard_codes": [
+      "6724A1DB89E8",
       "63F19632D462"
     ],
-    "receipts": {},
+    "receipts": {
+      "4249": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
