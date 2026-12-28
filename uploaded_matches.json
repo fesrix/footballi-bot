@@ -2031,7 +2031,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 834,
+      "attempt_count": 835,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2102,7 +2102,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 709,
+      "attempt_count": 710,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2157,7 +2157,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 458,
+      "attempt_count": 459,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2225,16 +2225,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798494285.632151,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 72.7,
       "full_reel_attempt_key": "0f5cf5feaf27270cc64a2a43c0d4080a8d46282a334988010ebab1e5381ebfe2",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-28T21:22:54+00:00",
+        "duration_seconds": 72.7,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -3349,7 +3362,7 @@
     "count": 5
   },
   "last_upload_timestamp": 1798479103.893334,
-  "last_apify_check": 1798494285.632981,
+  "last_apify_check": 1798495456.9642813,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -139386,8 +139399,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T01:32:24.543536+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-28T22:04:50.540241+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -139409,24 +139422,6 @@
       "changes": [
         "main"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 401,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 741,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 0,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798494518.495043,
@@ -204835,7 +204830,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T01:31:07.930791+03:30",
+        "fetched_at": "2026-12-29T01:34:18.785594+03:30",
         "parser_version": 1
       },
       {
@@ -204846,11 +204841,11 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T01:31:07.930791+03:30",
+        "fetched_at": "2026-12-29T01:34:18.785594+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T01:31:07.930791+03:30",
+    "fetched_at": "2026-12-29T01:34:18.785594+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -204881,7 +204876,7 @@
       "discovery_timestamp": 1798495291.0132225,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085440,
@@ -204908,7 +204903,7 @@
       "discovery_timestamp": 1798495291.2323525,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085438,
@@ -256674,7 +256669,7 @@
         "result": "رد شد."
       },
       "instagram:DhgdNn6t_TL": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "c030a0cf2c2ae0bf0ae1f300925e49fb",
         "generation": 1,
@@ -256690,14 +256685,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "روایت منیر الحدادی از رفتارهای جالب جنپو و نازون در استقلال",
           "sha256": "2873697c9aae1bbb4faf8ecbaac6e9d72f410a0b16c54571fbd4c7c0acbfd5f3",
           "button_id": "c030a0cf2c2ae0bf0ae1f300925e49fb"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "instagram:Dhgdjk8tSAJ": {
         "status": "published",
@@ -256773,12 +256769,7 @@
       "DD913E877116",
       "9E03FB993B62"
     ],
-    "receipts": {
-      "4419": "رد شد.",
-      "4420": "رد شد.",
-      "4421": "تصمیم این پیشنهاد قبلاً ثبت شده است. رد شد.",
-      "4422": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
