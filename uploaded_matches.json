@@ -236201,7 +236201,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607022,
+    "offset": 141607023,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -254705,23 +254705,36 @@
         "video_id": "qviu_rWOOIE"
       },
       "instagram:DhgKrvyNIWB": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "2e7cc56a5ea4bfa89e3cf66cb744ccf1",
         "generation": 1,
         "sha256": "106601b283e25d9a448d5990c7d528c81a6788cfc7db99d7aba393faeceecf80",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nفراز کمالوند، سرمربی خیبر خرم‌آباد\nhttps://www.instagram.com/p/DhgKrvyNIWB/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798483329.0\nشورت | 70 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4337
+        "message_id": 4337,
+        "decided_at": "2026-12-28T18:49:03.068197+00:00",
+        "approval": {
+          "sha256": "106601b283e25d9a448d5990c7d528c81a6788cfc7db99d7aba393faeceecf80",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798479639.9789238,
+    "updated_at": 1798483743.0682333,
     "keyboard_codes": [
       "2E7CC56A5EA4"
     ],
-    "receipts": {},
+    "receipts": {
+      "4339": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
