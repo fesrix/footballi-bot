@@ -138176,7 +138176,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T16:01:35.711577+00:00",
+    "finished_at": "2026-12-28T19:33:07.701365+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -138200,6 +138200,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 388,
+        "editorial_approval_missing": 14,
+        "quality_or_format_rejected": 719,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 12,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -202618,15 +202636,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 162,
+      "read": 170,
       "write": 100,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -202638,14 +202656,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 162,
+      "read_units": 170,
       "write_units": 100,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5VVl6Rk9la2t3VGxSTk1VMXFhM05OVkdNMVRtcGpOVTU2VlROTmFsRXhUWHBWZVU5VGQybFdWMlEwWkRGQ1QxbFZOV3BOYXpGVVYwaE9iMWd6UWtaVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb00xVkZOV2hVYlUxNVZGWk9XV015YUdaalJWWlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWsxNlJUQk9lbGw2VDFSSk1FMTZUWE5OVkdNMVRtcFplazFVVVROT2FrMDFUV3BSZWsxNWQybFdWMlF6VDFoUk0yUnFVbXBqTVdNd1RsaENTRTV0VmpCWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak5XUkVaREpPUjA1NlZucFJNV05GWXpKYVdGSmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -202899,7 +202917,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999151,
+  "last_successful_run_slot": 999152,
   "footballi_recent_publications": {
     "1085356": 1798473691.350588,
     "1085354": 1798473691.350588,
@@ -203089,7 +203107,9 @@
       "discovery_timestamp": 1798473695.0982451,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1085350,
@@ -253506,11 +253526,15 @@
         "generation": 1,
         "sha256": "31cd8f0b037b1fdda43a955767bc2925b362d44338f27e88217fc4543171b9cb",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nخسروی وفا رئیس کمیته ملی المپیک: دبیر سوال هایی داشت که باید جواب داده می شد\nhttps://footballi.net/video/1085353/%D8%AE%D8%B3%D8%B1%D9%88%DB%8C-%D9%88%D9%81%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%B3%D9%88%D8%A7%D9%84-%D9%87%D8%A7%DB%8C%DB%8C-%D8%AF%D8%A7%D8%B4%D8%AA-%DA%A9%D9%87-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AC%D9%88%D8%A7%D8%A8-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%DB%8C-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 633 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nخسروی وفا رئیس کمیته ملی المپیک: دبیر سوال هایی داشت که باید جواب داده می شد\nhttps://footballi.net/video/1085353/%D8%AE%D8%B3%D8%B1%D9%88%DB%8C-%D9%88%D9%81%D8%A7-%D8%B1%D8%A6%DB%8C%D8%B3-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9-%D8%AF%D8%A8%DB%8C%D8%B1-%D8%B3%D9%88%D8%A7%D9%84-%D9%87%D8%A7%DB%8C%DB%8C-%D8%AF%D8%A7%D8%B4%D8%AA-%DA%A9%D9%87-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AC%D9%88%D8%A7%D8%A8-%D8%AF%D8%A7%D8%AF%D9%87-%D9%85%DB%8C-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: نامشخص\nویدیوی اصلی | 633 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4286
       }
     },
     "updated_at": 1798468245.825636,
     "keyboard_codes": [
+      "48ACBEE6FCC4",
+      "990BD269F013",
+      "6500E4C5681C",
       "C4D3B66702D9",
       "B87C61067AB3",
       "57A9B6C861FB",
@@ -253519,7 +253543,7 @@
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 5,
+    "keyboard_waiting": 8,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
