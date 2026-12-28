@@ -1989,7 +1989,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 803,
+      "attempt_count": 804,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2060,7 +2060,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 678,
+      "attempt_count": 679,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2115,7 +2115,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 427,
+      "attempt_count": 428,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2161,14 +2161,29 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798466530.190781,
-      "attempt_count": 4,
+      "attempt_count": 5,
       "is_short": false,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
       "download_failures": 1,
-      "next_media_attempt": 1798468805.6426675
+      "verified_is_short": false,
+      "duration_seconds": 132.199,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-28T13:54:41+00:00",
+        "duration_seconds": 132.199,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -6071,7 +6086,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085336,
+  "max_seen_video_id": 1085344,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -137981,13 +137996,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T18:02:17.699632+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-28T18:32:51.925210+03:30",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -138004,35 +138019,26 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "18:02"
+      ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 388,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 715,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 716,
         "missing_audio": 7
       }
     },
-    "queue_size": 5,
+    "queue_size": 4,
     "daily_uploads": {
-      "main": 10,
+      "main": 11,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 2,
       "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "hAfUixkQ27k"
-    ]
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -202701,6 +202707,10 @@
   },
   "last_successful_run_slot": 999149,
   "footballi_recent_publications": {
+    "1085344": 1798470084.9907405,
+    "1085342": 1798470084.9907405,
+    "1085339": 1798470084.9907405,
+    "1085337": 1798470084.9907405,
     "1085336": 1798468279.1273646,
     "1085334": 1798467536.6485856,
     "1085330": 1798467536.6485856,
@@ -202796,20 +202806,132 @@
     "1085091": 1798356687.77191,
     "1085081": 1798355006.547562,
     "1085080": 1798353113.311941,
-    "1085079": 1798353113.311941,
-    "1085078": 1798349478.7905037,
-    "1085077": 1798349478.7905037,
-    "1085076": 1798335074.1023307,
-    "1085075": 1798335074.1023307
+    "1085079": 1798353113.311941
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T18:00:51.703625+03:30",
+    "fetched_at": "2026-12-28T18:31:03.107811+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085344,
+      "published_at": 1798469719.0,
+      "discovered_at": 1798470085.2062588,
+      "url": "https://footballi.net/video/1085344/%D8%AA%D9%82%D9%88%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%DB%B2-%D8%B3%D8%A7%D9%84-%D8%B3%D8%AE%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%B1%D9%88%DB%8C%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA",
+      "title": "تقوی رئیس فدراسیون والیبال: ۲ سال سخت پیش رویمان است",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,کمیته ملی المپیک,والیبال,تیم ملی والیبال ایران,فدراسیون والیبال,میلاد تقوی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-4f9dbaea-c238-4244-ad24-63508caa734d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/yTwwhA8kcYldOn87eYe5GZ2e1G0RuK6sN73i8bpP.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085344/%D8%AA%D9%82%D9%88%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%DB%B2-%D8%B3%D8%A7%D9%84-%D8%B3%D8%AE%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%B1%D9%88%DB%8C%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798469719.0,
+      "source_first_seen_at": 1798470084.9907405,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798470085.2064674,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798470134.3811696
+    },
+    {
+      "video_id": 1085342,
+      "published_at": 1798469282.0,
+      "discovered_at": 1798470085.41957,
+      "url": "https://footballi.net/video/1085342/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D9%BE%D8%A7%DA%A9%D8%AF%D9%84-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9",
+      "title": "صحبتهای علیرضا پاکدل عضو هیات اجرایی کمیته ملی المپیک",
+      "description": "پاکدل: باید سبد مدالی ایران در المپیک لس‌آنجلس را گسترش دهیم؛ هیات اجرایی کمیته المپیک اهل سفرهای غیرضروری نیست!",
+      "source_editorial_description": "پاکدل: باید سبد مدالی ایران در المپیک لس‌آنجلس را گسترش دهیم؛ هیات اجرایی کمیته المپیک اهل سفرهای غیرضروری نیست!",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-296bdc78-98f7-48da-8986-1ad5693ca899.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/L5SITXQnGRaxhzk7k5e6y4DC34Zkb5ryebeFfaaB.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085342/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D9%BE%D8%A7%DA%A9%D8%AF%D9%84-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%85%D9%84%DB%8C-%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9",
+      "source_published_at": 1798469282.0,
+      "source_first_seen_at": 1798470084.9907405,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798470085.4197397,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798470155.024909
+    },
+    {
+      "video_id": 1085339,
+      "published_at": 1798468487.0,
+      "discovered_at": 1798470085.953171,
+      "url": "https://footballi.net/video/1085339/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
+      "title": "نشست خبری صادقی سرمربی سایپا پس از برد مقابل فرد البرز",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,سایپا,ابراهیم صادقی,جام حذفی ایران,نشست خبری,فرد البرز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-ebc6540c-3415-4c9e-8bd0-d5ca93866b1a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/lOMKoRtSu2fg2823fr4FVByuitLh38vBLsLVhzbV.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085339/%D9%86%D8%B4%D8%B3%D8%AA-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%B5%D8%A7%D8%AF%D9%82%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%B3%D8%A7%DB%8C%D9%BE%D8%A7-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%81%D8%B1%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2",
+      "source_published_at": 1798468487.0,
+      "source_first_seen_at": 1798470084.9907405,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798470085.953324,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "slow_review_transfer": true,
+      "next_media_attempt": 1798470114.6898892
+    },
+    {
+      "video_id": 1085337,
+      "published_at": 1798468286.0,
+      "discovered_at": 1798470086.6813955,
+      "url": "https://footballi.net/video/1085337/%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%AF%D8%B1-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-%D8%B9%D8%A7%D8%B2%D9%85-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%B4%D8%AF",
+      "title": "تراکتور در فرودگاه سیرجان عازم شهربابک برای بازی با مس شهربابک شد",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,تراکتور,حواشی,مس شهربابک,سیرجان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-600f316a-1a4e-476d-9cf9-fe511002ecfe.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/JWlmKBcwQdCbedL0KbMTThPb2nfaF2LbZnT9wvsS.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085337/%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%AF%D8%B1-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-%D8%B9%D8%A7%D8%B2%D9%85-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%B4%D8%AF",
+      "source_published_at": 1798468286.0,
+      "source_first_seen_at": 1798470084.9907405,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798470086.6815467,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085336,
       "published_at": 1798468199.0,
@@ -252879,7 +253001,7 @@
         "video_id": "RsPjwrca6qU"
       },
       "footballi:1085329": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2f2d4b50cad8f89bec1b94dba49ee266",
         "generation": 1,
@@ -252895,7 +253017,9 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       },
       "footballi:1085334": {
         "status": "published",
@@ -252916,7 +253040,6 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=hAfUixkQ27k\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/hAfUixkQ27k/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=hAfUixkQ27k\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/hAfUixkQ27k/monetization",
         "video_id": "hAfUixkQ27k"
       },
       "footballi:1085336": {
