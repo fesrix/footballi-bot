@@ -2035,7 +2035,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 838,
+      "attempt_count": 839,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2106,7 +2106,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 713,
+      "attempt_count": 714,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2161,7 +2161,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 462,
+      "attempt_count": 463,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2228,16 +2228,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798496345.7757597,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 35.9,
       "full_reel_attempt_key": "991ea1030611ac8bbd0954a5f552dcf3c8a2631403593dca838a60a64136ea0f",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-28T22:17:26+00:00",
+        "duration_seconds": 35.9,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -3354,7 +3367,7 @@
     "count": 7
   },
   "last_upload_timestamp": 1798479103.893334,
-  "last_apify_check": 1798496508.1158895,
+  "last_apify_check": 1798497103.3467102,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6227,7 +6240,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085448,
+  "max_seen_video_id": 1085451,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -139475,14 +139488,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T01:53:02.946950+03:30",
-    "new_web_candidates": 1,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-28T22:32:05.007227+00:00",
+    "new_web_candidates": 3,
+    "new_instagram_candidates": 1,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -139497,31 +139510,7 @@
       "revision": "440092edaff6310b",
       "changes": [
         "main"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "01:52"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 404,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 741,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 0,
-      "short": 7,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798496552.440356,
@@ -204851,6 +204840,9 @@
   },
   "last_successful_run_slot": 999164,
   "footballi_recent_publications": {
+    "1085451": 1798497123.9391813,
+    "1085450": 1798497123.9391813,
+    "1085449": 1798497123.9391813,
     "1085448": 1798496542.2002227,
     "1085447": 1798496376.7970695,
     "1085446": 1798496376.7970695,
@@ -204947,10 +204939,7 @@
     "1085289": 1798453911.8456316,
     "1085286": 1798452111.7858407,
     "1085278": 1798448486.5303726,
-    "1085266": 1798446711.3724601,
-    "1085264": 1798446711.3724601,
-    "1085260": 1798444896.5678375,
-    "1085259": 1798443124.338446
+    "1085266": 1798446711.3724601
   },
   "live_fixtures": {
     "fixtures": [
@@ -204962,7 +204951,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T01:51:49.593420+03:30",
+        "fetched_at": "2026-12-29T02:01:44.985996+03:30",
         "parser_version": 1
       },
       {
@@ -204973,16 +204962,118 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T01:51:49.593420+03:30",
+        "fetched_at": "2026-12-29T02:01:44.985996+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T01:51:49.593420+03:30",
+    "fetched_at": "2026-12-29T02:01:44.985996+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085451,
+      "published_at": 1798497037.0,
+      "discovered_at": 1798497124.5609882,
+      "url": "https://footballi.net/video/1085451/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86",
+      "title": "کارشناسی داوری دیدار نساجی - صنعت نفت آبادان",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | صنعت نفت آبادان,نساجی,کارشناسی داوری,محمدحسین میثاقی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-c08fc82d-527e-472b-9816-e7b5b5e47c15.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/im34L8y15vL4u3UAiH8lnAUQ9exFJBHZixYYSjZt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085451/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%86%D8%B3%D8%A7%D8%AC%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86",
+      "source_published_at": 1798497037.0,
+      "source_first_seen_at": 1798497123.9391813,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798497124.5612054,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085449,
+      "published_at": 1798496700.0,
+      "discovered_at": 1798497125.006933,
+      "url": "https://footballi.net/video/1085449/%D8%B4%D9%88%D8%AE%DB%8C-%D9%85%DB%8C%D8%AB%D8%A7%D9%82%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A7%DA%AF%D8%B3%D8%AA%D8%B1-%D8%A7%DB%8C%D9%86-%D8%AF%D8%A7%D9%88%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%D9%85-%D8%A8%D9%88%D8%AF",
+      "title": "شوخی میثاقی با اتفاقات بازی کاراگستر؛ این داور چهارم بود؟!",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,هوادار,محمدحسین میثاقی,لیگ برتر ایران,کاراگستر",
+      "source_editorial_description": "شوخی میثاقی با اتفاقات بازی کاراگستر - هوادار ؛ به قول زنده یاد نادر دست نشان، این داور چهارم بود؟!",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-3f3e4439-81af-4b10-9e3e-7418af734f9c.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/LgK09Ghjq8o02msQ5SH3SxwAt8ezBbz11VFL3Ohq.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085449/%D8%B4%D9%88%D8%AE%DB%8C-%D9%85%DB%8C%D8%AB%D8%A7%D9%82%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A7%DA%AF%D8%B3%D8%AA%D8%B1-%D8%A7%DB%8C%D9%86-%D8%AF%D8%A7%D9%88%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%D9%85-%D8%A8%D9%88%D8%AF",
+      "source_published_at": 1798496700.0,
+      "source_first_seen_at": 1798497123.9391813,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798497125.0071902,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798496682.0,
+      "discovered_at": 1798497103.346233,
+      "url": "https://www.instagram.com/p/DhgkVvEte62/",
+      "title": "شرط‌های مهم سردار آزمون برای استقلال؛",
+      "description": "🔵شرط‌های مهم سردار آزمون برای استقلال؛ \nسهراب بماند، جوان‌ها حفظ شوند!\n\n🎙️ میثاقی در توضیح آخرین جزئیات مذاکرات سردار آزمون با استقلال، از شروط مهم این مهاجم ملی‌پوش پرده برداشت.\n\n🔹 طبق صحبت‌های میثاقی، یکی از خواسته‌های آزمون، ماندن سهراب بختیاری‌زاده در کادر فنی استقلال و حفظ بازیکنان جوان تیم است. موضوع رضایت‌نامه نیز یکی دیگر از موانع و مسائل مهم این انتقال به شمار می‌رود.\n\n✍️ به نظر شما استقلال می‌تواند شرایط سردار آزمون را فراهم کند و این مهاجم را آبی‌پوش کند؟\n\n#استقلال#سردارآزمون",
+      "instagram_raw_caption": "🔵شرط‌های مهم سردار آزمون برای استقلال؛ \nسهراب بماند، جوان‌ها حفظ شوند!\n\n🎙️ میثاقی در توضیح آخرین جزئیات مذاکرات سردار آزمون با استقلال، از شروط مهم این مهاجم ملی‌پوش پرده برداشت.\n\n🔹 طبق صحبت‌های میثاقی، یکی از خواسته‌های آزمون، ماندن سهراب بختیاری‌زاده در کادر فنی استقلال و حفظ بازیکنان جوان تیم است. موضوع رضایت‌نامه نیز یکی دیگر از موانع و مسائل مهم این انتقال به شمار می‌رود.\n\n✍️ به نظر شما استقلال می‌تواند شرایط سردار آزمون را فراهم کند و این مهاجم را آبی‌پوش کند؟\n\n#استقلال#سردارآزمون",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 28, 2026. May be an image of football, sports equipment, pie and text.",
+        "hashtags": [
+          "استقلال",
+          "سردارآزمون"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "30098995749705246"
+        }
+      },
+      "mp4_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQO13iA24KrLpfU9a0Ow-SszEEpv_Q5pKTDnswrexVXkds04vR1noTACf9pt7TXbr7mLmXpGNid2qUTHe1ceiwowMMLgCo1Ri9Xzb1Y.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=WZZ3zJ8sTx0Q7kNvwFYlH47&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjMyMTcxNjI0ODM3NDIzNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=c68d8f9f6498ac28&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzM1MkM5N0VDREE0NkQyQjVDQUE2NzJBRDA4NzM5OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JEMzU3OTVEMjk0NzRERTJCMUQ3RTU4MEVDODkzNEJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2r4eE1uWfCBUCKAJDMywXQEVqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=kWuWL0_ZGHOWMpJ8_arA-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEBrMg0Nf0n93oBBZsFi7J4mRAGaRccXAKxilWjnm-jZ8hCauguOcS7LZ3gJwgEYyMpoYhcxIVes5LqjUQDfzgGrse3HuHt9Zo2EcLOTok4LuC_yZyhfxQdDkpY&oh=00_AQYHFiT57w1NKjMo5mSEGcBZD1J3RitSIwL-FS1QUBU_iA&oe=6B34C17C",
+      "poster_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/968985150_2321716661707527_2706163955631910446_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQwNjY4NzIxNjQ5NjMxMDIzMjE3MTY2NTgzNzQxOTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=kMm6MWonC-8Q7kNvwHCOrLS&_nc_oc=Adp7gq0SwKCM9dCkTLqug-lKxxAkpCHpL_H--f4wBjS4Txqewnuu4fYOyAo_rwd1AqrFGFj874ZrJxT57wSoa6tY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=kWuWL0_ZGHOWMpJ8_arA-Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbabnZW0UqoCnroP8abi2wWc_nJmijCu4K01awodUGEmg&oe=6B38A1F2",
+      "instagram_cover": {
+        "source_id": "instagram:DhgkVvEte62",
+        "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/968985150_2321716661707527_2706163955631910446_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQwNjY4NzIxNjQ5NjMxMDIzMjE3MTY2NTgzNzQxOTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=kMm6MWonC-8Q7kNvwHCOrLS&_nc_oc=Adp7gq0SwKCM9dCkTLqug-lKxxAkpCHpL_H--f4wBjS4Txqewnuu4fYOyAo_rwd1AqrFGFj874ZrJxT57wSoa6tY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=kWuWL0_ZGHOWMpJ8_arA-Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbabnZW0UqoCnroP8abi2wWc_nJmijCu4K01awodUGEmg&oe=6B38A1F2"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhgkVvEte62",
+        "video_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQO13iA24KrLpfU9a0Ow-SszEEpv_Q5pKTDnswrexVXkds04vR1noTACf9pt7TXbr7mLmXpGNid2qUTHe1ceiwowMMLgCo1Ri9Xzb1Y.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=WZZ3zJ8sTx0Q7kNvwFYlH47&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjMyMTcxNjI0ODM3NDIzNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=c68d8f9f6498ac28&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzM1MkM5N0VDREE0NkQyQjVDQUE2NzJBRDA4NzM5OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JEMzU3OTVEMjk0NzRERTJCMUQ3RTU4MEVDODkzNEJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa2r4eE1uWfCBUCKAJDMywXQEVqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=kWuWL0_ZGHOWMpJ8_arA-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEBrMg0Nf0n93oBBZsFi7J4mRAGaRccXAKxilWjnm-jZ8hCauguOcS7LZ3gJwgEYyMpoYhcxIVes5LqjUQDfzgGrse3HuHt9Zo2EcLOTok4LuC_yZyhfxQdDkpY&oh=00_AQYHFiT57w1NKjMo5mSEGcBZD1J3RitSIwL-FS1QUBU_iA&oe=6B34C17C",
+        "audio_url": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m78/AQNflRNrrNHampvOCnqXXyWb5lgyTX607cmh0aGcck45QyOaStVnPs4-OSmF1ZVfJtHd-pdYWwMf0DnHTlj5dU7YD3Emfuv8SD4NX74.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=xqQBvNk3ISsQ7kNvwGRjLoq&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyMzIxNzE2MjQ4Mzc0MjM1LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQyLCJiaXRyYXRlIjo1ODk3MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=kWuWL0_ZGHOWMpJ8_arA-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VDm9LfjDAhVrGavJ5SY5CDJ49YFFC-NDhD0cQIoW1Q_fWap4dwZNMWJA-c0WFKDpfcZp4_qho51KK3bWqac2Yh9GpLK1PAmmGnYvFFZ03zJO87s5G52e3mMAaOM&oh=00_AQYGSZuAkNpL3tiwncLdaZemzVZTXiV_rZMyzvalvzdlEQ&oe=6B34CC46",
+        "audio_id": "30098995749705246"
+      },
+      "site_views": 10672,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhgkVvEte62/",
+      "source_published_at": 1798496682.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798497103.3464742,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085448,
       "published_at": 1798496452.0,
@@ -256981,7 +257072,7 @@
         "video_id": "7mlvfAxgPfk"
       },
       "instagram:DhgjiUIteR9": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "13aa414e9c153bdc6e5f9640ea796c7d",
         "generation": 1,
@@ -256997,14 +257088,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "علی علیپور: قول می‌دهم پرسپولیس قهرمان شود",
           "sha256": "2f895c5b5b92ea821cc72495da86f7e851e96cc0363fd4bec57f38a7608c63a0",
           "button_id": "13aa414e9c153bdc6e5f9640ea796c7d"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "footballi:1085448": {
         "status": "waiting",
@@ -257021,9 +257113,7 @@
     "keyboard_codes": [
       "623D59A3B167"
     ],
-    "receipts": {
-      "4442": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -259345,7 +259435,8 @@
     "footballi:1085439": "excluded_programme",
     "footballi:1085445": "excluded_programme",
     "footballi:1085447": "excluded_programme",
-    "footballi:1085446": "excluded_programme"
+    "footballi:1085446": "excluded_programme",
+    "footballi:1085450": "excluded_programme"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
