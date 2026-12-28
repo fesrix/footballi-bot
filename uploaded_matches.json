@@ -236901,7 +236901,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607029,
+    "offset": 141607030,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -255484,9 +255484,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhgSvLAt18g/\n/title A3202F072407 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4364
+        "instagram_editorial_title": {
+          "title": "علی پاکدامن: اگر سردار آزمون به استقلال بیاید، می‌تواند در دو سال ۱۰۰ گل بزند",
+          "sha256": "a2983aa8c53b1199d609f7369680265291b2437c0321350c37dda592aaf35555",
+          "button_id": "a3202f072407cb796dab28451dfc2d64"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "footballi:1085411": {
         "status": "rejected",
@@ -255501,9 +255506,11 @@
         "result": "رد شد."
       }
     },
-    "updated_at": 1798488518.2867513,
+    "updated_at": 1798488880.7765038,
     "keyboard_codes": [],
-    "receipts": {},
+    "receipts": {
+      "4366": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 0
   },
