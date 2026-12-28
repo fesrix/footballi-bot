@@ -236248,7 +236248,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607024,
+    "offset": 141607025,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -254779,23 +254779,29 @@
         "video_id": "C0lNJmYVMXw"
       },
       "footballi:1085389": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "37640120250e2bae5320d5f7803e15f0",
         "generation": 1,
         "sha256": "1a6ffb6682ead25a1cb35f5f89c10e49a207f3ec0b4a97f2bcaaabc3820d21b4",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nاتفاق عجیب در ضربات پنالتی جام حذفی بین کاراگستر - هوادار\nhttps://footballi.net/video/1085389/%D8%A7%D8%AA%D9%81%D8%A7%D9%82-%D8%B9%D8%AC%DB%8C%D8%A8-%D8%AF%D8%B1-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AD%D8%B0%D9%81%DB%8C-%D8%A8%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%A7%DA%AF%D8%B3%D8%AA%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798484377.0\nویدیوی اصلی | 276 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4345
+        "message_id": 4345,
+        "decided_at": "2026-12-28T19:30:48.522062+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798484329.018801,
+    "updated_at": 1798486248.5220838,
     "keyboard_codes": [
       "37640120250E"
     ],
-    "receipts": {},
+    "receipts": {
+      "4347": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
