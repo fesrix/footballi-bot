@@ -1971,7 +1971,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 774,
+      "attempt_count": 775,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2042,7 +2042,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 649,
+      "attempt_count": 650,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2097,7 +2097,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 398,
+      "attempt_count": 399,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -134702,7 +134702,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T06:01:29.525559+03:30",
+    "finished_at": "2026-12-28T06:31:29.964940+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -134721,7 +134721,7 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "8dfb0eb966e83647",
+      "revision": "4cda2d7e7c409edc",
       "changes": [
         "main",
         "short"
@@ -198926,20 +198926,28 @@
         "reviewed_at": 1798425102,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyLVFn7Ntv54Ll3YAB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8afcb64a050e35a4c0be3f5fdd6e9e5a60278808bd6c757093a39c9be2934d40",
+        "reviewed_at": 1798426902,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-27",
-      "read": 354,
+      "read": 362,
       "write": 350,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -198951,14 +198959,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 354,
+      "read_units": 362,
       "write_units": 350,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUUxRVdYbE5SRlUwVFZSbmVFMTZTWE5OVkdNMVQwUkZkMDVxU1hkT1ZHZDRUMFJGZWsxcGQybFdWMlF6VTBSb2MyRnRPVFJWV0d4Q1RqRk5NRmxyU2xSTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1NVOUhlSEZpTTJoU1pWVkZNMVY2VW1sUmJFMTRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1VVJUSk9SR2N5VFdwSmVVNTZWWE5OVkdNMVQwUkJNVTFVV1RCUFJGbDVUV3BKTTA1VGQybFdWMlEwVWpCd05sSnRNWFJqYkdSeVUxWlpNVkpVYUVSaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NGTnVjRWRpVnpGNVZqSjBTbFpxVmtaUFJVNXpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -199195,7 +199203,7 @@
             "conversation.ready": 1,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 1,
-            "conversation.model_banter_keep": 4,
+            "conversation.model_banter_keep": 5,
             "nested.model_banter_keep": 2,
             "conversation.model_delete": 1,
             "conversation.moderation_unconfirmed": 1,
@@ -199205,7 +199213,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999125,
+  "last_successful_run_slot": 999126,
   "footballi_recent_publications": {
     "1085244": 1798414313.0679212,
     "1085242": 1798412502.7199554,
@@ -199310,7 +199318,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T06:00:51.993744+03:30",
+    "fetched_at": "2026-12-28T06:30:54.809280+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
