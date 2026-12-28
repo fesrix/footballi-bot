@@ -138694,7 +138694,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T17:31:21.090459+00:00",
+    "finished_at": "2026-12-28T21:02:35.497165+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -138727,7 +138727,25 @@
     },
     "end_screen_video_ids": [
       "WOkrQIfc1lQ"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 392,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 725,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 24,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -138948,7 +138966,44 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {},
+    "queue": {
+      "UgzICdwMCuJS0LYXAZp4AaABAg": {
+        "parent": "UgzICdwMCuJS0LYXAZp4AaABAg",
+        "video": "IIHbfT2-s6c",
+        "hash": "66ad2ce2a1ecf812c996c794ed6245a221995b9990f670351f607e55bec613a2",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798480392.3376393
+      },
+      "UgzIE2QDQeyErTO6cwJ4AaABAg": {
+        "parent": "UgzIE2QDQeyErTO6cwJ4AaABAg",
+        "video": "IIHbfT2-s6c",
+        "hash": "09fd8e2df8c34b89ccdac5ae6239b2617e2192db320d40c52fd55b1d9792e56e",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798480392.3377554
+      },
+      "UgybRpbYQOOpsc-EPfF4AaABAg": {
+        "parent": "UgybRpbYQOOpsc-EPfF4AaABAg",
+        "video": "IIHbfT2-s6c",
+        "hash": "4e9e4caa9cb09c97e53fb032136bfdbc1dcb1d4532997dcccbebda1819ab8b96",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798480392.3378294
+      },
+      "UgxIW_XANVgHgT2yJMF4AaABAg": {
+        "parent": "UgxIW_XANVgHgT2yJMF4AaABAg",
+        "video": "qsVpawOMzZk",
+        "hash": "dbe6ae6307d92911a6151590d9bfd8ca2cecd401c689449fa9aefb5fc9132988",
+        "status": "retry",
+        "error": "ai_missing_or_invalid",
+        "attempts": 1,
+        "retry_at": 1798480392.3378751
+      }
+    },
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -203164,34 +203219,36 @@
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 198,
+      "read": 206,
       "write": 150,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 4,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
-      "retries": 0,
-      "ai_retries": 0,
-      "archive_pages": 1,
-      "remaining": 0,
+      "retries": 4,
+      "ai_retries": 4,
+      "archive_pages": 3,
+      "remaining": 4,
       "recheck_remaining": 0,
       "replies_remaining": 0,
-      "deferred": [],
+      "deferred": [
+        "ai_unavailable"
+      ],
       "reply_threads_remaining": 0,
-      "read_units": 198,
+      "read_units": 206,
       "write_units": 150,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZWsxVVFUVk5WR014VFhwbk5FNTZWWE5OVkdNMVQwUk5lRTFFYTNoT2VsVjZUMFJuTTA1VGQybFdWMlExWkZSR1RrOUliREZPYldzd1RtNUdabUZyYUVkVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc01VMVZNRFJsV0ZVeVlWUlJNbU5XT1hGVFJWcFRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -203440,13 +203497,15 @@
             "conversation.insufficient_reply_quality": 6,
             "conversation.model_criticism_keep": 4,
             "conversation.draft_club_only": 2,
-            "conversation.draft_fact": 1
+            "conversation.draft_fact": 1,
+            "conversation.invalid_or_missing": 3,
+            "news.invalid_or_missing": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999154,
+  "last_successful_run_slot": 999155,
   "footballi_recent_publications": {
     "1085372": 1798479080.1355336,
     "1085371": 1798479080.1355336,
@@ -254390,12 +254449,13 @@
         "generation": 1,
         "sha256": "2adac9f2dc66a57a8d28aaa1637a83ba73713951df5f9428c438a73f31ad149a",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحضور هواداران خیبر مقابل هتل در حمایت از شاگردان کمالوند پیش از بازی با استقلال\nhttps://footballi.net/video/1085371/%D8%AD%D8%B6%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AA%D9%84-%D8%AF%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%B4%D8%A7%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798477352.0\nشورت | 36 ثانیه | 720×1280\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحضور هواداران خیبر مقابل هتل در حمایت از شاگردان کمالوند پیش از بازی با استقلال\nhttps://footballi.net/video/1085371/%D8%AD%D8%B6%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AA%D9%84-%D8%AF%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%B4%D8%A7%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798477352.0\nشورت | 36 ثانیه | 720×1280\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4332
       }
     },
     "updated_at": 1798479050.1061716,
     "keyboard_codes": [
-      "C17922ABF68F"
+      "D9F814F05EBA"
     ],
     "receipts": {},
     "link_requests": {},
@@ -256718,7 +256778,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 14
+      "classified_attempts": 32
     },
     "weekly": {
       "since": "2026-12-28",
@@ -256728,9 +256788,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-28",
-      "status": "ready",
-      "scanned": 706,
-      "unclassified": 1,
+      "status": "ai_unavailable",
+      "scanned": 724,
+      "unclassified": 19,
       "ambiguous": 128,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -265579,6 +265639,114 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "WOkrQIfc1lQ": {
+        "title": "حمید عزیزی: این اختلاف نظرها شیرینی مجمع است",
+        "published_at": "2026-12-28T17:32:11Z",
+        "generation": 4,
+        "signature": "fb86021327cdd8cba2a098dc58b07bbb02416b07bc4971bbad57b4427253757a"
+      },
+      "s6Ojul8WgT0": {
+        "title": "واکنش هاشمی طبا به حواشی بین دبیر و علی نژاد",
+        "published_at": "2026-12-28T17:03:30Z",
+        "generation": 4,
+        "signature": "316b3735223538c4b9020a8e8301d28767c14c1d101e4bc86854cf577c7768cf"
+      },
+      "7DGC_wDFGZw": {
+        "title": "علی قارداشی: اقدامات مثبت علیرضا دبیر بر هیچ کسی پوشیده نیست",
+        "published_at": "2026-12-28T17:03:20Z",
+        "generation": 4,
+        "signature": "8f73e60977b01218349d70651ba3567ce33dd2dfd7eee721f0add0d40b3ef019"
+      },
+      "n-BKybajKnw": {
+        "title": "صحبتهای مناف هاشمی نایب رییس کمیته ملی المپیک در حاشیه انتخابات امروز",
+        "published_at": "2026-12-28T17:03:04Z",
+        "generation": 4,
+        "signature": "ff34aa39003e6c30cef9889e6a13cb4fae8ced67b24db4c9edad56bdb13f1f5e"
+      },
+      "AmnseWlcGJg": {
+        "title": "آیا سربازی مانع استقلالی شدن سردار آزمون می‌شود؟!",
+        "published_at": "2026-12-28T16:46:30Z",
+        "generation": 4,
+        "signature": "1e019a2d01a801ced65348050bfe4a7e76d6794d4822c5dc96cabcf57bdcb514"
+      },
+      "CXNrWoEqcrE": {
+        "title": "نشست خبری صادقی سرمربی سایپا پس از برد مقابل فرد البرز",
+        "published_at": "2026-12-28T16:16:01Z",
+        "generation": 4,
+        "signature": "7d65711393597601a4059c2cb1de8f5b16a2e98608dea3d025033c63fe03514f"
+      },
+      "HF_X_XWkdeU": {
+        "title": "صحبتهای علیرضا پاکدل عضو هیات اجرایی کمیته ملی المپیک",
+        "published_at": "2026-12-28T16:15:35Z",
+        "generation": 4,
+        "signature": "9627c474ad391102ec8b9d70a16d865d50c2c1d7b44b336ae916f63689746b06"
+      },
+      "UXFvxfk5j6c": {
+        "title": "تقوی رئیس فدراسیون والیبال: ۲ سال سخت پیش رویمان است",
+        "published_at": "2026-12-28T16:15:23Z",
+        "generation": 4,
+        "signature": "779ae70ca61c744d3ad9d45d0fedf41339a0f9a03b17b52748a899143c2905b1"
+      },
+      "PP9UK6O3ZBo": {
+        "title": "صحبتهای انوشیروانی رییس فدراسیون وزنه برداری در حاشیه انتخابات کمیته ملی المپیک",
+        "published_at": "2026-12-28T16:13:52Z",
+        "generation": 4,
+        "signature": "070ba01ab3497424e1247f66be301073406a913bd8384614740b24f42f921c4e"
+      },
+      "IIHbfT2-s6c": {
+        "title": "نشست خبری فراز کمالوند سرمربی خیبر قبل از بازی با استقلال",
+        "published_at": "2026-12-28T16:13:44Z",
+        "generation": 4,
+        "signature": "5361a67fd3b44c17f8090337d3a347cdadbea50b7876fe4c0c1870f00593c597"
+      },
+      "puA71Gi_vvY": {
+        "title": "خسروی وفا رئیس کمیته ملی المپیک: دبیر سوال هایی داشت که باید جواب داده می شد",
+        "published_at": "2026-12-28T16:12:52Z",
+        "generation": 4,
+        "signature": "f5661dd7b638baf84a52f2cfb2ab8fb94f71271d299526d95c5fe86b5ecbe58b"
+      },
+      "BAAsh_Th6Q8": {
+        "title": "گفتگوی اختصاصی با ناهید کیانی در حاشیه انتخابات کمیته ملی المپیک",
+        "published_at": "2026-12-28T16:11:57Z",
+        "generation": 4,
+        "signature": "cd1d582c03612e5d8f4d5bea44258284dfb6712ff7b17fa73623303345e5dbf1"
+      },
+      "yUdMgiRQp94": {
+        "title": "صحبتهای نیک نژاد سرمربی اسمان گلستان پس از شکست مقابل مس رفسنجان",
+        "published_at": "2026-12-28T15:06:58Z",
+        "generation": 4,
+        "signature": "3796097f0aff5d3da9d4688ef5f4e240116d1bc526741acb2b0377935e07d4e7"
+      },
+      "hAfUixkQ27k": {
+        "title": "نشست خبری سرمربی فرد البرز بعد از بازی با سایپا",
+        "published_at": "2026-12-28T14:33:13Z",
+        "generation": 4,
+        "signature": "e87cc0c19ecdaab05be22cd6e20126dd4c6abf5d891f8a7ad9296aa8c01d0432"
+      },
+      "RsPjwrca6qU": {
+        "title": "حواشی بازی مس رفسنجان و آسمان گلستان در مرحله سوم جام حذفی",
+        "published_at": "2026-12-28T13:50:48Z",
+        "generation": 4,
+        "signature": "58b9d7a3a74447801de982d8c1bc14528ae1fd6e619edf3fb74fed088ccf235f"
+      },
+      "MCbd39b0gGM": {
+        "title": "حواشی بازی فرد البرز و سایپا در جام حذفی مرحله سوم",
+        "published_at": "2026-12-28T13:44:57Z",
+        "generation": 4,
+        "signature": "7701e5247141a5ed125bbd5febbc0493020828ddd8c279a667d22a416cb6ea4f"
+      },
+      "XwzxUIfyeIo": {
+        "title": "حمید درخشان: طارمی و نوراللهی به پرسپولیس نمی‌آیند! | پُشتِ خَط",
+        "published_at": "2026-12-28T13:41:58Z",
+        "generation": 4,
+        "signature": "df29edd1e5c97fe1b0b46e9535d578cf18ddd221e41c028d9e866927f542c3dc"
+      },
+      "qasyxlVKntI": {
+        "title": "لحظه شمارش آرای هیات اجرایی در انتخابات کمیته ملی المپیک",
+        "published_at": "2026-12-28T13:37:20Z",
+        "generation": 4,
+        "signature": "cc92db71ca1e22ab32ff1ca70313414b1296819a4aac3e007f3850e6e8dec671"
       }
     },
     "scan": {
@@ -266240,8 +266408,8 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798463301.3141239,
-      "complete": true
+      "attempt_at": 1798479194.2109463,
+      "complete": false
     }
   }
 }
