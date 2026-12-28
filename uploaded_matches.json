@@ -2017,7 +2017,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 812,
+      "attempt_count": 813,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2088,7 +2088,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 687,
+      "attempt_count": 688,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2143,7 +2143,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 436,
+      "attempt_count": 437,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6105,7 +6105,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085372,
+  "max_seen_video_id": 1085377,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -138739,14 +138739,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T21:11:41.480577+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-28T21:32:32.711558+03:30",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -138762,13 +138762,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "21:11"
-    },
-    "publication_routes": {
-      "telegram_review": 1
+      ]
     },
     "telegram_proposals": {
       "sent": 0,
@@ -138776,7 +138770,7 @@
       "waiting_by_reason": {
         "telegram_rejected": 392,
         "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 725,
+        "quality_or_format_rejected": 729,
         "missing_audio": 7
       }
     },
@@ -139008,44 +139002,7 @@
   },
   "comment_manager": {
     "version": 1,
-    "queue": {
-      "UgzICdwMCuJS0LYXAZp4AaABAg": {
-        "parent": "UgzICdwMCuJS0LYXAZp4AaABAg",
-        "video": "IIHbfT2-s6c",
-        "hash": "66ad2ce2a1ecf812c996c794ed6245a221995b9990f670351f607e55bec613a2",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1798480392.3376393
-      },
-      "UgzIE2QDQeyErTO6cwJ4AaABAg": {
-        "parent": "UgzIE2QDQeyErTO6cwJ4AaABAg",
-        "video": "IIHbfT2-s6c",
-        "hash": "09fd8e2df8c34b89ccdac5ae6239b2617e2192db320d40c52fd55b1d9792e56e",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1798480392.3377554
-      },
-      "UgybRpbYQOOpsc-EPfF4AaABAg": {
-        "parent": "UgybRpbYQOOpsc-EPfF4AaABAg",
-        "video": "IIHbfT2-s6c",
-        "hash": "4e9e4caa9cb09c97e53fb032136bfdbc1dcb1d4532997dcccbebda1819ab8b96",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1798480392.3378294
-      },
-      "UgxIW_XANVgHgT2yJMF4AaABAg": {
-        "parent": "UgxIW_XANVgHgT2yJMF4AaABAg",
-        "video": "qsVpawOMzZk",
-        "hash": "dbe6ae6307d92911a6151590d9bfd8ca2cecd401c689449fa9aefb5fc9132988",
-        "status": "retry",
-        "error": "ai_missing_or_invalid",
-        "attempts": 1,
-        "retry_at": 1798480392.3378751
-      }
-    },
+    "queue": {},
     "records": {
       "UgzULlsUkc_9mlN6TYp4AaABAg": {
         "status": "reviewed_no_reply",
@@ -203264,39 +203221,87 @@
         "reviewed_at": 1798479708,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzIE2QDQeyErTO6cwJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "09fd8e2df8c34b89ccdac5ae6239b2617e2192db320d40c52fd55b1d9792e56e",
+        "reviewed_at": 1798480968,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgybRpbYQOOpsc-EPfF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "4e9e4caa9cb09c97e53fb032136bfdbc1dcb1d4532997dcccbebda1819ab8b96",
+        "reviewed_at": 1798480968,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwavNqSbOMb9z5veh14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "11cba207194c82e9e9850643a30a1cfde20d55293b684ae40428e50d52880cdf",
+        "reviewed_at": 1798480970,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxcRtuAv2-KdspXwZN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "122821c5ffbdac7f7cc4c721e8cf5a380ba25c9bb07f18eca727c8aa264fc545",
+        "reviewed_at": 1798480970,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzICdwMCuJS0LYXAZp4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "66ad2ce2a1ecf812c996c794ed6245a221995b9990f670351f607e55bec613a2",
+        "reviewed_at": 1798480971,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxIW_XANVgHgT2yJMF4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "dbe6ae6307d92911a6151590d9bfd8ca2cecd401c689449fa9aefb5fc9132988",
+        "reviewed_at": 1798480972,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 214,
-      "write": 150,
-      "moderation_write": 0
+      "read": 226,
+      "write": 250,
+      "moderation_write": 100
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 2,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
       "archive_pages": 3,
-      "remaining": 4,
+      "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 214,
-      "write_units": 150,
-      "moderation_write_units": 0
+      "read_units": 226,
+      "write_units": 250,
+      "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1cWEzcE9SRmt5VDFSWmQwOUVSWE5OVkdNMVQwUkpNazlVVFRCT2FsazFUbXBCTkUxVGQybFdWMlEwVFd4V2VXVklWbTFaYldSell6STVSR0pzU2tobFJGSkNXVlZHUTFGWFkybEZhSEJXV2pObmVWWllTalJrVjFwcFdqSjRlbUl3VG5WVmEyUTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxNlZYcE9lbEY0VDFSTmVrNVVXWE5OVkdNMVQwUkplazVVVFROT1JFVTFUWHBOTVU1cGQybFdWMlEyV2xSR2JWWldhRWxPTURreVRGUnNVRTB4YUZKUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JFMVhXbFpYUldjelZETlpkRTlWT0hwWFJrWkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -203529,33 +203534,39 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-28": {
-            "conversation.model_reply": 11,
+            "conversation.model_reply": 13,
             "conversation.ready": 4,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 4,
-            "conversation.model_banter_keep": 12,
+            "conversation.model_banter_keep": 13,
             "nested.model_banter_keep": 2,
-            "conversation.model_delete": 3,
+            "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
-            "conversation.model_no_reply_needed": 6,
-            "other.removed": 1,
+            "conversation.model_no_reply_needed": 7,
+            "other.removed": 3,
             "result.model_criticism_keep": 1,
-            "conversation.draft_anchor_mismatch": 3,
-            "conversation.insufficient_reply_quality": 6,
+            "conversation.draft_anchor_mismatch": 5,
+            "conversation.insufficient_reply_quality": 8,
             "conversation.model_criticism_keep": 4,
             "conversation.draft_club_only": 2,
             "conversation.draft_fact": 1,
             "conversation.invalid_or_missing": 3,
             "news.invalid_or_missing": 1,
-            "conversation.model_uncertain_keep": 1
+            "conversation.model_uncertain_keep": 1,
+            "news.model_delete": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999155,
+  "last_successful_run_slot": 999156,
   "footballi_recent_publications": {
+    "1085377": 1798480929.3384352,
+    "1085376": 1798480929.3384352,
+    "1085375": 1798480929.3384352,
+    "1085374": 1798480929.3384352,
+    "1085373": 1798480929.3384352,
     "1085372": 1798479080.1355336,
     "1085371": 1798479080.1355336,
     "1085370": 1798477333.9826155,
@@ -203650,21 +203661,132 @@
     "1085173": 1798390873.784152,
     "1085172": 1798389079.0089552,
     "1085171": 1798389079.0089552,
-    "1085169": 1798389079.0089552,
-    "1085167": 1798387288.4286463,
-    "1085165": 1798385480.531356,
-    "1085164": 1798385480.531356,
-    "1085161": 1798383694.3466468,
-    "1085157": 1798381893.4085448
+    "1085169": 1798389079.0089552
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T21:10:45.528342+03:30",
+    "fetched_at": "2026-12-28T21:31:37.004408+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085376,
+      "published_at": 1798480674.0,
+      "discovered_at": 1798480930.5062013,
+      "url": "https://footballi.net/video/1085376/%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026-%D8%B4%D8%AF",
+      "title": "کیلیان امباپه برترین مهاجم از نگاه گلوب ساکر در سال 2026 شد",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | رئال مادرید,کیلیان امباپه,گلوب ساکر,مراسم برترین ها,گلوب ساکر اواردز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-9484d78f-d688-40a8-8405-907a8adc4ec3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/hPe1A6ewTtlARVlhCYjxnS1AVLSMyKYQNZuqcFwD.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085376/%DA%A9%DB%8C%D9%84%DB%8C%D8%A7%D9%86-%D8%A7%D9%85%D8%A8%D8%A7%D9%BE%D9%87-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026-%D8%B4%D8%AF",
+      "source_published_at": 1798480674.0,
+      "source_first_seen_at": 1798480929.3384352,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798480930.5063603,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085375,
+      "published_at": 1798480554.0,
+      "discovered_at": 1798480931.5071137,
+      "url": "https://footballi.net/video/1085375/%D8%A2%D8%B1%D8%AF%D8%A7-%DA%AF%D9%88%D9%84%D8%B1-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%A8%D8%B1%D9%86%D8%AF%D9%87-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-2026-%D8%B4%D8%AF",
+      "title": "آردا گولر ستاره رئال مادرید برنده جایزه مارادونا (بازیکن جوان سال 2026) شد",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | رئال مادرید,لالیگا,گلوب ساکر,مراسم برترین ها,گلوب ساکر اواردز,آردا گولر",
+      "source_editorial_description": "اردا گولر برنده جایزه بهترین بازیکن جوان سال ( جایزه مارادونا ) 2026 از نظر گلوب ساکر شد.",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-77588352-b994-442a-aec1-bd3e350cfa0a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/IKGUT7wqfbLsvLKrAn0E7EPkMuczRJekBTlRubhX.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085375/%D8%A2%D8%B1%D8%AF%D8%A7-%DA%AF%D9%88%D9%84%D8%B1-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%A8%D8%B1%D9%86%D8%AF%D9%87-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D9%85%D8%A7%D8%B1%D8%A7%D8%AF%D9%88%D9%86%D8%A7-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AC%D9%88%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-2026-%D8%B4%D8%AF",
+      "source_published_at": 1798480554.0,
+      "source_first_seen_at": 1798480929.3384352,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798480931.5073087,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085374,
+      "published_at": 1798480312.0,
+      "discovered_at": 1798480932.1173737,
+      "url": "https://footballi.net/video/1085374/%D8%AD%D9%88%D8%A7%D8%B3-%D9%BE%D8%B1%D8%AA%DB%8C-%D8%AC%D8%A7%D9%84%D8%A8-%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1",
+      "title": "حواس پرتی جالب کریستیانو رونالدو در مراسم گلوب ساکر",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | کریستیانو رونالدو,گلوب ساکر,فان,مراسم برترین ها,گلوب ساکر اواردز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-a6330693-d451-4cab-8672-9926a9a736ce.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/qmVdoXOopGjhszVPWHi9EpR4Bq4qqLBgkC9GJJWU.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085374/%D8%AD%D9%88%D8%A7%D8%B3-%D9%BE%D8%B1%D8%AA%DB%8C-%D8%AC%D8%A7%D9%84%D8%A8-%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1",
+      "source_published_at": 1798480312.0,
+      "source_first_seen_at": 1798480929.3384352,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798480932.1175563,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085373,
+      "published_at": 1798480254.0,
+      "discovered_at": 1798480932.889205,
+      "url": "https://footballi.net/video/1085373/%D9%88%DB%8C%D8%AA%DB%8C%D9%86%DB%8C%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%D9%81%D8%A8%DA%A9-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%B4%D8%AF",
+      "title": "ویتینیا بهترین هافبک سال در مراسم گلوب ساکر ۲۰۲۶ شد",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | پاری سن ژرمن,گلوب ساکر,مراسم برترین ها,گلوب ساکر اواردز,ویتینیا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-c1ae69ee-b4a1-44dd-af97-8676924ca669.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/x564d0DC9t58PT44e67khciAM4dsZkcqRH1f9YGc.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085373/%D9%88%DB%8C%D8%AA%DB%8C%D9%86%DB%8C%D8%A7-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%D9%81%D8%A8%DA%A9-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%B4%D8%AF",
+      "source_published_at": 1798480254.0,
+      "source_first_seen_at": 1798480929.3384352,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798480932.8893812,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085372,
       "published_at": 1798477910.0,
@@ -254486,13 +254608,10 @@
       }
     },
     "updated_at": 1798479639.9789238,
-    "keyboard_codes": [
-      "D9F814F05EBA"
-    ],
+    "keyboard_codes": [],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -256798,7 +256917,8 @@
     "footballi:1085327": "excluded_content",
     "footballi:1085330": "excluded_content",
     "footballi:1085354": "excluded_content",
-    "footballi:1085366": "excluded_content"
+    "footballi:1085366": "excluded_content",
+    "footballi:1085377": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
