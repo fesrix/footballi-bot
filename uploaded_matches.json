@@ -139205,7 +139205,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "توضیحات میثاقی درباره ضربات پنالتی هوادار - کاراگستر؛ گلر تیم میزبان از زیر دوش به دروازه برگشت!",
       "priority_summary": false,
@@ -139240,7 +139240,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T21:45:09.107552+00:00",
+    "finished_at": "2026-12-29T01:16:02.205408+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 3,
     "rejected_by_reason": {},
@@ -139279,6 +139279,14 @@
         "quality_or_format_rejected": 741,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 3,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798494321.537429,
@@ -204214,39 +204222,63 @@
         "reviewed_at": 1798493590,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwXcE_gd1J21MFvCS14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "c920ea68787a22ce63843c21df50bb4ebbd3e51edf9425e2a8330150d7c11603",
+        "reviewed_at": 1798494376,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy-vPYsLEZIRA8CT4N4AaABAg.AeyzC6gNji4Aez-2HXHCz7": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9012f8ca7205659a4fce54bef2d19da1f8ead4a8fa2f6a5bec4d199f8441b416",
+        "reviewed_at": 1798494376,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgysAcvq-3z0r5KmK7B4AaABAg.Aeytcee2MXZAez-_ZMWaPV": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bbfc457dac2b17a7adbee6b555e8e7c0913086d119ca70d263c20206f4c86879",
+        "reviewed_at": 1798494377,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 368,
+      "read": 374,
       "write": 300,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 13,
-      "reviewed": 13,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 13,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 368,
+      "read_units": 374,
       "write_units": 300,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTUUxcVVYaFBSRkV6VDBSak1FMUVUWE5OVkdNMVRrUlJlVTVFUlRST1JHTTBUbnBSZDAxNWQybFdWMlEwVEZSR1ZFNHhaRXRpUjJ4elpVaHdSbEZYTVVoVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pObmRFMVdUVE5XTUhCellWZDROR1ZyVmtKaVZXUlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -204479,12 +204511,12 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-28": {
-            "conversation.model_reply": 17,
+            "conversation.model_reply": 18,
             "conversation.ready": 4,
             "conversation.repeated_batch_reply": 1,
             "conversation.sent": 4,
             "conversation.model_banter_keep": 31,
-            "nested.model_banter_keep": 4,
+            "nested.model_banter_keep": 5,
             "conversation.model_delete": 5,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
@@ -204492,7 +204524,7 @@
             "other.removed": 4,
             "result.model_criticism_keep": 2,
             "conversation.draft_anchor_mismatch": 8,
-            "conversation.insufficient_reply_quality": 12,
+            "conversation.insufficient_reply_quality": 13,
             "conversation.model_criticism_keep": 17,
             "conversation.draft_club_only": 3,
             "conversation.draft_fact": 1,
@@ -204501,8 +204533,9 @@
             "conversation.model_uncertain_keep": 5,
             "news.model_delete": 1,
             "nested.model_uncertain_keep": 1,
-            "nested.model_criticism_keep": 2,
-            "nested.model_no_reply_needed": 1
+            "nested.model_criticism_keep": 3,
+            "nested.model_no_reply_needed": 1,
+            "conversation.draft_new_club": 1
           }
         }
       }
@@ -268649,17 +268682,7 @@
       "id": "PLEWmUTE9qgTY"
     }
   },
-  "instagram_cover_pending": {
-    "AQ5GMbKi2BY": {
-      "source_id": "instagram:DhgZU5WtkTd",
-      "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/981470314_1121638890925960_7682008072459411893_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjM1ODI1MTAyNDgyNzYxMzExMjE2Mzg4ODc1OTI2Mjc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=fWj6XaKqisAQ7kNvwFs9YZU&_nc_oc=AdqfQcspd5NTjba35v13cTH2taAc3BzXIfkQNEQ5OBefqUz7HuYdtpmF8XwhkIgVWilqsW7xJfACJzbwf1YSs46l&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=Kt6NQSuOo6dhsYGQMPAE6Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbg17hBJrAgZdkn_M7293gsd_nQXutBIwB3MhC8fEBCyw&oe=6B38A686",
-      "sha256": "bc680664903a1d5ef2b740cbeb93b546e540660e4fc0d23ee0fdd1efe702192a",
-      "created_at": 1798494321.5374248,
-      "checks": 1,
-      "next_check": 1798495553.7082026,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
