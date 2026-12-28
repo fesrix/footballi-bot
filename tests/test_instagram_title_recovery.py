@@ -687,3 +687,15 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
         self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], manual)
         self.assertFalse(packaging.reel_episode_title("پشت خط", "پشت خط\n#خبر #فوتبال"))
         self.assertFalse(packaging.reel_episode_title("موضوع دیگر درباره لیگ", title))
+
+    def test_complete_episode_subject_precedes_shorter_caption(self):
+        subject = "سارا نمونه: اگر سالن آماده شود، شاید مسابقه فردا برگزار شود"
+        expected = subject + " | پُشتِ خَط"
+        caption = "پشت خط/سارا نمونه درباره زمان مسابقه"
+        for title in (expected, "پشت خط/" + subject):
+            self.assertEqual(self.proposal_title(title, caption, private=True), expected)
+            for held in (False, True):
+                insert = self.run_queue(title, caption, hold=held)[2]
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"]), (expected, caption))

@@ -1075,13 +1075,19 @@ def reel_episode_title(title, caption):
             or contains_source_instruction(caption) or _SHORT_HARD_CORRECTION.search(caption)
             or re.search(r"اصلاحیه|واقعیت ندارد|صحت ندارد|نقل قول جعلی", caption)):
         return ""
+    # Preserve a complete source subject even if the caption also contains
+    # a shorter paraphrase. Only move the delimited show label.
+    existing = trusted_episode_subject(title)
+    if existing and specific_instagram_title(existing) and not _POSHTE_KHAT_PROSE_RE.search(existing):
+        styled = existing + " | " + POSHTE_KHAT_TITLE
+        return styled if specific_instagram_title(styled) else ""
     lines = list(description_lines(caption))
     if not lines:
         return ""
     lead = lines[0]
     if lead not in caption:
         return ""
-    if title != lead and specific_instagram_title(title) and not trusted_episode_subject(title):
+    if title != lead and specific_instagram_title(title):
         return ""
     subject = trusted_episode_subject(lead)
     if bare_episode_label(lead) and len(lines) > 1:
