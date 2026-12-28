@@ -1987,7 +1987,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 799,
+      "attempt_count": 800,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2058,7 +2058,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 674,
+      "attempt_count": 675,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2113,7 +2113,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 423,
+      "attempt_count": 424,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6033,7 +6033,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085326,
+  "max_seen_video_id": 1085329,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -137904,13 +137904,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T17:20:00.210523+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-28T14:02:10.435665+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -137927,35 +137927,8 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "17:20"
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 388,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 715,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 9,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 2,
-      "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "RsPjwrca6qU"
-    ]
+      ]
+    }
   },
   "last_short_upload_timestamp": 1798345904.627555,
   "learning": {
@@ -202613,6 +202586,8 @@
   },
   "last_successful_run_slot": 999147,
   "footballi_recent_publications": {
+    "1085329": 1798466529.932687,
+    "1085327": 1798466529.932687,
     "1085326": 1798465783.9037755,
     "1085325": 1798465387.8055825,
     "1085324": 1798465387.8055825,
@@ -202710,18 +202685,43 @@
     "1085075": 1798335074.1023307,
     "1085070": 1798329693.4889216,
     "1085069": 1798329693.4889216,
-    "1085068": 1798329693.4889216,
-    "1085067": 1798327884.5803397,
-    "1085066": 1798327884.5803397
+    "1085068": 1798329693.4889216
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T17:19:07.553341+03:30",
+    "fetched_at": "2026-12-28T17:31:36.403669+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085329,
+      "published_at": 1798466081.0,
+      "discovered_at": 1798466530.1906173,
+      "url": "https://footballi.net/video/1085329/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%DA%A9-%D9%86%DA%98%D8%A7%D8%AF-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D9%85%D8%A7%D9%86-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B1%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86",
+      "title": "صحبتهای نیک نژاد سرمربی اسمان گلستان پس از شکست مقابل مس رفسنجان",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | اختصاصی,مس رفسنجان,جام حذفی ایران,حواشی,جام حذفی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-f83b51d6-428f-4bc0-b6f3-7e12237210b8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/LMLxQGKyYO5026ZVByjHVdZQjQjrPwPzIqMHa7DD.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085329/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%DA%A9-%D9%86%DA%98%D8%A7%D8%AF-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D9%85%D8%A7%D9%86-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B1%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86",
+      "source_published_at": 1798466081.0,
+      "source_first_seen_at": 1798466529.932687,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798466530.190781,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085326,
       "published_at": 1798465690.0,
@@ -252761,8 +252761,16 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=RsPjwrca6qU\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/RsPjwrca6qU/monetization",
         "upload_reconciliation": "website_source_tag_v1",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=RsPjwrca6qU\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/RsPjwrca6qU/monetization",
         "video_id": "RsPjwrca6qU"
+      },
+      "footballi:1085329": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "2f2d4b50cad8f89bec1b94dba49ee266",
+        "generation": 1,
+        "sha256": "b9503b5d0a30dab3b0722a48b986b0d5c315b447b6bbaace1215c5d64f286199",
+        "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+        "card": "پیشنهاد انتشار\nصحبتهای نیک نژاد سرمربی اسمان گلستان پس از شکست مقابل مس رفسنجان\nhttps://footballi.net/video/1085329/%D8%B5%D8%AD%D8%A8%D8%AA%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%DA%A9-%D9%86%DA%98%D8%A7%D8%AF-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D9%85%D8%A7%D9%86-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B4%DA%A9%D8%B3%D8%AA-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%85%D8%B3-%D8%B1%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798466081.0\nویدیوی اصلی | 132 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798465741.2947748,
@@ -255071,7 +255079,8 @@
     "footballi:1085244": "excluded_content",
     "footballi:1085253": "excluded_content",
     "footballi:1085260": "excluded_content",
-    "footballi:1085289": "excluded_content"
+    "footballi:1085289": "excluded_content",
+    "footballi:1085327": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
