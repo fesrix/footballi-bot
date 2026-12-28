@@ -234572,7 +234572,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607001,
+    "offset": 141607002,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -252682,14 +252682,17 @@
         "video_id": "MCbd39b0gGM"
       },
       "footballi:1085324": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "e67b216c6a8afaab33051f78db748726",
         "generation": 1,
         "sha256": "057bd230fe6f55a4a12deb3c537aa7c7b20cbcee360144ebe70ff2d3ecdf2d4a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nشوت‌های قدرتمند بوندسلیگا در فصل 2026\nhttps://footballi.net/video/1085324/%D8%B4%D9%88%D8%AA-%D9%87%D8%A7%DB%8C-%D9%82%D8%AF%D8%B1%D8%AA%D9%85%D9%86%D8%AF-%D8%A8%D9%88%D9%86%D8%AF%D8%B3%D9%84%DB%8C%DA%AF%D8%A7-%D8%AF%D8%B1-%D9%81%D8%B5%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798464931.0\nشورت | 47 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4255
+        "message_id": 4255,
+        "decided_at": "2026-12-28T13:47:30.865372+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1085325": {
         "status": "waiting",
@@ -252702,13 +252705,16 @@
         "message_id": 4258
       }
     },
-    "updated_at": 1798465359.3754127,
+    "updated_at": 1798465650.8654,
     "keyboard_codes": [
+      "066D7BF9E256",
       "E67B216C6A8A"
     ],
-    "receipts": {},
+    "receipts": {
+      "4257": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
