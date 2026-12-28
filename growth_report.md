@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-27 → 2026-12-25
 - Tracked videos: 753
 - Queue size: 3
-- Uploads today: 6
+- Uploads today: 8
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
-- 4 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 10 videos: Waiting for editorial approval.
+- Found 3 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
+- 5 videos in the publishing queue at the end of the regular pass.
+- Sent 2 Telegram review cards.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 712 videos: The file did not pass the video quality or format checks.
-- Telegram review, 384 videos: Declined during Telegram review.
+- Telegram review, 713 videos: The file did not pass the video quality or format checks.
+- Telegram review, 385 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,13 +41,14 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 4; Shorts: 0; priority uploads: 1.
+- Regular long videos: 5; Shorts: 0; priority uploads: 1.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open aw3YbrFRDHU in Studio](https://studio.youtube.com/video/aw3YbrFRDHU/editor)
+- [Open NS9BkP16M6w in Studio](https://studio.youtube.com/video/NS9BkP16M6w/editor)
+- [Open qsVpawOMzZk in Studio](https://studio.youtube.com/video/qsVpawOMzZk/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -59,11 +60,11 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 281 mature samples, preferred Tehran times: 10:00, 16:00
 - short: 209 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 16:04 Tehran | Title style: direct | Queue factor: 1.0
+- Published at 16:36 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-28
-- Public uploads indexed: 703 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 706 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new

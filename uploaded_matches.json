@@ -202121,15 +202121,15 @@
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 82,
+      "read": 88,
       "write": 50,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -202141,14 +202141,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 82,
+      "read_units": 88,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1RVp6Sk9hazB6VFhwUmVVOVVXWE5OVkdNMVQwUkZNRTlFV1RKTmVtTjZUa1JKTlU1cGQybFdWMlExVmtWU2NHRnVXa3BqUnpGcVRrZEdURTB3VmxCbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZWSkhiSEZrYTJ4M1lsZE5NRmxWYzNwU1ZUazBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUUxRWF6Vk5lbWQzVG1wck1rMTZRWE5OVkdNMVQwUkZkMDlVYTNwUFJFRXlUMVJaZWsxRGQybFdWMlExVlZkd2VrNHhhRVpQUmxaeVRtczBOVlI2U1hoYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VtRnVUVE5YUlZVMFZsZHpNbFJxYkZCTmFrWnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -202402,7 +202402,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999145,
+  "last_successful_run_slot": 999146,
   "footballi_recent_publications": {
     "1085313": 1798462897.781874,
     "1085311": 1798462897.781874,
@@ -252376,11 +252376,12 @@
     },
     "updated_at": 1798462861.348359,
     "keyboard_codes": [
+      "38CD1D29E908",
       "1905C8C964CA"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
@@ -254695,7 +254696,7 @@
       "added": 0,
       "new_added": 0,
       "archive_added": 0,
-      "classified_attempts": 11
+      "classified_attempts": 14
     },
     "weekly": {
       "since": "2026-12-28",
@@ -254706,7 +254707,7 @@
       "mode": "auto",
       "date": "2026-12-28",
       "status": "ready",
-      "scanned": 703,
+      "scanned": 706,
       "unclassified": 1,
       "ambiguous": 128,
       "ambiguous_examples": [
@@ -263523,6 +263524,39 @@
           "clubs": [],
           "topic": "other"
         }
+      },
+      "qsVpawOMzZk": {
+        "title": "صحبتهای دنیامالی وزیر ورزش در کمیته ملی المپیک و واکنش علیرضا دبیر",
+        "published_at": "2026-12-28T13:06:35Z",
+        "generation": 4,
+        "signature": "793a4741316c6d8ca2d256462c7f097a08fc6eace7ace8421acbeaea1b4a28ba",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "NS9BkP16M6w": {
+        "title": "لحظه شمارش و اعلام نتایج آرای انتخابات کمیته ملی المپیک",
+        "published_at": "2026-12-28T13:06:18Z",
+        "generation": 4,
+        "signature": "76d8ae660fb20ea98bea767460c01f9164ec0963897af50d6e3417340dd2fa22",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "aw3YbrFRDHU": {
+        "title": "حواشی قبل از آغاز انتخابات کمیته ملی المپیک",
+        "published_at": "2026-12-28T12:35:18Z",
+        "generation": 4,
+        "signature": "b4c09b9ef3db26f85e3e6ebe3d4e7706f44ceb7f39b2201d531f5109dbae0987",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -264184,7 +264218,7 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798448836.7746148,
+      "attempt_at": 1798463301.3141239,
       "complete": true
     }
   }
