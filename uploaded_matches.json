@@ -139045,7 +139045,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T20:01:23.135014+00:00",
+    "finished_at": "2026-12-28T23:32:14.110624+03:30",
     "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -139068,6 +139068,24 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 393,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 734,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 24,
+      "short": 2,
+      "priority_summaries": 0,
+      "priority_editorial": 2,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798484378.846602,
@@ -203675,12 +203693,60 @@
         "reviewed_at": 1798486329,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyyj9bCeq_jxXKnXjd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "706d0ef3b808ed8ececcc069d35089928e14d0fe399cbc605dc4a0c79f3361ab",
+        "reviewed_at": 1798488162,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxFUMWGlEU31LUKrlV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "cd9edcd7ce4c22922d970a9f2484daab47960c272b1e1c98ae606dfa15d514b9",
+        "reviewed_at": 1798488162,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyyRpW9uhSfuF0b7o14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "53b91f505c719876a95ff1fe60c736ecaae79bb3e76bd3ca6da5439ff437cd9a",
+        "reviewed_at": 1798488162,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxRy-6aLMxZW97AmTN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "1c7888c69720d2fd0ab8ffbe009ccf26bc1a4eca47b134e05dc7a3e8a302a3bb",
+        "reviewed_at": 1798488163,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy-tvhJGSImqOezJnF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "e15c22038ce3b1543a310f8d42ec93c7cd62947f9bc216507562d58ac6072762",
+        "reviewed_at": 1798488163,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzz0yxElq4GXtTeIb54AaABAg.AeykOD3dD_aAeyoFskTj5W": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "71a15ea573adfb70ccb13707ad7f46e77cb92efed6275e9fc7b2a87bfc0a97d9",
+        "reviewed_at": 1798488163,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 275,
+      "read": 283,
       "write": 250,
       "moderation_write": 100
     },
@@ -203700,14 +203766,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 275,
+      "read_units": 283,
       "write_units": 250,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU5VVl6VlBSRTE0VFVSQmVVMTZWWE5OVkdNMVRucHJOVTU2YXpSTmVrVjNUVVJKZWs1VGQybFdWMlEyVkdwR2FHUnFTbXhTZWtKNFlqQndkMlZYZUhCT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1QwMVhSakpOYlZaSVRVaEdkbE51UWpWaVIyc3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5VVdYaE5WRTB6VDFSbk1rMXFXWE5OVkdNMVRucGpOVTVxUlhoTmVtTTFUMFJaZVU1cGQybFdWMlEwVldwR1ZsTnRTbXRhZW13eVdESm9RazFHY0hsalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1UwMVdWa3RaYlZKdVQxaGFabUZGUlhkWGJrcDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -203949,7 +204015,7 @@
             "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
-            "conversation.model_no_reply_needed": 8,
+            "conversation.model_no_reply_needed": 11,
             "other.removed": 3,
             "result.model_criticism_keep": 1,
             "conversation.draft_anchor_mismatch": 7,
@@ -203959,14 +204025,15 @@
             "conversation.draft_fact": 1,
             "conversation.invalid_or_missing": 3,
             "news.invalid_or_missing": 1,
-            "conversation.model_uncertain_keep": 3,
-            "news.model_delete": 1
+            "conversation.model_uncertain_keep": 5,
+            "news.model_delete": 1,
+            "nested.model_uncertain_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999159,
+  "last_successful_run_slot": 999160,
   "footballi_recent_publications": {
     "1085409": 1798488079.4116268,
     "1085406": 1798488079.4116268,
@@ -255294,14 +255361,18 @@
         "generation": 1,
         "sha256": "306fc04dab0c83ba2fee81a31698b4ec2f64ad5be28b3e8b2de1468e3c4bc258",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمنیر الحدادی: حضور در استقلال تجربه خیلی خوبی بود\nhttps://footballi.net/video/1085399/%D9%85%D9%86%DB%8C%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AE%D9%88%D8%A8%DB%8C-%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798486839.0\nویدیوی اصلی | 151 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمنیر الحدادی: حضور در استقلال تجربه خیلی خوبی بود\nhttps://footballi.net/video/1085399/%D9%85%D9%86%DB%8C%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D8%A7%D8%AF%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D8%AE%DB%8C%D9%84%DB%8C-%D8%AE%D9%88%D8%A8%DB%8C-%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798486839.0\nویدیوی اصلی | 151 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4351
       }
     },
     "updated_at": 1798486248.5220838,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "D8B41B510B20",
+      "AC099E4D3395"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -257618,22 +257689,22 @@
     "report_days": [],
     "daily": {
       "day": "2026-12-28",
-      "attempts": 0,
-      "added": 0,
-      "new_added": 0,
-      "archive_added": 0,
-      "classified_attempts": 51
+      "attempts": 6,
+      "added": 6,
+      "new_added": 5,
+      "archive_added": 1,
+      "classified_attempts": 52
     },
     "weekly": {
       "since": "2026-12-28",
-      "new_added": 0,
-      "archive_added": 0
+      "new_added": 5,
+      "archive_added": 1
     },
     "summary": {
       "mode": "auto",
       "date": "2026-12-28",
-      "status": "deferred (YouTube HTTP 404)",
-      "scanned": 725,
+      "status": "ready",
+      "scanned": 726,
       "unclassified": 4,
       "ambiguous": 128,
       "ambiguous_examples": [
@@ -257663,8 +257734,8 @@
         {
           "title": "مصاحبه‌های فوتبال ایران | Shorts",
           "videos": 6,
-          "required": 6,
-          "reason": "recent_demand",
+          "required": 0,
+          "reason": "existing_private_or_ambiguous",
           "demand_signals": 2,
           "examples": [
             "5A8yyByGDhc",
@@ -257805,13 +257876,16 @@
           "related": 8
         }
       ],
-      "added_today": 0,
-      "archive_added_today": 0,
-      "new_added_today": 0,
+      "queued": 10,
+      "verified_missing": 0,
+      "missing_examples": [],
+      "added_today": 6,
+      "archive_added_today": 1,
+      "new_added_today": 5,
       "weekly": {
         "since": "2026-12-28",
-        "new_added": 0,
-        "archive_added": 0
+        "new_added": 5,
+        "archive_added": 1
       }
     },
     "videos": {
@@ -266686,6 +266760,17 @@
           ],
           "topic": "other"
         }
+      },
+      "C0lNJmYVMXw": {
+        "title": "فراز کمالوند: هدف خیبر بازی هجومی مقابل استقلال است",
+        "published_at": "2026-12-28T18:59:58Z",
+        "generation": 4,
+        "signature": "3d6a1b360d829fad01f54734c16f01d9c2c019b1039cd6f9f59c182d43221965",
+        "checked_day": "2026-12-28",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
       }
     },
     "scan": {
@@ -267357,8 +267442,8 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798483625.2220228,
-      "complete": false
+      "attempt_at": 1798488164.884627,
+      "complete": true
     }
   }
 }
