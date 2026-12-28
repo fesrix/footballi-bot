@@ -139398,6 +139398,16 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 403,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 741,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798495498.164889,
@@ -256779,14 +256789,17 @@
         "generation": 1,
         "sha256": "a517424b2a55a00b8b22d5e5cc621d52c939160927362aafddd6fc43f438a3b4",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nواکنش علی علیپور به انتقادها به دلیل جوانگرایی از قلعه نویی\nhttps://footballi.net/video/1085443/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%B9%D9%84%DB%8C-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%D8%A8%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D9%87%D8%A7-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%AC%D9%88%D8%A7%D9%86%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798495636.0\nویدیوی اصلی | 284 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nواکنش علی علیپور به انتقادها به دلیل جوانگرایی از قلعه نویی\nhttps://footballi.net/video/1085443/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%B9%D9%84%DB%8C-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%D8%A8%D9%87-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D9%87%D8%A7-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%AC%D9%88%D8%A7%D9%86%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%82%D9%84%D8%B9%D9%87-%D9%86%D9%88%DB%8C%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798495636.0\nویدیوی اصلی | 284 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4428
       }
     },
     "updated_at": 1798495428.6280243,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "0249E93B3758"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -268846,16 +268859,17 @@
       "url": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/988482536_29534118849586287_717287873770398894_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjM3Njg1MjA5MTkwNDAwOTE2OTEwMzYyMTkwNjM2MTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=k2fl7YIvt_wQ7kNvwFKgK0P&_nc_oc=AdrYeWF5Q7d-z1NZvbh7wtfUN6YaUJj1PhWl0le_ehvmr0-se-I93WbHkPnAcDvcParAxRXT9QCO5ab5xwINh8Y1&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=ndEF8Ec5M_KLF24ytpoH3g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQZ3_Wwj9BVmIWiOQ_FA8mII7Unp9ap7GIU51vxyxCrgIQ&oe=6B38A240",
       "sha256": "5f86010f6ef283eff4ebf064cc9088c290a16050fcb04692ceccc627434794cc",
       "created_at": 1798494510.5226078,
-      "checks": 1,
-      "next_check": 1798495729.1721816
+      "checks": 2,
+      "next_check": 1798497319.2712054,
+      "sending": true
     },
     "cAAB8_bwaFY": {
       "source_id": "instagram:Dhgb3hBNRbj",
       "url": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/972601915_1719562386421088_2203459217904220538_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjM2OTQyNjE2ODk0NDM1NTE3MTk1NjIzODMwODc3NTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=wypkMUSAcS0Q7kNvwHg_6TQ&_nc_oc=Adq1aypyvxCgaMtyWE1UmA9LX-2qi2WxtIhWcD9eMa5TZxY0PeUFIdR3II-sKDrsLGhvfVelJgieWrBeQOF_u-SG&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=vfcWaTSVZNmqBAB03GqI2g&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbjhqaAJ2Ony2uwxHufekBcl7sXZebOOjXwBHDm0kNY_Q&oe=6B38C2EB",
       "sha256": "a775675c12072e65ec3674be2d733cac790e7181c3f538e3631c20560db8aa21",
       "created_at": 1798494518.4950392,
-      "checks": 1,
-      "next_check": 1798495729.1721816
+      "checks": 2,
+      "next_check": 1798497319.2712054
     },
     "MBUdFVw6-Zs": {
       "source_id": "instagram:DhgdNn6t_TL",
