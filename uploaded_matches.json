@@ -2013,7 +2013,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 810,
+      "attempt_count": 811,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2084,7 +2084,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 685,
+      "attempt_count": 686,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2139,7 +2139,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 434,
+      "attempt_count": 435,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2152,6 +2152,52 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1085367,
+      "published_at": 1798476772.0,
+      "discovered_at": 1798477335.5103042,
+      "url": "https://footballi.net/video/1085367/%D8%AD%D9%85%DB%8C%D8%AF-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%86%D8%B8%D8%B1%D9%87%D8%A7-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C-%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA",
+      "title": "حمید عزیزی: این اختلاف نظرها شیرینی مجمع است",
+      "description": "حمید عزیزی عضو هیئت اجرایی کمیته ملی المپیک: نظرات فنی گفته شد، اما با مدیریت رئیس جلسه و وزیر ورزش، موضوع به خوبی مدیریت شد و در نهایت به خیر گذشت. این اختلاف نظرها شیرینی مجمع است",
+      "source_editorial_description": "حمید عزیزی عضو هیئت اجرایی کمیته ملی المپیک: نظرات فنی گفته شد، اما با مدیریت رئیس جلسه و وزیر ورزش، موضوع به خوبی مدیریت شد و در نهایت به خیر گذشت. این اختلاف نظرها شیرینی مجمع است",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-a1a3ebe9-6d62-435c-b74d-7f72d51e4fab.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/wfwtaffX6CjcowNtuEZ9TpBvQbtkkZsWRlTYzr2j.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085367/%D8%AD%D9%85%DB%8C%D8%AF-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%86%D8%B8%D8%B1%D9%87%D8%A7-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C-%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798476772.0,
+      "source_first_seen_at": 1798477333.9826155,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798477335.510499,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 191.391,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-28T16:52:52+00:00",
+        "duration_seconds": 191.391,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -6092,7 +6138,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085370,
+  "max_seen_video_id": 1085372,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -138649,13 +138695,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T20:33:39.489219+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-28T17:31:21.090459+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 3,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -138672,36 +138718,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "20:33"
-    },
-    "publication_routes": {
-      "telegram_review": 3
-    },
-    "end_screen_video_ids": [
-      "n-BKybajKnw",
-      "7DGC_wDFGZw",
-      "s6Ojul8WgT0"
-    ],
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 392,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 724,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 23,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 2,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -203423,6 +203440,8 @@
   },
   "last_successful_run_slot": 999154,
   "footballi_recent_publications": {
+    "1085372": 1798479080.1355336,
+    "1085371": 1798479080.1355336,
     "1085370": 1798477333.9826155,
     "1085369": 1798477333.9826155,
     "1085368": 1798477333.9826155,
@@ -203520,18 +203539,70 @@
     "1085165": 1798385480.531356,
     "1085164": 1798385480.531356,
     "1085161": 1798383694.3466468,
-    "1085157": 1798381893.4085448,
-    "1085155": 1798381893.4085448,
-    "1085154": 1798381893.4085448
+    "1085157": 1798381893.4085448
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T20:31:40.403294+03:30",
+    "fetched_at": "2026-12-28T21:00:57.521586+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085372,
+      "published_at": 1798477910.0,
+      "discovered_at": 1798479080.7131534,
+      "url": "https://footballi.net/video/1085372/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "title": "صحبت های بختیاری‌ زاده سرمربی استقلال پیش از بازی با خیبر خرم‌آباد",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | استقلال,خیبر خرم آباد,سهراب بختیاری‌زاده,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-9972f6c7-a830-4f9b-942b-77dd6394c4d1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/zry0RdutRzrusUvGaW1Z4ZLYFPwxJXSwX4oncgXM.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085372/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "source_published_at": 1798477910.0,
+      "source_first_seen_at": 1798479080.1355336,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798479080.713299,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085371,
+      "published_at": 1798477352.0,
+      "discovered_at": 1798479081.0902169,
+      "url": "https://footballi.net/video/1085371/%D8%AD%D8%B6%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AA%D9%84-%D8%AF%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%B4%D8%A7%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "حضور هواداران خیبر مقابل هتل در حمایت از شاگردان کمالوند پیش از بازی با استقلال",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | فراز کمالوند,خیبر خرم آباد,حواشی,لیگ برتر ایران,هواداران خیبر خرم آباد",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-dc73ca1d-7e6a-43a8-bae9-37b71f652954.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/92afFAwFGpXji2rNzv6AgJdOrAByGBXLQMhrrlCt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085371/%D8%AD%D8%B6%D9%88%D8%B1-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%87%D8%AA%D9%84-%D8%AF%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%B4%D8%A7%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798477352.0,
+      "source_first_seen_at": 1798479080.1355336,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798479081.0904334,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085370,
       "published_at": 1798477138.0,
@@ -203618,33 +203689,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1085367,
-      "published_at": 1798476772.0,
-      "discovered_at": 1798477335.5103042,
-      "url": "https://footballi.net/video/1085367/%D8%AD%D9%85%DB%8C%D8%AF-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%86%D8%B8%D8%B1%D9%87%D8%A7-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C-%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA",
-      "title": "حمید عزیزی: این اختلاف نظرها شیرینی مجمع است",
-      "description": "حمید عزیزی عضو هیئت اجرایی کمیته ملی المپیک: نظرات فنی گفته شد، اما با مدیریت رئیس جلسه و وزیر ورزش، موضوع به خوبی مدیریت شد و در نهایت به خیر گذشت. این اختلاف نظرها شیرینی مجمع است",
-      "source_editorial_description": "حمید عزیزی عضو هیئت اجرایی کمیته ملی المپیک: نظرات فنی گفته شد، اما با مدیریت رئیس جلسه و وزیر ورزش، موضوع به خوبی مدیریت شد و در نهایت به خیر گذشت. این اختلاف نظرها شیرینی مجمع است",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/28/tus-a1a3ebe9-6d62-435c-b74d-7f72d51e4fab.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/wfwtaffX6CjcowNtuEZ9TpBvQbtkkZsWRlTYzr2j.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085367/%D8%AD%D9%85%DB%8C%D8%AF-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%A7%DB%8C%D9%86-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81-%D9%86%D8%B8%D8%B1%D9%87%D8%A7-%D8%B4%DB%8C%D8%B1%DB%8C%D9%86%DB%8C-%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D8%B3%D8%AA",
-      "source_published_at": 1798476772.0,
-      "source_first_seen_at": 1798477333.9826155,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798477335.510499,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1085363,
@@ -254309,7 +254353,7 @@
         "result": "رد شد."
       },
       "footballi:1085367": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "c17922abf68f8b5f123a463105ebf40b",
         "generation": 1,
@@ -254325,17 +254369,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1798479050.1061716,
     "keyboard_codes": [
       "C17922ABF68F"
     ],
-    "receipts": {
-      "4330": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
