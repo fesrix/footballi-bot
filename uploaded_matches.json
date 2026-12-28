@@ -237151,7 +237151,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607033,
+    "offset": 141607036,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -255773,9 +255773,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhgV736N-h2/\n/title 11C1A3C52988 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4378
+        "instagram_editorial_title": {
+          "title": "منیر الحدادی: از حضور در استقلال خوشحالم و خاطرات خوبی دارم",
+          "sha256": "71e9301d165de603e7ef26d42cfbc9009ac0ba6700d9104da01f866568ce3069",
+          "button_id": "11c1a3c5298865671ffbb28c1b676945"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "instagram:DhgUPW8NK3q": {
         "status": "approved",
@@ -255794,9 +255799,14 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhgUPW8NK3q/\n/title 94B02F3C4BDA عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4379
+        "instagram_editorial_title": {
+          "title": "اگر توپ دوم وارد محوطه جریمه شود، تصمیم داور چیست؟",
+          "sha256": "dbca7fc5d8ebb82ffc21b25b619808935007e7196c56392f6007bc865313d9e9",
+          "button_id": "94b02f3c4bdaa512b8cec1efafa14053"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       },
       "footballi:1085417": {
         "status": "rejected",
@@ -255811,21 +255821,28 @@
         "result": "رد شد."
       },
       "footballi:1085420": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "0af38913cf901c9a87aff189e9305f40",
         "generation": 1,
         "sha256": "b2bccee0c8b7f1fa717fb4c420f145aec7c35abe988cf39741250a42055e7486",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nعلی علیپور: کنعانی میتوانست بازی نکند ولی مصدومیتش تشدید شد\nhttps://footballi.net/video/1085420/%D8%B9%D9%84%DB%8C-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-%DA%A9%D9%86%D8%B9%D8%A7%D9%86%DB%8C-%D9%85%DB%8C%D8%AA%D9%88%D8%A7%D9%86%D8%B3%D8%AA-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%86%DA%A9%D9%86%D8%AF-%D9%88%D9%84%DB%8C-%D9%85%D8%B5%D8%AF%D9%88%D9%85%DB%8C%D8%AA%D8%B4-%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798490031.0\nویدیوی اصلی | 126 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4380
+        "message_id": 4380,
+        "decided_at": "2026-12-28T20:43:07.443326+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798490138.527724,
+    "updated_at": 1798490587.4442594,
     "keyboard_codes": [
       "0AF38913CF90"
     ],
-    "receipts": {},
+    "receipts": {
+      "4382": "رد شد.",
+      "4383": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
+      "4384": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
