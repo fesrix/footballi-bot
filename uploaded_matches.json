@@ -137726,7 +137726,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T13:31:23.764209+00:00",
+    "finished_at": "2026-12-28T17:02:25.713226+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -137750,6 +137750,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 385,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 714,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 7,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 1,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798345904.627555,
@@ -202088,20 +202106,36 @@
         "reviewed_at": 1798461717,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzlR2I2DoVlrVxa5NN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f52646771ab87822bb0d70bb549941fb2ae556646499f3aff8387ab1521bd0ce",
+        "reviewed_at": 1798464762,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx3aluUb9uIsSM4k9x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5a64d0ea180823fd5b35985f4fd2cb0779bff7208bff11c2fa443985e3871618",
+        "reviewed_at": 1798464762,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 88,
+      "read": 96,
       "write": 50,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -202113,14 +202147,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 88,
+      "read_units": 96,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUUxRWF6Vk5lbWQzVG1wck1rMTZRWE5OVkdNMVQwUkZkMDlVYTNwUFJFRXlUMVJaZWsxRGQybFdWMlExVlZkd2VrNHhhRVpQUmxaeVRtczBOVlI2U1hoYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VtRnVUVE5YUlZVMFZsZHpNbFJxYkZCTmFrWnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1VVRYcE5la1Y0VG5wRmQwMTZaM05OVkdNMVQwUkJNVTE2VFhwTlZFVXpUVlJCZWs5RGQybFdWMlEyVTFkT2RscEZiM3BrTWtwTFlrUmFNRkp1VW10WGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1Nsa3lPV3RUYWs0eldXdHdjMDV1VWtka1IxSmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -202362,7 +202396,7 @@
             "conversation.model_delete": 3,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
-            "conversation.model_no_reply_needed": 3,
+            "conversation.model_no_reply_needed": 5,
             "other.removed": 1,
             "result.model_criticism_keep": 1,
             "conversation.draft_anchor_mismatch": 3,
@@ -202374,7 +202408,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999146,
+  "last_successful_run_slot": 999147,
   "footballi_recent_publications": {
     "1085317": 1798464683.0177646,
     "1085316": 1798464683.0177646,
@@ -202537,7 +202571,9 @@
       "discovery_timestamp": 1798464683.7641768,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1085313,
@@ -252404,17 +252440,19 @@
         "generation": 1,
         "sha256": "326c810fd34c523bddcce0f04623f31937172db4769f276019b14a65ea42cbe4",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتمرین بوکس آنتونی گوردون در تعطیلات کریسمس\nhttps://footballi.net/video/1085317/%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%A8%D9%88%DA%A9%D8%B3-%D8%A2%D9%86%D8%AA%D9%88%D9%86%DB%8C-%DA%AF%D9%88%D8%B1%D8%AF%D9%88%D9%86-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798463698.0\nشورت | 19 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتمرین بوکس آنتونی گوردون در تعطیلات کریسمس\nhttps://footballi.net/video/1085317/%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%A8%D9%88%DA%A9%D8%B3-%D8%A2%D9%86%D8%AA%D9%88%D9%86%DB%8C-%DA%AF%D9%88%D8%B1%D8%AF%D9%88%D9%86-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798463698.0\nشورت | 19 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4239
       }
     },
     "updated_at": 1798462861.348359,
     "keyboard_codes": [
+      "02E2B85E6889",
       "38CD1D29E908",
       "1905C8C964CA"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
