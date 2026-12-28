@@ -231069,7 +231069,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141606988,
+    "offset": 141606989,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -248980,23 +248980,29 @@
         "result": "رد شد."
       },
       "footballi:1085286": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "1344fa670c77efb5a939d4e783de5c1d",
         "generation": 1,
         "sha256": "e641a53c08598fce91178189279e6aaf7a3995d14bacb6463cdf49ef8d729c49",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nدرخشش مسی ۱۸ ساله مقابل یوونتوس؛ ظهور یک نابغه!\nhttps://footballi.net/video/1085286/%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D9%85%D8%B3%DB%8C-%DB%B1%DB%B8-%D8%B3%D8%A7%D9%84%D9%87-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3-%D8%B8%D9%87%D9%88%D8%B1-%DB%8C%DA%A9-%D9%86%D8%A7%D8%A8%D8%BA%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798450954.0\nویدیوی اصلی | 995 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4203
+        "message_id": 4203,
+        "decided_at": "2026-12-28T10:31:09.493807+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798450284.2805743,
+    "updated_at": 1798453869.4938385,
     "keyboard_codes": [
       "1344FA670C77"
     ],
-    "receipts": {},
+    "receipts": {
+      "4205": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
