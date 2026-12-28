@@ -2019,7 +2019,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 823,
+      "attempt_count": 824,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2090,7 +2090,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 698,
+      "attempt_count": 699,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2145,7 +2145,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 447,
+      "attempt_count": 448,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2213,16 +2213,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798488367.7757528,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 64.6,
       "full_reel_attempt_key": "3158b170e83c62d61038ec2d99a6fab91513476a1c50b6f03ba346a9aea060e3",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-28T19:51:07+00:00",
+        "duration_seconds": 64.6,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": "vetted_source_fallback",
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -139101,8 +139114,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-28T23:42:38.646740+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-28T20:15:07.069579+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -139124,24 +139137,6 @@
       "changes": [
         "main"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 396,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 734,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 24,
-      "short": 2,
-      "priority_summaries": 0,
-      "priority_editorial": 2,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798484378.846602,
@@ -204210,7 +204205,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-28T23:41:51.356700+03:30",
+    "fetched_at": "2026-12-28T23:44:46.354010+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -255468,7 +255463,7 @@
         "result": "رد شد."
       },
       "instagram:DhgSvLAt18g": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "a3202f072407cb796dab28451dfc2d64",
         "generation": 1,
@@ -255484,14 +255479,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "علی پاکدامن: اگر سردار آزمون به استقلال بیاید، می‌تواند در دو سال ۱۰۰ گل بزند",
           "sha256": "a2983aa8c53b1199d609f7369680265291b2437c0321350c37dda592aaf35555",
           "button_id": "a3202f072407cb796dab28451dfc2d64"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "footballi:1085411": {
         "status": "rejected",
@@ -255508,9 +255504,7 @@
     },
     "updated_at": 1798488880.7765038,
     "keyboard_codes": [],
-    "receipts": {
-      "4366": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
