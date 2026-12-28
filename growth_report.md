@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-26 → 2026-12-24
-- Tracked videos: 750
+- Tracked videos: 752
 - Queue size: 3
 - Uploads today: 4
 
@@ -24,18 +24,18 @@
 - Telegram review, 374 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 284 | 2481013 | 1124996.0 | 2309 |
-| VIDEO | 425 | 391662 | 699301.0 | 701 |
+| SHORTS | 284 | 2480807 | 1124970.0 | 2310 |
+| VIDEO | 426 | 391613 | 699218.0 | 702 |
 | SUMMARY | 19 | 44511 | 159521.0 | 85 |
-| POSHTE_KHAT | 13 | 8511 | 19726.0 | 17 |
+| POSHTE_KHAT | 14 | 8508 | 19726.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3897 | 10632.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
@@ -48,15 +48,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-24 | Revision: 8dfb0eb966e83647
+- Data through: 2026-12-24 | Revision: 4cda2d7e7c409edc
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 271 mature samples, preferred Tehran times: 16:00
-- short: 204 mature samples, preferred Tehran times: 12:00, 19:00
+- main: 275 mature samples, preferred Tehran times: 10:00, 16:00
+- short: 205 mature samples, preferred Tehran times: 12:00, 19:00
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-28
-- Public uploads indexed: 700 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ai_unavailable | Tehran date: 2026-12-28
+- Public uploads indexed: 702 | Awaiting classification: 2 | Reviewed against archive decisions: 141 | Ambiguous: 128 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 0 archive, 0 new
