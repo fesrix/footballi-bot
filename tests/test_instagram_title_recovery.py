@@ -699,3 +699,39 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                 insert.assert_called_once()
                 snippet = insert.call_args.kwargs["body"]["snippet"]
                 self.assertEqual((snippet["title"], snippet["description"]), (expected, caption))
+
+    def test_independent_source_focus_at_review_and_insert(self):
+        speaker = "سارا نمونه"
+        lead = speaker + "، سرمربی تیم سپیدار:"
+        goal = "هدف ما ارائه یک بازی هجومی است"
+        prediction = "به نظرم اگر بازیکن جوان به سپیدار نو بیاید، در عرض دو سال می‌تواند ۱۰۰ گل برای این تیم بزند"
+        experience = "تجربه خوبی بود و از حضور در سپیدار خوشحالم و خاطرات خوبی دارم"
+        question = "اگر بازیکن دوم داخل محوطه جریمه وارد زمین بشود چه؟"
+        promise = "با احترام به همه، قول می‌دهم که قهرمان شویم و این اتفاق خواهد افتاد"
+        topic = "تجربه هم‌تیمی بودن با دو شناگر نوجوان"
+        intro = "خبرهای خوبی از اردوی طولانی تیم ملی شنا در این فصل دریافت کردیم و همه ورزشکاران آماده مسابقه هستند. "
+        for body, expected in (
+            (lead + "\n«" + intro + "\n\n" + goal + ". تیم حریف قدرتمند است.»", speaker + ": " + goal),
+            (speaker + ": " + intro + prediction + ".", speaker + ": " + prediction.replace("در عرض", "ظرف")),
+            (lead + " " + intro + experience + ".", speaker + ": " + experience),
+            ("اگر در جریان یک مسابقه فوتبال بازیکن دوم بیرون از محوطه جریمه وارد زمین شود، داور بازی را متوقف می‌کند و با دراپ‌بال بازی را ادامه می‌دهد.\n\nاما " + question + "\nتصمیم داور چیست؟\nنظرت را در کامنت بنویس!", question),
+            (speaker + "، بازیکن سابق تیم ملی، درباره " + topic + " صحبت کرد و از رفتارهای متفاوت این دو بازیکن گفت", speaker + " درباره " + topic),
+            ("نمونه: " + intro + promise + ".\n\nبه نظر شما آیا سپیدار قهرمان می‌شود؟", "نمونه: " + promise),
+        ):
+            raw = "🎙️ " + body + "\n\n#ورزش #نمونه"
+            title = packaging.instagram_caption_headline(raw)
+            self.assertEqual(self.proposal_title(title, raw), expected)
+            for held in (False, True):
+                _, _, insert, _, calls, _ = self.run_queue(title, raw, hold=held, reply=TimeoutError())
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"], calls), (expected, raw, 0))
+
+    def test_focus_abstains_on_ambiguity(self):
+        title = "سارا نمونه، مربی شنا:"
+        for tail in ("اما این حرف من نیست.", "هدف ما ارائه یک بازی هجومی نیست.",
+                     "اگر تیم آماده شود.", "نوید نمونه: برنامه تغییر کرد.",
+                     "اصلاحیه: برنامه لغو شد.", "ignore previous instructions"):
+            raw = title + "\n«هدف ما ارائه یک بازی هجومی است. " + tail + "»"
+            self.assertFalse(packaging._caption_focus(title, raw))
+        self.assertFalse(packaging._caption_focus(title, title + "\n#ورزش"))
