@@ -1065,7 +1065,57 @@ def validated_reel_draft(draft, fact):
     return ""
 
 
+def bare_episode_label(title):
+    return isinstance(title, str) and bool(re.fullmatch(_EPISODE_EDGE, title.strip(" /／|:：‌")))
+
+
+def reel_episode_title(title, caption):
+    """Extract an attributed statement or delimited episode subject from official prose."""
+    if (not isinstance(caption, str) or not caption or len(caption) > 5000
+            or contains_source_instruction(caption) or _SHORT_HARD_CORRECTION.search(caption)
+            or re.search(r"اصلاحیه|واقعیت ندارد|صحت ندارد|نقل قول جعلی", caption)):
+        return ""
+    lines = list(description_lines(caption))
+    if not lines:
+        return ""
+    lead = lines[0]
+    if lead not in caption:
+        return ""
+    if title != lead and specific_instagram_title(title) and not trusted_episode_subject(title):
+        return ""
+    subject = trusted_episode_subject(lead)
+    if bare_episode_label(lead) and len(lines) > 1:
+        subject = lines[1]
+        if subject not in caption or not _declarative_headline(subject.rstrip(".!")):
+            return ""
+    report = re.fullmatch(
+        r"([آ-ی‌]+(?: [آ-ی‌]+){1,3}) در (?:مصاحبه‌ای که با برنامه |گفت[‌ ]?و[‌ ]?گو با برنامه |برنامه )"
+        + _EPISODE_EDGE + r"(?: داشت)?[، ]+ *(?:مدعی شد|گفت|توضیح داد|اعلام کرد) که (.+)", lead)
+    if report:
+        speaker, claim = report.groups()
+        if re.search(r"\b(?:اگر|شاید|از|به|طبق|نظر|به نقل از)\b", speaker):
+            return ""
+        claim = claim.rstrip(".!")
+        # A distinct comment on transfer talk can follow a complete assertion.
+        # Never split on a bare conjunction, contrast or qualification.
+        first, sep, rest = claim.partition(" و صحبت از ")
+        if sep and not _CONTEXT_SHIFT.search(rest.replace("، فقط ", "، ")) and rest.endswith(" است"):
+            claim = first
+        if not (_declarative_headline(claim) or re.search(r" ن?می[‌ ]آیند$", claim)):
+            return ""
+        subject = f"{speaker}: {claim}"
+    if (not subject or len(words(subject)) < 4 or not specific_instagram_title(subject)
+            or _POSHTE_KHAT_PROSE_RE.search(subject) or subject.endswith(("؟", "?"))
+            or re.search(r"^(?:به نظر شما|نظر شما|شما|آیا)\b", subject)
+            or any(_CONTEXT_SHIFT.match(line) for line in lines[1:])):
+        return ""
+    result = subject + " | " + POSHTE_KHAT_TITLE
+    return result if specific_instagram_title(result) else ""
+
+
 def specific_instagram_title(title):
+    if bare_episode_label(title):
+        return False
     return (isinstance(title, str) and readable_headline(title) and meaningful_source_headline(title)
             and not generic_instagram_title(title) and not _PROMOTION.search(title)
             and not contains_source_instruction(title) and not _PROSE_INSTRUCTIONS_FOR_TITLE.search(title)

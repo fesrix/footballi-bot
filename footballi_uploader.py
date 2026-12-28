@@ -526,12 +526,12 @@ def short_caption_packaging(candidate):
     return (titles[0] if titles else ""), source_packaging.short_caption_narrative(source, caption), evidence
 
 
-def verified_reel_caption(candidate, record, *, held):
+def verified_reel_caption(candidate, record, *, held, allow_episode=False):
     approval = telegram.owner_approval(telegram.source_id(candidate), record or {})
     if (not approval or record.get("status") != "approved"
             or not official_instagram_short(candidate, candidate.get("verified_is_short") is True,
                                             approval.get("route"))
-            or instagram_caption_error(candidate) or footballi_show(candidate)
+            or instagram_caption_error(candidate) or (footballi_show(candidate) and not allow_episode)
             or (held and record.get("instagram_title_required") is not True)):
         return None
     return candidate["instagram_raw_caption"]
@@ -557,6 +557,9 @@ def full_reel_attempt_key(candidate, card, *, held):
 
 def automatic_instagram_title(candidate, record, *, held=False):
     """Recompute from saved official text, without a provider or queue edits."""
+    if footballi_show(candidate) == "POSHTE_KHAT":
+        raw = verified_reel_caption(candidate, record, held=held, allow_episode=True)
+        return source_packaging.reel_episode_title(publication_source_title(candidate), raw)
     caption = verified_reel_caption(candidate, record, held=held)
     if caption is None:
         return ""
@@ -3462,6 +3465,9 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                                                         candidate.get("instagram_raw_caption") or "")
             if quote:
                 title = quote
+            if footballi_show(candidate) == "POSHTE_KHAT":
+                title = source_packaging.reel_episode_title(
+                    publication_source_title(candidate), candidate.get("instagram_raw_caption")) or title
         hold = (originals.review_prohibited(candidate, downloaded, {"title": title})
                 if originals.official_reel(candidate) else originals.prohibited(candidate, downloaded, title))
         if not manual_revision and hold:

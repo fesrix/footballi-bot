@@ -513,9 +513,9 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                 lead=packaging.instagram_caption_headline(raw)
                 self.assertEqual(packaging.compact_instagram_caption(lead,raw),"")
 
-    def proposal_title(self, title, raw):
+    def proposal_title(self, title, raw, *, private=False):
         from test_instagram_review_recovery import reel
-        item = reel(title=title, description=raw, instagram_raw_caption=raw)
+        item = reel(instagram_private_review_required=private, title=title, description=raw, instagram_raw_caption=raw)
         state = {"originals_waiting": [item], "telegram_review": {"items": {}}}
         reviewer = Mock()
         reviewer.send_card.return_value = True
@@ -661,3 +661,29 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                          ("مریم نمونه: تیم شنا هنوز برای مسابقه آماده نیست", raw, 0))
         full = full.replace("مریم", "سارا")
         self.run_queue(title, raw, scan=scan)[2].assert_not_called()
+
+    def test_programme_statement_is_not_just_a_brand(self):
+        first = "دو بازیکن در این مقطع زمانی به سپیدار نمی‌آیند"
+        title = ("نوید نمونه در مصاحبه‌ای که با برنامه پشت خط فوتبالی داشت، مدعی شد که "
+                 + first + " و صحبت از جذب آن‌ها، فقط بازی رسانه‌ای مدیران تیم است!")
+        for lead, expected in (
+            (title, "نوید نمونه: " + first),
+            ("پُشتِ خَط/سارا نمونه: تیم شنا هنوز آماده نیست", "سارا نمونه: تیم شنا هنوز آماده نیست"),
+            ("پشت خط\nنیما نمونه: مسابقه فردا لغو شد", "نیما نمونه: مسابقه فردا لغو شد"),
+        ):
+            raw = "🎙️" + lead + "\n\n#نمونه #والیبال"
+            source = lead.splitlines()[0]
+            result = expected + " | پُشتِ خَط"
+            self.assertEqual(self.proposal_title(source, raw, private=True), result)
+            for held in (True, False):
+                _, _, insert, _, calls, _ = self.run_queue(source, raw, hold=held)
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"], calls), (result, raw, 0))
+        for label in ("پشت خط", "پُشتِ خَط"):
+            self.run_queue(label, label + "\n#نمونه", hold=False)[2].assert_not_called()
+        manual = "توضیحات نوید نمونه درباره جذب بازیکن"
+        insert = self.run_queue(title, title, manual=manual)[2]
+        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], manual)
+        self.assertFalse(packaging.reel_episode_title("پشت خط", "پشت خط\n#خبر #فوتبال"))
+        self.assertFalse(packaging.reel_episode_title("موضوع دیگر درباره لیگ", title))
