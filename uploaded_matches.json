@@ -2083,7 +2083,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 887,
+      "attempt_count": 888,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2154,7 +2154,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 762,
+      "attempt_count": 763,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2209,7 +2209,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 511,
+      "attempt_count": 512,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3371,7 +3371,7 @@
     "count": 31
   },
   "last_upload_timestamp": 1798542316.899242,
-  "last_apify_check": 1798547379.2077029,
+  "last_apify_check": 1798548769.571758,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6332,7 +6332,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085530,
+  "max_seen_video_id": 1085533,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -143720,9 +143720,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T16:02:28.234745+03:30",
-    "new_web_candidates": 1,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-29T12:53:14.216031+00:00",
+    "new_web_candidates": 3,
+    "new_instagram_candidates": 2,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -143734,7 +143734,7 @@
     },
     "live_scores": {
       "status": "ok",
-      "fixtures": 7,
+      "fixtures": 6,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
@@ -143744,24 +143744,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 758,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 21,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 6
     }
   },
   "last_short_upload_timestamp": 1798544451.319562,
@@ -211397,6 +211379,9 @@
   },
   "last_successful_run_slot": 999193,
   "footballi_recent_publications": {
+    "1085533": 1798548793.1471436,
+    "1085532": 1798548793.1471436,
+    "1085531": 1798548793.1471436,
     "1085530": 1798547534.012193,
     "1085529": 1798547401.6818824,
     "1085528": 1798547401.6818824,
@@ -211493,97 +211478,261 @@
     "1085358": 1798474249.0950518,
     "1085357": 1798474249.0950518,
     "1085356": 1798473691.350588,
-    "1085354": 1798473691.350588,
-    "1085353": 1798473691.350588,
-    "1085352": 1798473691.350588,
-    "1085350": 1798473691.350588
+    "1085354": 1798473691.350588
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "2c03328e5d7c6312",
+        "fixture_id": "0adcd6572f95e983",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T16:01:54.533702+03:30",
+        "kickoff_at": "2026-12-29T16:22:51.953542+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+        "fetched_at": "2026-12-29T16:22:51.953542+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "1c69b577ac81ccb4",
+        "fixture_id": "9a7f691a9607abb0",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T16:15:00+03:30",
+        "kickoff_at": "2026-12-29T16:22:51.953542+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+        "fetched_at": "2026-12-29T16:22:51.953542+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "bf307518b34c9d87",
+        "fixture_id": "42bdf4701638360c",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T16:01:54.533702+03:30",
+        "kickoff_at": "2026-12-29T16:22:51.953542+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+        "fetched_at": "2026-12-29T16:22:51.953542+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "ff4991edb7f5b036",
+        "fixture_id": "a71b5b3da9b849a9",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T16:01:54.533702+03:30",
-        "status": "scheduled",
+        "kickoff_at": "2026-12-29T16:22:51.953542+03:30",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+        "fetched_at": "2026-12-29T16:22:51.953542+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "c83ef0201bfcb55a",
+        "fixture_id": "6e3f3dfe3db010e4",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T16:01:54.533702+03:30",
+        "kickoff_at": "2026-12-29T16:22:51.953542+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+        "fetched_at": "2026-12-29T16:22:51.953542+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "a63938c4e016ac09",
+        "fixture_id": "a6bbaaea8b03c567",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T16:01:54.533702+03:30",
+        "kickoff_at": "2026-12-29T16:22:51.953542+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "85d21b5634bb5b7c",
-        "home_team": "خیبر خرم آباد",
-        "away_team": "استقلال",
-        "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T16:15:00+03:30",
-        "status": "scheduled",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+        "fetched_at": "2026-12-29T16:22:51.953542+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T16:01:54.533702+03:30",
+    "fetched_at": "2026-12-29T16:22:51.953542+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085533,
+      "published_at": 1798548452.0,
+      "discovered_at": 1798548793.778167,
+      "url": "https://footballi.net/video/1085533/%D8%B4%D9%87%D8%B1%DB%8C%D8%A7%D8%B1-%D9%85%D8%BA%D8%A7%D9%86%D9%84%D9%88-%D8%AE%D9%88%D9%86%D8%B3%D8%B1%D8%AF-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%B1%D9%88%DB%8C-%D9%86%DB%8C%D9%85%DA%A9%D8%AA-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "title": "شهریار مغانلو خونسرد ترین بازیکن روی نیمکت تراکتور",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,تراکتور,حواشی,مس شهربابک,شهریار مغانلو",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-d11a02d8-90b8-4aa6-9917-2c32dfab6191.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xKYVipnMWHF0eaIS2t4BihCvA7WI0z8srNpC5Vgj.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085533/%D8%B4%D9%87%D8%B1%DB%8C%D8%A7%D8%B1-%D9%85%D8%BA%D8%A7%D9%86%D9%84%D9%88-%D8%AE%D9%88%D9%86%D8%B3%D8%B1%D8%AF-%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%B1%D9%88%DB%8C-%D9%86%DB%8C%D9%85%DA%A9%D8%AA-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "source_published_at": 1798548452.0,
+      "source_first_seen_at": 1798548793.1471436,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798548793.778365,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085532,
+      "published_at": 1798548137.0,
+      "discovered_at": 1798548793.9971235,
+      "url": "https://footballi.net/video/1085532/%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D8%B2-VAR-%D9%86%DB%8C%D8%B3%D8%AA",
+      "title": "مس شهربابک - تراکتور؛ خبری از VAR نیست؟",
+      "description": "در شرایطی که دقایقی تا آغاز بازی مس شهربابک با تراکتور بیشتر نمانده، خبری از تست VAR برای این بازی نیست و تلویزیون آن هم خاموش می باشد. باید دید آیا این بازی با VAR و تاخیر آغاز میشود یا بدون کمک داور ویدیویی",
+      "source_editorial_description": "در شرایطی که دقایقی تا آغاز بازی مس شهربابک با تراکتور بیشتر نمانده، خبری از تست VAR برای این بازی نیست و تلویزیون آن هم خاموش می باشد. باید دید آیا این بازی با VAR و تاخیر آغاز میشود یا بدون کمک داور ویدیویی",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-19880d93-e843-474c-83cd-c7786ac59906.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/f5dq4RmafdM1uvIEyGNJtvKrZeCU1SQzuS1PtABw.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085532/%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%A7%D8%B2-VAR-%D9%86%DB%8C%D8%B3%D8%AA",
+      "source_published_at": 1798548137.0,
+      "source_first_seen_at": 1798548793.1471436,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798548793.9973652,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085531,
+      "published_at": 1798547848.0,
+      "discovered_at": 1798548794.215809,
+      "url": "https://footballi.net/video/1085531/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%DA%A9%D9%85-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9%D8%8C-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%87%D9%85-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "title": "استقبال کم هواداران تیم مس شهربابک، میزبان بازی مهم با تراکتور",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | اختصاصی,تراکتور,حواشی,مس شهربابک,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-9dd76d78-68e6-4c33-b127-772f49e874c0.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Btgked9L0LoiuzNitHL8AixbTdaJNCPWVXc5ZjwC.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085531/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%DA%A9%D9%85-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AA%DB%8C%D9%85-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9%D8%8C-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D9%87%D9%85-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "source_published_at": 1798547848.0,
+      "source_first_seen_at": 1798548793.1471436,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798548794.2160058,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798547612.0,
+      "discovered_at": 1798548769.5709562,
+      "url": "https://www.instagram.com/p/DhiCFOAt-se/",
+      "title": "آیا سربازی سردار آزمون مانع از استقلالی شدن او می‌شود؟",
+      "description": "⁉️آیا سربازی سردار آزمون مانع از استقلالی شدن او می‌شود؟\n\n✍️دلیل تاخیر در عقد قرارداد استقلال با آزمون چیست؟\n\n💬به نظر شما در نیم فصل دوم آزمون را در لباس استقلال خواهیم دید؟\n\n#استقلال #سردار_آزمون #نقل_و_انتقالات",
+      "instagram_raw_caption": "⁉️آیا سربازی سردار آزمون مانع از استقلالی شدن او می‌شود؟\n\n✍️دلیل تاخیر در عقد قرارداد استقلال با آزمون چیست؟\n\n💬به نظر شما در نیم فصل دوم آزمون را در لباس استقلال خواهیم دید؟\n\n#استقلال #سردار_آزمون #نقل_و_انتقالات",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 29, 2026. May be an image of one or more people, poster and text.",
+        "hashtags": [
+          "استقلال",
+          "سردار_آزمون",
+          "نقل_و_انتقالات"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29672314919084737"
+        }
+      },
+      "mp4_url": "https://scontent-hou1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM6MZcDOgL3jnnuktNrXHXY-9hYApp4RBySsMxBUHRFFckVRGjD40I-Hrs1ZC3-pOKcA9Kc-SXEAov8x-36XX_gNbRpb3b5jFphRyo.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_ohc=WDMygvyea_sQ7kNvwEBLech&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY0MjExNjAzOTYyOTI2NSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3f7c31779af125d4&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRjU2NkFEQzA4N0Y0NjJFQjRGQUM3RDBEMTZFMDgyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJBRTM1RjlFRENFNTQyMTk5NEZGNDU2NjYwOUFFRTMyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACai5_q_sr-xCRUCKAJDMywXQGKCbpeNT98YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=YyQRstOWIgpsx11E4n0-SQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLU4b-nYrtpcc-V9bDNKauhFRU6f0KthbtnbS494wefNbRbxbhLhROv0p2X755gmxsiUOuCB1ypxMojAEUhhP78eRPrLuSQSqjqxNVHP1qiipRr0ptPX7oEwygY&oh=00_AQaT_8qHs-WjZN7Y44MNbFIe8JnZg_9gNHIQdiMBLVaf9w&oe=6B359CFE",
+      "poster_url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/984070308_2642142682959934_8738786296904837517_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgxODk2ODU3NjQ1MzQwNjI2NDIxNDI2NzYyOTMyNjg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=_7pqkr9cvukQ7kNvwEbk8Ed&_nc_oc=AdpA0Er8r4XWEULg-nRKXPh6gXrSfDvXI24iPrlmilk2__4yptD16VzrTlJKi-9ed7BbPQkyiXrtIwDL58Dg1vLJ&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=YyQRstOWIgpsx11E4n0-SQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQavmkVwZfXcqyHZVOJptug5nVlSmUr6ovPWxU4c5-IZ-w&oe=6B399B9C",
+      "instagram_cover": {
+        "source_id": "instagram:DhiCFOAt-se",
+        "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/984070308_2642142682959934_8738786296904837517_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgxODk2ODU3NjQ1MzQwNjI2NDIxNDI2NzYyOTMyNjg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=_7pqkr9cvukQ7kNvwEbk8Ed&_nc_oc=AdpA0Er8r4XWEULg-nRKXPh6gXrSfDvXI24iPrlmilk2__4yptD16VzrTlJKi-9ed7BbPQkyiXrtIwDL58Dg1vLJ&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=YyQRstOWIgpsx11E4n0-SQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQavmkVwZfXcqyHZVOJptug5nVlSmUr6ovPWxU4c5-IZ-w&oe=6B399B9C"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhiCFOAt-se",
+        "video_url": "https://scontent-hou1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM6MZcDOgL3jnnuktNrXHXY-9hYApp4RBySsMxBUHRFFckVRGjD40I-Hrs1ZC3-pOKcA9Kc-SXEAov8x-36XX_gNbRpb3b5jFphRyo.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_ohc=WDMygvyea_sQ7kNvwEBLech&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY0MjExNjAzOTYyOTI2NSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3f7c31779af125d4&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GRjU2NkFEQzA4N0Y0NjJFQjRGQUM3RDBEMTZFMDgyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJBRTM1RjlFRENFNTQyMTk5NEZGNDU2NjYwOUFFRTMyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACai5_q_sr-xCRUCKAJDMywXQGKCbpeNT98YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=YyQRstOWIgpsx11E4n0-SQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLU4b-nYrtpcc-V9bDNKauhFRU6f0KthbtnbS494wefNbRbxbhLhROv0p2X755gmxsiUOuCB1ypxMojAEUhhP78eRPrLuSQSqjqxNVHP1qiipRr0ptPX7oEwygY&oh=00_AQaT_8qHs-WjZN7Y44MNbFIe8JnZg_9gNHIQdiMBLVaf9w&oe=6B359CFE",
+        "audio_url": "https://scontent-hou1-1.cdninstagram.com/o1/v/t2/f2/m78/AQNMMDB6urOjltLXvf3s2sZlE5szHkPbmGE37OrVfFk6JUZw2Yeg822ZlngEVy24R7LQ-lpwEIsUrweQiZrLm3bXBJacnksiwCf1RAo.mp4?_nc_cat=110&_nc_sid=9ca052&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_ohc=Ua93XLKMYUQQ7kNvwFEjuJh&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNjQyMTE2MDM5NjI5MjY1LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0OCwiYml0cmF0ZSI6NTc5MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=YyQRstOWIgpsx11E4n0-SQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VKdd4j0LYx5vv_RKBvGXecZuoC_upxUxXZsS_Zw_QhrCTcGr34SJfkQeVkqrgdab2k9HyzH-JCG_jRAosnkf0KKDh1wEpczZEsPOVr6LqKQMXiMH6aOlFxOIqDI&oh=00_AQaRTfPijCAyiQcQiAJ11E58uCfJMpWADtCFvtu2rbPrXg&oe=6B359527",
+        "audio_id": "29672314919084737"
+      },
+      "site_views": 10750,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhiCFOAt-se/",
+      "source_published_at": 1798547612.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798548769.571259,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798547482.0,
+      "discovered_at": 1798548769.5713675,
+      "url": "https://www.instagram.com/p/DhiFEdPNkq_/",
+      "title": "گفت وگو با هواداران خیبر خرم‌آباد پیش از آغاز دیدار مقابل استقلال تهران",
+      "description": "🎙گفت وگو با هواداران خیبر خرم‌آباد پیش از آغاز دیدار مقابل استقلال تهران\n\n#استقلال#خیبر_خرم_آباد",
+      "instagram_raw_caption": "🎙گفت وگو با هواداران خیبر خرم‌آباد پیش از آغاز دیدار مقابل استقلال تهران\n\n#استقلال#خیبر_خرم_آباد",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 29, 2026. May be an image of pie and text.",
+        "hashtags": [
+          "استقلال",
+          "خیبر_خرم_آباد"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29806114525694522"
+        }
+      },
+      "mp4_url": "https://scontent-mia3-3.cdninstagram.com/o1/v/t2/f2/m86/AQPaEg3RCEnwzjp-0CkWhwsd5AXMdgZpQynw5MiakFRAG57S7QR7p7UNNUJIqXI-pL9fZ-9sWofmCCHL0bpsQ1zCUxOEWukOITANXYw.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_ohc=od2ewTGJ1p8Q7kNvwEeZCqw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4NzUyOTM2MzUzNzMzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f2a0a3e8366fe177&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMTExMTk3RDE5RkE0QkEwQjA2MzgyNUM5QkI4RTE2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q2MTRBRUQ2NjRDMTQwRjJBMEZBNDFBMTVCNUM0MjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo9vO0zbmkBRUCKAJDMywXQFqGZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iNit27XbMCBE21rNCSluCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VP44QfMbw8sRQNu6acgGgINLLzI5VsrJ52X9CzhY7A4xKBj6Xj9DJ1NXPidGoQLgDteolN15Fw5OMAWDHOD41WDWZFB56uPXj08p7YKCAZfV2keGUfNR6Nj7gwI&oh=00_AQa1etVd491LGStJvPdmX2X9lpzPTqGM5BSIVTu_YYKhMg&oe=6B357103",
+      "poster_url": "https://scontent-mia5-2.cdninstagram.com/v/t51.82787-15/988679522_1487530460203889_9168166098416021773_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgzMjExMDM0NTgwMDM4MzE0ODc1MzA0NTY4NzA1NTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=WUbc7FWj3wUQ7kNvwEy9Eet&_nc_oc=AdqHeXAu_Vikx5cA0U-wTmzPb65iWaZN_bPrdhIu8EtwR_COlb_FTf9kRcq5gvv6wBrv93Xs7o6lUeJjNHLJr0hR&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=iNit27XbMCBE21rNCSluCw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQadf0T1PmMcwWS0iY0WKR-cq_LU6IJ_-sAzMOjE0cZbVg&oe=6B398DC4",
+      "instagram_cover": {
+        "source_id": "instagram:DhiFEdPNkq_",
+        "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.82787-15/988679522_1487530460203889_9168166098416021773_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgzMjExMDM0NTgwMDM4MzE0ODc1MzA0NTY4NzA1NTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=WUbc7FWj3wUQ7kNvwEy9Eet&_nc_oc=AdqHeXAu_Vikx5cA0U-wTmzPb65iWaZN_bPrdhIu8EtwR_COlb_FTf9kRcq5gvv6wBrv93Xs7o6lUeJjNHLJr0hR&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=iNit27XbMCBE21rNCSluCw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQadf0T1PmMcwWS0iY0WKR-cq_LU6IJ_-sAzMOjE0cZbVg&oe=6B398DC4"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhiFEdPNkq_",
+        "video_url": "https://scontent-mia3-3.cdninstagram.com/o1/v/t2/f2/m86/AQPaEg3RCEnwzjp-0CkWhwsd5AXMdgZpQynw5MiakFRAG57S7QR7p7UNNUJIqXI-pL9fZ-9sWofmCCHL0bpsQ1zCUxOEWukOITANXYw.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_ohc=od2ewTGJ1p8Q7kNvwEeZCqw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ4NzUyOTM2MzUzNzMzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMDYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f2a0a3e8366fe177&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMTExMTk3RDE5RkE0QkEwQjA2MzgyNUM5QkI4RTE2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q2MTRBRUQ2NjRDMTQwRjJBMEZBNDFBMTVCNUM0MjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo9vO0zbmkBRUCKAJDMywXQFqGZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iNit27XbMCBE21rNCSluCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VP44QfMbw8sRQNu6acgGgINLLzI5VsrJ52X9CzhY7A4xKBj6Xj9DJ1NXPidGoQLgDteolN15Fw5OMAWDHOD41WDWZFB56uPXj08p7YKCAZfV2keGUfNR6Nj7gwI&oh=00_AQa1etVd491LGStJvPdmX2X9lpzPTqGM5BSIVTu_YYKhMg&oe=6B357103",
+        "audio_url": "https://scontent-mia3-2.cdninstagram.com/o1/v/t2/f2/m78/AQPnOQQcFsF4NgrLAtH2vXZ_vSpwUo-1WBZjWf2pUv7o1AWbSl86VqOXm8X1WGxbSEPggUEZsiAvXxJkFX-goqofkyXYgMnMfn8jLm4.mp4?_nc_cat=106&_nc_sid=9ca052&_nc_ht=scontent-mia3-2.cdninstagram.com&_nc_ohc=ejB6gj35ztoQ7kNvwHAntoo&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDg3NTI5MzYzNTM3MzMyLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwNiwiYml0cmF0ZSI6NDkzODAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=iNit27XbMCBE21rNCSluCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VEWgG4rrtTOvmaolI9pUq2UbSs3aFqicgmT4JEm5lDIgOWhFCFF_QjcBBaE1eJ8qpZOSnSD-w45T-kN7Ba5jsbAGDBkmfXCC-cFzMI-Qz_0XihlbyWPwi5K4NVM&oh=00_AQa-YiPdjgHCN3LQRAuDOPJ_qrdRdcaWlQcH2p97vKAfjQ&oe=6B3593E7",
+        "audio_id": "29806114525694522"
+      },
+      "site_views": 7975,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhiFEdPNkq_/",
+      "source_published_at": 1798547482.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798548769.5715444,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085530,
       "published_at": 1798547437.0,
@@ -264924,6 +265073,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=_sTDlPbJj4s",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "_sTDlPbJj4s"
+      },
+      "instagram:DhiFEdPNkq_": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "cd61020b7ab24f1f88ca1460248d8654",
+        "generation": 1,
+        "sha256": "185b73b63903c2afdf0ac99c147f2da752400c52c70dd4ead813d7b487270b14",
+        "evidence": "مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+        "card": "پیشنهاد انتشار\nگفت وگو با هواداران خیبر خرم‌آباد پیش از آغاز دیدار مقابل استقلال تهران\nhttps://www.instagram.com/p/DhiFEdPNkq_/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798547482.0\nشورت | 106 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798544406.8122976,
