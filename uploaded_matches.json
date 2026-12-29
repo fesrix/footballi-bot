@@ -246013,7 +246013,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607088,
+    "offset": 141607090,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -265557,34 +265557,51 @@
         "video_id": "nIFQVcnELrU"
       },
       "footballi:1085547": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "9be2b09bc5d728250bf208d2f0800a7d",
         "generation": 1,
         "sha256": "6e61261d28d0081f87c5b4c07676d66fe942795ffbe501c4a8ca422095f253b8",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nشادی بازیکنان خیبر با هواداران خود بعد از برد مقابل استقلال\nhttps://footballi.net/video/1085547/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798554528.0\nویدیوی اصلی | 156 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4586
+        "message_id": 4586,
+        "decided_at": "2026-12-29T14:49:38.627069+00:00",
+        "approval": {
+          "sha256": "6e61261d28d0081f87c5b4c07676d66fe942795ffbe501c4a8ca422095f253b8",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085548": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "3df878451795c9899dc9708bb9bcdbcf",
         "generation": 1,
         "sha256": "607a93bc60e757e26fdc63a4914b551dff177430a9515135d4ee151aea315724",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nویدیوی باشگاه پرسپولیس به مناسبت قهرمانی نیم فصل\nhttps://footballi.net/video/1085548/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798554594.0\nشورت | 15 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4587
+        "message_id": 4587,
+        "decided_at": "2026-12-29T14:49:38.626818+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798548834.218878,
+    "updated_at": 1798555778.6270885,
     "keyboard_codes": [
       "3DF878451795",
       "9BE2B09BC5D7"
     ],
-    "receipts": {},
+    "receipts": {
+      "4589": "رد شد.",
+      "4590": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 2,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
