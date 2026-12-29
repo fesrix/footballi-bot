@@ -2129,7 +2129,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 926,
+      "attempt_count": 927,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2200,7 +2200,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 801,
+      "attempt_count": 802,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2255,7 +2255,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 550,
+      "attempt_count": 551,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2322,16 +2322,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798576373.487328,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 154.633,
       "full_reel_attempt_key": "1a8e578e6906591eba495cb2c55bf5ad770019501298c2cd9b50c2be931ada12",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-29T20:28:22+00:00",
+        "duration_seconds": 154.633,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -145248,7 +145261,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T00:08:03.421996+03:30",
+    "finished_at": "2026-12-29T20:49:24.608541+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -145267,29 +145280,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "18d873875c329f96",
+      "revision": "0f6ac08706fe26a1",
       "changes": [
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 420,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 780,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798568630.744838,
@@ -214616,7 +214611,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T00:07:09.514682+03:30",
+    "fetched_at": "2026-12-30T00:18:52.164160+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -269376,7 +269371,7 @@
         "result": "رد شد."
       },
       "instagram:Dhi7MExte7D": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "0effe8f45418cb313b7df8d5b07d36d8",
         "generation": 1,
@@ -269392,21 +269387,20 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "واکنش فراز کمالوند به انتقاد بیزاتی از نیمکت خیبر",
           "sha256": "46af08454e0e350768543c45859faa730b07356e860ab84d86f99916ed132d88",
           "button_id": "0effe8f45418cb313b7df8d5b07d36d8"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       }
     },
     "updated_at": 1798577325.1062672,
     "keyboard_codes": [],
-    "receipts": {
-      "4707": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
