@@ -2055,7 +2055,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 864,
+      "attempt_count": 865,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2126,7 +2126,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 739,
+      "attempt_count": 740,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2181,7 +2181,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 488,
+      "attempt_count": 489,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6241,7 +6241,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085479,
+  "max_seen_video_id": 1085480,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -142814,14 +142814,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T11:42:41.009872+03:30",
+    "finished_at": "2026-12-29T08:31:18.102654+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 2,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -142837,31 +142837,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "11:42"
-    },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 410,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 746,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 17,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798531952.863082,
@@ -209561,6 +209537,7 @@
   },
   "last_successful_run_slot": 999184,
   "footballi_recent_publications": {
+    "1085480": 1798533077.2623806,
     "1085479": 1798531935.169454,
     "1085478": 1798531285.1293228,
     "1085476": 1798531285.1293228,
@@ -209659,8 +209636,7 @@
     "1085310": 1798462897.781874,
     "1085307": 1798461112.165717,
     "1085306": 1798461112.165717,
-    "1085305": 1798461112.165717,
-    "1085303": 1798461112.165717
+    "1085305": 1798461112.165717
   },
   "live_fixtures": {
     "fixtures": [
@@ -209672,7 +209648,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T11:41:38.100218+03:30",
+        "fetched_at": "2026-12-29T12:00:51.440709+03:30",
         "parser_version": 1
       },
       {
@@ -209683,16 +209659,43 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T11:41:38.100218+03:30",
+        "fetched_at": "2026-12-29T12:00:51.440709+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T11:41:38.100218+03:30",
+    "fetched_at": "2026-12-29T12:00:51.440709+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085480,
+      "published_at": 1798533022.0,
+      "discovered_at": 1798533078.102504,
+      "url": "https://footballi.net/video/1085480/خاطره-جالب-مهدوی-کیا-از-دوران-حضور-در-هامبورگ",
+      "title": "خاطره جالب مهدوی کیا از دوران حضور در هامبورگ",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | بوندسلیگا,هامبورگ,مهدی مهدوی‌کیا,رضا قوچان‌نژاد,جواد کاظمیان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-c98f53ce-c3cb-4d62-9f8e-0d506b3cc80f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/rpoANKc2h3bBLHN11LyWvtnhSxWEcnVqKNj414w2.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085480/خاطره-جالب-مهدوی-کیا-از-دوران-حضور-در-هامبورگ",
+      "source_published_at": 1798533022.0,
+      "source_first_seen_at": 1798533077.2623806,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798533078.102636,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 0,
       "published_at": 1798530953.0,
@@ -209737,7 +209740,8 @@
       "is_short": true,
       "originals_decision": "editorial_approval_missing",
       "download_failures": 1,
-      "next_media_attempt": 1798532869.8020687
+      "next_media_attempt": 1798532869.8020687,
+      "instagram_review_media_refresh_attempted": true
     },
     {
       "video_id": 1085478,
