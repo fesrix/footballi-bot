@@ -2129,7 +2129,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 920,
+      "attempt_count": 921,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2200,7 +2200,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 795,
+      "attempt_count": 796,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2255,7 +2255,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 544,
+      "attempt_count": 545,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6492,7 +6492,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085623,
+  "max_seen_video_id": 1085630,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -144968,8 +144968,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T23:02:13.863877+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-29T23:31:44.736132+03:30",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -144994,11 +144994,11 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 419,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 420,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 780,
         "missing_audio": 7
       }
@@ -213595,8 +213595,8 @@
       "UgwJXOY_zT83hAjIuIR4AaABAg": {
         "status": "reviewed_no_reply",
         "reason": "insufficient_reply_quality",
-        "hash": "68e884c2256e1f62c42cad48b42c8e29f5109588af36e1827d8899dfabbe6da2",
-        "reviewed_at": 1798572749,
+        "hash": "55286a67b310f3157fbb87222b381104eb1694f8c12f587e1e62f65df687a7b1",
+        "reviewed_at": 1798574519,
         "has_replied": false,
         "policy_version": 2
       },
@@ -213674,22 +213674,104 @@
         "reviewed_at": 1798572758,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwD1xXND9dPwWor26J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "324d0aed6c6f64103ea496cdab4742c814f8e04ee9f7dc691eb822d4fbcd9ecb",
+        "reviewed_at": 1798574515,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwSvQEVPTr9EkiCYZN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6540e10afa289bbc1bd289dec4fcd63981f258fef736fbf8cb632a050522cc80",
+        "reviewed_at": 1798574515,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwwYO0U9Cm135sZOJN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "7b9e2af45251ce798c016bb09226cb0d98ca1af653c81741600a135cbea1004f",
+        "reviewed_at": 1798574515,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "Ugyr8PwL0TlbnmrUQc94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7686c01ea082cc59b269c9f9787a9804772a56ba6eaa9f67e7de399100fc4f02",
+        "reviewed_at": 1798574515,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyQ_8j1sxs6C98M6LJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7311f10a1d0490466eb1bffa3c6f4dd75a7fcbd0b5da3141b91730495f44441c",
+        "reviewed_at": 1798574516,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwCNB63P1ffwQgSR8x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "7fc47ab0d8ea7001bba15085e1c4b8b363eb977815c6ebbf286cbca3f7b867d1",
+        "reviewed_at": 1798574516,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy1T2EWR0CnAxrJW1F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "583b0ca6f6d336fadea8fdecd95a1591d737bdc6d04da956e2e98f88602b42de",
+        "reviewed_at": 1798574516,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx3JsWKQOhDU0Y3qeJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "69cfb0052775f1f71c58bc8be4b34b9ead578a2c5feecec9f0d388989caa28fe",
+        "reviewed_at": 1798574517,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzXAMOJCq6U0a6qOW94AaABAg.Af0CHVhpCqVAf0MzJDGyyc": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "57612dd6ef6b0eb4be093feef15dbbe4875f10467f3a70b4e17bb69753b34a5a",
+        "reviewed_at": 1798574519,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzfqP3lp72DklXE6pV4AaABAg.Af0AP-UQAXnAf0Nr2EnLnH": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "89e58f38d92e6318c0f027968d3a351e92fc9fb38d884d155b361d4e577f1562",
+        "reviewed_at": 1798574520,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 525,
+      "read": 535,
       "write": 850,
       "moderation_write": 600
     },
     "last_run": {
-      "discovered": 10,
-      "reviewed": 10,
+      "discovered": 11,
+      "reviewed": 11,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
-      "replied": 1,
-      "deleted": 2,
+      "reviewed_no_reply": 11,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -213699,14 +213781,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 525,
+      "read_units": 535,
       "write_units": 850,
       "moderation_write_units": 600
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaZVU5RVNYbFBWRUUxVFVSQk5VOUVVWE5OVkdNMVRtcEpORTFxU1RWTlJHdDNUVVJyTkU1RGQybFdWMlEyVDBaS2VGVlVaRlZrUkdoYVdqRm9SVnA2V2xKVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOdk5GVnVSbEpPTVZJd1QwWnNibGRGVW01T2JFWlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTTA1NlRYaE9hbGwzVFZScmVVMXFRWE5OVkdNMVRrUmpNMDE2UlRKT2FrRjRUMVJKZVUxRGQybFdWMlEwVm0xNGFHTnVjRzVPVkVadlpWVmFhVnByY3pKWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1YySkhSbmxsYldNeFRWZG9OVkp0U20xVGVscGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -213967,24 +214049,24 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 98,
-            "conversation.model_criticism_keep": 86,
-            "conversation.model_no_reply_needed": 121,
+            "conversation.model_banter_keep": 102,
+            "conversation.model_criticism_keep": 87,
+            "conversation.model_no_reply_needed": 123,
             "nested.model_banter_keep": 23,
-            "conversation.model_reply": 24,
-            "conversation.draft_anchor_mismatch": 14,
-            "conversation.insufficient_reply_quality": 19,
+            "conversation.model_reply": 25,
+            "conversation.draft_anchor_mismatch": 15,
+            "conversation.insufficient_reply_quality": 20,
             "nested.model_criticism_keep": 13,
             "conversation.draft_risk": 1,
-            "nested.model_delete": 12,
-            "nested.moderation_unconfirmed": 6,
-            "nested.review_unconfirmed": 6,
-            "conversation.model_delete": 22,
-            "conversation.moderation_unconfirmed": 11,
-            "conversation.review_unconfirmed": 11,
+            "nested.model_delete": 13,
+            "nested.moderation_unconfirmed": 7,
+            "nested.review_unconfirmed": 7,
+            "conversation.model_delete": 23,
+            "conversation.moderation_unconfirmed": 12,
+            "conversation.review_unconfirmed": 12,
             "conversation.model_uncertain_keep": 11,
             "other.removed": 17,
-            "nested.model_no_reply_needed": 16,
+            "nested.model_no_reply_needed": 17,
             "nested.model_uncertain_keep": 5,
             "conversation.invalid_or_missing": 4,
             "nested.invalid_or_missing": 2,
@@ -214003,8 +214085,11 @@
       }
     }
   },
-  "last_successful_run_slot": 999207,
+  "last_successful_run_slot": 999208,
   "footballi_recent_publications": {
+    "1085630": 1798574489.132604,
+    "1085628": 1798574489.132604,
+    "1085627": 1798574489.132604,
     "1085623": 1798572694.6893072,
     "1085622": 1798570947.845842,
     "1085618": 1798568542.7047174,
@@ -214101,81 +214186,78 @@
     "1085438": 1798494308.096566,
     "1085436": 1798494308.096566,
     "1085432": 1798493496.266957,
-    "1085431": 1798493496.266957,
-    "1085430": 1798493496.266957,
-    "1085429": 1798493496.266957,
-    "1085427": 1798493496.266957
+    "1085431": 1798493496.266957
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "53fe56e63d3d7826",
+        "fixture_id": "6535d7b145583299",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T23:01:06.817358+03:30",
+        "kickoff_at": "2026-12-29T23:31:02.499080+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+        "fetched_at": "2026-12-29T23:31:02.499080+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "0d46daee11f0a56e",
+        "fixture_id": "08ec133bb778818b",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T23:01:06.817358+03:30",
+        "kickoff_at": "2026-12-29T23:31:02.499080+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+        "fetched_at": "2026-12-29T23:31:02.499080+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "08ac861dc2d92c5f",
+        "fixture_id": "5ff6894fee2e6def",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:01:06.817358+03:30",
+        "kickoff_at": "2026-12-29T23:31:02.499080+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+        "fetched_at": "2026-12-29T23:31:02.499080+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "2eb45941395e67d0",
+        "fixture_id": "17b12933c1565166",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:01:06.817358+03:30",
+        "kickoff_at": "2026-12-29T23:31:02.499080+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+        "fetched_at": "2026-12-29T23:31:02.499080+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "8163942c696bd09d",
+        "fixture_id": "f2e60f5766d592ef",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:01:06.817358+03:30",
+        "kickoff_at": "2026-12-29T23:31:02.499080+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+        "fetched_at": "2026-12-29T23:31:02.499080+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "e0c9dc80fe1c4757",
+        "fixture_id": "2b4cd61a00e470eb",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:01:06.817358+03:30",
+        "kickoff_at": "2026-12-29T23:31:02.499080+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+        "fetched_at": "2026-12-29T23:31:02.499080+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T23:01:06.817358+03:30",
+    "fetched_at": "2026-12-29T23:31:02.499080+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -214206,7 +214288,7 @@
       "discovery_timestamp": 1798572695.1001377,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085622,
@@ -268932,20 +269014,14 @@
         "card": "پیشنهاد انتشار\nحواشی داغ فوتبال اروپا (8 دی)\nhttps://footballi.net/video/1085623/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-8-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798571023.0\nویدیوی اصلی | 238 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4696,
         "decided_at": "2026-12-29T20:00:56.172139+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798574456.1721632,
-    "keyboard_codes": [
-      "D3A24E19A472"
-    ],
-    "receipts": {
-      "4698": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -271283,7 +271359,10 @@
     "instagram:DhiSItUNYC6": "excluded_content",
     "footballi:1085550": "excluded_content",
     "footballi:1085574": "excluded_content",
-    "footballi:1085611": "excluded_content"
+    "footballi:1085611": "excluded_content",
+    "footballi:1085630": "excluded_content",
+    "footballi:1085628": "excluded_content",
+    "footballi:1085627": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
