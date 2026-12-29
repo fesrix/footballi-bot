@@ -244016,7 +244016,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607076,
+    "offset": 141607077,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -263318,14 +263318,21 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhhueJjtk8G/\n/title D8AD57D28005 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 4538
+        "instagram_editorial_title": {
+          "title": "علی علیپور: مانیکور ناخن را برای درمان انجام دادم، نه زیبایی",
+          "sha256": "d7285c2fe2e0d013c35ec2f5a641130bfabf284e217cc6f27ef70e5276a8cebf",
+          "button_id": "d8ad57d28005376ab3d9ba3901a8eba6"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       }
     },
-    "updated_at": 1798539536.77049,
+    "updated_at": 1798539822.6192927,
     "keyboard_codes": [],
-    "receipts": {},
+    "receipts": {
+      "4540": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 0
   },
