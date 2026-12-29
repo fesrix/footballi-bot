@@ -2323,7 +2323,9 @@ def publish_candidate(youtube, state, policy, quota_key, candidate, cat, is_shor
         selected_title = owner_title or recovered_title
         seo = ai_seo.source_seo_metadata(selected_title, source_description, cat, is_short) or {
             "title": selected_title, "description": "", "tags": ["فوتبالی", "Footballi"]}
-    elif exact_instagram and short_rescue and not source_packaging.specific_instagram_title(short_topic):
+    elif exact_instagram and ((candidate.get("instagram_title_hold") and
+            source_packaging.attributed_reel_body(candidate["instagram_raw_caption"])) or (
+            short_rescue and not source_packaging.specific_instagram_title(short_topic))):
         # The model can only choose among verified alternatives; an artificial
         # topic label provides no safe final title and does not warrant a call.
         seo = ai_seo.source_seo_metadata(source_title, source_description, cat, is_short) or {

@@ -473,11 +473,106 @@ def _attributed_lead(title, caption):
     return result if specific_instagram_title(result) else ""
 
 
+def _caption_focus(title, caption):
+    """Rank whole attributed sentences. The audience and tags supply no facts."""
+    lead = instagram_caption_headline(caption)
+    if (title.rstrip(" :：") != lead.rstrip(" :：") or not lead
+            or specific_instagram_title(title) and not lead.endswith((":", "："))):
+        return ""
+    # Exclude only a standalone audience CTA from this extractive path.
+    clean = re.sub(r"(?m)^[✍️ ]*نظرت را در کامنت بنویس[!. ]*$", "", caption)
+    if (not _reel_authoring_caption_safe(clean) or lead not in caption
+            or re.search(r"تکذیب|جعلی|نادرست|دروغ|اشتباه گفتم|به نقل از|حرف من نیست|منظورم|اصل خبر|صحت نداشت", clean)):
+        return ""
+    lines = list(description_lines(clean))
+    if (lead.startswith("اگر ") and "داور" in lead and re.search(r"دراپ‌بال|ضربه آزاد|پنالتی|کارت زرد|اخطار", lead)
+            and len(lines) >= 3 and any("تصمیم داور" in line and line.endswith("؟") for line in lines[2:])):
+        question = lines[1].removeprefix("اما ")
+        if (re.fullmatch(r"اگر [آ-ی‌ ]{8,75} (?:شود|بشود|کند|باشد) چه؟", question)
+                and question in caption and "شما" not in question
+                and len(set(words(question)) & set(words(lead))) >= 4):
+            return question
+
+    if clean != caption:
+        return ""
+    report = re.fullmatch(
+        r"([آ-ی‌]+(?: [آ-ی‌]+){1,3})، (?:بازیکن|مربی|سرمربی|کاپیتان|داور|مدیرعامل|رئیس) [آ-ی‌ ]{2,45}، "
+        r"(درباره|در مورد) ([آ-ی‌ ]{10,75}?) (?:صحبت کرد|گفت|توضیح داد|سخن گفت|اظهارنظر کرد)"
+        r"(?: و از [آ-ی‌ ]+ گفت)?[.!]?", lead)
+    if report and len(lines) == 1 and not (_short_scope_risk(report[3]) or _CONTEXT_SHIFT.search(lead)):
+        topic = report[3]
+        result = f"{report[1]} درباره {topic}"
+        if len(words(topic)) >= 4 and _short_topic_phrase(topic) and specific_instagram_title(result):
+            return result
+
+    header, sep, body = clean.partition(":")
+    header = header.strip(" 🎙️🔴🔵📌🎤💬")
+    if (not sep or ("," in header) or not (_SPEAKER_HEADER.fullmatch(header + ":") or re.fullmatch(r"[آ-ی‌]{3,18}", header))
+            or re.search(r"\b(?:خبر|فوری|توجه|گزارش|شایعه|نظر|مصاحبه|از|به|اگر|درباره|گفت|نگفت|طبق|هواداران|بازیکنان|تصویر|ویدیو|کلیپ|اعلام|ادعا|سوال|سؤال)\b", header)):
+        return ""
+    speaker = header.partition("،")[0].partition(",")[0]
+    paragraphs = re.split(r"\n\s*\n", body.strip())
+    while len(paragraphs) > 1 and re.fullmatch(r"(?:#[\w‌]+\s*)+", paragraphs[-1].strip()):
+        paragraphs.pop()
+    if len(paragraphs) > 1 and re.fullmatch(
+            r"[^\w«»]*(?:به[‌ ]+نظر شما|نظرتان|نظر شما|پیش‌بینی شما) [^«»:.!]+؟", paragraphs[-1].strip()):
+        paragraphs.pop()
+    text = " ".join(" ".join(paragraphs).split()).lstrip("💬 ")
+    quoted = text.startswith("«") and text.endswith("»")
+    if quoted:
+        text = text[1:-1].strip()
+    if (lead.endswith(":") and not quoted or not text.endswith((".", "!"))
+            or re.search(r'[:：؟?…«»"#@]|\.\.|به من گفت|می‌گوید|گفته که|گفت که|مشروط به|به شرط|به‌شرط', text)):
+        return ""
+    sentences = re.split(r"[.!] +", text[:-1])
+    if len(sentences) < 2 or any(_CONTEXT_SHIFT.match(s) and not s.startswith("اگر ") for s in sentences[1:]):
+        return ""
+    # An unfinished conditional or an explicit reversal can qualify a previous line.
+    if any(s.startswith("اگر ") and "،" not in s for s in sentences):
+        return ""
+    if any(re.search(r"\b(?:نگفتم|نیست|ندارم|نخواهد|نمی‌شود|پس می‌گیرم)\b", s)
+           and any(len(set(words(s)) & set(words(other))) >= 3 for other in sentences if other != s)
+           for s in sentences):
+        return ""
+    choices = []
+    for sentence in sentences:
+        result = f"{speaker}: {sentence}"
+        if len(result) > YOUTUBE_TITLE_LIMIT:
+            result = re.sub(r" در عرض (?=\S+ (?:سال|ماه|هفته|روز) )", " ظرف ", result, count=1)
+        if (not specific_instagram_title(result) or len(words(sentence)) < 5
+                or sentence not in caption or _PROMOTION.search(sentence)
+                or re.match(r"^(?:او|وی|این تیم|این بازیکن|ایشان|و|چون|که) ", sentence)):
+            continue
+        # Prefer a complete quantified prediction, commitment or stated goal
+        # over generic congratulations. No inferred teams or pronoun expansion.
+        conditional = re.fullmatch(r"(?:به نظرم )?اگر [^،]+، .+ (?:بزند|شود|کند|بگیرد|برسد|باشد|ببرد)", sentence)
+        if conditional and re.search(r"\d", sentence):
+            score = 5
+        elif re.search(r"(?:^|، )قول می‌دهم که .+", sentence) and _declarative_headline(sentence):
+            score = 4
+        elif re.match(r"^(?:هدف|برنامه|تصمیم|اولویت) (?:ما|من) ", sentence) and _declarative_headline(sentence):
+            score = 3
+        elif re.search(r"از (?:حضور|بازی|فعالیت|کار|رقابت) در [آ-ی‌ ]+ (?:خوشحالم|راضی هستم)", sentence) and sentence.endswith(("خوشحالم", "دارم", "هستم")):
+            score = 2
+        elif (quoted and len(words(sentence)) >= 6 and _declarative_headline(sentence)
+              and not _CONTEXT_SHIFT.search(sentence) and not re.search(r"\b(?:گفت|گفتند|او|آن|همین|این|ایشان|وی)\b", sentence)):
+            score = 1
+        else:
+            continue
+        choices.append((score, result))
+    choices.sort(reverse=True)
+    if choices and (len(choices) == 1 or choices[0][0] > choices[1][0]):
+        return choices[0][1]
+    return ""
+
+
 def speaker_quote_title(title, caption):
     """None for ordinary headlines, empty for an unresolved speaker-only header."""
     if not isinstance(caption, str) or not isinstance(title, str):
         return None
     lead = instagram_caption_headline(caption)
+    if focus := _caption_focus(title, caption):
+        return focus
     if extracted := _attributed_lead(title, caption):
         return extracted
     header = _SPEAKER_HEADER.fullmatch(lead)
@@ -865,10 +960,39 @@ def _reel_authoring_caption_safe(caption):
             and not re.search(r"\b(?:اصلاحیه|خبر جعلی|نقل قول جعلی|واقعیت ندارد|صحت ندارد)\b", caption))
 
 
+def attributed_reel_body(caption):
+    """Return one named speaker and their uninterrupted body, excluding polls and tags."""
+    if not _reel_authoring_caption_safe(caption):
+        return None
+    lead = instagram_caption_headline(caption)
+    header = _SPEAKER_HEADER.fullmatch(lead)
+    before, found, tail = caption.partition(lead) if lead else ("", "", "")
+    if (not header or not found or re.search(r"[\w«»؟?]", before)
+            or re.search(r"\b(?:سوال|سؤال|خبر|نظر|گزارش|درباره|پس|قبل|بعد|از|به|در|اگر|که|و|با|گفت|نگفت|شاید|برای|وضعیت|آخرین|واکنش|برنامه|صحبت‌های|وقتی|لحظه|نتیجه|اعلام|تصاویر|توضیحات|مصاحبه|حواشی|نشست|بازی|دیدار|ترکیب|هواداران|بازیکنان|لیگ|باشگاه|تیم|مربی|سرمربی|کاپیتان|داور|بررسی|واکنش|صحبت)\b", header["name"])):
+        return None
+    lines = [line.strip() for line in tail.splitlines() if line.strip()]
+    while lines and re.fullmatch(r"(?:#[\w‌]+\s*)+", lines[-1]):
+        lines.pop()
+    if lines and re.fullmatch(r"[^\w«»]*(?:به[‌ ]+نظر شما|نظرتان|نظر شما|آیا شما|پیش‌بینی شما) [^«»:.!]+؟", lines[-1]):
+        lines.pop()
+    body = "\n".join(lines).lstrip("💬🎙️🗣 ")
+    if body.startswith("«") and body.endswith("»"):
+        body = body[1:-1].strip()
+    elif not header["role"]:
+        return None
+    if (not body.endswith((".", "!")) or len(words(body)) < 12 or len(set(words(body))) < 8
+            or _PROMOTION.search(body)
+            or re.search(r'[:：«»"؟?…#@]|\.\.|به نقل از|اصلاحیه|تکذیب|جعلی|نظر شما|به من گفت|\b(?:گفت|گفتند|نگفت|می‌گوید|گفته|افزود|پرسید|منظورم)\b', body)
+            or re.search(r"[.!]\s*(?:اما|ولی|البته|مگر|بلکه|به شرط|در صورت|منظورم)\b", body)):
+        return None
+    return header["name"], body
+
+
 def full_reel_caption_eligible(caption):
     """Only substantive, safe official prose warrants an AI recovery attempt."""
+    if isinstance(caption, str) and instagram_caption_headline(caption).endswith((":", "：")):
+        return bool(attributed_reel_body(caption))
     return (_reel_authoring_caption_safe(caption)
-            and not instagram_caption_headline(caption).endswith((":", "："))
             and sum(len(words(line)) for line in description_lines(caption)
                     if not line.endswith(("؟", "?"))) >= 12)
 
@@ -921,6 +1045,15 @@ def check_full_reel_draft(result, caption):
     # words/numerals must be traceable, while limited natural editorial glue is OK.
     normalized = lambda value: set(words(_prose_key(value)))
     support = normalized(" ".join(evidence))
+    if instagram_caption_headline(caption).endswith((":", "：")):
+        speaker, body = attributed_reel_body(caption)
+        prefix = speaker + ": "
+        if not title.startswith(prefix) or len(words(title[len(prefix):])) < 4:
+            return None
+        cited = [part for part in evidence if part in body]
+        if not cited or not all(part in body or part in instagram_caption_headline(caption) for part in evidence):
+            return None
+        support = normalized(speaker + " " + " ".join(cited))
     glue = set("از به در با برای و که این آن هم درباره واکنش نظر توضیح توضیحات صحبت های گفته گفت می گوید بعد پیش قبل پس است بود شد".split())
     novel = normalized(title) - support - glue
     if novel or re.search(r"\b(?:ویدیوی فوتبالی|موضوع ویدیو|موضوع کلیپ)\b", title):
