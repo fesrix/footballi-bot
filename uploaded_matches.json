@@ -2312,14 +2312,27 @@
       "discovery_timestamp": 1798560940.3958933,
       "attempt_count": 7,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 26.233,
       "full_reel_attempt_key": "b5ed532d72455db38ac09fc25e6b9a9c28901331701554ad6a59b3e1840da87c",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-29T16:14:31+00:00",
+        "duration_seconds": 26.233,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     },
     {
       "video_id": 0,
@@ -267908,7 +267921,7 @@
         "video_id": "3umXyMfDhk0"
       },
       "instagram:DhiesZwttk6": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "42da4b8ae67e5012ac88920abe07bad3",
         "generation": 1,
@@ -267924,14 +267937,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "محمدرضا دیناروند: پیشنهاد دارم، اما فعلاً با باشگاه خیبر قرارداد دارم",
           "sha256": "ed8339f8e8d9fbeac57ebe72b04f8f7e0fb0cff0442b50cbf534eb200bd8b4cb",
           "button_id": "42da4b8ae67e5012ac88920abe07bad3"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       },
       "footballi:1085582": {
         "status": "published",
@@ -268202,11 +268216,7 @@
     },
     "updated_at": 1798565819.2785158,
     "keyboard_codes": [],
-    "receipts": {
-      "4668": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "4669": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد.",
-      "4670": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
