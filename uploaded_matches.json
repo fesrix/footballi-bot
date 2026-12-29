@@ -142814,7 +142814,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T08:31:18.102654+00:00",
+    "finished_at": "2026-12-29T12:01:48.587907+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -142838,6 +142838,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 410,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 747,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 17,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798531952.863082,
@@ -209218,20 +209236,85 @@
         "reviewed_at": 1798531969,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwxajoFaPUJE0jg5CZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2d74dcf284c90c4a89e94dc3fe1755f0b06d8bd54d6f51fadcda1e0777fa8884",
+        "reviewed_at": 1798533123,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzh_lsBssJUOOhPzfF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d1f6743fe7550b9cbc7268d7b9aeedc3d874c1801711efafa76fa0db148482e2",
+        "reviewed_at": 1798533124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwrNgowoNq7a-jGZpB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c5e734d4e21c1e4d87acea983c64f5c8e4bfe74d1c23dacfd39fbb138d48f7f5",
+        "reviewed_at": 1798533124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwnTJViB-me1Sqnar54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c96336238169a67fcfeea5040f1cc97325cc88ca5bf01c8d34ab8483c49b8009",
+        "reviewed_at": 1798533124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw9hVI0NPqvkxdUqpF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "459c8cf05a54325f439f5003e600a1375ceca88a3b35bcd3c09ee8d92c2c5cfb",
+        "reviewed_at": 1798533124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz37KONearwWyBlqkt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7c6bb22a1c4b12319b77ca71658f78e88af2098787a368b1323a5828eddf1872",
+        "reviewed_at": 1798533124,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyuF_rLwnZbR9MZ42F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a2dc2f46acb29ed39e7a776c096232b79af81c069be6528ee70c3643ed8422fc",
+        "reviewed_at": 1798533125,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx8xd8C6sVlqCUtHPJ4AaABAg.Aeyyf5eJ-NuAf-7uf94j2h": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "ee78a6c53dd9343b0e4e0dd58829b2d9d5c52b10d2647d739d2eb219502da7e0",
+        "reviewed_at": 1798533125,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 29,
+      "read": 38,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -209243,14 +209326,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 29,
+      "read_units": 38,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTkU5VVNYZFBWR2N6VFdwSk5VNTZSWE5OVkdNMVRucG5OVTFxUVRWUFJHTjVUV3ByTTAxVGQybFdWMlEyV2pBd00xSnNiRzFqYTNoNlRGZG9NMk50TVVSU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JsUlVaRWRYVjFwNVZFaE5kR0ZJWkhsaVZVNUhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA1cVZYbE9WRlY2VG5wQk5VMUVZM05OVkdNMVRucGpNazVVU1RGT1ZFMHpUVVJyZDA1NWQybFdWMlEwVVZoU00xTXlVVEZXUkVKcFYwWlJlbFI2VGxCaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1FtUklaRXhhUkZaVlRVZEtXVlpFVGxCTk1EbHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -209511,18 +209594,18 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 32,
-            "conversation.model_criticism_keep": 33,
-            "conversation.model_no_reply_needed": 37,
+            "conversation.model_banter_keep": 35,
+            "conversation.model_criticism_keep": 35,
+            "conversation.model_no_reply_needed": 39,
             "nested.model_banter_keep": 7,
             "conversation.model_reply": 6,
             "conversation.draft_anchor_mismatch": 5,
             "conversation.insufficient_reply_quality": 6,
             "nested.model_criticism_keep": 6,
             "conversation.draft_risk": 1,
-            "nested.model_delete": 3,
-            "nested.moderation_unconfirmed": 2,
-            "nested.review_unconfirmed": 2,
+            "nested.model_delete": 4,
+            "nested.moderation_unconfirmed": 3,
+            "nested.review_unconfirmed": 3,
             "conversation.model_delete": 11,
             "conversation.moderation_unconfirmed": 7,
             "conversation.review_unconfirmed": 7,
@@ -209535,7 +209618,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999184,
+  "last_successful_run_slot": 999185,
   "footballi_recent_publications": {
     "1085480": 1798533077.2623806,
     "1085479": 1798531935.169454,
@@ -209694,7 +209777,9 @@
       "discovery_timestamp": 1798533078.102636,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -262335,14 +262420,17 @@
         "generation": 1,
         "sha256": "96eb281f2a85ac11db3d5dc35c17475ea5c1afb71a17601f7b3c188f6eb7468c",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nموضوع ویدیو: تراکتور\nhttps://www.instagram.com/p/DhhlrA9NhtX/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798530953.0\nشورت | 114 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nموضوع ویدیو: تراکتور\nhttps://www.instagram.com/p/DhhlrA9NhtX/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798530953.0\nشورت | 114 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4506
       }
     },
     "updated_at": 1798531891.7507045,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "60F9502F2EBA"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -264680,7 +264768,7 @@
       "added": 1,
       "new_added": 1,
       "archive_added": 0,
-      "classified_attempts": 13
+      "classified_attempts": 21
     },
     "weekly": {
       "since": "2026-12-28",
@@ -264690,9 +264778,9 @@
     "summary": {
       "mode": "auto",
       "date": "2026-12-29",
-      "status": "ready",
-      "scanned": 735,
-      "unclassified": 3,
+      "status": "invalid_classifications",
+      "scanned": 743,
+      "unclassified": 5,
       "ambiguous": 130,
       "ambiguous_examples": [
         "-DgTwm6SzPc",
@@ -273869,6 +273957,88 @@
         "signature": "3b269475e88951f38a16f982b6d13c68010a0e3f5df84be4d22fefe8e21f77fb",
         "checked_day": "2026-12-29",
         "invalid_attempts": 1
+      },
+      "Bk9qdUnMwBc": {
+        "title": "علی علیپور: دنیل گرا تلاش فوق العاده‌ای در تمرینات دارد",
+        "published_at": "2026-12-29T08:12:52Z",
+        "generation": 4,
+        "signature": "3823f6f29ceadcc82e415dbf07c81fd0ac9882d0f16f28a3fff4a10cfb6d1dfb",
+        "checked_day": "2026-12-29",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "6lkwSkGGJGQ": {
+        "title": "ماجرای کلاهبرداری یک املاکی از منیر از زبان خودش",
+        "published_at": "2026-12-29T08:12:41Z",
+        "generation": 4,
+        "signature": "ae524f448965aba957d018c1edcc2a29c41d3c51689d93f79e3010da47e5ac3d",
+        "checked_day": "2026-12-29",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "yGWVrSOB4j4": {
+        "title": "ماجرای جالب علی علیپور از ثبت قراردادش با پرسپولیس در آخرین لحظه",
+        "published_at": "2026-12-29T05:19:19Z",
+        "generation": 4,
+        "signature": "211ca4da78fc0253b5cbf5c11e0d61b4c059443efcbd15314c4400041e73580f",
+        "checked_day": "2026-12-29",
+        "invalid_attempts": 1
+      },
+      "iXR-m-n4UV8": {
+        "title": "اشک‌های علی علیپور در آنتن زنده به یاد روزهای سخت مصدومیت",
+        "published_at": "2026-12-29T05:18:56Z",
+        "generation": 4,
+        "signature": "c6e474bae84df8496ec7c48f055e204e9b65b257cd8786c2311b47a9d6c589eb",
+        "checked_day": "2026-12-29",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "YKGzRQ4aH3I": {
+        "title": "قدردان مثل علی علیپور",
+        "published_at": "2026-12-29T05:03:45Z",
+        "generation": 4,
+        "signature": "89fee91bdc16122db392660dedd04911e01da93dbed5c24c1613235fbc2f1444",
+        "checked_day": "2026-12-29",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "Ezxlv9BP078": {
+        "title": "علی علیپور:آسانی فوق‌العاده است؛",
+        "published_at": "2026-12-29T05:03:39Z",
+        "generation": 4,
+        "signature": "4930ca8a94eeeb9b2a4c0e53e314fea9d93beeeeb034f171ac05da6da5ac0219",
+        "checked_day": "2026-12-29",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "vuEZuAl_OY8": {
+        "title": "علی علیپور: دوست دارم کنار طارمی بازی کنم",
+        "published_at": "2026-12-29T05:03:29Z",
+        "generation": 4,
+        "signature": "b7bc8988b0bf8bfa7b49f78670fb584e1aa8ef4a32e947afe3de73ac27cf10cb",
+        "checked_day": "2026-12-29",
+        "classification": {
+          "clubs": [],
+          "topic": "other"
+        }
+      },
+      "BAF4AggOz7Q": {
+        "title": "علی علیپور: نوراللهی دوست دارد به پرسپولیس برگردد",
+        "published_at": "2026-12-29T05:02:45Z",
+        "generation": 4,
+        "signature": "e9eeaf6538d37d08bd4c14236f9371527e402702d2982a567a57ef9b4f87cc32",
+        "checked_day": "2026-12-29",
+        "invalid_attempts": 1
       }
     },
     "scan": {
@@ -274123,7 +274293,13 @@
         "cAAB8_bwaFY": true,
         "7mlvfAxgPfk": true,
         "lNU2FQMSOz0": true,
-        "GGLMuy6XgJQ": true
+        "GGLMuy6XgJQ": true,
+        "vuEZuAl_OY8": true,
+        "Ezxlv9BP078": true,
+        "YKGzRQ4aH3I": true,
+        "iXR-m-n4UV8": true,
+        "6lkwSkGGJGQ": true,
+        "Bk9qdUnMwBc": true
       },
       "PLR0tpppGNZKg": {
         "_kfhPpKTxp0": true,
@@ -274574,7 +274750,7 @@
   },
   "routine_maintenance": {
     "static_archive": {
-      "attempt_at": 1798518698.6497486,
+      "attempt_at": 1798533107.3770235,
       "complete": true
     },
     "analytics": {
@@ -274582,7 +274758,7 @@
       "complete": true
     },
     "dynamic_playlists": {
-      "attempt_at": 1798518721.8188872,
+      "attempt_at": 1798533126.9562805,
       "complete": true
     }
   }
