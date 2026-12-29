@@ -15,7 +15,7 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
@@ -24,8 +24,8 @@
 - Telegram review, 420 videos: Declined during Telegram review.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 0 comments, and kept 9 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -53,7 +53,6 @@
 - Candidates with an Analytics adjustment: 0
 - main: 306 mature samples, preferred Tehran times: 11:00, 16:30
 - short: 224 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 00:19 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-30
