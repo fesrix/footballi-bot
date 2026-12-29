@@ -144759,7 +144759,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "مسعود عبدی: بازیکنی را از دست نخواهیم داد، مگر اینکه کادر فنی او را نخواهد",
       "priority_summary": false,
@@ -144825,7 +144825,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T17:39:05.188346+00:00",
+    "finished_at": "2026-12-29T21:09:21.431236+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -144859,6 +144859,14 @@
         "quality_or_format_rejected": 779,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 27,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 11
     }
   },
   "last_short_upload_timestamp": 1798565845.089763,
@@ -213041,20 +213049,28 @@
         "reviewed_at": 1798565566,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwgNGpv0N6y9eEAOsd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a7d76ca80fa93d9fab406433e2d4ca93c72f9fdaaf14f1db0c434397889dd3ca",
+        "reviewed_at": 1798565975,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 427,
+      "read": 435,
       "write": 600,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -213066,14 +213082,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 427,
+      "read_units": 435,
       "write_units": 600,
       "moderation_write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTkUxRVNYZE5SRWsxVGxSSk1FOVVWWE5OVkdNMVRucG5kMDFxUVhkTmFtc3hUV3BSTlU1VGQybFdWMlExVkRKS2FsTnFWbVpoUld4SlpWaFJOVm95Y0UxT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VGbHRUa3RPVmpsdlUxVm9OV1JFYkc1aGEzY3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTAxRVRUTk9hbEYzVDBSak5VNVVhM05OVkdNMVRucGpkMDE2WXpKT1JFRTBUbnByTVU5VGQybFdWMlEwWVVZNWVHUnFaRkZoZWxFelpERkdXbGg1TVhOa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2IxZ3pSakpPTVVKeVRrUmtNMVZXYkdaTVYzZ3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -213335,7 +213351,7 @@
           },
           "2026-12-29": {
             "conversation.model_banter_keep": 83,
-            "conversation.model_criticism_keep": 73,
+            "conversation.model_criticism_keep": 74,
             "conversation.model_no_reply_needed": 104,
             "nested.model_banter_keep": 19,
             "conversation.model_reply": 17,
@@ -280782,15 +280798,6 @@
       "created_at": 1798565830.2305853,
       "checks": 1,
       "next_check": 1798567049.179599
-    },
-    "uqRX_kgRUyE": {
-      "source_id": "instagram:DhijFp4N_4p",
-      "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/972865354_2292131808389706_6495642392710455111_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk2NDEzNDAzMzQ4OTQ0OTIyOTIxMzE4MDUwNTYzNzM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=GAaLffz4htMQ7kNvwG7sJqz&_nc_oc=AdrmBLfbXzf6nQRAFze9RCX75RSWAYZ1EZ2gu_k4gwjhhtu2j5Mur6QsgB4RQ-nUGUzeirobb2t-yEozbRcIzNJm&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=OzsUVpNWd1qu8Y6AHXd8Fw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbFIVEnqGQCdzjknlennYTYdDTzNCTlzWboK1oNaSkgRA&oe=6B39BFAE",
-      "sha256": "29a25523eb22905208174979f27bf13e5dac986fa70ea4d31c2fdd31f65bcc52",
-      "created_at": 1798565837.9020512,
-      "checks": 1,
-      "next_check": 1798567155.1746743,
-      "sending": true
     },
     "CL5JMCSmNP8": {
       "source_id": "instagram:Dhimm99N_D0",
