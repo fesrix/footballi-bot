@@ -2105,7 +2105,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 905,
+      "attempt_count": 906,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2176,7 +2176,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 780,
+      "attempt_count": 781,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2231,7 +2231,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 529,
+      "attempt_count": 530,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2298,7 +2298,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798560940.3958933,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6456,7 +6456,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085582,
+  "max_seen_video_id": 1085589,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -144264,13 +144264,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T19:50:37.301823+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-29T16:33:35.432242+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 2,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -144287,35 +144287,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "19:50"
-    },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "end_screen_video_ids": [
-      "SaAJCrjumBA",
-      "JvUdTK9UmTw"
-    ],
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 414,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 775,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 10,
-      "short": 23,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 9
+      ]
     }
   },
   "last_short_upload_timestamp": 1798559920.541905,
@@ -212554,6 +212526,8 @@
   },
   "last_successful_run_slot": 999200,
   "footballi_recent_publications": {
+    "1085589": 1798562013.474229,
+    "1085588": 1798562013.474229,
     "1085582": 1798560968.1811986,
     "1085581": 1798560968.1811986,
     "1085579": 1798560968.1811986,
@@ -212651,85 +212625,139 @@
     "1085415": 1798488748.6484702,
     "1085414": 1798488559.893986,
     "1085411": 1798488391.9148974,
-    "1085409": 1798488079.4116268,
-    "1085406": 1798488079.4116268,
-    "1085404": 1798488079.4116268
+    "1085409": 1798488079.4116268
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "0c8337c0709b6910",
+        "fixture_id": "bdb7c87824031a44",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T19:48:57.637877+03:30",
+        "kickoff_at": "2026-12-29T20:03:08.897049+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+        "fetched_at": "2026-12-29T20:03:08.897049+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "e2ef9692da48cdfb",
+        "fixture_id": "799db0b12c477cc1",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T19:48:57.637877+03:30",
+        "kickoff_at": "2026-12-29T20:03:08.897049+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+        "fetched_at": "2026-12-29T20:03:08.897049+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "106cf11f7e5de1cb",
+        "fixture_id": "3b4de29676a0f6c1",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T19:48:57.637877+03:30",
+        "kickoff_at": "2026-12-29T20:03:08.897049+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+        "fetched_at": "2026-12-29T20:03:08.897049+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "202568d9f9cf0f50",
+        "fixture_id": "d30e145a580e59bd",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T19:48:57.637877+03:30",
+        "kickoff_at": "2026-12-29T20:03:08.897049+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+        "fetched_at": "2026-12-29T20:03:08.897049+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "38b84510a32fe0a6",
+        "fixture_id": "d5e3a36bf7358c2c",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T19:48:57.637877+03:30",
+        "kickoff_at": "2026-12-29T20:03:08.897049+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+        "fetched_at": "2026-12-29T20:03:08.897049+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "96ba5e46d72408b5",
+        "fixture_id": "aca366ad70ff40d3",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T19:48:57.637877+03:30",
+        "kickoff_at": "2026-12-29T20:03:08.897049+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+        "fetched_at": "2026-12-29T20:03:08.897049+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T19:48:57.637877+03:30",
+    "fetched_at": "2026-12-29T20:03:08.897049+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085589,
+      "published_at": 1798561997.0,
+      "discovered_at": 1798562015.1820228,
+      "url": "https://footballi.net/video/1085589/فرشاد-فرجی-من-نمی-توانم-درباره-حواشی-تراکتور-حرف-بزنم",
+      "title": "فرشاد فرجی: من نمی‌توانم درباره حواشی تراکتور حرف بزنم",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,تراکتور,فرشاد فرجی,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "فرشاد فرجی: من به عنوان بازیکن تراکتور نمی‌توانم درباره حواشی پیش آمده حرف بزنم",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-a23db3b9-fce5-4706-96d6-10d6c6d8461e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/JPgHrHGtD90N3CHZZcPi1TFnR5jdS1RX93hDr4t7.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085589/فرشاد-فرجی-من-نمی-توانم-درباره-حواشی-تراکتور-حرف-بزنم",
+      "source_published_at": 1798561997.0,
+      "source_first_seen_at": 1798562013.474229,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798562015.1823156,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085588,
+      "published_at": 1798561637.0,
+      "discovered_at": 1798562015.4319413,
+      "url": "https://footballi.net/video/1085588/%DA%A9%DB%8C%D8%A7%D9%86%D9%88%D8%B4-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%85%D8%A7-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%AA%D8%B8%D8%B1-%D8%B1%D8%A7%DB%8C-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%87%D8%B3%D8%AA%DB%8C%D9%85",
+      "title": "کیانوش رحمتی: ما همچنان منتظر رای نهایی بازی با ملوان هستیم",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,تراکتور,کیانوش رحمتی,مس شهربابک,لیگ برتر ایران",
+      "source_editorial_description": "صحبتهای کیانوش رحمتی مربی تراکتور بعد از برد مقابل مس شهر بابک",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-d875c0f9-bd02-461f-8577-be80ae3d797b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/plALOOk7CvnVYfbuHfgq4gapfKWQWCghgPKhKQjH.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085588/%DA%A9%DB%8C%D8%A7%D9%86%D9%88%D8%B4-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%85%D8%A7-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%AA%D8%B8%D8%B1-%D8%B1%D8%A7%DB%8C-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%87%D8%B3%D8%AA%DB%8C%D9%85",
+      "source_published_at": 1798561637.0,
+      "source_first_seen_at": 1798562013.474229,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798562015.4322171,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085581,
       "published_at": 1798560453.0,
@@ -266854,6 +266882,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=JvUdTK9UmTw\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/JvUdTK9UmTw/monetization",
         "upload_reconciliation": "website_source_tag_v1",
         "video_id": "JvUdTK9UmTw"
+      },
+      "footballi:1085588": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "444e44e8b777a89eb93f174c6e96f487",
+        "generation": 1,
+        "sha256": "1610e18581dcd8b2ce7bd9f602c75a448789ef0b7a783dabcebf37bb32a370f4",
+        "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+        "card": "پیشنهاد انتشار\nکیانوش رحمتی: ما همچنان منتظر رای نهایی بازی با ملوان هستیم\nhttps://footballi.net/video/1085588/%DA%A9%DB%8C%D8%A7%D9%86%D9%88%D8%B4-%D8%B1%D8%AD%D9%85%D8%AA%DB%8C-%D9%85%D8%A7-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D9%85%D9%86%D8%AA%D8%B8%D8%B1-%D8%B1%D8%A7%DB%8C-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%87%D8%B3%D8%AA%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798561637.0\nویدیوی اصلی | 169 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798561130.6216254,
