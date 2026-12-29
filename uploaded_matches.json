@@ -246787,7 +246787,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607095,
+    "offset": 141607096,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -266469,21 +266469,33 @@
         "video_id": "IU2gaZCT-gs"
       },
       "footballi:1085572": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "66f2e256fe0a2d332ce7195600118ae0",
         "generation": 1,
         "sha256": "3b950fc2b5e590b778cd73130827e8cede6250e797e438e1af4797b9e9d3fab0",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nسکینی: به داور گفتم چرا کارت می‌دهی، بعد به من کارت قرمز نشان داد\nhttps://footballi.net/video/1085572/سکینی-به-داور-گفتم-چرا-کارت-می-دهی-بعد-به-من-کارت-قرمز-نشان-داد\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798559798.0\nویدیوی اصلی | 172 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4613
+        "message_id": 4613,
+        "decided_at": "2026-12-29T16:15:25.533201+00:00",
+        "approval": {
+          "sha256": "3b950fc2b5e590b778cd73130827e8cede6250e797e438e1af4797b9e9d3fab0",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798559756.8485053,
+    "updated_at": 1798560925.5332303,
     "keyboard_codes": [
       "66F2E256FE0A"
     ],
-    "receipts": {},
+    "receipts": {
+      "4615": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
