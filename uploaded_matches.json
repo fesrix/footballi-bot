@@ -144992,6 +144992,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 418,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 780,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798568630.744838,
@@ -268701,14 +268711,17 @@
         "generation": 1,
         "sha256": "97be7514a06a2b08c59c5db1b1638d5110d95916348f40700ca68e4ab8682a0a",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
-        "card": "پیشنهاد انتشار\nبررسی تیترهای داغ روزنامه های فوتبالی و فضای مجازی (8 دی)\nhttps://footballi.net/video/1085622/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%AA%DB%8C%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%BA-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D9%88-%D9%81%D8%B6%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-8-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798570461.0\nویدیوی اصلی | 172 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبررسی تیترهای داغ روزنامه های فوتبالی و فضای مجازی (8 دی)\nhttps://footballi.net/video/1085622/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%AA%DB%8C%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D8%AF%D8%A7%D8%BA-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D9%88-%D9%81%D8%B6%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-8-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798570461.0\nویدیوی اصلی | 172 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4692
       }
     },
     "updated_at": 1798568603.5309632,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "ECBAC6DD2BAC"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -281302,8 +281315,9 @@
       "url": "https://instagram.fsan1-1.fna.fbcdn.net/v/t51.82787-15/968985114_1662676041600603_5209449174447176178_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk5ODY3MjgxODE2NjExNjE2NjI2NzYwMzQ5MzM5Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=MPlnNPLN1gwQ7kNvwEF3pCu&_nc_oc=Adq6Feh1Tgb6897a-_HJZXveCj7ds9ZvHQL2Z2dLfpDSs3n8lRqnCRAKpAwjv2vwQ4Q&_nc_zt=23&_nc_ht=instagram.fsan1-1.fna&_nc_gid=ZnMS3qYLq9Q-8hozlgkVEA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQY5IgMFF3nCwOzhRm_vN4jCRSaIBT9lIBE6UOLec9MpJw&oe=6B39CB97",
       "sha256": "381b0ea47cc23dd3fc8d609b99053d5685aae7f07efaaa747b74fbacfb7a2cda",
       "created_at": 1798568617.793996,
-      "checks": 1,
-      "next_check": 1798569933.754734
+      "checks": 2,
+      "next_check": 1798572181.6867008,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
