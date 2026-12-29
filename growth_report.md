@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-28 → 2026-12-26
 - Tracked videos: 806
-- Queue size: 3
-- Uploads today: 39
+- Queue size: 4
+- Uploads today: 41
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 1 new Instagram candidates.
-- Published 1 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 3 Telegram review cards.
-- Telegram review, 9 videos: Waiting for editorial approval.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 775 videos: The file did not pass the video quality or format checks.
 - Telegram review, 414 videos: Declined during Telegram review.
 
 ### Comments
-- Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 1 comments, and kept 8 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,13 +41,14 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 8; Shorts: 23; priority uploads: 9.
+- Regular long videos: 10; Shorts: 23; priority uploads: 9.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open 3umXyMfDhk0 in Studio](https://studio.youtube.com/video/3umXyMfDhk0/editor)
+- [Open SaAJCrjumBA in Studio](https://studio.youtube.com/video/SaAJCrjumBA/editor)
+- [Open JvUdTK9UmTw in Studio](https://studio.youtube.com/video/JvUdTK9UmTw/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 6
@@ -59,7 +60,7 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 302 mature samples, preferred Tehran times: 10:30, 16:00
 - short: 218 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 19:46 Tehran | Title style: default | Queue factor: 1
+- Published at 19:50 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-29
