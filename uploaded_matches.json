@@ -246383,7 +246383,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607091,
+    "offset": 141607092,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -265981,23 +265981,36 @@
         "video_id": "1dV1Yfz4Wog"
       },
       "footballi:1085557": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "59c60c28d172b59f9a504f011016b799",
         "generation": 1,
         "sha256": "24a60745eee045610d39e555c83f40d1544e5b4092ecd48eac1ff20a2e4c7139",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمصاحبه دو بازیکن خیبر خرم آباد بعد از برد مقابل استقلال\nhttps://footballi.net/video/1085557/%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%AF%D9%88-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798556774.0\nویدیوی اصلی | 208 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4599
+        "message_id": 4599,
+        "decided_at": "2026-12-29T15:45:26.001526+00:00",
+        "approval": {
+          "sha256": "24a60745eee045610d39e555c83f40d1544e5b4092ecd48eac1ff20a2e4c7139",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798556105.5333693,
+    "updated_at": 1798559126.0015583,
     "keyboard_codes": [
       "59C60C28D172"
     ],
-    "receipts": {},
+    "receipts": {
+      "4601": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
