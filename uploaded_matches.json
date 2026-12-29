@@ -2087,7 +2087,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 895,
+      "attempt_count": 896,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2158,7 +2158,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 770,
+      "attempt_count": 771,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2213,7 +2213,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 519,
+      "attempt_count": 520,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6346,7 +6346,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085542,
+  "max_seen_video_id": 1085548,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -143816,8 +143816,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T17:31:56.394170+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-29T14:31:38.577105+00:00",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -143840,24 +143840,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 764,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 22,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798548846.826928,
@@ -211638,6 +211620,11 @@
   },
   "last_successful_run_slot": 999196,
   "footballi_recent_publications": {
+    "1085548": 1798554696.884048,
+    "1085547": 1798554696.884048,
+    "1085546": 1798554696.884048,
+    "1085545": 1798554696.884048,
+    "1085543": 1798554696.884048,
     "1085542": 1798552903.5566595,
     "1085540": 1798551117.14961,
     "1085539": 1798551117.14961,
@@ -211732,88 +211719,191 @@
     "1085370": 1798477333.9826155,
     "1085369": 1798477333.9826155,
     "1085368": 1798477333.9826155,
-    "1085367": 1798477333.9826155,
-    "1085366": 1798477333.9826155,
-    "1085365": 1798476316.6535122,
-    "1085364": 1798476316.6535122,
-    "1085363": 1798476316.6535122,
-    "1085362": 1798476316.6535122
+    "1085367": 1798477333.9826155
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "bfdd601918e4e25e",
+        "fixture_id": "1b039b7367765d22",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T17:31:23.196234+03:30",
-        "status": "scheduled",
+        "kickoff_at": "2026-12-29T18:01:03.986594+03:30",
+        "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+        "fetched_at": "2026-12-29T18:01:03.986594+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "71677f422200b8ff",
+        "fixture_id": "cda9d360197ac61f",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T17:31:23.196234+03:30",
+        "kickoff_at": "2026-12-29T18:01:03.986594+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+        "fetched_at": "2026-12-29T18:01:03.986594+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "30f681558c00d4a4",
+        "fixture_id": "a17a311f9e26d20a",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T17:31:23.196234+03:30",
+        "kickoff_at": "2026-12-29T18:01:03.986594+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+        "fetched_at": "2026-12-29T18:01:03.986594+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "fb80da1807efc9ac",
+        "fixture_id": "30f4f9517f1383ee",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T17:31:23.196234+03:30",
+        "kickoff_at": "2026-12-29T18:01:03.986594+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+        "fetched_at": "2026-12-29T18:01:03.986594+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "3430efc8b0ec9d85",
+        "fixture_id": "8118ed7644cd479b",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T17:31:23.196234+03:30",
+        "kickoff_at": "2026-12-29T18:01:03.986594+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+        "fetched_at": "2026-12-29T18:01:03.986594+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "180ea765788a9312",
+        "fixture_id": "de891674171d7eb7",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T17:31:23.196234+03:30",
+        "kickoff_at": "2026-12-29T18:01:03.986594+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+        "fetched_at": "2026-12-29T18:01:03.986594+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T17:31:23.196234+03:30",
+    "fetched_at": "2026-12-29T18:01:03.986594+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085548,
+      "published_at": 1798554594.0,
+      "discovered_at": 1798554697.1770055,
+      "url": "https://footballi.net/video/1085548/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84",
+      "title": "ویدیوی باشگاه پرسپولیس به مناسبت قهرمانی نیم فصل",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | پرسپولیس,حواشی,قهرمان نیم فصل,لیگ برتر ایران,تیم پرسپولیس",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-dff0a8a1-0922-42b2-9537-57315436b813.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/RR477IqLBN3De1Xvkt0rR66JOO0PTYGghK39j146.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085548/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84",
+      "source_published_at": 1798554594.0,
+      "source_first_seen_at": 1798554696.884048,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798554697.177193,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085547,
+      "published_at": 1798554528.0,
+      "discovered_at": 1798554697.4620147,
+      "url": "https://footballi.net/video/1085547/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "شادی بازیکنان خیبر با هواداران خود بعد از برد مقابل استقلال",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-78c5f361-0d05-4dff-b7c5-b076aa86720d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/jo3YhCGPTPvtTkAh969auZXA3Cm25FveVREf720g.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085547/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798554528.0,
+      "source_first_seen_at": 1798554696.884048,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798554697.4622147,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085546,
+      "published_at": 1798554358.0,
+      "discovered_at": 1798554698.0192213,
+      "url": "https://footballi.net/video/1085546/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "حواشی پایان مسابقه خیبر خرم آباد - استقلال",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-83ef5754-7bff-4563-93e8-3fca7653f4ed.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/J513j4la0XxWRv4QBFCskSNv9IzIuJoy6MsnWQkE.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085546/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D9%87-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798554358.0,
+      "source_first_seen_at": 1798554696.884048,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798554698.0194051,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085545,
+      "published_at": 1798554294.0,
+      "discovered_at": 1798554698.2960536,
+      "url": "https://footballi.net/video/1085545/%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%A9%D9%86%D8%A7%D8%B1-%D8%B2%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AF%D9%82%D8%A7%DB%8C%D9%82-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C",
+      "title": "اخراج سهراب بختیاری زاده از کنار زمین در دقایق پایانی",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | اختصاصی,استقلال,خیبر خرم آباد,سهراب بختیاری‌زاده,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-31ae9819-880c-4b96-92a5-336f3ddd973e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/HV18TyJ7YPUSqTYF5oFYjGgED3kaEEgwiBwHWPYp.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085545/%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D8%A8%D8%AE%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%A9%D9%86%D8%A7%D8%B1-%D8%B2%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AF%D9%82%D8%A7%DB%8C%D9%82-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C",
+      "source_published_at": 1798554294.0,
+      "source_first_seen_at": 1798554696.884048,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798554698.2962306,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085540,
       "published_at": 1798551006.0,
@@ -265370,6 +265460,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=nIFQVcnELrU",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "nIFQVcnELrU"
+      },
+      "footballi:1085547": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "9be2b09bc5d728250bf208d2f0800a7d",
+        "generation": 1,
+        "sha256": "6e61261d28d0081f87c5b4c07676d66fe942795ffbe501c4a8ca422095f253b8",
+        "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nشادی بازیکنان خیبر با هواداران خود بعد از برد مقابل استقلال\nhttps://footballi.net/video/1085547/%D8%B4%D8%A7%D8%AF%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%D9%88%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798554528.0\nویدیوی اصلی | 156 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798548834.218878,
@@ -267709,7 +267808,8 @@
     "footballi:1085538": "excluded_content",
     "footballi:1085536": "excluded_content",
     "instagram:DhiNOXiNpd-": "excluded_content",
-    "footballi:1085542": "excluded_content"
+    "footballi:1085542": "excluded_content",
+    "footballi:1085543": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
