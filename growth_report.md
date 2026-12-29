@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-28 → 2026-12-26
-- Tracked videos: 806
+- Tracked videos: 817
 - Queue size: 4
 - Uploads today: 41
 
@@ -14,26 +14,26 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
-- Sent 0 Telegram review cards.
-- Telegram review, 6 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 775 videos: The file did not pass the video quality or format checks.
+- Telegram review, 776 videos: The file did not pass the video quality or format checks.
 - Telegram review, 414 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 1 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 310 | 3022610 | 1320740.0 | 2629 |
-| VIDEO | 454 | 435743 | 771329.0 | 778 |
+| SHORTS | 313 | 3022610 | 1320740.0 | 2629 |
+| VIDEO | 462 | 435743 | 771329.0 | 778 |
 | SUMMARY | 19 | 44542 | 159568.0 | 85 |
 | POSHTE_KHAT | 14 | 8577 | 19787.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -43,29 +43,21 @@
 ## Uploads today
 - Regular long videos: 10; Shorts: 23; priority uploads: 9.
 
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open SaAJCrjumBA in Studio](https://studio.youtube.com/video/SaAJCrjumBA/editor)
-- [Open JvUdTK9UmTw in Studio](https://studio.youtube.com/video/JvUdTK9UmTw/editor)
-
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 6
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-26 | Revision: 7afbd7fa8dd1ad7c
+- Data through: 2026-12-26 | Revision: 18d873875c329f96
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 302 mature samples, preferred Tehran times: 10:30, 16:00
-- short: 218 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 19:50 Tehran | Title style: default | Queue factor: 1
+- main: 304 mature samples, preferred Tehran times: 10:30, 16:00
+- short: 221 mature samples, preferred Tehran times: 12:00, 19:00
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-29
-- Public uploads indexed: 756 | Awaiting classification: 6 | Reviewed against archive decisions: 141 | Ambiguous: 130 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 11
+- Public uploads indexed: 767 | Awaiting classification: 10 | Reviewed against archive decisions: 141 | Ambiguous: 130 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 19
 - Additions today: 6 (0 archive, 6 new)
 - Additions this week: 1 archive, 11 new
 - Archive demand check: deferred (HttpError)
@@ -78,12 +70,12 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 15 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 43 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 17 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 89 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 45 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 19 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 91 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 10 related videos
 - باشگاه صنعت نفت · 15 related, 4 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=9lH-FMXNqrg)
-- نشست خبری | باشگاه استقلال · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=IIHbfT2-s6c), [Video](https://www.youtube.com/watch?v=e5-06gro4mg)
+- نشست خبری | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=8izD1LqXkJE), [Video](https://www.youtube.com/watch?v=IIHbfT2-s6c)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
 - باشگاه پیکان · 10 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
