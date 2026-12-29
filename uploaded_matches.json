@@ -243641,7 +243641,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607072,
+    "offset": 141607073,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -262882,21 +262882,26 @@
         "result": "رد شد."
       },
       "footballi:1085485": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "f70b095ce5dc6a8c9f8c58ee14f13ddb",
         "generation": 1,
         "sha256": "28f5ed79da3035b4a94bbb9535233062e7b4b304100aac1273b81841f8fe1231",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nدیوانه وارترین کارت قرمزهای دروازه بانان - بخش اول\nhttps://footballi.net/video/1085485/%D8%AF%DB%8C%D9%88%D8%A7%D9%86%D9%87-%D9%88%D8%A7%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86%D8%A7%D9%86-%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798536610.0\nویدیوی اصلی | 452 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4523
+        "message_id": 4523,
+        "decided_at": "2026-12-29T10:01:07.917091+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798536654.9479465,
+    "updated_at": 1798538467.9171197,
     "keyboard_codes": [
       "F70B095CE5DC"
     ],
-    "receipts": {},
+    "receipts": {
+      "4525": "رد شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
