@@ -2117,7 +2117,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 909,
+      "attempt_count": 910,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2188,7 +2188,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 784,
+      "attempt_count": 785,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2243,7 +2243,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 533,
+      "attempt_count": 534,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2310,7 +2310,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798560940.3958933,
-      "attempt_count": 6,
+      "attempt_count": 7,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2365,7 +2365,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798565358.0132084,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2421,7 +2421,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798565358.0136461,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6613,7 +6613,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085607,
+  "max_seen_video_id": 1085609,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -144855,17 +144855,17 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T21:04:59.693440+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-29T17:36:24.186314+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 2
+      "priority_match_day": 0
     },
     "live_scores": {
       "status": "ok",
@@ -144878,31 +144878,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "21:04"
-    },
-    "publication_routes": {
-      "telegram_review": 3
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 417,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 779,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 6,
-    "daily_uploads": {
-      "main": 13,
-      "short": 24,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 11
+      ]
     }
   },
   "last_short_upload_timestamp": 1798565683.312753,
@@ -213414,6 +213390,7 @@
   },
   "last_successful_run_slot": 999203,
   "footballi_recent_publications": {
+    "1085609": 1798565783.434174,
     "1085607": 1798565382.4579875,
     "1085604": 1798563676.5728247,
     "1085601": 1798563676.5728247,
@@ -213512,84 +213489,110 @@
     "1085426": 1798493496.266957,
     "1085425": 1798491692.715516,
     "1085424": 1798491692.715516,
-    "1085423": 1798491692.715516,
-    "1085422": 1798490624.440228
+    "1085423": 1798491692.715516
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "bed3c3d622f147e6",
+        "fixture_id": "a83d6db5c82e8b9c",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T21:03:35.820103+03:30",
+        "kickoff_at": "2026-12-29T21:06:02.517259+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+        "fetched_at": "2026-12-29T21:06:02.517259+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "17f8dcfcb63f5ef4",
+        "fixture_id": "3edb1501e3ad83e8",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T21:03:35.820103+03:30",
+        "kickoff_at": "2026-12-29T21:06:02.517259+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+        "fetched_at": "2026-12-29T21:06:02.517259+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "4d77fe34d39ea71e",
+        "fixture_id": "237da5e46077e46b",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:03:35.820103+03:30",
+        "kickoff_at": "2026-12-29T21:06:02.517259+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+        "fetched_at": "2026-12-29T21:06:02.517259+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "55202d84bfef95f7",
+        "fixture_id": "a60f9e0202539933",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:03:35.820103+03:30",
+        "kickoff_at": "2026-12-29T21:06:02.517259+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+        "fetched_at": "2026-12-29T21:06:02.517259+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "11352cf2f610ed0d",
+        "fixture_id": "bcd6ccb06b7e1aa7",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:03:35.820103+03:30",
+        "kickoff_at": "2026-12-29T21:06:02.517259+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+        "fetched_at": "2026-12-29T21:06:02.517259+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "3a341a6eb6cdb721",
+        "fixture_id": "8d60abdec3ca2f39",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:03:35.820103+03:30",
+        "kickoff_at": "2026-12-29T21:06:02.517259+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+        "fetched_at": "2026-12-29T21:06:02.517259+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T21:03:35.820103+03:30",
+    "fetched_at": "2026-12-29T21:06:02.517259+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085609,
+      "published_at": 1798565662.0,
+      "discovered_at": 1798565784.1861262,
+      "url": "https://footballi.net/video/1085609/%D8%AC%D8%A7%D8%AF%D9%88%DA%AF%D8%B1%D9%87%D8%A7-%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "title": "جادوگرها؛ حرکات تکنیکی بازیکنان بارسلونا در سال 2026",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | لالیگا,بارسلونا,حرکات تکنیکی,مهارت های برتر,مهارت",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-f916b9cf-a562-4d6a-b0ad-3f6b53782ae5.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/51MlZiKZUdmOYvzgCZvLcNIohjRMTSELQqLlFXwY.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085609/%D8%AC%D8%A7%D8%AF%D9%88%DA%AF%D8%B1%D9%87%D8%A7-%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "source_published_at": 1798565662.0,
+      "source_first_seen_at": 1798565783.434174,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798565784.1862853,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085607,
       "published_at": 1798564730.0,
@@ -268160,6 +268163,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=MVYr44zPDEo",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "MVYr44zPDEo"
+      },
+      "footballi:1085609": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "375036e8e3110548be00fca4d724c445",
+        "generation": 1,
+        "sha256": "41c5862362551fdb78ebd61b4fc384bce16f58b835e7bd1ba16769ea5ebad222",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nجادوگرها؛ حرکات تکنیکی بازیکنان بارسلونا در سال 2026\nhttps://footballi.net/video/1085609/%D8%AC%D8%A7%D8%AF%D9%88%DA%AF%D8%B1%D9%87%D8%A7-%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798565662.0\nویدیوی اصلی | 424 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798565608.0496824,
