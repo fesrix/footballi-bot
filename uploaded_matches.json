@@ -2051,7 +2051,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 861,
+      "attempt_count": 862,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2122,7 +2122,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 736,
+      "attempt_count": 737,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2177,7 +2177,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 485,
+      "attempt_count": 486,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6228,7 +6228,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085474,
+  "max_seen_video_id": 1085478,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -140009,8 +140009,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T11:01:29.647510+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-29T08:01:26.229414+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -140033,24 +140033,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 408,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 745,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 15,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798521530.299065,
@@ -206622,6 +206604,8 @@
   },
   "last_successful_run_slot": 999183,
   "footballi_recent_publications": {
+    "1085478": 1798531285.1293228,
+    "1085476": 1798531285.1293228,
     "1085474": 1798529479.0452292,
     "1085464": 1798525899.3252974,
     "1085463": 1798524099.125734,
@@ -206719,9 +206703,7 @@
     "1085306": 1798461112.165717,
     "1085305": 1798461112.165717,
     "1085303": 1798461112.165717,
-    "1085300": 1798459293.0376952,
-    "1085299": 1798459293.0376952,
-    "1085298": 1798459293.0376952
+    "1085300": 1798459293.0376952
   },
   "live_fixtures": {
     "fixtures": [
@@ -206733,7 +206715,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T11:00:49.902969+03:30",
+        "fetched_at": "2026-12-29T11:31:03.004226+03:30",
         "parser_version": 1
       },
       {
@@ -206744,16 +206726,70 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T11:00:49.902969+03:30",
+        "fetched_at": "2026-12-29T11:31:03.004226+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T11:00:49.902969+03:30",
+    "fetched_at": "2026-12-29T11:31:03.004226+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085478,
+      "published_at": 1798530932.0,
+      "discovered_at": 1798531285.834427,
+      "url": "https://footballi.net/video/1085478/%D9%85%D9%87%D8%AF%D9%88%DB%8C-%DA%A9%DB%8C%D8%A7-%D8%AE%D8%B1%DB%8C%D8%AF%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%DB%8C-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%85%D8%B1%D8%A8%D9%88%D8%B7-%D8%A7%D8%B3%D8%AA",
+      "title": "مهدوی کیا: خریدهای نیم فصل استقلال به هوشمندی سهراب مربوط است",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | استقلال,مهدی مهدوی‌کیا,رضا قوچان‌نژاد,جواد کاظمیان,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-9261448f-7ae2-4785-a3db-eeced5592022.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/WEAzV7ngjkTAZggNZn9JuSlL5i1ue9CWokBAXR9I.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085478/%D9%85%D9%87%D8%AF%D9%88%DB%8C-%DA%A9%DB%8C%D8%A7-%D8%AE%D8%B1%DB%8C%D8%AF%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%DB%8C-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%85%D8%B1%D8%A8%D9%88%D8%B7-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798530932.0,
+      "source_first_seen_at": 1798531285.1293228,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798531285.8346457,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085476,
+      "published_at": 1798530002.0,
+      "discovered_at": 1798531286.2291834,
+      "url": "https://footballi.net/video/1085476/%DA%A9%D8%A7%D8%B8%D9%85%DB%8C%D8%A7%D9%86-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%A7%DB%8C%D9%86%DA%A9%D9%87-%D8%AF%D8%B3%D8%AA%D9%85-%D8%AF%D8%B1-%D8%AC%DB%8C%D8%A8%D9%85-%D8%A8%D9%88%D8%AF-1-%D8%B3%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%D8%AD%D8%B1%D9%88%D9%85-%D8%B4%D8%AF%D9%85",
+      "title": "کاظمیان: به دلیل اینکه دستم در جیبم بود 1 سال از تیم ملی محروم شدم!",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | تیم ملی ایران,مهدی مهدوی‌کیا,رضا قوچان‌نژاد,جواد کاظمیان,همایون شاهرخی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-8886cc25-512b-4364-a7cb-c07565be774b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/MOF1w57DFThHT7h0VsTbZpNFhgBNZ7cYrbRl4VLg.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085476/%DA%A9%D8%A7%D8%B8%D9%85%DB%8C%D8%A7%D9%86-%D8%A8%D9%87-%D8%AF%D9%84%DB%8C%D9%84-%D8%A7%DB%8C%D9%86%DA%A9%D9%87-%D8%AF%D8%B3%D8%AA%D9%85-%D8%AF%D8%B1-%D8%AC%DB%8C%D8%A8%D9%85-%D8%A8%D9%88%D8%AF-1-%D8%B3%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%85%D8%AD%D8%B1%D9%88%D9%85-%D8%B4%D8%AF%D9%85",
+      "source_published_at": 1798530002.0,
+      "source_first_seen_at": 1798531285.1293228,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798531286.2293897,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085437,
       "published_at": 1798526609.0,
@@ -206779,7 +206815,7 @@
       "discovery_timestamp": 1798527691.370791,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085435,
@@ -259219,17 +259255,23 @@
         "card": "پیشنهاد انتشار\nصحبت‌های کریستیانو رونالدو پس از بردن جایزه بهترین بازیکن تاریخ فوتبال از نگاه گلوب ساکر\nhttps://footballi.net/video/1085437/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF%D9%86-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798526609.0\nویدیوی اصلی | 213 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4491,
         "decided_at": "2026-12-29T08:00:54.911837+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1085478": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "0ff7b348217a8ac92d75d2a4a0adf77d",
+        "generation": 1,
+        "sha256": "bbcf2f7f5ec2d98232f153e7950895f0e0925c2f6d1fed8ec8a9cdf36e43f88f",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nمهدوی کیا: خریدهای نیم فصل استقلال به هوشمندی سهراب مربوط است\nhttps://footballi.net/video/1085478/%D9%85%D9%87%D8%AF%D9%88%DB%8C-%DA%A9%DB%8C%D8%A7-%D8%AE%D8%B1%DB%8C%D8%AF%D9%87%D8%A7%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%DB%8C-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%85%D8%B1%D8%A8%D9%88%D8%B7-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798530932.0\nویدیوی اصلی | 220 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798531254.911894,
     "keyboard_codes": [
       "E32261C14E3C"
     ],
-    "receipts": {
-      "4493": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
