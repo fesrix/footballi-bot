@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 8 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 757 videos: The file did not pass the video quality or format checks.
+- Telegram review, 758 videos: The file did not pass the video quality or format checks.
 - Telegram review, 413 videos: Declined during Telegram review.
 
 ### Comments
-- Found 11 new comments; reviewed 11.
-- Sent 0 replies, removed 0 comments, and kept 11 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -56,23 +56,23 @@
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-29
-- Public uploads indexed: 743 | Awaiting classification: 5 | Reviewed against archive decisions: 141 | Ambiguous: 130 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 4
-- Additions today: 1 (0 archive, 1 new)
-- Additions this week: 1 archive, 6 new
+- Public uploads indexed: 756 | Awaiting classification: 6 | Reviewed against archive decisions: 141 | Ambiguous: 130 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 11
+- Additions today: 6 (0 archive, 6 new)
+- Additions this week: 1 archive, 11 new
 - Archive demand check: deferred (HttpError)
 - Examples held for ambiguous classification · [Video](https://www.youtube.com/watch?v=-DgTwm6SzPc), [Video](https://www.youtube.com/watch?v=-zc73CByBso), [Video](https://www.youtube.com/watch?v=0Msky5bEflQ), [Video](https://www.youtube.com/watch?v=0h3I0TjoEAQ), [Video](https://www.youtube.com/watch?v=0lyxO_ev5FA)
-- [Existing list](https://www.youtube.com/playlist?list=PLEWmUTE9qgTY) مصاحبه‌های فوتبال ایران | Shorts · 6 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 11 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLEWmUTE9qgTY) مصاحبه‌های فوتبال ایران | Shorts · 7 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 63 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 13 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 15 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 10 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 41 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLYpSSuFpmCkA) مصاحبه‌های فوتبال ایران · 43 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLbkRMdNrkiSE) نشست‌های خبری فوتبال ایران · 17 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 81 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 89 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 10 related videos
 - باشگاه صنعت نفت · 15 related, 4 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=9lH-FMXNqrg)
 - نشست خبری | باشگاه استقلال · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=IIHbfT2-s6c), [Video](https://www.youtube.com/watch?v=e5-06gro4mg)
