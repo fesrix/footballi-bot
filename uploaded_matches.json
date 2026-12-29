@@ -143358,7 +143358,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T11:37:51.835861+00:00",
+    "finished_at": "2026-12-29T15:08:27.960156+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -143382,6 +143382,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 413,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 752,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 4,
+      "short": 20,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 5
     }
   },
   "last_short_upload_timestamp": 1798543273.958994,
@@ -210486,7 +210504,7 @@
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 194,
+      "read": 200,
       "write": 200,
       "moderation_write": 150
     },
@@ -210506,14 +210524,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 194,
+      "read_units": 200,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1NlNYcE5la0UwVGtSWk5FNVVUWE5OVkdNMVQwUkZNMDFxVFhwTlJHY3dUbXBuTVUxNWQybFdWMlF6WVZWS2JWSlZXazlVTWxabVVtdHNNbFZYWkhSU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NGRnRXa1pTYXpWUVdsWTVSMU5ZV2xKYU1qRkhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1RVkzaE9ha0Y0VDFSVk0wOVVWWE5OVkdNMVQwUkZNRTU2UlRKTlJFVTFUbFJqTlU1VGQybFdWMlF6VDFSU1QxVlVSbTlqYWtKTFZETlNOVTR4V2tKalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOak5VNUZOVkpOVjJoNVRVVndVR1JJYXpOV2EwWjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -264234,14 +264252,18 @@
         "generation": 1,
         "sha256": "c108b78aaa08a251baf57a0de045c920c0447971bf4504bbbf268de7e2ac620b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکریم قنبری مربی اسبق سپاهان: سپاهان مثل بارسلونا بازی می‌کند!\nhttps://www.instagram.com/p/Dhh-euktZi-/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798543945.0\nشورت | 69 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکریم قنبری مربی اسبق سپاهان: سپاهان مثل بارسلونا بازی می‌کند!\nhttps://www.instagram.com/p/Dhh-euktZi-/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798543945.0\nشورت | 69 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4571
       }
     },
     "updated_at": 1798544015.3619077,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "00D70BCF0C47",
+      "D2863FA6655C"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
