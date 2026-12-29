@@ -246136,7 +246136,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607090,
+    "offset": 141607091,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -265713,21 +265713,33 @@
         "result": "رد شد."
       },
       "footballi:1085549": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "a1a570798beb296aa88be163107a5d3e",
         "generation": 1,
         "sha256": "393079cfd2511930e297c098b71c063bda8022116f81c033573e9351d84ce55e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nکارشناسی داوری خیبر خرم آباد - استقلال با غلامرضا جباری\nhttps://footballi.net/video/1085549/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798555098.0\nویدیوی اصلی | 212 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4593
+        "message_id": 4593,
+        "decided_at": "2026-12-29T14:55:05.533331+00:00",
+        "approval": {
+          "sha256": "393079cfd2511930e297c098b71c063bda8022116f81c033573e9351d84ce55e",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798555778.6270885,
+    "updated_at": 1798556105.5333693,
     "keyboard_codes": [
       "A1A570798BEB"
     ],
-    "receipts": {},
+    "receipts": {
+      "4595": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
