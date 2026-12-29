@@ -140033,6 +140033,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 407,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 744,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798521530.299065,
@@ -206406,7 +206416,9 @@
       "discovery_timestamp": 1798524106.0677812,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1085462,
@@ -258746,14 +258758,17 @@
         "generation": 1,
         "sha256": "6ffa3b268fa5619b451e4bb36519bb1e1e17defca2403180cd968ef73a326c89",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبهترین گلهای آبی و اناری ها در سال 2026\nhttps://footballi.net/video/1085463/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%A2%D8%A8%DB%8C-%D9%88-%D8%A7%D9%86%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798523133.0\nویدیوی اصلی | 1170 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبهترین گلهای آبی و اناری ها در سال 2026\nhttps://footballi.net/video/1085463/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%A2%D8%A8%DB%8C-%D9%88-%D8%A7%D9%86%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798523133.0\nویدیوی اصلی | 1170 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4486
       }
     },
     "updated_at": 1798522274.6931155,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "AC9B09A895B7"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -270955,16 +270970,17 @@
       "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/961348932_1738295167952437_2909100616467550178_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MjQyMjk0NDMxMzY2MDc3MDE2MzY3NDk3MjgyMDA1NDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=P2BCnd5qlQIQ7kNvwEgg-D_&_nc_oc=AdqHBOL4fKF78hhXjBRnX4Pvxvh1qI9-Sdg-EhSwV8piPKlCoIo8MUJIn6rRotkML5Syk8S8BFLDWz8mbnsqRzD6&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-n0QlPzAIs7e_ug0e9CohQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQY_VJrrU3KQA0AnN9nXtBjWYCPLFS9jLABFpLXeqGNTsA&oe=6B38F52F",
       "sha256": "eefb1575b5c2fb4870be1327385ee660fa52863d99229a1706dc6ea66f9231a5",
       "created_at": 1798520608.6610088,
-      "checks": 1,
-      "next_check": 1798522748.7459898
+      "checks": 2,
+      "next_check": 1798525366.4046385,
+      "sending": true
     },
     "iXR-m-n4UV8": {
       "source_id": "instagram:DhguBcmNCB5",
       "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/982173471_4543461399202150_5529806001611113837_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MjQ0OTI3MzQ1Mjg5NjM3NzQ1NDM0NjEzOTU4Njg4MTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=SKSJiy30CxcQ7kNvwFDRiw_&_nc_oc=AdoERtntgk7zp0I3VBTiSqjhImd2UjngYUSQsfkCXma0o25UDlUEZtbmorJRh7CC95U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=TBxmypTfyBAE3WU96HoqLQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQa2UcjHa0VVdPowBvmETO5mrRaZBsKVOXKbn23k941_Nw&oe=6B392264",
       "sha256": "cf3cb7d8d78c470220fc2fdedadec9bb57da15f685e2597b8f104b28486b3d75",
       "created_at": 1798521523.8027775,
-      "checks": 1,
-      "next_check": 1798523515.7774591
+      "checks": 2,
+      "next_check": 1798525366.4046385
     },
     "yGWVrSOB4j4": {
       "source_id": "instagram:DhgsZghNwBQ",
