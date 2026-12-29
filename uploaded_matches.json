@@ -142948,7 +142948,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T10:17:12.907259+00:00",
+    "finished_at": "2026-12-29T13:47:50.239372+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -142972,6 +142972,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 413,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 749,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 1,
+      "short": 18,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798534694.183973,
@@ -209774,22 +209792,86 @@
         "reviewed_at": 1798538610,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwCHa_VwDpm6lY9HFl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "bcedf73b2bafa5b6c652faafa06166e170b7cb2ad85bc4d8c7ffde4e8df17ac2",
+        "reviewed_at": 1798539486,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxlncClAd2rVfaulp94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ce10b7e6ac7bd425ed40939db319cdabb89d16ef07f65015768c882c25e5b91d",
+        "reviewed_at": 1798539486,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyuKdy8vEeW7yI4j2h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "5febadc5b15246201dbf81c86bffd83828092bb7e0d50540a6c57dc9081141f7",
+        "reviewed_at": 1798539486,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgziWD4dKTXL_uMXYtd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "761132b74e60431c78924ff72be7973832f828e33d16956e4eab3ac9c5f8b983",
+        "reviewed_at": 1798539486,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgytHkyk4eX1sb1qhI54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "77e6bb90c10b9fb6af0664aa66f8a5879a814a521adb7794c40c0a069d48384b",
+        "reviewed_at": 1798539487,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyUVv_e8U6nlyDcWlt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b98fc8ec6e78089295bae9215f60f42f613a9cfd280dcd1632302e58f4353c2c",
+        "reviewed_at": 1798539487,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwRi6HJkKAzhef7B054AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "df12c61db82413eab1a56d76070967ab596ad95fbc027baa0b402e1a08826653",
+        "reviewed_at": 1798539487,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwcGqIu2xh48rNebxN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "979fbecd2e5879db9c24a9624ea08f2ff3ce38c6fbba66c520ed4f3525f33c67",
+        "reviewed_at": 1798539488,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 116,
+      "read": 124,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 13,
-      "reviewed": 19,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 17,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 8,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -209799,14 +209881,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 116,
+      "read_units": 124,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1RVdUQlBSRWsxVG5wTk1rMVVXWE5OVkdNMVRtcGpNRTVxVVRSTmFtc3pUWHBaZUU1cGQybFdWMlExWWpKd1FtSlhSbEJpUkVwclpGWnJlbUpzWkdaWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RtRnJSblJaVlRselRXMVNNVmRVVG5WV01UbGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVUxVVZYbE9lbFY2VFVSWmQwNXFXWE5OVkdNMVRtcFZlRTVVU1ROT1ZFMTNUbXBCTWs1cGQybFdWMlExVlVad05VOVlRa3hQUjBvMVdqRm9kbVJyYUhOa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VWZHVhelZqUlhNMFdXNXNibGRIT1RKVFIzZ3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -210067,9 +210149,9 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 46,
-            "conversation.model_criticism_keep": 43,
-            "conversation.model_no_reply_needed": 44,
+            "conversation.model_banter_keep": 48,
+            "conversation.model_criticism_keep": 45,
+            "conversation.model_no_reply_needed": 47,
             "nested.model_banter_keep": 10,
             "conversation.model_reply": 12,
             "conversation.draft_anchor_mismatch": 9,
@@ -210082,7 +210164,7 @@
             "conversation.model_delete": 14,
             "conversation.moderation_unconfirmed": 9,
             "conversation.review_unconfirmed": 9,
-            "conversation.model_uncertain_keep": 8,
+            "conversation.model_uncertain_keep": 9,
             "other.removed": 8,
             "nested.model_no_reply_needed": 8,
             "nested.model_uncertain_keep": 2,
@@ -263165,16 +263247,18 @@
         "generation": 1,
         "sha256": "d7285c2fe2e0d013c35ec2f5a641130bfabf284e217cc6f27ef70e5276a8cebf",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nموضوع ویدیو: علی علیپور\nhttps://www.instagram.com/p/DhhueJjtk8G/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798535540.0\nشورت | 97 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nموضوع ویدیو: علی علیپور\nhttps://www.instagram.com/p/DhhueJjtk8G/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798535540.0\nشورت | 97 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4532
       }
     },
     "updated_at": 1798539372.6957514,
     "keyboard_codes": [
-      "63586F0756AC"
+      "D8AD57D28005",
+      "829C39CB84D3"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
