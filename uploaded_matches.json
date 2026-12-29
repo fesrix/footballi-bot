@@ -239713,7 +239713,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607063,
+    "offset": 141607064,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -258802,23 +258802,29 @@
         "result": "رد شد."
       },
       "footballi:1085463": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "ac9b09a895b7f309aa29324ec1b0be30",
         "generation": 1,
         "sha256": "6ffa3b268fa5619b451e4bb36519bb1e1e17defca2403180cd968ef73a326c89",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nبهترین گلهای آبی و اناری ها در سال 2026\nhttps://footballi.net/video/1085463/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%A2%D8%A8%DB%8C-%D9%88-%D8%A7%D9%86%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798523133.0\nویدیوی اصلی | 1170 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4486
+        "message_id": 4486,
+        "decided_at": "2026-12-29T06:31:11.137910+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798522274.6931155,
+    "updated_at": 1798525871.1379423,
     "keyboard_codes": [
       "AC9B09A895B7"
     ],
-    "receipts": {},
+    "receipts": {
+      "4488": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
