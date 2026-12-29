@@ -2077,7 +2077,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 881,
+      "attempt_count": 882,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2148,7 +2148,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 756,
+      "attempt_count": 757,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2203,7 +2203,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 505,
+      "attempt_count": 506,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2216,6 +2216,61 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1085514,
+      "published_at": 1798543673.0,
+      "discovered_at": 1798543877.2101035,
+      "url": "https://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87",
+      "title": "ورود تیم های تراکتور و مس شهربابک به ورزشگاه",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,تراکتور,حواشی,مس شهربابک,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-a1ab0ac4-3181-406a-ae29-4def6dd94be3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ML3yc80w37eml9pnknSEYw7ho03rQx1bm4wpDAfD.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87",
+      "source_published_at": 1798543673.0,
+      "source_first_seen_at": 1798543876.1934824,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798543877.2102606,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "priority_class": "match_day",
+      "priority_reason": "fan:ورزشگاه",
+      "fixture_id": "1c69b577ac81ccb4",
+      "fixture_relation": "away_team",
+      "priority_until": "2026-12-29T22:15:00+03:30",
+      "home_team": "مس شهر بابک",
+      "away_team": "تراکتور",
+      "competition": "لیگ برتر خلیج فارس",
+      "kickoff_at": "2026-12-29T16:15:00+03:30",
+      "duration_seconds": 145.04,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-29T11:27:53+00:00",
+        "duration_seconds": 145.04,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -143313,8 +143368,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T15:01:45.481157+03:30",
-    "new_web_candidates": 2,
+    "finished_at": "2026-12-29T11:34:15.307784+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -143337,24 +143392,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 752,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 20,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1798543273.958994,
@@ -210891,7 +210928,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       },
       {
@@ -210902,29 +210939,29 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "ffc91af2d9913bad",
+        "fixture_id": "77483e7937ef049c",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T15:00:55.719531+03:30",
+        "kickoff_at": "2026-12-29T15:03:40.886507+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "7cd22b7f02639cee",
+        "fixture_id": "c80d73df2b5e60f6",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T15:00:55.719531+03:30",
+        "kickoff_at": "2026-12-29T15:03:40.886507+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       },
       {
@@ -210935,7 +210972,7 @@
         "kickoff_at": "2026-12-29T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       },
       {
@@ -210946,7 +210983,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       },
       {
@@ -210957,11 +210994,11 @@
         "kickoff_at": "2026-12-29T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+    "fetched_at": "2026-12-29T15:03:40.886507+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -210995,33 +211032,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1085514,
-      "published_at": 1798543673.0,
-      "discovered_at": 1798543877.2101035,
-      "url": "https://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87",
-      "title": "ورود تیم های تراکتور و مس شهربابک به ورزشگاه",
-      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,تراکتور,حواشی,مس شهربابک,لیگ برتر ایران",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-a1ab0ac4-3181-406a-ae29-4def6dd94be3.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ML3yc80w37eml9pnknSEYw7ho03rQx1bm4wpDAfD.jpg",
-      "site_views": 33,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87",
-      "source_published_at": 1798543673.0,
-      "source_first_seen_at": 1798543876.1934824,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798543877.2102606,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1085511,
@@ -264099,7 +264109,7 @@
         "video_id": "fSUq7XtqlXI"
       },
       "footballi:1085514": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "2b6d98cfe7a002666609139bc20470b7",
         "generation": 1,
@@ -264115,17 +264125,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1798544015.3619077,
     "keyboard_codes": [
       "2B6D98CFE7A0"
     ],
-    "receipts": {
-      "4567": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
