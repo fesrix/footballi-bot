@@ -2123,7 +2123,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 911,
+      "attempt_count": 912,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2194,7 +2194,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 786,
+      "attempt_count": 787,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2249,7 +2249,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 535,
+      "attempt_count": 536,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3431,7 +3431,7 @@
     "count": 50
   },
   "last_upload_timestamp": 1798565485.270852,
-  "last_apify_check": 1798565358.0138676,
+  "last_apify_check": 1798566208.5364203,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6469,7 +6469,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085609,
+  "max_seen_video_id": 1085611,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -144825,8 +144825,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T21:09:21.431236+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-29T21:14:06.070673+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -144854,8 +144854,8 @@
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 417,
-        "editorial_approval_missing": 8,
+        "telegram_rejected": 418,
+        "editorial_approval_missing": 7,
         "quality_or_format_rejected": 779,
         "missing_audio": 7
       }
@@ -213057,20 +213057,44 @@
         "reviewed_at": 1798565975,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz7YgzdcVIab6Sjx1F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4f8450871e9deaf82c51ababe444d6de3ac105647563ae6e6613a2be0dae95cb",
+        "reviewed_at": 1798566260,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwxf8OOS5txwkZupdJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "66f37348f6b899abf015dca2672a54f13525011322db7d201596573183e5d4b9",
+        "reviewed_at": 1798566260,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzD7VgwZKWLDg5qjgd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "02b62e53606797c76d782616846041c63a5d337621b6e72fc1b733b2dce46cfc",
+        "reviewed_at": 1798566261,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 435,
+      "read": 443,
       "write": 600,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -213082,14 +213106,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 435,
+      "read_units": 443,
       "write_units": 600,
       "moderation_write_units": 500
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTAxRVRUTk9hbEYzVDBSak5VNVVhM05OVkdNMVRucGpkMDE2WXpKT1JFRTBUbnByTVU5VGQybFdWMlEwWVVZNWVHUnFaRkZoZWxFelpERkdXbGg1TVhOa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2IxZ3pSakpPTVVKeVRrUmtNMVZXYkdaTVYzZ3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVU1NldUVk9SR3MxVGtSWk1FOUVWWE5OVkdNMVRucFZNMDVxYXpCUFZHc3dUbXBSTkU1VGQybFdWMlExVVdwR1NWbHNhSGRPYWxacFdrZFNlVTR4VmxkYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1EwMVZhR2xYU0VFeVRsZEthMXBJU1ROV1ZscHJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -213350,9 +213374,9 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 83,
-            "conversation.model_criticism_keep": 74,
-            "conversation.model_no_reply_needed": 104,
+            "conversation.model_banter_keep": 84,
+            "conversation.model_criticism_keep": 75,
+            "conversation.model_no_reply_needed": 105,
             "nested.model_banter_keep": 19,
             "conversation.model_reply": 17,
             "conversation.draft_anchor_mismatch": 12,
@@ -213386,6 +213410,7 @@
   },
   "last_successful_run_slot": 999203,
   "footballi_recent_publications": {
+    "1085611": 1798566233.2957544,
     "1085609": 1798565783.434174,
     "1085607": 1798565382.4579875,
     "1085604": 1798563676.5728247,
@@ -213484,79 +213509,78 @@
     "1085427": 1798493496.266957,
     "1085426": 1798493496.266957,
     "1085425": 1798491692.715516,
-    "1085424": 1798491692.715516,
-    "1085423": 1798491692.715516
+    "1085424": 1798491692.715516
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "edd069efc668a64c",
+        "fixture_id": "76acd344736a287c",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T21:08:38.158689+03:30",
+        "kickoff_at": "2026-12-29T21:13:30.761418+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+        "fetched_at": "2026-12-29T21:13:30.761418+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "991f7f7107730178",
+        "fixture_id": "bc3239774956c6b7",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T21:08:38.158689+03:30",
+        "kickoff_at": "2026-12-29T21:13:30.761418+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+        "fetched_at": "2026-12-29T21:13:30.761418+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "59c8bbcb7ec45de9",
+        "fixture_id": "c59df0166f051aae",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:08:38.158689+03:30",
+        "kickoff_at": "2026-12-29T21:13:30.761418+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+        "fetched_at": "2026-12-29T21:13:30.761418+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "771acf5f6f46a4c6",
+        "fixture_id": "1c411f180f0f4c2e",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:08:38.158689+03:30",
+        "kickoff_at": "2026-12-29T21:13:30.761418+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+        "fetched_at": "2026-12-29T21:13:30.761418+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "7079d5ed6e4fe7af",
+        "fixture_id": "394556166a86eb77",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:08:38.158689+03:30",
+        "kickoff_at": "2026-12-29T21:13:30.761418+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+        "fetched_at": "2026-12-29T21:13:30.761418+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "e9b38ac413285404",
+        "fixture_id": "ddb1b7a54611d503",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:08:38.158689+03:30",
+        "kickoff_at": "2026-12-29T21:13:30.761418+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+        "fetched_at": "2026-12-29T21:13:30.761418+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T21:08:38.158689+03:30",
+    "fetched_at": "2026-12-29T21:13:30.761418+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -213587,7 +213611,7 @@
       "discovery_timestamp": 1798565784.1862853,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085607,
@@ -268188,20 +268212,14 @@
         "card": "پیشنهاد انتشار\nجادوگرها؛ حرکات تکنیکی بازیکنان بارسلونا در سال 2026\nhttps://footballi.net/video/1085609/%D8%AC%D8%A7%D8%AF%D9%88%DA%AF%D8%B1%D9%87%D8%A7-%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798565662.0\nویدیوی اصلی | 424 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4671,
         "decided_at": "2026-12-29T17:43:09.762879+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798566189.7629054,
-    "keyboard_codes": [
-      "375036E8E311"
-    ],
-    "receipts": {
-      "4676": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -270538,7 +270556,8 @@
     "footballi:1085543": "excluded_content",
     "instagram:DhiSItUNYC6": "excluded_content",
     "footballi:1085550": "excluded_content",
-    "footballi:1085574": "excluded_content"
+    "footballi:1085574": "excluded_content",
+    "footballi:1085611": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
