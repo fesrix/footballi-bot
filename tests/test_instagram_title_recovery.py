@@ -759,3 +759,46 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
                     header + "\n" + body + "\nمربی دیگر: این خبر درست نیست.",
                     header + "\n" + body + "\nاصلاحیه: اشتباه شد.", "مریم نمونه:\n" + body):
             self.assertFalse(packaging.full_reel_caption_eligible(raw))
+
+    def test_narrative_boundary_after_spent_attempt(self):
+        cases = (
+            ("سارا نمونه در برنامه زنده به یاد دوران دوری از ورزش به گریه افتاد",
+             ": مسئولیت خانه روی دوش خانواده بود چون من تمام فصل مصدوم بودم و هیچ وقت آن روزها را فراموش نمی‌کنم", None),
+            ("نیما نمونه و خاطره‌ای شنیدنی از روزهای جدایی از سپیدار و پیوستن به آبی",
+             "؛ انتقالی که اگر چند دقیقه دیرتر اتفاق می‌افتاد، شاید هرگز عملی نمی‌شد!\n\n🎙 نمونه گفت:\n«من همان روز قرارداد را امضا کردم.»",
+             "خاطره نیما نمونه از روزهای جدایی از سپیدار و پیوستن به آبی"),
+            ("شناگر جوان کشور در نخستین رقابت بین‌المللی به فینال نرسید",
+             ": من برای شنا در این مسافت آمادگی کافی نداشتم و هنوز باید روی چند بخش تمرین کنم", None),
+            ("سارا نمونه و روایت جالب از روزهای تمرین در سالن قدیمی شهر",
+             "؛ روزهایی که شاید هیچ وقت دوباره برای اعضای گروه تکرار نشوند!", "روایت سارا نمونه از روزهای تمرین در سالن قدیمی شهر"),
+        )
+        for event, rest, expected in cases:
+            raw = "🎙 " + event + rest + "\n\n#ورزش"
+            title = packaging.instagram_caption_headline(raw)
+            expected = expected or event
+            self.assertEqual(self.proposal_title(title, raw), expected)
+            def spent(state):
+                item = state["pending_queue"][0]
+                record = next(iter(state["telegram_review"]["items"].values()))
+                item["full_reel_attempt_key"] = uploader.full_reel_attempt_key(item, record, held=True)
+                self.assertTrue(item["full_reel_attempt_key"])
+            for held in (False, True):
+                _, _, insert, _, calls, _ = self.run_queue(title, raw, hold=held, repeat=2,
+                    reply=TimeoutError(), scan=spent if held else None)
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"], calls), (expected, raw, 0))
+            self.run_queue(title, raw, changed=True)[2].assert_not_called()
+            self.run_queue(title, raw, tamper=True)[2].assert_not_called()
+
+    def test_narrative_qualifiers_and_unsupported_rewording(self):
+        first = "شناگر جوان کشور در نخستین رقابت بین‌المللی به فینال رسید"
+        tail = "من پیش از شروع تمرینات برای کسب نتیجه بهتر برنامه طولانی و فشرده داشتم"
+        for start, ending in ((first, "فقط اگر " + tail), ("شاید " + first, tail),
+                              (first, tail + "؛ به شرط اینکه فردا مجوز صادر شود"),
+                              (first, tail + "\nاصلاحیه: این خبر اشتباه بود"),
+                              ("مربی تیم درباره رسیدن ورزشکار جوان به مرحله نهایی گفت", tail)):
+            lead = start + ": " + ending
+            self.assertFalse(packaging._caption_focus(lead.splitlines()[0], lead))
+        self.assertIsNone(packaging.check_full_reel_draft(
+            {"written_title": "صعود تاریخی شناگر جوان به فینال", "evidence": [first]}, first + ": " + tail))

@@ -473,6 +473,45 @@ def _attributed_lead(title, caption):
     return result if specific_instagram_title(result) else ""
 
 
+def _narrative_subject(lead, caption):
+    """A complete reported event before speech, or the subject of a recollection."""
+    if (len(lead) <= YOUTUBE_TITLE_LIMIT or _PROMOTION.search(lead)
+            or re.search(r"تکذیب|اصلاحیه|واقعیت ندارد|اصلاح می‌کنم|در حقیقت|ساختگی|منظورم|شایعه|برخلاف واقع|صحت ندارد", caption)):
+        return ""
+    pieces = re.split(r"([:：؛;])", lead, maxsplit=1)
+    if len(pieces) != 3:
+        return ""
+    first, delimiter, rest = pieces
+    first = first.strip()
+    if (not rest.strip() or len(words(first)) < 6 or not specific_instagram_title(first)
+            or re.search(r"[«»؟?…!.]|\b(?:اگر|مگر|مشروط|شاید|گویا|ظاهرا|احتمال|ادعای|فرضی|دروغ|طبق|به گفته|به نقل|از قول)\b", first)
+            or re.match(r"^[^آ-ی]*(?:اما|ولی|بلکه|البته|مگر|به شرط|در صورت|فقط|نه |یعنی|اگر|جز |به جز|شاید)", rest)
+            or any(_CONTEXT_SHIFT.match(line) for line in list(description_lines(caption))[1:])):
+        return ""
+    if delimiter in ":：":
+        if (not re.search(r"\b(?:من|ما|خودم|خودمان|بودم|بودیم|کردم|کردیم|هستم|هستیم|دارم|داریم)\b", rest)
+                or re.search(r"[:：؟?]|\b(?:اگر|بلکه|به استثنای|در صورت|مشروط|خلاف|نبود که)\b", rest)):
+            return ""
+        # A reporting verb alone needs its complement. A completed event does not.
+        if (re.search(r"\b(?:گفت|نگفت|افزود|پرسید|اعلام کرد|تأکید کرد|ادعا کرد|توضیح داد|خبر داد|گفتند|گفته|می‌گوید)\b", first)
+                or re.search(r"\b(?:مگر|به شرط|مشروط به|در صورتی که|فقط اگر|به جز)\b", rest)):
+            return ""
+        if re.search(r" (?:ن?افتاد|ن?رسید|ن?رفت|ن?آمد|ن?پیوست|ن?ماند|ن?شد|ن?گرفت)$", first):
+            return first
+    # Preserve the nominal topic, not the speculative outcome after the divider.
+    memory = re.fullmatch(
+        r"([آ-ی‌]+(?: [آ-ی‌]+){1,3}) و (خاطره|روایت|داستان)(?:‌ای)?(?: شنیدنی| جالب)? از "
+        r"([آ-ی‌ ]+)", first)
+    if memory and delimiter in "؛;" and not _short_scope_risk(memory[3]):
+        name, kind, topic = memory.groups()
+        result = f"{kind} {name} از {topic}"
+        if (len(words(topic)) >= 4 and topic.split()[-1] not in _INCOMPLETE_END
+                and not re.search(r"\b(?:که|قرار بود|نشد|نکرد|نبود|نه|شما|آیا)\b", topic)
+                and specific_instagram_title(result)):
+            return result
+    return ""
+
+
 def _caption_focus(title, caption):
     """Rank whole attributed sentences. The audience and tags supply no facts."""
     lead = instagram_caption_headline(caption)
@@ -485,6 +524,8 @@ def _caption_focus(title, caption):
             or re.search(r"تکذیب|جعلی|نادرست|دروغ|اشتباه گفتم|به نقل از|حرف من نیست|منظورم|اصل خبر|صحت نداشت", clean)):
         return ""
     lines = list(description_lines(clean))
+    if clean == caption and (subject := _narrative_subject(lead, caption)):
+        return subject
     if (lead.startswith("اگر ") and "داور" in lead and re.search(r"دراپ‌بال|ضربه آزاد|پنالتی|کارت زرد|اخطار", lead)
             and len(lines) >= 3 and any("تصمیم داور" in line and line.endswith("؟") for line in lines[2:])):
         question = lines[1].removeprefix("اما ")
