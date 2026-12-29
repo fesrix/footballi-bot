@@ -3467,6 +3467,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                                                         candidate.get("instagram_raw_caption") or "")
             if quote:
                 title = quote
+            elif not source_packaging.specific_instagram_title(title):
+                title = source_packaging.reel_section_fallback(candidate.get("instagram_raw_caption")) or title
             if footballi_show(candidate) == "POSHTE_KHAT":
                 title = source_packaging.reel_episode_title(
                     publication_source_title(candidate), candidate.get("instagram_raw_caption")) or title

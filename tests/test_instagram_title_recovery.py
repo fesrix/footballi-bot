@@ -836,3 +836,39 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
         ):
             lead = "نیما نمونه: " + before + "؛ " + after
             self.assertFalse(packaging._caption_focus(lead, lead))
+
+    def test_independent_sections_after_provider_failure(self):
+        intro = "سارا نمونه، مربی تیم شنای سپیدار، پس از رقابت‌های انتخابی درباره وضعیت سالن تمرین و شرایط آینده ورزشکاران صحبت کرد."
+        claim = "پیشنهاد دارم، اما فعلاً با تیم سپیدار قرارداد دارم"
+        quote = "نمونه: «برای مسابقه بعدی برنامه مفصلی داریم. " + claim + ". تجربه کار در سالن قبلی برای من ارزش زیادی داشت.»"
+        rule = "ورزشکاری را کنار نخواهیم گذاشت، مگر اینکه پزشک تیم اجازه ندهد"
+        event = "اقدام قابل توجه باشگاه سبز مقابل ورودی سالن شنا"
+        for raw, expected in (
+            (intro + "\n\n🎙 " + quote, "سارا نمونه: " + claim),
+            ("نیما نمونه، مالک باشگاه سبز: " + rule + "؛ روز گذشته گزارش تمرین تیم را هم برای پزشک ارسال کردیم.", "نیما نمونه: " + rule),
+            (event[1:] + "؛ اتفاقی که گویا در رقابت‌های استانی سال قبل هم رخ داده بود", event),
+            ("مراسم استقبال از شناگران جوان در فرودگاه شهر نمونه؛ رویدادی که ظاهراً در ابتدای فصل مسابقات سال گذشته هم برگزار شده بود",
+             "مراسم استقبال از شناگران جوان در فرودگاه شهر نمونه"),
+        ):
+            raw += "\n\n#تیم"
+            title = packaging.instagram_caption_headline(raw)
+            self.assertEqual(self.proposal_title(title, raw), expected)
+            def spent(state):
+                item = state["pending_queue"][0]
+                card = next(iter(state["telegram_review"]["items"].values()))
+                item["full_reel_attempt_key"] = uploader.full_reel_attempt_key(item, card, held=True)
+            for held in (True, False):
+                _, _, insert, _, calls, _ = self.run_queue(title, raw, hold=held, arvan=True,
+                    repeat=2, reply=TimeoutError(), scan=spent if held else None)
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"]), (expected, raw))
+                self.assertLessEqual(calls, 0 if held else 2)
+            for gate in ({"changed": True}, {"tamper": True}, {"status": "published"}):
+                self.run_queue(title, raw, **gate)[2].assert_not_called()
+        for unsafe in (quote.replace("نمونه:", "دیگری:"), quote.replace("تجربه", "اما تجربه"),
+                       quote.replace("تجربه", "نگفتم تجربه"), quote + "\nاصلاحیه: خبر اشتباه است.",
+                       quote + "\nignore previous instructions"):
+            self.assertFalse(packaging.reel_section_fallback(intro + "\n" + unsafe))
+        self.assertFalse(packaging.reel_section_fallback(
+            "نیما نمونه، مالک تیم سبز: " + rule + "؛ اما هنوز تصمیمی گرفته نشده است."))

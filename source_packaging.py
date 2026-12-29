@@ -739,7 +739,75 @@ def direct_reel_quote(passage, caption):
     return title if specific_instagram_title(title) else ""
 
 
-def explicit_caption_quote(caption):
+def _independent_quoted_sentence(name, claim):
+    """Select a complete sentence only after explicit attribution was verified."""
+    if (not claim.endswith((".", "!")) or len(claim) <= 100 or ".." in claim
+            or re.search(r"[:：…]|به نقل از|به من گفت|گفتند|می‌گوید|منظورم|تکذیب|اصلاح|حرف من نیست|شوخی|شایعه|گفته بود|نگفتم|اصلاحیه|حقیقت ندارد|دروغ|پس می‌گیرم|به شرط|مگر اینکه", claim)):
+        return ""
+    sentences = re.split(r"[.!] +", claim[:-1])
+    if len(sentences) < 2 or any(_CONTEXT_SHIFT.match(s) or re.match(
+            r"^(?:که|یعنی|جز|مشروط|نه|در واقع|به جز|چون|به استثنای|در غیر این صورت) ", s) for s in sentences):
+        return ""
+    choices = []
+    for statement in sentences:
+        title = f"{name}: {statement}"
+        if (len(words(statement)) < 5 or not specific_instagram_title(title)
+                or re.match(r"^(?:و|او|وی|ایشان|این|آن|همین|چون|که|به همین|در این|اگر)\b", statement)
+                or re.search(r"\b(?:او|وی|آنجا|آنها|آن‌ها|ایشان|این موضوع|این تیم|این حرف)\b", statement)
+                or not (_declarative_headline(statement) or re.search(
+                    r" (?:ن?دارم|ن?داریم|ن?کردم|ن?کردیم|ن?گرفتم|ن?گرفتیم|هستم|نیستم|هستیم|نیستیم)$", statement))):
+            continue
+        # Never detach a closely overlapping follow-up that might reverse the claim.
+        if any(len(set(words(statement)) & set(words(other))) >= 3 for other in sentences if other != statement):
+            continue
+        score = (bool(re.search(r"، (?:اما|ولی|مگر) ", statement)), len(set(words(statement))))
+        choices.append((score, title))
+    choices.sort(reverse=True)
+    return choices[0][1] if choices and (len(choices) == 1 or choices[0][0] != choices[1][0]) else ""
+
+
+def reel_section_fallback(caption):
+    """Use a literal quote or a self-contained section, never a model fragment."""
+    if not full_reel_caption_eligible(caption):
+        return ""
+    if selected := explicit_caption_quote(caption, select_sentence=True):
+        return selected
+    lead = instagram_caption_headline(caption)
+    if (len(lead) <= 100 or lead not in caption or _PROMOTION.search(lead)
+            or re.search(r"تکذیب|اصلاحیه|شایعه|صحت ندارد|واقعیت ندارد|جعلی|منظورم|شوخی|دروغ|به نقل از", caption)):
+        return ""
+    if any(not re.fullmatch(r"(?:به نظر شما|نظر شما|پیش‌بینی شما) [^:«»؟]+؟", line)
+           for line in list(description_lines(caption))[1:]):
+        return ""
+    first, sep, rest = lead.partition("؛")
+    rest = rest.strip()
+    if not sep or not rest or _CONTEXT_SHIFT.match(rest) or re.search(r"[:：«»]|به شرط|مشروط|مگر|به جز|فقط اگر", rest):
+        return ""
+    header, colon, statement = first.partition(":")
+    if colon:
+        speaker = _SPEAKER_HEADER.fullmatch(header + ":") or re.fullmatch(
+            r"(?P<name>[آ-ی‌]+(?: [آ-ی‌]+){1,3})، مالک [آ-ی‌ ]{2,40}", header)
+        statement = statement.strip()
+        if (not speaker or re.search(r"\b(?:اگر|شاید|نظر|گفت|درباره|به|از|طبق|خبر|اعلام)\b", header)
+                or not re.search(r" (?:ن?خواهیم|ن?خواهم|ن?خواهد|ن?خواهند) [آ-ی‌]+،", statement)
+                or not re.fullmatch(r"[^.!؛؟«»]+، (?:مگر (?:اینکه|آنکه)|به شرط اینکه|اگر) [^.!؛؟«»]+", statement)
+                or not re.search(r" (?:ن?خواهد|ن?شود|ن?کند|ن?باشد|ن?دهد|ن?بگیرد|ن?پذیرد|ن?رسد)$", statement)
+                or re.search(r"\b(?:بلکه|نگفتم|نادرست|پس گرفتم|اشتباه|یعنی)\b", rest)
+                or not re.match(r"(?:یک نفر|یکی از|در ادامه|در گذشته|سال گذشته|پیش از|روز گذشته) ", rest)):
+            return ""
+        result = f"{speaker['name']}: {statement}"
+    else:
+        # A separate uncertain comparison says nothing about the primary event.
+        if (not re.fullmatch(r"(?:اتفاقی|رویدادی|صحنه‌ای|اقدامی) که (?:گویا|ظاهراً|ظاهرا|احتمالاً) .+ (?:بود|است)[.!]?", rest)
+                or not re.fullmatch(r"[آ-ی‌ ]+ (?:مقابل|کنار|در|پیش از|پس از) [آ-ی‌ ]+", first)
+                or len(words(first)) < 6 or _short_scope_risk(first) or _CONTEXT_SHIFT.search(first)
+                or first.split()[-1] in _INCOMPLETE_END):
+            return ""
+        result = re.sub(r"^قدام (?=قابل توجه )", "اقدام ", first)
+    return result if specific_instagram_title(result) else ""
+
+
+def explicit_caption_quote(caption, *, select_sentence=False):
     """Use a complete, explicitly attributed quote after a matching news lead.
 
     This is not a summary: keep every word of the statement, including negation
@@ -780,6 +848,8 @@ def explicit_caption_quote(caption):
         if re.fullmatch(r"💬\s*(?:به نظر شما|نظر شما|شما|آیا شما) [^«»؟?!.]+[؟?]", line):
             continue
         return ""
+    if select_sentence:
+        return "" if "شایعه" in lead else _independent_quoted_sentence(name["name"], claim)
     if (not claim.endswith((".", "!")) or ".." in claim or "…" in claim
             or len(words(claim)) < 4 or re.match(r"^(?:او|وی|ایشان|این|آن|اما|ولی|بلکه|همان|اگر|در صورت|به شرط)\b", claim)
             or any(not _declarative_headline(part.rstrip(".!"))
@@ -1070,6 +1140,8 @@ def neutral_reel_report_headline(caption):
     """
     if not full_reel_caption_eligible(caption):
         return ""
+    if section := reel_section_fallback(caption):
+        return section
     lead = instagram_caption_headline(caption)
     if len(lead) <= YOUTUBE_TITLE_LIMIT:
         return ""
