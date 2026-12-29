@@ -139832,7 +139832,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "علی علیپور: دوست دارم کنار طارمی بازی کنم",
       "priority_summary": false,
@@ -140009,7 +140009,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T05:31:48.305754+00:00",
+    "finished_at": "2026-12-29T09:02:01.221349+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -140043,6 +140043,14 @@
         "quality_or_format_rejected": 743,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 15,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798521530.299065,
@@ -205906,22 +205914,30 @@
         "reviewed_at": 1798521571,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyj0Xzb8ytGfN_zIKd4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "19114d856718b393b532482619e2f516f3857831b89ab48796aa0356beba9b1e",
+        "reviewed_at": 1798522333,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 593,
-      "write": 700,
-      "moderation_write": 500
+      "read": 603,
+      "write": 750,
+      "moderation_write": 550
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 0,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -205931,14 +205947,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 593,
-      "write_units": 700,
-      "moderation_write_units": 500
+      "read_units": 603,
+      "write_units": 750,
+      "moderation_write_units": 550
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU5RVozaE9lbFYzVFdwamVrOVVhM05OVkdNMVQwUkpORTlFUlROT1ZFRjVUbnBOTlU5VGQybFdWMlEwWlcweFdWb3paSFpoVkU1TldsaE9iMWx0VVROaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb05tSldhRzVrTWpsd1RUQjRiR015YUdsYVJHUnpUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1RVl6Rk5WR3Q2VFhwSk5FMUVTWE5OVkdNMVQwUkpNRTU2VlhoUFZFMTZUV3BuZDAxcGQybFdWMlEyWVZac1dWa3lPRE5aTUdoelVXMDVObGxzYkZCV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2NGZFdhR3BpZW1ScVUwZDRRMkl6Y0dsWFZUbFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -206211,18 +206227,18 @@
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
             "nested.review_unconfirmed": 2,
-            "conversation.model_delete": 4,
+            "conversation.model_delete": 5,
             "conversation.moderation_unconfirmed": 1,
             "conversation.review_unconfirmed": 1,
             "conversation.model_uncertain_keep": 6,
-            "other.removed": 4,
+            "other.removed": 5,
             "nested.model_no_reply_needed": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999178,
+  "last_successful_run_slot": 999179,
   "footballi_recent_publications": {
     "1085462": 1798521514.9944112,
     "1085455": 1798500669.9892373,
@@ -270888,15 +270904,6 @@
     }
   },
   "instagram_cover_pending": {
-    "vuEZuAl_OY8": {
-      "source_id": "instagram:DhgsFo4tuzB",
-      "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/983008436_2046077339701249_3471456166769499049_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQ0MDc2NTQzMzI0NDg2NTIwNDYwNzczMzMwMzQ1ODM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=AG_XhWM01VcQ7kNvwEaVfzX&_nc_oc=AdoiCwYpMbsdTDBcrnZGknkBfjyp4s6F6j2Yy2Lgfuez9fMdMM9feRik_fCf40nIDMZpltCcE54JfQztLodVKYYf&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PcCcJZLv_YjMpqwh2o_o2g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbTmdtLVCdpIcub-XPH2ZjkAIZe5ptSkxIsAEwB7EKeOA&oe=6B391E9B",
-      "sha256": "fe7795254eae74dac849f74355aa521d643398c1869e37a271cf63dba04e23bc",
-      "created_at": 1798520591.9969654,
-      "checks": 2,
-      "next_check": 1798523515.7774591,
-      "sending": true
-    },
     "YKGzRQ4aH3I": {
       "source_id": "instagram:DhgoCTrNlVi",
       "url": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/961348932_1738295167952437_2909100616467550178_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MjQyMjk0NDMxMzY2MDc3MDE2MzY3NDk3MjgyMDA1NDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=P2BCnd5qlQIQ7kNvwEgg-D_&_nc_oc=AdqHBOL4fKF78hhXjBRnX4Pvxvh1qI9-Sdg-EhSwV8piPKlCoIo8MUJIn6rRotkML5Syk8S8BFLDWz8mbnsqRzD6&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=-n0QlPzAIs7e_ug0e9CohQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQY_VJrrU3KQA0AnN9nXtBjWYCPLFS9jLABFpLXeqGNTsA&oe=6B38F52F",
