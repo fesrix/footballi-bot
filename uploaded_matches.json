@@ -2065,7 +2065,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 876,
+      "attempt_count": 877,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2136,7 +2136,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 751,
+      "attempt_count": 752,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2191,7 +2191,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 500,
+      "attempt_count": 501,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2204,6 +2204,52 @@
         "format": "main",
         "source_published_at": "2026-12-22T13:22:05+00:00",
         "duration_seconds": 314.381,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
+    },
+    {
+      "video_id": 1085501,
+      "published_at": 1798539920.0,
+      "discovered_at": 1798540333.261204,
+      "url": "https://footballi.net/video/1085501/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%DA%AF%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "title": "استقبال هواداران خیبر با دسته گل از تیم استقلال",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-237880b1-afc5-421a-b4c7-a254a0ed4351.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/TQEfBw6NGtgcNIF8tWyc9exXDSFkb7JYLg1gAch7.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085501/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%DA%AF%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
+      "source_published_at": 1798539920.0,
+      "source_first_seen_at": 1798540332.297098,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798540333.261367,
+      "attempt_count": 2,
+      "is_short": false,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": false,
+      "duration_seconds": 279.82,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-29T10:25:20+00:00",
+        "duration_seconds": 279.82,
         "packaging_prompt_version": "legacy-v1",
         "packaging_experiment": null,
         "packaging_arm": null,
@@ -3344,7 +3390,7 @@
     "count": 22
   },
   "last_upload_timestamp": 1798539587.221543,
-  "last_apify_check": 1798539400.0956278,
+  "last_apify_check": 1798541917.4897232,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6273,7 +6319,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085502,
+  "max_seen_video_id": 1085511,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -143038,8 +143084,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T14:02:41.460840+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-29T10:59:17.982477+00:00",
+    "new_web_candidates": 6,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -143052,7 +143098,7 @@
     },
     "live_scores": {
       "status": "ok",
-      "fixtures": 2,
+      "fixtures": 0,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
@@ -143062,24 +143108,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 749,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 2,
-      "short": 19,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798539861.777069,
@@ -210310,6 +210338,11 @@
   },
   "last_successful_run_slot": 999189,
   "footballi_recent_publications": {
+    "1085511": 1798541955.2790678,
+    "1085506": 1798541955.2790678,
+    "1085505": 1798541955.2790678,
+    "1085504": 1798541955.2790678,
+    "1085503": 1798541955.2790678,
     "1085502": 1798540332.297098,
     "1085501": 1798540332.297098,
     "1085500": 1798539432.4293852,
@@ -210404,67 +210437,174 @@
     "1085336": 1798468279.1273646,
     "1085334": 1798467536.6485856,
     "1085330": 1798467536.6485856,
-    "1085329": 1798466529.932687,
-    "1085327": 1798466529.932687,
-    "1085326": 1798465783.9037755,
-    "1085325": 1798465387.8055825,
-    "1085324": 1798465387.8055825,
-    "1085322": 1798464903.550754
+    "1085329": 1798466529.932687
   },
   "live_fixtures": {
-    "fixtures": [
-      {
-        "fixture_id": "278ec682c652effd",
-        "home_team": "خیبر خرم آباد",
-        "away_team": "استقلال",
-        "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T15:30:00+03:30",
-        "status": "scheduled",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:01:23.623800+03:30",
-        "parser_version": 1
-      },
-      {
-        "fixture_id": "1c69b577ac81ccb4",
-        "home_team": "مس شهر بابک",
-        "away_team": "تراکتور",
-        "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T16:15:00+03:30",
-        "status": "scheduled",
-        "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:01:23.623800+03:30",
-        "parser_version": 1
-      }
-    ],
-    "fetched_at": "2026-12-29T14:01:23.623800+03:30",
+    "fixtures": [],
+    "fetched_at": "2026-12-29T14:28:39.355610+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1085501,
-      "published_at": 1798539920.0,
-      "discovered_at": 1798540333.261204,
-      "url": "https://footballi.net/video/1085501/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%DA%AF%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
-      "title": "استقبال هواداران خیبر با دسته گل از تیم استقلال",
-      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "video_id": 1085511,
+      "published_at": 1798541709.0,
+      "discovered_at": 1798541955.7033858,
+      "url": "https://footballi.net/video/1085511/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "title": "حال و هوای ورزشگاه در آستانه بازی مس شهربابک و تراکتور",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,تراکتور,حواشی,مس شهربابک,لیگ برتر ایران",
       "source_editorial_description": "",
       "source_tags": [
         "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
       ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-237880b1-afc5-421a-b4c7-a254a0ed4351.mp4",
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-f2024a05-bbf7-4ea8-8016-b5a42e762e9f.mp4",
       "alternate_mp4_url": "",
       "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/TQEfBw6NGtgcNIF8tWyc9exXDSFkb7JYLg1gAch7.jpg",
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/KLEUDnu6J7g7qOefwWMtF0a6Rq80LKKLCucjlL6k.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085511/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D9%88-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1",
+      "source_published_at": 1798541709.0,
+      "source_first_seen_at": 1798541955.2790678,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798541955.7035706,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085506,
+      "published_at": 1798541402.0,
+      "discovered_at": 1798541955.9299116,
+      "url": "https://footballi.net/video/1085506/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B2-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1",
+      "title": "بازدید استقلالی ها از چمن ورزشگاه قبل از دیدار با خیبر",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-3f484dd0-f55d-49da-8a06-d7bbecde10b2.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/7o9IdkmFs9dRrsi5146tLaRI4hhmDyz1NZJAw2H3.jpg",
       "site_views": 0,
       "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085501/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%DA%AF%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84",
-      "source_published_at": 1798539920.0,
+      "source_url": "https://footballi.net/video/1085506/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D9%87%D8%A7-%D8%A7%D8%B2-%DA%86%D9%85%D9%86-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1",
+      "source_published_at": 1798541402.0,
+      "source_first_seen_at": 1798541955.2790678,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798541955.9301114,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085505,
+      "published_at": 1798541110.0,
+      "discovered_at": 1798541956.572011,
+      "url": "https://footballi.net/video/1085505/%D8%B4%D9%88%D8%AE%DB%8C-%D8%AF%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7-%D8%AF%D9%88%D8%B3%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D8%B4%D8%A7%D9%86",
+      "title": "شوخی دو هوادار استقلالی با دوست پرسپولیسی شان",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,پرسپولیس,استقلال,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-ab094115-1f6e-4b07-a52a-177fc8f47b5f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/7mMXUNdK0eZ2ml6gNDbQYosgJp7211j3EbNuBqpL.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085505/%D8%B4%D9%88%D8%AE%DB%8C-%D8%AF%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7-%D8%AF%D9%88%D8%B3%D8%AA-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D8%B4%D8%A7%D9%86",
+      "source_published_at": 1798541110.0,
+      "source_first_seen_at": 1798541955.2790678,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798541956.5721428,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085504,
+      "published_at": 1798540844.0,
+      "discovered_at": 1798541956.80279,
+      "url": "https://footballi.net/video/1085504/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%AE%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "title": "ورود استقلال به ورزشگاه تختی برای دیدار با خیبر خرم آباد",
+      "description": "ویدئوهای جذاب ورزشی و فوتبالی هر روز همینجا | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-d426a681-3be6-4aa1-beae-706ec29782d3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/fS13YQWjrphFHCpWpcG5WjQMDHmsVc6aXAU7CU3O.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085504/%D9%88%D8%B1%D9%88%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%AE%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF",
+      "source_published_at": 1798540844.0,
+      "source_first_seen_at": 1798541955.2790678,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798541956.8029788,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085503,
+      "published_at": 1798540503.0,
+      "discovered_at": 1798541957.3473542,
+      "url": "https://footballi.net/video/1085503/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D8%B7%D8%B1%D9%81%D8%AF%D8%A7%D8%B1-%D8%AE%DB%8C%D8%A8%D8%B1%D9%85-%D9%88%D9%84%DB%8C-%D8%AF%D9%88%D8%B3%D8%AA-%D8%AF%D8%A7%D8%B1%D9%85-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%D8%B1-%DA%AF%D9%84-%D8%A8%D8%A8%D8%A7%D8%B2%D8%AF",
+      "title": "هوادار بانوی استقلالی: طرفدار خیبرم ولی دوست دارم مقابل استقلال پر گل ببازد!",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-d9c19390-bab9-43d6-8ed2-01cbf352173f.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/mi3F32KPPCJ8iSYlIQeCPpWcxb1xYQNXFwf2jAEQ.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085503/%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D8%B7%D8%B1%D9%81%D8%AF%D8%A7%D8%B1-%D8%AE%DB%8C%D8%A8%D8%B1%D9%85-%D9%88%D9%84%DB%8C-%D8%AF%D9%88%D8%B3%D8%AA-%D8%AF%D8%A7%D8%B1%D9%85-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%BE%D8%B1-%DA%AF%D9%84-%D8%A8%D8%A8%D8%A7%D8%B2%D8%AF",
+      "source_published_at": 1798540503.0,
+      "source_first_seen_at": 1798541955.2790678,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798541957.3475206,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085502,
+      "published_at": 1798540242.0,
+      "discovered_at": 1798541957.982273,
+      "url": "https://footballi.net/video/1085502/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B2%D9%88%D8%AC-%D8%AE%DB%8C%D8%A8%D8%B1%DB%8C-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "title": "گفت و گو با زوج خیبری و استقلالی قبل از آغاز بازی",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-84d69f96-39a7-49c2-978e-a7eea03131c1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ekdiBt2wrdrbKH0GqDgtGCCVh8NUuo4jWTjfKd6h.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085502/%DA%AF%D9%81%D8%AA-%D9%88-%DA%AF%D9%88-%D8%A8%D8%A7-%D8%B2%D9%88%D8%AC-%D8%AE%DB%8C%D8%A8%D8%B1%DB%8C-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "source_published_at": 1798540242.0,
       "source_first_seen_at": 1798540332.297098,
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798540333.261367,
+      "discovery_timestamp": 1798541957.9824374,
       "attempt_count": 1,
       "is_short": false,
       "originals_decision": "editorial_approval_missing"
@@ -263361,7 +263501,7 @@
         "video_id": "lMzNkyI9_68"
       },
       "footballi:1085501": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "12c2a134d1d0e4f9d461ff18bb6ba047",
         "generation": 1,
@@ -263377,17 +263517,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1798541902.6627393,
     "keyboard_codes": [
       "12C2A134D1D0"
     ],
-    "receipts": {
-      "4544": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
