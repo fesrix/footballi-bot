@@ -17,15 +17,15 @@
 - Found 1 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
+- Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 745 videos: The file did not pass the video quality or format checks.
 - Telegram review, 408 videos: Declined during Telegram review.
 
 ### Comments
-- Found 16 new comments; reviewed 16.
-- Sent 0 replies, removed 0 comments, and kept 16 without a reply.
+- Found 14 new comments; reviewed 14.
+- Sent 0 replies, removed 0 comments, and kept 14 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
