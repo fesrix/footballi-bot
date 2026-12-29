@@ -2129,7 +2129,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 922,
+      "attempt_count": 923,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2200,7 +2200,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 797,
+      "attempt_count": 798,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2255,7 +2255,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 546,
+      "attempt_count": 547,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3440,7 +3440,7 @@
     "count": 53
   },
   "last_upload_timestamp": 1798565485.270852,
-  "last_apify_check": 1798575496.447228,
+  "last_apify_check": 1798575760.4656785,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6492,7 +6492,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085632,
+  "max_seen_video_id": 1085633,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -144968,7 +144968,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T23:49:06.682476+03:30",
+    "finished_at": "2026-12-29T23:53:08.344818+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -213804,12 +213804,61 @@
         "reviewed_at": 1798575556,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugy49rwkazCY4zTEYPF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "371e98ef06f0debc76e01ad740903809dd73c712823c98dc3850255ab865c4c8",
+        "reviewed_at": 1798575800,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyBEe1NC8y1fyJ_cvR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "570a10f399c0948886b50b31cd3d89f5bc4d2359efc9231bf1abcbcef297be7b",
+        "reviewed_at": 1798575800,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyXqp9xR_8AIGtLTW54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "0859330d26e4aae1da2faa8c039814bfa033fc81dee66323d2c146b248349b45",
+        "reviewed_at": 1798575801,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyaFjTNhLN39NusV-d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "4bb35e7247ee1779f49ee5a2e7fdc4e00bdb030c6d7920a2f2c9f856d62a72c9",
+        "reviewed_at": 1798575801,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgyIiRPY4_EUSLwFJD54AaABAg.Af-DuvyNo6mAf0Gj7ANoKz": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "74806731e12cfa29efdd312d9a4633c73518afb2e29045eb03d09c048411b544",
+        "reviewed_at": 1798575801,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwmx4i0SYjzbsaJXPV4AaABAg.Af-0O6kAz7tAf0Hv98n6kk": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c6067e8e002e3d0098a3d20f2c0f5aa06819a67ad7700a54d6488b40c2a24a24",
+        "reviewed_at": 1798575801,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 541,
+      "read": 549,
       "write": 850,
       "moderation_write": 600
     },
@@ -213823,20 +213872,20 @@
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 541,
+      "read_units": 549,
       "write_units": 850,
       "moderation_write_units": 600
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTVUxcVdYcFBSRkYzVFZSWk1VNVVaM05OVkdNMVQwUlZlVTVxVFRST1JFRjRUbXBWTVU5RGQybFdWMlEyWVVWd1JHRkZXbmxXTW13d1RqSm9hVk50WTNwalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2IxTnJUbTlTYmtwWVlWaFJNMkZIU2t0YWVrNTNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -214097,10 +214146,10 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 105,
+            "conversation.model_banter_keep": 106,
             "conversation.model_criticism_keep": 87,
-            "conversation.model_no_reply_needed": 124,
-            "nested.model_banter_keep": 23,
+            "conversation.model_no_reply_needed": 126,
+            "nested.model_banter_keep": 24,
             "conversation.model_reply": 26,
             "conversation.draft_anchor_mismatch": 16,
             "conversation.insufficient_reply_quality": 21,
@@ -214109,12 +214158,12 @@
             "nested.model_delete": 13,
             "nested.moderation_unconfirmed": 7,
             "nested.review_unconfirmed": 7,
-            "conversation.model_delete": 23,
-            "conversation.moderation_unconfirmed": 12,
-            "conversation.review_unconfirmed": 12,
+            "conversation.model_delete": 24,
+            "conversation.moderation_unconfirmed": 13,
+            "conversation.review_unconfirmed": 13,
             "conversation.model_uncertain_keep": 11,
             "other.removed": 17,
-            "nested.model_no_reply_needed": 18,
+            "nested.model_no_reply_needed": 19,
             "nested.model_uncertain_keep": 5,
             "conversation.invalid_or_missing": 4,
             "nested.invalid_or_missing": 2,
@@ -214135,6 +214184,7 @@
   },
   "last_successful_run_slot": 999208,
   "footballi_recent_publications": {
+    "1085633": 1798575780.7168696,
     "1085632": 1798575534.9130545,
     "1085630": 1798574489.132604,
     "1085628": 1798574489.132604,
@@ -214233,79 +214283,78 @@
     "1085440": 1798495290.386903,
     "1085439": 1798495290.386903,
     "1085438": 1798494308.096566,
-    "1085436": 1798494308.096566,
-    "1085432": 1798493496.266957
+    "1085436": 1798494308.096566
   },
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "ff432b2cea36449e",
+        "fixture_id": "4f8e7eaad63b9792",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T23:48:18.381002+03:30",
+        "kickoff_at": "2026-12-29T23:52:41.872577+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+        "fetched_at": "2026-12-29T23:52:41.872577+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "8a77d77e61fb1bc9",
+        "fixture_id": "9a79e55b01b094c4",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T23:48:18.381002+03:30",
+        "kickoff_at": "2026-12-29T23:52:41.872577+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+        "fetched_at": "2026-12-29T23:52:41.872577+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "de0586c06b9bf46a",
+        "fixture_id": "00ad20b67e4e8d58",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:48:18.381002+03:30",
+        "kickoff_at": "2026-12-29T23:52:41.872577+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+        "fetched_at": "2026-12-29T23:52:41.872577+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "a5ec07b24a0ee89b",
+        "fixture_id": "682a1133bcb594b3",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:48:18.381002+03:30",
+        "kickoff_at": "2026-12-29T23:52:41.872577+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+        "fetched_at": "2026-12-29T23:52:41.872577+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "27f9419cc4af9dca",
+        "fixture_id": "b96032dbfa3c7300",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:48:18.381002+03:30",
+        "kickoff_at": "2026-12-29T23:52:41.872577+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+        "fetched_at": "2026-12-29T23:52:41.872577+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "2caaaa210258b078",
+        "fixture_id": "eced18c5514778ae",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T23:48:18.381002+03:30",
+        "kickoff_at": "2026-12-29T23:52:41.872577+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+        "fetched_at": "2026-12-29T23:52:41.872577+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T23:48:18.381002+03:30",
+    "fetched_at": "2026-12-29T23:52:41.872577+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -271411,7 +271460,8 @@
     "footballi:1085630": "excluded_content",
     "footballi:1085628": "excluded_content",
     "footballi:1085627": "excluded_content",
-    "footballi:1085632": "excluded_content"
+    "footballi:1085632": "excluded_content",
+    "footballi:1085633": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
