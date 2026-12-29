@@ -143744,6 +143744,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 413,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 761,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798544451.319562,
@@ -211580,7 +211590,9 @@
       "discovery_timestamp": 1798548793.778365,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1085532,
@@ -211607,7 +211619,9 @@
       "discovery_timestamp": 1798548793.9973652,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 1085531,
@@ -265093,14 +265107,18 @@
         "generation": 1,
         "sha256": "90c30ee5308165d612d7f742f36eee424cd6e5fda684322666bbbc9bae643282",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nآیا سربازی سردار آزمون مانع از استقلالی شدن او می‌شود؟\nhttps://www.instagram.com/p/DhiCFOAt-se/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798547612.0\nشورت | 148 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nآیا سربازی سردار آزمون مانع از استقلالی شدن او می‌شود؟\nhttps://www.instagram.com/p/DhiCFOAt-se/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798547612.0\nشورت | 148 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4579
       }
     },
     "updated_at": 1798544406.8122976,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "27561576EA8D",
+      "CD61020B7AB2"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -277570,8 +277588,9 @@
       "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/985452317_1151050001026377_4766845169438992571_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgwMzEyOTM0MDg5MzM3NDExNTEwNDk5OTc2OTMwNDQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=GvAHXAo4vCAQ7kNvwFdjNpb&_nc_oc=Adrj59jrYl1DFAyXska9O3bOTqb752XDoA26w4NJZXFHF8VQSqfPy_dZs7dtmjoUQMWAGChHlFUOgchkfYnsNxmO&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=uZxRScQfIXq833AxwfVe0Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaN0R59FX0gdb09Ww6tVGsr7YoH6vD33j6Lqg8AraX6sw&oe=6B396038",
       "sha256": "c108b78aaa08a251baf57a0de045c920c0447971bf4504bbbf268de7e2ac620b",
       "created_at": 1798544451.3195572,
-      "checks": 2,
-      "next_check": 1798548630.6872885
+      "checks": 3,
+      "next_check": 1798550026.7804549,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
