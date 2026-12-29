@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 0 new Instagram candidates.
-- Published 3 videos.
+- Found 2 new website candidates and 0 new Instagram candidates.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
+- Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 772 videos: The file did not pass the video quality or format checks.
+- Telegram review, 773 videos: The file did not pass the video quality or format checks.
 - Telegram review, 414 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 0 comments, and kept 5 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -43,13 +43,6 @@
 ## Uploads today
 - Regular long videos: 7; Shorts: 23; priority uploads: 9.
 
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open brigWZm_5dk in Studio](https://studio.youtube.com/video/brigWZm_5dk/editor)
-- [Open 8izD1LqXkJE in Studio](https://studio.youtube.com/video/8izD1LqXkJE/editor)
-
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 6
 - Match-day candidates: 0 | Priority approved: 0
@@ -60,7 +53,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 302 mature samples, preferred Tehran times: 10:30, 16:00
 - short: 218 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 19:28 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-29
