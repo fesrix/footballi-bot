@@ -144859,7 +144859,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "کارشناسی داوری خیبر - استقلال با غلامرضا جباری",
       "priority_summary": false,
@@ -144968,7 +144968,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T18:25:25.947764+00:00",
+    "finished_at": "2026-12-29T21:55:41.364862+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -145002,6 +145002,14 @@
         "quality_or_format_rejected": 780,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 30,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 11
     }
   },
   "last_short_upload_timestamp": 1798568630.744838,
@@ -213463,20 +213471,36 @@
         "reviewed_at": 1798568651,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyOCVeqRFW-Nl7VyPl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8a252151ea8db2edda8fda2b3c73c5b085f4528b0282c5fc4f8925e119f83acb",
+        "reviewed_at": 1798568755,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyMR9XOiKnTInW9YIZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d97733400040886fa6171342fa3c92c5aa682689eaed4e4d56e7268f5aba8ca2",
+        "reviewed_at": 1798568755,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 483,
+      "read": 491,
       "write": 700,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 12,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -213488,14 +213512,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 483,
+      "read_units": 491,
       "write_units": 700,
       "moderation_write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlUxRVFUSk9WRkV3VFdwSk5VNUVWWE5OVkdNMVRtcHJkMDFFV1RGT1JGRjVUV3ByTUU1VGQybFdWMlEyWTBob1lWVkZXbFZYVm1SNldtcFdjRkpYV21wT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2QyVkdjRkZTYkZKYVZqTk9iVTVYYkVaYWJVMHhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVdUQk5SR2Q1VG1wWk1FNXFVWE5OVkdNMVRtcG5kMDVxVVhkUFJFa3lUbXBSTWs1RGQybFdWMlEwWXpOb2VtTlhTbXBpTTNCNllYa3hWbEl5ZUhsWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2VtVklUbmhaYlU1MlpXNU9ja3hXVmtoaVNFcGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -213756,9 +213780,9 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 90,
+            "conversation.model_banter_keep": 91,
             "conversation.model_criticism_keep": 81,
-            "conversation.model_no_reply_needed": 116,
+            "conversation.model_no_reply_needed": 117,
             "nested.model_banter_keep": 21,
             "conversation.model_reply": 21,
             "conversation.draft_anchor_mismatch": 13,
@@ -281238,15 +281262,6 @@
     }
   },
   "instagram_cover_pending": {
-    "XU-9JgX5tao": {
-      "source_id": "instagram:DhilAF9NZZg",
-      "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/983007941_1213510674438293_1376625288381496909_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mjk3MjU0Nzk1ODE1MDc1MjEyMTM1MTA2NzExMDQ5NjA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=2OSUqLdRfHcQ7kNvwHnaqnn&_nc_oc=AdprwAyoYEX2r4__nuW7Bn_H299mwgtePjiMoojXXz5N00w8LAFKG3cNmhJIXWeWZV1FNoy8I6CsVaen25fqg8SS&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=f72Kw1GLGsVkPr_5Z72sRA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYb9zQH9wRhbXfjEngnSJgd7wE44_iFESAqOxRJk88C6A&oe=6B39ACEB",
-      "sha256": "bcb9b124d38d6a7d9cc1f928660fb2fd2213492dcee48c6e617e32b70653731a",
-      "created_at": 1798567207.5303702,
-      "checks": 2,
-      "next_check": 1798569933.754734,
-      "sending": true
-    },
     "JP8K4QB4l6U": {
       "source_id": "instagram:Dhiq8QoNdlk",
       "url": "https://instagram.fsan1-1.fna.fbcdn.net/v/t51.82787-15/968985114_1662676041600603_5209449174447176178_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk5ODY3MjgxODE2NjExNjE2NjI2NzYwMzQ5MzM5Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=MPlnNPLN1gwQ7kNvwEF3pCu&_nc_oc=Adq6Feh1Tgb6897a-_HJZXveCj7ds9ZvHQL2Z2dLfpDSs3n8lRqnCRAKpAwjv2vwQ4Q&_nc_zt=23&_nc_ht=instagram.fsan1-1.fna&_nc_gid=ZnMS3qYLq9Q-8hozlgkVEA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQY5IgMFF3nCwOzhRm_vN4jCRSaIBT9lIBE6UOLec9MpJw&oe=6B39CB97",
