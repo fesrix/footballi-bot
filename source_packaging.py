@@ -512,6 +512,28 @@ def _narrative_subject(lead, caption):
     return ""
 
 
+def _complete_contrast(speaker, text, caption):
+    """Keep both sides of a first-person contrast before a separate explanation."""
+    claim, sep, explanation = text.partition("؛")
+    if (not sep or claim not in caption or len(speaker.split()) < 2
+            or re.search(r"\b(?:اگر|مگر|مشروط|شاید|گویا|به نقل|طبق|گفت|گفتند|نگفتم|شوخی|اصلاح|توضیح داد|از قول|در صورت|صرفاً)\b", text)
+            or re.search(r"\b(?:نیست|نبود|نکردم|اشتباه|برعکس|نادرست|دروغ|منکر|تصحیح|استثنا)\b", explanation)
+            or _CONTEXT_SHIFT.search(explanation)
+            or not _declarative_headline(explanation.strip().rstrip(".!").split(". ")[0])
+            or re.match(r"^\s*(?:و|نه|که|جز|به‌جز|غیر از|تنها|یعنی|شاید)\b", explanation)):
+        return ""
+    # A finite action must precede the contrasting nominal phrase. Do not
+    # shorten a longer claim, detach a caveat or generate a new quotation.
+    match = re.fullmatch(
+        r"([^،.!؛]+ (?:ن?(?:داد|کرد|رفت|آمد|گرفت|بود|خواست|خرید|رسید|ماند|پیوست|زد|برد)(?:م|یم)))"
+        r"، نه ([آ-ی‌]+(?: [آ-ی‌]+){0,6})", claim)
+    if (not match or len(words(match[1])) < 4 or match[2].startswith(("تنها", "اینکه", "این که"))
+            or match[2].split()[-1] in _INCOMPLETE_END):
+        return ""
+    result = f"{speaker}: {claim}"
+    return result if specific_instagram_title(result) else ""
+
+
 def _caption_focus(title, caption):
     """Rank whole attributed sentences. The audience and tags supply no facts."""
     lead = instagram_caption_headline(caption)
@@ -565,6 +587,8 @@ def _caption_focus(title, caption):
     if (lead.endswith(":") and not quoted or not text.endswith((".", "!"))
             or re.search(r'[:：؟?…«»"#@]|\.\.|به من گفت|می‌گوید|گفته که|گفت که|مشروط به|به شرط|به‌شرط', text)):
         return ""
+    if contrast := _complete_contrast(speaker, text, caption):
+        return contrast
     sentences = re.split(r"[.!] +", text[:-1])
     if len(sentences) < 2 or any(_CONTEXT_SHIFT.match(s) and not s.startswith("اگر ") for s in sentences[1:]):
         return ""
