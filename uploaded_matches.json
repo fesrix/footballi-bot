@@ -144805,7 +144805,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "اقدام قابل توجه باشگاه خیبر مقابل رختکن استقلال",
       "priority_summary": false,
@@ -144877,7 +144877,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T18:03:54.528514+00:00",
+    "finished_at": "2026-12-29T21:34:09.994939+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -144911,6 +144911,14 @@
         "quality_or_format_rejected": 779,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 28,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 11
     }
   },
   "last_short_upload_timestamp": 1798567207.530375,
@@ -213243,21 +213251,38 @@
         "reply_id": "Ugx9-qMjfUIqK-MUne54AaABAg.Af0APIpJ8e9Af0ArpOAzer",
         "video": "8xeG7Chplig",
         "reply_basis": "conversation"
+      },
+      "UgwO_35mb4dxdg2A_rB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f0b0e7e9af2335be2efad0298b9a5f21e2227a48106c7a2dadab2c7338f2484c",
+        "reviewed_at": 1798567459,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwaYHAd2XmO775WSBt4AaABAg.Af05af202gyAf0B8HARjzl": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "f09f7d415607a41797d1cb1a84e58b8c7fd5221ace246ea824637e5f427b3c45",
+        "reviewed_at": 1798567459,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 457,
+      "read": 465,
       "write": 700,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 14,
-      "reviewed": 14,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 12,
-      "replied": 2,
+      "reviewed_no_reply": 2,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -213268,14 +213293,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 457,
+      "read_units": 465,
       "write_units": 700,
       "moderation_write_units": 500
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZVU1RVNYbE9hbWN4VFVSVk1FNXFUWE5OVkdNMVRucEpNRTFxU1RKUFJGVjNUbFJSTWsxNWQybFdWMlExVW0xYWExTnFRbFZOTTJSRlUwZFJNVTlYZEd0WGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1IxcHRVa3ROUmxGNlpEQlNTVnBFVlRWaE1sSmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1RVNURk9SR016VG5wamVFNUVXWE5OVkdNMVRucEZNRTFxVlRCT2VtTXpUbnBGTUU1cGQybFdWMlExVFVod00yUldWVEpaV0VaSFdWaFdNbEZ0VWpKaVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmQyVnVaREZXVkZwb1kxVmFhR1JZV2tOYVNGcHpUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -213536,7 +213561,7 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 86,
+            "conversation.model_banter_keep": 87,
             "conversation.model_criticism_keep": 76,
             "conversation.model_no_reply_needed": 113,
             "nested.model_banter_keep": 19,
@@ -213545,9 +213570,9 @@
             "conversation.insufficient_reply_quality": 16,
             "nested.model_criticism_keep": 12,
             "conversation.draft_risk": 1,
-            "nested.model_delete": 11,
-            "nested.moderation_unconfirmed": 5,
-            "nested.review_unconfirmed": 5,
+            "nested.model_delete": 12,
+            "nested.moderation_unconfirmed": 6,
+            "nested.review_unconfirmed": 6,
             "conversation.model_delete": 20,
             "conversation.moderation_unconfirmed": 11,
             "conversation.review_unconfirmed": 11,
@@ -213571,7 +213596,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999203,
+  "last_successful_run_slot": 999204,
   "footballi_recent_publications": {
     "1085611": 1798566233.2957544,
     "1085609": 1798565783.434174,
@@ -280954,15 +280979,6 @@
       "created_at": 1798565830.2305853,
       "checks": 2,
       "next_check": 1798568384.8368561
-    },
-    "CL5JMCSmNP8": {
-      "source_id": "instagram:Dhimm99N_D0",
-      "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.71878-15/982954041_2920837804953919_6599431735510981088_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk3OTYxNzQ3NDQ3NDIyODMxMDI1NjIwNTAwODQ0NTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=hohEysLwX90Q7kNvwEiLxFF&_nc_oc=AdrRKwELcJ8ptoOP0-SsNxuFEcVfg6mo6XM6NWCM66r6etM7ldrwW65x3AkKX8kkOZhJL9X8_GSYRQl-RtiJEqfN&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=Rr1NR8cpmA3ZZ9oGtvXX_w&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQZYwwvfVJcpftGPgBRNM9hNd-RdVkEkHILn2_MfFudmqA&oe=6B39CE3D",
-      "sha256": "f3b3d22bce6e0b8ba584a93619d88fdeb45b286d295b766192acd4c3ff57d62e",
-      "created_at": 1798565845.0897582,
-      "checks": 2,
-      "next_check": 1798568643.3740797,
-      "sending": true
     },
     "XU-9JgX5tao": {
       "source_id": "instagram:DhilAF9NZZg",
