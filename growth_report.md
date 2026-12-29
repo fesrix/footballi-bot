@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-28 → 2026-12-26
 - Tracked videos: 791
 - Queue size: 3
-- Uploads today: 28
+- Uploads today: 29
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 1 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 7 videos: Waiting for editorial approval.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 752 videos: The file did not pass the video quality or format checks.
 - Telegram review, 413 videos: Declined during Telegram review.
 
 ### Comments
-- Found 7 new comments; reviewed 7.
-- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,13 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 4; Shorts: 20; priority uploads: 4.
+- Regular long videos: 4; Shorts: 20; priority uploads: 5.
+
+## End screens to set in YouTube Studio
+
+In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
+
+- [Open 86zCqUPZcR8 in Studio](https://studio.youtube.com/video/86zCqUPZcR8/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 7
@@ -53,6 +59,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 299 mature samples, preferred Tehran times: 10:30, 16:00
 - short: 216 mature samples, preferred Tehran times: 12:00, 19:00
+- Published at 15:04 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-29
