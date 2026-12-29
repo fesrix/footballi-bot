@@ -143861,7 +143861,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T14:50:24.528522+00:00",
+    "finished_at": "2026-12-29T18:21:35.411678+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -143894,7 +143894,25 @@
     },
     "end_screen_video_ids": [
       "_T3RlbyvvJI"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 414,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 767,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 4,
+      "short": 22,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 8
+    }
   },
   "last_short_upload_timestamp": 1798548846.826928,
   "learning": {
@@ -211420,20 +211438,60 @@
         "reviewed_at": 1798554784,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwj4mp7FkydWyCmVxR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "bf2927b88d754dfe0b9ad558b1f9b11869ffe7ce6318c89bf2474562f958af66",
+        "reviewed_at": 1798555913,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzQm-983mREydk4MeR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "46165ebd38fe0c27530a8a7f8de3cc5bd29dece0d25b485cb69f8ab5f2ee8f55",
+        "reviewed_at": 1798555913,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwSJ1T2g4Sk0QoPJ5x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "ff930827a4885b257296a8d661b86e9c7d1f0f7bd17908ffb41431548b37cfc9",
+        "reviewed_at": 1798555914,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw0v7fkREJcG7ziO_N4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4895883f29c418867325a56cd8d62e29c0e225902546cdf41b9b9e36df082789",
+        "reviewed_at": 1798555914,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwovVUfqPwcDdVRxmB4AaABAg.Af-VNLad4n2Af-oGQv-Rfi": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3699e312d7865bd9093acd99188378f02d165d75e60d1d887da8c367409ddab1",
+        "reviewed_at": 1798555914,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 307,
+      "read": 315,
       "write": 350,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 9,
-      "reviewed": 9,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 9,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -211445,14 +211503,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 307,
+      "read_units": 315,
       "write_units": 350,
       "moderation_write_units": 300
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1VVJYaE5SRmsxVDFSSmVVMTZhM05OVkdNMVRtcFJNVTFVUlhkT2FtczFUV3BKZWs5VGQybFdWMlF6VEZSV2FsVlZXbXhWTVVKelZWWldhMUV5WkhKV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOamRFNVhUbEpTYlZaVVZVZDRVbFpYVWtSYU1uUlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlU5VVVYbE9la0YzVG5wQmVVOVVUWE5OVkdNMVRsUnJOVTVFU1ROTlJFRXpUVVJKTlUxNWQybFdWMlExVkVoV2VGVXpTbGxTUlVwYVpEQjRjVTlZVms1UmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RXUllSbFJqYkdoRlVXeHNNMVJIYnpWa1ZURkRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -211713,10 +211771,10 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 71,
-            "conversation.model_criticism_keep": 59,
-            "conversation.model_no_reply_needed": 71,
-            "nested.model_banter_keep": 13,
+            "conversation.model_banter_keep": 72,
+            "conversation.model_criticism_keep": 60,
+            "conversation.model_no_reply_needed": 73,
+            "nested.model_banter_keep": 14,
             "conversation.model_reply": 14,
             "conversation.draft_anchor_mismatch": 11,
             "conversation.insufficient_reply_quality": 13,
@@ -265661,17 +265719,17 @@
         "generation": 1,
         "sha256": "393079cfd2511930e297c098b71c063bda8022116f81c033573e9351d84ce55e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nکارشناسی داوری خیبر خرم آباد - استقلال با غلامرضا جباری\nhttps://footballi.net/video/1085549/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798555098.0\nویدیوی اصلی | 212 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nکارشناسی داوری خیبر خرم آباد - استقلال با غلامرضا جباری\nhttps://footballi.net/video/1085549/%DA%A9%D8%A7%D8%B1%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%AE%D8%B1%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%BA%D9%84%D8%A7%D9%85%D8%B1%D8%B6%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798555098.0\nویدیوی اصلی | 212 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4593
       }
     },
     "updated_at": 1798555778.6270885,
     "keyboard_codes": [
-      "3DF878451795",
-      "9BE2B09BC5D7"
+      "A1A570798BEB"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
