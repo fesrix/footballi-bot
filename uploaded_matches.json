@@ -144045,7 +144045,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سهراب بختیاری‌زاده در دقیقه ۹۲ دیدار استقلال و خیبر اخراج شد",
       "priority_summary": false,
@@ -144074,7 +144074,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T15:56:49.538874+00:00",
+    "finished_at": "2026-12-29T19:29:24.417073+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -144118,6 +144118,14 @@
         "quality_or_format_rejected": 772,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 7,
+      "short": 23,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 9
     }
   },
   "last_short_upload_timestamp": 1798559920.541905,
@@ -211899,20 +211907,60 @@
         "reviewed_at": 1798559286,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzuZiGED1ERMOFj7Nh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "2c5988f957b3308547fb5a92108597ab43f3a344c96e5b57675812706a64d118",
+        "reviewed_at": 1798559979,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgypgSQvneoCv7_l2op4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "639a76c6ea33550f0805876830e87887ce16c88899f87b94a90c85150228aa0e",
+        "reviewed_at": 1798559979,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwFVDlStdP0xS_jBc14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8972fef399ab1e0a11ac89bf16b1ce09060120b5384a29a94e569a9038f52aed",
+        "reviewed_at": 1798559980,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzOKd1E61GNDJjTvk54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4e7db1cdd386c64b7205ae336b1f5f7f342ed296997170bb1ca0bdc769e785bb",
+        "reviewed_at": 1798559980,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzzgdSKiKds6xt-1D94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "629f82950668dcf2fcb6b306c1d1c8d7891e07894a33de3ab1f9cfb70b0cf346",
+        "reviewed_at": 1798559980,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 345,
+      "read": 353,
       "write": 450,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -211924,14 +211972,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 345,
+      "read_units": 353,
       "write_units": 450,
       "moderation_write_units": 350
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZWsxVVVUUk5la1YzVFVSSk5VNXFSWE5OVkdNMVQwUk5lRTVFWjNwTlZFRjNUV3ByTWsxVGQybFdWMlEwWWpKYVRWSlhjRXRhUkdoc1YxZHdjRTVGZUROalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RscHJlRVpoYTNCclQwZFdXbUZ0YXpCVVNHUjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1NlRYbE9SRkY2VFdwTk1rNTZWWE5OVkdNMVQwUkpNMDE2U1RCT1JFMTVUWHBaTTA1VGQybFdWMlF6VmtZNWRGTlhNVlJOUjA1MFkyczFTRk5yVWxoUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1ZWZ3lNVXBpVmsxM1dUSXhlVlJyWkV0U1JtTTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -212192,13 +212240,13 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 74,
-            "conversation.model_criticism_keep": 64,
+            "conversation.model_banter_keep": 75,
+            "conversation.model_criticism_keep": 66,
             "conversation.model_no_reply_needed": 85,
             "nested.model_banter_keep": 14,
-            "conversation.model_reply": 16,
-            "conversation.draft_anchor_mismatch": 11,
-            "conversation.insufficient_reply_quality": 14,
+            "conversation.model_reply": 17,
+            "conversation.draft_anchor_mismatch": 12,
+            "conversation.insufficient_reply_quality": 15,
             "nested.model_criticism_keep": 12,
             "conversation.draft_risk": 1,
             "nested.model_delete": 11,
@@ -212207,7 +212255,7 @@
             "conversation.model_delete": 17,
             "conversation.moderation_unconfirmed": 11,
             "conversation.review_unconfirmed": 11,
-            "conversation.model_uncertain_keep": 10,
+            "conversation.model_uncertain_keep": 11,
             "other.removed": 12,
             "nested.model_no_reply_needed": 13,
             "nested.model_uncertain_keep": 4,
@@ -278874,31 +278922,8 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "IU2gaZCT-gs": {
-      "source_id": "instagram:DhiXaq9N8PQ",
-      "url": "https://scontent-mia5-1.cdninstagram.com/v/t51.71878-15/985192458_1704288837904952_8099288300689096097_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjkxMjgwMTc0MTk4MDYyNDExMTM0NTMwNTUwNDQ0MTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=wSOvrM2irhwQ7kNvwEOdOu0&_nc_oc=AdpEoRrUP7IFHa32CQEBeoi1d_mFXCyjKCl6xF48LaqdvlQcayFI8EyLIqmxAbYfjmAYV2OHlIhZHbVAMmAaoHRC&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=s3HLd8uqO48TjherFFSsxg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQY-cBsNc0itqQuCfpq8opv-EpXPDktOWw2rekgHQSfWdg&oe=6B39B0DF",
-      "sha256": "395e6a05f3e5b4a7f316ece7fafa5249a65438cb006fd07119df024c4e190956",
-      "created_at": 1798559920.5419004,
-      "checks": 1,
-      "next_check": 1798561158.6910849,
-      "sending": true
-    }
-  },
-  "new_upload_playlists": {
-    "brigWZm_5dk": {
-      "evidence": "",
-      "attempts": 0,
-      "retry_at": 0,
-      "coach_press": "نشست خبری فراز کمالوند سرمربی خیبر بعد از برد مقابل استقلال"
-    },
-    "8izD1LqXkJE": {
-      "evidence": "",
-      "attempts": 0,
-      "retry_at": 0,
-      "coach_press": "نشست خبری بیزاتی مربی استقلال پس از شکست مقابل خیبر"
-    }
-  },
+  "instagram_cover_pending": {},
+  "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
   ],
