@@ -248191,7 +248191,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607113,
+    "offset": 141607114,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -268179,23 +268179,29 @@
         "video_id": "MVYr44zPDEo"
       },
       "footballi:1085609": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "375036e8e3110548be00fca4d724c445",
         "generation": 1,
         "sha256": "41c5862362551fdb78ebd61b4fc384bce16f58b835e7bd1ba16769ea5ebad222",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nجادوگرها؛ حرکات تکنیکی بازیکنان بارسلونا در سال 2026\nhttps://footballi.net/video/1085609/%D8%AC%D8%A7%D8%AF%D9%88%DA%AF%D8%B1%D9%87%D8%A7-%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AA%DA%A9%D9%86%DB%8C%DA%A9%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798565662.0\nویدیوی اصلی | 424 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4671
+        "message_id": 4671,
+        "decided_at": "2026-12-29T17:43:09.762879+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798565819.2785158,
+    "updated_at": 1798566189.7629054,
     "keyboard_codes": [
       "375036E8E311"
     ],
-    "receipts": {},
+    "receipts": {
+      "4676": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
