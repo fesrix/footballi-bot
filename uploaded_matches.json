@@ -144648,7 +144648,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش مسعود عبدی، مالک خیبر به صحبت‌های جنجالی خداداد عزیزی",
       "priority_summary": false,
@@ -144825,7 +144825,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T17:59:22.598891+00:00",
+    "finished_at": "2026-12-29T21:29:51.137385+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -144859,6 +144859,14 @@
         "quality_or_format_rejected": 779,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 27,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 11
     }
   },
   "last_short_upload_timestamp": 1798565845.089763,
@@ -248216,7 +248224,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607114,
+    "offset": 141607115,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -268216,23 +268224,36 @@
         "result": "رد شد."
       },
       "instagram:DhilAF9NZZg": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "9d4f38dde523414a625630334f9211ec",
         "generation": 1,
         "sha256": "bcb9b124d38d6a7d9cc1f928660fb2fd2213492dcee48c6e617e32b70653731a",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nکارشناسی داوری خیبر - استقلال با غلامرضا جباری\nhttps://www.instagram.com/p/DhilAF9NZZg/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798564284.0\nشورت | 122 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4679
+        "message_id": 4679,
+        "decided_at": "2026-12-29T17:59:57.008589+00:00",
+        "approval": {
+          "sha256": "bcb9b124d38d6a7d9cc1f928660fb2fd2213492dcee48c6e617e32b70653731a",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798566189.7629054,
+    "updated_at": 1798567197.0086243,
     "keyboard_codes": [
       "9D4F38DDE523"
     ],
-    "receipts": {},
+    "receipts": {
+      "4681": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -280821,15 +280842,6 @@
     }
   },
   "instagram_cover_pending": {
-    "gC0UrheEFhQ": {
-      "source_id": "instagram:Dhih7kItcEQ",
-      "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/983239387_1363760802509988_4084652845986571979_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk1OTA0MjYyNjQzNzM5MjEzNjM3NjA3OTkxNzY2NTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=MOFKTewSZCEQ7kNvwGnNwAv&_nc_oc=Adq3xL5iDBduYxgN6M1oEB7gL41aZE5QqN3Fo6eE61P_B8oZT40NdWWfQRz1s3yUK0fNCSBB8OMjm4-uRuCAJeom&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=K9LXH_UGpuqaUS1_SBeEmw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQavhgyWIef_tDahgBo1zp9TG2OrWNJzMr5Ye8J8Q2_ghA&oe=6B39AE4D",
-      "sha256": "e79208a855fed9ca991330ad38d7747757b8807168e1ad5f1e8fe25a74d742eb",
-      "created_at": 1798565668.4945223,
-      "checks": 2,
-      "next_check": 1798568384.8368561,
-      "sending": true
-    },
     "_svS3bp8ZiI": {
       "source_id": "instagram:DhiesZwttk6",
       "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/983007892_1833797721236944_8209764343548960538_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk0NDgwNjU1NDc1MzMzODE4MzM3OTc3MTc5MDM2MTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=B3TYL4YRTH4Q7kNvwE1-uDz&_nc_oc=AdrdwogmQQL3UnOmEIt_42HEOL14CBR16o8vi46Fyxs-WagbGIj_KL5_FY1eKIZkg38&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=tqwQnbqhvwWNPDVnv2Y5nQ&_nc_ss=70b8c&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQZGTSP-QCctfPnnw5NL5ort_asDZ3DtOK70IZ-Jmg1sMQ&oe=6B39BA33",
