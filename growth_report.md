@@ -15,7 +15,7 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 1 videos.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
@@ -24,8 +24,8 @@
 - Telegram review, 410 videos: Declined during Telegram review.
 
 ### Comments
-- Found 6 new comments; reviewed 6.
-- Sent 0 replies, removed 2 comments, and kept 4 without a reply.
+- Found 2 new comments; reviewed 2.
+- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -44,7 +44,7 @@
 - Regular long videos: 0; Shorts: 17; priority uploads: 1.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 2
+- Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
@@ -53,7 +53,6 @@
 - Candidates with an Analytics adjustment: 0
 - main: 299 mature samples, preferred Tehran times: 10:30, 16:00
 - short: 216 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 12:12 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-29
