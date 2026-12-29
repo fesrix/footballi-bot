@@ -144939,7 +144939,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "بیزاتی: داور مشکل اصلی نبود؛ باید بهتر بازی می‌کردیم",
       "priority_summary": false,
@@ -144968,7 +144968,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T18:32:00.569730+00:00",
+    "finished_at": "2026-12-29T22:02:13.438588+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -145002,6 +145002,14 @@
         "quality_or_format_rejected": 780,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 30,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 11
     }
   },
   "last_short_upload_timestamp": 1798568630.744838,
@@ -213466,9 +213474,9 @@
       },
       "UgyOCVeqRFW-Nl7VyPl4AaABAg": {
         "status": "reviewed_no_reply",
-        "reason": "BANTER_KEEP",
-        "hash": "8a252151ea8db2edda8fda2b3c73c5b085f4528b0282c5fc4f8925e119f83acb",
-        "reviewed_at": 1798568755,
+        "reason": "insufficient_reply_quality",
+        "hash": "1faae03ff93fe9c804ac127962117640b3f4d274d30511d6d87d62b31a748027",
+        "reviewed_at": 1798569150,
         "has_replied": false,
         "policy_version": 2
       },
@@ -213479,20 +213487,36 @@
         "reviewed_at": 1798568755,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzhVXTTdSipKdzNWKJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7ec98bc4916db5109bce29d3ae2799a6894f84d4639fc72f864e626e351e9098",
+        "reviewed_at": 1798569149,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxEaKnNbUxj51qjl2d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f611b0ea24b41aedb947f02b9bffd7204bf50d12bdb416a89cceffdd41f0fc1a",
+        "reviewed_at": 1798569149,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 491,
+      "read": 501,
       "write": 700,
       "moderation_write": 500
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -213504,14 +213528,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 491,
+      "read_units": 501,
       "write_units": 700,
       "moderation_write_units": 500
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVdUQk5SR2Q1VG1wWk1FNXFVWE5OVkdNMVRtcG5kMDVxVVhkUFJFa3lUbXBSTWs1RGQybFdWMlEwWXpOb2VtTlhTbXBpTTNCNllYa3hWbEl5ZUhsWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2VtVklUbmhaYlU1MlpXNU9ja3hXVmtoaVNFcGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTAxVVJUTk9WRUV3VFhwUk5VMUVUWE5OVkdNMVRtcGplRTFVWXpGTlJGRjZUa1JyZDAxNWQybFdWMlF6WVZWT1dGcHNXakpqVlVaT1dXMTBjVlZzY0doaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2NGRXhaRzFXYmxwNFVWVXhhV0V5Y0ZOWGJVWnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -213772,13 +213796,13 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 91,
-            "conversation.model_criticism_keep": 81,
+            "conversation.model_banter_keep": 92,
+            "conversation.model_criticism_keep": 82,
             "conversation.model_no_reply_needed": 117,
             "nested.model_banter_keep": 21,
-            "conversation.model_reply": 21,
+            "conversation.model_reply": 22,
             "conversation.draft_anchor_mismatch": 13,
-            "conversation.insufficient_reply_quality": 17,
+            "conversation.insufficient_reply_quality": 18,
             "nested.model_criticism_keep": 12,
             "conversation.draft_risk": 1,
             "nested.model_delete": 12,
@@ -213801,13 +213825,14 @@
             "news.model_criticism_keep": 1,
             "conversation.review_performance_context": 4,
             "conversation.draft_new_club": 1,
-            "conversation.draft_fact": 1
+            "conversation.draft_fact": 1,
+            "conversation.draft_club_only": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999204,
+  "last_successful_run_slot": 999205,
   "footballi_recent_publications": {
     "1085618": 1798568542.7047174,
     "1085611": 1798566233.2957544,
@@ -281261,15 +281286,6 @@
       "created_at": 1798568617.793996,
       "checks": 1,
       "next_check": 1798569933.754734
-    },
-    "xvVKAF5vqV8": {
-      "source_id": "instagram:DhisN21tsob",
-      "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/972634692_18650146789016922_7170065038012057303_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzAwNDI4MDEyNDUyNTA4MzE4NjUwMTQ2Nzg2MDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=XbnnWfz5_xsQ7kNvwEXfK9B&_nc_oc=AdqdrKxd_gAgnqzt8TM30-aP4WHEQdePWdPVJtyG_y3JBqkY1EUrbLyjcsqY1eotIe7VA0kt_9b565bme78I2_mn&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=rVgLdYDph4SjcenPiHxCWA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZvL9jaIRiaLs3VOFc7OSr_KzW2bcmE6k18WpMEnKsrjw&oe=6B39C777",
-      "sha256": "3e153134329a83693026408cd07f024a81cbd678a1ce03502ba2eb5881e363a2",
-      "created_at": 1798568630.7448325,
-      "checks": 1,
-      "next_check": 1798570327.2843797,
-      "sending": true
     }
   },
   "new_upload_playlists": {},
