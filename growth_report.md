@@ -3,7 +3,7 @@
 - Analytics window: 2026-09-28 → 2026-12-26
 - Tracked videos: 817
 - Queue size: 3
-- Uploads today: 53
+- Uploads today: 0
 
 ## This run at a glance
 
@@ -24,8 +24,8 @@
 - Telegram review, 420 videos: Declined during Telegram review.
 
 ### Comments
-- Found 6 new comments; reviewed 6.
-- Sent 0 replies, removed 0 comments, and kept 6 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 13; Shorts: 30; priority uploads: 11.
+- Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 6
