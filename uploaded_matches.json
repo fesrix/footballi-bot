@@ -248848,7 +248848,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607118,
+    "offset": 141607119,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -268923,21 +268923,26 @@
         "result": "رد شد."
       },
       "footballi:1085623": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "d3a24e19a4724c3c6fbb8458fc626d02",
         "generation": 1,
         "sha256": "932c9ced3093a4ee518047256bb99a631023e033666649d2e7e8437cef2802a6",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nحواشی داغ فوتبال اروپا (8 دی)\nhttps://footballi.net/video/1085623/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%D8%A7%D8%BA-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-8-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798571023.0\nویدیوی اصلی | 238 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4696
+        "message_id": 4696,
+        "decided_at": "2026-12-29T20:00:56.172139+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798572660.2529104,
+    "updated_at": 1798574456.1721632,
     "keyboard_codes": [
       "D3A24E19A472"
     ],
-    "receipts": {},
+    "receipts": {
+      "4698": "رد شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
