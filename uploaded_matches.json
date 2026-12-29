@@ -143313,7 +143313,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T11:31:17.210286+00:00",
+    "finished_at": "2026-12-29T15:01:45.481157+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -143337,6 +143337,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 413,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 752,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 4,
+      "short": 20,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 4
     }
   },
   "last_short_upload_timestamp": 1798543273.958994,
@@ -210380,20 +210398,76 @@
         "reviewed_at": 1798543162,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwWIoITQj6j9a7dzLt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a49b5b2ab73a4cf49b167b02fef4238d006f51c43aa19e1a500467569b9afa22",
+        "reviewed_at": 1798543920,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxnSpxGS7Uk2HBrUip4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "dc637da094619ae7b6fc3e9fa23b537d4d35263f6e1b2a20ad24d98b05127c01",
+        "reviewed_at": 1798543921,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz9Vr0vrCTSmLjV82d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "0f4d44110bd749f8f60c2fa4b3f311fd179f051163489c72ef6a72730006da8d",
+        "reviewed_at": 1798543921,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyqP0_lZP1yUWEhyqd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "78cb76662c6ab7501ecac22351b1232d2be18f28eb9be39ba2be08755a3df422",
+        "reviewed_at": 1798543921,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzOlDhZqudj2ZHNwIh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c168d83d98e9a511fba88ff00acf0470f1e6becf61cf32e54c953fa142517b1a",
+        "reviewed_at": 1798543921,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyVfXQmgcZZYNzz5cN4AaABAg.Af-7BcLFN0iAf-TcDZ6wJO": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "17db14fd049135c4699a4a2ffcdd1591ae0a65ffb3be0284a4026a28b5997a2f",
+        "reviewed_at": 1798543922,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgykA5Jp0JNl0G2ovDx4AaABAg.AezugArvsebAf-UNfmtfO6": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4a1fcc2e7db72b5542aade9a122c9bc427504fe51b9cbfe44a6358137b792a4d",
+        "reviewed_at": 1798543922,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 176,
+      "read": 186,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 7,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -210405,14 +210479,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 176,
+      "read_units": 186,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxNlNYcE9ha2t3VG5wbk1rMVVaM05OVkdNMVQwUkplazFxVFRKTmFsRXpUMFJaZUU5RGQybFdWMlExWXpFNVFsVXpXakJaYWxVeFUxaHNSR0pxVWtoaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2VsZ3dSbFJrYmxKcFRsUldTbVZWVG5WT1JXUnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcVFUVk9la2w2VDBSSk1FMXFSWE5OVkdNMVQwUkplVTFFYXpOTmFrMDBUV3BSZVUxVGQybFdWMlExWVVWa1JHRjZSVFJQVlZZMFYwWldObFZWZEZKVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2IxSXdUbkpOVkdjMVVsaG9XVlpZY0ZKVE1VWkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -210673,14 +210747,14 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 55,
+            "conversation.model_banter_keep": 58,
             "conversation.model_criticism_keep": 50,
-            "conversation.model_no_reply_needed": 52,
-            "nested.model_banter_keep": 12,
+            "conversation.model_no_reply_needed": 54,
+            "nested.model_banter_keep": 13,
             "conversation.model_reply": 12,
             "conversation.draft_anchor_mismatch": 9,
             "conversation.insufficient_reply_quality": 11,
-            "nested.model_criticism_keep": 8,
+            "nested.model_criticism_keep": 9,
             "conversation.draft_risk": 1,
             "nested.model_delete": 6,
             "nested.moderation_unconfirmed": 3,
@@ -210704,7 +210778,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999190,
+  "last_successful_run_slot": 999191,
   "footballi_recent_publications": {
     "1085515": 1798543876.1934824,
     "1085514": 1798543876.1934824,
@@ -264031,14 +264105,17 @@
         "generation": 1,
         "sha256": "9a0a603107363fe1099713a4eaaa4e9a1c39913fd24bdd893b30c911fb16fe53",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nورود تیم های تراکتور و مس شهربابک به ورزشگاه\nhttps://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798543673.0\nویدیوی اصلی | 145 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nورود تیم های تراکتور و مس شهربابک به ورزشگاه\nhttps://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798543673.0\nویدیوی اصلی | 145 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4565
       }
     },
     "updated_at": 1798543227.0982144,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "2B6D98CFE7A0"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
