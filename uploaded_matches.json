@@ -2057,7 +2057,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 867,
+      "attempt_count": 868,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2128,7 +2128,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 742,
+      "attempt_count": 743,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2183,7 +2183,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 491,
+      "attempt_count": 492,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3332,7 +3332,7 @@
     "count": 18
   },
   "last_upload_timestamp": 1798479103.893334,
-  "last_apify_check": 1798531633.059123,
+  "last_apify_check": 1798534231.7463639,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -142860,9 +142860,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T12:15:05.341529+03:30",
+    "finished_at": "2026-12-29T08:51:03.997883+00:00",
     "new_web_candidates": 0,
-    "new_instagram_candidates": 0,
+    "new_instagram_candidates": 2,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -142874,7 +142874,7 @@
     },
     "live_scores": {
       "status": "ok",
-      "fixtures": 0,
+      "fixtures": 2,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
@@ -142884,24 +142884,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 410,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 747,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 17,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
     }
   },
   "last_short_upload_timestamp": 1798531952.863082,
@@ -209832,13 +209814,131 @@
     "1085305": 1798461112.165717
   },
   "live_fixtures": {
-    "fixtures": [],
-    "fetched_at": "2026-12-29T12:14:23.300529+03:30",
+    "fixtures": [
+      {
+        "fixture_id": "278ec682c652effd",
+        "home_team": "خیبر خرم آباد",
+        "away_team": "استقلال",
+        "competition": "لیگ برتر خلیج فارس",
+        "kickoff_at": "2026-12-29T15:30:00+03:30",
+        "status": "scheduled",
+        "source_url": "https://footballi.net/live-scores",
+        "fetched_at": "2026-12-29T12:20:33.258514+03:30",
+        "parser_version": 1
+      },
+      {
+        "fixture_id": "1c69b577ac81ccb4",
+        "home_team": "مس شهر بابک",
+        "away_team": "تراکتور",
+        "competition": "لیگ برتر خلیج فارس",
+        "kickoff_at": "2026-12-29T16:15:00+03:30",
+        "status": "scheduled",
+        "source_url": "https://footballi.net/live-scores",
+        "fetched_at": "2026-12-29T12:20:33.258514+03:30",
+        "parser_version": 1
+      }
+    ],
+    "fetched_at": "2026-12-29T12:20:33.258514+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 0,
+      "published_at": 1798533396.0,
+      "discovered_at": 1798534231.745874,
+      "url": "https://www.instagram.com/p/DhhqIx9NRUo/",
+      "title": "حمله غیرمستقیم علیپور به عادل فردوسی پور",
+      "description": "📝حمله غیرمستقیم علیپور به عادل فردوسی پور\nچرا زمان کی روش که ما به دلیل لج بازی با برانکو، به تیم ملی دعوت نمی شدیم، کسی حرف از جوانگرایی نمی زد؟\n\n#فوتبالی",
+      "instagram_raw_caption": "📝حمله غیرمستقیم علیپور به عادل فردوسی پور\nچرا زمان کی روش که ما به دلیل لج بازی با برانکو، به تیم ملی دعوت نمی شدیم، کسی حرف از جوانگرایی نمی زد؟\n\n#فوتبالی",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 29, 2026. May be an image of pie and text.",
+        "hashtags": [
+          "فوتبالی"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29827130026921315"
+        }
+      },
+      "mp4_url": "https://scontent-msp1-1.cdninstagram.com/o1/v/t2/f2/m86/AQOGC6wBzoBi7h7ky4Vi1KsiPcHbzweCXFxnny4xtmvJKqYFTmzIkUw2S1QS2QQzWym2Mra63YZE54K1o2yfqcG5sK4t2qd9OPvzsRk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_ohc=I0_HRf1y7PUQ7kNvwF46YIm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ4MTQ0NzczMjY0NjM2OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b7e769eef65ba236&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zODZGNTI1RTVBMkE0RTFBQkI4OEEzMjhBQzlGODc5RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I3M0Q3MDQyOTVBMDRDMjRBMEFFMUMyN0MzQzQ4MTlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCx5CqorfoCBUCKAJDMywXQGlczMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=XjMfgQda9tXiHa7_RbVqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VHhKPm6EgakgmMYB-U3_CbX_u-YV2t8xga_Dak4mzhZAPr2xKvDoNCkJDD0lb_Z7iPx7ZlPAluRF-HPqP-AGFp9efdiueGC96mIQ1UkJbmeqE3aLl1sDJkK463w&oh=00_AQY8zshK4zY6MFlo_J_SBa9JDklYhrUW4rBSfJA7UEPqYQ&oe=6B3569B8",
+      "poster_url": "https://scontent-msp1-1.cdninstagram.com/v/t51.82787-15/968985115_18649984081016922_8955615916802733110_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjcxMzY2MDIxNDQxNjY4MDE4NjQ5OTg0MDc4MDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=W8hfJbYZ-b8Q7kNvwHTFjT-&_nc_oc=AdpsnkxLBxxou3OtKzXxg3lI5_Qr-852uwZu9Qde7K3_xiy3-wKnga9QdFUgYh3WohE&_nc_zt=23&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_gid=XjMfgQda9tXiHa7_RbVqCA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYMVoLr51R8IBa5kp37MDfkpTaDUv4gRHkdXk9kXqeEig&oe=6B395490",
+      "instagram_cover": {
+        "source_id": "instagram:DhhqIx9NRUo",
+        "url": "https://scontent-msp1-1.cdninstagram.com/v/t51.82787-15/968985115_18649984081016922_8955615916802733110_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjcxMzY2MDIxNDQxNjY4MDE4NjQ5OTg0MDc4MDE2OTIy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=W8hfJbYZ-b8Q7kNvwHTFjT-&_nc_oc=AdpsnkxLBxxou3OtKzXxg3lI5_Qr-852uwZu9Qde7K3_xiy3-wKnga9QdFUgYh3WohE&_nc_zt=23&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_gid=XjMfgQda9tXiHa7_RbVqCA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYMVoLr51R8IBa5kp37MDfkpTaDUv4gRHkdXk9kXqeEig&oe=6B395490"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhhqIx9NRUo",
+        "video_url": "https://scontent-msp1-1.cdninstagram.com/o1/v/t2/f2/m86/AQOGC6wBzoBi7h7ky4Vi1KsiPcHbzweCXFxnny4xtmvJKqYFTmzIkUw2S1QS2QQzWym2Mra63YZE54K1o2yfqcG5sK4t2qd9OPvzsRk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_ohc=I0_HRf1y7PUQ7kNvwF46YIm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ4MTQ0NzczMjY0NjM2OSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b7e769eef65ba236&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zODZGNTI1RTVBMkE0RTFBQkI4OEEzMjhBQzlGODc5RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I3M0Q3MDQyOTVBMDRDMjRBMEFFMUMyN0MzQzQ4MTlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbCx5CqorfoCBUCKAJDMywXQGlczMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=XjMfgQda9tXiHa7_RbVqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VHhKPm6EgakgmMYB-U3_CbX_u-YV2t8xga_Dak4mzhZAPr2xKvDoNCkJDD0lb_Z7iPx7ZlPAluRF-HPqP-AGFp9efdiueGC96mIQ1UkJbmeqE3aLl1sDJkK463w&oh=00_AQY8zshK4zY6MFlo_J_SBa9JDklYhrUW4rBSfJA7UEPqYQ&oe=6B3569B8",
+        "audio_url": "https://scontent-msp1-1.cdninstagram.com/o1/v/t2/f2/m78/AQNx5uL9M-Gsuau3CxwjQMAqInkAlb_wT10MdNLrq57hSLuRIFIhrXhrUzUZL390ZQ8Y8rTz2St9iCsb48gWFyV9tmwggK776pufKpY.mp4?_nc_cat=100&_nc_sid=9ca052&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_ohc=FyKpiBpvLUMQ7kNvwE0zBId&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNDgxNDQ3NzMyNjQ2MzY5LCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIwMiwiYml0cmF0ZSI6NjYxMTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=XjMfgQda9tXiHa7_RbVqCA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VGxadfIN8jvbj92MP5tJK5z7di-p97PPT6oAw9ITfNvyQ3P2rOMvxpSaNCOy8mwAeLHaIQvY1vSG9nFNnGkydHXPApL4j-flDofdpMklEgB-abFYvLOCZKYpPCs&oh=00_AQbwvWQp7x5uNtIkyuT4kav6dtBrdzNW68Iqz7Ha5jdtfA&oe=6B3552B9",
+        "audio_id": "29827130026921315"
+      },
+      "site_views": 10907,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhhqIx9NRUo/",
+      "source_published_at": 1798533396.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798534231.7460904,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798531767.0,
+      "discovered_at": 1798534231.7462406,
+      "url": "https://www.instagram.com/p/DhhnNuJtG3I/",
+      "title": "از روزهای سخت زندگی تا درخشش در پیراهن پرسپولیس؛ روایت شنیدنی علی علیپور از روزهایی که برای تأمین هزینه‌های زندگی مسافرکشی می‌کرد!",
+      "description": "📝از روزهای سخت زندگی تا درخشش در پیراهن پرسپولیس؛ روایت شنیدنی علی علیپور از روزهایی که برای تأمین هزینه‌های زندگی مسافرکشی می‌کرد!\n\n🎙 علی علیپور:\n«باشگاه به ما درصد نداده بود. حمید استیلی از جیب خودش به من، محمد علیزاده و علی عظیمی چک داد که من با همان پول رفتم پرشیا خریدم. از دوران راه‌آهن تا سال اول یا دوم حضورم در پرسپولیس مسافرکشی می‌کردم. هرچقدر هم که از این راه درآمد داشتم، مایحتاج خانه را می‌خریدیم.»\n\n#پرسپولیس#علی_علیپور",
+      "instagram_raw_caption": "📝از روزهای سخت زندگی تا درخشش در پیراهن پرسپولیس؛ روایت شنیدنی علی علیپور از روزهایی که برای تأمین هزینه‌های زندگی مسافرکشی می‌کرد!\n\n🎙 علی علیپور:\n«باشگاه به ما درصد نداده بود. حمید استیلی از جیب خودش به من، محمد علیزاده و علی عظیمی چک داد که من با همان پول رفتم پرشیا خریدم. از دوران راه‌آهن تا سال اول یا دوم حضورم در پرسپولیس مسافرکشی می‌کردم. هرچقدر هم که از این راه درآمد داشتم، مایحتاج خانه را می‌خریدیم.»\n\n#پرسپولیس#علی_علیپور",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 29, 2026. May be an image of football and text.",
+        "hashtags": [
+          "پرسپولیس",
+          "علی_علیپور"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "30647278364875141"
+        }
+      },
+      "mp4_url": "https://scontent-dfw5-2.cdninstagram.com/o1/v/t2/f2/m86/AQMaPM7BCQpCmZQDwDYFKAf_pOqFsikTfpqzpPKCyh_FBEPHubZgb4uy-mYwQ1yzmvaf_bI0YTPQs9zp58ACd7-q6yZi__0qDbcYO8o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_ohc=MtUlsNTRnWIQ7kNvwGfUSwr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjk3MTE2NzQ0NTE4MjY5MjEsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c80869428345c554&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DM0JEOTIyNUU5MjM0Nzc2OEU5MzA5QThCRjRFNDRCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkzMjgyRTYxQjk3QjQ0NkM4RDk5M0M3OTBBMzkxMkE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbS45CWiafHaRUCKAJDMywXQFIqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=YKy5gvxAYvvUZw2kEsv0NQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLVcumQpCiQyjUaulcBJiykA3d-TW0p0fwlsLnGeq003DFb_YwlxsGdOxlw99K5atO1dfAkr8aLv77wVVvh5-F9kjl-Cc3mE0M5Zw5sS_-qPGMUCLEl6iVyRn9o&oh=00_AQbY9VrCO3w2fLiE5RTI1i28YA_7K_rqc32JIA4oOgw-uQ&oe=6B355E5D",
+      "poster_url": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/970781012_29711677498493283_7241413248601325073_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjcwMDgwNTU4Njk3MjEwNDI5NzExNjc3NDc4NDkzMjg1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=5UOWTkMxepwQ7kNvwEPppbk&_nc_oc=AdpnvAVpA28gxsj1c1esdkBp8_MqQMO0qQap-92VCdNMsH0J_bez_02FpMyOVvEokHTzCBe4Vd1lUyCFOc1FnXhB&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=YKy5gvxAYvvUZw2kEsv0NQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQapOLMCEMywXMjWL-1P24ZXQhnrRI2R18sg32XwBs_4YQ&oe=6B39577C",
+      "instagram_cover": {
+        "source_id": "instagram:DhhnNuJtG3I",
+        "url": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/970781012_29711677498493283_7241413248601325073_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjcwMDgwNTU4Njk3MjEwNDI5NzExNjc3NDc4NDkzMjg1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=5UOWTkMxepwQ7kNvwEPppbk&_nc_oc=AdpnvAVpA28gxsj1c1esdkBp8_MqQMO0qQap-92VCdNMsH0J_bez_02FpMyOVvEokHTzCBe4Vd1lUyCFOc1FnXhB&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=YKy5gvxAYvvUZw2kEsv0NQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQapOLMCEMywXMjWL-1P24ZXQhnrRI2R18sg32XwBs_4YQ&oe=6B39577C"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:DhhnNuJtG3I",
+        "video_url": "https://scontent-dfw5-2.cdninstagram.com/o1/v/t2/f2/m86/AQMaPM7BCQpCmZQDwDYFKAf_pOqFsikTfpqzpPKCyh_FBEPHubZgb4uy-mYwQ1yzmvaf_bI0YTPQs9zp58ACd7-q6yZi__0qDbcYO8o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_ohc=MtUlsNTRnWIQ7kNvwGfUSwr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjk3MTE2NzQ0NTE4MjY5MjEsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c80869428345c554&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DM0JEOTIyNUU5MjM0Nzc2OEU5MzA5QThCRjRFNDRCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkzMjgyRTYxQjk3QjQ0NkM4RDk5M0M3OTBBMzkxMkE1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbS45CWiafHaRUCKAJDMywXQFIqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=YKy5gvxAYvvUZw2kEsv0NQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLVcumQpCiQyjUaulcBJiykA3d-TW0p0fwlsLnGeq003DFb_YwlxsGdOxlw99K5atO1dfAkr8aLv77wVVvh5-F9kjl-Cc3mE0M5Zw5sS_-qPGMUCLEl6iVyRn9o&oh=00_AQbY9VrCO3w2fLiE5RTI1i28YA_7K_rqc32JIA4oOgw-uQ&oe=6B355E5D",
+        "audio_url": "https://scontent-dfw6-2.cdninstagram.com/o1/v/t2/f2/m78/AQPsct8ik6O3fZnVi9brrTswYzbNyO_B05Kf3_Q1jSq-urUZ3BWvyvPJWvygB5ygMEnb9-WisDJNtCYgOpozAQCstS5Niyofqs34kjI.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-dfw6-2.cdninstagram.com&_nc_ohc=uNqEKbZZuhIQ7kNvwGGBTow&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyOTcxMTY3NDQ1MTgyNjkyMSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3MiwiYml0cmF0ZSI6NTY0NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=YKy5gvxAYvvUZw2kEsv0NQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VPzDatvThqs7wuBcvodB_iUNmFG5_xSAGLLp8cbWIhSn_eE3h45xW69luw6Gh8TUBpP9P_knztBZza70Pu7Joz13jGwBcnBaOqoGMzE1ntlH1Sngj82IB9k7h9g&oh=00_AQbXih7YdPNQ6bMOi2P3iWlEFiOr-WEs-DpBBUW3T5rhDA&oe=6B3559D2",
+        "audio_id": "30647278364875141"
+      },
+      "site_views": 22402,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/DhhnNuJtG3I/",
+      "source_published_at": 1798531767.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798534231.74635,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085480,
       "published_at": 1798533022.0,
@@ -262465,6 +262565,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=KQg4t3K2Xas",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "KQg4t3K2Xas"
+      },
+      "instagram:DhhqIx9NRUo": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "2d159940694daa02050da49e155a7ef2",
+        "generation": 1,
+        "sha256": "63ff5f3354377fc5a417456e9960a2ffa4da6738ac7b77285eb8c3bc21aa4a70",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nحمله غیرمستقیم علیپور به عادل فردوسی پور\nhttps://www.instagram.com/p/DhhqIx9NRUo/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798533396.0\nویدیوی اصلی | 203 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798533686.4456096,
