@@ -143744,7 +143744,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "آیا سربازی سردار آزمون مانع از استقلالی شدن او می‌شود؟",
       "priority_summary": false,
@@ -143816,7 +143816,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T12:56:00.473539+00:00",
+    "finished_at": "2026-12-29T16:26:19.030150+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -143850,6 +143850,14 @@
         "quality_or_format_rejected": 761,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 4,
+      "short": 22,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 7
     }
   },
   "last_short_upload_timestamp": 1798548846.826928,
@@ -211223,22 +211231,38 @@
         "has_replied": false,
         "policy_version": 2,
         "review_flag": "review_unconfirmed"
+      },
+      "Ugyw6AjiPEaQbVv7FaZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "daa4d37b09a5b414bf9589dc7f3d151f7e09fc7c76ed7d9df378fa34917256e4",
+        "reviewed_at": 1798548989,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy09Nh9MPYEU_La-oJ4AaABAg.Af-c7YPBLKIAf-cthjetds": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "128a509e389317e668314ad824da6d5aa9f5c5a7fa7e1ca4ec20a5d9f2eddb90",
+        "reviewed_at": 1798548991,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 242,
-      "write": 200,
-      "moderation_write": 150
+      "read": 251,
+      "write": 250,
+      "moderation_write": 200
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
+      "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -211248,14 +211272,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 242,
-      "write_units": 200,
-      "moderation_write_units": 150
+      "read_units": 251,
+      "write_units": 250,
+      "moderation_write_units": 200
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1NmEzZE5lbGt6VGxSTk1FNTZaM05OVkdNMVRucFpNMDlVUVhwT2FtTXhUWHBSTTA5RGQybFdWMlEyVW0xR2MyTnRXalZWTTFaRVZFaENjMlJWWXpOV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1IxbFhlSGxhYm14VVpGVk9UV05IZURGU2VtUlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTVUxcWF6Tk5WR2N4VFVSUk5FNUVWWE5OVkdNMVRucFZlVTlVWTNoUFJGVjNUa1JuTUU1VGQybFdWMlEwV0RCR1FsTldaSGxYVld4T1VWZFJOVkZVUlhoTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1psRlZSa3BXTTBwYVUxVXhRbHBFYkVKTlZFVjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -211516,7 +211540,7 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 66,
+            "conversation.model_banter_keep": 67,
             "conversation.model_criticism_keep": 55,
             "conversation.model_no_reply_needed": 68,
             "nested.model_banter_keep": 13,
@@ -211525,14 +211549,14 @@
             "conversation.insufficient_reply_quality": 12,
             "nested.model_criticism_keep": 11,
             "conversation.draft_risk": 1,
-            "nested.model_delete": 8,
+            "nested.model_delete": 9,
             "nested.moderation_unconfirmed": 5,
             "nested.review_unconfirmed": 5,
             "conversation.model_delete": 14,
             "conversation.moderation_unconfirmed": 9,
             "conversation.review_unconfirmed": 9,
             "conversation.model_uncertain_keep": 9,
-            "other.removed": 8,
+            "other.removed": 9,
             "nested.model_no_reply_needed": 10,
             "nested.model_uncertain_keep": 3,
             "conversation.invalid_or_missing": 4,
@@ -277666,15 +277690,6 @@
     }
   },
   "instagram_cover_pending": {
-    "nIFQVcnELrU": {
-      "source_id": "instagram:DhiCFOAt-se",
-      "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/984070308_2642142682959934_8738786296904837517_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgxODk2ODU3NjQ1MzQwNjI2NDIxNDI2NzYyOTMyNjg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=_7pqkr9cvukQ7kNvwEbk8Ed&_nc_oc=AdpA0Er8r4XWEULg-nRKXPh6gXrSfDvXI24iPrlmilk2__4yptD16VzrTlJKi-9ed7BbPQkyiXrtIwDL58Dg1vLJ&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=YyQRstOWIgpsx11E4n0-SQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQavmkVwZfXcqyHZVOJptug5nVlSmUr6ovPWxU4c5-IZ-w&oe=6B399B9C",
-      "sha256": "90c30ee5308165d612d7f742f36eee424cd6e5fda684322666bbbc9bae643282",
-      "created_at": 1798548846.8269238,
-      "checks": 1,
-      "next_check": 1798550170.1130044,
-      "sending": true
-    },
     "e_2Ta8ZXGS4": {
       "source_id": "instagram:DhiFEdPNkq_",
       "url": "https://scontent-mia5-2.cdninstagram.com/v/t51.82787-15/988679522_1487530460203889_9168166098416021773_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgzMjExMDM0NTgwMDM4MzE0ODc1MzA0NTY4NzA1NTY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=WUbc7FWj3wUQ7kNvwEy9Eet&_nc_oc=AdqHeXAu_Vikx5cA0U-wTmzPb65iWaZN_bPrdhIu8EtwR_COlb_FTf9kRcq5gvv6wBrv93Xs7o6lUeJjNHLJr0hR&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=iNit27XbMCBE21rNCSluCw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQadf0T1PmMcwWS0iY0WKR-cq_LU6IJ_-sAzMOjE0cZbVg&oe=6B398DC4",
