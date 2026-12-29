@@ -2063,7 +2063,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 874,
+      "attempt_count": 875,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2134,7 +2134,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 749,
+      "attempt_count": 750,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2189,7 +2189,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 498,
+      "attempt_count": 499,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2256,16 +2256,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798539400.095366,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 96.6,
       "full_reel_attempt_key": "cc57aaa06e43717bc836d9d5221954f70e683dde3f88a52a968ab6e3e063549c",
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2026-12-29T09:12:20+00:00",
+        "duration_seconds": 96.6,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -143048,13 +143061,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T13:50:12.863016+03:30",
+    "finished_at": "2026-12-29T10:24:12.722725+00:00",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -143071,34 +143084,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "13:49"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "MCBzlJfCg3A"
-    ],
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 749,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 2,
-      "short": 18,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 1
+      ]
     }
   },
   "last_short_upload_timestamp": 1798534694.183973,
@@ -210416,7 +210402,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T13:49:03.507468+03:30",
+        "fetched_at": "2026-12-29T13:53:48.668113+03:30",
         "parser_version": 1
       },
       {
@@ -210427,11 +210413,11 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T13:49:03.507468+03:30",
+        "fetched_at": "2026-12-29T13:53:48.668113+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T13:49:03.507468+03:30",
+    "fetched_at": "2026-12-29T13:53:48.668113+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -263302,7 +263288,7 @@
         "video_id": "MCBzlJfCg3A"
       },
       "instagram:DhhueJjtk8G": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "d8ad57d28005376ab3d9ba3901a8eba6",
         "generation": 1,
@@ -263318,21 +263304,20 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "علی علیپور: مانیکور ناخن را برای درمان انجام دادم، نه زیبایی",
           "sha256": "d7285c2fe2e0d013c35ec2f5a641130bfabf284e217cc6f27ef70e5276a8cebf",
           "button_id": "d8ad57d28005376ab3d9ba3901a8eba6"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       }
     },
     "updated_at": 1798539822.6192927,
     "keyboard_codes": [],
-    "receipts": {
-      "4540": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
