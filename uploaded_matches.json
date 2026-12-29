@@ -139890,7 +139890,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "علی علیپور: نوراللهی دوست دارد به پرسپولیس برگردد",
       "priority_summary": false,
@@ -140030,7 +140030,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T05:02:17.208979+00:00",
+    "finished_at": "2026-12-29T08:33:45.905788+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -140070,6 +140070,14 @@
         "quality_or_format_rejected": 743,
         "missing_audio": 7
       }
+    },
+    "queue_size": 5,
+    "daily_uploads": {
+      "main": 0,
+      "short": 13,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798520608.661015,
@@ -205853,39 +205861,71 @@
         "reviewed_at": 1798519803,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxppPAz9O9AHBgmh_l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "198b05d73590ba8ecd97334801d244f434dc2d0b553a94da020ce0b3ac738aa8",
+        "reviewed_at": 1798520640,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzDgOXoahqFvWb_9Y14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ddebc71c8091cf4e892bb0c197239578f40116f54380c3e09e8f71a12b17d91c",
+        "reviewed_at": 1798520640,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwGbjyLUw9si6n4lBZ4AaABAg.AezXwSa08E4AezmnQ0uNpw": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d512c5cde3085f00965aad42fe43894224417cc5c2ad430356b61ce3080fbc8e",
+        "reviewed_at": 1798520640,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy3L8SXLf78-RwSVAx4AaABAg": {
+        "status": "deleted",
+        "reason": "POLITICAL_SLOGAN",
+        "hash": "2574d5482c4d94577d36cb862a3adf94723f0c6905cb7f828d886fd7f38646f6",
+        "reviewed_at": 1798520642,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-28",
-      "read": 574,
-      "write": 650,
-      "moderation_write": 450
+      "read": 584,
+      "write": 700,
+      "moderation_write": 500
     },
     "last_run": {
       "discovered": 4,
       "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 1,
+      "archive_pages": 3,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 574,
-      "write_units": 650,
-      "moderation_write_units": 450
+      "read_units": 584,
+      "write_units": 700,
+      "moderation_write_units": 500
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": null,
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZWs1VVJYcE9WRlYzVFhwTk5VMVVSWE5OVkdNMVQwUk5NVTFVVFRGT1ZFRjZUWHByZUUxVGQybFdWMlEyV2tWd05HTXhPWEpPVjJ4cVVWTXhWVlpIVWt4UFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2ExTnVhSHBZTW5NeFlWZE9Ra3hXVWxWYVJYTTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -206146,10 +206186,10 @@
             "nested.model_delete": 2
           },
           "2026-12-29": {
-            "conversation.model_banter_keep": 21,
-            "conversation.model_criticism_keep": 12,
+            "conversation.model_banter_keep": 22,
+            "conversation.model_criticism_keep": 13,
             "conversation.model_no_reply_needed": 20,
-            "nested.model_banter_keep": 3,
+            "nested.model_banter_keep": 4,
             "conversation.model_reply": 4,
             "conversation.draft_anchor_mismatch": 3,
             "conversation.insufficient_reply_quality": 4,
@@ -206158,17 +206198,17 @@
             "nested.model_delete": 3,
             "nested.moderation_unconfirmed": 2,
             "nested.review_unconfirmed": 2,
-            "conversation.model_delete": 3,
+            "conversation.model_delete": 4,
             "conversation.moderation_unconfirmed": 1,
             "conversation.review_unconfirmed": 1,
             "conversation.model_uncertain_keep": 6,
-            "other.removed": 3
+            "other.removed": 4
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999177,
+  "last_successful_run_slot": 999178,
   "footballi_recent_publications": {
     "1085455": 1798500669.9892373,
     "1085453": 1798497449.2279093,
@@ -270783,15 +270823,6 @@
     }
   },
   "instagram_cover_pending": {
-    "BAF4AggOz7Q": {
-      "source_id": "instagram:DhgprXOt35y",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/986655675_29812589115100171_6558836480695594041_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQzMDE2MzY3NTYxMDczODI5ODEyNTg5MDk4NDMzNTA2.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=ghBQNIN57CkQ7kNvwFDNgPu&_nc_oc=Adq9fftGHBMUiA9jfnytSnyIBJO0wgc8a1cjmvJ6mIJnBZn4esmg3zcgBnG9mkLYVeI&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=H-6fzVRfo3IeyNycpWRsNA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQb13fvvvm97RWjjxAOoYmBfV7GdYJ4KqVOpvMDflgPDQA&oe=6B39256F",
-      "sha256": "2f563f6221c4ce9c2edf634bfafcc5d2e1ea8c9def04ca44a9979cb1b1760c59",
-      "created_at": 1798520545.0046923,
-      "checks": 1,
-      "next_check": 1798521820.4171593,
-      "sending": true
-    },
     "vuEZuAl_OY8": {
       "source_id": "instagram:DhgsFo4tuzB",
       "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/983008436_2046077339701249_3471456166769499049_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQ0MDc2NTQzMzI0NDg2NTIwNDYwNzczMzMwMzQ1ODM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=AG_XhWM01VcQ7kNvwEaVfzX&_nc_oc=AdoiCwYpMbsdTDBcrnZGknkBfjyp4s6F6j2Yy2Lgfuez9fMdMM9feRik_fCf40nIDMZpltCcE54JfQztLodVKYYf&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PcCcJZLv_YjMpqwh2o_o2g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbTmdtLVCdpIcub-XPH2ZjkAIZe5ptSkxIsAEwB7EKeOA&oe=6B391E9B",

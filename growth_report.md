@@ -2,8 +2,8 @@
 
 - Analytics window: 2026-09-27 → 2026-12-25
 - Tracked videos: 785
-- Queue size: 3
-- Uploads today: 9
+- Queue size: 5
+- Uploads today: 13
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 0 new website candidates and 6 new Instagram candidates.
-- Published 0 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
-- Sent 6 Telegram review cards.
-- Telegram review, 13 videos: Waiting for editorial approval.
+- Found 0 new website candidates and 0 new Instagram candidates.
+- Published 4 videos.
+- 5 videos in the publishing queue at the end of the regular pass.
+- Sent 0 Telegram review cards.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 743 videos: The file did not pass the video quality or format checks.
-- Telegram review, 405 videos: Declined during Telegram review.
+- Telegram review, 406 videos: Declined during Telegram review.
 
 ### Comments
 - Found 4 new comments; reviewed 4.
-- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
+- Sent 0 replies, removed 1 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -41,7 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 0; Shorts: 9; priority uploads: 0.
+- Regular long videos: 0; Shorts: 13; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 2
@@ -53,6 +53,7 @@
 - Candidates with an Analytics adjustment: 0
 - main: 296 mature samples, preferred Tehran times: 10:30, 16:00
 - short: 214 mature samples, preferred Tehran times: 12:00, 19:00
+- Published at 08:33 Tehran | Title style: default | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-29
