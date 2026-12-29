@@ -2129,7 +2129,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 916,
+      "attempt_count": 917,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2200,7 +2200,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 791,
+      "attempt_count": 792,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2255,7 +2255,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 540,
+      "attempt_count": 541,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -144968,14 +144968,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T21:53:21.174188+03:30",
-    "new_web_candidates": 1,
-    "new_instagram_candidates": 2,
+    "finished_at": "2026-12-29T18:25:25.947764+00:00",
+    "new_web_candidates": 0,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 2,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -144991,31 +144991,17 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1.0,
-      "published_tehran": "21:53"
+      ]
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 418,
-        "editorial_approval_missing": 8,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 780,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 13,
-      "short": 28,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 11
-    },
-    "publication_routes": {
-      "telegram_review": 2
     }
   },
   "last_short_upload_timestamp": 1798568630.744838,
@@ -213911,73 +213897,73 @@
   "live_fixtures": {
     "fixtures": [
       {
-        "fixture_id": "b52cd7bf193680c3",
+        "fixture_id": "d866ec8c8109c2d6",
         "home_team": "خیبر خرم آباد",
         "away_team": "استقلال",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T21:51:55.425553+03:30",
+        "kickoff_at": "2026-12-29T21:54:59.167644+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+        "fetched_at": "2026-12-29T21:54:59.167644+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "bff49f5484e5792a",
+        "fixture_id": "42f8c4a0103ea920",
         "home_team": "مس شهر بابک",
         "away_team": "تراکتور",
         "competition": "لیگ برتر خلیج فارس",
-        "kickoff_at": "2026-12-29T21:51:55.425553+03:30",
+        "kickoff_at": "2026-12-29T21:54:59.167644+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+        "fetched_at": "2026-12-29T21:54:59.167644+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "8d9bf9d0a564d51d",
+        "fixture_id": "be70cd3c6744f76d",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:51:55.425553+03:30",
+        "kickoff_at": "2026-12-29T21:54:59.167644+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+        "fetched_at": "2026-12-29T21:54:59.167644+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "f5ac59ec4aabc4ce",
+        "fixture_id": "4fd6755c8080c1e7",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:51:55.425553+03:30",
+        "kickoff_at": "2026-12-29T21:54:59.167644+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+        "fetched_at": "2026-12-29T21:54:59.167644+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "036e5aa56e042280",
+        "fixture_id": "6c5d6798e03b9cd5",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:51:55.425553+03:30",
+        "kickoff_at": "2026-12-29T21:54:59.167644+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+        "fetched_at": "2026-12-29T21:54:59.167644+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "f43f81b4c7fde193",
+        "fixture_id": "a36540ebf2c60172",
         "home_team": "پالایش نفت بندرعباس",
         "away_team": "پیشتازان صنعت بابل‬‎",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T21:51:55.425553+03:30",
+        "kickoff_at": "2026-12-29T21:54:59.167644+03:30",
         "status": "finished",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+        "fetched_at": "2026-12-29T21:54:59.167644+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T21:51:55.425553+03:30",
+    "fetched_at": "2026-12-29T21:54:59.167644+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -268634,7 +268620,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=JP8K4QB4l6U",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=JP8K4QB4l6U",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "JP8K4QB4l6U"
       },
@@ -268656,20 +268641,15 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=xvVKAF5vqV8",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=xvVKAF5vqV8",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "xvVKAF5vqV8"
       }
     },
     "updated_at": 1798568603.5309632,
-    "keyboard_codes": [
-      "5B7DC99FE8EA",
-      "0980DBE102FB"
-    ],
+    "keyboard_codes": [],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -281263,16 +281243,17 @@
       "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/983007941_1213510674438293_1376625288381496909_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mjk3MjU0Nzk1ODE1MDc1MjEyMTM1MTA2NzExMDQ5NjA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=2OSUqLdRfHcQ7kNvwHnaqnn&_nc_oc=AdprwAyoYEX2r4__nuW7Bn_H299mwgtePjiMoojXXz5N00w8LAFKG3cNmhJIXWeWZV1FNoy8I6CsVaen25fqg8SS&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=f72Kw1GLGsVkPr_5Z72sRA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYb9zQH9wRhbXfjEngnSJgd7wE44_iFESAqOxRJk88C6A&oe=6B39ACEB",
       "sha256": "bcb9b124d38d6a7d9cc1f928660fb2fd2213492dcee48c6e617e32b70653731a",
       "created_at": 1798567207.5303702,
-      "checks": 1,
-      "next_check": 1798568643.3740797
+      "checks": 2,
+      "next_check": 1798569933.754734,
+      "sending": true
     },
     "JP8K4QB4l6U": {
       "source_id": "instagram:Dhiq8QoNdlk",
       "url": "https://instagram.fsan1-1.fna.fbcdn.net/v/t51.82787-15/968985114_1662676041600603_5209449174447176178_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk5ODY3MjgxODE2NjExNjE2NjI2NzYwMzQ5MzM5Mzc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=MPlnNPLN1gwQ7kNvwEF3pCu&_nc_oc=Adq6Feh1Tgb6897a-_HJZXveCj7ds9ZvHQL2Z2dLfpDSs3n8lRqnCRAKpAwjv2vwQ4Q&_nc_zt=23&_nc_ht=instagram.fsan1-1.fna&_nc_gid=ZnMS3qYLq9Q-8hozlgkVEA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQY5IgMFF3nCwOzhRm_vN4jCRSaIBT9lIBE6UOLec9MpJw&oe=6B39CB97",
       "sha256": "381b0ea47cc23dd3fc8d609b99053d5685aae7f07efaaa747b74fbacfb7a2cda",
       "created_at": 1798568617.793996,
-      "checks": 0,
-      "next_check": 0
+      "checks": 1,
+      "next_check": 1798569933.754734
     },
     "xvVKAF5vqV8": {
       "source_id": "instagram:DhisN21tsob",
