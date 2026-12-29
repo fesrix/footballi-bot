@@ -2051,7 +2051,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 856,
+      "attempt_count": 857,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2122,7 +2122,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 731,
+      "attempt_count": 732,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2177,7 +2177,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 480,
+      "attempt_count": 481,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -140009,14 +140009,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T08:49:13.946375+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-29T05:31:48.305754+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 2,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -140032,31 +140032,17 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "08:48"
-    },
-    "publication_routes": {
-      "telegram_review": 2
+      ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 406,
-        "editorial_approval_missing": 7,
+        "telegram_rejected": 407,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 743,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 15,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798521530.299065,
@@ -206349,7 +206335,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T08:48:06.138540+03:30",
+        "fetched_at": "2026-12-29T09:01:20.333776+03:30",
         "parser_version": 1
       },
       {
@@ -206360,11 +206346,11 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T08:48:06.138540+03:30",
+        "fetched_at": "2026-12-29T09:01:20.333776+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T08:48:06.138540+03:30",
+    "fetched_at": "2026-12-29T09:01:20.333776+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -206395,7 +206381,7 @@
       "discovery_timestamp": 1798521515.35616,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085455,
@@ -258699,20 +258685,14 @@
         "card": "پیشنهاد انتشار\nبهترین سیوهای لیگ انگلیس در سال 2026\nhttps://footballi.net/video/1085462/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%DB%8C%D9%88%D9%87%D8%A7%DB%8C-%D9%84%DB%8C%DA%AF-%D8%A7%D9%86%DA%AF%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798521318.0\nویدیوی اصلی | 142 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4481,
         "decided_at": "2026-12-29T05:31:14.693082+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798522274.6931155,
-    "keyboard_codes": [
-      "C6099F73DA9A"
-    ],
-    "receipts": {
-      "4483": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -270913,8 +270893,9 @@
       "url": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/983008436_2046077339701249_3471456166769499049_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQ0MDc2NTQzMzI0NDg2NTIwNDYwNzczMzMwMzQ1ODM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=AG_XhWM01VcQ7kNvwEaVfzX&_nc_oc=AdoiCwYpMbsdTDBcrnZGknkBfjyp4s6F6j2Yy2Lgfuez9fMdMM9feRik_fCf40nIDMZpltCcE54JfQztLodVKYYf&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=PcCcJZLv_YjMpqwh2o_o2g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbTmdtLVCdpIcub-XPH2ZjkAIZe5ptSkxIsAEwB7EKeOA&oe=6B391E9B",
       "sha256": "fe7795254eae74dac849f74355aa521d643398c1869e37a271cf63dba04e23bc",
       "created_at": 1798520591.9969654,
-      "checks": 1,
-      "next_check": 1798521820.4171593
+      "checks": 2,
+      "next_check": 1798523515.7774591,
+      "sending": true
     },
     "YKGzRQ4aH3I": {
       "source_id": "instagram:DhgoCTrNlVi",
@@ -270929,8 +270910,8 @@
       "url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/982173471_4543461399202150_5529806001611113837_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MjQ0OTI3MzQ1Mjg5NjM3NzQ1NDM0NjEzOTU4Njg4MTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=SKSJiy30CxcQ7kNvwFDRiw_&_nc_oc=AdoERtntgk7zp0I3VBTiSqjhImd2UjngYUSQsfkCXma0o25UDlUEZtbmorJRh7CC95U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=TBxmypTfyBAE3WU96HoqLQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQa2UcjHa0VVdPowBvmETO5mrRaZBsKVOXKbn23k941_Nw&oe=6B392264",
       "sha256": "cf3cb7d8d78c470220fc2fdedadec9bb57da15f685e2597b8f104b28486b3d75",
       "created_at": 1798521523.8027775,
-      "checks": 0,
-      "next_check": 0
+      "checks": 1,
+      "next_check": 1798523515.7774591
     },
     "yGWVrSOB4j4": {
       "source_id": "instagram:DhgsZghNwBQ",
