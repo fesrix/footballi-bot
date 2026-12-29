@@ -244048,7 +244048,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607077,
+    "offset": 141607078,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -263361,23 +263361,36 @@
         "video_id": "lMzNkyI9_68"
       },
       "footballi:1085501": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "12c2a134d1d0e4f9d461ff18bb6ba047",
         "generation": 1,
         "sha256": "bf9e153b747b9b7f096db1a8a53609275293b9ed57030681a79db8d75e5e5f6e",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nاستقبال هواداران خیبر با دسته گل از تیم استقلال\nhttps://footballi.net/video/1085501/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%DA%AF%D9%84-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798539920.0\nویدیوی اصلی | 280 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4542
+        "message_id": 4542,
+        "decided_at": "2026-12-29T10:58:22.662709+00:00",
+        "approval": {
+          "sha256": "bf9e153b747b9b7f096db1a8a53609275293b9ed57030681a79db8d75e5e5f6e",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798539822.6192927,
+    "updated_at": 1798541902.6627393,
     "keyboard_codes": [
       "12C2A134D1D0"
     ],
-    "receipts": {},
+    "receipts": {
+      "4544": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
