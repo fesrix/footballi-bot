@@ -2131,7 +2131,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 928,
+      "attempt_count": 929,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2202,7 +2202,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 803,
+      "attempt_count": 804,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2257,7 +2257,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 552,
+      "attempt_count": 553,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6501,7 +6501,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085635,
+  "max_seen_video_id": 1085643,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -145239,8 +145239,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T00:31:35.236030+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-29T21:31:20.145499+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -145273,14 +145273,6 @@
         "quality_or_format_rejected": 780,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798577376.055283,
@@ -214601,6 +214593,9 @@
   },
   "last_successful_run_slot": 999210,
   "footballi_recent_publications": {
+    "1085643": 1798579878.9102318,
+    "1085642": 1798579878.9102318,
+    "1085641": 1798579878.9102318,
     "1085635": 1798576280.2162867,
     "1085633": 1798575780.7168696,
     "1085632": 1798575534.9130545,
@@ -214697,14 +214692,11 @@
     "1085446": 1798496376.7970695,
     "1085445": 1798496087.1105216,
     "1085443": 1798496087.1105216,
-    "1085441": 1798495290.386903,
-    "1085440": 1798495290.386903,
-    "1085439": 1798495290.386903,
-    "1085438": 1798494308.096566
+    "1085441": 1798495290.386903
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T00:31:01.465533+03:30",
+    "fetched_at": "2026-12-30T01:00:57.011795+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -271839,7 +271831,10 @@
     "footballi:1085627": "excluded_content",
     "footballi:1085632": "excluded_content",
     "footballi:1085633": "excluded_content",
-    "footballi:1085635": "excluded_content"
+    "footballi:1085635": "excluded_content",
+    "footballi:1085643": "excluded_content",
+    "footballi:1085642": "excluded_content",
+    "footballi:1085641": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
@@ -282274,8 +282269,9 @@
       "url": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/979784378_4159190884382627_8242278358721677828_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzA3MDEyODM0ODQ1ODY5MTQxNTkxOTA4ODEwNDkyOTQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=VD4oIDMLAGAQ7kNvwF0vGX9&_nc_oc=AdqZe-f7l8k-Kkp_eoqfkEx2k2k7EUaNUjtcVMPJJLWbg7o8rG5BK4xjgsLy0DhEfxi5WMiZxrGnaE1xQru3NGZS&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=lCqRHFRbGDUQ9MsbJD_q6w&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaez58RrjAfcD4SVqG1WVc6HziO3pyS24Li7fNon7phmA&oe=6B39F4B5",
       "sha256": "46af08454e0e350768543c45859faa730b07356e860ab84d86f99916ed132d88",
       "created_at": 1798577376.055278,
-      "checks": 1,
-      "next_check": 1798578585.561418
+      "checks": 2,
+      "next_check": 1798581093.3888144,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
