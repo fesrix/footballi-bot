@@ -140033,6 +140033,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 408,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 745,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798521530.299065,
@@ -258954,14 +258964,17 @@
         "generation": 1,
         "sha256": "7fd75100e35ee2292386b3df1820a6c73e5d6c9ba5a30a57e818aa7fbd52bd61",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nصحبت‌های کریستیانو رونالدو پس از بردن جایزه بهترین بازیکن تاریخ فوتبال از نگاه گلوب ساکر\nhttps://footballi.net/video/1085437/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF%D9%86-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798526609.0\nویدیوی اصلی | 213 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nصحبت‌های کریستیانو رونالدو پس از بردن جایزه بهترین بازیکن تاریخ فوتبال از نگاه گلوب ساکر\nhttps://footballi.net/video/1085437/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C%D8%A7%D9%86%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%A8%D8%B1%D8%AF%D9%86-%D8%AC%D8%A7%DB%8C%D8%B2%D9%87-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D9%86%DA%AF%D8%A7%D9%87-%DA%AF%D9%84%D9%88%D8%A8-%D8%B3%D8%A7%DA%A9%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798526609.0\nویدیوی اصلی | 213 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4491
       }
     },
     "updated_at": 1798525871.1379423,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "E32261C14E3C"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -271164,8 +271177,9 @@
       "url": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/983007867_1755004912719115_335150448551257500_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjQ0MjEzMDgzODU4NTQyNDE3NTUwMDQ5MDYwNTI0NDk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=rLymkQlNYFgQ7kNvwEBHbG4&_nc_oc=Adp0XoRXbg7mSkatEgT8ShSuQzTc0j6DXIwf3mE2Yb0Lz5E0bX3sImocsl2-rh2AXpA&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_gid=elzdgnBCoKKaLg4vds_fng&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZgQXTHnRKfeOsV3lHepYWL9Ahf3Q-J_tpXVc_574FTfg&oe=6B39107C",
       "sha256": "15c188187a85e27b922e61e6d876cbe3e5b6f62caba28d9e813049914ded3bc6",
       "created_at": 1798521530.2990596,
-      "checks": 1,
-      "next_check": 1798527111.2834058
+      "checks": 2,
+      "next_check": 1798528917.517996,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
