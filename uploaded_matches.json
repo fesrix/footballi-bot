@@ -2079,7 +2079,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 882,
+      "attempt_count": 883,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2150,7 +2150,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 757,
+      "attempt_count": 758,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2205,7 +2205,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 506,
+      "attempt_count": 507,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3365,7 +3365,7 @@
     "count": 29
   },
   "last_upload_timestamp": 1798542316.899242,
-  "last_apify_check": 1798543089.1437132,
+  "last_apify_check": 1798544250.569261,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -143358,9 +143358,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T15:04:43.971465+03:30",
+    "finished_at": "2026-12-29T11:37:51.835861+00:00",
     "new_web_candidates": 0,
-    "new_instagram_candidates": 0,
+    "new_instagram_candidates": 2,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -143368,7 +143368,7 @@
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
-      "priority_match_day": 1
+      "priority_match_day": 0
     },
     "live_scores": {
       "status": "ok",
@@ -143381,34 +143381,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "15:04"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "86zCqUPZcR8"
-    ],
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 752,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 20,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 5
+      ]
     }
   },
   "last_short_upload_timestamp": 1798543273.958994,
@@ -210945,7 +210918,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       },
       {
@@ -210956,40 +210929,40 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "77483e7937ef049c",
+        "fixture_id": "60842ad64c347141",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T15:03:40.886507+03:30",
+        "kickoff_at": "2026-12-29T15:07:31.984646+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "c80d73df2b5e60f6",
+        "fixture_id": "bda270507702f0e8",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T15:03:40.886507+03:30",
+        "kickoff_at": "2026-12-29T15:07:31.984646+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "aca724888b450500",
+        "fixture_id": "235aa40c82eb2f0a",
         "home_team": "نفت مسجدسلیمان",
         "away_team": "اکو مد اردبیل",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T15:00:00+03:30",
+        "kickoff_at": "2026-12-29T15:07:31.984646+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       },
       {
@@ -211000,27 +210973,125 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "de0c9d11ebe44761",
+        "fixture_id": "3cf2c0f351f3bc40",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T15:00:00+03:30",
+        "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+        "fetched_at": "2026-12-29T15:07:31.984646+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T15:03:40.886507+03:30",
+    "fetched_at": "2026-12-29T15:07:31.984646+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 0,
+      "published_at": 1798543166.0,
+      "discovered_at": 1798544250.568757,
+      "url": "https://www.instagram.com/p/Dhh86gONY-f/",
+      "title": "هوادار نوجوان استقلال: خیبر تیممونه، ولی رنگ آبی تو خونمه!",
+      "description": "🎙️هوادار نوجوان استقلال: خیبر تیممونه، ولی رنگ آبی تو خونمه!\n\n💬صحبت های هوادار استقلال پیش از تقابل با خیبر خرم آباد \n\n✍️پیش بینی شما از نتیجه دیدار خیبر خرم ‌آباد - استقلال؟\n\n#استقلال#خیبر_خرم_آباد",
+      "instagram_raw_caption": "🎙️هوادار نوجوان استقلال: خیبر تیممونه، ولی رنگ آبی تو خونمه!\n\n💬صحبت های هوادار استقلال پیش از تقابل با خیبر خرم آباد \n\n✍️پیش بینی شما از نتیجه دیدار خیبر خرم ‌آباد - استقلال؟\n\n#استقلال#خیبر_خرم_آباد",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 29, 2026. May be an image of text.",
+        "hashtags": [
+          "استقلال",
+          "خیبر_خرم_آباد"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "29619872214290725"
+        }
+      },
+      "mp4_url": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQPKUgGLQ80gjv0S4p29do_Q1kPHRnLjMTKrOIj0wgGE99snBu9vJAHJKonPc7ixJNL9Z7uvZBRkEWUIL4AAMS3VRvzNZZE2kdgpo10.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=CnXV8AAcQL8Q7kNvwHS9EVS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE3MjY1MDg5NTUyMTk0MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=53e8ef970cdca5e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NDU4MUFEMDVGNTY0NDI4OTM0OTlEMDgwOUJCNzgyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IzRUZCQUE2QUQxRTQzRTBCNDVGM0E0MTcyODQwNkVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas4pWBoqGVBBUCKAJDMywXQEM3bItDlYEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=onOKAvE4RBEECInjoHUCJg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEIYaN06bqKFeP2boBCrexGpsBj-NYUSih5caXpEZiymarStYMh30Icf52nHLdpt5LKQKz8Ogja8NfrZeN4KuvNmx9nIpdqcTSQAOPBmohELwcCs-QUYlorlsuk&oh=00_AQaDaQbCCvam1ITWcW-TY8f5rqPzEKPZ44iEjIQ_d5GSoA&oe=6B3581F8",
+      "poster_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966497321_1172651642188534_1874858408798603862_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjc5NjI0MTk4MzM0NDU0MzExNzI2NTE2Mzg4NTUyMDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=uClyAxTp0GQQ7kNvwHaR-OK&_nc_oc=AdrCy1ReAqzIj1dowLprI3ckQdIpdIP7b5b8aupeLDdzu5XQnPc_1gAp578HoM4sChE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=onOKAvE4RBEECInjoHUCJg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQY8Fb53POvMX0xdFe3GTZ0Yb8iXJlwQs2BpMC40w90tJA&oe=6B395B75",
+      "instagram_cover": {
+        "source_id": "instagram:Dhh86gONY-f",
+        "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/966497321_1172651642188534_1874858408798603862_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjc5NjI0MTk4MzM0NDU0MzExNzI2NTE2Mzg4NTUyMDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=uClyAxTp0GQQ7kNvwHaR-OK&_nc_oc=AdrCy1ReAqzIj1dowLprI3ckQdIpdIP7b5b8aupeLDdzu5XQnPc_1gAp578HoM4sChE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=onOKAvE4RBEECInjoHUCJg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQY8Fb53POvMX0xdFe3GTZ0Yb8iXJlwQs2BpMC40w90tJA&oe=6B395B75"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:Dhh86gONY-f",
+        "video_url": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQPKUgGLQ80gjv0S4p29do_Q1kPHRnLjMTKrOIj0wgGE99snBu9vJAHJKonPc7ixJNL9Z7uvZBRkEWUIL4AAMS3VRvzNZZE2kdgpo10.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=CnXV8AAcQL8Q7kNvwHS9EVS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE3MjY1MDg5NTUyMTk0MiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=53e8ef970cdca5e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NDU4MUFEMDVGNTY0NDI4OTM0OTlEMDgwOUJCNzgyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IzRUZCQUE2QUQxRTQzRTBCNDVGM0E0MTcyODQwNkVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas4pWBoqGVBBUCKAJDMywXQEM3bItDlYEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=onOKAvE4RBEECInjoHUCJg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEIYaN06bqKFeP2boBCrexGpsBj-NYUSih5caXpEZiymarStYMh30Icf52nHLdpt5LKQKz8Ogja8NfrZeN4KuvNmx9nIpdqcTSQAOPBmohELwcCs-QUYlorlsuk&oh=00_AQaDaQbCCvam1ITWcW-TY8f5rqPzEKPZ44iEjIQ_d5GSoA&oe=6B3581F8",
+        "audio_url": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m78/AQMO3pxzKNEjwboAgG7ITPYKi33XnIJ1DfjHTJurLuuzXOXX9eGZtBkXmM8pmQ_megcecD5Eju7bVAyFYnNEADgNMQcW2DMmU_ibiEw.mp4?_nc_cat=107&_nc_sid=9ca052&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=09jxc1RSuJwQ7kNvwHWW-zz&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMTcyNjUwODk1NTIxOTQyLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJiaXRyYXRlIjo1MjkwMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=onOKAvE4RBEECInjoHUCJg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VDXMzZTlHcSpTNOxlOxvF6DXba065ldJmqDZ-ibDgXkw_fSkKaJZC8cPXTucDTKpi3_itzFslj70I7_ocldKXkBUM5G6W0u8wag_GcfnLK6Yxok9s9SR7csJGLk&oh=00_AQZWIB1XB1zKK7E91AoKRKEBIz9Fkpzz4ljzSXfM-9cIXA&oe=6B356EB8",
+        "audio_id": "29619872214290725"
+      },
+      "site_views": 22373,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/Dhh86gONY-f/",
+      "source_published_at": 1798543166.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798544250.568948,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 0,
+      "published_at": 1798543945.0,
+      "discovered_at": 1798544250.569085,
+      "url": "https://www.instagram.com/p/Dhh-euktZi-/",
+      "title": "کریم قنبری مربی اسبق سپاهان: سپاهان مثل بارسلونا بازی می‌کند!",
+      "description": "📌کریم قنبری مربی اسبق سپاهان: سپاهان مثل بارسلونا بازی می‌کند! \n\n💬نظر شما درباره صحبت های مربی اسبق سپاهان چیست؟\n\n💬واقعا طرز تفکر محرم نویدکیا شبیه به هانسی فلیک است؟\n\n#سپاهان #بارسلونا #محرم_نویدکیا #هانسی_فلیک",
+      "instagram_raw_caption": "📌کریم قنبری مربی اسبق سپاهان: سپاهان مثل بارسلونا بازی می‌کند! \n\n💬نظر شما درباره صحبت های مربی اسبق سپاهان چیست؟\n\n💬واقعا طرز تفکر محرم نویدکیا شبیه به هانسی فلیک است؟\n\n#سپاهان #بارسلونا #محرم_نویدکیا #هانسی_فلیک",
+      "source_metadata": {
+        "alt": "Video by فوتبالی || footballiapp on December 29, 2026. May be an image of one or more people, poster and text.",
+        "hashtags": [
+          "سپاهان",
+          "بارسلونا",
+          "محرم_نویدکیا",
+          "هانسی_فلیک"
+        ],
+        "ownerUsername": "footballiapp",
+        "ownerFullName": "فوتبالی || footballiapp",
+        "musicInfo": {
+          "artist_name": "footballiapp",
+          "song_name": "Original audio",
+          "uses_original_audio": true,
+          "should_mute_audio": false,
+          "should_mute_audio_reason": "",
+          "audio_id": "30012254335036216"
+        }
+      },
+      "mp4_url": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNfeBKUuuDuHkeD8EIRTq4qz6kUKYs9Wav3VZI1G_OP1nahyqEsEIVevKVUdX2pIf-t9tAc_SlsSq29RlvjwGwiUu4I8OzKkUMj_N8.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=WSShBCpAEjUQ7kNvwEsxas9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MTA0OTkwNzY5MzA1MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dae5a66ca4faf8cd&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQTAwQjJGQTgxQTk0QUVDODFDMkM0M0YwNEJFRkZBRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcwQjE4QzNFMzlBODQ3NTVBRUM4MUJBQjIwMEE1QUZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6l--N9reLBBUCKAJDMywXQFEkWhysCDEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=uZxRScQfIXq833AxwfVe0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJ3S65yGyD8NSCilq3FO-CYB4jJhEtRMFozu6fUW5bd4sTw66aEQcV7n8SvyHTPt2NvY26fOcB4xOWX_gGNKdcGV-ET63-6fWhnmTgoKlmY67d8zpXTuid-G9sg&oh=00_AQZcUlH5oIUKvPyg5dsagYt1soG7eLckalWMvEKuopxi8Q&oe=6B357688",
+      "poster_url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/985452317_1151050001026377_4766845169438992571_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgwMzEyOTM0MDg5MzM3NDExNTEwNDk5OTc2OTMwNDQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=GvAHXAo4vCAQ7kNvwFdjNpb&_nc_oc=Adrj59jrYl1DFAyXska9O3bOTqb752XDoA26w4NJZXFHF8VQSqfPy_dZs7dtmjoUQMWAGChHlFUOgchkfYnsNxmO&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=uZxRScQfIXq833AxwfVe0Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaN0R59FX0gdb09Ww6tVGsr7YoH6vD33j6Lqg8AraX6sw&oe=6B396038",
+      "instagram_cover": {
+        "source_id": "instagram:Dhh-euktZi-",
+        "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/985452317_1151050001026377_4766845169438992571_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MjgwMzEyOTM0MDg5MzM3NDExNTEwNDk5OTc2OTMwNDQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=GvAHXAo4vCAQ7kNvwFdjNpb&_nc_oc=Adrj59jrYl1DFAyXska9O3bOTqb752XDoA26w4NJZXFHF8VQSqfPy_dZs7dtmjoUQMWAGChHlFUOgchkfYnsNxmO&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=uZxRScQfIXq833AxwfVe0Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaN0R59FX0gdb09Ww6tVGsr7YoH6vD33j6Lqg8AraX6sw&oe=6B396038"
+      },
+      "instagram_audio_pair": {
+        "source_id": "instagram:Dhh-euktZi-",
+        "video_url": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNfeBKUuuDuHkeD8EIRTq4qz6kUKYs9Wav3VZI1G_OP1nahyqEsEIVevKVUdX2pIf-t9tAc_SlsSq29RlvjwGwiUu4I8OzKkUMj_N8.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=WSShBCpAEjUQ7kNvwEsxas9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MTA0OTkwNzY5MzA1MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dae5a66ca4faf8cd&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQTAwQjJGQTgxQTk0QUVDODFDMkM0M0YwNEJFRkZBRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcwQjE4QzNFMzlBODQ3NTVBRUM4MUJBQjIwMEE1QUZEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6l--N9reLBBUCKAJDMywXQFEkWhysCDEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=uZxRScQfIXq833AxwfVe0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJ3S65yGyD8NSCilq3FO-CYB4jJhEtRMFozu6fUW5bd4sTw66aEQcV7n8SvyHTPt2NvY26fOcB4xOWX_gGNKdcGV-ET63-6fWhnmTgoKlmY67d8zpXTuid-G9sg&oh=00_AQZcUlH5oIUKvPyg5dsagYt1soG7eLckalWMvEKuopxi8Q&oe=6B357688",
+        "audio_url": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m78/AQMwg4qetsS30UXI5pyb_OhI8IepNwdYeMlDuhRvp93vsR37k60T-xwmkavznru7tc_7eyJUK3gLzLSlWSTY2pIBy8xLyhAkPKx4AXE.mp4?_nc_cat=108&_nc_sid=9ca052&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=ONYoO5PVq6gQ7kNvwFnsyDH&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfbG5faGVhYWNfdmJyM19hdWRpbyIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxMTUxMDQ5OTA3NjkzMDUzLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjY4LCJiaXRyYXRlIjo1Mjc4OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=uZxRScQfIXq833AxwfVe0Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwAAAA&_nc_enc=VGQGdFB2-I-2T0CD7OppyBB7ChJoVO5vmF6V7bsas5cbN6pkuA5x8CPdzx-_Jtj-YIC2iR_RjvONL3XyGBSGokBpKIXjgVkP8jK1MnM7tTvqvWJASU5RpAeHCB4&oh=00_AQYvjrAS8iBVbgojvTX9GFDbvRo8wVqjE1l2o4oy_blBhg&oe=6B356119",
+        "audio_id": "30012254335036216"
+      },
+      "site_views": 3548,
+      "source": "instagram",
+      "source_url": "https://www.instagram.com/p/Dhh-euktZi-/",
+      "source_published_at": 1798543945.0,
+      "rights_status": "internal_authorized",
+      "content_type": "instagram_reel",
+      "discovery_timestamp": 1798544250.5691667,
+      "attempt_count": 1,
+      "is_short": true,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085515,
       "published_at": 1798543727.0,
@@ -264145,6 +264216,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=86zCqUPZcR8\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/86zCqUPZcR8/monetization",
         "upload_reconciliation": "website_source_tag_v1",
         "video_id": "86zCqUPZcR8"
+      },
+      "instagram:Dhh86gONY-f": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "d2863fa6655ca65f41926c4718072ae4",
+        "generation": 1,
+        "sha256": "05c6420f46d81b470313863842c4b85f0631470da2065f5832741358cb0b14b2",
+        "evidence": "هواداران و واکنش‌ها\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+        "card": "پیشنهاد انتشار\nهوادار نوجوان استقلال: خیبر تیممونه، ولی رنگ آبی تو خونمه!\nhttps://www.instagram.com/p/Dhh86gONY-f/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798543166.0\nشورت | 38 ثانیه | 720×1280\nدلیل پیشنهاد: هواداران و واکنش‌ها\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798544015.3619077,
