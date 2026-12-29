@@ -144731,7 +144731,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "محمدرضا دیناروند: پیشنهاد دارم، اما فعلاً با باشگاه خیبر قرارداد دارم",
       "priority_summary": false,
@@ -144877,7 +144877,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T18:22:22.962165+00:00",
+    "finished_at": "2026-12-29T21:53:21.174188+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 2,
     "rejected_by_reason": {},
@@ -144911,6 +144911,14 @@
         "quality_or_format_rejected": 780,
         "missing_audio": 7
       }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 13,
+      "short": 28,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 11
     }
   },
   "last_short_upload_timestamp": 1798567207.530375,
@@ -248485,7 +248493,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607115,
+    "offset": 141607117,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -268506,34 +268514,58 @@
         "video_id": "XU-9JgX5tao"
       },
       "instagram:Dhiq8QoNdlk": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "0980dbe102fb9f1a1ed95d9ece00e8a3",
         "generation": 1,
         "sha256": "381b0ea47cc23dd3fc8d609b99053d5685aae7f07efaaa747b74fbacfb7a2cda",
         "evidence": "مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
         "card": "پیشنهاد انتشار\nموضوع ویدیو: استقلال و خیبر خرم‌آباد\nhttps://www.instagram.com/p/Dhiq8QoNdlk/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798567317.0\nشورت | 55 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4684
+        "message_id": 4684,
+        "decided_at": "2026-12-29T18:23:23.530949+00:00",
+        "approval": {
+          "sha256": "381b0ea47cc23dd3fc8d609b99053d5685aae7f07efaaa747b74fbacfb7a2cda",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. مصاحبه و گفت‌وگو\nبررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:DhisN21tsob": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "5b7dc99fe8ea3e446078b39021dad37b",
         "generation": 1,
         "sha256": "3e153134329a83693026408cd07f024a81cbd678a1ce03502ba2eb5881e363a2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nویدیوی فوتبالی\nhttps://www.instagram.com/p/DhisN21tsob/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798567931.0\nشورت | 71 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4685
+        "message_id": 4685,
+        "decided_at": "2026-12-29T18:23:23.530797+00:00",
+        "approval": {
+          "sha256": "3e153134329a83693026408cd07f024a81cbd678a1ce03502ba2eb5881e363a2",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798567197.0086243,
+    "updated_at": 1798568603.5309632,
     "keyboard_codes": [
       "5B7DC99FE8EA",
       "0980DBE102FB"
     ],
-    "receipts": {},
+    "receipts": {
+      "4687": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4688": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 2,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -281122,15 +281154,6 @@
     }
   },
   "instagram_cover_pending": {
-    "_svS3bp8ZiI": {
-      "source_id": "instagram:DhiesZwttk6",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/983007892_1833797721236944_8209764343548960538_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjk0NDgwNjU1NDc1MzMzODE4MzM3OTc3MTc5MDM2MTE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzIuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=B3TYL4YRTH4Q7kNvwE1-uDz&_nc_oc=AdrdwogmQQL3UnOmEIt_42HEOL14CBR16o8vi46Fyxs-WagbGIj_KL5_FY1eKIZkg38&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=tqwQnbqhvwWNPDVnv2Y5nQ&_nc_ss=70b8c&_nc_ct=FQQlBhUILDwVCBUMJQQAAAA&oh=00_AQZGTSP-QCctfPnnw5NL5ort_asDZ3DtOK70IZ-Jmg1sMQ&oe=6B39BA33",
-      "sha256": "ed8339f8e8d9fbeac57ebe72b04f8f7e0fb0cff0442b50cbf534eb200bd8b4cb",
-      "created_at": 1798565830.2305853,
-      "checks": 3,
-      "next_check": 1798569794.7492816,
-      "sending": true
-    },
     "XU-9JgX5tao": {
       "source_id": "instagram:DhilAF9NZZg",
       "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/983007941_1213510674438293_1376625288381496909_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mjk3MjU0Nzk1ODE1MDc1MjEyMTM1MTA2NzExMDQ5NjA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=2OSUqLdRfHcQ7kNvwHnaqnn&_nc_oc=AdprwAyoYEX2r4__nuW7Bn_H299mwgtePjiMoojXXz5N00w8LAFKG3cNmhJIXWeWZV1FNoy8I6CsVaen25fqg8SS&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=f72Kw1GLGsVkPr_5Z72sRA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYb9zQH9wRhbXfjEngnSJgd7wE44_iFESAqOxRJk88C6A&oe=6B39ACEB",
