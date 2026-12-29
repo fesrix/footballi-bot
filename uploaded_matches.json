@@ -143937,7 +143937,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T15:46:17.717896+00:00",
+    "finished_at": "2026-12-29T19:17:40.583845+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -143970,7 +143970,25 @@
     },
     "end_screen_video_ids": [
       "sJP0N_3NgTk"
-    ]
+    ],
+    "telegram_proposals": {
+      "sent": 3,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 414,
+        "editorial_approval_missing": 9,
+        "quality_or_format_rejected": 769,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 5,
+      "short": 22,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 9
+    }
   },
   "last_short_upload_timestamp": 1798548846.826928,
   "learning": {
@@ -211702,22 +211720,71 @@
         "reviewed_at": 1798558388,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwrWpq6V3pFSZt9UbN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "11ce66a66cef3a8376e668d83e2f4d0008feb78b0e04c73c451521292b02458e",
+        "reviewed_at": 1798559285,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy4s7Wx5mmRSwwt4BB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "162920347cef5c75ffcac26b9d04b62a66eb460b4e21244ac20bada0b6ae9967",
+        "reviewed_at": 1798559285,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzuD-LhRSNmG7yDzyx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "c72b460984bc9c70fbcd3f894f70dff5796b9fc9eaba83bcaeefce4b5b327c74",
+        "reviewed_at": 1798559286,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz4UgErvbm6qaNz0ft4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "47690473220215c9d9a3ebe22fe68e12f5d3a52f43c10c19167348c10967e4ed",
+        "reviewed_at": 1798559286,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "Ugw6f7cdQxUMdeLoZeF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "51ed94a5f603d6f35aa90dc9f7c52747b4c1e6eb05d96a0afc18ddbebb2e202f",
+        "reviewed_at": 1798559286,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwVDrlk_v5qHomZV3l4AaABAg.Af-n4QQn-EYAf-wFEua_Gg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9e5db6cf3299e55895ae4577e4d329dbbbb1c10447e005fbac12c17af33dc23f",
+        "reviewed_at": 1798559286,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-29",
-      "read": 337,
+      "read": 345,
       "write": 450,
       "moderation_write": 350
     },
     "last_run": {
-      "discovered": 15,
-      "reviewed": 15,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 14,
+      "reviewed_no_reply": 6,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -211727,14 +211794,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 337,
+      "read_units": 345,
       "write_units": 450,
       "moderation_write_units": 350
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTUU5RWEzaFBWRmt5VGxSWmVVNUVaM05OVkdNMVQwUlJORTlVUlRWT2Fsa3hUbXBKTUU5RGQybFdWMlEwVkVkYWQyVnFVbWhOTTBZMVpHcFNjMk42UWpWaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1RWcHVRalpPUjBWNlkxaHNNazVIZUhwTlNHeHZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZWsxVVVUUk5la1YzVFVSSk5VNXFSWE5OVkdNMVQwUk5lRTVFWjNwTlZFRjNUV3ByTWsxVGQybFdWMlEwWWpKYVRWSlhjRXRhUkdoc1YxZHdjRTVGZUROalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2RscHJlRVpoYTNCclQwZFdXbUZ0YXpCVVNHUjNUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -211997,19 +212064,19 @@
           "2026-12-29": {
             "conversation.model_banter_keep": 74,
             "conversation.model_criticism_keep": 64,
-            "conversation.model_no_reply_needed": 81,
+            "conversation.model_no_reply_needed": 85,
             "nested.model_banter_keep": 14,
             "conversation.model_reply": 16,
             "conversation.draft_anchor_mismatch": 11,
             "conversation.insufficient_reply_quality": 14,
-            "nested.model_criticism_keep": 11,
+            "nested.model_criticism_keep": 12,
             "conversation.draft_risk": 1,
             "nested.model_delete": 11,
             "nested.moderation_unconfirmed": 5,
             "nested.review_unconfirmed": 5,
-            "conversation.model_delete": 16,
-            "conversation.moderation_unconfirmed": 10,
-            "conversation.review_unconfirmed": 10,
+            "conversation.model_delete": 17,
+            "conversation.moderation_unconfirmed": 11,
+            "conversation.review_unconfirmed": 11,
             "conversation.model_uncertain_keep": 10,
             "other.removed": 12,
             "nested.model_no_reply_needed": 13,
@@ -266142,16 +266209,19 @@
         "generation": 1,
         "sha256": "395e6a05f3e5b4a7f316ece7fafa5249a65438cb006fd07119df024c4e190956",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nموضوع ویدیو: سهراب بختیاری‌زاده، استقلال و خیبر خرم‌آباد\nhttps://www.instagram.com/p/DhiXaq9N8PQ/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798557025.0\nشورت | 32 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nموضوع ویدیو: سهراب بختیاری‌زاده، استقلال و خیبر خرم‌آباد\nhttps://www.instagram.com/p/DhiXaq9N8PQ/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798557025.0\nشورت | 32 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4605
       }
     },
     "updated_at": 1798559126.0015583,
     "keyboard_codes": [
-      "59C60C28D172"
+      "CD39C6C2500D",
+      "09BF071B718B",
+      "9593073374A8"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 3,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
