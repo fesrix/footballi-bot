@@ -243491,7 +243491,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607071,
+    "offset": 141607072,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -262720,23 +262720,29 @@
         "video_id": "HKQ5oFuIcqA"
       },
       "footballi:1085484": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "bdd4a6d6ddc8a953bab91288c60960e9",
         "generation": 1,
         "sha256": "3ee582b3fd8a003a1734cbd688ef21e16751f58dfa24c150a62e1f57ae5fa826",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nنگاه طنز به اتفاقات لیگ برتر ایران (8 دی)\nhttps://footballi.net/video/1085484/نگاه-طنز-به-اتفاقات-لیگ-برتر-ایران-8-دی\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798534832.0\nویدیوی اصلی | 156 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4519
+        "message_id": 4519,
+        "decided_at": "2026-12-29T09:30:54.947918+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798534630.8635545,
+    "updated_at": 1798536654.9479465,
     "keyboard_codes": [
       "BDD4A6D6DDC8"
     ],
-    "receipts": {},
+    "receipts": {
+      "4521": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
