@@ -2077,7 +2077,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 880,
+      "attempt_count": 881,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2148,7 +2148,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 755,
+      "attempt_count": 756,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2203,7 +2203,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 504,
+      "attempt_count": 505,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6309,7 +6309,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085511,
+  "max_seen_video_id": 1085515,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -143313,21 +143313,21 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-29T14:51:23.011885+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-29T11:31:17.210286+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
     },
     "live_scores": {
-      "status": "stale_fallback",
-      "fixtures": 6,
+      "status": "ok",
+      "fixtures": 7,
       "match_day_candidates": 0,
       "priority_approved": 0
     },
@@ -143336,31 +143336,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "14:51"
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 413,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 751,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 20,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 4
+      ]
     }
   },
   "last_short_upload_timestamp": 1798543273.958994,
@@ -210730,6 +210706,8 @@
   },
   "last_successful_run_slot": 999190,
   "footballi_recent_publications": {
+    "1085515": 1798543876.1934824,
+    "1085514": 1798543876.1934824,
     "1085511": 1798541955.2790678,
     "1085506": 1798541955.2790678,
     "1085505": 1798541955.2790678,
@@ -210827,9 +210805,7 @@
     "1085339": 1798470084.9907405,
     "1085337": 1798470084.9907405,
     "1085336": 1798468279.1273646,
-    "1085334": 1798467536.6485856,
-    "1085330": 1798467536.6485856,
-    "1085329": 1798466529.932687
+    "1085334": 1798467536.6485856
   },
   "live_fixtures": {
     "fixtures": [
@@ -210841,7 +210817,7 @@
         "kickoff_at": "2026-12-29T15:30:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
         "parser_version": 1
       },
       {
@@ -210852,29 +210828,29 @@
         "kickoff_at": "2026-12-29T16:15:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "fcd75bd2c1ba7ba8",
+        "fixture_id": "ffc91af2d9913bad",
         "home_team": "بعثت کرمانشاه",
         "away_team": "داماشیان گیلان",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T14:48:10.793347+03:30",
+        "kickoff_at": "2026-12-29T15:00:55.719531+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
         "parser_version": 1
       },
       {
-        "fixture_id": "801ca8d8513ced89",
+        "fixture_id": "7cd22b7f02639cee",
         "home_team": "نیروی زمینی",
         "away_team": "استقلال جوان سنقر",
         "competition": "جام حذفی ایران",
-        "kickoff_at": "2026-12-29T14:48:10.793347+03:30",
+        "kickoff_at": "2026-12-29T15:00:55.719531+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
         "parser_version": 1
       },
       {
@@ -210885,7 +210861,18 @@
         "kickoff_at": "2026-12-29T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
+        "parser_version": 1
+      },
+      {
+        "fixture_id": "8b2c6a62e25ffd12",
+        "home_team": "پالایش نفت بندرعباس",
+        "away_team": "پیشتازان صنعت بابل‬‎",
+        "competition": "جام حذفی ایران",
+        "kickoff_at": "2026-12-29T15:30:00+03:30",
+        "status": "scheduled",
+        "source_url": "https://footballi.net/live-scores",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
         "parser_version": 1
       },
       {
@@ -210896,16 +210883,72 @@
         "kickoff_at": "2026-12-29T15:00:00+03:30",
         "status": "scheduled",
         "source_url": "https://footballi.net/live-scores",
-        "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+        "fetched_at": "2026-12-29T15:00:55.719531+03:30",
         "parser_version": 1
       }
     ],
-    "fetched_at": "2026-12-29T14:48:10.793347+03:30",
+    "fetched_at": "2026-12-29T15:00:55.719531+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085515,
+      "published_at": 1798543727.0,
+      "discovered_at": 1798543876.960972,
+      "url": "https://footballi.net/video/1085515/%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "title": "گرم کردن بازیکنان خیبر و استقلال قبل از آغاز بازی",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,استقلال,خیبر خرم آباد,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-9ba707b3-5caf-4852-8812-91014fd28411.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Hus69DKYNTXBDm4Ye1mBgDo9vOH71No0MPpMqp6F.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085515/%DA%AF%D8%B1%D9%85-%DA%A9%D8%B1%D8%AF%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%AE%DB%8C%D8%A8%D8%B1-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A8%D8%A7%D8%B2%DB%8C",
+      "source_published_at": 1798543727.0,
+      "source_first_seen_at": 1798543876.1934824,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798543876.9611468,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085514,
+      "published_at": 1798543673.0,
+      "discovered_at": 1798543877.2101035,
+      "url": "https://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87",
+      "title": "ورود تیم های تراکتور و مس شهربابک به ورزشگاه",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,تراکتور,حواشی,مس شهربابک,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/29/tus-a1ab0ac4-3181-406a-ae29-4def6dd94be3.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ML3yc80w37eml9pnknSEYw7ho03rQx1bm4wpDAfD.jpg",
+      "site_views": 33,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87",
+      "source_published_at": 1798543673.0,
+      "source_first_seen_at": 1798543876.1934824,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798543877.2102606,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085511,
       "published_at": 1798541709.0,
@@ -263980,6 +264023,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=fSUq7XtqlXI",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "fSUq7XtqlXI"
+      },
+      "footballi:1085514": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "2b6d98cfe7a002666609139bc20470b7",
+        "generation": 1,
+        "sha256": "9a0a603107363fe1099713a4eaaa4e9a1c39913fd24bdd893b30c911fb16fe53",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nورود تیم های تراکتور و مس شهربابک به ورزشگاه\nhttps://footballi.net/video/1085514/%D9%88%D8%B1%D9%88%D8%AF-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D9%88-%D9%85%D8%B3-%D8%B4%D9%87%D8%B1%D8%A8%D8%A7%D8%A8%DA%A9-%D8%A8%D9%87-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798543673.0\nویدیوی اصلی | 145 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798543227.0982144,
