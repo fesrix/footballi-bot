@@ -2151,7 +2151,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 981,
+      "attempt_count": 982,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2222,7 +2222,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 856,
+      "attempt_count": 857,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2277,7 +2277,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 605,
+      "attempt_count": 606,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3469,8 +3469,8 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-df1a7b35-9b05-44d8-a1db-dceb0f75dcf8.mp4"
   ],
   "daily_uploads": {
-    "date": "2026-12-30",
-    "count": 11
+    "date": "2026-12-31",
+    "count": 0
   },
   "last_upload_timestamp": 1798657426.662363,
   "last_apify_check": 1798658245.6590507,
@@ -6562,7 +6562,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085809,
+  "max_seen_video_id": 1085813,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148573,8 +148573,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T23:31:36.265713+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-31T00:01:53.055092+03:30",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -148604,14 +148604,14 @@
       "waiting_by_reason": {
         "telegram_rejected": 441,
         "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 794,
+        "quality_or_format_rejected": 795,
         "missing_audio": 7
       }
     },
     "queue_size": 3,
     "daily_uploads": {
-      "main": 2,
-      "short": 9,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -221679,20 +221679,53 @@
         "has_replied": false,
         "policy_version": 2,
         "review_flag": "review_unconfirmed"
+      },
+      "UgyN8o9eRPDm4PISH1J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "5b6c86786cbe8b35c5244e03d48339c53b1c1a6b2255a2ea7a7dcfbed3fc2d82",
+        "reviewed_at": 1798662728,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw12mVpMIcbFTNVV_94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c14f97155230f4f5060f42505721991b2bc196593552e375a1c69ab350a14d30",
+        "reviewed_at": 1798662729,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxQLW47xAouGSOPZfx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "842ac969ce673008ad11cae5d99df3476fb053681a734d28777904b587ac6b97",
+        "reviewed_at": 1798662729,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "Ugx-GSFQ6MH-slSISR14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4b74f422a2bbe7cdc812f0fdcc8bfa52622d44094754f43df6932550d97ba876",
+        "reviewed_at": 1798662729,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 308,
+      "read": 316,
       "write": 750,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 10,
-      "reviewed": 10,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 10,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -221704,14 +221737,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 308,
+      "read_units": 316,
       "write_units": 750,
       "moderation_write_units": 550
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTlU1NlVYbE9hbXQ2VFVSUmVVNUVXWE5OVkdNMVRucHJNMDVFU1RKUFZFMTNUa1JKTUU1cGQybFdWMlEwWTFSR1ZGUnJlSHBaZWtaVFZURktRbGR1Um5CbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb2VFMVdUazlVU0U1cVRWWktWRlZyUm1GalYydzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVdUTlBSRmsxVFZSRk1rMTZXWE5OVkdNMVRucGpORTVxWXpST2FtdDRUVlJaZWs1cGQybFdWMlExVGtWak1Wa3hXVE5pYXpsWlpHMDFWVk5yUlRGaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOck1GSjZWbXBXYW1SMVZERm9NbUpzVWt0UlZGWnZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -222007,10 +222040,10 @@
           "2026-12-30": {
             "conversation.model_banter_keep": 149,
             "conversation.model_no_reply_needed": 92,
-            "conversation.model_criticism_keep": 71,
-            "conversation.model_delete": 26,
-            "conversation.moderation_unconfirmed": 13,
-            "conversation.review_unconfirmed": 13,
+            "conversation.model_criticism_keep": 74,
+            "conversation.model_delete": 27,
+            "conversation.moderation_unconfirmed": 14,
+            "conversation.review_unconfirmed": 14,
             "conversation.model_reply": 16,
             "conversation.draft_anchor_mismatch": 8,
             "conversation.insufficient_reply_quality": 12,
@@ -222043,8 +222076,12 @@
       }
     }
   },
-  "last_successful_run_slot": 999256,
+  "last_successful_run_slot": 999257,
   "footballi_recent_publications": {
+    "1085813": 1798662698.1441398,
+    "1085812": 1798662698.1441398,
+    "1085811": 1798662698.1441398,
+    "1085810": 1798662698.1441398,
     "1085809": 1798660884.0500324,
     "1085808": 1798660884.0500324,
     "1085807": 1798660884.0500324,
@@ -222140,20 +222177,45 @@
     "1085589": 1798562013.474229,
     "1085588": 1798562013.474229,
     "1085582": 1798560968.1811986,
-    "1085581": 1798560968.1811986,
-    "1085579": 1798560968.1811986,
-    "1085576": 1798560968.1811986,
-    "1085574": 1798560087.2973297,
-    "1085573": 1798560087.2973297
+    "1085581": 1798560968.1811986
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T23:30:58.643875+03:30",
+    "fetched_at": "2026-12-31T00:01:05.350657+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085811,
+      "published_at": 1798661247.0,
+      "discovered_at": 1798662699.6908362,
+      "url": "https://footballi.net/video/1085811/%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA%D9%87-%D8%A8%D8%B1%D9%88%D9%86%D9%88-%D9%81%D8%B1%D9%86%D8%A7%D9%86%D8%AF%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%A7%D9%86%D8%AF%D8%B1%D9%84%D9%86%D8%AF",
+      "title": "پنالتی از دست رفته برونو فرناندز برای یونایتد مقابل ساندرلند",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | منچستریونایتد,لیگ برتر انگلیس,ساندرلند,پنالتی,برونو فرناندز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-e5db49b8-8912-4b36-bae9-e6828f39fe39.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/k5BZUunfwJbOAifsVbM3oqC151tkiVt149oILaTo.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085811/%D9%BE%D9%86%D8%A7%D9%84%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA-%D8%B1%D9%81%D8%AA%D9%87-%D8%A8%D8%B1%D9%88%D9%86%D9%88-%D9%81%D8%B1%D9%86%D8%A7%D9%86%D8%AF%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%8C%D9%88%D9%86%D8%A7%DB%8C%D8%AA%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%A7%D9%86%D8%AF%D8%B1%D9%84%D9%86%D8%AF",
+      "source_published_at": 1798661247.0,
+      "source_first_seen_at": 1798662698.1441398,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798662699.6909366,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085803,
       "published_at": 1798658092.0,
@@ -280791,7 +280853,10 @@
     "footballi:1085806": "excluded_content",
     "footballi:1085809": "excluded_content",
     "footballi:1085808": "excluded_content",
-    "footballi:1085807": "excluded_content"
+    "footballi:1085807": "excluded_content",
+    "footballi:1085813": "excluded_content",
+    "footballi:1085812": "excluded_content",
+    "footballi:1085810": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
