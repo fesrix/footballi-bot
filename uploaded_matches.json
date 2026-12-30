@@ -148220,7 +148220,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T13:01:37.708624+00:00",
+    "finished_at": "2026-12-30T16:32:31.282078+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148250,6 +148250,24 @@
     },
     "publication_routes": {
       "telegram_review": 2
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 433,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 785,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 1,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798635723.227659,
@@ -219941,22 +219959,102 @@
         "reviewed_at": 1798633974,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugxu2SAUUCCu-hu-1UJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9cdc394a41570e0ed6d377898d800163743658da5fca195adfd32957c39ef51a",
+        "reviewed_at": 1798635766,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxpvHeKgLSroJ1AJMt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "13911c8aff2f5b4767f8b392043c40716eb3cedb4741a0748f348070fc1fecd3",
+        "reviewed_at": 1798635767,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy70Ox88UiHMZ6VkXB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "47ca6acb74f464b1d0667525ac27e04b0ed089a98fea2de9143680e34e1011a6",
+        "reviewed_at": 1798635767,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxzUhkoikCYe1MIw3t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "1e3a0b12773e6af78f58ab41ceb0eaec0d85b4f0eb0a20bf1ffba02376db04b5",
+        "reviewed_at": 1798635767,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy75qXWisC5iMuDlAB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3b27127b19be1726d0267ae8a637dd0ec7d8b4252f53e3c8eca50443ec3fc4c2",
+        "reviewed_at": 1798635768,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy0d9JhfbYIHmphejd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2ac31b4061e91847dca353b02902f3307b1a3109b06f3cddde0369fed70fd47b",
+        "reviewed_at": 1798635768,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxRnB9RQHzbc-7jc9F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4c0bc5abb5b48434ae42dd7af5c4864181e1b7e0c4fd07df7d0b26967013e56f",
+        "reviewed_at": 1798635768,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxiaeunxWGDueRMiSt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4bf0c2bed77f9eadda5f0cfe07418101afb8bae8e39b665cfde8e0630658b296",
+        "reviewed_at": 1798635769,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz9h7OQUQJxdgN3syJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b9b9695cc4a289da866c6c094cc05bbb2907f3a2adc480a8a37ebba20bbb0d95",
+        "reviewed_at": 1798635774,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzwUy0f5sHLjkNuzY94AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "8bd40194692c4d27d812e847d51413b47818bb46291e44be9a789c128fe58a46",
+        "reviewed_at": 1798635775,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 144,
-      "write": 400,
-      "moderation_write": 250
+      "read": 155,
+      "write": 450,
+      "moderation_write": 300
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 10,
+      "reviewed": 10,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 9,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -219966,14 +220064,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 144,
-      "write_units": 400,
-      "moderation_write_units": 250
+      "read_units": 155,
+      "write_units": 450,
+      "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWs5RVozaE5hbFYzVGxSck0wNVVXWE5OVkdNMVRtcFpORTlFUlhsT1ZFRXhUMVJqTVU1cGQybFdWMlExVFZaRmRHUkliRFJSTTBwNlZqRkdORlpGU2tkbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVGVlRNVEJsV0doRVkyNU9XRlZZYUZWUmExbzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUU1Nll6Qk5lazEzVDBSVmVVNUVZM05OVkdNMVRtcFJNMDU2VVhwTmVrRTBUbFJKTUU1NWQybFdWMlEyVmxoQ1QxWlhNVzVUUmpsdFRucGtNMUZWV210VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZtTkZOVlppVjJSSldESlpNMDR6WkVKU2JWSlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -220267,17 +220365,17 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 107,
-            "conversation.model_no_reply_needed": 59,
-            "conversation.model_criticism_keep": 41,
-            "conversation.model_delete": 13,
+            "conversation.model_banter_keep": 112,
+            "conversation.model_no_reply_needed": 62,
+            "conversation.model_criticism_keep": 42,
+            "conversation.model_delete": 14,
             "conversation.moderation_unconfirmed": 5,
             "conversation.review_unconfirmed": 5,
             "conversation.model_reply": 15,
             "conversation.draft_anchor_mismatch": 8,
             "conversation.insufficient_reply_quality": 12,
             "nested.model_banter_keep": 13,
-            "other.removed": 10,
+            "other.removed": 11,
             "tactics.model_banter_keep": 1,
             "nested.model_no_reply_needed": 7,
             "nested.model_criticism_keep": 7,
@@ -220298,7 +220396,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999241,
+  "last_successful_run_slot": 999242,
   "footballi_recent_publications": {
     "1085745": 1798635694.7638764,
     "1085737": 1798635694.7638764,
@@ -276058,13 +276156,14 @@
         "generation": 1,
         "sha256": "b84ffcb2bf91810a6ef954a9b389608c3f7db01d898b364dad5ccc11078e8da9",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nوقتی تصمیم عرب براقی منجر به اخراج ساپینتو شد\nhttps://footballi.net/video/1085735/%D9%88%D9%82%D8%AA%DB%8C-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B3%D8%A7%D9%BE%DB%8C%D9%86%D8%AA%D9%88-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798634077.0\nشورت | 60 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nوقتی تصمیم عرب براقی منجر به اخراج ساپینتو شد\nhttps://footballi.net/video/1085735/%D9%88%D9%82%D8%AA%DB%8C-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D8%A7%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B3%D8%A7%D9%BE%DB%8C%D9%86%D8%AA%D9%88-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798634077.0\nشورت | 60 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4785
       }
     },
     "updated_at": 1798635658.30269,
     "keyboard_codes": [
-      "1CA9F808FB27",
-      "25E32CC46F9A"
+      "5BC08121A022",
+      "75B343A92EB0"
     ],
     "receipts": {},
     "link_requests": {},
