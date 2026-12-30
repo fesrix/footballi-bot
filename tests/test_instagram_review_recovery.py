@@ -321,6 +321,11 @@ class ContextualPolicyTests(unittest.TestCase):
                 item = self.candidate(raw)
                 self.assertEqual(policy.admission(item, {})[1], "editorial_approval_missing")
                 self.assertFalse(policy.review_prohibited(item))
+        attributed = self.candidate("مربی: گل مردود بود")
+        self.assertEqual(policy._review_rule(attributed), "excluded_content")
+        trace = {}
+        self.assertEqual(policy.review_prohibited(attributed, diagnostic=trace), "")
+        self.assertTrue(trace["private_review"])
         item = self.candidate("جشن سکوها در سنندج")
         item["source_metadata"]["alt"] = "شادی پس از گل در ورزشگاه"
         self.assertEqual(policy.review_prohibited(item, allow_ambiguous=False), "excluded_content")
@@ -340,3 +345,30 @@ class ContextualPolicyTests(unittest.TestCase):
         item = self.candidate("جشن ورزشگاه\nپس از گل همه تشویق کردند")
         item["source_metadata"]["alt"] = "match footage"
         self.assertEqual(policy.review_prohibited(item), "excluded_content")
+
+    def test_existing_editorial_acceptances_survive_in_title_and_body(self):
+        for text in ("کارشناسی داوری بازی امروز؛ آیا صحنه گل آفساید بود؟",
+                     "مربی درباره صحنه گل توضیح داد",
+                     "هواداران درباره زاویه پشت دروازه حرف زدند",
+                     "او تصاویر مسابقه را نقد کرد",
+                     "تصاویر مسابقه را ندیدم",
+                     "روایت خبرنگار از تصاویر درگیری",
+                     "نوستالژی دربی؛ گفت‌وگو درباره روزهای گذشته",
+                     "او گفت: «گل تیمش درست بود»",
+                     "نظر مربی: گل مردود بود",
+                     "کارشناسی داوری؛ آیا صحنه‌ گل خطا بود؟"):
+            for prefix in ("", "مصاحبه بعد بازی\n"):
+                with self.subTest(text=text, prefix=prefix):
+                    item = self.candidate(prefix + text)
+                    self.assertEqual(policy._review_rule(item), "")
+                    self.assertEqual(policy.review_prohibited(item), "")
+                    self.assertEqual(policy.admission(item, {})[1], "editorial_approval_missing")
+
+    def test_standalone_footage_cannot_hide_behind_an_interview(self):
+        for text in ("مصاحبه + هایلایت بازی", "مصاحبه حاوی تصاویر مسابقه",
+                     "گزارش هواداران\nتصاویر مسابقه و مصاحبه",
+                     "مربی گفت گل سالم بود؛ بازپخش گل تیم مهمان",
+                     "گفت‌وگو با مربی\nگل اول تیم مهمان و مصاحبه با بازیکنان",
+                     "گل مهاجم به تیم مهمان از زاویه پشت دروازه"):
+            with self.subTest(text=text):
+                self.assertEqual(policy.review_prohibited(self.candidate(text)), "excluded_content")

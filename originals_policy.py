@@ -245,7 +245,23 @@ _REEL_CLIP = re.compile(
 )
 
 
-def _reel_footage_signal(candidate, extra):
+_DISCLOSED_CLIP = re.compile(
+    r"(?:همراه با|به همراه|حاوی|شامل|میکس|[|+＋])\s*(?:پخش |بازپخش )?"
+    r"(?:گل|مهار|سیو|هایلایت|خلاصه بازی|تصاویر مسابقه|تصاویر بازی|صحنه های بازی)\b"
+)
+_CLIP_HEADING = re.compile(
+    r"^(?:پخش (?:زنده|مستقیم) (?:بازی|مسابقه|دیدار)|"
+    r"تصاویر (?:مسابقه|بازی) (?:و مصاحبه|و گفت و گو|از زاویه)|بازپخش (?:گل|بازی)|خلاصه (?:بازی|مسابقه|دیدار)|"
+    r"هایلایت بازی|گل (?:اول|دوم|سوم|چهارم|پنجم)|گل (?!(?:خوردیم|زدیم|زدم|خوردند|زدند|را|که)\b)(?:[آ-ی]+ ){1,5}(?:به|مقابل|برابر) \S+)\b"
+)
+_REPORTED_SPEECH = re.compile(
+    r"\b(?:چرا|آیا|چطور|چگونه|مصاحبه با|تحلیل|کارشناسی|نشست خبری|نظر|واکنش|"
+    r"صحبت های|درباره|گفت|می گوید|توضیح داد|اعلام کرد|معتقد است|نقد کرد|"
+    r"گفتیم|زدیم|زدم|خوردیم|می زدیم|می زدم|می خوردیم|می خواستیم|معتقدیم|شدیم|کردیم|بودم|بودیم)\b"
+)
+
+
+def _reel_footage_signal(candidate, extra, *, reconsidering):
     from scrapers import normalize_persian
 
     metadata = candidate.get("source_metadata") or {}
@@ -256,23 +272,32 @@ def _reel_footage_signal(candidate, extra):
         for line in re.sub(r"#[^\s#]+", "", value).splitlines():
             text = re.sub(r"[-_/]", " ", normalize_persian(unquote(line)).casefold())
             text = re.sub(r"^[^\w]+", "", text)
-            if _REEL_FOOTAGE.search(text):
+            if _DISCLOSED_CLIP.search(text):
                 return True
-            if re.search(r"(?:به همراه|همراه با|حاوی|شامل|ویدیو|تصاویر|بازپخش|میکس|[|+])\s*"
-                         r"(?:گل|مهار|سیو|هایلایت|صحنه های بازی)\b", text):
-                return True
-            # Interpret speech within one clause only. A nearby question or
-            # interview label must never override a separate clip heading.
-            for clause in re.split(r"[؛.!؟?|+]", text):
-                clause = re.sub(r"^[^\w]+", "", clause)
-                if not _REEL_CLIP.search(clause):
+            # A poll or an interview in a different clause cannot clear a clip.
+            for part in re.findall(r"[^؛.!؟?|+＋]+[؟?]?", text):
+                clause = re.sub(r"^[^\w]+", "", part).strip()
+                if not clause:
                     continue
-                if re.search(r"\b(?:گفتیم|زدیم|زدم|خوردیم|می زدیم|می زدم|"
-                             r"می خوردیم|می خواستیم|معتقدیم|شدیم|کردیم|بودم|بودیم)\b", clause):
+                if _CLIP_HEADING.match(clause):
+                    if re.search(r"\b(?:و مصاحبه|و گفت و گو|از زاویه پشت دروازه)\b", clause):
+                        return True
+                    # A heading needs to stand alone, not be the subject of
+                    # a question or an attributed statement.
+                    if not (clause.endswith(("؟", "?")) or re.search(
+                            r"\b(?:بود|نبود|است|نیست|شد|نشد|دیدم|ندیدم|گفت|کرد|کردند|زدیم|خوردیم)\s*»?$",
+                            clause)):
+                        return True
+                # Broad vocabulary is only a safeguard against relaxing a
+                # previous rejection. Never promote it into a new exclusion.
+                if not reconsidering:
                     continue
-                if re.match(r"(?:چرا|آیا|چطور|چگونه|مصاحبه|تحلیل|کارشناسی|نشست خبری|نظر|واکنش|صحبت های)\b", clause):
+                if _REEL_FOOTAGE.search(clause) or re.search(r"^(?:تصاویر|ویدیو|فیلم|بازپخش) (?:سیو|مهار|هایلایت)\b", clause):
+                    return True
+                if re.fullmatch(r"[آ-ی ]{2,50}:\s*گل .+ (?:بود|نبود|است|نیست|شد|نشد)", clause):
                     continue
-                return True
+                if _REEL_CLIP.search(clause) and not _REPORTED_SPEECH.search(clause):
+                    return True
     return False
 
 
@@ -285,7 +310,7 @@ def review_prohibited(candidate, *extra, diagnostic=None, allow_ambiguous=True):
     if reason == "excluded_programme" or not official_reel(candidate):
         return reason
     raw = candidate.get("instagram_raw_caption")
-    if _reel_footage_signal(candidate, extra):
+    if _reel_footage_signal(candidate, extra, reconsidering=bool(reason)):
         if diagnostic is not None and not reason:
             diagnostic["factor"] = "explicit_clip"
         return "excluded_content"
