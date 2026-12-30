@@ -148131,7 +148131,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T12:31:54.989236+00:00",
+    "finished_at": "2026-12-30T16:02:22.921482+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148155,6 +148155,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 433,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 785,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 1,
+      "short": 5,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798632795.651934,
@@ -219814,20 +219832,52 @@
         "reviewed_at": 1798632835,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzWPwaVJOzrmcIBA8B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5b0f079a7b45e442c34ac929bb96c5da70f45520717f2729b9b773258ac8dda5",
+        "reviewed_at": 1798633974,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzK85gJAzpyxutdAHR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "0d09cde8880547e55d399efb198a9e9c64df32eb2e677361fcc3c1430fc4d402",
+        "reviewed_at": 1798633974,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwrwhirv6i-SdP1Wzh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "6e668075875b7ba416ce6e33dcfa291fd2b65fd5cd89aa6dcde86c2069c3c986",
+        "reviewed_at": 1798633974,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz4tN64omq2XhfQOGp4AaABAg.Af1tcvYvz3aAf29MRq1k_D": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "6f37a63d3cce8610efd5651dc4634b7b2479ede1a5f37cfa1084d83fd2ac0636",
+        "reviewed_at": 1798633974,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 134,
+      "read": 144,
       "write": 400,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -219839,14 +219889,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 134,
+      "read_units": 144,
       "write_units": 400,
       "moderation_write_units": 250
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkUxRVZUQlBSR013VGtSRk1VMUVWWE5OVkdNMVRtcG5kMDVVVVRST2VsRXdUVlJWZDA1VGQybFdWMlEyWVc1d1JGWlZlSFZXYTFKM1ZXeGtiMWxXUWtoT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2NXVnJUbFpVUnpWWFVraENVMVl5YUdoVlJXTXhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTWs5RVozaE5hbFYzVGxSck0wNVVXWE5OVkdNMVRtcFpORTlFUlhsT1ZFRXhUMVJqTVU1cGQybFdWMlExVFZaRmRHUkliRFJSTTBwNlZqRkdORlpGU2tkbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVGVlRNVEJsV0doRVkyNU9XRlZZYUZWUmExbzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -220140,8 +220190,8 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 106,
-            "conversation.model_no_reply_needed": 57,
+            "conversation.model_banter_keep": 107,
+            "conversation.model_no_reply_needed": 59,
             "conversation.model_criticism_keep": 41,
             "conversation.model_delete": 13,
             "conversation.moderation_unconfirmed": 5,
@@ -220164,13 +220214,14 @@
             "conversation.sent": 3,
             "conversation.draft_fact": 1,
             "conversation.draft_risk": 1,
-            "conversation.draft_new_club": 1
+            "conversation.draft_new_club": 1,
+            "nested.model_uncertain_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999240,
+  "last_successful_run_slot": 999241,
   "footballi_recent_publications": {
     "1085734": 1798633911.7433503,
     "1085732": 1798633911.7433503,
@@ -275890,14 +275941,18 @@
         "generation": 1,
         "sha256": "d8e418c81cd1c2f6943f199e63ef8dadb76a9099db7cbacbf643bc6e1950a641",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nپیام حیدری: خودم را زمین میزدم که وقت تلف کنم\nhttps://footballi.net/video/1085732/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%AE%D9%88%D8%AF%D9%85-%D8%B1%D8%A7-%D8%B2%D9%85%DB%8C%D9%86-%D9%85%DB%8C%D8%B2%D8%AF%D9%85-%DA%A9%D9%87-%D9%88%D9%82%D8%AA-%D8%AA%D9%84%D9%81-%DA%A9%D9%86%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798632902.0\nشورت | 38 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nپیام حیدری: خودم را زمین میزدم که وقت تلف کنم\nhttps://footballi.net/video/1085732/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%AE%D9%88%D8%AF%D9%85-%D8%B1%D8%A7-%D8%B2%D9%85%DB%8C%D9%86-%D9%85%DB%8C%D8%B2%D8%AF%D9%85-%DA%A9%D9%87-%D9%88%D9%82%D8%AA-%D8%AA%D9%84%D9%81-%DA%A9%D9%86%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798632902.0\nشورت | 38 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4778
       }
     },
     "updated_at": 1798632753.3102121,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "1CA9F808FB27",
+      "25E32CC46F9A"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
