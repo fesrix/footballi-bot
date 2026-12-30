@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-29 → 2026-12-27
-- Tracked videos: 830
+- Tracked videos: 838
 - Queue size: 3
-- Uploads today: 8
+- Uploads today: 10
 
 ## This run at a glance
 
@@ -14,25 +14,25 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 4 new website candidates and 0 new Instagram candidates.
+- Found 1 new website candidates and 0 new Instagram candidates.
 - Published 2 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 2 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Sent 1 Telegram review cards.
+- Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 785 videos: The file did not pass the video quality or format checks.
 - Telegram review, 433 videos: Declined during Telegram review.
 
 ### Comments
-- Found 10 new comments; reviewed 10.
-- Sent 0 replies, removed 1 comments, and kept 9 without a reply.
+- Found 9 new comments; reviewed 9.
+- Sent 0 replies, removed 0 comments, and kept 9 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 323 | 3107849 | 1353506.0 | 2678 |
+| SHORTS | 331 | 3107849 | 1353506.0 | 2678 |
 | VIDEO | 465 | 440282 | 776099.0 | 784 |
 | SUMMARY | 19 | 44557 | 159576.0 | 85 |
 | POSHTE_KHAT | 14 | 8594 | 19825.0 | 17 |
@@ -41,23 +41,23 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 1; Shorts: 7; priority uploads: 0.
+- Regular long videos: 1; Shorts: 9; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-27 | Revision: c0c838884a43fbd9
+- Data through: 2026-12-27 | Revision: ff67dca1ba93451f
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 312 mature samples, preferred Tehran times: 11:00, 16:30
-- short: 233 mature samples, preferred Tehran times: 12:00, 19:00
-- Published at 16:32 Tehran | Title style: direct | Queue factor: 1
+- main: 315 mature samples, preferred Tehran times: 11:00, 16:30
+- short: 235 mature samples, preferred Tehran times: 12:00, 19:00
+- Published at 17:01 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-30
-- Public uploads indexed: 780 | Awaiting classification: 10 | Reviewed against archive decisions: 141 | Ambiguous: 140 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-30
+- Public uploads indexed: 788 | Awaiting classification: 17 | Reviewed against archive decisions: 141 | Ambiguous: 140 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 4 (0 archive, 4 new)
 - Additions this week: 1 archive, 15 new
