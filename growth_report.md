@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-28 → 2026-12-26
-- Tracked videos: 829
+- Tracked videos: 830
 - Queue size: 3
 - Uploads today: 1
 
@@ -20,22 +20,22 @@
 - Sent 0 Telegram review cards.
 - Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 780 videos: The file did not pass the video quality or format checks.
+- Telegram review, 782 videos: The file did not pass the video quality or format checks.
 - Telegram review, 420 videos: Declined during Telegram review.
 
 ### Comments
-- Found 10 new comments; reviewed 10.
-- Sent 0 replies, removed 0 comments, and kept 10 without a reply.
+- Found 14 new comments; reviewed 14.
+- Sent 0 replies, removed 1 comments, and kept 13 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 322 | 3022610 | 1320740.0 | 2629 |
-| VIDEO | 465 | 435743 | 771329.0 | 778 |
+| SHORTS | 323 | 3022324 | 1320792.0 | 2632 |
+| VIDEO | 465 | 435666 | 771220.0 | 778 |
 | SUMMARY | 19 | 44542 | 159568.0 | 85 |
-| POSHTE_KHAT | 14 | 8577 | 19787.0 | 17 |
+| POSHTE_KHAT | 14 | 8574 | 19786.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3908 | 10633.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
@@ -48,15 +48,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-26 | Revision: 0f6ac08706fe26a1
+- Data through: 2026-12-26 | Revision: 23e882cc2f49d4ca
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 306 mature samples, preferred Tehran times: 11:00, 16:30
-- short: 224 mature samples, preferred Tehran times: 12:00, 19:00
+- main: 309 mature samples, preferred Tehran times: 11:00, 16:30
+- short: 231 mature samples, preferred Tehran times: 12:00, 19:00
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-30
-- Public uploads indexed: 779 | Awaiting classification: 9 | Reviewed against archive decisions: 141 | Ambiguous: 140 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2026-12-30
+- Public uploads indexed: 780 | Awaiting classification: 10 | Reviewed against archive decisions: 141 | Ambiguous: 140 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 4 (0 archive, 4 new)
 - Additions this week: 1 archive, 15 new
@@ -75,10 +75,10 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLc1DV-r4ubgE) باشگاه استقلال · 91 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 10 related videos
 - باشگاه صنعت نفت · 15 related, 4 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=9lH-FMXNqrg)
+- باشگاه پیکان · 10 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - نشست خبری | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=8izD1LqXkJE), [Video](https://www.youtube.com/watch?v=IIHbfT2-s6c)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
-- باشگاه پیکان · 10 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
 - باشگاه خیبر · 8 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=43cruuQuz5o), [Video](https://www.youtube.com/watch?v=AdexBSNXAFk), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
 - باشگاه فولاد · 8 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=R8GM_ysMCkU)
 - باشگاه استقلال خوزستان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=YHXz4yMbNZ0)
