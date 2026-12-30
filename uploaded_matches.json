@@ -2131,7 +2131,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 958,
+      "attempt_count": 959,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2202,7 +2202,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 833,
+      "attempt_count": 834,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2257,7 +2257,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 582,
+      "attempt_count": 583,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6501,7 +6501,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085685,
+  "max_seen_video_id": 1085703,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -147910,7 +147910,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T13:32:11.501592+03:30",
+    "finished_at": "2026-12-30T10:31:13.940820+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -147934,24 +147934,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 425,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 785,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798577376.055283,
@@ -219520,6 +219502,7 @@
   },
   "last_successful_run_slot": 999236,
   "footballi_recent_publications": {
+    "1085703": 1798626673.2571325,
     "1085685": 1798619474.8813913,
     "1085679": 1798617701.3068726,
     "1085678": 1798615914.5241387,
@@ -219618,17 +219601,43 @@
     "1085485": 1798536680.7326212,
     "1085484": 1798534891.1924443,
     "1085480": 1798533077.2623806,
-    "1085479": 1798531935.169454,
-    "1085478": 1798531285.1293228
+    "1085479": 1798531935.169454
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T13:31:07.650116+03:30",
+    "fetched_at": "2026-12-30T14:00:50.665220+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085703,
+      "published_at": 1798625726.0,
+      "discovered_at": 1798626673.9406488,
+      "url": "https://footballi.net/video/1085703/%D9%87%DB%8C%DA%86-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AC%D8%B2-%DB%8C%DA%A9-%D9%86%D9%81%D8%B1%D8%8C-VAR-%D8%B1%D8%A7-%D8%AF%D8%B1%D8%B3%D8%AA-%D9%86%DA%A9%D8%B4%DB%8C%D8%AF",
+      "title": "هیچ‌ داوری جز یک نفر، VAR را درست نکشید!",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | جالب و سرگرمی,شبکه های اجتماعی,کمک داور ویدیویی,VAR,سیستم VAR",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-7eaa9d04-cb20-4787-9a71-264c7b5e90f4.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/1pUdQhO4fXtUYU7t9s8YXcXuG0moNoaclqBkTuz5.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085703/%D9%87%DB%8C%DA%86-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AC%D8%B2-%DB%8C%DA%A9-%D9%86%D9%81%D8%B1%D8%8C-VAR-%D8%B1%D8%A7-%D8%AF%D8%B1%D8%B3%D8%AA-%D9%86%DA%A9%D8%B4%DB%8C%D8%AF",
+      "source_published_at": 1798625726.0,
+      "source_first_seen_at": 1798626673.2571325,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798626673.9407997,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085683,
       "published_at": 1798623904.0,
@@ -274785,6 +274794,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nهمه گلها و پاس گلهای دیومانده برای رئال مادرید\nhttps://footballi.net/video/1085683/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7-%D9%88-%D9%BE%D8%A7%D8%B3-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D9%88%D9%85%D8%A7%D9%86%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798623904.0\nویدیوی اصلی | 224 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4730
+      },
+      "footballi:1085703": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "02cc35d5976a0186482c94cd9133fae1",
+        "generation": 1,
+        "sha256": "fb475a5e1d7dec235f96549f4d7be415b15c7acda1889629c55cf64648c589ef",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nهیچ‌ داوری جز یک نفر، VAR را درست نکشید!\nhttps://footballi.net/video/1085703/%D9%87%DB%8C%DA%86-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C-%D8%AC%D8%B2-%DB%8C%DA%A9-%D9%86%D9%81%D8%B1%D8%8C-VAR-%D8%B1%D8%A7-%D8%AF%D8%B1%D8%B3%D8%AA-%D9%86%DA%A9%D8%B4%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798625726.0\nشورت | 58 ثانیه | 1440×1440\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798622500.8320065,
