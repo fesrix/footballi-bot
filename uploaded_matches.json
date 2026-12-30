@@ -2131,7 +2131,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 948,
+      "attempt_count": 949,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2202,7 +2202,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 823,
+      "attempt_count": 824,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2257,7 +2257,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 572,
+      "attempt_count": 573,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6501,7 +6501,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085666,
+  "max_seen_video_id": 1085669,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -145368,8 +145368,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T09:16:28.008260+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-30T06:01:56.927914+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -145392,24 +145392,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 420,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 782,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798577376.055283,
@@ -216065,6 +216047,8 @@
   },
   "last_successful_run_slot": 999227,
   "footballi_recent_publications": {
+    "1085669": 1798610515.8501499,
+    "1085667": 1798610515.8501499,
     "1085666": 1798609561.0590894,
     "1085664": 1798608684.8087761,
     "1085660": 1798592500.519598,
@@ -216162,18 +216146,43 @@
     "1085474": 1798529479.0452292,
     "1085464": 1798525899.3252974,
     "1085463": 1798524099.125734,
-    "1085462": 1798521514.9944112,
-    "1085455": 1798500669.9892373,
-    "1085453": 1798497449.2279093
+    "1085462": 1798521514.9944112
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T09:15:40.281140+03:30",
+    "fetched_at": "2026-12-30T09:31:19.010393+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085669,
+      "published_at": 1798610434.0,
+      "discovered_at": 1798610516.6762507,
+      "url": "https://footballi.net/video/1085669/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%D9%81%DB%8C%D8%B1%D9%88%D8%B2-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B3%D8%AA",
+      "title": "داداش زاده: فیروز کریمی به دنبال دیده شدن است",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | مهدی تارتار,پرسپولیس,فیروز کریمی,بهزاد داداش‌زاده,سلام تهران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-873f9f7e-4bea-4ae7-8365-ddaab03e8a96.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/mzC0QEiPgoEODvDhf6R7UohBt7oslBlPJGLznJvq.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085669/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%D9%81%DB%8C%D8%B1%D9%88%D8%B2-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798610434.0,
+      "source_first_seen_at": 1798610515.8501499,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798610516.6764162,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085666,
       "published_at": 1798609243.0,
@@ -216199,7 +216208,7 @@
       "discovery_timestamp": 1798609561.4236598,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085664,
@@ -271049,17 +271058,23 @@
         "card": "پیشنهاد انتشار\nداداش زاده: کسانی که با تارتار با الفاظ بد صحبت می کردند، الان رویشان می شود صحبت کنند؟\nhttps://footballi.net/video/1085666/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%DA%A9%D9%87-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D8%A7%D8%B8-%D8%A8%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF%D8%8C-%D8%A7%D9%84%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%D8%B4%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%DA%A9%D9%86%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798609243.0\nویدیوی اصلی | 190 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4709,
         "decided_at": "2026-12-30T06:01:13.189386+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1085669": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "8fbd5e36aae0b07842c412a98272acca",
+        "generation": 1,
+        "sha256": "f58f4d61c461d5ad519f4e2dd1df1dc4695efbaeaffa315df665833965f4fd75",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nداداش زاده: فیروز کریمی به دنبال دیده شدن است\nhttps://footballi.net/video/1085669/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%D9%81%DB%8C%D8%B1%D9%88%D8%B2-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798610434.0\nویدیوی اصلی | 128 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798610473.1894205,
     "keyboard_codes": [
       "B2491764CCCC"
     ],
-    "receipts": {
-      "4711": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -273417,7 +273432,8 @@
     "footballi:1085656": "excluded_content",
     "footballi:1085658": "excluded_content",
     "footballi:1085659": "excluded_content",
-    "footballi:1085487": "excluded_content"
+    "footballi:1085487": "excluded_content",
+    "footballi:1085667": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
