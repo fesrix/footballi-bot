@@ -2149,7 +2149,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 977,
+      "attempt_count": 978,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2220,7 +2220,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 852,
+      "attempt_count": 853,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2275,7 +2275,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 601,
+      "attempt_count": 602,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6556,7 +6556,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085791,
+  "max_seen_video_id": 1085801,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148528,8 +148528,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T22:01:54.468518+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-30T19:01:37.558543+00:00",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -148552,24 +148552,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 441,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 790,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 1,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -221786,6 +221768,11 @@
   },
   "last_successful_run_slot": 999253,
   "footballi_recent_publications": {
+    "1085801": 1798657295.5553427,
+    "1085800": 1798657295.5553427,
+    "1085799": 1798657295.5553427,
+    "1085797": 1798657295.5553427,
+    "1085796": 1798657295.5553427,
     "1085791": 1798653715.0872586,
     "1085789": 1798653715.0872586,
     "1085787": 1798653715.0872586,
@@ -221880,21 +221867,151 @@
     "1085569": 1798559806.80469,
     "1085568": 1798559806.80469,
     "1085567": 1798559806.80469,
-    "1085566": 1798559177.0111656,
-    "1085564": 1798559177.0111656,
-    "1085557": 1798558299.6096516,
-    "1085554": 1798556486.8115714,
-    "1085553": 1798556146.794632,
-    "1085552": 1798555823.7315464
+    "1085566": 1798559177.0111656
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T22:01:07.869596+03:30",
+    "fetched_at": "2026-12-30T22:31:03.617482+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085801,
+      "published_at": 1798657285.0,
+      "discovered_at": 1798657296.4548774,
+      "url": "https://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی",
+      "title": "صحبت های شهرزاد مظفر درباره ناکامی در جام جهانی",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | فوتسال بانوان,شهرزاد مظفر,مصاحبه,تیم ملی فوتسال بانوان,ورزش زنان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-df1a7b35-9b05-44d8-a1db-dceb0f75dcf8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3hJrvYFiMXdFT1eOZO81bsKo6eS4EpqMBfj23Vsv.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی",
+      "source_published_at": 1798657285.0,
+      "source_first_seen_at": 1798657295.5553427,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798657296.4550626,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085800,
+      "published_at": 1798656708.0,
+      "discovered_at": 1798657296.7328508,
+      "url": "https://footballi.net/video/1085800/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A8%D8%A7%D9%82%D8%B1-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A8%DB%8C%D9%86-%D8%AF%D9%87-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%AC%D9%87%D8%A7%D9%86",
+      "title": "واکنش باقر محمدی به حضور در بین ده دروازه بان برتر فوتسال جهان",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | لیگ برتر فوتسال,فوتسال,تیم ملی فوتسال,مصاحبه,باقر محمدی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-621eeabb-d92b-4964-a35d-d1de3c0f8326.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/yNslUUkts89EXjKvL9UXfBKnsn832nBJR7Nz5paA.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085800/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A8%D8%A7%D9%82%D8%B1-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A8%DB%8C%D9%86-%D8%AF%D9%87-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%AC%D9%87%D8%A7%D9%86",
+      "source_published_at": 1798656708.0,
+      "source_first_seen_at": 1798657295.5553427,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798657296.7330143,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085799,
+      "published_at": 1798656518.0,
+      "discovered_at": 1798657297.0180068,
+      "url": "https://footballi.net/video/1085799/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%81%D8%B1%D8%B2%D8%A7%D9%86%D9%87-%D8%AA%D9%88%D8%B3%D9%84%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D9%84%D9%82%D8%A8-%D8%B9%D9%82%D8%A7%D8%A8-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%88-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84",
+      "title": "روایت فرزانه توسلی از دریافت لقب عقاب آسیا و درخشش مقابل برزیل",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | فوتسال,تیم ملی فوتسال,فوتسال بانوان,مصاحبه,فرزانه توسلی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-5f4e90fb-d5b6-4a8d-a9bd-b6c5d3490036.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/tWBUWtro1n9KxqBbTGsUt5SA6g8b35WfYjdX8FZd.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085799/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%81%D8%B1%D8%B2%D8%A7%D9%86%D9%87-%D8%AA%D9%88%D8%B3%D9%84%DB%8C-%D8%A7%D8%B2-%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA-%D9%84%D9%82%D8%A8-%D8%B9%D9%82%D8%A7%D8%A8-%D8%A2%D8%B3%DB%8C%D8%A7-%D9%88-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84",
+      "source_published_at": 1798656518.0,
+      "source_first_seen_at": 1798657295.5553427,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798657297.0181603,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085797,
+      "published_at": 1798656411.0,
+      "discovered_at": 1798657297.2863276,
+      "url": "https://footballi.net/video/1085797/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A7%D8%AD%D9%85%D8%AF%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C-%D8%A8%D9%87-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%DB%8C%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%AF%D9%86%DB%8C%D8%A7",
+      "title": "واکنش احمدعباسی به قرار گرفتن در بین برترین‌های فوتسال دنیا",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | لیگ برتر فوتسال,فوتسال,تیم ملی فوتسال,مصاحبه,سعید احمدعباسی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-4f0f1025-7683-4a0c-aa3d-5ea945b3ddd1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/aAx6ch5KPgNJvwBbaFxQtcThY1aeIH8Cs6ZxHCgr.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085797/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A7%D8%AD%D9%85%D8%AF%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C-%D8%A8%D9%87-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%DB%8C%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%AF%D9%86%DB%8C%D8%A7",
+      "source_published_at": 1798656411.0,
+      "source_first_seen_at": 1798657295.5553427,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798657297.286472,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085796,
+      "published_at": 1798656364.0,
+      "discovered_at": 1798657297.55836,
+      "url": "https://footballi.net/video/1085796/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A7%D8%AD%D9%85%D8%AF%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C-%D8%A8%D9%87-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%DB%8C%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%AF%D9%86%DB%8C%D8%A7",
+      "title": "واکنش احمدعباسی به قرار گرفتن در بین برترین‌های فوتسال دنیا",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | لیگ برتر فوتسال,فوتسال,تیم ملی فوتسال,مصاحبه,سعید احمدعباسی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-4f0f1025-7683-4a0c-aa3d-5ea945b3ddd1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/aAx6ch5KPgNJvwBbaFxQtcThY1aeIH8Cs6ZxHCgr.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085796/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%A7%D8%AD%D9%85%D8%AF%D8%B9%D8%A8%D8%A7%D8%B3%DB%8C-%D8%A8%D9%87-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA%D9%86-%D8%AF%D8%B1-%D8%A8%DB%8C%D9%86-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%AF%D9%86%DB%8C%D8%A7",
+      "source_published_at": 1798656364.0,
+      "source_first_seen_at": 1798657295.5553427,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798657297.5585122,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085791,
       "published_at": 1798653432.0,
@@ -277969,6 +278086,15 @@
         "message_id": 4813,
         "decided_at": "2026-12-30T18:30:55.030345+00:00",
         "result": "رد شد."
+      },
+      "footballi:1085801": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "c79b06c820596878ff97ab05e1f11529",
+        "generation": 1,
+        "sha256": "c45d9806f90442674bbdb3372911dca4ae16604621cadfda84b056231a1b864c",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nصحبت های شهرزاد مظفر درباره ناکامی در جام جهانی\nhttps://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798657285.0\nویدیوی اصلی | 131 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798655455.0308647,
