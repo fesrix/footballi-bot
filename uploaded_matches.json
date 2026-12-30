@@ -2141,7 +2141,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 964,
+      "attempt_count": 965,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2212,7 +2212,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 839,
+      "attempt_count": 840,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2267,7 +2267,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 588,
+      "attempt_count": 589,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6531,7 +6531,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085731,
+  "max_seen_video_id": 1085734,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148131,14 +148131,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T15:43:46.097257+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-30T12:31:54.989236+00:00",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -148154,34 +148154,7 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "15:43"
-    },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "end_screen_video_ids": [
-      "otuqv0KAczw"
-    ],
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 433,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 785,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 1,
-      "short": 5,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
+      ]
     }
   },
   "last_short_upload_timestamp": 1798632795.651934,
@@ -220199,6 +220172,8 @@
   },
   "last_successful_run_slot": 999240,
   "footballi_recent_publications": {
+    "1085734": 1798633911.7433503,
+    "1085732": 1798633911.7433503,
     "1085731": 1798632540.6580942,
     "1085730": 1798632540.6580942,
     "1085728": 1798632118.3472898,
@@ -220296,18 +220271,70 @@
     "1085521": 1798547401.6818824,
     "1085520": 1798547401.6818824,
     "1085515": 1798543876.1934824,
-    "1085514": 1798543876.1934824,
-    "1085511": 1798541955.2790678,
-    "1085506": 1798541955.2790678
+    "1085514": 1798543876.1934824
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T15:42:40.582442+03:30",
+    "fetched_at": "2026-12-30T16:01:17.743634+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085734,
+      "published_at": 1798633129.0,
+      "discovered_at": 1798633913.2535803,
+      "url": "https://footballi.net/video/1085734/%D8%A7%D9%85%DB%8C%D8%B1-%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D8%AF%D8%A7%D9%88%D8%B1-%D8%B4%D8%AF",
+      "title": "امیر عرب براقی چگونه داور شد؟",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | فدراسیون فوتبال,داوران,داوران ایرانی,حواشی,امیر عرب براقی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-76d17d53-fe15-4b7c-8e56-4fb7fb48c1da.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/a8tdKc404QyTKXcUkrcKizdLis1t3TJ1LhrfVxo5.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085734/%D8%A7%D9%85%DB%8C%D8%B1-%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D8%AF%D8%A7%D9%88%D8%B1-%D8%B4%D8%AF",
+      "source_published_at": 1798633129.0,
+      "source_first_seen_at": 1798633911.7433503,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798633913.2537432,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085732,
+      "published_at": 1798632902.0,
+      "discovered_at": 1798633913.9967482,
+      "url": "https://footballi.net/video/1085732/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%AE%D9%88%D8%AF%D9%85-%D8%B1%D8%A7-%D8%B2%D9%85%DB%8C%D9%86-%D9%85%DB%8C%D8%B2%D8%AF%D9%85-%DA%A9%D9%87-%D9%88%D9%82%D8%AA-%D8%AA%D9%84%D9%81-%DA%A9%D9%86%D9%85",
+      "title": "پیام حیدری: خودم را زمین میزدم که وقت تلف کنم",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | جام حذفی ایران,داوران,پیام حیدری,داوران ایرانی,خاطره بازی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-13d5274a-0b28-47a1-893a-3aac2787f117.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/mfvBZnz7ufuqT06OywJY5xsvh29GXMPcQRog9nlI.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085732/%D9%BE%DB%8C%D8%A7%D9%85-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%AE%D9%88%D8%AF%D9%85-%D8%B1%D8%A7-%D8%B2%D9%85%DB%8C%D9%86-%D9%85%DB%8C%D8%B2%D8%AF%D9%85-%DA%A9%D9%87-%D9%88%D9%82%D8%AA-%D8%AA%D9%84%D9%81-%DA%A9%D9%86%D9%85",
+      "source_published_at": 1798632902.0,
+      "source_first_seen_at": 1798633911.7433503,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798633913.9969046,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085724,
       "published_at": 1798631249.0,
@@ -275845,6 +275872,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=otuqv0KAczw\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/otuqv0KAczw/monetization",
         "upload_reconciliation": "website_source_tag_v1",
         "video_id": "otuqv0KAczw"
+      },
+      "footballi:1085734": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "25e32cc46f9a4d14f5a9d8a6f5c999b0",
+        "generation": 1,
+        "sha256": "95c7d51c6cd3a527e73d0219f7aeeba2098e391d4e32fc06bf5fed9a81348369",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nامیر عرب براقی چگونه داور شد؟\nhttps://footballi.net/video/1085734/%D8%A7%D9%85%DB%8C%D8%B1-%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D8%AF%D8%A7%D9%88%D8%B1-%D8%B4%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798633129.0\nشورت | 38 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798632753.3102121,
@@ -278210,7 +278246,9 @@
     "footballi:1085667": "excluded_content",
     "footballi:1085681": "excluded_content",
     "footballi:1085704": "excluded_content",
-    "footballi:1085711": "excluded_content"
+    "footballi:1085711": "excluded_content",
+    "footballi:1085720": "excluded_content",
+    "footballi:1085718": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
