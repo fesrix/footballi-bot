@@ -145368,7 +145368,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T09:01:26.725406+00:00",
+    "finished_at": "2026-12-30T12:32:11.279644+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -145392,6 +145392,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 423,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 785,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798577376.055283,
@@ -216230,22 +216248,94 @@
         "reviewed_at": 1798619533,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzbJKTnoF7uC5yz2Hp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "6ff3dc0a2ec7ac622eca36dfd837a7ee1904003ea91567450f204cfd25576032",
+        "reviewed_at": 1798621352,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwOk5MIsT8joCqbUt14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c4164d02e4e032204bd0dfeb51affcc63deaf43ae530abc54942c5daf657b775",
+        "reviewed_at": 1798621352,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyhSxfCMVJXiXc9zLV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c78d4156825da211296f7772d920b8984fee35c9776f400e71359463a4304a05",
+        "reviewed_at": 1798621352,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy7EXsxiVRtGz1yw_14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "8b3487144c3586d8c25016c0f6e7e6248dfdacc7a7718dd37d543799e565a9c3",
+        "reviewed_at": 1798621352,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxgg8PSNY19ctdeimd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "012478a0a057f818ccec1a0ad1662d131760d59cfc7948ff1bdc7613112f99c1",
+        "reviewed_at": 1798621353,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx9_aVJc2ugYVSvKLt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "2ef7f00fc3a6fca1f81b67f1916683594da40cf2268d45a26a25ed6c1bc7c807",
+        "reviewed_at": 1798621353,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwUCuWNkl48WPZ5del4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "17d3bbbd48bac348401c8e35baf89d68690ff4eac84371f8b3fdd7ff6e7833ae",
+        "reviewed_at": 1798621353,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyH35LVH7FfwMECiN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d942fa24feb696564b083b2c696bf7ffa3193cfdcaa7be75caa5070b9a3c02d8",
+        "reviewed_at": 1798621353,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwhOmN27WB0yBudT1J4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "0c0738bd96acfcddb4da0aeed63345a0648a2263f6a77ae89c7ffca107d9d221",
+        "reviewed_at": 1798621355,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 29,
+      "read": 39,
       "write": 150,
       "moderation_write": 100
     },
     "last_run": {
       "discovered": 9,
-      "reviewed": 17,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 14,
-      "replied": 1,
-      "deleted": 2,
+      "reviewed_no_reply": 9,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -216255,14 +216345,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 29,
+      "read_units": 39,
       "write_units": 150,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUUxVWF6Qk9lbU4zVDBSTk1FMVVTWE5OVkdNMVQwUkZlRTlVVVROT2VrRTBUWHBSZUUxcGQybFdWMlEyVGxZNE1WSnJXWHBhVjJSdVZXeHNTMDlFUW5OUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOdk1WaDZWa2RTYWs1c1dqSmtVMWRWYnpSTlIzaERUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1VVdUQlBWRWt4VFhwWmVFNUVWWE5OVkdNMVQwUkJNVTVxVVRWTmFsVjZUbXBGTUU1VGQybFdWMlEwVlRJeGRFNTZaR2hpYW1oaFpERk9OVlJyTkRGbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1ZHSlhNRE5PTWtaMVQwWndNMVV6YkU5VWFsWTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -216556,9 +216646,9 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 64,
-            "conversation.model_no_reply_needed": 41,
-            "conversation.model_criticism_keep": 23,
+            "conversation.model_banter_keep": 70,
+            "conversation.model_no_reply_needed": 42,
+            "conversation.model_criticism_keep": 25,
             "conversation.model_delete": 7,
             "conversation.moderation_unconfirmed": 2,
             "conversation.review_unconfirmed": 2,
@@ -216583,7 +216673,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999233,
+  "last_successful_run_slot": 999234,
   "footballi_recent_publications": {
     "1085685": 1798619474.8813913,
     "1085679": 1798617701.3068726,
@@ -271807,16 +271897,18 @@
         "generation": 1,
         "sha256": "39c90b8da2566e54d4d3dcd30492518a9afea57641de7d8a46bea4242d0835dd",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nهمه گلهای وینیسیوس برای رئال مادرید در سال 2026\nhttps://footballi.net/video/1085680/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%88%DB%8C%D9%86%DB%8C%D8%B3%DB%8C%D9%88%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798620328.0\nویدیوی اصلی | 366 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهمه گلهای وینیسیوس برای رئال مادرید در سال 2026\nhttps://footballi.net/video/1085680/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%88%DB%8C%D9%86%DB%8C%D8%B3%DB%8C%D9%88%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798620328.0\nویدیوی اصلی | 366 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4723
       }
     },
     "updated_at": 1798615875.7840571,
     "keyboard_codes": [
+      "143BBF05E1AA",
       "E95A227EB1A2"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
