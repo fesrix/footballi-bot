@@ -872,3 +872,22 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             self.assertFalse(packaging.reel_section_fallback(intro + "\n" + unsafe))
         self.assertFalse(packaging.reel_section_fallback(
             "نیما نمونه، مالک تیم سبز: " + rule + "؛ اما هنوز تصمیمی گرفته نشده است."))
+
+    def test_multi_speaker_neutral_relation_after_failed_drafts(self):
+        for relation, topic in (("واکنش", "صحبت‌های مربی مهمان درباره اتفاقات پایان مسابقه"),
+                                ("پاسخ", "انتقاد مدیر استخر درباره ساعات تمرین شناگران")):
+            title = f"نیما نمونه در {relation} به {topic}، از برنامه تیم گفت و اعلام کرد در صورت تأیید گزارش اقدام خواهد کرد. مربی دیگر خواستار بررسی موضوع شد."
+            raw = "🎙 " + title + "\n\n💬 به نظر شما حق با کدام تیم است؟\n\n#لیگ"
+            expected = f"{relation} نیما نمونه به {topic}"
+            self.assertEqual(self.proposal_title(title, raw), expected)
+            for held in (True, False):
+                _, _, insert, _, calls, _ = self.run_queue(title, raw, hold=held, arvan=True, reply={}, repeat=2)
+                self.assertEqual(calls, 2)
+                insert.assert_called_once()
+                snippet = insert.call_args.kwargs["body"]["snippet"]
+                self.assertEqual((snippet["title"], snippet["description"]), (expected, raw))
+            for change in (title.replace("گفت", "نگفت"), title.replace(topic, "صحبت‌های او"),
+                           title.replace("نیما", "شاید نیما"), title + " اصلاحیه: گزارش درست نبود."):
+                self.assertFalse(packaging.reel_section_fallback(change))
+            for gate in ({"changed":True},{"tamper":True}):
+                self.run_queue(title,raw,**gate)[2].assert_not_called()
