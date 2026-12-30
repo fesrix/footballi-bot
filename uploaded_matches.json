@@ -2151,7 +2151,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 978,
+      "attempt_count": 979,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2222,7 +2222,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 853,
+      "attempt_count": 854,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2277,7 +2277,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 602,
+      "attempt_count": 603,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3473,7 +3473,7 @@
     "count": 11
   },
   "last_upload_timestamp": 1798657426.662363,
-  "last_apify_check": 1798632501.9349587,
+  "last_apify_check": 1798658245.6590507,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6562,7 +6562,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085801,
+  "max_seen_video_id": 1085803,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148573,13 +148573,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T22:33:02.357689+03:30",
-    "new_web_candidates": 5,
-    "new_instagram_candidates": 0,
+    "finished_at": "2026-12-30T19:18:09.396983+00:00",
+    "new_web_candidates": 1,
+    "new_instagram_candidates": 2,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -148596,35 +148596,8 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1.0,
-      "published_tehran": "22:33"
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 441,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 794,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 1,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
-    },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "4G1sW9Ohd2A"
-    ]
+      ]
+    }
   },
   "last_short_upload_timestamp": 1798637513.588307,
   "learning": {
@@ -221913,6 +221886,7 @@
   },
   "last_successful_run_slot": 999254,
   "footballi_recent_publications": {
+    "1085803": 1798658289.1429143,
     "1085801": 1798657295.5553427,
     "1085800": 1798657295.5553427,
     "1085799": 1798657295.5553427,
@@ -222011,17 +221985,43 @@
     "1085572": 1798559806.80469,
     "1085569": 1798559806.80469,
     "1085568": 1798559806.80469,
-    "1085567": 1798559806.80469,
-    "1085566": 1798559177.0111656
+    "1085567": 1798559806.80469
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T22:31:03.617482+03:30",
+    "fetched_at": "2026-12-30T22:47:27.273990+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085803,
+      "published_at": 1798658092.0,
+      "discovered_at": 1798658289.3967826,
+      "url": "https://footballi.net/video/1085803/%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%AB-VAR-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "title": "عرب براقی: کار بزرگی در بحث VAR انجام شده است",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | داوری,VAR,مصاحبه,سیستم VAR,امیر عرب براقی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-c3b311a3-1dae-47f8-8888-1f82935635e0.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/WjbkcOtUkL9RQCumGZO548WYHe1j2aarkKn1rhDN.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085803/%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%AB-VAR-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798658092.0,
+      "source_first_seen_at": 1798658289.1429143,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798658289.3969638,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085800,
       "published_at": 1798656708.0,
@@ -278231,9 +278231,17 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=4G1sW9Ohd2A\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/4G1sW9Ohd2A/monetization",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=4G1sW9Ohd2A\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/4G1sW9Ohd2A/monetization",
         "upload_reconciliation": "website_source_tag_v1",
         "video_id": "4G1sW9Ohd2A"
+      },
+      "footballi:1085803": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "af3a8f25157e174fca68531defb66cb9",
+        "generation": 1,
+        "sha256": "dc9779c1bb2e321a0d71862db37360b11bc3b469551f1cb5a95e94b855c5a79c",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nعرب براقی: کار بزرگی در بحث VAR انجام شده است\nhttps://footballi.net/video/1085803/%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%AB-VAR-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798658092.0\nویدیوی اصلی | 170 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798657387.2463481,
@@ -280617,7 +280625,9 @@
     "footballi:1085765": "excluded_content",
     "footballi:1085772": "excluded_content",
     "footballi:1085770": "excluded_content",
-    "footballi:1085773": "excluded_content"
+    "footballi:1085773": "excluded_content",
+    "instagram:DhlM4WitdPs": "excluded_content",
+    "instagram:DhlK5eatXB-": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
@@ -291150,5 +291160,5 @@
       "complete": true
     }
   },
-  "instagram_profile_window": "1e439e80368fa9da45914b26f8b3c8e83bcbed8871de3df47930e978b7aebb00"
+  "instagram_profile_window": "3ba8e830c0d9285644aedb3404d5cce711da0b70f91123700e3e647904b06a2a"
 }
