@@ -148478,7 +148478,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T16:31:28.842896+00:00",
+    "finished_at": "2026-12-30T20:01:57.066552+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148502,6 +148502,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 435,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 785,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 1,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -221056,20 +221074,68 @@
         "reviewed_at": 1798646536,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyPrFwQZB9AGW7sVR54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3cff1ff852bbe0d5a369229105b9ae548df9bf775869b94d42fdc1b0c751a45e",
+        "reviewed_at": 1798648333,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwR7uaUBTBAEW2jYfJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "d3ada98b4931b9ce254202b7b9787513cb92f34b36ac2a17fee9e7caf5b6da77",
+        "reviewed_at": 1798648333,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzT1hkJUZLwoM9W5VN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "1842d7f20dc6181d6218f60f8c9a06416b1ab9468efb19d65423286931a4ec26",
+        "reviewed_at": 1798648334,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwTzX3tPjKiLc0SWbh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8c49ed7e2af69769a70f6263ab16bedf9eaea5d5acad3bfca6f80c4e9edd104a",
+        "reviewed_at": 1798648334,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy5mmTiAWew6eu7s8d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3599d4405f2f4a6968ac4bd4577fd1dc99acaef478e220040e41a580229c164e",
+        "reviewed_at": 1798648334,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwYyuVRdYnooCCULjZ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "90b131b46386cfe3c6974f7d4d3a251231a7a171a0af8ddf9bb15b8acee14fed",
+        "reviewed_at": 1798648334,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 226,
+      "read": 234,
       "write": 600,
       "moderation_write": 400
     },
     "last_run": {
-      "discovered": 17,
-      "reviewed": 17,
+      "discovered": 6,
+      "reviewed": 6,
       "rechecked": 0,
-      "reviewed_no_reply": 17,
+      "reviewed_no_reply": 6,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -221081,14 +221147,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 226,
+      "read_units": 234,
       "write_units": 600,
       "moderation_write_units": 400
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTUUxRVVUUk9hbEY2VG1wQk5VMTZTWE5OVkdNMVQwUlJkMDVFWnpKT1JFMHlUVVJyZWsxcGQybFdWMlF6VGtVeGJGbFhNVVJQUldSUFRGWkNSMDVVYkZaUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOak1GUlhWbWhpVlUwMFVqQTBkRlZGV1RGUFZsVTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZWsxRVNUUk5lbFUwVDFSak1rMTZRWE5OVkdNMVQwUk5kMDFxWjNwT1ZHYzFUbnBaZWsxRGQybFdWMlExV1RCV1NsSlhTVE5PZWtKMVZrVmFkbU5VVm5KWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2FsSlZiRVpaYW1NelRVYzFWVkp0T1hoT1YzUmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -221382,9 +221448,9 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 134,
-            "conversation.model_no_reply_needed": 74,
-            "conversation.model_criticism_keep": 55,
+            "conversation.model_banter_keep": 136,
+            "conversation.model_no_reply_needed": 75,
+            "conversation.model_criticism_keep": 58,
             "conversation.model_delete": 18,
             "conversation.moderation_unconfirmed": 8,
             "conversation.review_unconfirmed": 8,
@@ -221417,7 +221483,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999248,
+  "last_successful_run_slot": 999249,
   "footballi_recent_publications": {
     "1085778": 1798648286.6938825,
     "1085777": 1798648286.6938825,
@@ -277295,14 +277361,18 @@
         "generation": 1,
         "sha256": "c7e8098361f42975b9304fb0ac23aa0efa3447627e0f1c0a8294635f2f9a8f2d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nموحد محمدپور: قهرمانی جام جهانی السالوادور را می‌خواهیم\nhttps://footballi.net/video/1085777/%D9%85%D9%88%D8%AD%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%88%D8%B1-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798647549.0\nشورت | 123 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nموحد محمدپور: قهرمانی جام جهانی السالوادور را می‌خواهیم\nhttps://footballi.net/video/1085777/%D9%85%D9%88%D8%AD%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%88%D8%B1-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798647549.0\nشورت | 123 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4801
       }
     },
     "updated_at": 1798642858.0094283,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "749CB00CDD7B",
+      "EDBA436AF603"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
