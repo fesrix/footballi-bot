@@ -2149,7 +2149,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 974,
+      "attempt_count": 975,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2220,7 +2220,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 849,
+      "attempt_count": 850,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2275,7 +2275,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 598,
+      "attempt_count": 599,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6556,7 +6556,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085778,
+  "max_seen_video_id": 1085782,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148478,8 +148478,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T20:32:11.164584+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-30T17:31:33.216922+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -148502,24 +148502,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 435,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 785,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 1,
-      "short": 9,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -221541,6 +221523,8 @@
   },
   "last_successful_run_slot": 999250,
   "footballi_recent_publications": {
+    "1085782": 1798651892.1958487,
+    "1085781": 1798651892.1958487,
     "1085778": 1798648286.6938825,
     "1085777": 1798648286.6938825,
     "1085773": 1798648286.6938825,
@@ -221638,18 +221622,72 @@
     "1085547": 1798554696.884048,
     "1085546": 1798554696.884048,
     "1085545": 1798554696.884048,
-    "1085543": 1798554696.884048,
-    "1085542": 1798552903.5566595,
-    "1085540": 1798551117.14961
+    "1085543": 1798554696.884048
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T20:31:19.871621+03:30",
+    "fetched_at": "2026-12-30T21:01:07.656587+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085782,
+      "published_at": 1798651699.0,
+      "discovered_at": 1798651893.0015752,
+      "url": "https://footballi.net/video/1085782/%D9%81%D8%B1%D8%A7%D8%B2-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA-%DB%8C%DA%A9-%D8%AC%D8%A7-%D9%85%D8%BA%D8%A7%D8%B2%D9%87-%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%D9%85%D8%A7-%DA%86%D8%A7%DB%8C%DB%8C-%D9%86%D8%AF%D8%A7%D8%AF",
+      "title": "فراز کمالوند: در مسیر برگشت یک جا مغازه دار استقلالی به ما چایی نداد!",
+      "description": "فراز کمالوند سرمربی خیبر خرم آباد: در مسیر برگشت یک جا مغازه دار استقلالی به ما چایی نداد! البته شوخی می‌کرد!کمالوند: من افتخار داشتم که مدتی به عنوان مدیر فنی در تیم بزرگ استقلال فعالیت داشتم و ما برای هیچ تیمی به جز خودمان بازی نکردیم فقط چون بازی اخر نیم فصل بود، در قهرمانی تاثیرگذار بود",
+      "source_editorial_description": "فراز کمالوند سرمربی خیبر خرم آباد : در مسیر برگشت یک جا مغازه دار استقلالی به ما چایی نداد! البته شوخی می‌کرد! کمالوند: من افتخار داشتم که مدتی به عنوان مدیر فنی در تیم بزرگ استقلال فعالیت داشتم و ما برای هیچ تیمی به جز خودمان بازی نکردیم فقط چون بازی اخر نیم فصل بود، در قهرمانی تاثیرگذار بود",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-35ed3599-afef-4e46-959b-d3d5e5eba407.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/7V7fC9QnTI1p6QFlwOGHPH5PgMmT2qup4Sb0JVN3.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085782/%D9%81%D8%B1%D8%A7%D8%B2-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%A8%D8%B1%DA%AF%D8%B4%D8%AA-%DB%8C%DA%A9-%D8%AC%D8%A7-%D9%85%D8%BA%D8%A7%D8%B2%D9%87-%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84%DB%8C-%D8%A8%D9%87-%D9%85%D8%A7-%DA%86%D8%A7%DB%8C%DB%8C-%D9%86%D8%AF%D8%A7%D8%AF",
+      "source_published_at": 1798651699.0,
+      "source_first_seen_at": 1798651892.1958487,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798651893.0019982,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
+    {
+      "video_id": 1085781,
+      "published_at": 1798651570.0,
+      "discovered_at": 1798651893.2165353,
+      "url": "https://footballi.net/video/1085781/%D9%81%D8%B1%D8%A7%D8%B2-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%81%D9%82%D8%B7-%D9%85%D8%A7-%D8%AA%D9%88%D8%A7%D9%86%D8%B3%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%88-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A8%D8%A8%D8%B1%DB%8C%D9%85",
+      "title": "فراز کمالوند: فقط ما توانستیم فولاد و خیبر را در نیم فصل ببریم",
+      "description": "فراز کمالوند سرمربی خیبر خرم آباد: فولاد و استقلال در نیم فصل فقط یک باخت داشتند که هر دو مقابل ما بود",
+      "source_editorial_description": "فراز کمالوند سرمربی خیبر خرم آباد : فولاد و استقلال در نیم فصل فقط یک باخت داشتند که هر دو مقابل ما بود",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-80637acf-7bc7-472b-8d9b-30198a13f484.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/sCpOrXoMb4pr4XiD2fK9Cky7Xd9x0IeHjLgQ9rQ2.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085781/%D9%81%D8%B1%D8%A7%D8%B2-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%81%D9%82%D8%B7-%D9%85%D8%A7-%D8%AA%D9%88%D8%A7%D9%86%D8%B3%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%88-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A8%D8%A8%D8%B1%DB%8C%D9%85",
+      "source_published_at": 1798651570.0,
+      "source_first_seen_at": 1798651892.1958487,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798651893.2168844,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085778,
       "published_at": 1798647863.0,
@@ -277419,6 +277457,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nموحد محمدپور: قهرمانی جام جهانی السالوادور را می‌خواهیم\nhttps://footballi.net/video/1085777/%D9%85%D9%88%D8%AD%D8%AF-%D9%85%D8%AD%D9%85%D8%AF%D9%BE%D9%88%D8%B1-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AC%D8%A7%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%88%D8%B1-%D8%B1%D8%A7-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798647549.0\nشورت | 123 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4801
+      },
+      "footballi:1085781": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "9c2be8bc2127d180641d3c42e6b5cf2e",
+        "generation": 1,
+        "sha256": "a12ba20f28fed3ca95b87b9d9777f0a6fa5b45528b0a28900d629e3cc1090557",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nفراز کمالوند: فقط ما توانستیم فولاد و خیبر را در نیم فصل ببریم\nhttps://footballi.net/video/1085781/%D9%81%D8%B1%D8%A7%D8%B2-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%81%D9%82%D8%B7-%D9%85%D8%A7-%D8%AA%D9%88%D8%A7%D9%86%D8%B3%D8%AA%DB%8C%D9%85-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%88-%D8%AE%DB%8C%D8%A8%D8%B1-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A8%D8%A8%D8%B1%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798651570.0\nویدیوی اصلی | 174 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798642858.0094283,
