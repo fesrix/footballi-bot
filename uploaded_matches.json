@@ -148638,7 +148638,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T23:31:35.254219+00:00",
+    "finished_at": "2026-12-31T03:02:20.179610+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148662,6 +148662,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 441,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 795,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -222002,22 +222020,95 @@
         "reviewed_at": 1798671729,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwee6vBs3vnmQyfV5h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "17cfef0bbb126d57241394c407429d80aa99f730efc8b53b45ffc9afca987892",
+        "reviewed_at": 1798673559,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxjjRMeMTL9g3LZaDd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "232b162265afffc874af691b98e64e69816328d0b3284588cf01f65d90d4e71a",
+        "reviewed_at": 1798673560,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyy7UpmscV4LgtVdbJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "d10baf12f154df18c6b70b9f94ed74c1113c570519a1e799052798ccd5076b62",
+        "reviewed_at": 1798673560,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgwylO7yAAst5cbt_Lx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2a3931799f4b45bf5713cf41f3e3a3085a17e1c5977b1203b9b5f23b9d7bd571",
+        "reviewed_at": 1798673560,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwLTo7huSG5sUuque94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "85db020d22e30652f3c13f00c5bfe3d65f83016678a50badb7bdc92b8656f356",
+        "reviewed_at": 1798673561,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwAsHBU1y-l5unVoBR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "1259ba765b53f0604c7d6019e0df032c713d5bcb39ce7ccaef7f87ec6c285210",
+        "reviewed_at": 1798673561,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz79K_7Z7DnSpEFLy54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "b2b3af6e47ce9298c6f43ab550bf8a49d14f556db72141e89dba12a51685cada",
+        "reviewed_at": 1798673561,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzbAg369dCqnrm4I2R4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7eff58d82ee4b477d4db405ec2713c5f0e34df645d67791d7624f252b9a4c77c",
+        "reviewed_at": 1798673565,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugz4SdqFJCxa-1FhvuF4AaABAg": {
+        "status": "deleted",
+        "reason": "SEXUAL_ABUSE",
+        "hash": "816e22f9b429ace89ffc69490b2bf20705aea14bb02ed746d00690acac83a0dd",
+        "reviewed_at": 1798673567,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 366,
-      "write": 900,
-      "moderation_write": 650
+      "read": 378,
+      "write": 950,
+      "moderation_write": 700
     },
     "last_run": {
-      "discovered": 6,
-      "reviewed": 6,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 6,
+      "reviewed_no_reply": 8,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -222027,14 +222118,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 366,
-      "write_units": 900,
-      "moderation_write_units": 650
+      "read_units": 378,
+      "write_units": 950,
+      "moderation_write_units": 700
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU1VVp6Qk5lbU40VDBSTmVVNTZRWE5OVkdNMVRtcG5NVTlFVVhwT2VrVTBUWHBKTTAxRGQybFdWMlEyVmxkV2IxSkRNWEpQVlVwcVYwVXhiV0ZJVmxGVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1ZscFhhRVZNVjNNMVVXMU9XVlJYV205a1ZrSlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA5RVJYaFBSR2MxVFZSSk0wMTZhM05OVkdNMVRtcGpORTFVUlRSUFJHdDRUV3BqZWs5VGQybFdWMlF6VTIxR2IyRnVjRFJsUjJ4NVlXdEdVMUpIYURWTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MxbFhhSEZsYm1nMFlWaEtjVkZXU2tWaFNHdDRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -222328,17 +222419,17 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 157,
-            "conversation.model_no_reply_needed": 100,
-            "conversation.model_criticism_keep": 80,
-            "conversation.model_delete": 29,
-            "conversation.moderation_unconfirmed": 14,
-            "conversation.review_unconfirmed": 14,
+            "conversation.model_banter_keep": 158,
+            "conversation.model_no_reply_needed": 101,
+            "conversation.model_criticism_keep": 85,
+            "conversation.model_delete": 31,
+            "conversation.moderation_unconfirmed": 15,
+            "conversation.review_unconfirmed": 15,
             "conversation.model_reply": 19,
             "conversation.draft_anchor_mismatch": 10,
             "conversation.insufficient_reply_quality": 14,
             "nested.model_banter_keep": 30,
-            "other.removed": 18,
+            "other.removed": 19,
             "tactics.model_banter_keep": 1,
             "nested.model_no_reply_needed": 15,
             "nested.model_criticism_keep": 13,
@@ -222366,7 +222457,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999262,
+  "last_successful_run_slot": 999263,
   "footballi_recent_publications": {
     "1085857": 1798673492.8382554,
     "1085854": 1798673492.8382554,
@@ -278789,16 +278880,18 @@
         "generation": 1,
         "sha256": "63a2e03a6b11c4f059f78d9a168a881c90f51da3629a15b4149b478a36b930b4",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحواشی بازی والیبال فولاد سیرجان 3-1 رازین پلیمر\nhttps://footballi.net/video/1085857/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-3-1-%D8%B1%D8%A7%D8%B2%DB%8C%D9%86-%D9%BE%D9%84%DB%8C%D9%85%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798673331.0\nویدیوی اصلی | 712 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحواشی بازی والیبال فولاد سیرجان 3-1 رازین پلیمر\nhttps://footballi.net/video/1085857/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-3-1-%D8%B1%D8%A7%D8%B2%DB%8C%D9%86-%D9%BE%D9%84%DB%8C%D9%85%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798673331.0\nویدیوی اصلی | 712 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4828
       }
     },
     "updated_at": 1798657387.2463481,
     "keyboard_codes": [
+      "98B13A0755D8",
       "AF3A8F25157E"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
