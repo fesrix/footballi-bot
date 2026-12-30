@@ -148478,7 +148478,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T14:31:27.721853+00:00",
+    "finished_at": "2026-12-30T18:01:52.232119+03:30",
     "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148502,6 +148502,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 434,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 785,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 1,
+      "short": 9,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -220441,39 +220459,184 @@
         "reviewed_at": 1798639355,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwqp7rreTQjdilOyHl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "6477c3bbafe5293d7b1f9a08fef6ed45e6967aa61eca55340e24755653e7b4b7",
+        "reviewed_at": 1798641129,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgwSbMERgcGCAHb70HF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "bb82b9940076881013e1bd959c0bbeda4ebe5ee56a2375214d22c5ae27912e65",
+        "reviewed_at": 1798641129,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzmwHBOAW8CSkNTypJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a9e46ce7f5f62e45097653729a3072b5a57df93061e850285cc25315a8e34791",
+        "reviewed_at": 1798641129,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzTk7OMg4edew6IbNx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d0ab08a00f253a33310105db03f8db3839032d8a44cdc410719de2197cd6e239",
+        "reviewed_at": 1798641130,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyyGvaTOtWA_TEeo1t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "914840babfc7951b6a91efdb013f4f3dfe58842216eac46de53fef1c4e4640fa",
+        "reviewed_at": 1798641130,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy6o_70cSxCi2KhzLp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c387adb671263f1c34803dc04f99a3bab3c5dfce6c0d5e274a353d5698f6a1cf",
+        "reviewed_at": 1798641130,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzu2pC88O8zdst7S454AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7974fb973dab812570f611ea91931802d800c5b18a364ef312afc6c98cee63f2",
+        "reviewed_at": 1798641130,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwVDrTTxGznbIH0mt54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "cae70a0e7d3855f7f74690a06d256419dc318d0a599554d3391336167b8de73a",
+        "reviewed_at": 1798641131,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyBvXpzT6YxmUWtNvh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "82f905aceb5a59588d2ba724132616c66e2240245a68367ed8f3f574e2cf74de",
+        "reviewed_at": 1798641134,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyNuTbby7zn6jglU5h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f21a0cecfeff3d53da3ceb20fa0d34153b27aeea43cbd44e50c5caa9519c019a",
+        "reviewed_at": 1798641134,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwM-fN85cYnSaWhw9V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "92394dad826513db1de0dc0af2a717fc700f021b92f2e888c1e33f305d13fd43",
+        "reviewed_at": 1798641135,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzZR6vF9npOZn6DECV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1fd61b225a06d4fa5c08374238c1456d9e1922ec6cf2297fd8da7c3adc1f27db",
+        "reviewed_at": 1798641135,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwPfk6OejSBjSlGR6V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4644708fb171eafd733355528ffdac70009d0aed41536873d7021147987adac3",
+        "reviewed_at": 1798641135,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzTwygV-W-q12bhYs14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8bdd18345d559177b29212674c11ef803d52ae501b6d236e991c830933f6e5dd",
+        "reviewed_at": 1798641136,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwxXoa5iwBySXVtIqJ4AaABAg.Af2G4GRv16RAf2LPCEGeXY": {
+        "status": "reviewed_no_reply",
+        "reason": "thread_reply_not_addressable",
+        "hash": "f65b2e990c19a821011bf3be6263245834d588dcaccb30d86b3b97c18619235b",
+        "reviewed_at": 1798641136,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwwVHfVrlSqXjv-RCR4AaABAg.Af1rvXh5UDKAf2LaqKOBPg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a31a421932a9d984ba7f08ca2e568f4b75483b015c7f52d3ed5ae89493db3824",
+        "reviewed_at": 1798641136,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyj6DSjgMbybWvTF3l4AaABAg.Af1faB6HUgPAf2M47heyle": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e6e63d3f2cb8b97c0438d265ce275c43d5c43209d343841f82dd6b8284a2b10a",
+        "reviewed_at": 1798641145,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxfG8z4NkKVfF5rYoV4AaABAg.Af1bzy_gzUfAf2KlRWaXeW": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "7256050c8eb3f8c4f04d816aee14db73ba84a5fb3f7b4e69932bd6df73609b8d",
+        "reviewed_at": 1798641146,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 175,
+      "read": 185,
       "write": 450,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 18,
+      "reviewed": 18,
       "rechecked": 0,
-      "reviewed_no_reply": 12,
+      "reviewed_no_reply": 18,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
-      "archive_pages": 3,
+      "archive_pages": 1,
       "remaining": 0,
       "recheck_remaining": 0,
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 175,
+      "read_units": 185,
       "write_units": 450,
       "moderation_write_units": 300
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJSTWs1VVZYbE9SRTE0VG1wcmVrNXFhM05OVkdNMVRrUlpNVTVVU1RCTmVrVXlUMVJOTWs5VGQybFdWMlEwVW5wQk1GSlVhRVpXTTI4d1dWVlNkVlJyYUdwVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1NFMUVVa1pQUlZaWVpXcFNhRkpITlU5VFIwNVBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": null,
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -220767,20 +220930,20 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 120,
-            "conversation.model_no_reply_needed": 64,
-            "conversation.model_criticism_keep": 44,
-            "conversation.model_delete": 14,
-            "conversation.moderation_unconfirmed": 5,
-            "conversation.review_unconfirmed": 5,
+            "conversation.model_banter_keep": 128,
+            "conversation.model_no_reply_needed": 65,
+            "conversation.model_criticism_keep": 48,
+            "conversation.model_delete": 15,
+            "conversation.moderation_unconfirmed": 6,
+            "conversation.review_unconfirmed": 6,
             "conversation.model_reply": 15,
             "conversation.draft_anchor_mismatch": 8,
             "conversation.insufficient_reply_quality": 12,
-            "nested.model_banter_keep": 14,
+            "nested.model_banter_keep": 16,
             "other.removed": 11,
             "tactics.model_banter_keep": 1,
             "nested.model_no_reply_needed": 8,
-            "nested.model_criticism_keep": 7,
+            "nested.model_criticism_keep": 8,
             "nested.model_delete": 2,
             "result.model_reply": 2,
             "result.no_matching_evidence": 2,
@@ -220792,13 +220955,15 @@
             "conversation.draft_fact": 1,
             "conversation.draft_risk": 1,
             "conversation.draft_new_club": 1,
-            "nested.model_uncertain_keep": 1
+            "nested.model_uncertain_keep": 1,
+            "nested.model_reply": 1,
+            "nested.thread_reply_not_addressable": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999244,
+  "last_successful_run_slot": 999245,
   "footballi_recent_publications": {
     "1085762": 1798641085.790976,
     "1085761": 1798641085.790976,
@@ -276600,12 +276765,13 @@
         "generation": 1,
         "sha256": "9c2ea038bd721ab47efce5d9d0d6d77308149101f4103a7ee35c17ace67964db",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nاگر کارلوس پویول محافظ ژولیوس سزار بود چه اتفاقی می‌افتاد؟\nhttps://footballi.net/video/1085761/%D8%A7%DA%AF%D8%B1-%DA%A9%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%D9%BE%D9%88%DB%8C%D9%88%D9%84-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%DA%98%D9%88%D9%84%DB%8C%D9%88%D8%B3-%D8%B3%D8%B2%D8%A7%D8%B1-%D8%A8%D9%88%D8%AF-%DA%86%D9%87-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%DB%8C-%D9%85%DB%8C-%D8%A7%D9%81%D8%AA%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798640688.0\nشورت | 35 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nاگر کارلوس پویول محافظ ژولیوس سزار بود چه اتفاقی می‌افتاد؟\nhttps://footballi.net/video/1085761/%D8%A7%DA%AF%D8%B1-%DA%A9%D8%A7%D8%B1%D9%84%D9%88%D8%B3-%D9%BE%D9%88%DB%8C%D9%88%D9%84-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%DA%98%D9%88%D9%84%DB%8C%D9%88%D8%B3-%D8%B3%D8%B2%D8%A7%D8%B1-%D8%A8%D9%88%D8%AF-%DA%86%D9%87-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%DB%8C-%D9%85%DB%8C-%D8%A7%D9%81%D8%AA%D8%A7%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798640688.0\nشورت | 35 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4795
       }
     },
     "updated_at": 1798641052.6509616,
     "keyboard_codes": [
-      "544486D74C98"
+      "0C95F62FAA7C"
     ],
     "receipts": {},
     "link_requests": {},
