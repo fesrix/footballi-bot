@@ -2151,7 +2151,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 979,
+      "attempt_count": 980,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2222,7 +2222,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 854,
+      "attempt_count": 855,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2277,7 +2277,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 603,
+      "attempt_count": 604,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6562,7 +6562,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085803,
+  "max_seen_video_id": 1085806,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148573,9 +148573,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T22:48:33.014636+03:30",
+    "finished_at": "2026-12-30T23:01:32.688164+03:30",
     "new_web_candidates": 1,
-    "new_instagram_candidates": 2,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -148599,7 +148599,7 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 441,
@@ -221565,20 +221565,52 @@
         "reviewed_at": 1798658332,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz4zrCpw0oTnYGQV5h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8",
+        "reviewed_at": 1798659106,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzWNsrlCghY09GUOVh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4c7f0b513bdd878c7df59ce3bd9a69e33eb54fc4032102f64d9db60a77a3c65d",
+        "reviewed_at": 1798659106,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugwb-0p3_suMnb5WtFF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "04763d78fe30fc3051ed346421e487b26cfd45f4ee67f27b6ec1a223a574a0fc",
+        "reviewed_at": 1798659107,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw5mOhNua3dAqpYcsB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "965f3ca6ce58a46baddadda29831b9297fa9bff0ce6866b88bfd09db9abb5643",
+        "reviewed_at": 1798659107,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 290,
+      "read": 298,
       "write": 750,
       "moderation_write": 550
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -221590,14 +221622,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 290,
+      "read_units": 298,
       "write_units": 750,
       "moderation_write_units": 550
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUUxRVJUSk9SRWt4VFdwWk5VNXFWWE5OVkdNMVQwUkZkMDFVV1RCTmFsVjVUbXByTWs1VGQybFdWMlEyVGpOb00xTjZRbnBpTVZKMVZWUkNWMXBJVGxkT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk0yVklaRXhOU0U1MlZrYzFVazFHV210ak1Wa3hUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1RWF6Uk5SRTB6VFZScmVVNVVUWE5OVkdNMVQwUkJNRTlVWjNkTmVtTjRUMVJKTVUxNWQybFdWMlEyVFdreGNGZFZWakprVmxKRVpHNW9kRTVITlZwV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOdmVVeFhiRnBTV0ZveFZrVk9NbVZITURCaWJHeFhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -221891,9 +221923,9 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 145,
-            "conversation.model_no_reply_needed": 89,
-            "conversation.model_criticism_keep": 66,
+            "conversation.model_banter_keep": 146,
+            "conversation.model_no_reply_needed": 90,
+            "conversation.model_criticism_keep": 68,
             "conversation.model_delete": 25,
             "conversation.moderation_unconfirmed": 12,
             "conversation.review_unconfirmed": 12,
@@ -221926,8 +221958,9 @@
       }
     }
   },
-  "last_successful_run_slot": 999254,
+  "last_successful_run_slot": 999255,
   "footballi_recent_publications": {
+    "1085806": 1798659081.965798,
     "1085803": 1798658289.1429143,
     "1085801": 1798657295.5553427,
     "1085800": 1798657295.5553427,
@@ -222026,12 +222059,11 @@
     "1085573": 1798560087.2973297,
     "1085572": 1798559806.80469,
     "1085569": 1798559806.80469,
-    "1085568": 1798559806.80469,
-    "1085567": 1798559806.80469
+    "1085568": 1798559806.80469
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T22:47:27.273990+03:30",
+    "fetched_at": "2026-12-30T23:00:51.961737+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -280670,7 +280702,8 @@
     "footballi:1085770": "excluded_content",
     "footballi:1085773": "excluded_content",
     "instagram:DhlM4WitdPs": "excluded_content",
-    "instagram:DhlK5eatXB-": "excluded_content"
+    "instagram:DhlK5eatXB-": "excluded_content",
+    "footballi:1085806": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
