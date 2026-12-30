@@ -2297,6 +2297,49 @@
           "outcome": "pending"
         }
       }
+    },
+    {
+      "video_id": 1085801,
+      "published_at": 1798657285.0,
+      "discovered_at": 1798657296.4548774,
+      "url": "https://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی",
+      "title": "صحبت های شهرزاد مظفر درباره ناکامی در جام جهانی",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | فوتسال بانوان,شهرزاد مظفر,مصاحبه,تیم ملی فوتسال بانوان,ورزش زنان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-df1a7b35-9b05-44d8-a1db-dceb0f75dcf8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3hJrvYFiMXdFT1eOZO81bsKo6eS4EpqMBfj23Vsv.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی",
+      "source_published_at": 1798657285.0,
+      "source_first_seen_at": 1798657295.5553427,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798657296.4550626,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "approved",
+      "verified_is_short": false,
+      "duration_seconds": 131.08,
+      "pending_publication_measurement": {
+        "category": "VIDEO",
+        "format": "main",
+        "source_published_at": "2026-12-30T19:01:25+00:00",
+        "duration_seconds": 131.08,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "unknown",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -221896,33 +221939,6 @@
   "priority_migration_version": 1,
   "originals_waiting": [
     {
-      "video_id": 1085801,
-      "published_at": 1798657285.0,
-      "discovered_at": 1798657296.4548774,
-      "url": "https://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی",
-      "title": "صحبت های شهرزاد مظفر درباره ناکامی در جام جهانی",
-      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | فوتسال بانوان,شهرزاد مظفر,مصاحبه,تیم ملی فوتسال بانوان,ورزش زنان",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-df1a7b35-9b05-44d8-a1db-dceb0f75dcf8.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/3hJrvYFiMXdFT1eOZO81bsKo6eS4EpqMBfj23Vsv.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1085801/صحبت-های-شهرزاد-مظفر-درباره-ناکامی-در-جام-جهانی",
-      "source_published_at": 1798657285.0,
-      "source_first_seen_at": 1798657295.5553427,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798657296.4550626,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
-    },
-    {
       "video_id": 1085800,
       "published_at": 1798656708.0,
       "discovered_at": 1798657296.7328508,
@@ -278114,7 +278130,7 @@
         "result": "رد شد."
       },
       "footballi:1085801": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "c79b06c820596878ff97ab05e1f11529",
         "generation": 1,
@@ -278130,17 +278146,16 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "website_source_tag_v1"
       }
     },
     "updated_at": 1798657387.2463481,
     "keyboard_codes": [
       "C79B06C82059"
     ],
-    "receipts": {
-      "4824": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
