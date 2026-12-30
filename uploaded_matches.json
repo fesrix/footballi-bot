@@ -148044,7 +148044,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T12:09:01.158327+00:00",
+    "finished_at": "2026-12-30T15:40:37.746300+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148074,6 +148074,24 @@
     },
     "publication_routes": {
       "telegram_review": 3
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 433,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 785,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 4,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798632599.250583,
@@ -219701,22 +219719,38 @@
         "reviewed_at": 1798632254,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzHsEuyHTe4ko6BJ9t4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "reviewed_at": 1798632652,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy3aAyKUvAwMX-XoEN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4c976317c55c25fe0f6cc0f07be80c3c5dccc31704681fab532d235027c179f1",
+        "reviewed_at": 1798632653,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 118,
+      "read": 126,
       "write": 400,
       "moderation_write": 250
     },
     "last_run": {
-      "discovered": 12,
-      "reviewed": 12,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 10,
-      "replied": 1,
-      "deleted": 1,
+      "reviewed_no_reply": 2,
+      "replied": 0,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -219726,14 +219760,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 118,
+      "read_units": 126,
       "write_units": 400,
       "moderation_write_units": 250
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDAxVVJUUk5lbFY0VDBSTk5VOUVRWE5OVkdNMVRucEJlRTFVWjNwT1ZFVTBUWHByTkUxRGQybFdWMlExWkVWWmVHUXhaek5qYld4UVltMXdTV1JGTlcxalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc01GSnFSak5YUkdSNVlWVTVkV0ZyYURCVWJWcDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTkU5VVdURk5SR041VFdwTmQwNUVRWE5OVkdNMVRtcG5OVTVxVlhkT2VrbDVUWHBCTUUxRGQybFdWMlF6Vm1wak1GZHNUakpOYTJ0NVpHczFiMVJHVm1GVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1YwNTZVbUZWTTFsNVUxUktNbFJ0YUUxV1ZuQkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -220027,8 +220061,8 @@
             "conversation.draft_club_only": 1
           },
           "2026-12-30": {
-            "conversation.model_banter_keep": 103,
-            "conversation.model_no_reply_needed": 56,
+            "conversation.model_banter_keep": 104,
+            "conversation.model_no_reply_needed": 57,
             "conversation.model_criticism_keep": 41,
             "conversation.model_delete": 13,
             "conversation.moderation_unconfirmed": 5,
@@ -275736,23 +275770,18 @@
         "generation": 1,
         "sha256": "337848bce80d19af467bcd34ee282193733f8c4002bae7cba224b5ecd7ffe031",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمسیر بیژن حیدری برای داور شدن از زبان خود\nhttps://footballi.net/video/1085730/%D9%85%D8%B3%DB%8C%D8%B1-%D8%A8%DB%8C%DA%98%D9%86-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AE%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798632207.0\nویدیوی اصلی | 234 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمسیر بیژن حیدری برای داور شدن از زبان خود\nhttps://footballi.net/video/1085730/%D9%85%D8%B3%DB%8C%D8%B1-%D8%A8%DB%8C%DA%98%D9%86-%D8%AD%DB%8C%D8%AF%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B2-%D8%B2%D8%A8%D8%A7%D9%86-%D8%AE%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798632207.0\nویدیوی اصلی | 234 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4770
       }
     },
     "updated_at": 1798632482.402181,
     "keyboard_codes": [
-      "7B85C765BD01",
-      "F6B0CAA2D481",
-      "21D012C50315",
-      "5AC36B23755A",
-      "1D8620C38AB0",
-      "5855F39AFB5B",
-      "DFE8C59210AD",
-      "521611B1BD8D"
+      "793CA8AE11CD",
+      "13B9D416D030"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 8,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
