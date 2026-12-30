@@ -1196,7 +1196,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                         or not 0 <= time.time() - published_at <= 48 * 3600
                         or not official_reel(candidate)
                         or prohibited(candidate) != "excluded_content"
-                        or review_prohibited(candidate)):
+                        or review_prohibited(candidate, allow_ambiguous=False)):
                     log_profile_row(key, published_at, "archived")
                     continue
                 exclusions.pop(key)

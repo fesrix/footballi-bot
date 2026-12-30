@@ -229,7 +229,112 @@ def _refereeing_report_lead(candidate):
     return ""
 
 
-def review_prohibited(candidate, *extra, diagnostic=None):
+# Match descriptions of the footage itself independently of surrounding
+# editorial language. A discussion, poll or hashtag cannot clear another clip.
+_REEL_FOOTAGE = re.compile(
+    r"^(?:نوستالژی|آرشیو) (?:دربی|شهرآورد|بازی|دیدار|مسابقه)\b|"
+    r"خلاصه (?:بازی|دیدار|مسابقه)|بازی کامل|پخش (?:زنده|مستقیم) (?:بازی|دیدار|مسابقه)|"
+    r"(?:تصاویر|فیلم|ویدیو|بازپخش|تکرار|صحنه|صحنه های|لحظات حساس) (?:ای از |از )?(?:گل|بازی|مسابقه|دیدار|پنالتی|درگیری)\b|"
+    r"(?:گل های|گلهای|تمام گل ها) (?:بازی|دیدار|مسابقه|برتر)\b|"
+    r"هایلایت (?:بازی|مسابقه|دیدار)|ضربات پنالتی بازی|زاویه پشت دروازه|"
+    r"\b(?:match highlights|full match|goal replay|match clips?)\b"
+)
+_REEL_CLIP = re.compile(
+    r"(?:^|[|+؛:])\s*(?:گل|سوپرگل|مهار|سیو|هایلایت|highlights?|goals?)\b|"
+    r"\bگل (?!را\b)(?:[آ-ی]+ ){1,5}(?:به|مقابل|برابر) \S+"
+)
+
+
+_DISCLOSED_CLIP = re.compile(
+    r"(?:همراه با|به همراه|حاوی|شامل|میکس|[|+＋])\s*(?:پخش |بازپخش )?"
+    r"(?:گل|مهار|سیو|هایلایت|خلاصه بازی|تصاویر مسابقه|تصاویر بازی|صحنه های بازی)\b"
+)
+_CLIP_HEADING = re.compile(
+    r"^(?:پخش (?:زنده|مستقیم) (?:بازی|مسابقه|دیدار)|"
+    r"تصاویر (?:مسابقه|بازی) (?:و مصاحبه|و گفت و گو|از زاویه)|بازپخش (?:گل|بازی)|خلاصه (?:بازی|مسابقه|دیدار)|"
+    r"هایلایت بازی|گل (?:اول|دوم|سوم|چهارم|پنجم)|گل (?!(?:خوردیم|زدیم|زدم|خوردند|زدند|را|که)\b)(?:[آ-ی]+ ){1,5}(?:به|مقابل|برابر) \S+)\b"
+)
+_REPORTED_SPEECH = re.compile(
+    r"\b(?:چرا|آیا|چطور|چگونه|مصاحبه با|تحلیل|کارشناسی|نشست خبری|نظر|واکنش|"
+    r"صحبت های|درباره|گفت|می گوید|توضیح داد|اعلام کرد|معتقد است|نقد کرد|"
+    r"گفتیم|زدیم|زدم|خوردیم|می زدیم|می زدم|می خوردیم|می خواستیم|معتقدیم|شدیم|کردیم|بودم|بودیم)\b"
+)
+
+
+def _reel_footage_signal(candidate, extra, *, reconsidering):
+    from scrapers import normalize_persian
+
+    metadata = candidate.get("source_metadata") or {}
+    fields = (candidate.get("title"), candidate.get("source_title"), metadata.get("title"),
+              metadata.get("alt"), candidate.get("description"), candidate.get("instagram_raw_caption"),
+              candidate.get("source_editorial_description"), extra)
+    for value in _text_values(fields):
+        for line in re.sub(r"#[^\s#]+", "", value).splitlines():
+            text = re.sub(r"[-_/]", " ", normalize_persian(unquote(line)).casefold())
+            text = re.sub(r"^[^\w]+", "", text)
+            if _DISCLOSED_CLIP.search(text):
+                return True
+            # A poll or an interview in a different clause cannot clear a clip.
+            for part in re.findall(r"[^؛.!؟?|+＋]+[؟?]?", text):
+                clause = re.sub(r"^[^\w]+", "", part).strip()
+                if not clause:
+                    continue
+                if _CLIP_HEADING.match(clause):
+                    if re.search(r"\b(?:و مصاحبه|و گفت و گو|از زاویه پشت دروازه)\b", clause):
+                        return True
+                    # A heading needs to stand alone, not be the subject of
+                    # a question or an attributed statement.
+                    if not (clause.endswith(("؟", "?")) or re.search(
+                            r"\b(?:بود|نبود|است|نیست|شد|نشد|دیدم|ندیدم|گفت|کرد|کردند|زدیم|خوردیم)\s*»?$",
+                            clause)):
+                        return True
+                # Broad vocabulary is only a safeguard against relaxing a
+                # previous rejection. Never promote it into a new exclusion.
+                if not reconsidering:
+                    continue
+                if _REEL_FOOTAGE.search(clause) or re.search(r"^(?:تصاویر|ویدیو|فیلم|بازپخش) (?:سیو|مهار|هایلایت)\b", clause):
+                    return True
+                if re.fullmatch(r"[آ-ی ]{2,50}:\s*گل .+ (?:بود|نبود|است|نیست|شد|نشد)", clause):
+                    continue
+                if _REEL_CLIP.search(clause) and not _REPORTED_SPEECH.search(clause):
+                    return True
+    return False
+
+
+def review_prohibited(candidate, *extra, diagnostic=None, allow_ambiguous=True):
+    """Only relax weak text matches for new private reviews of official Reels."""
+    trace = {}
+    reason = _review_rule(candidate, *extra, diagnostic=trace)
+    if diagnostic is not None:
+        diagnostic.update(trace)
+    if reason == "excluded_programme" or not official_reel(candidate):
+        return reason
+    raw = candidate.get("instagram_raw_caption")
+    if _reel_footage_signal(candidate, extra, reconsidering=bool(reason)):
+        if diagnostic is not None and not reason:
+            diagnostic["factor"] = "explicit_clip"
+        return "excluded_content"
+    if (not allow_ambiguous or not isinstance(raw, str) or not raw.strip()
+            or reason != "excluded_content"
+            or trace.get("factor") not in {"primary_title", "source_title", "metadata_title",
+                                           "source_alt", "caption_line", "extra_title"}):
+        return reason
+    from source_packaging import contains_source_instruction
+    from scrapers import normalize_persian
+
+    # Keep live play-by-play under the existing specialist referee check.
+    if (candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"}
+            or len(raw) > 5000 or contains_source_instruction(raw)
+            or not re.search(r"[آ-ی]", re.sub(r"#[^\s#]+", "", raw))
+            or re.match(r"^(?:در جریان|در حین|در طول) (?:بازی|دیدار|مسابقه)\b",
+                        normalize_persian(candidate.get("title") or ""))):
+        return reason
+    if diagnostic is not None:
+        diagnostic["private_review"] = True
+    return ""
+
+
+def _review_rule(candidate, *extra, diagnostic=None):
     """Private review only: generic tags are not proof of retransmitted footage."""
     from scrapers import normalize_persian, is_match_broadcast_footage
 

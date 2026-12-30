@@ -3472,7 +3472,8 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
             if footballi_show(candidate) == "POSHTE_KHAT":
                 title = source_packaging.reel_episode_title(
                     publication_source_title(candidate), candidate.get("instagram_raw_caption")) or title
-        hold = (originals.review_prohibited(candidate, downloaded, {"title": title})
+        review_trace = {}
+        hold = (originals.review_prohibited(candidate, downloaded, {"title": title}, diagnostic=review_trace)
                 if originals.official_reel(candidate) else originals.prohibited(candidate, downloaded, title))
         if not manual_revision and hold:
             if prefetched_review:
@@ -3487,7 +3488,11 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 "published", "approved", "waiting", "upload_uncertain", "rejected"} for r in items.values()):
             retain_media_retry(candidate, state, "review_duplicate_file")
             continue
-        if episode:
+        if review_trace.get("private_review"):
+            episode = ""
+            evidence = ("⚠️ اشارهٔ متنی به مسابقه مبهم است. خود ویدیو را بررسی کن. "
+                        "اگر تصاویر بازی یا بازپخش دارد یا حقوق تصویر و صدا مشخص نیست، رد کن.")
+        elif episode:
             evidence = "هویت برنامهٔ اختصاصی از عنوان یا برچسب رسمی احراز شد."
         elif manual_revision:
             evidence = "فایل لینک مستقیم عوض شده است. حقوق تصویر و صدای نسخهٔ جدید را بررسی کن."
