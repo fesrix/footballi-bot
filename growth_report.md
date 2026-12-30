@@ -1,6 +1,6 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-28 → 2026-12-26
+- Analytics window: 2026-09-29 → 2026-12-27
 - Tracked videos: 830
 - Queue size: 3
 - Uploads today: 1
@@ -14,7 +14,7 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
+- Found 0 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
@@ -25,17 +25,17 @@
 
 ### Comments
 - Found 9 new comments; reviewed 9.
-- Sent 0 replies, removed 2 comments, and kept 7 without a reply.
+- Sent 1 replies, removed 0 comments, and kept 8 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 323 | 3022324 | 1320792.0 | 2632 |
-| VIDEO | 465 | 435666 | 771220.0 | 778 |
-| SUMMARY | 19 | 44542 | 159568.0 | 85 |
-| POSHTE_KHAT | 14 | 8574 | 19786.0 | 17 |
+| SHORTS | 323 | 3107849 | 1353506.0 | 2678 |
+| VIDEO | 465 | 440282 | 776099.0 | 784 |
+| SUMMARY | 19 | 44557 | 159576.0 | 85 |
+| POSHTE_KHAT | 14 | 8594 | 19825.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
 | VIDEOCAST | 5 | 3908 | 10633.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-26 | Revision: 23e882cc2f49d4ca
+- Data through: 2026-12-27 | Revision: c0c838884a43fbd9
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 309 mature samples, preferred Tehran times: 11:00, 16:30
-- short: 231 mature samples, preferred Tehran times: 12:00, 19:00
+- main: 312 mature samples, preferred Tehran times: 11:00, 16:30
+- short: 233 mature samples, preferred Tehran times: 12:00, 19:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-30
