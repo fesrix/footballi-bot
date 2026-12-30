@@ -2131,7 +2131,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 951,
+      "attempt_count": 952,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2202,7 +2202,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 826,
+      "attempt_count": 827,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2257,7 +2257,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 575,
+      "attempt_count": 576,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6501,7 +6501,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085671,
+  "max_seen_video_id": 1085678,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -145368,8 +145368,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T10:31:58.709905+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-30T07:31:55.302404+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -145392,24 +145392,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 421,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 783,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798577376.055283,
@@ -216289,6 +216271,7 @@
   },
   "last_successful_run_slot": 999230,
   "footballi_recent_publications": {
+    "1085678": 1798615914.5241387,
     "1085671": 1798612288.1426601,
     "1085670": 1798612288.1426601,
     "1085669": 1798610515.8501499,
@@ -216387,17 +216370,43 @@
     "1085479": 1798531935.169454,
     "1085478": 1798531285.1293228,
     "1085476": 1798531285.1293228,
-    "1085474": 1798529479.0452292,
-    "1085464": 1798525899.3252974
+    "1085474": 1798529479.0452292
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T10:31:12.855813+03:30",
+    "fetched_at": "2026-12-30T11:01:22.150940+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085678,
+      "published_at": 1798614905.0,
+      "discovered_at": 1798615915.302216,
+      "url": "https://footballi.net/video/1085678/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "title": "همه گلهای بارسلونا در سال 2026",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | بارسلونا,رافینیا,گاوی,لامین یامال,فرمین لوپز",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-a7bc15f8-5922-412d-8d3b-75eea9123651.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/xRf31UTHDBBy3zGY0YgGGEf1TEnJlRscRRUY1Onm.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085678/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "source_published_at": 1798614905.0,
+      "source_first_seen_at": 1798615914.5241387,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798615915.3023846,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085671,
       "published_at": 1798612211.0,
@@ -216423,7 +216432,7 @@
       "discovery_timestamp": 1798612288.8160136,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085670,
@@ -216479,7 +216488,7 @@
       "discovery_timestamp": 1798610516.6764162,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1085666,
@@ -271368,8 +271377,7 @@
         "card": "پیشنهاد انتشار\nداداش زاده: فیروز کریمی به دنبال دیده شدن است\nhttps://footballi.net/video/1085669/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%D9%81%DB%8C%D8%B1%D9%88%D8%B2-%DA%A9%D8%B1%DB%8C%D9%85%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798610434.0\nویدیوی اصلی | 128 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4714,
         "decided_at": "2026-12-30T07:31:15.784045+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1085671": {
         "status": "rejected",
@@ -271381,8 +271389,16 @@
         "card": "پیشنهاد انتشار\n10 اشتباه و سوتی‌ فاحش در لیگ برتر هلند در سال ۲۰۲۶\nhttps://footballi.net/video/1085671/10-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D9%88-%D8%B3%D9%88%D8%AA%DB%8C-%D9%81%D8%A7%D8%AD%D8%B4-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D9%87%D9%84%D9%86%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798612211.0\nویدیوی اصلی | 519 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4715,
         "decided_at": "2026-12-30T07:31:15.783912+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
+      },
+      "footballi:1085678": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "e95a227eb1a2f16458c38ac57c50e111",
+        "generation": 1,
+        "sha256": "c6d67202892c803b94c9a4408e66df3beb11faf824a42b2952bf1520f7829a3e",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nهمه گلهای بارسلونا در سال 2026\nhttps://footballi.net/video/1085678/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798614905.0\nویدیوی اصلی | 2041 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798615875.7840571,
@@ -271390,10 +271406,7 @@
       "43D183CA6FCD",
       "8FBD5E36AAE0"
     ],
-    "receipts": {
-      "4717": "رد شد.",
-      "4718": "رد شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
