@@ -219,3 +219,64 @@ class OriginalsPolicyTests(unittest.TestCase):
             body = youtube.videos.return_value.insert.call_args.kwargs["body"]
             self.assertEqual(body["status"]["privacyStatus"], "public")
             self.assertEqual(state["published_metadata"]["test"]["originals_decision"], "approved")
+
+
+class PrivateReviewDiagnosticsTests(unittest.TestCase):
+    def test_archive_factor_and_decision_parity(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+
+        url = "https://www.instagram.com/reel/PrivateFixture/"
+        base = dict(source="instagram", source_url=url, title="روایت یک شهر",
+                    description="خانواده‌ها روی سکوها تیمشان را تشویق کردند",
+                    source_metadata={"ownerUsername": "footballiapp"})
+        clip = "گل اول بازی"
+        for fields, expected in (
+            ({}, None),
+            ({"description": "مراسم ورود دو تیم به زمین\n#گل"}, None),
+            ({"title": clip, "source_title": clip}, "primary_title"),
+            ({"source_title": clip}, "source_title"),
+            ({"source_metadata": dict(base["source_metadata"], title=clip, alt=clip)}, "metadata_title"),
+            ({"source_metadata": dict(base["source_metadata"], alt=clip)}, "source_alt"),
+            ({"description": "گل بازیکن میزبان به تیم مهمان"}, "caption_line"),
+            ({"instagram_raw_caption": "نوستالژی دربی"}, "caption_line"),
+            ({"title": clip, "description": "همراه با تصاویر بازی"}, "explicit_broadcast"),
+            ({"category": "FOOTBALL_BARTAR"}, "programme"),
+        ):
+            with self.subTest(expected=expected):
+                item = dict(base, **fields)
+                decision = policy.admission(item, {})
+                trace = {}
+                self.assertEqual(policy.admission(item, {}, diagnostic=trace), decision)
+                state = {"pending_queue": []}
+                output = StringIO()
+                with redirect_stdout(output):
+                    policy.repartition_queue(state, [item], approvals={})
+                self.assertFalse(state["pending_queue"])
+                self.assertEqual(bool(state["originals_waiting"]), expected is None)
+                self.assertNotIn("factor", item)
+                if expected:
+                    reason = "excluded_programme" if expected == "programme" else "excluded_content"
+                    self.assertEqual(state["originals_exclusions"], {"instagram:PrivateFixture": reason})
+                    self.assertEqual(output.getvalue().strip(),
+                                     f"[ORIGINALS] Archived source kind=instagram reason={reason} evidence={expected}")
+                else:
+                    self.assertEqual(output.getvalue(), "")
+
+    def test_strict_record_and_unknown_never_infer_from_private_review(self):
+        from contextlib import redirect_stdout
+        from io import StringIO
+
+        key = "instagram:Fixture"
+        item = dict(source="instagram", url="https://www.instagram.com/reel/Fixture/",
+                    source_metadata={"ownerUsername": "footballiapp", "hashtags": ["گل"]})
+        for fields, expected in (({}, "strict_footage"), ({"category": "SUMMARY"}, "category")):
+            output = StringIO()
+            with redirect_stdout(output):
+                policy.repartition_queue({"pending_queue": []}, [dict(item, **fields)],
+                                         approvals={key: {"route": "fixture"}})
+            self.assertIn("evidence=" + expected, output.getvalue())
+        output = StringIO()
+        with patch.object(policy, "admission", return_value=(None, "excluded_content")), redirect_stdout(output):
+            policy.repartition_queue({"pending_queue": []}, [item], approvals={})
+        self.assertIn("evidence=unknown", output.getvalue())

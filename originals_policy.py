@@ -145,7 +145,12 @@ def review_source_tags(candidate):
     return "" if is_default(tags) else tags
 
 
-def prohibited(candidate, *extra):
+def prohibited(candidate, *extra, diagnostic=None):
+    def excluded(code):
+        if diagnostic is not None:
+            diagnostic["factor"] = code
+        return "excluded_content"
+
     from scrapers import is_match_broadcast_footage, normalize_persian
 
     fields = {k: v for k, v in candidate.items() if k not in {
@@ -156,7 +161,7 @@ def prohibited(candidate, *extra):
     editorial = editorial_review_topic(candidate)
     if candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"} or (
             candidate.get("category") == "SUMMARY" and not editorial):
-        return "excluded_content"
+        return excluded("category")
     if blocked_programme(fields, *extra, force=True):
         return "excluded_programme"
     if editorial:
@@ -169,22 +174,22 @@ def prohibited(candidate, *extra):
                     or CLIP_TITLE.search(description)
                     or any(is_match_broadcast_footage(normalize_persian(value).casefold())
                            for value in _text_values(review_source_tags(candidate)))):
-                return "excluded_content"
+                return excluded("press_footage")
         if any(EXPLICIT_BROADCAST.search(re.sub(r"[-_/]", " ", normalize_persian(unquote(value)).casefold()))
                for value in _text_values((fields, extra))):
-            return "excluded_content"
+            return excluded("explicit_broadcast")
         for metadata in extra:
             if isinstance(metadata, dict):
                 title = normalize_persian(metadata.get("title") or "").casefold()
                 if CLIP_TITLE.search(title) and not editorial_review_topic(metadata):
-                    return "excluded_content"
+                    return excluded("extra_title")
         return ""
     for value in _text_values((fields, extra)):
         normalized = normalize_persian(unquote(value)).casefold()
         separated = re.sub(r"[-_/]", " ", normalized)
         if (is_match_broadcast_footage(separated) or "صحنه گل" in separated
                 or EXPLICIT_BROADCAST.search(separated)):
-            return "excluded_content"
+            return excluded("strict_footage")
     return ""
 
 
@@ -224,7 +229,7 @@ def _refereeing_report_lead(candidate):
     return ""
 
 
-def review_prohibited(candidate, *extra):
+def review_prohibited(candidate, *extra, diagnostic=None):
     """Private review only: generic tags are not proof of retransmitted footage."""
     from scrapers import normalize_persian, is_match_broadcast_footage
 
@@ -234,29 +239,35 @@ def review_prohibited(candidate, *extra):
     # Preserve all explicit programme, footage and mixed-footage signals.
     if owner_programme_hold(candidate, *extra):
         return "excluded_programme"
+    def excluded(code):
+        if diagnostic is not None:
+            diagnostic["factor"] = code
+        return reason
+
     def clean(value):
         return re.sub(r"[-_/]", " ", normalize_persian(unquote(value)).casefold())
     if any(EXPLICIT_BROADCAST.search(clean(value)) for value in _text_values((candidate, extra))):
-        return reason
+        return excluded("explicit_broadcast")
     metadata = candidate.get("source_metadata") or {}
     # Source title/alt and prose, as opposed to incidental tags or music labels.
-    primary = [candidate.get("title"), candidate.get("source_title"), metadata.get("title"),
-               metadata.get("alt")]
+    primary = [("primary_title", candidate.get("title")), ("source_title", candidate.get("source_title")),
+               ("metadata_title", metadata.get("title")), ("source_alt", metadata.get("alt"))]
     for entry in extra:
         if isinstance(entry, dict):
-            primary.append(entry.get("title"))
+            primary.append(("extra_title", entry.get("title")))
         elif isinstance(entry, str):
-            primary.append(entry)
+            primary.append(("extra_text", entry))
     editorial_signal = re.compile(r"مصاحبه|گفت\s*و?\s*گو|صحبت[\s‌]*(?:های|ها)|واکنش|درباره|نشست خبری|کنفرانس خبری|تحلیل|کارشناسی|نظر")
     referee_lead = _refereeing_report_lead(candidate)
-    for value in _text_values(primary):
+    for channel, value in ((code, text) for code, field in primary
+                           for text in _text_values(field)):
         text = clean(value)
         editorial = editorial_signal.search(text)
         clip = CLIP_TITLE.search(text)
         if (clip and (not editorial or clip.start() < editorial.start())
                 or is_match_broadcast_footage(text) and not editorial
                 and not (referee_lead and text == referee_lead)):
-            return reason
+            return excluded(channel)
     captions = [candidate.get("description"), candidate.get("instagram_raw_caption"),
                 candidate.get("source_editorial_description")]
     # An interview lead can contextualize a quotation on a later line,
@@ -273,20 +284,10 @@ def review_prohibited(candidate, *extra):
                                     and re.search(r"\bمی\s+\w+(?:یم|م)\b", text))
             if text and ((heading and not quoted_recollection) or (
                     is_match_broadcast_footage(text) and not context and not editorial_signal.search(text))):
-                return reason
+                return excluded("caption_line")
     if candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"}:
-        return reason
+        return excluded("category")
     return ""
-
-
-def review_exclusion_channel(candidate, reason):
-    if reason == "excluded_programme":
-        return "programme"
-    if not official_reel(candidate):
-        return "source"
-    if review_prohibited(candidate):
-        return "explicit_or_primary_source"
-    return "incidental_metadata"
 
 
 def owner_review(record):
@@ -314,14 +315,15 @@ def exclusion_fields(candidate, metadata, path, reason):
     return ",".join(fields) or "unknown"
 
 
-def admission(candidate, approvals):
+def admission(candidate, approvals, *, diagnostic=None):
     key = source_key(candidate.get("source_url") or candidate.get("url"))
     record = approvals.get(key) if key else None
     if record and record.get("route") == "manual_link" and key.startswith("footballi:"):
         return record, ""
     if record and owner_review(record):
         return record, "excluded_programme" if owner_programme_hold(candidate) else ""
-    reason = prohibited(candidate) if record else review_prohibited(candidate)
+    reason = (prohibited(candidate, diagnostic=diagnostic) if record
+              else review_prohibited(candidate, diagnostic=diagnostic))
     if reason:
         return None, reason
     return (record, "") if record else (None, "editorial_approval_missing")
@@ -433,10 +435,15 @@ def repartition_queue(state, candidates=(), *, approvals=None, rejected=()):
             exclusions.pop(key)
         if owner and item.get("programme_hold") == "excluded_content":
             item.pop("programme_hold")
-        _, reason = admission(item, approvals)
+        diagnostic = {}
+        _, reason = admission(item, approvals, diagnostic=diagnostic)
         if key and reason in ARCHIVED_REASONS and not manual:
             exclusions[key] = reason
-            print(f"[ORIGINALS] Archived source kind={key.split(':', 1)[0]} reason={reason} evidence={review_exclusion_channel(item, reason)}")
+            evidence = "programme" if reason == "excluded_programme" else "source"
+            if reason == "excluded_content" and official_reel(item):
+                # Strict records bypass private review. Never infer a field by retesting.
+                evidence = diagnostic.get("factor", "unknown")
+            print(f"[ORIGINALS] Archived source kind={key.split(':', 1)[0]} reason={reason} evidence={evidence}")
             continue
         if identity in rejected:
             reason = "telegram_rejected"
