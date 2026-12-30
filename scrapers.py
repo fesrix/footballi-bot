@@ -1030,6 +1030,12 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             "username": [refresh_url or "footballiapp"],
             "resultsLimit": 1 if refresh_url else 6,
         }
+        if not refresh_url:
+            # Include the entire local eligibility window plus boundary slack.
+            # A newly pinned Reel is eligible too. Never use last scan as cutoff.
+            cutoff = datetime.fromtimestamp(now - 48 * 3600 - 60, timezone.utc)
+            run_input.update(onlyPostsNewerThan=cutoff.strftime("%Y-%m-%dT%H:%M:%S"),
+                             skipPinnedPosts=False)
         print("[APIFY] Fetching latest HD Reels from @footballiapp Instagram...")
         actor = client.actor("apify/instagram-reel-scraper")
         call_kwargs = {"run_input": run_input}
@@ -1092,6 +1098,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
                 retry_after = transport.retry_after
                 blocked = _apify_status(exc) in {401, 403, 429} or retry_after > 0
 
+        window = {}
         raw_reels = []
         exclusions = state.get("originals_exclusions", {}) if originals_review else {}
         # Only reconsider recently returned official items with a demonstrated
@@ -1143,6 +1150,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             source_rows += 1
             published_at = parse_published_timestamp(item.get("timestamp"))
             if not refresh_url:
+                window[key] = published_at or 0
                 reason = ("older_than_48h" if is_video_too_old("", published_at=published_at)
                           else known.get(key) or ("seen_media" if video_url in seen_mp4s
                           else "duplicate_row" if key in returned_keys else ""))
@@ -1208,6 +1216,7 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             else:
                 fetch_status["outcome"] = "incomplete"
         if not refresh_url:
+            raw_reels.sort(key=lambda row: row["published_at"] or 0, reverse=True)
             # A clean empty dataset needs positive evidence the feed work
             # completed. One successful profile request alone cannot prove it.
             enough_finished = counters and counters[0] >= (1 if source_rows else 2)
@@ -1216,11 +1225,23 @@ def fetch_instagram_reels(state: dict, *, originals_review=False, refresh_url=""
             if complete:
                 if health.get("failures"):
                     print("[APIFY] Instagram scan recovered.")
+                # Successful transport controls cost, not proof of feed freshness.
+                signature = hashlib.sha256("|".join(sorted(window)).encode()).hexdigest()
+                repeated = bool(window) and state.get("instagram_profile_window") == signature
+                state["instagram_profile_window"] = signature
+                latest = max(window.values(), default=0)
+                stamp = datetime.fromtimestamp(latest, timezone.utc).strftime("%Y-%m-%dT%H:%MZ") if latest else "unknown"
+                capped = source_rows >= run_input["resultsLimit"]
+                print(f"[APIFY] Profile window unique={len(window)} latest={stamp} repeated={repeated} capped={capped}.")
+                if repeated or capped:
+                    print("[APIFY] Feed freshness unconfirmed. Repeated IDs or a full six-row sample cannot rule out unseen Reels.")
                 state["last_apify_check"] = time.time()
                 print(f"[APIFY] Successful scan cooldown restarted ({cooldown_hours:g}h); profile limit=6.")
                 state.pop("instagram_discovery", None)
                 print(f"[APIFY] Instagram scan complete; source records={source_rows}, new candidates={len(raw_reels)}.")
             else:
+                if fetch_status is not None and not blocked:
+                    fetch_status["outcome"] = "incomplete"
                 source_failed = bool(failed_rows or (counters and counters[1]))
                 actor_failed = status in {"FAILED", "TIMED-OUT", "ABORTED"}
                 if source_rows and (source_failed or actor_failed or issue or invalid_rows):

@@ -36,6 +36,26 @@ class InstagramDiscoveryHealthTests(unittest.TestCase):
             result = scrapers.fetch_instagram_reels(state, originals_review=review, refresh_url=exact)
         return result, client, output.getvalue()
 
+    def test_shuffled_full_windows_are_not_evidence_of_freshness(self):
+        rows = [dict(ROW, url=URL.replace("01", f"{i:02}"), timestamp=f"2026-12-15T{clock}:00Z")
+                for i, clock in enumerate(("18:12", "17:22", "20:08", "17:11", "17:18", "18:01"))]
+        state = {"uploaded_urls": [r["url"] for r in rows]}
+        for order, repeated in ((range(6), False), ([0, 2, 5, 3, 1, 4], True)):
+            items, client, log = self.scan(state, [rows[i] for i in order], run_log(), force=True)
+            self.assertFalse(items)
+            client.actor.return_value.call.assert_called_once()
+            args = client.actor.return_value.call.call_args.kwargs["run_input"]
+            self.assertEqual(args, {"username": ["footballiapp"], "resultsLimit": 6,
+                                    "onlyPostsNewerThan": "2026-12-13T20:14:00", "skipPinnedPosts": False})
+            self.assertIn(f"latest=2026-12-15T20:08Z repeated={repeated} capped=True", log)
+            self.assertIn("freshness unconfirmed", log)
+        self.scan(state, rows, run_log())[1].actor.assert_not_called()
+        before = state["instagram_profile_window"]
+        self.scan(state, rows[:1], run_log(1, 1), force=True)
+        self.assertEqual(state["instagram_profile_window"], before)
+        items, _, _ = self.scan({}, rows, run_log())
+        self.assertEqual([r["url"] for r in items], [rows[i]["url"] for i in (2, 0, 5, 1, 4, 3)])
+
     def test_terminal_failure_overrides_succeeded_and_force_cannot_bypass_block(self):
         state = {"last_apify_check": NOW - 3600}
         items, client, log = self.scan(state, [], run_log(1, 1, block=True), force=True)
