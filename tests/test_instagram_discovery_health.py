@@ -197,13 +197,22 @@ class InstagramDiscoveryHealthTests(unittest.TestCase):
         self.assertNotRegex(log, "signature|secret|private|https://")
 
     def test_force_scans_once_before_crawl_and_reaches_private_review(self):
+        self._run_card("نظر هواداران تیم نمونه درباره بازی امروز")
+
+    def test_ambiguous_scan_sends_one_private_warning_without_ai(self):
+        card, calls = self._run_card("جشن سکوها در شهر ما\nخانواده‌ها تا پیش از گل تیم میزبان هم تشویق می‌کردند")
+        self.assertIn("مبهم", card["evidence"])
+        self.assertEqual(card["status"], "waiting")
+        self.assertEqual(calls, 0)
+
+    def _run_card(self, caption):
         client, reviewer, log = Mock(), Mock(), io.StringIO()
         client.actor.return_value.call.return_value = RUN
         client.log.return_value.get.return_value = run_log()
         instant = scrapers._APIFY_TRIAL_START + 4000
         client.dataset.return_value.iterate_items.return_value = [
             dict(ROW, timestamp=instant-60, url="https://www.instagram.com/reel/FixtureId07/",
-                 caption="نظر هواداران تیم نمونه درباره بازی امروز")]
+                 caption=caption)]
         def crawl(state, **kwargs):
             client.actor.return_value.call.assert_called_once()
             self.assertEqual(state["last_apify_check"], instant)
@@ -225,7 +234,7 @@ class InstagramDiscoveryHealthTests(unittest.TestCase):
              patch.object(uploader, "download_candidate", side_effect=download), \
              patch.object(uploader, "get_exact_video_dimensions", return_value=(1080,1920,115)), \
              patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None,-4)), \
-             patch.object(uploader.originals, "audit_with_ai", return_value="ai_unavailable"), \
+             patch.object(uploader.originals, "audit_with_ai", return_value="ai_unavailable") as audit, \
              patch("apify_client.ApifyClient.with_custom_http_client", return_value=client), \
              patch.object(scrapers.time, "time", return_value=instant), \
              patch.dict(os.environ, {"APIFY_TOKEN": "fixture", "APIFY_FORCE_CHECK": "true",
@@ -241,3 +250,4 @@ class InstagramDiscoveryHealthTests(unittest.TestCase):
         client.actor.return_value.call.assert_called_once()
         self.assertIn("decision=card_sent", log.getvalue())
         self.assertIn("Cooldown active (4.0h", log.getvalue())
+        return reviewer.send_card.call_args.args[0], audit.call_count

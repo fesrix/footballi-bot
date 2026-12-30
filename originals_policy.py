@@ -229,7 +229,87 @@ def _refereeing_report_lead(candidate):
     return ""
 
 
-def review_prohibited(candidate, *extra, diagnostic=None):
+# Match descriptions of the footage itself independently of surrounding
+# editorial language. A discussion, poll or hashtag cannot clear another clip.
+_REEL_FOOTAGE = re.compile(
+    r"^(?:نوستالژی|آرشیو) (?:دربی|شهرآورد|بازی|دیدار|مسابقه)\b|"
+    r"خلاصه (?:بازی|دیدار|مسابقه)|بازی کامل|پخش (?:زنده|مستقیم) (?:بازی|دیدار|مسابقه)|"
+    r"(?:تصاویر|فیلم|ویدیو|بازپخش|تکرار|صحنه|صحنه های|لحظات حساس) (?:ای از |از )?(?:گل|بازی|مسابقه|دیدار|پنالتی|درگیری)\b|"
+    r"(?:گل های|گلهای|تمام گل ها) (?:بازی|دیدار|مسابقه|برتر)\b|"
+    r"هایلایت (?:بازی|مسابقه|دیدار)|ضربات پنالتی بازی|زاویه پشت دروازه|"
+    r"\b(?:match highlights|full match|goal replay|match clips?)\b"
+)
+_REEL_CLIP = re.compile(
+    r"(?:^|[|+؛:])\s*(?:گل|سوپرگل|مهار|سیو|هایلایت|highlights?|goals?)\b|"
+    r"\bگل (?!را\b)(?:[آ-ی]+ ){1,5}(?:به|مقابل|برابر) \S+"
+)
+
+
+def _reel_footage_signal(candidate, extra):
+    from scrapers import normalize_persian
+
+    metadata = candidate.get("source_metadata") or {}
+    fields = (candidate.get("title"), candidate.get("source_title"), metadata.get("title"),
+              metadata.get("alt"), candidate.get("description"), candidate.get("instagram_raw_caption"),
+              candidate.get("source_editorial_description"), extra)
+    for value in _text_values(fields):
+        for line in re.sub(r"#[^\s#]+", "", value).splitlines():
+            text = re.sub(r"[-_/]", " ", normalize_persian(unquote(line)).casefold())
+            text = re.sub(r"^[^\w]+", "", text)
+            if _REEL_FOOTAGE.search(text):
+                return True
+            if re.search(r"(?:به همراه|همراه با|حاوی|شامل|ویدیو|تصاویر|بازپخش|میکس|[|+])\s*"
+                         r"(?:گل|مهار|سیو|هایلایت|صحنه های بازی)\b", text):
+                return True
+            # Interpret speech within one clause only. A nearby question or
+            # interview label must never override a separate clip heading.
+            for clause in re.split(r"[؛.!؟?|+]", text):
+                clause = re.sub(r"^[^\w]+", "", clause)
+                if not _REEL_CLIP.search(clause):
+                    continue
+                if re.search(r"\b(?:گفتیم|زدیم|زدم|خوردیم|می زدیم|می زدم|"
+                             r"می خوردیم|می خواستیم|معتقدیم|شدیم|کردیم|بودم|بودیم)\b", clause):
+                    continue
+                if re.match(r"(?:چرا|آیا|چطور|چگونه|مصاحبه|تحلیل|کارشناسی|نشست خبری|نظر|واکنش|صحبت های)\b", clause):
+                    continue
+                return True
+    return False
+
+
+def review_prohibited(candidate, *extra, diagnostic=None, allow_ambiguous=True):
+    """Only relax weak text matches for new private reviews of official Reels."""
+    trace = {}
+    reason = _review_rule(candidate, *extra, diagnostic=trace)
+    if diagnostic is not None:
+        diagnostic.update(trace)
+    if reason == "excluded_programme" or not official_reel(candidate):
+        return reason
+    raw = candidate.get("instagram_raw_caption")
+    if _reel_footage_signal(candidate, extra):
+        if diagnostic is not None and not reason:
+            diagnostic["factor"] = "explicit_clip"
+        return "excluded_content"
+    if (not allow_ambiguous or not isinstance(raw, str) or not raw.strip()
+            or reason != "excluded_content"
+            or trace.get("factor") not in {"primary_title", "source_title", "metadata_title",
+                                           "source_alt", "caption_line", "extra_title"}):
+        return reason
+    from source_packaging import contains_source_instruction
+    from scrapers import normalize_persian
+
+    # Keep live play-by-play under the existing specialist referee check.
+    if (candidate.get("category") in {"FOOTBALL_BARTAR", "SHABHAYE_FOOTBALLI"}
+            or len(raw) > 5000 or contains_source_instruction(raw)
+            or not re.search(r"[آ-ی]", re.sub(r"#[^\s#]+", "", raw))
+            or re.match(r"^(?:در جریان|در حین|در طول) (?:بازی|دیدار|مسابقه)\b",
+                        normalize_persian(candidate.get("title") or ""))):
+        return reason
+    if diagnostic is not None:
+        diagnostic["private_review"] = True
+    return ""
+
+
+def _review_rule(candidate, *extra, diagnostic=None):
     """Private review only: generic tags are not proof of retransmitted footage."""
     from scrapers import normalize_persian, is_match_broadcast_footage
 
