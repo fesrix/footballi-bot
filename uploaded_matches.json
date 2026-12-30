@@ -2131,7 +2131,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 947,
+      "attempt_count": 948,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2202,7 +2202,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 822,
+      "attempt_count": 823,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2257,7 +2257,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 571,
+      "attempt_count": 572,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3443,7 +3443,7 @@
     "count": 1
   },
   "last_upload_timestamp": 1798565485.270852,
-  "last_apify_check": 1798584730.0276725,
+  "last_apify_check": 1798609537.7890892,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -6501,7 +6501,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085664,
+  "max_seen_video_id": 1085666,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -145368,7 +145368,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-30T09:01:39.765074+03:30",
+    "finished_at": "2026-12-30T05:46:01.423698+00:00",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -145387,29 +145387,11 @@
       "priority_approved": 0
     },
     "learning": {
-      "revision": "b7a88d22fadde68c",
+      "revision": "23e882cc2f49d4ca",
       "changes": [
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 420,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 782,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798577376.055283,
@@ -215992,6 +215974,7 @@
   },
   "last_successful_run_slot": 999227,
   "footballi_recent_publications": {
+    "1085666": 1798609561.0590894,
     "1085664": 1798608684.8087761,
     "1085660": 1798592500.519598,
     "1085659": 1798588875.7433534,
@@ -216090,17 +216073,43 @@
     "1085463": 1798524099.125734,
     "1085462": 1798521514.9944112,
     "1085455": 1798500669.9892373,
-    "1085453": 1798497449.2279093,
-    "1085452": 1798497327.4201987
+    "1085453": 1798497449.2279093
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-30T09:00:54.322207+03:30",
+    "fetched_at": "2026-12-30T09:15:40.281140+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085666,
+      "published_at": 1798609243.0,
+      "discovered_at": 1798609561.4234505,
+      "url": "https://footballi.net/video/1085666/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%DA%A9%D9%87-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D8%A7%D8%B8-%D8%A8%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF%D8%8C-%D8%A7%D9%84%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%D8%B4%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%DA%A9%D9%86%D9%86%D8%AF",
+      "title": "داداش زاده: کسانی که با تارتار با الفاظ بد صحبت می کردند، الان رویشان می شود صحبت کنند؟",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | مهدی تارتار,پرسپولیس,بهزاد داداش‌زاده,لیگ برتر ایران,سلام تهران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/30/tus-8a6d5754-1c23-4ac3-aa99-81e097518181.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/F4Ie4MtY95UPuu2atjBAWMrX4BbWaQScKn95ZMc9.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085666/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%DA%A9%D9%87-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D8%A7%D8%B8-%D8%A8%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF%D8%8C-%D8%A7%D9%84%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%D8%B4%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%DA%A9%D9%86%D9%86%D8%AF",
+      "source_published_at": 1798609243.0,
+      "source_first_seen_at": 1798609561.0590894,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798609561.4236598,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085664,
       "published_at": 1798608603.0,
@@ -270938,6 +270947,15 @@
         },
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "-i8LNrWwCeM"
+      },
+      "footballi:1085666": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "b2491764cccc66b9c79572fe7fab24f0",
+        "generation": 1,
+        "sha256": "59efb58a2f6a64069da349bdb41e5957adfe1a8130dfed285a99ca6207e60c60",
+        "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+        "card": "پیشنهاد انتشار\nداداش زاده: کسانی که با تارتار با الفاظ بد صحبت می کردند، الان رویشان می شود صحبت کنند؟\nhttps://footballi.net/video/1085666/%D8%AF%D8%A7%D8%AF%D8%A7%D8%B4-%D8%B2%D8%A7%D8%AF%D9%87-%DA%A9%D8%B3%D8%A7%D9%86%DB%8C-%DA%A9%D9%87-%D8%A8%D8%A7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%A7%D9%84%D9%81%D8%A7%D8%B8-%D8%A8%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF%D8%8C-%D8%A7%D9%84%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%D8%B4%D8%A7%D9%86-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF-%D8%B5%D8%AD%D8%A8%D8%AA-%DA%A9%D9%86%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798609243.0\nویدیوی اصلی | 190 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798577325.1062672,
