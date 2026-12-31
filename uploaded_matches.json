@@ -2159,7 +2159,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1019,
+      "attempt_count": 1020,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2230,7 +2230,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 894,
+      "attempt_count": 895,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2285,7 +2285,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 643,
+      "attempt_count": 644,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6587,7 +6587,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085919,
+  "max_seen_video_id": 1085921,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -151524,14 +151524,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T16:44:31.213823+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2026-12-31T17:01:48.408460+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
-      "short": 1,
+      "main": 0,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -151547,24 +151547,15 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1,
-      "published_tehran": "16:43"
+      ]
     },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "end_screen_video_ids": [
-      "FLNM1gsp7qc"
-    ],
     "telegram_proposals": {
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 447,
         "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 800,
+        "quality_or_format_rejected": 801,
         "missing_audio": 7
       }
     },
@@ -226047,20 +226038,84 @@
         "has_replied": false,
         "policy_version": 2,
         "review_flag": "review_unconfirmed"
+      },
+      "UgyO8w9twm28awoFQr14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f74da204581718072d292ba89658ad138740d52971f9f25be65f6b322c012464",
+        "reviewed_at": 1798723918,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwwVHfVrlSqXjv-RCR4AaABAg.Af1rvXh5UDKAf4fa9rMdX5": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "e3141304d91c7cec74fd9690b88d01cc5f7311e1eb69b5e2c48fc35477f053ef",
+        "reviewed_at": 1798723918,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyhSxfCMVJXiXc9zLV4AaABAg.Af1mMTEPYAsAf4KlypqxwV": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "2a9f593e0793e6f42efc8a9ac689855b20d90565a128073c4bf1280d465ff847",
+        "reviewed_at": 1798723918,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyH35LVH7FfwMECiN4AaABAg.Af1k9h2Zxs4Af3suWgnPhV": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "3f00f85c1f661440894f097629eceb175d0d02885c2020f90cfd5fc1e52fe4f2",
+        "reviewed_at": 1798723918,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxyH35LVH7FfwMECiN4AaABAg.Af1k9h2Zxs4Af41aWRPORu": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "e5ca3b2ff9b3506bd6753791343f13e29014c0d041599298aed6f18d02949b28",
+        "reviewed_at": 1798723919,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxl7ByxNQpWqowbdxR4AaABAg.Af1d7Qt0oGeAf4f9UCLbqI": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "5f4bd12c0c63a5665a77ba6ee7020b6db65c80179c86eb9be0632051909fc4db",
+        "reviewed_at": 1798723919,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxl7ByxNQpWqowbdxR4AaABAg.Af1d7Qt0oGeAf4oadfGWT8": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "fc1d56e62f19fe538c8577b3292a4468d59f5eae73da9eb7b8d18b27a0354644",
+        "reviewed_at": 1798723919,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxfG8z4NkKVfF5rYoV4AaABAg.Af1bzy_gzUfAf4gDejzwKk": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "a34a56fedd9258d990c387811dd5aef4f724fd6bd0a9ba0cfe00eb8dfdf7e81c",
+        "reviewed_at": 1798723919,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 113,
+      "read": 121,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 8,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -226072,14 +226127,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 113,
+      "read_units": 121,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTWsxNlFYbE9WRUYzVFVSck1VMVVWWE5OVkdNMVQwUlplazFFU1RGTlJFRjNUMVJWZUU1VGQybFdWMlF6V2xkUmVWWkZXbFZhTTJSNVVrWnNTazFIU1hoTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JGcEVTbFZTYkZKdVpETktSVmRWYTNkWmFrVjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTVU1Nlp6Qk9hbFV5VGtSak5FMUVaM05OVkdNMVQwUlZNMDlFVVRKT1ZGa3dUbnBuZDA5RGQybFdWMlEyWVZad2NWRjZaekJoVlU0ellqSTRNV0l5ZEZKWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2NGZHRjRVJQUkZKd1VUTmtkbUo2Vm5aaE1VWmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -226411,18 +226466,18 @@
             "conversation.model_banter_keep": 31,
             "conversation.model_delete": 10,
             "other.removed": 4,
-            "conversation.model_no_reply_needed": 23,
+            "conversation.model_no_reply_needed": 24,
             "conversation.model_reply": 9,
             "conversation.ready": 1,
             "conversation.model_criticism_keep": 23,
-            "nested.model_banter_keep": 15,
+            "nested.model_banter_keep": 20,
             "nested.model_no_reply_needed": 4,
             "conversation.sent": 1,
             "conversation.model_uncertain_keep": 4,
             "conversation.moderation_unconfirmed": 6,
             "conversation.review_unconfirmed": 6,
             "nested.model_uncertain_keep": 6,
-            "nested.model_criticism_keep": 4,
+            "nested.model_criticism_keep": 6,
             "conversation.draft_anchor_mismatch": 6,
             "conversation.insufficient_reply_quality": 8,
             "conversation.draft_club_only": 1,
@@ -226437,8 +226492,9 @@
       }
     }
   },
-  "last_successful_run_slot": 999290,
+  "last_successful_run_slot": 999291,
   "footballi_recent_publications": {
+    "1085921": 1798723894.6115448,
     "1085919": 1798722794.1656864,
     "1085918": 1798722794.1656864,
     "1085916": 1798722794.1656864,
@@ -226537,17 +226593,45 @@
     "1085708": 1798628486.3188105,
     "1085704": 1798628486.3188105,
     "1085703": 1798626673.2571325,
-    "1085685": 1798619474.8813913,
-    "1085679": 1798617701.3068726
+    "1085685": 1798619474.8813913
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T16:42:41.116820+03:30",
+    "fetched_at": "2026-12-31T17:00:56.133444+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085921,
+      "published_at": 1798723790.0,
+      "discovered_at": 1798723895.5877678,
+      "url": "https://footballi.net/video/1085921/%D9%81%D8%B1%D8%B6%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D8%B3%D8%AA%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%87%D8%AA-%D8%AA%D8%B1%DB%8C%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D9%85",
+      "title": "فرضی‌زاده: می‌دانستم امروز هت‌تریک می‌کنم!",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,فوتبال بانوان,ورزش زنان,وارش نوشهر,ایستا البرز,آیدا فرضی‌ زاده",
+      "source_editorial_description": "صحبت‌های آیدا فرضی‌زاده مهاجم ایستا بعد از هت‌تریک مقابل وارش نوشهر در لیگ برتر فوتبال بانوان",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-4cd24deb-9796-495d-8079-031d2eb51e0a.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/ScItM6xrL99Suti8o6qv1KvZSPSqXWvZEVTpBWyd.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085921/%D9%81%D8%B1%D8%B6%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%DB%8C-%D8%AF%D8%A7%D9%86%D8%B3%D8%AA%D9%85-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%87%D8%AA-%D8%AA%D8%B1%DB%8C%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D9%85",
+      "source_published_at": 1798723790.0,
+      "source_first_seen_at": 1798723894.6115448,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798723895.5879376,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085919,
       "published_at": 1798722677.0,
