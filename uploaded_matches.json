@@ -2171,7 +2171,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1035,
+      "attempt_count": 1036,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2242,7 +2242,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 910,
+      "attempt_count": 911,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2297,7 +2297,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 659,
+      "attempt_count": 660,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6617,7 +6617,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086011,
+  "max_seen_video_id": 1086016,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -151862,8 +151862,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T22:32:00.551776+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-31T19:31:20.901940+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -151886,24 +151886,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 447,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 810,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 9,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -227030,6 +227012,8 @@
   },
   "last_successful_run_slot": 999302,
   "footballi_recent_publications": {
+    "1086016": 1798745479.4088564,
+    "1086015": 1798745479.4088564,
     "1086011": 1798743688.2346344,
     "1085999": 1798741890.0794196,
     "1085974": 1798736500.6309767,
@@ -227127,18 +227111,70 @@
     "1085765": 1798642896.4908826,
     "1085762": 1798641085.790976,
     "1085761": 1798641085.790976,
-    "1085758": 1798641085.790976,
-    "1085757": 1798641085.790976,
-    "1085756": 1798641085.790976
+    "1085758": 1798641085.790976
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T22:30:57.025714+03:30",
+    "fetched_at": "2026-12-31T23:00:50.180218+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086016,
+      "published_at": 1798744058.0,
+      "discovered_at": 1798745479.9705458,
+      "url": "https://footballi.net/video/1086016/%D9%85%D8%B1%D9%88%D8%B1-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%88-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "title": "مرور اتفاقات و داستان های جهان در سال 2026",
+      "description": "با اپلیکیشن و سایت فوتبالی خودتان را در زمین مسابقه یا روی سکوها احساس کنید | فوتبال 120,حواشی,حواشی فوتبال,حواشی جالب,اتفاقات",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-d3e99bf1-62f3-4a76-8bc3-c09d9d53cbb1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/CD43RLc7zwtGFSOb72Ci5TIldkUFKX9D7tHScN8J.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086016/%D9%85%D8%B1%D9%88%D8%B1-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%88-%D8%AF%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "source_published_at": 1798744058.0,
+      "source_first_seen_at": 1798745479.4088564,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798745479.9707763,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1086015,
+      "published_at": 1798743716.0,
+      "discovered_at": 1798745480.9017031,
+      "url": "https://footballi.net/video/1086015/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%85%D8%B1%D9%88%D8%B1-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%87%D9%81%D8%AA%D9%87-10-%D8%AF%DB%8C",
+      "title": "خارج از دید؛ مرور حواشی و اتفاقات هفته (10 دی)",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | فوتبال 120,حواشی,خارج از دید,حواشی جالب,حواشی فوتبال جهان",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-ddcaa42a-f4c8-4d82-a87c-7bcf0c5e6e93.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/douCHWhAwW9aSWAC4LFNa1LhXQp1acsOShZqbBwv.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086015/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%85%D8%B1%D9%88%D8%B1-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%87%D9%81%D8%AA%D9%87-10-%D8%AF%DB%8C",
+      "source_published_at": 1798743716.0,
+      "source_first_seen_at": 1798745479.4088564,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798745480.9019086,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1086011,
       "published_at": 1798742756.0,
@@ -284312,6 +284348,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nجای خالی گواردیولا و کلوپ؛ دوران افول پریمیر لیگ\nhttps://footballi.net/video/1086011/%D8%AC%D8%A7%DB%8C-%D8%AE%D8%A7%D9%84%DB%8C-%DA%AF%D9%88%D8%A7%D8%B1%D8%AF%DB%8C%D9%88%D9%84%D8%A7-%D9%88-%DA%A9%D9%84%D9%88%D9%BE-%D8%AF%D9%88%D8%B1%D8%A7%D9%86-%D8%A7%D9%81%D9%88%D9%84-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D8%B1-%D9%84%DB%8C%DA%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798742756.0\nویدیوی اصلی | 412 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4892
+      },
+      "footballi:1086015": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "db309c9c89c369c6123830018930351e",
+        "generation": 1,
+        "sha256": "0d09274d0af7f2547ad5491c1fd5c12f1d8793c11902526c8a8c3344b2ab2c55",
+        "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nخارج از دید؛ مرور حواشی و اتفاقات هفته (10 دی)\nhttps://footballi.net/video/1086015/%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF-%D9%85%D8%B1%D9%88%D8%B1-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D9%88-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%87%D9%81%D8%AA%D9%87-10-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798743716.0\nویدیوی اصلی | 290 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798737151.0649748,
