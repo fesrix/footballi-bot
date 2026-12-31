@@ -2151,7 +2151,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1000,
+      "attempt_count": 1001,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2222,7 +2222,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 875,
+      "attempt_count": 876,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2277,7 +2277,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 624,
+      "attempt_count": 625,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3473,7 +3473,7 @@
     "count": 0
   },
   "last_upload_timestamp": 1798657426.662363,
-  "last_apify_check": 1798664679.5091536,
+  "last_apify_check": 1798695133.944379,
   "playlists": {
     "SUMMARY": "PLc20gneNt7W0",
     "SHORTS": "PLfu5X5snZYqc",
@@ -148688,7 +148688,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T08:31:41.907934+03:30",
+    "finished_at": "2026-12-31T09:02:22.761346+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -222556,22 +222556,54 @@
         "reviewed_at": 1798693317,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyi1Bo5EpG8CCXigpl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "9a914ce567d9205f14633d5fd5681856bd624c9388b9d7fbf97caff83154a572",
+        "reviewed_at": 1798695160,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzrw_8_YpzH89SaKyp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "73d3e00e79a42acaf7e9475dcff5d042c76c0af4dfea2ee65859528d7ab710bf",
+        "reviewed_at": 1798695160,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzt7f9WxzZfjmY-Rn54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "73d3e00e79a42acaf7e9475dcff5d042c76c0af4dfea2ee65859528d7ab710bf",
+        "reviewed_at": 1798695160,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzunc62adcoXhGyECp4AaABAg": {
+        "status": "deleted",
+        "reason": "FAMILY_ABUSE",
+        "hash": "e3b649231f144868fadac546d9d97822009fbaab1e72fe8c81f1a7e9b8d5a734",
+        "reviewed_at": 1798695162,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 472,
-      "write": 1050,
-      "moderation_write": 750
+      "read": 483,
+      "write": 1100,
+      "moderation_write": 800
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 3,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -222581,14 +222613,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 472,
-      "write_units": 1050,
-      "moderation_write_units": 750
+      "read_units": 483,
+      "write_units": 1100,
+      "moderation_write_units": 800
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcVkzbE9lazAwVDBSUk1FMXFaM05OVkdNMVQwUkplVTU2U1ROTmVtYzBUa1JSZVU5RGQybFdWMlEwVVcxb1ZsSlZNVXBpVjJSNFdURm5lRlZZU1RCTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1EyRkdWa1pVVld4MFdqTkdhbGRFUmxKamFsRjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU5VVVYcE9SRlY2VFZSWk1VMTZUWE5OVkdNMVQwUkZOVTVFVFRCT1ZFMTRUbXBWZWsxNWQybFdWMlF6VTJwRmVFMHpSbE5XUjFZMFVrVjRNVkl4U2xCa1JGSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MwMVVSWHBqVmtwVldsaG9SVlJJVmtoVmF6a3dUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -222917,13 +222949,13 @@
             "tactics.review_unconfirmed": 1
           },
           "2026-12-31": {
-            "conversation.model_banter_keep": 14,
-            "conversation.model_delete": 3,
-            "other.removed": 1,
+            "conversation.model_banter_keep": 15,
+            "conversation.model_delete": 4,
+            "other.removed": 2,
             "conversation.model_no_reply_needed": 7,
             "conversation.model_reply": 1,
             "conversation.ready": 1,
-            "conversation.model_criticism_keep": 7,
+            "conversation.model_criticism_keep": 9,
             "nested.model_banter_keep": 9,
             "nested.model_no_reply_needed": 2,
             "conversation.sent": 1,
@@ -222937,7 +222969,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999274,
+  "last_successful_run_slot": 999275,
   "footballi_recent_publications": {
     "1085857": 1798673492.8382554,
     "1085854": 1798673492.8382554,
@@ -223042,7 +223074,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T08:31:03.787117+03:30",
+    "fetched_at": "2026-12-31T09:00:57.445738+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
