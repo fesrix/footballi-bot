@@ -372,3 +372,65 @@ class ContextualPolicyTests(unittest.TestCase):
                      "گل مهاجم به تیم مهمان از زاویه پشت دروازه"):
             with self.subTest(text=text):
                 self.assertEqual(policy.review_prohibited(self.candidate(text)), "excluded_content")
+
+
+class ManualReelLinkReviewTests(unittest.TestCase):
+    def test_all_new_official_reels_have_private_link_and_hard_hold_stays(self):
+        clip = reel("GoalClip001", title="خلاصه بازی سپیدار و باران")
+        report = reel("Report001")
+        foreign = reel("Other001", source_metadata={"ownerUsername":"other"})
+        programme = reel("Programme001", title="فوتبال برتر")
+        state = {"pending_queue": [], "originals_waiting": [], "telegram_review": {"items": {}}}
+        policy.repartition_queue(state, [clip, report, foreign, programme], approvals={})
+        self.assertEqual(set(state["instagram_review_links"]), {
+            telegram.source_id(clip), telegram.source_id(report), telegram.source_id(programme)})
+        self.assertTrue(report["instagram_private_review_required"])
+        self.assertEqual(state["pending_queue"], [])
+        self.assertIn(telegram.source_id(clip), state["originals_exclusions"])
+        self.assertIn(telegram.source_id(programme), state["originals_exclusions"])
+        self.assertNotIn(clip, state["originals_waiting"])
+        self.assertEqual(telegram.approvals_for(state), {})
+
+        reviewer = telegram.TelegramReview("fixture", 123)
+        persist = Mock()
+        with patch.dict(os.environ, {"FOOTBALLI_TELEGRAM_PREVIEW_ONLY": ""}), \
+             patch.object(reviewer, "call", return_value={"message_id": 321}) as send:
+            count = reviewer.flush_instagram_review_links(state, time.monotonic()+60, persist, blocked_only=True)
+            self.assertEqual(count, 2)
+            payload = send.call_args.kwargs
+            self.assertEqual(payload["chat_id"], 123)
+            self.assertIn("https://www.instagram.com/reel/GoalClip001/", payload["text"])
+            self.assertIn("https://www.instagram.com/reel/Programme001/", payload["text"])
+            self.assertNotIn("Report001", payload["text"])
+            self.assertNotIn("reply_markup", payload)
+            self.assertTrue(payload["link_preview_options"]["is_disabled"])
+            self.assertEqual(reviewer.flush_instagram_review_links(state, time.monotonic()+60, persist, blocked_only=True), 0)
+            send.assert_called_once()
+            state["telegram_review"]["items"][telegram.source_id(report)] = {"status": "waiting", "message_id": 322}
+            self.assertEqual(reviewer.flush_instagram_review_links(state, time.monotonic()+60, persist), 0)
+            self.assertEqual(state["instagram_review_links"][telegram.source_id(report)]["status"], "covered_by_card")
+            send.assert_called_once()
+
+    def test_no_old_archived_uploaded_rejected_or_nonofficial_links_reopened(self):
+        archived, uploaded, rejected = [reel(code) for code in ("Archived001", "Uploaded001", "Rejected001")]
+        state = {"pending_queue": [], "originals_waiting": [],
+                 "originals_exclusions": {telegram.source_id(archived): "excluded_content"},
+                 "uploaded_urls": [uploaded["url"]], "rejected_urls": [rejected["url"]]}
+        policy.repartition_queue(state, [archived, uploaded, rejected], approvals={})
+        self.assertFalse(state.get("instagram_review_links"))
+
+    def test_no_preview_send_and_uncertain_send_is_not_replayed(self):
+        candidate = reel("Pending001")
+        state = {"pending_queue": [], "originals_waiting": [], "telegram_review": {"items": {}}}
+        policy.repartition_queue(state, [candidate, candidate], approvals={})
+        reviewer = telegram.TelegramReview("fixture", 123)
+        persist = Mock()
+        with patch.object(reviewer, "call", return_value=None) as send:
+            with patch.dict(os.environ, {"FOOTBALLI_TELEGRAM_PREVIEW_ONLY": "true"}):
+                self.assertEqual(reviewer.flush_instagram_review_links(state, time.monotonic()+60, persist), 0)
+                send.assert_not_called()
+            with patch.dict(os.environ, {"FOOTBALLI_TELEGRAM_PREVIEW_ONLY": ""}):
+                self.assertEqual(reviewer.flush_instagram_review_links(state, time.monotonic()+60, persist), 0)
+                self.assertEqual(state["instagram_review_links"][telegram.source_id(candidate)]["status"], "attempted")
+                self.assertEqual(reviewer.flush_instagram_review_links(state, time.monotonic()+60, persist), 0)
+                send.assert_called_once()
