@@ -384,7 +384,7 @@ class ManualReelLinkReviewTests(unittest.TestCase):
         policy.repartition_queue(state, [clip, report, foreign, programme], approvals={})
         self.assertEqual(set(state["instagram_review_links"]), {
             telegram.source_id(clip), telegram.source_id(report), telegram.source_id(programme)})
-        self.assertTrue(report["instagram_private_review_required"])
+        self.assertTrue(report["instagram_manual_decision_required"])
         self.assertEqual(state["pending_queue"], [])
         self.assertIn(telegram.source_id(clip), state["originals_exclusions"])
         self.assertIn(telegram.source_id(programme), state["originals_exclusions"])
