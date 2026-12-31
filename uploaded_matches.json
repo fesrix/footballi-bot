@@ -2161,7 +2161,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1025,
+      "attempt_count": 1026,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2232,7 +2232,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 900,
+      "attempt_count": 901,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2287,7 +2287,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 649,
+      "attempt_count": 650,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6593,7 +6593,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085938,
+  "max_seen_video_id": 1085957,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -151643,8 +151643,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T19:01:31.545394+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-31T16:01:39.100118+00:00",
+    "new_web_candidates": 5,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -151667,24 +151667,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 447,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 806,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 4,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -226685,6 +226667,11 @@
   },
   "last_successful_run_slot": 999295,
   "footballi_recent_publications": {
+    "1085957": 1798732896.4429665,
+    "1085955": 1798732896.4429665,
+    "1085951": 1798732896.4429665,
+    "1085950": 1798732896.4429665,
+    "1085945": 1798732896.4429665,
     "1085938": 1798731079.5375183,
     "1085937": 1798729314.2305293,
     "1085934": 1798729314.2305293,
@@ -226779,21 +226766,97 @@
     "1085732": 1798633911.7433503,
     "1085731": 1798632540.6580942,
     "1085730": 1798632540.6580942,
-    "1085728": 1798632118.3472898,
-    "1085726": 1798632118.3472898,
-    "1085724": 1798632118.3472898,
-    "1085723": 1798632118.3472898,
-    "1085722": 1798632118.3472898,
-    "1085719": 1798632118.3472898
+    "1085728": 1798632118.3472898
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T19:00:50.891092+03:30",
+    "fetched_at": "2026-12-31T19:31:08.949390+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085957,
+      "published_at": 1798732803.0,
+      "discovered_at": 1798732897.396946,
+      "url": "https://footballi.net/video/1085957/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%85%D9%84%DB%8C",
+      "title": "لحظاتی از تمرینات تیم امید ایران در کمپ تیم‌های ملی",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,تیم امید,کمپ تیم‌های ملی,تمرین تیم امید,تیم امید ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-6aa35f6d-ab80-4dc5-9301-d376a83dd824.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/nq8e0Scx0R4z4mv2j1cvrXTpIUd9rng20nTJ06yR.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085957/%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%DB%8C%D9%85-%D9%87%D8%A7%DB%8C-%D9%85%D9%84%DB%8C",
+      "source_published_at": 1798732803.0,
+      "source_first_seen_at": 1798732896.4429665,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798732897.397175,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085955,
+      "published_at": 1798732653.0,
+      "discovered_at": 1798732898.2726452,
+      "url": "https://footballi.net/video/1085955/%D8%B5%D8%AF%D8%A7%D9%82%D8%AA-%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D8%AE%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA",
+      "title": "صداقت: تعامل تیم امید با باشگاه‌ها بسیار خوب است",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | اختصاصی,تیم امید,تمرین تیم امید,مصطفی صداقت,تیم امید ایران",
+      "source_editorial_description": "صحبت‌های مصطفی صداقت مربی تیم فوتبال امید ایران در حاشیه تمرینات این تیم",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-8047cca7-aeae-4787-96f4-983c943f2de0.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/x0wr3Rc4mB1rCfn7m0k5dqbG4wgFDCFNcBUsYWv2.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085955/%D8%B5%D8%AF%D8%A7%D9%82%D8%AA-%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%DB%8C%D8%AF-%D8%A8%D8%A7-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D8%AE%D9%88%D8%A8-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798732653.0,
+      "source_first_seen_at": 1798732896.4429665,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798732898.272888,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085950,
+      "published_at": 1798731857.0,
+      "discovered_at": 1798732898.8256571,
+      "url": "https://footballi.net/video/1085950/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AA%D9%86%D8%AF-%D8%B1%D8%B6%D8%A7-%DA%A9%D8%B1%D8%AF%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C",
+      "title": "صحبت‌های تند رضا کردی سرمربی تیم شازند علیه داوری!",
+      "description": "با بخش ویدئو فوتبالی تمام لیگ های فوتبال جهان را به خانه بیاورید | اختصاصی,لیگ برتر فوتسال,فوتسال,حواشی,گیتی پسند,رضا کردی,پالایشگاه نفت شازند",
+      "source_editorial_description": "صحبت‌های رضا کردی سرمربی تیم پالایشگاه نفت شازند در پایان بازی گیتی پسند",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-33605cd1-3678-43d1-9f02-c7be144c2216.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/BRdu6KsRbqNvyOLFXgfOVUBDivGu3mEBe9nhABtz.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085950/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AA%D9%86%D8%AF-%D8%B1%D8%B6%D8%A7-%DA%A9%D8%B1%D8%AF%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C",
+      "source_published_at": 1798731857.0,
+      "source_first_seen_at": 1798732896.4429665,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798732898.8258905,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085938,
       "published_at": 1798729572.0,
@@ -283709,6 +283772,15 @@
         "result": "منتشر شد: https://www.youtube.com/watch?v=ObyrlVIZLdg\n\nبررسی درآمدزایی (Monetization / Ads) در YouTube Studio؛ در صورت واجد شرایط بودن، تبلیغات را فعال کن:\nhttps://studio.youtube.com/video/ObyrlVIZLdg/monetization",
         "upload_reconciliation": "website_source_tag_v1",
         "video_id": "ObyrlVIZLdg"
+      },
+      "footballi:1085950": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "ed587b53b97aeb9bc5228105b3526624",
+        "generation": 1,
+        "sha256": "b18191e85ae5274d76e58428a4e79cd7571c965cf744de264dfdeeee44557973",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nصحبت‌های تند رضا کردی سرمربی تیم شازند علیه داوری!\nhttps://footballi.net/video/1085950/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AA%D9%86%D8%AF-%D8%B1%D8%B6%D8%A7-%DA%A9%D8%B1%D8%AF%DB%8C-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%AF%D8%A7%D9%88%D8%B1%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798731857.0\nویدیوی اصلی | 174 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798729482.9721467,
@@ -286128,7 +286200,9 @@
     "footballi:1085870": "excluded_content",
     "footballi:1085879": "excluded_content",
     "footballi:1085892": "excluded_content",
-    "footballi:1085934": "excluded_content"
+    "footballi:1085934": "excluded_content",
+    "footballi:1085951": "excluded_content",
+    "footballi:1085945": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
