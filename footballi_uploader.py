@@ -3319,6 +3319,7 @@ def propose_telegram_reviews(reviewer, state, media_directory, deadline, *, trus
                 continue
         episode = "" if (manual_revision or telegram.preview_only() or audio_refresh
                          or candidate.get("instagram_private_review_required")
+                         or candidate.get("instagram_manual_decision_required")
                          or (originals.official_reel(candidate) and originals.prohibited(candidate))) else trusted_episode(candidate, datetime.now(timezone.utc))
         if prefetched_review and (episode or record):
             continue
