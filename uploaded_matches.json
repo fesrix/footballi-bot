@@ -148738,7 +148738,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T08:02:11.043904+00:00",
+    "finished_at": "2026-12-31T11:32:53.162298+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148762,6 +148762,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 441,
+        "editorial_approval_missing": 11,
+        "quality_or_format_rejected": 795,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -222764,20 +222782,76 @@
         "reviewed_at": 1798702407,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzoeJjCEACfycHkBs94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "66c57886553c5e1cdbaa6073e59ddb5fbf457c3723f1dea360aa9efc61b28a1b",
+        "reviewed_at": 1798704187,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwOS6Zbneh1-BZrBYl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "874ea6e1efdfffa6161586853545cf70ec4e19a309a1be6d420a286a7233f13f",
+        "reviewed_at": 1798704187,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzSclXOG74S73vs1zR4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "d939c027f762e78704c7103503a2719f6d612466c92ce418d11e4c9c0be76aa6",
+        "reviewed_at": 1798704187,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxzK0G_DXZUu4V3X6h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "a3e71bd556b7957751f0c7ee5c94a7a003bb2d976a7b44cd2bd98776c4a432d9",
+        "reviewed_at": 1798704187,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxLJ2K_I908lUSXuNV4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "4ba5d9c10e52b08f8c7a8efedf20655ad3c08e0a98deadaccf6407f68745a237",
+        "reviewed_at": 1798704187,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyHZNahcBy5KjHDSO94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "bb6243635dd4159eb247ca6d9f5745f261e010c8bc550d3d166cd02ce109d446",
+        "reviewed_at": 1798704188,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxyzybyygb07ZvvY6h4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c011a14b7876899d55e93ab014f393a90f2c47380879a48fe0e215ae5aaeedaf",
+        "reviewed_at": 1798704188,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
-      "date": "2026-12-30",
-      "read": 515,
-      "write": 1100,
-      "moderation_write": 800
+      "date": "2026-12-31",
+      "read": 8,
+      "write": 0,
+      "moderation_write": 0
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 7,
+      "reviewed": 7,
       "rechecked": 0,
-      "reviewed_no_reply": 4,
+      "reviewed_no_reply": 7,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -222789,14 +222863,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 515,
-      "write_units": 1100,
-      "moderation_write_units": 800
+      "read_units": 8,
+      "write_units": 0,
+      "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDAxVVl6TlBWR00wVFVSTmVVNTZRWE5OVkdNMVQwUkJlRTU2WXpWT2VtZDNUWHBKTTAxRGQybFdWMlExVXpCU2ExVllXa1JqYldST1ZrYzFSR1JIWkhwaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RGSkhVbEprYTA1NVdqQXhWV0pyVGpCYU0wNXZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTkU1RWF6TlBWRTB3VG1wSk1FNTZVWE5OVkdNMVRucG5NRTlVWXpWTmVsRXlUV3BSTTA1RGQybFdWMlF6VGpKV1VXVlZNVEZPUlVaSlRqSjRTVlZYVmpObFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOak0xcFdRalZVV0ZVd1VWVm5NMkpGYUZKYVdHUTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -223125,13 +223199,13 @@
             "tactics.review_unconfirmed": 1
           },
           "2026-12-31": {
-            "conversation.model_banter_keep": 18,
+            "conversation.model_banter_keep": 21,
             "conversation.model_delete": 4,
             "other.removed": 2,
-            "conversation.model_no_reply_needed": 12,
+            "conversation.model_no_reply_needed": 14,
             "conversation.model_reply": 2,
             "conversation.ready": 1,
-            "conversation.model_criticism_keep": 14,
+            "conversation.model_criticism_keep": 16,
             "nested.model_banter_keep": 10,
             "nested.model_no_reply_needed": 3,
             "conversation.sent": 1,
@@ -223147,7 +223221,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999279,
+  "last_successful_run_slot": 999280,
   "footballi_recent_publications": {
     "1085863": 1798704130.5635948,
     "1085862": 1798702328.4593575,
@@ -279681,11 +279755,13 @@
         "generation": 1,
         "sha256": "8f6198c57f1b15e627d24e3ef2cc93556fd81655692ae7d2fbd32141480e371c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nبهترین گلهای یوونتوس در سال 2026\nhttps://footballi.net/video/1085863/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798702805.0\nویدیوی اصلی | 731 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nبهترین گلهای یوونتوس در سال 2026\nhttps://footballi.net/video/1085863/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798702805.0\nویدیوی اصلی | 731 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4834
       }
     },
     "updated_at": 1798657387.2463481,
     "keyboard_codes": [
+      "F21BC2FEFCE4",
       "9B7551D023AC",
       "294841E5641B",
       "98B13A0755D8",
@@ -279693,7 +279769,7 @@
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 4,
+    "keyboard_waiting": 5,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
