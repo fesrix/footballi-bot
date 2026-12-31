@@ -259141,7 +259141,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607152,
+    "offset": 141607157,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -279709,57 +279709,86 @@
         "video_id": "4G1sW9Ohd2A"
       },
       "footballi:1085803": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "af3a8f25157e174fca68531defb66cb9",
         "generation": 1,
         "sha256": "dc9779c1bb2e321a0d71862db37360b11bc3b469551f1cb5a95e94b855c5a79c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nعرب براقی: کار بزرگی در بحث VAR انجام شده است\nhttps://footballi.net/video/1085803/%D8%B9%D8%B1%D8%A8-%D8%A8%D8%B1%D8%A7%D9%82%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%AD%D8%AB-VAR-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798658092.0\nویدیوی اصلی | 170 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4826
+        "message_id": 4826,
+        "decided_at": "2026-12-31T08:19:20.315346+00:00",
+        "approval": {
+          "sha256": "dc9779c1bb2e321a0d71862db37360b11bc3b469551f1cb5a95e94b855c5a79c",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085857": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "98b13a0755d875c8119f7d8385d2a5d2",
         "generation": 1,
         "sha256": "63a2e03a6b11c4f059f78d9a168a881c90f51da3629a15b4149b478a36b930b4",
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nحواشی بازی والیبال فولاد سیرجان 3-1 رازین پلیمر\nhttps://footballi.net/video/1085857/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-3-1-%D8%B1%D8%A7%D8%B2%DB%8C%D9%86-%D9%BE%D9%84%DB%8C%D9%85%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798673331.0\nویدیوی اصلی | 712 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4828
+        "message_id": 4828,
+        "decided_at": "2026-12-31T08:19:20.315450+00:00",
+        "approval": {
+          "sha256": "63a2e03a6b11c4f059f78d9a168a881c90f51da3629a15b4149b478a36b930b4",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085859": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "294841e5641b2a3b79d76a248e094e89",
         "generation": 1,
         "sha256": "5c1001be63814e16f128dbd5c81a080abaf92eb89027504f9e2e4613173dc003",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nهمه گلهای رئال مادرید در سال 2026\nhttps://footballi.net/video/1085859/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798697413.0\nویدیوی اصلی | 1595 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4830
+        "message_id": 4830,
+        "decided_at": "2026-12-31T08:19:20.315537+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1085862": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "9b7551d023acdfd7c3f1975aa6591767",
         "generation": 1,
         "sha256": "4b0757f196d6394d158796e7e94e0247f1b250d7a9997c63a2fa50814ae5a264",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nهمه گلهای پاری سن ژرمن در سال 2026\nhttps://footballi.net/video/1085862/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798701019.0\nویدیوی اصلی | 1430 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4832
+        "message_id": 4832,
+        "decided_at": "2026-12-31T08:19:20.315619+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1085863": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "f21bc2fefce405fa2164e630c629f261",
         "generation": 1,
         "sha256": "8f6198c57f1b15e627d24e3ef2cc93556fd81655692ae7d2fbd32141480e371c",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nبهترین گلهای یوونتوس در سال 2026\nhttps://footballi.net/video/1085863/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%DB%8C%D9%88%D9%88%D9%86%D8%AA%D9%88%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798702805.0\nویدیوی اصلی | 731 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4834
+        "message_id": 4834,
+        "decided_at": "2026-12-31T08:19:20.315698+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798657387.2463481,
+    "updated_at": 1798705160.315708,
     "keyboard_codes": [
       "F21BC2FEFCE4",
       "9B7551D023AC",
@@ -279767,7 +279796,13 @@
       "98B13A0755D8",
       "AF3A8F25157E"
     ],
-    "receipts": {},
+    "receipts": {
+      "4836": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4837": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4838": "رد شد.",
+      "4839": "رد شد.",
+      "4840": "رد شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 5,
     "keyboard_decisions_pending": true
