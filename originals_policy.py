@@ -541,7 +541,7 @@ def repartition_queue(state, candidates=(), *, approvals=None, rejected=()):
         if key not in previous and key not in rejected and official_reel(candidate):
             remember_instagram_review_link(state, candidate)
             # All newly discovered Instagram Reels require a human decision.
-            candidate["instagram_private_review_required"] = True
+            candidate["instagram_manual_decision_required"] = True
     for item in [*candidates, *state["pending_queue"], *state.get("originals_waiting", [])]:
         url = item.get("source_url") or item.get("url") or ""
         key = source_key(url)
