@@ -586,6 +586,55 @@ class TelegramReview:
         if probe["status"] == "waiting" and not probe.get("message_id") and self.send_card(probe):
             print("[TELEGRAM] Preview connection card sent.")
 
+    def flush_instagram_review_links(self, state, deadline, persist, *, blocked_only=False):
+        """Notify the private reviewer without creating upload approvals or fetching media."""
+        if preview_only():
+            return 0
+        links = state.get("instagram_review_links", {})
+        records = review_state(state)["items"]
+        exclusions = state.get("originals_exclusions", {})
+        ready = []
+        changed = False
+        for key, row in links.items():
+            if not isinstance(row, dict) or row.get("status") != "pending":
+                continue
+            if not re.fullmatch(r"instagram:[A-Za-z0-9_-]+", key):
+                continue
+            record = records.get(key, {})
+            if record.get("message_id") or record.get("status") in {"approved", "published", "rejected", "upload_uncertain"}:
+                row["status"] = "covered_by_card"
+                changed = True
+                continue
+            if blocked_only and key not in exclusions:
+                continue
+            ready.append(key)
+        if changed:
+            persist()
+        # One bounded digest; normal file cards keep their existing controls.
+        ready = ready[:10]
+        if not ready or time.monotonic() + 20 >= deadline:
+            return 0
+        lines = ["پیشنهاد ریل‌های اینستاگرام برای بررسی دستی",
+                 "این پیام فقط لینک بررسی است؛ هیچ فایل یا مجوز انتشاری ایجاد نمی‌کند. "
+                 "برای بازنشر، حقوق تصویر و صدا باید احراز شود."]
+        for key in ready:
+            reason = ("⚠️ فیلتر محتوا یا برنامه؛ انتشار مجاز نیست"
+                      if key in exclusions else "در انتظار بررسی فایل و شرایط انتشار")
+            lines.append(f"{reason}\nhttps://www.instagram.com/reel/{key.split(':', 1)[1]}/")
+            links[key]["status"] = "attempted"
+        # Persist before send: an uncertain response cannot produce a duplicate
+        # digest on the next run. Do not claim delivery without a message ID.
+        persist()
+        reply = self.call("sendMessage", chat_id=self.owner, text="\n\n".join(lines),
+                          link_preview_options={"is_disabled": True})
+        if isinstance(reply, dict) and type(reply.get("message_id")) is int and reply["message_id"] > 0:
+            for key in ready:
+                links[key].update(status="sent", message_id=reply["message_id"])
+            persist()
+            return len(ready)
+        print("[INSTAGRAM] Private link digest delivery unconfirmed; not retried automatically.")
+        return 0
+
     def flush_notices(self, state, deadline):
         for key, item in review_state(state)["items"].items():
             if time.monotonic() + 15 >= deadline:
