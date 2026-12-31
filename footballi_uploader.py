@@ -3844,6 +3844,10 @@ def main():
         originals.repartition_queue(state, new_ig_reels, approvals=telegram.approvals_for(state),
                                     rejected=telegram.rejected_sources(state))
         save_state(state)
+        if reviewer:
+            reviewer.flush_instagram_review_links(state, deadline,
+                                                  lambda: telegram.checkpoint(state, save_state),
+                                                  blocked_only=True)
 
     tehran_now = datetime.now(ZoneInfo("Asia/Tehran"))
     live_fixtures = fetch_live_fixtures(now=tehran_now)
@@ -3947,6 +3951,10 @@ def main():
             state["last_run"]["new_instagram_candidates"] = len(new_ig_reels)
             if new_ig_reels:
                 merge_queue(new_ig_reels)
+                if strict and reviewer:
+                    reviewer.flush_instagram_review_links(state, deadline,
+                                                          lambda: telegram.checkpoint(state, save_state),
+                                                          blocked_only=True)
                 if strict and youtube:
                     process_queue(youtube, state, policy, quota_key, known_norm_titles, uploaded_urls,
                                   seen_mp4s, media_directory, deadline, priority_only=True)
@@ -3968,6 +3976,8 @@ def main():
             originals.repartition_queue(state, approvals=telegram.approvals_for(state),
                                         rejected=telegram.rejected_sources(state))
             trusted_staged = propose_telegram_reviews(reviewer, state, media_directory, deadline)
+            reviewer.flush_instagram_review_links(state, deadline,
+                                                  lambda: telegram.checkpoint(state, save_state))
             if early_trusted:
                 state["last_run"]["telegram_proposals"]["trusted_staged"] += early_trusted
             if strict and trusted_staged:
@@ -4010,7 +4020,9 @@ def main():
         for reel in new_ig_reels:
             key = telegram.source_id(reel)
             record = records.get(key, {})
-            outcome = ("archived" if key in state.get("originals_exclusions", {})
+            link_review = state.get("instagram_review_links", {}).get(key, {}).get("status")
+            outcome = ("manual_link_sent" if link_review == "sent"
+                       else "archived" if key in state.get("originals_exclusions", {})
                        else "card_sent" if record.get("status") == "waiting" and record.get("message_id")
                        else "card_pending" if record.get("status") == "waiting"
                        else "already_reviewed" if record
