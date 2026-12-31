@@ -151862,7 +151862,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T19:01:28.435190+00:00",
+    "finished_at": "2026-12-31T22:32:00.551776+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -151886,6 +151886,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 447,
+        "editorial_approval_missing": 7,
+        "quality_or_format_rejected": 810,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 9,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -226611,22 +226629,30 @@
         "reviewed_at": 1798741931,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyzvwfJQxPqJHE7I_14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "00b214b6624ebf5bb477abbbc5a958d06623899d7587730f8ac2c19754f250e5",
+        "reviewed_at": 1798743735,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 234,
+      "read": 242,
       "write": 200,
       "moderation_write": 150
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
       "reviewed_no_reply": 1,
       "replied": 0,
-      "deleted": 1,
+      "deleted": 0,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -226636,14 +226662,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 234,
+      "read_units": 242,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTUUxRVRYZE5lbEV6VGtSRk1FNUVTWE5OVkdNMVRucFJkMDE2UVhwT1JHTXdUVlJSTUUxcGQybFdWMlEyV1d4b2NGWlhNREpaTUhSSFZraFplRnBzVG5salJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2FWZEhiRlppVkZwcVV6QmFWV1JxUm0xVk0wcDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1NlRYbFBSR2Q0VFdwRk5FMXFTWE5OVkdNMVRucEZNMDE2U1RSUFJFVjVUVlJuZVUxcGQybFdWMlF6VW10YVMweFdTbmhrV0hCNFVqTk9kVlZZVW1wVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1IxSnJiM1JWYmtZeFpXNUdTR015TlZKa1IwNVRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -226982,7 +227008,7 @@
             "nested.model_banter_keep": 22,
             "nested.model_no_reply_needed": 5,
             "conversation.sent": 2,
-            "conversation.model_uncertain_keep": 5,
+            "conversation.model_uncertain_keep": 6,
             "conversation.moderation_unconfirmed": 7,
             "conversation.review_unconfirmed": 7,
             "nested.model_uncertain_keep": 6,
@@ -227002,7 +227028,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999301,
+  "last_successful_run_slot": 999302,
   "footballi_recent_publications": {
     "1086011": 1798743688.2346344,
     "1085999": 1798741890.0794196,
@@ -284284,14 +284310,17 @@
         "generation": 1,
         "sha256": "124a4f5cc24345dffd7b609a1f10d45b99f48c0baf4cc31caf9959766059e4cb",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nجای خالی گواردیولا و کلوپ؛ دوران افول پریمیر لیگ\nhttps://footballi.net/video/1086011/%D8%AC%D8%A7%DB%8C-%D8%AE%D8%A7%D9%84%DB%8C-%DA%AF%D9%88%D8%A7%D8%B1%D8%AF%DB%8C%D9%88%D9%84%D8%A7-%D9%88-%DA%A9%D9%84%D9%88%D9%BE-%D8%AF%D9%88%D8%B1%D8%A7%D9%86-%D8%A7%D9%81%D9%88%D9%84-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D8%B1-%D9%84%DB%8C%DA%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798742756.0\nویدیوی اصلی | 412 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nجای خالی گواردیولا و کلوپ؛ دوران افول پریمیر لیگ\nhttps://footballi.net/video/1086011/%D8%AC%D8%A7%DB%8C-%D8%AE%D8%A7%D9%84%DB%8C-%DA%AF%D9%88%D8%A7%D8%B1%D8%AF%DB%8C%D9%88%D9%84%D8%A7-%D9%88-%DA%A9%D9%84%D9%88%D9%BE-%D8%AF%D9%88%D8%B1%D8%A7%D9%86-%D8%A7%D9%81%D9%88%D9%84-%D9%BE%D8%B1%DB%8C%D9%85%DB%8C%D8%B1-%D9%84%DB%8C%DA%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798742756.0\nویدیوی اصلی | 412 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4892
       }
     },
     "updated_at": 1798737151.0649748,
-    "keyboard_codes": [],
+    "keyboard_codes": [
+      "8AA1BA5B1370"
+    ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 0
+    "keyboard_waiting": 1
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
