@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-09-30 → 2026-12-28
-- Tracked videos: 841
+- Tracked videos: 843
 - Queue size: 3
 - Uploads today: 4
 
@@ -14,26 +14,26 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
+- Found 3 new website candidates and 0 new Instagram candidates.
 - Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
+- Sent 0 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
-- Telegram review, 803 videos: The file did not pass the video quality or format checks.
+- Telegram review, 805 videos: The file did not pass the video quality or format checks.
 - Telegram review, 447 videos: Declined during Telegram review.
 
 ### Comments
-- Found 2 new comments; reviewed 2.
-- Sent 0 replies, removed 0 comments, and kept 2 without a reply.
+- Found 3 new comments; reviewed 3.
+- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 331 | 3203971 | 1398033.0 | 2743 |
-| VIDEO | 468 | 444269 | 786473.0 | 789 |
+| SHORTS | 332 | 3203971 | 1398033.0 | 2743 |
+| VIDEO | 469 | 444269 | 786473.0 | 789 |
 | SUMMARY | 19 | 44568 | 159589.0 | 85 |
 | POSHTE_KHAT | 14 | 8607 | 19854.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -48,15 +48,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-28 | Revision: 2ab15cbbabfd1f92
+- Data through: 2026-12-28 | Revision: 76fbe4dd3096993b
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 325 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 250 mature samples, preferred Tehran times: 12:00, 18:30
+- main: 328 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 252 mature samples, preferred Tehran times: 12:00, 18:30
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2026-12-31
-- Public uploads indexed: 791 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 146 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-31
+- Public uploads indexed: 793 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 146 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 1 archive, 15 new
