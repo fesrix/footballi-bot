@@ -148738,7 +148738,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T07:32:09.147975+00:00",
+    "finished_at": "2026-12-31T11:03:13.184131+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148762,6 +148762,24 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 441,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 795,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -222732,20 +222750,52 @@
         "reviewed_at": 1798700530,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugyz-cjD5TLcSoZeJYt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "32ead446ee651e46dd8302d02e5e766b44cf4c2fde6b6acf2484e08c8e88e9ef",
+        "reviewed_at": 1798702407,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxb1XKLLB6XRsbn-_54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2009c4c1b34d1cdd779dda97a0e3a1157321fb74097b3739b6e768fc1bf1179b",
+        "reviewed_at": 1798702407,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgySr-zMs23e_4ihtOt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "4c8187b8af97220e82b705c9f579f5ff3a3c37a3e84e91a4d803310b6f0fab80",
+        "reviewed_at": 1798702407,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwZE5gYSeKxsbbkdLF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "3a002faa904e2ed35f9cac6c4e14b42e1df73c83fee76f70fd382c47d0b242d4",
+        "reviewed_at": 1798702407,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 507,
+      "read": 515,
       "write": 1100,
       "moderation_write": 800
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 4,
+      "reviewed": 4,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 4,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -222757,14 +222807,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 507,
+      "read_units": 515,
       "write_units": 1100,
       "moderation_write_units": 800
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA1cVVUSlBWRTB3VDBSamVrNUVTWE5OVkdNMVQwUkJNazVFV1RWTmVsRTBUbnBOTUUxcGQybFdWMlEyWkdwc2NHSXdaRlJhYmxwUlpXcE9hRlJ0ZUZOUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd01rOVhiSFpTTVU1dFpHeENOazB5Ums5aVJrcERUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDAxVVl6TlBWR00wVFVSTmVVNTZRWE5OVkdNMVQwUkJlRTU2WXpWT2VtZDNUWHBKTTAxRGQybFdWMlExVXpCU2ExVllXa1JqYldST1ZrYzFSR1JIWkhwaFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1RGSkhVbEprYTA1NVdqQXhWV0pyVGpCYU0wNXZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -223096,10 +223146,10 @@
             "conversation.model_banter_keep": 18,
             "conversation.model_delete": 4,
             "other.removed": 2,
-            "conversation.model_no_reply_needed": 10,
+            "conversation.model_no_reply_needed": 12,
             "conversation.model_reply": 2,
             "conversation.ready": 1,
-            "conversation.model_criticism_keep": 12,
+            "conversation.model_criticism_keep": 14,
             "nested.model_banter_keep": 10,
             "nested.model_no_reply_needed": 3,
             "conversation.sent": 1,
@@ -223115,7 +223165,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999278,
+  "last_successful_run_slot": 999279,
   "footballi_recent_publications": {
     "1085862": 1798702328.4593575,
     "1085861": 1798700498.5113485,
@@ -279612,18 +279662,20 @@
         "generation": 1,
         "sha256": "4b0757f196d6394d158796e7e94e0247f1b250d7a9997c63a2fa50814ae5a264",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nهمه گلهای پاری سن ژرمن در سال 2026\nhttps://footballi.net/video/1085862/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798701019.0\nویدیوی اصلی | 1430 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nهمه گلهای پاری سن ژرمن در سال 2026\nhttps://footballi.net/video/1085862/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798701019.0\nویدیوی اصلی | 1430 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4832
       }
     },
     "updated_at": 1798657387.2463481,
     "keyboard_codes": [
+      "9B7551D023AC",
       "294841E5641B",
       "98B13A0755D8",
       "AF3A8F25157E"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 4,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
