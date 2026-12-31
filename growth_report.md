@@ -24,16 +24,16 @@
 - Telegram review, 441 videos: Declined during Telegram review.
 
 ### Comments
-- Found 5 new comments; reviewed 5.
-- Sent 0 replies, removed 0 comments, and kept 5 without a reply.
+- Found 8 new comments; reviewed 8.
+- Sent 0 replies, removed 0 comments, and kept 8 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 331 | 3107849 | 1353506.0 | 2678 |
-| VIDEO | 466 | 440282 | 776099.0 | 784 |
+| SHORTS | 331 | 3107750 | 1353544.0 | 2679 |
+| VIDEO | 466 | 440259 | 776088.0 | 784 |
 | SUMMARY | 19 | 44557 | 159576.0 | 85 |
 | POSHTE_KHAT | 14 | 8594 | 19825.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-27 | Revision: db1a26e8a4f2dad4
+- Data through: 2026-12-27 | Revision: 62bc47942c92c75b
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 320 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 240 mature samples, preferred Tehran times: 12:00, 18:30
+- main: 322 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 243 mature samples, preferred Tehran times: 12:00, 18:30
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-31
