@@ -513,12 +513,35 @@ def verify_upload(candidate, path, final, approvals=None):
     return audit_with_ai(candidate, final, record["production_evidence"])
 
 
+def remember_instagram_review_link(state, item):
+    """Keep only the verified canonical identity for a private, link-only proposal."""
+    if not official_reel(item):
+        return
+    key = source_key(item.get("source_url") or item.get("url"))
+    records = state.get("telegram_review", {}).get("items", {})
+    if key in records or key in state.get("originals_exclusions", {}):
+        return
+    if any(source_key(url) == key for url in
+           state.get("uploaded_urls", []) + state.get("rejected_urls", [])):
+        return
+    state.setdefault("instagram_review_links", {}).setdefault(key, {"status": "pending"})
+
+
 def repartition_queue(state, candidates=(), *, approvals=None, rejected=()):
     pending, held = [], []
     approvals = load_approvals() if approvals is None else approvals
     seen = set()
     exclusions = state.setdefault("originals_exclusions", {})
     reviews = state.get("telegram_review", {}).get("items", {})
+    candidates = list(candidates)
+    previous = {source_key(item.get("source_url") or item.get("url"))
+                for item in state["pending_queue"] + state.get("originals_waiting", [])}
+    for candidate in candidates:
+        key = source_key(candidate.get("source_url") or candidate.get("url"))
+        if key not in previous and key not in rejected and official_reel(candidate):
+            remember_instagram_review_link(state, candidate)
+            # All newly discovered Instagram Reels require a human decision.
+            candidate["instagram_manual_decision_required"] = True
     for item in [*candidates, *state["pending_queue"], *state.get("originals_waiting", [])]:
         url = item.get("source_url") or item.get("url") or ""
         key = source_key(url)
