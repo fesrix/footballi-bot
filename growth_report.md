@@ -15,10 +15,10 @@
 
 ### Videos
 - Found 0 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
+- Published 0 videos.
 - 3 videos in the publishing queue at the end of the regular pass.
 - Sent 0 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Telegram review, 6 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 808 videos: The file did not pass the video quality or format checks.
 - Telegram review, 447 videos: Declined during Telegram review.
@@ -41,14 +41,7 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 6; Shorts: 1; priority uploads: 0.
-
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open NJgVIjZomqw in Studio](https://studio.youtube.com/video/NJgVIjZomqw/editor)
-- [Open Y_19drtg_CU in Studio](https://studio.youtube.com/video/Y_19drtg_CU/editor)
+- Regular long videos: 8; Shorts: 1; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
@@ -60,7 +53,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 328 mature samples, preferred Tehran times: 11:00, 17:00
 - short: 252 mature samples, preferred Tehran times: 12:00, 18:30
-- Published at 20:02 Tehran | Title style: default | Queue factor: 1.0
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-31
