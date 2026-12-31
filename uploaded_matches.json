@@ -152002,7 +152002,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T20:03:12.890253+00:00",
+    "finished_at": "2026-12-31T23:34:11.952699+03:30",
     "new_web_candidates": 7,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -152025,6 +152025,24 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 450,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 810,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 9,
+      "short": 1,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -226773,12 +226791,28 @@
         "reviewed_at": 1798745544,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyxNTmxv0npXkfXb-l4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "de32e25df4c2b7b4c95000a519131600c3c430d50d5b27cdc328b9a9d18821cc",
+        "reviewed_at": 1798747469,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugyr6o2na26oFC1zs6d4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "35dfdad8e7f6e42b0e6ce8f4b89bc620744f17db24ba708c8e31bf0e1e6e4729",
+        "reviewed_at": 1798747469,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 250,
+      "read": 258,
       "write": 200,
       "moderation_write": 150
     },
@@ -226798,14 +226832,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 250,
+      "read_units": 258,
       "write_units": 200,
       "moderation_write_units": 150
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZDA5RVNYaE9lbGt3VFVSamVrNTZWWE5OVkdNMVRucEJORTFxUlROT2FsRjNUbnBOTTA1VGQybFdWMlF6V0hwQ1NreFZOWFZPYmxaQ1lWWmFRbVZFVmt4VmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1prMUZhM1JVYlRReVpGVkdjRlpyUmpST1ZYUlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU1RVp6Qk5hbWQ1VFhwUk1rNXFVWE5OVkdNMVRtcHJNRTlFVVhsUFJFbDZUa1JaTWs1RGQybFdWMlF6VTJ4TmVWTlZVbHBWVjBwd1ZFVlNVVTF1U210VWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1MxVjZTa3BTUm14U1dXMXNUVkpHUVhsamJWSlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -227134,7 +227168,7 @@
             "tactics.review_unconfirmed": 1
           },
           "2026-12-31": {
-            "conversation.model_banter_keep": 40,
+            "conversation.model_banter_keep": 42,
             "conversation.model_delete": 12,
             "other.removed": 5,
             "conversation.model_no_reply_needed": 26,
@@ -227164,7 +227198,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999303,
+  "last_successful_run_slot": 999304,
   "footballi_recent_publications": {
     "1086027": 1798747389.6906364,
     "1086026": 1798747389.6906364,
@@ -284600,18 +284634,18 @@
         "generation": 1,
         "sha256": "a5f57f468e3af82f5092c47b43770c9468f29d6785019ff4413243c7dd6b2b15",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمرور نشست های خبری جالب در ایام کریسمس\nhttps://footballi.net/video/1086019/%D9%85%D8%B1%D9%88%D8%B1-%D9%86%D8%B4%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%AC%D8%A7%D9%84%D8%A8-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%A7%D9%85-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798746428.0\nویدیوی اصلی | 247 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمرور نشست های خبری جالب در ایام کریسمس\nhttps://footballi.net/video/1086019/%D9%85%D8%B1%D9%88%D8%B1-%D9%86%D8%B4%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%AC%D8%A7%D9%84%D8%A8-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%A7%D9%85-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798746428.0\nویدیوی اصلی | 247 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4904
       }
     },
     "updated_at": 1798747324.6144476,
     "keyboard_codes": [
-      "A345034BF5FB",
-      "DB309C9C89C3",
-      "8AA1BA5B1370"
+      "446841E804F2",
+      "8EEEB3A82396"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
