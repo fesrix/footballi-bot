@@ -2155,7 +2155,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1009,
+      "attempt_count": 1010,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2226,7 +2226,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 884,
+      "attempt_count": 885,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2281,7 +2281,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 633,
+      "attempt_count": 634,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6572,7 +6572,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085870,
+  "max_seen_video_id": 1085873,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148832,7 +148832,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T12:31:34.564960+03:30",
+    "finished_at": "2026-12-31T13:01:44.541344+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -148863,7 +148863,7 @@
       "waiting_by_reason": {
         "telegram_rejected": 446,
         "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 795,
+        "quality_or_format_rejected": 796,
         "missing_audio": 7
       }
     },
@@ -222988,22 +222988,64 @@
         "reviewed_at": 1798707707,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxV8keeM-t6wiKRv-p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "fc0331536112140b0ad0a0e245046f0a8f04e2ef5add05c10338700293056260",
+        "reviewed_at": 1798709519,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwAudipSlBVNG0u0vx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "insufficient_reply_quality",
+        "hash": "688320ead569a88610e159a19225617cc2528898bcd372036d380afdb0961212",
+        "reviewed_at": 1798709520,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwBzM2S3oIt44QsUTh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "5e7f8290c23eb421e31a6f229fca9d7fcafee9b6470178cdea05a162e7e51592",
+        "reviewed_at": 1798709520,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgwhE8MeYFW16xXiOwh4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "ee0ff6b28b8ecc1536ac5c14e5bab9de8a007330c67a7512fd47ae4e9bcdc4e3",
+        "reviewed_at": 1798709520,
+        "has_replied": false,
+        "policy_version": 2,
+        "review_flag": "review_unconfirmed"
+      },
+      "UgxiUq-rmS1AMT0XokZ4AaABAg": {
+        "status": "deleted",
+        "reason": "HATE_OR_THREAT",
+        "hash": "b41f4d2b319ee6e1c92bca35f2f44414599dfe140d02b66692cf88f8c06a9a18",
+        "reviewed_at": 1798709522,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 33,
-      "write": 50,
-      "moderation_write": 50
+      "read": 42,
+      "write": 100,
+      "moderation_write": 100
     },
     "last_run": {
-      "discovered": 4,
-      "reviewed": 4,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
       "reviewed_no_reply": 4,
       "replied": 0,
-      "deleted": 0,
+      "deleted": 1,
       "errors": 0,
       "retries": 0,
       "ai_retries": 0,
@@ -223013,14 +223055,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 33,
-      "write_units": 50,
-      "moderation_write_units": 50
+      "read_units": 42,
+      "write_units": 100,
+      "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZWsxRWF6VlBWR3N3VFZSbk1FOVVUWE5OVkdNMVRucE5kMDlVYXpWUFZGRjRUMFJSTlUxNWQybFdWMlF6V2xjd2RHUlhlR2hOUjA1d1RUQmthVlZ1Vm5kVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa2JHSlRNVEZpUjBWM1dUSnJlbEl5U2xOa1dFSkxUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU1VVdUUk9WR04zVDFSSk5FOVVTWE5OVkdNMVRucEZNVTVxWnpGT2VrRTFUV3BuTlUxcGQybFdWMlExV2tkMFExWXpRbUZXUkVwRVRqTmtjR0pzUW05WGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2EyRXdTbGhqUm5CVlRXdE5NMlF5YkhWVlIyaGhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -223350,30 +223392,32 @@
           },
           "2026-12-31": {
             "conversation.model_banter_keep": 21,
-            "conversation.model_delete": 5,
-            "other.removed": 3,
+            "conversation.model_delete": 8,
+            "other.removed": 4,
             "conversation.model_no_reply_needed": 15,
-            "conversation.model_reply": 4,
+            "conversation.model_reply": 5,
             "conversation.ready": 1,
             "conversation.model_criticism_keep": 17,
             "nested.model_banter_keep": 10,
             "nested.model_no_reply_needed": 3,
             "conversation.sent": 1,
-            "conversation.model_uncertain_keep": 3,
-            "conversation.moderation_unconfirmed": 2,
-            "conversation.review_unconfirmed": 2,
+            "conversation.model_uncertain_keep": 4,
+            "conversation.moderation_unconfirmed": 4,
+            "conversation.review_unconfirmed": 4,
             "nested.model_uncertain_keep": 6,
             "nested.model_criticism_keep": 3,
             "conversation.draft_anchor_mismatch": 2,
-            "conversation.insufficient_reply_quality": 3,
-            "conversation.draft_club_only": 1
+            "conversation.insufficient_reply_quality": 4,
+            "conversation.draft_club_only": 1,
+            "conversation.draft_risk": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999282,
+  "last_successful_run_slot": 999283,
   "footballi_recent_publications": {
+    "1085873": 1798709486.1710973,
     "1085870": 1798707684.6205776,
     "1085868": 1798705207.4189372,
     "1085863": 1798704130.5635948,
@@ -223472,17 +223516,45 @@
     "1085666": 1798609561.0590894,
     "1085664": 1798608684.8087761,
     "1085660": 1798592500.519598,
-    "1085659": 1798588875.7433534,
-    "1085658": 1798587075.4844277
+    "1085659": 1798588875.7433534
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T12:31:01.274129+03:30",
+    "fetched_at": "2026-12-31T13:00:58.988083+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085873,
+      "published_at": 1798708217.0,
+      "discovered_at": 1798709486.757603,
+      "url": "https://footballi.net/video/1085873/%D9%BE%D8%B1%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%DA%A9%D8%A7%D8%AA%D9%84%D9%86%D8%AF",
+      "title": "پرحاشیه ترین کارت قرمز سال در لیگ اسکاتلند!",
+      "description": "در جریان دیدار مقابل رنجرز، در دقیقه ۱۰، داور یک «دراپ‌بال» (توپ رها شده) به سود اوون گودمن، دروازه‌بان تیم داندی اعلام می‌کند... اما گودمن تصور می‌کند که بازی متوقف شده است و توپ را در خارج از محوطه جریمه با دست برمی‌دارد!",
+      "source_editorial_description": "در جریان دیدار مقابل رنجرز ، در دقیقه ۱۰، داور یک «دراپ‌بال» (توپ رها شده) به سود اوون گودمن، دروازه‌بان تیم داندی اعلام می‌کند... اما گودمن تصور می‌کند که بازی متوقف شده است و توپ را در خارج از محوطه جریمه با دست برمی‌دارد!",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-5c530e51-424e-4666-a748-19f9f34e44a9.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/WuOsZysYucIYFFcir12YG9LYzHsv6vzY4gK3lz2D.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085873/%D9%BE%D8%B1%D8%AD%D8%A7%D8%B4%DB%8C%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%DA%A9%D8%A7%D8%B1%D8%AA-%D9%82%D8%B1%D9%85%D8%B2-%D8%B3%D8%A7%D9%84-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A7%D8%B3%DA%A9%D8%A7%D8%AA%D9%84%D9%86%D8%AF",
+      "source_published_at": 1798708217.0,
+      "source_first_seen_at": 1798709486.1710973,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798709486.7579987,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085868,
       "published_at": 1798704609.0,
