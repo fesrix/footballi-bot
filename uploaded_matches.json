@@ -2159,7 +2159,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1021,
+      "attempt_count": 1022,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2230,7 +2230,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 896,
+      "attempt_count": 897,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2285,7 +2285,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 645,
+      "attempt_count": 646,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6587,7 +6587,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085922,
+  "max_seen_video_id": 1085929,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -151524,8 +151524,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T17:32:15.105390+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2026-12-31T14:31:36.962322+00:00",
+    "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -151548,24 +151548,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 447,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 802,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 3,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -226518,6 +226500,8 @@
   },
   "last_successful_run_slot": 999292,
   "footballi_recent_publications": {
+    "1085929": 1798727496.498662,
+    "1085928": 1798727496.498662,
     "1085922": 1798725717.6213763,
     "1085921": 1798723894.6115448,
     "1085919": 1798722794.1656864,
@@ -226615,18 +226599,72 @@
     "1085716": 1798632118.3472898,
     "1085713": 1798630358.8154683,
     "1085711": 1798630358.8154683,
-    "1085708": 1798628486.3188105,
-    "1085704": 1798628486.3188105,
-    "1085703": 1798626673.2571325
+    "1085708": 1798628486.3188105
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T17:31:13.211205+03:30",
+    "fetched_at": "2026-12-31T18:00:55.281137+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085929,
+      "published_at": 1798727328.0,
+      "discovered_at": 1798727496.7321258,
+      "url": "https://footballi.net/video/1085929/%D9%82%D9%85%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%DB%8C%D9%86-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%B1%D8%A7-%D9%86%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%DB%8C%D9%85",
+      "title": "قمی: پیش‌بینی این نتیجه را نمی‌کردیم",
+      "description": "صحبت‌های سارا قمی سرمربی ایستا البرز پس از پیروزی پنج بر صفر مقابل وارش نوشهر در لیگ برتر فوتبال بانوان",
+      "source_editorial_description": "صحبت‌های سارا قمی سرمربی ایستا البرز پس از پیروزی پنج بر صفر مقابل وارش نوشهر در لیگ برتر فوتبال بانوان",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-87c26a6e-8160-4ccd-beee-98055a7e83ba.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/lhv4LG2VdP0QLMxTNywnVQW5BpbR0cp78cpSSvSM.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085929/%D9%82%D9%85%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%DB%8C%D9%86-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%B1%D8%A7-%D9%86%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%DB%8C%D9%85",
+      "source_published_at": 1798727328.0,
+      "source_first_seen_at": 1798727496.498662,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798727496.7323866,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1085928,
+      "published_at": 1798726821.0,
+      "discovered_at": 1798727496.9620721,
+      "url": "https://footballi.net/video/1085928/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%DA%AF%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B3%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%86%D9%81%D8%AA-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF",
+      "title": "استقبال هواداران گیتی پسند در بازی حساس مقابل پالایشگاه نفت شازند",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | اختصاصی,لیگ برتر فوتسال,فوتسال,گیتی پسند,پالایشگاه نفت شازند",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-e110b39c-b77c-487a-aae8-dc1ffb750195.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/7KNRz48Tzuk8wihelrst2NERJbpGcknX3NkvsU9f.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085928/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%DA%AF%DB%8C%D8%AA%DB%8C-%D9%BE%D8%B3%D9%86%D8%AF-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%86%D9%81%D8%AA-%D8%B4%D8%A7%D8%B2%D9%86%D8%AF",
+      "source_published_at": 1798726821.0,
+      "source_first_seen_at": 1798727496.498662,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798727496.9622934,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085922,
       "published_at": 1798724299.0,
@@ -283405,6 +283443,15 @@
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=gRrp0vHXYCQ",
         "video_id": "gRrp0vHXYCQ"
+      },
+      "footballi:1085929": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "b60a7089691d4bfcf513b8db2e0d7f47",
+        "generation": 1,
+        "sha256": "0ff64243faad3e8cd4cf5f07d33fe458e9f0907f02784d2f2fea0ec564a525d4",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nقمی: پیش‌بینی این نتیجه را نمی‌کردیم\nhttps://footballi.net/video/1085929/%D9%82%D9%85%DB%8C-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%A7%DB%8C%D9%86-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D8%B1%D8%A7-%D9%86%D9%85%DB%8C-%DA%A9%D8%B1%D8%AF%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798727328.0\nویدیوی اصلی | 153 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798722754.713489,
