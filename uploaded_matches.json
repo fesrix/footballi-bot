@@ -2151,7 +2151,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1002,
+      "attempt_count": 1003,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2222,7 +2222,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 877,
+      "attempt_count": 878,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2277,7 +2277,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 626,
+      "attempt_count": 627,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6562,7 +6562,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085857,
+  "max_seen_video_id": 1085859,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -148688,8 +148688,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T09:31:41.638789+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-31T06:31:30.838668+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -148712,24 +148712,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 441,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 795,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798637513.588307,
@@ -223011,6 +222993,7 @@
   },
   "last_successful_run_slot": 999276,
   "footballi_recent_publications": {
+    "1085859": 1798698689.907522,
     "1085857": 1798673492.8382554,
     "1085854": 1798673492.8382554,
     "1085853": 1798673492.8382554,
@@ -223109,17 +223092,43 @@
     "1085656": 1798585301.114521,
     "1085654": 1798584750.7333891,
     "1085645": 1798581688.169285,
-    "1085644": 1798581688.169285,
-    "1085643": 1798579878.9102318
+    "1085644": 1798581688.169285
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T09:31:01.446473+03:30",
+    "fetched_at": "2026-12-31T10:01:06.311432+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085859,
+      "published_at": 1798697413.0,
+      "discovered_at": 1798698690.8384192,
+      "url": "https://footballi.net/video/1085859/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "title": "همه گلهای رئال مادرید در سال 2026",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | رئال مادرید,لالیگا,کیلیان امباپه,وینیسیوس جونیور,جود بلینگام",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-077ef068-b08c-4a03-9302-35e2bbe7943e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/iGdlxUbCUDD8fKMBLLIae5q8mTMwcPPGCCapBe7b.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085859/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+      "source_published_at": 1798697413.0,
+      "source_first_seen_at": 1798698689.907522,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798698690.8386343,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1085857,
       "published_at": 1798673331.0,
@@ -279434,6 +279443,15 @@
         "evidence": "حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nحواشی بازی والیبال فولاد سیرجان 3-1 رازین پلیمر\nhttps://footballi.net/video/1085857/%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-3-1-%D8%B1%D8%A7%D8%B2%DB%8C%D9%86-%D9%BE%D9%84%DB%8C%D9%85%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798673331.0\nویدیوی اصلی | 712 ثانیه | 1920×1080\nدلیل پیشنهاد: حواشی قبل یا بعد بازی\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4828
+      },
+      "footballi:1085859": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "294841e5641b2a3b79d76a248e094e89",
+        "generation": 1,
+        "sha256": "5c1001be63814e16f128dbd5c81a080abaf92eb89027504f9e2e4613173dc003",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nهمه گلهای رئال مادرید در سال 2026\nhttps://footballi.net/video/1085859/%D9%87%D9%85%D9%87-%DA%AF%D9%84%D9%87%D8%A7%DB%8C-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798697413.0\nویدیوی اصلی | 1595 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798657387.2463481,
