@@ -2171,7 +2171,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1037,
+      "attempt_count": 1038,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2242,7 +2242,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 912,
+      "attempt_count": 913,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2297,7 +2297,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 661,
+      "attempt_count": 662,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -3499,8 +3499,8 @@
     "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-bd95e6d1-bb4d-429d-a2fe-75bf737d26ad.mp4"
   ],
   "daily_uploads": {
-    "date": "2026-12-31",
-    "count": 10
+    "date": "2027-01-01",
+    "count": 0
   },
   "last_upload_timestamp": 1798737231.575528,
   "last_apify_check": 1798737167.7203054,
@@ -6617,7 +6617,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086027,
+  "max_seen_video_id": 1086028,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -152002,8 +152002,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T23:34:11.952699+03:30",
-    "new_web_candidates": 7,
+    "finished_at": "2026-12-31T20:31:35.237024+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -152025,24 +152025,6 @@
       "changes": [
         "main"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 450,
-        "editorial_approval_missing": 8,
-        "quality_or_format_rejected": 810,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 9,
-      "short": 1,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -227200,6 +227182,7 @@
   },
   "last_successful_run_slot": 999304,
   "footballi_recent_publications": {
+    "1086028": 1798749094.9874365,
     "1086027": 1798747389.6906364,
     "1086026": 1798747389.6906364,
     "1086024": 1798747389.6906364,
@@ -227298,17 +227281,43 @@
     "1085782": 1798651892.1958487,
     "1085781": 1798651892.1958487,
     "1085778": 1798648286.6938825,
-    "1085777": 1798648286.6938825,
-    "1085773": 1798648286.6938825
+    "1085777": 1798648286.6938825
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T23:32:13.360864+03:30",
+    "fetched_at": "2027-01-01T00:01:00.946330+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086028,
+      "published_at": 1798748679.0,
+      "discovered_at": 1798749095.2368007,
+      "url": "https://footballi.net/video/1086028/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-10-%D8%AF%DB%8C",
+      "title": "عملکرد لژیونرها در هفته اخیر (10 دی)",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | لژیونر,فوتبال 120,عملکرد,عملکرد لژیونرها,لژیونرهای ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-6989e9aa-d1c2-4f29-895c-3c3b1c1b4677.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/iuKGPh4sFKliTQWN1tF8NfM3qbPu6HPuqz1oKNon.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086028/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-10-%D8%AF%DB%8C",
+      "source_published_at": 1798748679.0,
+      "source_first_seen_at": 1798749094.9874365,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798749095.236989,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1086026,
       "published_at": 1798747144.0,
@@ -284636,6 +284645,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمرور نشست های خبری جالب در ایام کریسمس\nhttps://footballi.net/video/1086019/%D9%85%D8%B1%D9%88%D8%B1-%D9%86%D8%B4%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AE%D8%A8%D8%B1%DB%8C-%D8%AC%D8%A7%D9%84%D8%A8-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%A7%D9%85-%DA%A9%D8%B1%DB%8C%D8%B3%D9%85%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798746428.0\nویدیوی اصلی | 247 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4904
+      },
+      "footballi:1086028": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "28412dffeccd6c66b9090b99ee883131",
+        "generation": 1,
+        "sha256": "d0d1bb5ade6a8a5ba1be6529bf859ee99eca5853ff58cea94c459b09406e21b7",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nعملکرد لژیونرها در هفته اخیر (10 دی)\nhttps://footballi.net/video/1086028/%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%84%DA%98%DB%8C%D9%88%D9%86%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%D8%AE%DB%8C%D8%B1-10-%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798748679.0\nویدیوی اصلی | 326 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798747324.6144476,
