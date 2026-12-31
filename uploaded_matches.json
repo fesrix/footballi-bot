@@ -2159,7 +2159,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1020,
+      "attempt_count": 1021,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2230,7 +2230,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 895,
+      "attempt_count": 896,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2285,7 +2285,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 644,
+      "attempt_count": 645,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6587,7 +6587,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085921,
+  "max_seen_video_id": 1085922,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -151524,7 +151524,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T17:01:48.408460+03:30",
+    "finished_at": "2026-12-31T17:32:15.105390+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -151555,7 +151555,7 @@
       "waiting_by_reason": {
         "telegram_rejected": 447,
         "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 801,
+        "quality_or_format_rejected": 802,
         "missing_audio": 7
       }
     },
@@ -226102,20 +226102,44 @@
         "reviewed_at": 1798723919,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugx38hFHuD6scsr6_7Z4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "9ea05264ea76a9e5ed42b2ad6543909d480dc1bb00034ec4771c03f4f12409f7",
+        "reviewed_at": 1798725744,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxnLFa2IgfECtW77jF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "69d782e52126113b40ccbfc623e3b5a28e4ccc3085f5315f746ed797f56776aa",
+        "reviewed_at": 1798725744,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx0GE8EZmmFp6I2-oZ4AaABAg.Af-4Fe-mYPLAf4hqFS1-_F": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "069bd5b8880c21ebdcde25a0fad86406f227beb3128052070bcc4a54e05c66ac",
+        "reviewed_at": 1798725745,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 121,
+      "read": 129,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 3,
+      "reviewed": 3,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
+      "reviewed_no_reply": 3,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -226127,14 +226151,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 121,
+      "read_units": 129,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTVU1Nlp6Qk9hbFV5VGtSak5FMUVaM05OVkdNMVQwUlZNMDlFVVRKT1ZGa3dUbnBuZDA5RGQybFdWMlEyWVZad2NWRjZaekJoVlU0ellqSTRNV0l5ZEZKWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2NGZHRjRVJQUkZKd1VUTmtkbUo2Vm5aaE1VWmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuTVUxcWEzaE5WRVYzVDFSVk5VNXFVWE5OVkdNMVQwUlZlVTlVUlhoTlZFRTFUbFJyTWs1RGQybFdWMlExVm5wR1ZtTnJTbkJYVjNnelZsZHNlRlZVWXpCYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1dFMVdWbmxSYld4YVlraGtWbUZZUmxKT2VsSnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -226469,8 +226493,8 @@
             "conversation.model_no_reply_needed": 24,
             "conversation.model_reply": 9,
             "conversation.ready": 1,
-            "conversation.model_criticism_keep": 23,
-            "nested.model_banter_keep": 20,
+            "conversation.model_criticism_keep": 25,
+            "nested.model_banter_keep": 21,
             "nested.model_no_reply_needed": 4,
             "conversation.sent": 1,
             "conversation.model_uncertain_keep": 4,
@@ -226492,8 +226516,9 @@
       }
     }
   },
-  "last_successful_run_slot": 999291,
+  "last_successful_run_slot": 999292,
   "footballi_recent_publications": {
+    "1085922": 1798725717.6213763,
     "1085921": 1798723894.6115448,
     "1085919": 1798722794.1656864,
     "1085918": 1798722794.1656864,
@@ -226592,17 +226617,45 @@
     "1085711": 1798630358.8154683,
     "1085708": 1798628486.3188105,
     "1085704": 1798628486.3188105,
-    "1085703": 1798626673.2571325,
-    "1085685": 1798619474.8813913
+    "1085703": 1798626673.2571325
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T17:00:56.133444+03:30",
+    "fetched_at": "2026-12-31T17:31:13.211205+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085922,
+      "published_at": 1798724299.0,
+      "discovered_at": 1798725717.8737254,
+      "url": "https://footballi.net/video/1085922/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%88%D8%A7%D8%B1%D8%B4-%D9%86%D9%88%D8%B4%D9%87%D8%B1",
+      "title": "صحبت‌های دروازه‌بان ایستا البرز بعد از پیروزی برابر وارش نوشهر",
+      "description": "صحبت‌های عارفه سیدکاظمی دروازه‌بان ایستا البرز به همراه همسرش پوریا حشمتی پس از پیروزی پنج بر صفر مقابل وارش",
+      "source_editorial_description": "صحبت‌های عارفه سیدکاظمی دروازه‌بان ایستا البرز به همراه همسرش پوریا حشمتی پس از پیروزی پنج بر صفر مقابل وارش",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-1a995a33-8d98-42b5-82cd-64469370567d.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/T7CgrI8EA7kvTymLh6REvPDI26fIFKDNAsnc5YrY.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085922/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D9%87-%D8%A8%D8%A7%D9%86-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%88%D8%A7%D8%B1%D8%B4-%D9%86%D9%88%D8%B4%D9%87%D8%B1",
+      "source_published_at": 1798724299.0,
+      "source_first_seen_at": 1798725717.6213763,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798725717.873896,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085921,
       "published_at": 1798723790.0,
