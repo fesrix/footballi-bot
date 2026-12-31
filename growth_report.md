@@ -1,7 +1,7 @@
 # Footballi Growth Report
 
-- Analytics window: 2026-09-29 → 2026-12-27
-- Tracked videos: 839
+- Analytics window: 2026-09-30 → 2026-12-28
+- Tracked videos: 841
 - Queue size: 3
 - Uploads today: 2
 
@@ -24,20 +24,20 @@
 - Telegram review, 446 videos: Declined during Telegram review.
 
 ### Comments
-- Found 7 new comments; reviewed 7.
-- Sent 0 replies, removed 0 comments, and kept 7 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 331 | 3107750 | 1353544.0 | 2679 |
-| VIDEO | 466 | 440259 | 776088.0 | 784 |
-| SUMMARY | 19 | 44557 | 159576.0 | 85 |
-| POSHTE_KHAT | 14 | 8594 | 19825.0 | 17 |
+| SHORTS | 331 | 3203971 | 1398033.0 | 2743 |
+| VIDEO | 468 | 444269 | 786473.0 | 789 |
+| SUMMARY | 19 | 44568 | 159589.0 | 85 |
+| POSHTE_KHAT | 14 | 8607 | 19854.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
-| VIDEOCAST | 5 | 3908 | 10633.0 | 13 |
+| VIDEOCAST | 5 | 3910 | 10635.0 | 13 |
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
@@ -48,15 +48,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-27 | Revision: d9982657fa3a4955
+- Data through: 2026-12-28 | Revision: 2ab15cbbabfd1f92
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 324 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 246 mature samples, preferred Tehran times: 12:00, 18:30
+- main: 325 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 250 mature samples, preferred Tehran times: 12:00, 18:30
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2026-12-31
-- Public uploads indexed: 789 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 146 | Unverified format: 52 | Full inventory reviewed: yes
+- Public uploads indexed: 791 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 146 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 1 archive, 15 new
@@ -79,8 +79,8 @@
 - نشست خبری | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=8izD1LqXkJE), [Video](https://www.youtube.com/watch?v=IIHbfT2-s6c)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
+- باشگاه فولاد · 9 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=R8GM_ysMCkU)
 - باشگاه خیبر · 8 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=43cruuQuz5o), [Video](https://www.youtube.com/watch?v=AdexBSNXAFk), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
-- باشگاه فولاد · 8 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=R8GM_ysMCkU)
 - باشگاه استقلال خوزستان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=YHXz4yMbNZ0)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
 - [New public playlist](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 2026-12-07
