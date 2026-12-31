@@ -411,6 +411,28 @@ class ManualReelLinkReviewTests(unittest.TestCase):
             self.assertEqual(state["instagram_review_links"][telegram.source_id(report)]["status"], "covered_by_card")
             send.assert_called_once()
 
+    def test_new_official_reel_cannot_be_automatically_approved_as_trusted_episode(self):
+        item = reel("Trusted001")
+        state = {"pending_queue": [], "originals_waiting": [], "telegram_review": {"items": {}}}
+        policy.repartition_queue(state, [item], approvals={})
+        reviewer = Mock()
+        reviewer.send_card.return_value = True
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.dict(os.environ, {"FOOTBALLI_TELEGRAM_PREVIEW_ONLY": ""}), \
+             patch.object(uploader, "trusted_episode", return_value="POSHTE_KHAT") as trusted, \
+             patch.object(uploader, "download_candidate", return_value=item["mp4_url"]), \
+             patch.object(uploader, "get_exact_video_dimensions", return_value=(1080,1920,20)), \
+             patch.object(uploader.media_utils, "inspect_audio_file", return_value=(None,-4)), \
+             patch.object(policy, "audit_with_ai", return_value="ai_unavailable"), \
+             patch.object(policy, "file_sha256", return_value="a"*64), \
+             patch.object(telegram, "checkpoint"):
+            uploader.propose_telegram_reviews(reviewer,state,directory,time.monotonic()+400)
+        trusted.assert_not_called()
+        record = state["telegram_review"]["items"][telegram.source_id(item)]
+        self.assertEqual(record["status"], "waiting")
+        self.assertEqual(telegram.approvals_for(state), {})
+        reviewer.send_card.assert_called_once()
+
     def test_no_old_archived_uploaded_rejected_or_nonofficial_links_reopened(self):
         archived, uploaded, rejected = [reel(code) for code in ("Archived001", "Uploaded001", "Rejected001")]
         state = {"pending_queue": [], "originals_waiting": [],
