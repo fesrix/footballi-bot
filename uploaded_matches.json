@@ -2161,7 +2161,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1024,
+      "attempt_count": 1025,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2232,7 +2232,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 899,
+      "attempt_count": 900,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2287,7 +2287,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 648,
+      "attempt_count": 649,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6593,7 +6593,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1085937,
+  "max_seen_video_id": 1085938,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -151643,13 +151643,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T18:35:57.049106+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2026-12-31T19:01:31.545394+03:30",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 1,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -151666,24 +151666,15 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "18:35"
+      ]
     },
-    "publication_routes": {
-      "telegram_review": 1
-    },
-    "end_screen_video_ids": [
-      "ObyrlVIZLdg"
-    ],
     "telegram_proposals": {
       "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 447,
         "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 805,
+        "quality_or_format_rejected": 806,
         "missing_audio": 7
       }
     },
@@ -226294,20 +226285,28 @@
         "reviewed_at": 1798729355,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxFGlORYi48c0KSFGN4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "0c61e59ccdeeaa824c16ae3e9ed56e87ea5a2261b687974cbd8367f1802fda7c",
+        "reviewed_at": 1798731099,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 152,
+      "read": 160,
       "write": 100,
       "moderation_write": 100
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -226319,14 +226318,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 152,
+      "read_units": 160,
       "write_units": 100,
       "moderation_write_units": 100
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1VVRUVk5ha1V5VDBSWk0wNUVaM05OVkdNMVQwUkpNVTE2YTNsTlZGazBUbXBqTUU5RGQybFdWMlEyWWtoS1ExRnRUa05hUlU1TllWUnNWMU5yTkhkbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2MyTnJTa05aTUVwclVUQjRjRTlXV2t0VWFrSTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcWF6Uk9lbFY2VG5wVk1rNXFaM05OVkdNMVQwUkplVTlVWnpOT1ZFMHpUbFJaTWs5RGQybFdWMlExVlVkUmRFMUdUWGhWUlZKclZUSndTRnB1Y0RGYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1VWcERNSGRWZWtaUlVrZFNWR0ZyWkcxbGJsWnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -226655,7 +226654,7 @@
             "tactics.review_unconfirmed": 1
           },
           "2026-12-31": {
-            "conversation.model_banter_keep": 32,
+            "conversation.model_banter_keep": 33,
             "conversation.model_delete": 10,
             "other.removed": 4,
             "conversation.model_no_reply_needed": 26,
@@ -226684,8 +226683,9 @@
       }
     }
   },
-  "last_successful_run_slot": 999294,
+  "last_successful_run_slot": 999295,
   "footballi_recent_publications": {
+    "1085938": 1798731079.5375183,
     "1085937": 1798729314.2305293,
     "1085934": 1798729314.2305293,
     "1085930": 1798729314.2305293,
@@ -226784,17 +226784,45 @@
     "1085724": 1798632118.3472898,
     "1085723": 1798632118.3472898,
     "1085722": 1798632118.3472898,
-    "1085719": 1798632118.3472898,
-    "1085716": 1798632118.3472898
+    "1085719": 1798632118.3472898
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T18:34:58.180396+03:30",
+    "fetched_at": "2026-12-31T19:00:50.891092+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1085938,
+      "published_at": 1798729572.0,
+      "discovered_at": 1798731079.7555,
+      "url": "https://footballi.net/video/1085938/%D8%B2%D9%84%D9%81%DB%8C-%D8%A8%D8%A7-%D9%88%D8%AC%D9%88%D8%AF-%D9%85%D8%B5%D8%AF%D9%88%D9%85%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D9%85-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%DA%AF%D8%A7%D8%B2-%D8%B1%D8%B3%D8%A7%D9%86%D8%AF%D9%85",
+      "title": "زلفی: با وجود مصدومیت خودم را به بازی با پالایش گاز رساندم",
+      "description": "با فوتبالی همراه باشید تا درجریان بروزترین ویدئوها قرار بگیرید | پرسپولیس,فوتبال بانوان,لیگ برتر بانوان,پالایش گاز ایلام,ورزش زنان,محدثه زلفی",
+      "source_editorial_description": "صحبت‌های محدثه زلفی بازیکن تیم بانوان پرسپولیس بعد از پیروزی برابر پالایش گاز ایلام",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2026/12/31/tus-1d9c60c0-4854-4126-bb9d-7e5c0880f9e8.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Hm0gkFjHW04W4Q2PGW4ZULykV4tboecSmOyhCUtf.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1085938/%D8%B2%D9%84%D9%81%DB%8C-%D8%A8%D8%A7-%D9%88%D8%AC%D9%88%D8%AF-%D9%85%D8%B5%D8%AF%D9%88%D9%85%DB%8C%D8%AA-%D8%AE%D9%88%D8%AF%D9%85-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%DA%AF%D8%A7%D8%B2-%D8%B1%D8%B3%D8%A7%D9%86%D8%AF%D9%85",
+      "source_published_at": 1798729572.0,
+      "source_first_seen_at": 1798731079.5375183,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798731079.7556765,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
+    },
     {
       "video_id": 1085937,
       "published_at": 1798729188.0,
