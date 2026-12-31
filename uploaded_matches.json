@@ -2151,7 +2151,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 999,
+      "attempt_count": 1000,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2222,7 +2222,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 874,
+      "attempt_count": 875,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2277,7 +2277,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 623,
+      "attempt_count": 624,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -148688,7 +148688,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T08:01:35.705782+03:30",
+    "finished_at": "2026-12-31T08:31:41.907934+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -222548,20 +222548,28 @@
         "reviewed_at": 1798691510,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwfeBavkeAN0cm4aPl4AaABAg.Af3i7Lv_j98Af3t1yJBsMd": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "55aa5e14ce0b2cc8e05158fc18886fd79c864ed96b6aad981983c1004322ba61",
+        "reviewed_at": 1798693317,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-30",
-      "read": 463,
+      "read": 472,
       "write": 1050,
       "moderation_write": 750
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -222573,14 +222581,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 463,
+      "read_units": 472,
       "write_units": 1050,
       "moderation_write_units": 750
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1RVNYbE5la1V4VG5wVmVFNXFRWE5OVkdNMVQwUkpNRTFxU1hwTlZGVXpUbFJGTWsxRGQybFdWMlExVkd4YWNtSnNSWGRZTVVKUFYxWnNiV0V3VFRSVGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1QxWnRkSFZWVkVKbVZVVTFXbGRYV25KUmVtaExUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcVkzbE9lazAwVDBSUk1FMXFaM05OVkdNMVQwUkplVTU2U1ROTmVtYzBUa1JSZVU5RGQybFdWMlEwVVcxb1ZsSlZNVXBpVjJSNFdURm5lRlZZU1RCTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOb1EyRkdWa1pVVld4MFdqTkdhbGRFUmxKamFsRjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -222916,7 +222924,7 @@
             "conversation.model_reply": 1,
             "conversation.ready": 1,
             "conversation.model_criticism_keep": 7,
-            "nested.model_banter_keep": 8,
+            "nested.model_banter_keep": 9,
             "nested.model_no_reply_needed": 2,
             "conversation.sent": 1,
             "conversation.model_uncertain_keep": 1,
@@ -222929,7 +222937,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999273,
+  "last_successful_run_slot": 999274,
   "footballi_recent_publications": {
     "1085857": 1798673492.8382554,
     "1085854": 1798673492.8382554,
@@ -223034,7 +223042,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T08:01:01.618072+03:30",
+    "fetched_at": "2026-12-31T08:31:03.787117+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
