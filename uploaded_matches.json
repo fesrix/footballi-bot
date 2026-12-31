@@ -2165,7 +2165,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1027,
+      "attempt_count": 1028,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2236,7 +2236,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 902,
+      "attempt_count": 903,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2291,7 +2291,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 651,
+      "attempt_count": 652,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -151733,13 +151733,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2026-12-31T19:59:50.029113+03:30",
-    "new_web_candidates": 5,
+    "finished_at": "2026-12-31T20:01:55.918351+03:30",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
-      "main": 2,
+      "main": 0,
       "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
@@ -151756,20 +151756,10 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "19:59"
+      ]
     },
-    "publication_routes": {
-      "telegram_review": 2
-    },
-    "end_screen_video_ids": [
-      "xgaoBrzDgfo",
-      "58oQO-hacoU"
-    ],
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 447,
@@ -226923,7 +226913,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2026-12-31T19:57:49.029229+03:30",
+    "fetched_at": "2026-12-31T20:01:15.243161+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -263214,7 +263204,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607165,
+    "offset": 141607167,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -284000,32 +283990,55 @@
         "video_id": "xgaoBrzDgfo"
       },
       "footballi:1085961": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "ef97974df4b401dba30cef856d6e7f6d",
         "generation": 1,
         "sha256": "f0656430f8ca1ce8ddfa1da637b058b04f828151626e2ff2dbaf8eee894c6205",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
         "card": "پیشنهاد انتشار\nتاج: بزودی تیم ملی فوتسال با افغانستان در کابل بازی خواهد کرد\nhttps://footballi.net/video/1085961/%D8%AA%D8%A7%D8%AC-%D8%A8%D8%B2%D9%88%D8%AF%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%A8%D8%A7-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%DA%A9%D8%B1%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798733760.0\nویدیوی اصلی | 271 ثانیه | 1920×1080\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4879
+        "message_id": 4879,
+        "decided_at": "2026-12-31T16:32:00.682224+00:00",
+        "approval": {
+          "sha256": "f0656430f8ca1ce8ddfa1da637b058b04f828151626e2ff2dbaf8eee894c6205",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1085960": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "a67785f3df01531f924218c92f78f6ca",
         "generation": 1,
         "sha256": "e2f60deec6f0bc6538c83b24ad802efd4d5d5a9f6f87c788e600efc7f0fb2bb4",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nتمجید رییس فدراسیون فوتبال افغانستان از عملکرد ایران در جهان\nhttps://footballi.net/video/1085960/%D8%AA%D9%85%D8%AC%DB%8C%D8%AF-%D8%B1%DB%8C%DB%8C%D8%B3-%D9%81%D8%AF%D8%B1%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AC%D9%87%D8%A7%D9%86\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798733245.0\nویدیوی اصلی | 137 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4880
+        "message_id": 4880,
+        "decided_at": "2026-12-31T16:32:00.682060+00:00",
+        "approval": {
+          "sha256": "e2f60deec6f0bc6538c83b24ad802efd4d5d5a9f6f87c788e600efc7f0fb2bb4",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798734462.9670796,
+    "updated_at": 1798734720.6822374,
     "keyboard_codes": [
       "A67785F3DF01",
       "EF97974DF4B4"
     ],
-    "receipts": {},
+    "receipts": {
+      "4882": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4883": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
