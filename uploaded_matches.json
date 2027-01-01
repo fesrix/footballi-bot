@@ -269147,7 +269147,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607209,
+    "offset": 141607211,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -290620,32 +290620,48 @@
         "result": "رد شد."
       },
       "footballi:1086208": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "1bd91bc49bc552750b075efec4ee1c12",
         "generation": 1,
         "sha256": "e02db24a120f908db74ea433213ed11e67b30fc687042f838bd570ec5846924e",
         "evidence": "هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمحمد خدابنده‌لو: هواداران صبور باشند تا در پایان فصل هم قهرمان شویم\nhttps://footballi.net/video/1086208/%D9%85%D8%AD%D9%85%D8%AF-%D8%AE%D8%AF%D8%A7%D8%A8%D9%86%D8%AF%D9%87-%D9%84%D9%88-%D9%87%D9%88%D8%A7%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%B5%D8%A8%D9%88%D8%B1-%D8%A8%D8%A7%D8%B4%D9%86%D8%AF-%D8%AA%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%81%D8%B5%D9%84-%D9%87%D9%85-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86-%D8%B4%D9%88%DB%8C%D9%85\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798827000.0\nویدیوی اصلی | 129 ثانیه | 1920×1080\nدلیل پیشنهاد: هواداران و واکنش‌ها\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 5044
+        "message_id": 5044,
+        "decided_at": "2027-01-01T18:30:46.361494+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "instagram:DhqCGDDtOny": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "56ded7aa1007eacda6a82a5d82cff902",
         "generation": 1,
         "sha256": "f8b2b1bfee0143060bf486d3bdfdcee45eface2b23db38f2cc24a095ba022f36",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nسعید مراغه چیان، پیشکسوت استقلال\nhttps://www.instagram.com/p/DhqCGDDtOny/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798814607.0\nشورت | 117 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 5045
+        "message_id": 5045,
+        "decided_at": "2027-01-01T18:30:46.361719+00:00",
+        "approval": {
+          "sha256": "f8b2b1bfee0143060bf486d3bdfdcee45eface2b23db38f2cc24a095ba022f36",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798827358.2875896,
+    "updated_at": 1798828246.3617384,
     "keyboard_codes": [
       "56DED7AA1007",
       "1BD91BC49BC5"
     ],
-    "receipts": {},
+    "receipts": {
+      "5047": "رد شد.",
+      "5048": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
