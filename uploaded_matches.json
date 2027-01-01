@@ -2197,7 +2197,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1081,
+      "attempt_count": 1082,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2268,7 +2268,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 956,
+      "attempt_count": 957,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2323,7 +2323,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 705,
+      "attempt_count": 706,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2369,7 +2369,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 11,
+      "attempt_count": 12,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -2378,6 +2378,52 @@
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1
+    },
+    {
+      "video_id": 1086184,
+      "published_at": 1798821290.0,
+      "discovered_at": 1798822915.3337018,
+      "url": "https://footballi.net/video/1086184/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C",
+      "title": "آخرین وضعیت ورزشگاه آزادی",
+      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | ورزشگاه آزادی,ویدیوی داخلی,ورزشگاه,ویدیو,ویدیو کوتاه",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-a3f88ab0-0f77-460f-8252-7f85037423de.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/BUm2ZFcaiavFYh68hOSeUf1wcPwGxzsnybML9Ynt.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086184/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C",
+      "source_published_at": 1798821290.0,
+      "source_first_seen_at": 1798822914.0685441,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798822915.3338718,
+      "attempt_count": 2,
+      "is_short": true,
+      "originals_decision": "approved",
+      "ai_score": 6,
+      "category": "VIDEO",
+      "learning_factor": 1,
+      "verified_is_short": true,
+      "duration_seconds": 28.8,
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2027-01-01T16:34:50+00:00",
+        "duration_seconds": 28.8,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "not_applicable",
+          "outcome": "not_applicable"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -6732,7 +6778,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086185,
+  "max_seen_video_id": 1086198,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -155625,7 +155671,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T20:32:37.592182+03:30",
+    "finished_at": "2027-01-01T17:31:42.903838+00:00",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155649,24 +155695,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 1,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 469,
-        "editorial_approval_missing": 7,
-        "quality_or_format_rejected": 816,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 7,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -231406,6 +231434,9 @@
   },
   "last_successful_run_slot": 999346,
   "footballi_recent_publications": {
+    "1086198": 1798824701.5337453,
+    "1086196": 1798824701.5337453,
+    "1086193": 1798824701.5337453,
     "1086185": 1798822914.0685441,
     "1086184": 1798822914.0685441,
     "1086183": 1798822914.0685441,
@@ -231502,19 +231533,43 @@
     "1085859": 1798698689.907522,
     "1085857": 1798673492.8382554,
     "1085854": 1798673492.8382554,
-    "1085853": 1798673492.8382554,
-    "1085852": 1798673492.8382554,
-    "1085851": 1798671693.4640603,
-    "1085850": 1798671693.4640603
+    "1085853": 1798673492.8382554
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T20:31:20.361489+03:30",
+    "fetched_at": "2027-01-01T21:01:06.065933+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086196,
+      "published_at": 1798824060.0,
+      "discovered_at": 1798824702.6470413,
+      "url": "https://footballi.net/video/1086196/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%88-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%A8%D9%87-%D8%A2%D9%85%D8%A7%D8%B1-%D9%88-%D8%A7%D8%B1%D9%82%D8%A7%D9%85-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1",
+      "title": "واکنش درخشان و مومنی به آمار و ارقام نیم فصل لیگ برتر",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | حمید درخشان,آمار,برنامه ورزشگاه,محمد مومنی,نیم فصل,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-92bf640e-1549-4f19-b5af-2ac9728d3a2b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/IN8VU4k1o2gZeYs5CCYdAPYSrZ56kFep5vzCJmV8.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086196/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%88-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%A8%D9%87-%D8%A2%D9%85%D8%A7%D8%B1-%D9%88-%D8%A7%D8%B1%D9%82%D8%A7%D9%85-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1",
+      "source_published_at": 1798824060.0,
+      "source_first_seen_at": 1798824701.5337453,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798824702.6472492,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1086185,
       "published_at": 1798821441.0,
@@ -231543,33 +231598,6 @@
       "originals_decision": "editorial_approval_missing",
       "telegram_screening": "quality_or_format_rejected",
       "telegram_screening_version": 3
-    },
-    {
-      "video_id": 1086184,
-      "published_at": 1798821290.0,
-      "discovered_at": 1798822915.3337018,
-      "url": "https://footballi.net/video/1086184/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C",
-      "title": "آخرین وضعیت ورزشگاه آزادی",
-      "description": "مصاحبه اختصاصی با هواداران فوتبال و بازیکنان بعد از اتمام بازی ها در فوتبالی ببینید | ورزشگاه آزادی,ویدیوی داخلی,ورزشگاه,ویدیو,ویدیو کوتاه",
-      "source_editorial_description": "",
-      "source_tags": [
-        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
-      ],
-      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-a3f88ab0-0f77-460f-8252-7f85037423de.mp4",
-      "alternate_mp4_url": "",
-      "exact_mp4": true,
-      "poster_url": "https://cdn.oddrun.ir/news/1200/images/BUm2ZFcaiavFYh68hOSeUf1wcPwGxzsnybML9Ynt.jpg",
-      "site_views": 0,
-      "source": "footballi_web",
-      "source_url": "https://footballi.net/video/1086184/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C",
-      "source_published_at": 1798821290.0,
-      "source_first_seen_at": 1798822914.0685441,
-      "rights_status": "internal_authorized",
-      "content_type": "footballi_web_video",
-      "discovery_timestamp": 1798822915.3338718,
-      "attempt_count": 1,
-      "is_short": false,
-      "originals_decision": "editorial_approval_missing"
     },
     {
       "video_id": 1086180,
@@ -290022,7 +290050,7 @@
         "result": "رد شد."
       },
       "footballi:1086184": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "936811bee8514547af93fc3e970a88bc",
         "generation": 1,
@@ -290038,17 +290066,15 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
-        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب."
       }
     },
     "updated_at": 1798824659.2517874,
     "keyboard_codes": [
       "936811BEE851"
     ],
-    "receipts": {
-      "5028": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
@@ -292491,7 +292517,9 @@
     "footballi:1086163": "excluded_content",
     "footballi:1086175": "excluded_content",
     "footballi:1086179": "excluded_content",
-    "footballi:1086183": "excluded_content"
+    "footballi:1086183": "excluded_content",
+    "footballi:1086198": "excluded_content",
+    "footballi:1086193": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
