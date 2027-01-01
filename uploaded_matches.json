@@ -269180,7 +269180,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607211,
+    "offset": 141607212,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -290681,14 +290681,21 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "از کپشن این ریل عنوان مطمئنی پیدا نشد. عنوان را با این فرمان بفرست:\nhttps://www.instagram.com/reel/DhqCGDDtOny/\n/title 56DED7AA1007 عنوان پیشنهادی",
+        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
         "instagram_title_required": true,
-        "title_message_id": 5051
+        "instagram_editorial_title": {
+          "title": "سعید مراغه‌چیان: سهراب بختیاری‌زاده شخصیت استقلال را بالا برد",
+          "sha256": "f8b2b1bfee0143060bf486d3bdfdcee45eface2b23db38f2cc24a095ba022f36",
+          "button_id": "56ded7aa1007eacda6a82a5d82cff902"
+        },
+        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
       }
     },
-    "updated_at": 1798828246.3617384,
+    "updated_at": 1798830161.4427056,
     "keyboard_codes": [],
-    "receipts": {},
+    "receipts": {
+      "5053": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 0
   },
