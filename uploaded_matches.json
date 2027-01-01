@@ -155841,7 +155841,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "سعید مراغه‌چیان: سهراب بختیاری‌زاده شخصیت استقلال را بالا برد",
       "priority_summary": false,
@@ -155870,7 +155870,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T19:03:23.091295+00:00",
+    "finished_at": "2027-01-01T22:34:45.002663+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155910,6 +155910,14 @@
         "quality_or_format_rejected": 817,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 8,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798830229.56396,
@@ -231407,21 +231415,85 @@
         "reply_id": "UgzGEGf7fi3lCJrmqL94AaABAg.Af7wMeTwzbhAf7xqNV8k_c",
         "video": "HgFo9dgVEYs",
         "reply_basis": "conversation"
+      },
+      "Ugy9l2ktiSdcFtuR3H94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "42afff2e26fc847b6fc21bc5257bd58c06bec58a62d3f7b9659e54eba36d3e66",
+        "reviewed_at": 1798830305,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy5xwOpE0hIv9TC8KB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "f8b9647d3113add4a3a8b532839d557af8ecafa0143f2b17dd79cf2cd9a3d1ce",
+        "reviewed_at": 1798830306,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyLSZnMPf1m7vmeg4F4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "55d0e7d1bf940d6829f61740a367353bbbebaee5fed394079ed4cd4e08175ab4",
+        "reviewed_at": 1798830306,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxPxHxIZO0GTbS_YM94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "f53a9fb0fc296658839478e8f9dd545af27288ac0cc8db485007e3ba7a18d2e5",
+        "reviewed_at": 1798830306,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzguUuGKev95TAtja94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c1569b5f1711eb8251bdf9e99397fa81ab810153ddc5052bb7df41e5eecac051",
+        "reviewed_at": 1798830307,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxShRme2wqQDbEzha14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "0855266881eb71e9d8499506342b4635e8ed24b94e59949bed6cc7cc2f1069d7",
+        "reviewed_at": 1798830307,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwHERQtP8DaqhzcJEx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "6beac97b90841f1307d5de16509cb50e431630db04056b10450450b726e269f7",
+        "reviewed_at": 1798830307,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzTBYE9LyuS_8szpgF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7e77917b28068623c2672d6557d745e372859e45eb465a15c2fbf358736c2ed9",
+        "reviewed_at": 1798830308,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 198,
+      "read": 206,
       "write": 250,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
-      "replied": 1,
+      "reviewed_no_reply": 8,
+      "replied": 0,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -231432,14 +231504,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 198,
+      "read_units": 206,
       "write_units": 250,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUU5VVJURlBSRlUwVDBSamVVMUVSWE5OVkdNMVRucEZOVTFVVlRST1ZHYzBUbnBKZDAxVGQybFdWMlExV2pBNWRtUnFaelJoUlVreVVWVjRVMVZYYkdaalJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc2JsUXlPVEpQUkdodlVXcGFRbFJHU2xKaFZqbDNUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxRVkzcE5la0V3VG1wWk5VMVVRWE5OVkdNMVRucEZkMDU2VFhwTlJGRXlUbXByZUUxRGQybFdWMlEyVkd0T1RtRlRNVTlWU0ZacVdtMVpOVTVVVW1waFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1QxRXdNWEJNVlRWUlpGZE9iVnBxYXpGT1IwNXZUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231802,22 +231874,23 @@
             "conversation.ready": 7,
             "nested.model_no_reply_needed": 3,
             "conversation.sent": 7,
-            "conversation.model_banter_keep": 12,
-            "conversation.model_criticism_keep": 21,
+            "conversation.model_banter_keep": 13,
+            "conversation.model_criticism_keep": 26,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
             "conversation.review_unconfirmed": 1,
-            "conversation.model_uncertain_keep": 4,
+            "conversation.model_uncertain_keep": 5,
             "conversation.draft_anchor_mismatch": 4,
             "conversation.insufficient_reply_quality": 5,
-            "conversation.draft_club_only": 1
+            "conversation.draft_club_only": 1,
+            "result.model_criticism_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999349,
+  "last_successful_run_slot": 999350,
   "footballi_recent_publications": {
     "1086214": 1798830202.272193,
     "1086212": 1798830202.272193,
@@ -304001,17 +304074,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "RluNxWxXUyg": {
-      "source_id": "instagram:DhqCGDDtOny",
-      "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/986048223_2267675127466245_622460389207492241_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NTA3MDgyNTM0ODU5MDA2NjIyNjc2NzUxMjQxMzI5MTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=7dfsQ28afKAQ7kNvwGv1xcs&_nc_oc=AdrTGleIEk0iFD9f7dJeKLKGZPVQntYHE6AK9gXzYtcYx04mgaBZPjccjRJ6W0aOimmm7iGMeRKcPsD0ABW1N-BI&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=myGe5vGK3yCi3jJrBczB7Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZttce1WLhuKaVrqIkDN_UfMqKP7xjeZgPvsgzNAGtfYw&oe=6B3DBA55",
-      "sha256": "f8b2b1bfee0143060bf486d3bdfdcee45eface2b23db38f2cc24a095ba022f36",
-      "created_at": 1798830229.5639546,
-      "checks": 1,
-      "next_check": 1798831478.7536185,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
