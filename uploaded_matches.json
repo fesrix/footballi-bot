@@ -2171,7 +2171,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1057,
+      "attempt_count": 1058,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2242,7 +2242,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 932,
+      "attempt_count": 933,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2297,7 +2297,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 681,
+      "attempt_count": 682,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -152102,7 +152102,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T09:01:23.900155+03:30",
+    "finished_at": "2027-01-01T09:31:27.341649+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -227119,20 +227119,28 @@
         "reviewed_at": 1798774308,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugz6QMU0QMI8cjPHbVp4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "b64bb798178a63d7694ec1b7b5a197508b893a7c5d57f7b9a4a152c78b555d9d",
+        "reviewed_at": 1798783297,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2026-12-31",
-      "read": 420,
+      "read": 428,
       "write": 500,
       "moderation_write": 300
     },
     "last_run": {
-      "discovered": 0,
-      "reviewed": 0,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 0,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -227144,14 +227152,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 420,
+      "read_units": 428,
       "write_units": 500,
       "moderation_write_units": 300
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTTA5RVFUTk5ha0V6VFZSak5FMXFhM05OVkdNMVRucGpORTFFWTNsTlJHTjRUbnBuZVU5VGQybFdWMlEyVVZka1dFOVVXbWxpUkVwc1dETlZlbFJzY0ZKT1ZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1Fsb3hZelZPYlVwelRXMVdabVJVVGs5WGJFVXhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1cVdUQk9SRTB4VFVSak1rMVVXWE5OVkdNMVRucFpNazVxVVRCTmVsVjNUbnBaZUU1cGQybFdWMlExVFcxb1RHRkdRazVTYlVaR1ZHMUtNMWx0T0RGUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOcmVXRkZkRzlWUlRGSFdWVldUMWx1WkdsaWVsVTFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -227514,7 +227522,7 @@
             "conversation.ready": 1,
             "nested.model_no_reply_needed": 1,
             "conversation.sent": 1,
-            "conversation.model_banter_keep": 2,
+            "conversation.model_banter_keep": 3,
             "conversation.model_criticism_keep": 1,
             "conversation.model_delete": 4,
             "other.removed": 3,
@@ -227525,7 +227533,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999323,
+  "last_successful_run_slot": 999324,
   "footballi_recent_publications": {
     "1086046": 1798756291.6603422,
     "1086045": 1798756291.6603422,
@@ -227630,7 +227638,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T09:00:52.484340+03:30",
+    "fetched_at": "2027-01-01T09:30:51.246150+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
