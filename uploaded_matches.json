@@ -269477,7 +269477,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607214,
+    "offset": 141607215,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -291013,23 +291013,29 @@
         "result": "رد شد."
       },
       "footballi:1086227": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "1f861881788cabb8e71741798732d0ac",
         "generation": 1,
         "sha256": "16005938de477f5588363cc7940920da2bdd557143c3959ece95d9cd6753251d",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمهدی توتونچی: باشگاه تراکتور سعی دارد خداداد عزیزی را منصرف کند\nhttps://footballi.net/video/1086227/%D9%85%D9%87%D8%AF%DB%8C-%D8%AA%D9%88%D8%AA%D9%88%D9%86%DA%86%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%B3%D8%B9%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%AE%D8%AF%D8%A7%D8%AF%D8%A7%D8%AF-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%B1%D8%A7-%D9%85%D9%86%D8%B5%D8%B1%D9%81-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798832060.0\nویدیوی اصلی | 220 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 5063
+        "message_id": 5063,
+        "decided_at": "2027-01-01T20:30:45.576490+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798831863.4212446,
+    "updated_at": 1798835445.5765183,
     "keyboard_codes": [
       "1F861881788C"
     ],
-    "receipts": {},
+    "receipts": {
+      "5065": "رد شد."
+    },
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 1,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
