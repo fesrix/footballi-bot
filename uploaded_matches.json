@@ -2199,7 +2199,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1085,
+      "attempt_count": 1086,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2270,7 +2270,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 960,
+      "attempt_count": 961,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2325,7 +2325,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 709,
+      "attempt_count": 710,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2371,7 +2371,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 15,
+      "attempt_count": 16,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -2427,16 +2427,29 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1798827373.8298855,
-      "attempt_count": 2,
+      "attempt_count": 3,
       "is_short": true,
       "instagram_manual_decision_required": true,
-      "originals_decision": "awaiting_file_and_ai",
+      "originals_decision": "approved",
       "ai_score": 6,
       "category": "SHORTS",
       "learning_factor": 1,
       "verified_is_short": true,
       "duration_seconds": 116.733,
-      "instagram_title_hold": true
+      "pending_publication_measurement": {
+        "category": "SHORTS",
+        "format": "short",
+        "source_published_at": "2027-01-01T14:43:27+00:00",
+        "duration_seconds": 116.733,
+        "packaging_prompt_version": "legacy-v1",
+        "packaging_experiment": null,
+        "packaging_arm": null,
+        "packaging_outcome": null,
+        "thumbnail": {
+          "source": "instagram_original",
+          "outcome": "pending"
+        }
+      }
     }
   ],
   "organized_playlist_vids": [
@@ -6795,7 +6808,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086208,
+  "max_seen_video_id": 1086214,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -155881,8 +155894,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T22:01:42.126173+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2027-01-01T19:03:23.091295+00:00",
+    "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -155905,24 +155918,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 474,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 817,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 5,
-    "daily_uploads": {
-      "main": 7,
-      "short": 7,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798824727.614605,
@@ -231832,6 +231827,9 @@
   },
   "last_successful_run_slot": 999349,
   "footballi_recent_publications": {
+    "1086214": 1798830202.272193,
+    "1086212": 1798830202.272193,
+    "1086211": 1798830202.272193,
     "1086208": 1798827411.6672199,
     "1086207": 1798827411.6672199,
     "1086206": 1798826496.6608043,
@@ -231928,19 +231926,70 @@
     "1085910": 1798716104.3761175,
     "1085892": 1798714923.1666553,
     "1085888": 1798713083.8106086,
-    "1085879": 1798711296.672478,
-    "1085873": 1798709486.1710973,
-    "1085870": 1798707684.6205776,
-    "1085868": 1798705207.4189372
+    "1085879": 1798711296.672478
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T22:00:53.841296+03:30",
+    "fetched_at": "2027-01-01T22:32:49.249958+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086212,
+      "published_at": 1798829038.0,
+      "discovered_at": 1798830202.8204253,
+      "url": "https://footballi.net/video/1086212/%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%A8%D8%B1%D9%82%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%87%D9%85%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%DB%8C%DA%A9-%DA%86%D8%B4%D9%85-%D9%86%DA%AF%D8%A7%D9%87-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "title": "حسین ابرقویی بازیکن پرسپولیس: تارتار همه بازیکنان را به یک چشم نگاه می‌کند",
+      "description": "حسین ابرقویی بازیکن پرسپولیس: تارتار همه بازیکنان را به یک چشم نگاه می‌کند؛ نیم فصل دوم شرایط سخت تر می‌شود و البته بازی در تیمی مثل پرسپولیس سخت است",
+      "source_editorial_description": "حسین ابرقویی بازیکن پرسپولیس : تارتار همه بازیکنان را به یک چشم نگاه می‌کند؛ نیم فصل دوم شرایط سخت تر می‌شود و البته بازی در تیمی مثل پرسپولیس سخت است",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-ec5ce8f2-354e-4290-a946-4ed326a4016e.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/zONffcb24rSNP6kvZXWbkabJaY6qeOugfLoztmds.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086212/%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%A8%D8%B1%D9%82%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%87%D9%85%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%DB%8C%DA%A9-%DA%86%D8%B4%D9%85-%D9%86%DA%AF%D8%A7%D9%87-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "source_published_at": 1798829038.0,
+      "source_first_seen_at": 1798830202.272193,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798830202.8208146,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1086211,
+      "published_at": 1798828814.0,
+      "discovered_at": 1798830203.0908787,
+      "url": "https://footballi.net/video/1086211/%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%A8%D8%B1%D9%82%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%81%D9%82%D8%B7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "title": "حسین ابرقویی بازیکن پرسپولیس: هدف ما فقط قهرمانی است",
+      "description": "حسین ابرقویی بازیکن پرسپولیس: هدف ما فقط قهرمانی است و تعداد تیم ها اهمیتی ندارد؛ برای من مهم نیست چه کسی بازی کند یا نکند، مهم این است که تیم قهرمان شود",
+      "source_editorial_description": "حسین ابرقویی بازیکن پرسپولیس : هدف ما فقط قهرمانی است و تعداد تیم ها اهمیتی ندارد؛ برای من مهم نیست چه کسی بازی کند یا نکند، مهم این است که تیم قهرمان شود",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-e4a3a526-6e22-41c9-b3ba-c21520998368.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/QwQUcb1jYIEBv5SQ5MY0uLUxToOVMhh2peyK1g8U.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086211/%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%A8%D8%B1%D9%82%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%81%D9%82%D8%B7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": 1798828814.0,
+      "source_first_seen_at": 1798830202.272193,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798830203.0912578,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1086208,
       "published_at": 1798827000.0,
@@ -290665,7 +290714,7 @@
         "result": "رد شد."
       },
       "instagram:DhqCGDDtOny": {
-        "status": "approved",
+        "status": "upload_uncertain",
         "preview": false,
         "button_id": "56ded7aa1007eacda6a82a5d82cff902",
         "generation": 1,
@@ -290681,21 +290730,20 @@
           "audio_rights_confirmed": true,
           "route": "telegram_review"
         },
-        "result": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد.",
+        "result": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
         "instagram_title_required": true,
         "instagram_editorial_title": {
           "title": "سعید مراغه‌چیان: سهراب بختیاری‌زاده شخصیت استقلال را بالا برد",
           "sha256": "f8b2b1bfee0143060bf486d3bdfdcee45eface2b23db38f2cc24a095ba022f36",
           "button_id": "56ded7aa1007eacda6a82a5d82cff902"
         },
-        "notice": "عنوان تحریریه ثبت شد؛ بررسی نهایی همان فایل و حقوق انتشار ادامه دارد."
+        "notice": "در حال تطبیق نتیجهٔ آپلود با کانال یوتیوب.",
+        "upload_reconciliation": "instagram_caption_tag_v1"
       }
     },
     "updated_at": 1798830161.4427056,
     "keyboard_codes": [],
-    "receipts": {
-      "5053": "عنوان تحریریه برای همان فایل تأییدشده ثبت شد."
-    },
+    "receipts": {},
     "link_requests": {},
     "keyboard_waiting": 0
   },
@@ -293141,7 +293189,8 @@
     "footballi:1086198": "excluded_content",
     "footballi:1086193": "excluded_content",
     "footballi:1086203": "excluded_content",
-    "footballi:1086199": "excluded_content"
+    "footballi:1086199": "excluded_content",
+    "footballi:1086214": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
