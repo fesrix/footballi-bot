@@ -656,6 +656,10 @@ def speaker_quote_title(title, caption):
         return ""
     block = re.fullmatch(r"«([^«»؟?…:#@<>]{8,1000})»[.!]?[ \t]*(?:\r?\n(.*))?", rest, re.S)
     if not block and header["role"]:
+        if not rest.startswith("«") and (attribution := attributed_reel_body(caption, for_extraction=True)):
+            result = f"{attribution[0]}: {attribution[1]}"
+            if specific_instagram_title(result):
+                return result
         # An explicit name + role + colon can also introduce a single
         # unquoted, punctuated statement. Never join separate speakers.
         block = re.fullmatch(r'([^«»"؟?…:#@<>\r\n]{8,500}[.!])[ \t]*(?:\r?\n(.*))?', rest, re.S)
@@ -1095,8 +1099,34 @@ def _reel_authoring_caption_safe(caption):
             and not re.search(r"\b(?:اصلاحیه|خبر جعلی|نقل قول جعلی|واقعیت ندارد|صحت ندارد)\b", caption))
 
 
-def attributed_reel_body(caption):
-    """Return one named speaker and their uninterrupted body, excluding polls and tags."""
+def _role_statement_lines(body):
+    """Recognize complete unquoted lines, never splice a wrapped qualification."""
+    lines = body.splitlines()
+    if any(not line.startswith("💬") for line in lines[1:]):
+        return ()
+    statements = []
+    for line in lines:
+        text = line.removeprefix("💬").strip().removesuffix(".").removesuffix("!")
+        if (len(words(text)) < 4 or not _declarative_headline(text)
+                or re.search(r'[.!؛:：«»"؟?…#@]|به نقل|به گفته|گفت|افزود|پرسید|می[‌ ]گوید|تأکید کرد|اعلام کرد|مدعی شد|خبر داد', text)
+                or re.match(r"^(?:اما|ولی|بلکه|مگر|وقتی|چون|تا|که|و|با این حال|البته|او|وی|ایشان|این بازیکن|این تیم|آنها|آن‌ها|هرچند|گرچه|در حالی که)\b", text)
+                or re.search(r"\b(?:اگر|در صورت|به شرط)\b", text) and not re.match(
+                    r"^(?:اگر|در صورت|به شرط) [^،]+، .+", text)):
+            return ()
+        if statements and (_CONTEXT_SHIFT.search(text) or _TITLE_FOLLOWUP_RISK.search(text)
+                           or re.search(r"\bن[آ-ی‌]+$", text)
+                           or re.search(r"\b(?:نه|نخواهد|نباید|اشتباه|اصلاح|توضیح|به جز|جز اینکه|پس گرفت|مشروط|منوط|نقیض|در گرو|لغو)\b", text)):
+            return ()
+        # Near-identical competing assertions can differ only by a name,
+        # number or date. Do not select the first one as the headline.
+        if statements and text != statements[0] and len(set(words(statements[0])) - set(words(text))) <= 1:
+            return ()
+        statements.append(text)
+    return statements
+
+
+def attributed_reel_body(caption, *, for_extraction=False):
+    """Validate the full attribution before extracting a single line or returning all evidence."""
     if not _reel_authoring_caption_safe(caption):
         return None
     lead = instagram_caption_headline(caption)
@@ -1115,12 +1145,20 @@ def attributed_reel_body(caption):
         body = body[1:-1].strip()
     elif not header["role"]:
         return None
-    if (not body.endswith((".", "!")) or len(words(body)) < 12 or len(set(words(body))) < 8
+    statements = ()
+    # Preserve the existing punctuation-based path for quoted prose.
+    separate_comment = ("\n💬" in body and not lines[0].startswith("«")
+                        and not lines[0].endswith((".", "!")))
+    if for_extraction or not body.endswith((".", "!")) or separate_comment:
+        statements = _role_statement_lines(body)
+        if not header["role"] or not statements:
+            return None
+    if ((not for_extraction and (len(words(body)) < 12 or len(set(words(body))) < 8))
             or _PROMOTION.search(body)
             or re.search(r'[:：«»"؟?…#@]|\.\.|به نقل از|اصلاحیه|تکذیب|جعلی|نظر شما|به من گفت|\b(?:گفت|گفتند|نگفت|می‌گوید|گفته|افزود|پرسید|منظورم)\b', body)
             or re.search(r"[.!]\s*(?:اما|ولی|البته|مگر|بلکه|به شرط|در صورت|منظورم)\b", body)):
         return None
-    return header["name"], body
+    return header["name"], statements[0] if for_extraction else body
 
 
 def full_reel_caption_eligible(caption):

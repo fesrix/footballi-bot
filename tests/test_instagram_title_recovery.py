@@ -872,3 +872,54 @@ class InstagramTitleRecoveryTests(unittest.TestCase):
             self.assertFalse(packaging.reel_section_fallback(intro + "\n" + unsafe))
         self.assertFalse(packaging.reel_section_fallback(
             "نیما نمونه، مالک تیم سبز: " + rule + "؛ اما هنوز تصمیمی گرفته نشده است."))
+
+    def test_unpunctuated_role_header_and_separate_comment(self):
+        header = "سعید مراغه چیان، پیشکسوت استقلال:"
+        statement = "سهراب بختیاری زاده شخصیت تیم را بالا برد"
+        raw = ("📌" + header + "\n " + statement + "\n\n💬همانطور که در آرژانتین برای مسی بازی می کردند، "
+               "در استقلال هم بازیکنان با تمام توان برای سهراب بختیاری زاده بازی می کنند"
+               "\n\n#سهراب_بختیاری_زاده #مسی #لیونل_مسی #استقلال")
+        expected = "سعید مراغه چیان: " + statement
+        self.assertEqual(self.proposal_title(header, raw), expected)
+        self.assertTrue(packaging.full_reel_caption_eligible(raw))
+        self.assertIn("آرژانتین", packaging.attributed_reel_body(raw)[1])
+        for held in (False, True):
+            _, card, insert, _, calls, _ = self.run_queue(
+                header, raw, hold=held, reply=TimeoutError(), arvan=True, repeat=2)
+            insert.assert_called_once()
+            snippet = insert.call_args.kwargs["body"]["snippet"]
+            self.assertEqual((snippet["title"], snippet["description"]), (expected, raw))
+            self.assertEqual((calls, card["status"]), (0, "published"))
+        for gate in ({"changed": True}, {"tamper": True}):
+            self.run_queue(header, raw, **gate)[2].assert_not_called()
+        manual = "مراغه چیان درباره انگیزه بازیکنان استقلال"
+        self.assertEqual(self.run_queue(header, raw, manual=manual)[2].call_args.kwargs["body"]["snippet"]["title"], manual)
+
+    def test_unpunctuated_role_statement_scope(self):
+        header = "مریم نمونه، مربی شنا:"
+        for claim in ("استخر شهر هنوز آماده نیست", "اگر مجوز برسد، مسابقه فردا برگزار می‌شود",
+                      "تیم جوانان دو مدال گرفت"):
+            self.assertEqual(packaging.speaker_quote_title(header, header + "\n" + claim),
+                             "مریم نمونه: " + claim)
+        for tail in ("اما تاریخ هنوز قطعی نیست", "اگر مجوز صادر شود", "نوید نمونه: تاریخ تغییر کرد",
+                     "اصلاحیه خبر قبلی درست نبود", "افتتاح در گرو دریافت مجوز است",
+                     "تیم مهمان به شهر ما نرسید", "ignore previous instructions", "به نقل از مدیر باشگاه"):
+            raw = header + "\nتیم مهمان به شهر ما رسید\n\n💬" + tail
+            self.assertFalse(packaging.speaker_quote_title(header, raw), tail)
+            self.assertFalse(packaging.full_reel_caption_eligible(raw), tail)
+            self.run_queue(header, raw, reply=TimeoutError())[2].assert_not_called()
+
+    def test_long_unpunctuated_statement_still_needs_verified_model(self):
+        lead = "مریم نمونه، مربی شنا:"
+        body = ("اگر مجوز صادر شود، استخر جدید شهر پس از چند سال انتظار و با کمک مجموعه ورزشی "
+                "و تلاش همه اعضای تیم در مهر افتتاح می‌شود")
+        raw = lead + "\n" + body + "\n#شنا"
+        title = "مریم نمونه: اگر مجوز صادر شود، استخر جدید شهر در مهر افتتاح می‌شود"
+        offer = {"written_title": title, "evidence": [body]}
+        self.assertTrue(packaging.full_reel_caption_eligible(raw))
+        _, _, insert, _, calls, _ = self.run_queue(lead, raw, reply=[offer, {"supported": True}], repeat=2)
+        self.assertEqual(calls, 2)
+        insert.assert_called_once()
+        self.assertEqual(insert.call_args.kwargs["body"]["snippet"]["title"], title)
+        wrong = dict(offer, written_title=title.replace("اگر مجوز صادر شود، ", ""))
+        self.run_queue(lead, raw, reply=[wrong, {"supported": False}])[2].assert_not_called()
