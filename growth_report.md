@@ -32,8 +32,8 @@
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 332 | 3203971 | 1398033.0 | 2743 |
-| VIDEO | 475 | 444269 | 786473.0 | 789 |
+| SHORTS | 332 | 3203932 | 1398053.0 | 2743 |
+| VIDEO | 475 | 444270 | 786477.0 | 789 |
 | SUMMARY | 19 | 44568 | 159589.0 | 85 |
 | POSHTE_KHAT | 14 | 8607 | 19854.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -48,11 +48,11 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-28 | Revision: daa94a12329914e4
+- Data through: 2026-12-28 | Revision: ac35e567405b3fd2
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 337 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 253 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 338 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 257 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
 - Mode: auto | Status: ready | Tehran date: 2027-01-01
