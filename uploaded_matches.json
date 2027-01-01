@@ -155559,7 +155559,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "واکنش پیشکسوتان استقلال به احتمال جذب سردار آزمون",
       "priority_summary": false,
@@ -155625,7 +155625,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T15:31:13.982787+00:00",
+    "finished_at": "2027-01-01T19:01:59.830073+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155659,6 +155659,14 @@
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -230896,20 +230904,36 @@
         "reviewed_at": 1798815727,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgyH0UoQYcOgCSenfPt4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "21703f5ad7d858d36a719a5065cc5063d2bdcdc31207215710c0162778547217",
+        "reviewed_at": 1798817533,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugzah9m7lLeEEhB5_U14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "22eb905c8300733225c310cfa587363c2e1302b88174635492e7bd1f6b6c39fd",
+        "reviewed_at": 1798817533,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 126,
+      "read": 134,
       "write": 50,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 3,
-      "reviewed": 3,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 3,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -230921,14 +230945,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 126,
+      "read_units": 134,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1cVp6QlBWRTAwVFZSVk5FMUVXWE5OVkdNMVQwUkZNazlFVVRWTmVtZDRUbFJuZDA1cGQybFdWMlF6VW01U01sTlhlSFprVkdSWVYwZEdjV1JXVm5WVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1IyUklXa3BpUnpreFRqRmtXVmxYY0RGV1Z6VlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1RVdYZE5SRmt4VGtSck1FMXFaM05OVkdNMVQwUkZNRTVxUVhkT2FsVXdUMVJSZVU5RGQybFdWMlExVkd4YWIyUXpVbFZhTTFwclRrVTVlR1JWU25KTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1QxWnRhRE5rUmxKdVpHMVJNRlF6UmpGUmJYTjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231292,7 +231316,7 @@
             "nested.model_no_reply_needed": 1,
             "conversation.sent": 3,
             "conversation.model_banter_keep": 7,
-            "conversation.model_criticism_keep": 14,
+            "conversation.model_criticism_keep": 16,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
@@ -231305,7 +231329,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999342,
+  "last_successful_run_slot": 999343,
   "footballi_recent_publications": {
     "1086175": 1798817473.5409484,
     "1086173": 1798817473.5409484,
@@ -302967,15 +302991,6 @@
     }
   },
   "instagram_cover_pending": {
-    "XBG7YA-iips": {
-      "source_id": "instagram:Dhpg1-MtubQ",
-      "url": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/969803444_2639494579852141_8953845666100191939_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDkyNDU4NTA4NDUxMTk1MjE4MzQwNzk2NDQ1NDY1ODA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=PZem3Q9oKJAQ7kNvwEoI-Wf&_nc_oc=AdpjJ0EdFsgnlNcYgDBNilxNoLDX2dxMXbwB7ylYjMoX-zycRbNvf2am1bTMSAZeQeADMne0cw8XSKIXCHpTpA_t&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=LyrmdtugIUYvG3WUSxBhVA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQalPCwKI0RcVZVoRkEluUY314PN2E93X9uyCzGLocsNcg&oe=6B3D6B86",
-      "sha256": "2283e6b25e8e615ea996565bf5fae12a31ecb16273b29a7e300459ab603709ad",
-      "created_at": 1798810336.9610837,
-      "checks": 2,
-      "next_check": 1798818714.6391017,
-      "sending": true
-    },
     "HgFo9dgVEYs": {
       "source_id": "instagram:Dhpc8L4Nkhq",
       "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/981978322_926227597215849_294379907130919667_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDkwNzQxOTkwMzc0MDAxMDkyNjIyNzU5Mzg4MjUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=0IILqylYzpcQ7kNvwHaNadI&_nc_oc=AdpOgX_dms32NeA7YsOGDPwQ_LiCvJOd6XuGDYFO7DwebyKlKSQ1Dw7Y2WFnuZrcsD2nTD8ZGzKrWf34geDOPfNR&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=EPJyxRv0YH6-dhYJw-3imQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaSblO3iC1zgKtAhFWnTV4-h3vVVPzUrq4FUpAKlIPJZA&oe=6B3D7856",
