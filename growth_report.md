@@ -24,8 +24,8 @@
 - Telegram review, 458 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- Found 4 new comments; reviewed 4.
+- Sent 0 replies, removed 0 comments, and kept 4 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -48,15 +48,15 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-28 | Revision: bde2204752248f60
-- Updated profiles: main
+- Data through: 2026-12-28 | Revision: daa94a12329914e4
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 333 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 252 mature samples, preferred Tehran times: 12:00, 18:30
+- main: 337 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 253 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2026-12-31
-- Public uploads indexed: 799 | Awaiting classification: 4 | Reviewed against archive decisions: 141 | Ambiguous: 146 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: ready | Tehran date: 2027-01-01
+- Public uploads indexed: 799 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 147 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 1 archive, 15 new
@@ -76,12 +76,12 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLc20gneNt7W0) خلاصه بازی‌ها · 10 related videos
 - باشگاه صنعت نفت · 15 related, 4 publication dates with demand · managed_by_archive · [Video](https://www.youtube.com/watch?v=4zgErPxvMmE), [Video](https://www.youtube.com/watch?v=6-6pDj7r-Fg), [Video](https://www.youtube.com/watch?v=9lH-FMXNqrg)
 - باشگاه پیکان · 10 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=1eSDqyjrW1g), [Video](https://www.youtube.com/watch?v=3y8p6aFCyK4)
+- باشگاه نساجی · 7 related, 2 publication dates with demand · eligible (recent_demand) · [Video](https://www.youtube.com/watch?v=3KS9sLHcHO0), [Video](https://www.youtube.com/watch?v=EwjkpTf5-R4), [Video](https://www.youtube.com/watch?v=FUlV_GrWjIg)
 - نشست خبری | باشگاه استقلال · 4 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1NH2LVmh5do), [Video](https://www.youtube.com/watch?v=8izD1LqXkJE), [Video](https://www.youtube.com/watch?v=IIHbfT2-s6c)
 - باشگاه ذوب آهن · 3 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=6x1xTAsYM3o), [Video](https://www.youtube.com/watch?v=Qf5fgvIgYI8), [Video](https://www.youtube.com/watch?v=nfwnT5E57s8)
 - خلاصه بازی | باشگاه پرسپولیس · 2 related, 2 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=1DmUxNJzezE), [Video](https://www.youtube.com/watch?v=8riIHTGIjMw)
 - باشگاه فولاد · 9 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=EyfelH_EgpU), [Video](https://www.youtube.com/watch?v=JhNxw89NznA), [Video](https://www.youtube.com/watch?v=R8GM_ysMCkU)
 - باشگاه خیبر · 8 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=43cruuQuz5o), [Video](https://www.youtube.com/watch?v=AdexBSNXAFk), [Video](https://www.youtube.com/watch?v=JKMJ4pGl8n4)
-- باشگاه استقلال خوزستان · 7 related, 1 publication dates with demand · needs_more_evidence · [Video](https://www.youtube.com/watch?v=48Pn7rcatgw), [Video](https://www.youtube.com/watch?v=HwOKDxYAWtQ), [Video](https://www.youtube.com/watch?v=YHXz4yMbNZ0)
 - [New public playlist](https://www.youtube.com/playlist?list=PLWDpa-dX3tDo) باشگاه آلومینیوم اراک · 2026-12-02
 - [New public playlist](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 2026-12-07
 - [New public playlist](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 2026-12-14
