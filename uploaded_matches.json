@@ -2171,7 +2171,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1063,
+      "attempt_count": 1064,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2242,7 +2242,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 938,
+      "attempt_count": 939,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2297,7 +2297,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 687,
+      "attempt_count": 688,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -6617,7 +6617,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086046,
+  "max_seen_video_id": 1086079,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -152102,8 +152102,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T12:01:39.378652+03:30",
-    "new_web_candidates": 0,
+    "finished_at": "2027-01-01T09:01:26.108678+00:00",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -152126,24 +152126,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 0,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 458,
-        "editorial_approval_missing": 6,
-        "quality_or_format_rejected": 811,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -227587,6 +227569,10 @@
   },
   "last_successful_run_slot": 999329,
   "footballi_recent_publications": {
+    "1086079": 1798794085.1455283,
+    "1086077": 1798794085.1455283,
+    "1086075": 1798794085.1455283,
+    "1086074": 1798794085.1455283,
     "1086046": 1798756291.6603422,
     "1086045": 1798756291.6603422,
     "1086044": 1798754484.1787896,
@@ -227682,20 +227668,70 @@
     "1085803": 1798658289.1429143,
     "1085801": 1798657295.5553427,
     "1085800": 1798657295.5553427,
-    "1085799": 1798657295.5553427,
-    "1085797": 1798657295.5553427,
-    "1085796": 1798657295.5553427,
-    "1085791": 1798653715.0872586,
-    "1085789": 1798653715.0872586
+    "1085799": 1798657295.5553427
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T12:00:59.764725+03:30",
+    "fetched_at": "2027-01-01T12:31:03.281516+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086079,
+      "published_at": 1798793885.0,
+      "discovered_at": 1798794085.3416138,
+      "url": "https://footballi.net/video/1086079/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%AF%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%88-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "صحبت های مهدوی درباره درخشش استقلال با سهراب و صدرنشینی تارتار با پرسپولیس",
+      "description": "حواشی جنجالی فوتبالی قبل و بعد از بازی ها را در سایت فوتبالی مشاهده کنید | مهدی تارتار,پرسپولیس,استقلال,سهراب بختیاری‌زاده,محمدرضا مهدوی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-07e862ec-7a3b-4019-ae7c-7e6573e653b9.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/JK0OPrQo4OSzzFMlDvVxNfrlIw6qpxQmUm5rG7Rw.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086079/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%AF%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%88-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": 1798793885.0,
+      "source_first_seen_at": 1798794085.1455283,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798794085.341858,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
+    {
+      "video_id": 1086075,
+      "published_at": 1798793094.0,
+      "discovered_at": 1798794085.7235198,
+      "url": "https://footballi.net/video/1086075/%D9%85%D8%B1%D9%88%D8%B1-%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%B3%D8%A7%D9%84-2026-%D8%A8%D8%A7-%D9%85%D9%87%D8%AF%DB%8C-%D8%B4%D8%B1%DB%8C%D9%81%DB%8C",
+      "title": "مرور مهمترین اتفاقات ورزشی سال 2026 با مهدی شریفی",
+      "description": "نزدیک تر از نیمکت تیم ها به زمین مسابقه، با سایت و ویدئوهای فوتبالی | تیم ملی ایران,مهدی شریفی,ورزش و مردم,جام جهانی 2026,سال نو میلادی",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-da0bf4e7-2578-4a26-9d93-8b83a19ae22b.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/LhflEOUY3XMrJG1LDncFVE2mr9rh3uMUkP2rtR6L.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086075/%D9%85%D8%B1%D9%88%D8%B1-%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%B3%D8%A7%D9%84-2026-%D8%A8%D8%A7-%D9%85%D9%87%D8%AF%DB%8C-%D8%B4%D8%B1%DB%8C%D9%81%DB%8C",
+      "source_published_at": 1798793094.0,
+      "source_first_seen_at": 1798794085.1455283,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798794085.723705,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 0,
       "published_at": 1798737479.0,
@@ -285308,6 +285344,15 @@
         "message_id": 4929,
         "decided_at": "2026-12-31T23:30:53.219656+00:00",
         "result": "رد شد."
+      },
+      "footballi:1086079": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "af58fb459160eee82a79f0fc29df12a4",
+        "generation": 1,
+        "sha256": "217691ac62240138780abb8621fd837a639565991dc121ef4bb12421689b492e",
+        "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nصحبت های مهدوی درباره درخشش استقلال با سهراب و صدرنشینی تارتار با پرسپولیس\nhttps://footballi.net/video/1086079/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%AF%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%88-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798793885.0\nویدیوی اصلی | 177 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798759853.2196856,
@@ -287744,7 +287789,9 @@
     "footballi:1086039": "excluded_content",
     "footballi:1086044": "excluded_content",
     "footballi:1086045": "excluded_content",
-    "instagram:DhoGnEmtNFr": "excluded_content"
+    "instagram:DhoGnEmtNFr": "excluded_content",
+    "footballi:1086077": "excluded_content",
+    "footballi:1086074": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
