@@ -155649,6 +155649,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 464,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 815,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -289732,16 +289742,18 @@
         "generation": 1,
         "sha256": "5453de8b20141099fd1f0b799362282819218b80d10d9f7c77c3385f21415272",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nدرخشان: کاش مدیران پرسپولیس مشاورهای فوتبالی قوی داشتند\nhttps://footballi.net/video/1086173/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%DA%A9%D8%A7%D8%B4-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D9%82%D9%88%DB%8C-%D8%AF%D8%A7%D8%B4%D8%AA%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798815808.0\nویدیوی اصلی | 237 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nدرخشان: کاش مدیران پرسپولیس مشاورهای فوتبالی قوی داشتند\nhttps://footballi.net/video/1086173/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%DA%A9%D8%A7%D8%B4-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%B4%D8%A7%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C-%D9%82%D9%88%DB%8C-%D8%AF%D8%A7%D8%B4%D8%AA%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798815808.0\nویدیوی اصلی | 237 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 5009
       }
     },
     "updated_at": 1798812058.5934992,
     "keyboard_codes": [
+      "1E9A681755FB",
       "6F725C9E56AE"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1
+    "keyboard_waiting": 2
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -302960,16 +302972,17 @@
       "url": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/969803444_2639494579852141_8953845666100191939_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDkyNDU4NTA4NDUxMTk1MjE4MzQwNzk2NDQ1NDY1ODA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=PZem3Q9oKJAQ7kNvwEoI-Wf&_nc_oc=AdpjJ0EdFsgnlNcYgDBNilxNoLDX2dxMXbwB7ylYjMoX-zycRbNvf2am1bTMSAZeQeADMne0cw8XSKIXCHpTpA_t&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=LyrmdtugIUYvG3WUSxBhVA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQalPCwKI0RcVZVoRkEluUY314PN2E93X9uyCzGLocsNcg&oe=6B3D6B86",
       "sha256": "2283e6b25e8e615ea996565bf5fae12a31ecb16273b29a7e300459ab603709ad",
       "created_at": 1798810336.9610837,
-      "checks": 1,
-      "next_check": 1798816907.4560742
+      "checks": 2,
+      "next_check": 1798818714.6391017,
+      "sending": true
     },
     "HgFo9dgVEYs": {
       "source_id": "instagram:Dhpc8L4Nkhq",
       "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/981978322_926227597215849_294379907130919667_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDkwNzQxOTkwMzc0MDAxMDkyNjIyNzU5Mzg4MjUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=0IILqylYzpcQ7kNvwHaNadI&_nc_oc=AdpOgX_dms32NeA7YsOGDPwQ_LiCvJOd6XuGDYFO7DwebyKlKSQ1Dw7Y2WFnuZrcsD2nTD8ZGzKrWf34geDOPfNR&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=EPJyxRv0YH6-dhYJw-3imQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaSblO3iC1zgKtAhFWnTV4-h3vVVPzUrq4FUpAKlIPJZA&oe=6B3D7856",
       "sha256": "772ad2868c788c10e7533e3125b4e07d952a9537bf0522332311eb5b852624d4",
       "created_at": 1798810345.753941,
-      "checks": 0,
-      "next_check": 0
+      "checks": 1,
+      "next_check": 1798818714.6391017
     }
   },
   "new_upload_playlists": {},
