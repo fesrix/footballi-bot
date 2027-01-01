@@ -154854,7 +154854,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T09:31:49.946037+00:00",
+    "finished_at": "2027-01-01T13:02:37.466308+03:30",
     "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -154877,6 +154877,24 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 458,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 812,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -229931,15 +229949,15 @@
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 24,
+      "read": 30,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -229951,14 +229969,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 24,
+      "read_units": 30,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTTA1cVRYbE9SR3N6VFVSUk5FMUVXWE5OVkdNMVRtcGpNazE2U1RCUFZHTjNUa1JuZDA1cGQybFdWMlExVTIxa1QwMHlTbGRYU0d3d1ZteHNRMlJ0ZEZGVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1Mxb3dOSHBaYkZwWlpWaFNWMWRWU2pKaE1VSlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTVU1VVl6VlBWRUY2VGxSWk1VMTZWWE5OVkdNMVRtcFZNVTU2YXpWTlJFMHhUbXBWZWs1VGQybFdWMlExWkROTk1FNUhVbXBXVjJSSFlsZE9UV013YUZKYVJGSkNXVlZHUTFGWFkybEZhSEJXV2pOc00yTjZVVEJhUjA1V1dqQmFkRmt3ZUhwVFJrWnJUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -230333,7 +230351,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999330,
+  "last_successful_run_slot": 999331,
   "footballi_recent_publications": {
     "1086085": 1798795908.8958774,
     "1086084": 1798795908.8958774,
@@ -288231,17 +288249,20 @@
         "generation": 1,
         "sha256": "1f347c3124406706a3a1f82e0acfbd5d3ee64c7bc0af598fdf6a85081e6b3506",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nتاثیر هوش مصنوعی در فوتبال از دیدگاه محمدرضا مهدوی\nhttps://footballi.net/video/1086082/%D8%AA%D8%A7%D8%AB%DB%8C%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87-%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D8%AF%D9%88%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798794227.0\nویدیوی اصلی | 167 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nتاثیر هوش مصنوعی در فوتبال از دیدگاه محمدرضا مهدوی\nhttps://footballi.net/video/1086082/%D8%AA%D8%A7%D8%AB%DB%8C%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87-%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D8%AF%D9%88%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798794227.0\nویدیوی اصلی | 167 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4938
       }
     },
     "updated_at": 1798759853.2196856,
     "keyboard_codes": [
+      "13273384D5AF",
+      "ED787E12E11D",
       "18A326B9A61A",
       "AF58FB459160"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
