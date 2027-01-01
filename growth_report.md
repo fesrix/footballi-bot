@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-10-01 → 2026-12-29
-- Tracked videos: 849
+- Tracked videos: 856
 - Queue size: 4
-- Uploads today: 5
+- Uploads today: 7
 
 ## This run at a glance
 
@@ -14,18 +14,18 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 2 new website candidates and 0 new Instagram candidates.
-- Published 3 videos.
-- 3 videos in the publishing queue at the end of the regular pass.
+- Found 1 new website candidates and 0 new Instagram candidates.
+- Published 2 videos.
+- 4 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
-- Telegram review, 15 videos: Waiting for editorial approval.
+- Telegram review, 8 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 815 videos: The file did not pass the video quality or format checks.
-- Telegram review, 459 videos: Declined during Telegram review.
+- Telegram review, 461 videos: Declined during Telegram review.
 
 ### Comments
-- Found 0 new comments; reviewed 0.
-- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -33,7 +33,7 @@
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
 | SHORTS | 332 | 3478406 | 1503643.0 | 2895 |
-| VIDEO | 475 | 461260 | 826416.0 | 809 |
+| VIDEO | 482 | 461260 | 826416.0 | 809 |
 | SUMMARY | 19 | 44584 | 159604.0 | 85 |
 | POSHTE_KHAT | 14 | 8617 | 19861.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -41,31 +41,30 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 3; Shorts: 0; priority uploads: 0.
+- Regular long videos: 7; Shorts: 0; priority uploads: 0.
 
 ## End screens to set in YouTube Studio
 
 In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
 
-- [Open joqmN9w8uaE in Studio](https://studio.youtube.com/video/joqmN9w8uaE/editor)
-- [Open 7QOfV9c4QF0 in Studio](https://studio.youtube.com/video/7QOfV9c4QF0/editor)
-- [Open YgvBL4oE0As in Studio](https://studio.youtube.com/video/YgvBL4oE0As/editor)
+- [Open bRHahYx236Q in Studio](https://studio.youtube.com/video/bRHahYx236Q/editor)
+- [Open g4XC1Y_sYek in Studio](https://studio.youtube.com/video/g4XC1Y_sYek/editor)
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-29 | Revision: 99c8e2b856a12038
-- Updated profiles: main
+- Data through: 2026-12-29 | Revision: 1ff739ce54be9b9a
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 343 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 257 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 16:03 Tehran | Title style: direct | Queue factor: 1.0
+- main: 347 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 258 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 16:32 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
-- Mode: auto | Status: ready | Tehran date: 2027-01-01
-- Public uploads indexed: 799 | Awaiting classification: 0 | Reviewed against archive decisions: 141 | Ambiguous: 147 | Unverified format: 52 | Full inventory reviewed: yes
+- Mode: auto | Status: invalid_classifications | Tehran date: 2027-01-01
+- Public uploads indexed: 806 | Awaiting classification: 4 | Reviewed against archive decisions: 141 | Ambiguous: 147 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 4
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 1 archive, 15 new
