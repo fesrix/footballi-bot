@@ -155411,7 +155411,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "جواد قراب، پیشکسوت استقلال: در این فصل استقلال بدون ستاره عملکرد خوبی داشت.",
       "priority_summary": false,
@@ -155625,7 +155625,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T13:31:18.838230+00:00",
+    "finished_at": "2027-01-01T17:02:33.787391+03:30",
     "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155665,6 +155665,14 @@
     },
     "publication_routes": {
       "telegram_review": 6
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -230787,20 +230795,36 @@
         "reviewed_at": 1798808843,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgzpOcDb-xbLSexCPU54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "4def49f3d6e25cd93ce70afee901479ca50c2498c7097099f1a672b95ea3c496",
+        "reviewed_at": 1798810367,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxHb1tMVOLLNlEzzbJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "cdd095459dab2c0a6f4e08912a11685a92ab7199b35fa055649776affc2ee5cd",
+        "reviewed_at": 1798810367,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 89,
+      "read": 97,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 2,
+      "reviewed": 2,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
+      "reviewed_no_reply": 2,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -230812,14 +230836,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 89,
+      "read_units": 97,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 2,
+    "scan_phase": 0,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU5VWF6VlBWRVUxVFVSSk1FMXFWWE5OVkdNMVQwUkpOVTlVYXpWTlZHdDNUV3BSZVU1VGQybFdWMlEyVjFSc1VtUnJjRTlhTTBwdFUwaFdZVmxwTVRabFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1drOVdSakpUYXpWdVkyMWFTV1JXY0dsTVdIQTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1cVJUTk9hbWQzVGxSWk1VMTZXWE5OVkdNMVQwUkpNazFVWXpKUFJFRXhUbXBWZWs1cGQybFdWMlEyV20xa1NrNXVVa05qVmtKWFpESlJlR0ZyWkZCUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JWb3dhekprUlVwNFZVWmFNMXBFUm5GU01EZzFUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231175,7 +231199,7 @@
             "conversation.review_performance_context": 1
           },
           "2027-01-01": {
-            "conversation.model_no_reply_needed": 3,
+            "conversation.model_no_reply_needed": 4,
             "nested.model_banter_keep": 3,
             "nested.model_criticism_keep": 3,
             "conversation.model_reply": 3,
@@ -231183,7 +231207,7 @@
             "nested.model_no_reply_needed": 1,
             "conversation.sent": 2,
             "conversation.model_banter_keep": 5,
-            "conversation.model_criticism_keep": 7,
+            "conversation.model_criticism_keep": 8,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
@@ -231196,7 +231220,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999338,
+  "last_successful_run_slot": 999339,
   "footballi_recent_publications": {
     "1086143": 1798810278.2607677,
     "1086139": 1798808485.0041595,
@@ -302784,15 +302808,6 @@
     }
   },
   "instagram_cover_pending": {
-    "heenHFLVl8s": {
-      "source_id": "instagram:Dhp3N45taRR",
-      "url": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/981185837_1121302544291974_2473379072075368040_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NTAyMjk4NTY4NzYzOTEyMTExMjEzMDI1NDA5NTg2NDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=qv7CNYCby6gQ7kNvwFuHTbx&_nc_oc=Adq8zm4SFnWJBhy6Bezjj0WguiwyYCWHUHB0_CRZuEL37TJjtbzAlfZ5L8jXqU6Q2qYUBnGn5K7shglQ9nA3nf58&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=UkZnwRcwbq8IoAIqkBW5Ng&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYetRKzbGtE3yQJVEfVGZJqoeW-jYF-eK6FIEuHPDeMpA&oe=6B3D646A",
-      "sha256": "63fd8e488d7ac159bf62e2990102db4544e9a7a355e90063f94c2a538d21d30e",
-      "created_at": 1798810310.8746898,
-      "checks": 1,
-      "next_check": 1798811548.1475554,
-      "sending": true
-    },
     "Gqwo3SNc9Gg": {
       "source_id": "instagram:DhpyhphA-Go",
       "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/988862537_3927893164030315_9078477684380770312_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NTAwMjM1MzMyNDE4ODA3MjM5Mjc4OTMxNjA2OTY5ODI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=y9qxjJwm9VUQ7kNvwEkF2li&_nc_oc=AdpDFUp7X0CfGygTj0OzwriaHDbiYqOOngi4Wy0gFsLhXUTJ3oG78AMvphXSeqlReOVGwVU6n5iHCRuzibxUV_xW&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=a1uSJdsTX1tmfQAKKGy1uA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYkistv-4ED-6ZHDtfDyu4qz2S59Bx0SaIMdETmJIDIPA&oe=6B3D8FEE",
