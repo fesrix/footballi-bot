@@ -155649,6 +155649,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 464,
+        "editorial_approval_missing": 10,
+        "quality_or_format_rejected": 815,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -289822,17 +289832,20 @@
         "generation": 1,
         "sha256": "863864572dfc05b37a3349cf7a479b26728cf8231c2abe044ddfcbb3b5a80265",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nمحمد مومنی: تاجرنیا مدیریت بسیار قوی در استقلال داشت\nhttps://footballi.net/video/1086176/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D9%82%D9%88%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798818079.0\nویدیوی اصلی | 346 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nمحمد مومنی: تاجرنیا مدیریت بسیار قوی در استقلال داشت\nhttps://footballi.net/video/1086176/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D9%82%D9%88%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798818079.0\nویدیوی اصلی | 346 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 5012
       }
     },
     "updated_at": 1798812058.5934992,
     "keyboard_codes": [
+      "C20705D718CA",
+      "B28918E4AFE2",
       "1E9A681755FB",
       "6F725C9E56AE"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2
+    "keyboard_waiting": 4
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -303052,8 +303065,9 @@
       "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/981978322_926227597215849_294379907130919667_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDkwNzQxOTkwMzc0MDAxMDkyNjIyNzU5Mzg4MjUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=0IILqylYzpcQ7kNvwHaNadI&_nc_oc=AdpOgX_dms32NeA7YsOGDPwQ_LiCvJOd6XuGDYFO7DwebyKlKSQ1Dw7Y2WFnuZrcsD2nTD8ZGzKrWf34geDOPfNR&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=EPJyxRv0YH6-dhYJw-3imQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaSblO3iC1zgKtAhFWnTV4-h3vVVPzUrq4FUpAKlIPJZA&oe=6B3D7856",
       "sha256": "772ad2868c788c10e7533e3125b4e07d952a9537bf0522332311eb5b852624d4",
       "created_at": 1798810345.753941,
-      "checks": 1,
-      "next_check": 1798818714.6391017
+      "checks": 2,
+      "next_check": 1798820552.6612191,
+      "sending": true
     }
   },
   "new_upload_playlists": {},
