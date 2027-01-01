@@ -766,6 +766,30 @@ def _independent_quoted_sentence(name, claim):
     return choices[0][1] if choices and (len(choices) == 1 or choices[0][0] != choices[1][0]) else ""
 
 
+def _reported_reaction_subject(lead):
+    """Keep the explicitly directed relation, without promoting either side's claims."""
+    intro, comma, body = lead.partition("،")
+    if (not comma or not body.rstrip().endswith((".", "!"))
+            or re.search(r"[«»؟?:…]|نکرد|واکنشی نشان نداد|نگفت|به گفته|به نقل|تکذیب|نادرست|تصحیح|اصلاح|برخلاف|دروغ", lead)):
+        return ""
+    match = re.fullmatch(
+        r"(?P<actor>[آ-ی‌]+(?: [آ-ی‌]+){1,3}) در (?P<relation>واکنش|پاسخ) به "
+        r"(?P<topic>(?:صحبت[‌ ]های|اظهارات|انتقاد|پرسش|سخنان|درخواست|تصمیم|پیشنهاد|اعتراض) [آ-ی‌ ]+)", intro)
+    if not match or re.search(r"\b(?:به|از|در|اگر|نظر|طبق|گویا|شاید|ادعای|خبر|گزارش|و)\b", match["actor"]):
+        return ""
+    topic = match["topic"]
+    if (len(words(topic)) < 4 or topic.split()[-1] in _INCOMPLETE_END
+            or _short_scope_risk(topic) or _CONTEXT_SHIFT.search(topic)
+            or re.search(r"\b(?:او|وی|آنها|ایشان|خود|این|آن|را|خواهد|کرده|است)\b", topic)):
+        return ""
+    # Require actual reporting in the first sentence before any speaker switch.
+    opening = body.partition(".")[0]
+    if not re.search(r"\b(?:گفت|اعلام کرد|توضیح داد|پاسخ داد|تأکید کرد|اظهار کرد|عنوان کرد)\b", opening):
+        return ""
+    result = f"{match['relation']} {match['actor']} به {topic}"
+    return result if specific_instagram_title(result) else ""
+
+
 def reel_section_fallback(caption):
     """Use a literal quote or a self-contained section, never a model fragment."""
     if not full_reel_caption_eligible(caption):
@@ -779,6 +803,8 @@ def reel_section_fallback(caption):
     if any(not re.fullmatch(r"(?:به نظر شما|نظر شما|پیش‌بینی شما) [^:«»؟]+؟", line)
            for line in list(description_lines(caption))[1:]):
         return ""
+    if reaction := _reported_reaction_subject(lead):
+        return reaction
     first, sep, rest = lead.partition("؛")
     rest = rest.strip()
     if not sep or not rest or _CONTEXT_SHIFT.match(rest) or re.search(r"[:：«»]|به شرط|مشروط|مگر|به جز|فقط اگر", rest):
@@ -1164,20 +1190,25 @@ def neutral_reel_report_headline(caption):
     return title if specific_instagram_title(title) else ""
 
 
-def check_full_reel_draft(result, caption):
+def check_full_reel_draft(result, caption, *, diagnostics=None):
     """Require literal evidence, not just model confidence or a topic label."""
-    if not full_reel_caption_eligible(caption) or not isinstance(result, dict):
+    def reject(reason):
+        if diagnostics is not None:
+            diagnostics["reason"] = reason
         return None
+
+    if not full_reel_caption_eligible(caption) or not isinstance(result, dict):
+        return reject("invalid_response")
     title, evidence = result.get("written_title"), result.get("evidence")
     if (not specific_instagram_title(title) or title != title.strip()
             or len(words(title)) < 5 or re.search(r"[#@<>\r\n؟?«»]|https?://", title)
             or not isinstance(evidence, list) or not 1 <= len(evidence) <= 3):
-        return None
+        return reject("title_or_schema")
     for quote in evidence:
         if (not isinstance(quote, str) or quote != quote.strip() or len(quote) < 15
                 or len(quote) > 1000 or len(words(quote)) < 4 or quote not in caption
                 or quote.endswith(("؟", "?")) or quote.startswith(("#", "@"))):
-            return None
+            return reject("invalid_evidence")
     # Evidence may include separate attribution and statement passages. Content
     # words/numerals must be traceable, while limited natural editorial glue is OK.
     normalized = lambda value: set(words(_prose_key(value)))
@@ -1186,15 +1217,15 @@ def check_full_reel_draft(result, caption):
         speaker, body = attributed_reel_body(caption)
         prefix = speaker + ": "
         if not title.startswith(prefix) or len(words(title[len(prefix):])) < 4:
-            return None
+            return reject("speaker_mismatch")
         cited = [part for part in evidence if part in body]
         if not cited or not all(part in body or part in instagram_caption_headline(caption) for part in evidence):
-            return None
+            return reject("body_evidence")
         support = normalized(speaker + " " + " ".join(cited))
     glue = set("از به در با برای و که این آن هم درباره واکنش نظر توضیح توضیحات صحبت های گفته گفت می گوید بعد پیش قبل پس است بود شد".split())
     novel = normalized(title) - support - glue
     if novel or re.search(r"\b(?:ویدیوی فوتبالی|موضوع ویدیو|موضوع کلیپ)\b", title):
-        return None
+        return reject("unsupported_words_or_label")
     # Literal evidence alone cannot prove attribution, negation, or relevance.
     # A separate full-caption semantic check is required before publication.
     return {"title": title, "evidence": evidence}

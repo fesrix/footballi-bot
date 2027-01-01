@@ -357,10 +357,11 @@ def author_full_reel_title(caption):
         speaker, _ = source_packaging.attributed_reel_body(caption)
         payload.update(required_title_prefix=speaker + ": ", evidence_source="verbatim body only, exclude poll and tags")
     for provider in providers:
+        diagnostics = {}
         offer = source_packaging.check_full_reel_draft(
-            call(provider, "draft", REEL_FULL_DRAFT, payload), caption)
+            call(provider, "draft", REEL_FULL_DRAFT, payload), caption, diagnostics=diagnostics)
         if not offer:
-            print(f"[REEL-TITLE-AI] draft {provider}: no supported headline")
+            print(f"[REEL-TITLE-AI] draft {provider}: no supported headline reason={diagnostics.get('reason', 'unknown')}")
             continue
         # A verifier's explicit rejection is authoritative; only invalid or absent
         # decisions may use the remaining call on the alternate provider.
