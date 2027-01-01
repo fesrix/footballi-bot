@@ -155824,7 +155824,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T18:16:52.846695+00:00",
+    "finished_at": "2027-01-01T21:47:39.637640+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 1,
     "rejected_by_reason": {},
@@ -155858,6 +155858,14 @@
         "quality_or_format_rejected": 817,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 7,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798824727.614605,
@@ -231288,20 +231296,60 @@
         "reviewed_at": 1798826606,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxxO2IW8oq2z0bNifF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "7ed5113189b9c78b6dfe496a69e5c156da1e2142fc9284d3aab2de45634e2bdb",
+        "reviewed_at": 1798827473,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxMUXtPFkDH_3mgEI94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "1b1249b5ccb62180fb8d54a5b43d30e0d8df3f00010d2285ad8f5fe72553cec7",
+        "reviewed_at": 1798827473,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyBWxKMW2ibNyDkOL54AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "d9819a134bce38fca13a96ffbb46d0629a54404839a38bd063c2b675b442c444",
+        "reviewed_at": 1798827473,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxNRVCD3OKgG8J5o5h4AaABAg.Af7iMoEfonlAf7uqV9GDZ1": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "0a0f30521a17bc3cacd3c0f678167181d9709137e3718f9a9254c00d98d4d0cd",
+        "reviewed_at": 1798827474,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxNRVCD3OKgG8J5o5h4AaABAg.Af7iMoEfonlAf7vm-95FM6": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "722418495d52849ff204813c352e70be008b715296b6631c8e429f136a398a10",
+        "reviewed_at": 1798827474,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 180,
+      "read": 188,
       "write": 200,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 7,
-      "reviewed": 7,
+      "discovered": 5,
+      "reviewed": 5,
       "rechecked": 0,
-      "reviewed_no_reply": 7,
+      "reviewed_no_reply": 5,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -231313,14 +231361,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 180,
+      "read_units": 188,
       "write_units": 200,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTWs1NlZYbFBWRkV5VFdwbmVVNUVXWE5OVkdNMVRucFpNMDVVU1RWT1JGbDVUMFJKTUU1cGQybFdWMlEwVkd0TmVFOVdTbk5pYmtKNldsaFNkbVJJUW1wU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOb1QxRjZSVFZWYlhoMVkwaE9iR1JIT1RCalIwNUhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTUU5VVNYZE9WRUUxVG5wQk5VNUVZM05OVkdNMVRucFJOVTFxUVRGTlJHc3pUVVJyTUU1NWQybFdWMlExWWxaV01XUlZPVWRSZW1SRFZGWndZVlF6UmpOWGFsSkNXVlZHUTFGWFkybEZhSEJXV2pOc2RGWllWakZVTUZwRVRqQktUbGRzY0ZCaldHUmhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231676,15 +231724,15 @@
             "conversation.review_performance_context": 1
           },
           "2027-01-01": {
-            "conversation.model_no_reply_needed": 10,
+            "conversation.model_no_reply_needed": 11,
             "nested.model_banter_keep": 3,
-            "nested.model_criticism_keep": 4,
+            "nested.model_criticism_keep": 5,
             "conversation.model_reply": 11,
             "conversation.ready": 6,
-            "nested.model_no_reply_needed": 2,
+            "nested.model_no_reply_needed": 3,
             "conversation.sent": 6,
-            "conversation.model_banter_keep": 11,
-            "conversation.model_criticism_keep": 19,
+            "conversation.model_banter_keep": 12,
+            "conversation.model_criticism_keep": 20,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
@@ -290594,13 +290642,12 @@
     },
     "updated_at": 1798827358.2875896,
     "keyboard_codes": [
-      "E3C58DAC8AA4",
-      "5BD2E90C596E",
-      "55C4AC260E3A"
+      "56DED7AA1007",
+      "1BD91BC49BC5"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 3,
+    "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
