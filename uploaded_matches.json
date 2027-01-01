@@ -155380,6 +155380,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 463,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 815,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -268239,7 +268249,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607192,
+    "offset": 141607198,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -289446,64 +289456,124 @@
         "result": "رد شد."
       },
       "instagram:DhpyhphA-Go": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "f8f8b748dad05cf7a9d6ac7236a019d0",
         "generation": 1,
         "sha256": "94140734f8ae66d321b7b308024b61d6c5dd785aef3600e9500c9160e435f022",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nبه‌نظر شما این صحبت‌های علیپور، چقدر در قرار گرفتن او در لیست مازاد پرسپولیس نقش داشته است؟\nhttps://www.instagram.com/p/DhpyhphA-Go/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798806156.0\nشورت | 169 ثانیه | 720×1280\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4983
+        "message_id": 4983,
+        "decided_at": "2027-01-01T13:31:40.492658+00:00",
+        "approval": {
+          "sha256": "94140734f8ae66d321b7b308024b61d6c5dd785aef3600e9500c9160e435f022",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:Dhpxtm5guSg": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "0f25e61cd2639ab71d88f8421b69f422",
         "generation": 1,
         "sha256": "0ff01cf9774795ca878fd966f17faa126533163bfc435b6856793add8dc63808",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nانتقاد درخشان از احتمال جذب مغانلو توسط تارتار\nhttps://www.instagram.com/p/Dhpxtm5guSg/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798805837.0\nشورت | 104 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4984
+        "message_id": 4984,
+        "decided_at": "2027-01-01T13:31:40.492571+00:00",
+        "approval": {
+          "sha256": "0ff01cf9774795ca878fd966f17faa126533163bfc435b6856793add8dc63808",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:DhpmxE3Ny03": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "3a1aed48cd1c99f4cbaa4ab9e35b006b",
         "generation": 1,
         "sha256": "a3de0bbecdddaaa805a94a74b6a411288713382e4175f302c6e6fe7106480495",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
         "card": "پیشنهاد انتشار\nواکنش حمید درخشان به شایعه کنار گذاشتن علی علیپور توسط تارتار\nhttps://www.instagram.com/p/DhpmxE3Ny03/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798800099.0\nشورت | 119 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4985
+        "message_id": 4985,
+        "decided_at": "2027-01-01T13:31:40.492482+00:00",
+        "approval": {
+          "sha256": "a3de0bbecdddaaa805a94a74b6a411288713382e4175f302c6e6fe7106480495",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:Dhpg1-MtubQ": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "e1c1fb89a7c881a976d0f19c1ae1d75b",
         "generation": 1,
         "sha256": "2283e6b25e8e615ea996565bf5fae12a31ecb16273b29a7e300459ab603709ad",
         "evidence": "بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
         "card": "پیشنهاد انتشار\nواکنش پیشکسوتان استقلال به احتمال جذب سردار آزمون\nhttps://www.instagram.com/p/Dhpg1-MtubQ/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798797014.0\nشورت | 95 ثانیه | 720×1280\nدلیل پیشنهاد: بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4986
+        "message_id": 4986,
+        "decided_at": "2027-01-01T13:31:40.492371+00:00",
+        "approval": {
+          "sha256": "2283e6b25e8e615ea996565bf5fae12a31ecb16273b29a7e300459ab603709ad",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. بررسی هوش مصنوعی نشانه‌های تولید فوتبالی را تأیید کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:Dhpc8L4Nkhq": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "fd9f1d113246ccc98c7613fc239cbeef",
         "generation": 1,
         "sha256": "772ad2868c788c10e7533e3125b4e07d952a9537bf0522332311eb5b852624d4",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nکنایه حمید درخشان به بازیکنان خارجی مصدوم پرسپولیس\nhttps://www.instagram.com/p/Dhpc8L4Nkhq/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798795175.0\nشورت | 72 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4987
+        "message_id": 4987,
+        "decided_at": "2027-01-01T13:31:40.492278+00:00",
+        "approval": {
+          "sha256": "772ad2868c788c10e7533e3125b4e07d952a9537bf0522332311eb5b852624d4",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "instagram:Dhp3N45taRR": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "a815fd7ab3fc5c44a365aeaec2dfde92",
         "generation": 1,
         "sha256": "63fd8e488d7ac159bf62e2990102db4544e9a7a355e90063f94c2a538d21d30e",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nجواد قراب، پیشکسوت استقلال: در این فصل استقلال بدون ستاره عملکرد خوبی داشت.\nhttps://www.instagram.com/p/Dhp3N45taRR/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798808735.0\nشورت | 86 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4988
+        "message_id": 4988,
+        "decided_at": "2027-01-01T13:31:40.492161+00:00",
+        "approval": {
+          "sha256": "63fd8e488d7ac159bf62e2990102db4544e9a7a355e90063f94c2a538d21d30e",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1086143": {
         "status": "waiting",
@@ -289512,10 +289582,11 @@
         "generation": 1,
         "sha256": "a0e104ab4decee0baaa59d366753ac341869251e4f29f0b10dfa512563a61488",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nحرکات جالب فرزند رافینیا در کمپ تمرینی بارسلونا!\nhttps://footballi.net/video/1086143/%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D8%A8-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798809282.0\nشورت | 9 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nحرکات جالب فرزند رافینیا در کمپ تمرینی بارسلونا!\nhttps://footballi.net/video/1086143/%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D8%A8-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798809282.0\nشورت | 9 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4996
       }
     },
-    "updated_at": 1798808739.8166275,
+    "updated_at": 1798810300.4926722,
     "keyboard_codes": [
       "A815FD7AB3FC",
       "FD9F1D113246",
@@ -289524,7 +289595,14 @@
       "0F25E61CD263",
       "F8F8B748DAD0"
     ],
-    "receipts": {},
+    "receipts": {
+      "4990": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4991": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4992": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4993": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4994": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4995": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 6,
     "keyboard_decisions_pending": true
