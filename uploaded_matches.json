@@ -267925,7 +267925,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607190,
+    "offset": 141607192,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -288960,14 +288960,17 @@
         "video_id": "ErAg27WI624"
       },
       "footballi:1086082": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "13273384d5afd3186e80c864a18ea088",
         "generation": 1,
         "sha256": "1f347c3124406706a3a1f82e0acfbd5d3ee64c7bc0af598fdf6a85081e6b3506",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nتاثیر هوش مصنوعی در فوتبال از دیدگاه محمدرضا مهدوی\nhttps://footballi.net/video/1086082/%D8%AA%D8%A7%D8%AB%DB%8C%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AF%D8%B1-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D8%AF%DB%8C%D8%AF%DA%AF%D8%A7%D9%87-%D9%85%D8%AD%D9%85%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D8%AF%D9%88%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798794227.0\nویدیوی اصلی | 167 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4938
+        "message_id": 4938,
+        "decided_at": "2027-01-01T13:05:39.816613+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1086099": {
         "status": "rejected",
@@ -289118,22 +289121,28 @@
         "result": "رد شد."
       },
       "footballi:1086139": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "587d1ff132bf6fea01a0641fbfb383ac",
         "generation": 1,
         "sha256": "7a0d6bdb2561c38ffd58df264908abbaaa2173e233bb3d142d75274a8d24a715",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nفوتبال‌ بازی ربات‌های تسلا؛ آینده از راه رسید!\nhttps://footballi.net/video/1086139/%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B1%D8%A8%D8%A7%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B3%D9%84%D8%A7-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%A7%D8%B2-%D8%B1%D8%A7%D9%87-%D8%B1%D8%B3%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798807293.0\nویدیوی اصلی | 158 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4977
+        "message_id": 4977,
+        "decided_at": "2027-01-01T13:05:39.816436+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       }
     },
-    "updated_at": 1798808450.0244875,
+    "updated_at": 1798808739.8166275,
     "keyboard_codes": [
       "587D1FF132BF",
       "13273384D5AF"
     ],
-    "receipts": {},
+    "receipts": {
+      "4979": "رد شد.",
+      "4980": "رد شد."
+    },
     "link_requests": {},
     "keyboard_waiting": 2,
     "keyboard_decisions_pending": true
