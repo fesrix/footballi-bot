@@ -2185,7 +2185,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1073,
+      "attempt_count": 1074,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2256,7 +2256,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 948,
+      "attempt_count": 949,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2311,7 +2311,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 697,
+      "attempt_count": 698,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2357,7 +2357,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 3,
+      "attempt_count": 4,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -6691,7 +6691,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086139,
+  "max_seen_video_id": 1086143,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -155356,9 +155356,9 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T16:37:11.108955+03:30",
-    "new_web_candidates": 0,
-    "new_instagram_candidates": 6,
+    "finished_at": "2027-01-01T13:31:18.838230+00:00",
+    "new_web_candidates": 1,
+    "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
@@ -155380,24 +155380,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 6,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 463,
-        "editorial_approval_missing": 12,
-        "quality_or_format_rejected": 815,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 7,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -230931,6 +230913,7 @@
   },
   "last_successful_run_slot": 999338,
   "footballi_recent_publications": {
+    "1086143": 1798810278.2607677,
     "1086139": 1798808485.0041595,
     "1086137": 1798806686.4096096,
     "1086136": 1798806686.4096096,
@@ -231029,17 +231012,43 @@
     "1085829": 1798668109.3015156,
     "1085827": 1798666268.7681198,
     "1085824": 1798666268.7681198,
-    "1085822": 1798666268.7681198,
-    "1085821": 1798666268.7681198
+    "1085822": 1798666268.7681198
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T16:35:55.703900+03:30",
+    "fetched_at": "2027-01-01T17:00:58.078203+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086143,
+      "published_at": 1798809282.0,
+      "discovered_at": 1798810278.8379757,
+      "url": "https://footballi.net/video/1086143/%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D8%A8-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7",
+      "title": "حرکات جالب فرزند رافینیا در کمپ تمرینی بارسلونا!",
+      "description": "ویدئوهای مشابه،حواشی و سایر ویدئوهای ورزشی را در وب سایت فوتبالی تماشا کنید | بارسلونا,رافینیا,جالب,لحظات جالب,تمرین بارسلونا",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-3ad5a61c-73f9-4a77-9af6-ebc1207bbbc7.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/Q3UNBjaAA8WB44b1pwq1WIugJWci8OYmwu9RkOEC.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086143/%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D8%A8-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7",
+      "source_published_at": 1798809282.0,
+      "source_first_seen_at": 1798810278.2607677,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798810278.8381991,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 0,
       "published_at": 1798808735.0,
@@ -289495,6 +289504,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nجواد قراب، پیشکسوت استقلال: در این فصل استقلال بدون ستاره عملکرد خوبی داشت.\nhttps://www.instagram.com/p/Dhp3N45taRR/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798808735.0\nشورت | 86 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4988
+      },
+      "footballi:1086143": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "cd4769e1b7b08899294ab9d8eea12f69",
+        "generation": 1,
+        "sha256": "a0e104ab4decee0baaa59d366753ac341869251e4f29f0b10dfa512563a61488",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nحرکات جالب فرزند رافینیا در کمپ تمرینی بارسلونا!\nhttps://footballi.net/video/1086143/%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D8%A8-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798809282.0\nشورت | 9 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798808739.8166275,
