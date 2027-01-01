@@ -22,10 +22,11 @@
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 818 videos: The file did not pass the video quality or format checks.
 - Telegram review, 477 videos: Declined during Telegram review.
+- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
-- Found 3 new comments; reviewed 3.
-- Sent 0 replies, removed 0 comments, and kept 3 without a reply.
+- Found 8 new comments; reviewed 8.
+- Sent 0 replies, removed 0 comments, and kept 8 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
@@ -44,7 +45,7 @@
 - Regular long videos: 0; Shorts: 0; priority uploads: 0.
 
 ## Live match priority
-- Fixture source: ok | Iranian fixtures: 0
+- Fixture source: stale_fallback | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
