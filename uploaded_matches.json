@@ -2201,7 +2201,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1086,
+      "attempt_count": 1087,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2272,7 +2272,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 961,
+      "attempt_count": 962,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2327,7 +2327,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 710,
+      "attempt_count": 711,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2373,7 +2373,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 16,
+      "attempt_count": 17,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -6746,7 +6746,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086214,
+  "max_seen_video_id": 1086225,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -155870,14 +155870,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T22:34:45.002663+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2027-01-01T23:02:22.925724+03:30",
+    "new_web_candidates": 4,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 1,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -155893,20 +155893,14 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": null,
-      "selected_factor": 1,
-      "published_tehran": "22:33"
-    },
-    "publication_routes": {
-      "telegram_review": 1
+      ]
     },
     "telegram_proposals": {
-      "sent": 2,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 474,
-        "editorial_approval_missing": 8,
+        "telegram_rejected": 476,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 817,
         "missing_audio": 7
       }
@@ -231479,20 +231473,92 @@
         "reviewed_at": 1798830308,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgybbfR_XJLrGoAGw114AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "ec84f09d28f9b09b395a065489baf1a06bc6d3a2a1fdb9b73ffaa1d8ff88be17",
+        "reviewed_at": 1798831952,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxxZ1IpMqopfErh94x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "f370d06c78f749a52401581d4f544a4164735f938b29dd9b65729ec2994e6993",
+        "reviewed_at": 1798831953,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyTFrcvyjwtt2V3NG94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "8f9ddd271aac46a1c1cc2f872dd3bcc997f956e86aadf55621d060f8969c0620",
+        "reviewed_at": 1798831953,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgyLpk8T9nJQt6TYPSd4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "2ee5a0f14571643ecdee9c45f367a03678940b617a0fd29f9fd61517a70e64f2",
+        "reviewed_at": 1798831953,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugw9Y08K7iuXmpwkV0B4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "fa97fe5170c01be958a2528548506cd6c4548b42d858824e90e487fe0c5ea177",
+        "reviewed_at": 1798831954,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzJ1Pe450mlhvk_P6V4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "c3a87d7ac767aedcf99c4494701718fc3d114cbc2ffc73aa5067487e4f3d0786",
+        "reviewed_at": 1798831954,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugy4OuUgDsu7DcOq46p4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "97a933cc03ff7f4f7e9ef457093b167a9b2e8e3620e9d13d1d901c12e425f2ec",
+        "reviewed_at": 1798831954,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzbHSMOWYjiW3tqFv94AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "1b35fa076180abcf05be403d38c63b36d2e8733776baf4a0ea32e994d5fc00d7",
+        "reviewed_at": 1798831955,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgytvhlOvvh2_qtlxuR4AaABAg.Af7sSN1rVb-Af839y9_uG_": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "906b41dfac1ba458d206238aeeec6669e04df4e26f57d555cd937e47331a0ebb",
+        "reviewed_at": 1798831958,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 206,
+      "read": 216,
       "write": 250,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 8,
-      "reviewed": 8,
+      "discovered": 9,
+      "reviewed": 9,
       "rechecked": 0,
-      "reviewed_no_reply": 8,
+      "reviewed_no_reply": 9,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -231504,14 +231570,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 206,
+      "read_units": 216,
       "write_units": 250,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqZUUxRVkzcE5la0V3VG1wWk5VMVVRWE5OVkdNMVRucEZkMDU2VFhwTlJGRXlUbXByZUUxRGQybFdWMlEyVkd0T1RtRlRNVTlWU0ZacVdtMVpOVTVVVW1waFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1QxRXdNWEJNVlRWUlpGZE9iVnBxYXpGT1IwNXZUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTlU5RVVURk9ha0UxVDFSSmVVMXFTWE5OVkdNMVRtcHJORTVFVlRKTlJHczFUV3BKZVUxcGQybFdWMlEyVDFock1HSnJUalZTUkdSeVlqRktiVnBHVGtsbFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOdk5XVlVVblZSTTJ4RlRqSjBkbFZ0V210Vk1HZzBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231867,15 +231933,15 @@
             "conversation.review_performance_context": 1
           },
           "2027-01-01": {
-            "conversation.model_no_reply_needed": 12,
+            "conversation.model_no_reply_needed": 14,
             "nested.model_banter_keep": 3,
             "nested.model_criticism_keep": 5,
             "conversation.model_reply": 12,
             "conversation.ready": 7,
             "nested.model_no_reply_needed": 3,
             "conversation.sent": 7,
-            "conversation.model_banter_keep": 13,
-            "conversation.model_criticism_keep": 26,
+            "conversation.model_banter_keep": 14,
+            "conversation.model_criticism_keep": 31,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
@@ -231884,14 +231950,19 @@
             "conversation.draft_anchor_mismatch": 4,
             "conversation.insufficient_reply_quality": 5,
             "conversation.draft_club_only": 1,
-            "result.model_criticism_keep": 1
+            "result.model_criticism_keep": 1,
+            "nested.model_uncertain_keep": 1
           }
         }
       }
     }
   },
-  "last_successful_run_slot": 999350,
+  "last_successful_run_slot": 999351,
   "footballi_recent_publications": {
+    "1086225": 1798831919.4875684,
+    "1086219": 1798831919.4875684,
+    "1086218": 1798831919.4875684,
+    "1086215": 1798831919.4875684,
     "1086214": 1798830202.272193,
     "1086212": 1798830202.272193,
     "1086211": 1798830202.272193,
@@ -231987,15 +232058,11 @@
     "1085918": 1798722794.1656864,
     "1085916": 1798722794.1656864,
     "1085915": 1798722120.0792615,
-    "1085914": 1798722120.0792615,
-    "1085910": 1798716104.3761175,
-    "1085892": 1798714923.1666553,
-    "1085888": 1798713083.8106086,
-    "1085879": 1798711296.672478
+    "1085914": 1798722120.0792615
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T22:32:49.249958+03:30",
+    "fetched_at": "2027-01-01T23:01:10.435547+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -232026,7 +232093,7 @@
       "discovery_timestamp": 1798830202.8208146,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1086211,
@@ -232053,7 +232120,7 @@
       "discovery_timestamp": 1798830203.0912578,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1086208,
@@ -290815,8 +290882,7 @@
         "card": "پیشنهاد انتشار\nحسین ابرقویی بازیکن پرسپولیس: تارتار همه بازیکنان را به یک چشم نگاه می‌کند\nhttps://footballi.net/video/1086212/%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%A8%D8%B1%D9%82%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%87%D9%85%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%DB%8C%DA%A9-%DA%86%D8%B4%D9%85-%D9%86%DA%AF%D8%A7%D9%87-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798829038.0\nویدیوی اصلی | 232 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 5055,
         "decided_at": "2027-01-01T19:31:03.421229+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       },
       "footballi:1086211": {
         "status": "rejected",
@@ -290828,22 +290894,14 @@
         "card": "پیشنهاد انتشار\nحسین ابرقویی بازیکن پرسپولیس: هدف ما فقط قهرمانی است\nhttps://footballi.net/video/1086211/%D8%AD%D8%B3%DB%8C%D9%86-%D8%A7%D8%A8%D8%B1%D9%82%D9%88%DB%8C%DB%8C-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D8%AF%D9%81-%D9%85%D8%A7-%D9%81%D9%82%D8%B7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798828814.0\nویدیوی اصلی | 199 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 5056,
         "decided_at": "2027-01-01T19:31:03.421020+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798831863.4212446,
-    "keyboard_codes": [
-      "738A3F4710A0",
-      "F312EAE1BE5A"
-    ],
-    "receipts": {
-      "5058": "رد شد.",
-      "5059": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -293288,7 +293346,11 @@
     "footballi:1086193": "excluded_content",
     "footballi:1086203": "excluded_content",
     "footballi:1086199": "excluded_content",
-    "footballi:1086214": "excluded_content"
+    "footballi:1086214": "excluded_content",
+    "footballi:1086225": "excluded_programme",
+    "footballi:1086219": "excluded_programme",
+    "footballi:1086218": "excluded_programme",
+    "footballi:1086215": "excluded_content"
   },
   "editorial_review_migration": 4,
   "dynamic_playlists": {
