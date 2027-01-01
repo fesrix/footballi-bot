@@ -2171,7 +2171,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1069,
+      "attempt_count": 1070,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2242,7 +2242,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 944,
+      "attempt_count": 945,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2297,7 +2297,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 693,
+      "attempt_count": 694,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -154854,8 +154854,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T15:02:14.041155+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2027-01-01T12:01:41.752993+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -154879,7 +154879,7 @@
       ]
     },
     "telegram_proposals": {
-      "sent": 3,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
         "telegram_rejected": 458,
@@ -154887,14 +154887,6 @@
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
-    },
-    "queue_size": 3,
-    "daily_uploads": {
-      "main": 0,
-      "short": 0,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -230514,7 +230506,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T15:00:52.438811+03:30",
+    "fetched_at": "2027-01-01T15:31:09.615552+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -267566,7 +267558,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607179,
+    "offset": 141607182,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -288547,34 +288539,57 @@
         "result": "رد شد."
       },
       "footballi:1086079": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "af58fb459160eee82a79f0fc29df12a4",
         "generation": 1,
         "sha256": "217691ac62240138780abb8621fd837a639565991dc121ef4bb12421689b492e",
         "evidence": "مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nصحبت های مهدوی درباره درخشش استقلال با سهراب و صدرنشینی تارتار با پرسپولیس\nhttps://footballi.net/video/1086079/%D8%B5%D8%AD%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%87%D8%AF%D9%88%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%AF%D8%B1%D8%AE%D8%B4%D8%B4-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D8%A7-%D8%B3%D9%87%D8%B1%D8%A7%D8%A8-%D9%88-%D8%B5%D8%AF%D8%B1%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798793885.0\nویدیوی اصلی | 177 ثانیه | 1920×1080\nدلیل پیشنهاد: مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4934
+        "message_id": 4934,
+        "decided_at": "2027-01-01T12:01:52.274975+00:00",
+        "approval": {
+          "sha256": "217691ac62240138780abb8621fd837a639565991dc121ef4bb12421689b492e",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. مصاحبه و گفت‌وگو\n⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1086075": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "18a326b9a61aa51d57fdf4a263c11dfd",
         "generation": 1,
         "sha256": "72c33af9e7b35ca7378b209438071052dbcca9009752b5c64250883871a08fba",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمرور مهمترین اتفاقات ورزشی سال 2026 با مهدی شریفی\nhttps://footballi.net/video/1086075/%D9%85%D8%B1%D9%88%D8%B1-%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D8%A7%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%B3%D8%A7%D9%84-2026-%D8%A8%D8%A7-%D9%85%D9%87%D8%AF%DB%8C-%D8%B4%D8%B1%DB%8C%D9%81%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798793094.0\nویدیوی اصلی | 496 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4935
+        "message_id": 4935,
+        "decided_at": "2027-01-01T12:01:52.275212+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1086085": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "ed787e12e11db64abc697b7f73874f3c",
         "generation": 1,
         "sha256": "b8b8d89bf05d1808ee90b6d9ab1c4a6288277d06916fe9cc3142521842764709",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nهوش مصنوعی جای مربیان فوتبال را خواهد گرفت؟ درخشان پاسخ می دهد\nhttps://footballi.net/video/1086085/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%AC%D8%A7%DB%8C-%D9%85%D8%B1%D8%A8%DB%8C%D8%A7%D9%86-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B1%D8%A7-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%DA%AF%D8%B1%D9%81%D8%AA-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%BE%D8%A7%D8%B3%D8%AE-%D9%85%DB%8C-%D8%AF%D9%87%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798795079.0\nویدیوی اصلی | 287 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4937
+        "message_id": 4937,
+        "decided_at": "2027-01-01T12:01:52.275436+00:00",
+        "approval": {
+          "sha256": "b8b8d89bf05d1808ee90b6d9ab1c4a6288277d06916fe9cc3142521842764709",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1086082": {
         "status": "waiting",
@@ -288657,7 +288672,7 @@
         "message_id": 4949
       }
     },
-    "updated_at": 1798759853.2196856,
+    "updated_at": 1798804912.275462,
     "keyboard_codes": [
       "40897383C93B",
       "1BAF4A4E9DFC",
@@ -288671,9 +288686,14 @@
       "18A326B9A61A",
       "AF58FB459160"
     ],
-    "receipts": {},
+    "receipts": {
+      "4951": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+      "4952": "رد شد.",
+      "4953": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
-    "keyboard_waiting": 11
+    "keyboard_waiting": 11,
+    "keyboard_decisions_pending": true
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
