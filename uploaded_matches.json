@@ -155356,7 +155356,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T13:06:27.925250+00:00",
+    "finished_at": "2027-01-01T16:37:11.108955+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 6,
     "rejected_by_reason": {},
@@ -155390,6 +155390,14 @@
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -230504,12 +230512,20 @@
         "reviewed_at": 1798808587,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwCZWJGWihuwwPE8jR4AaABAg.AetsVB1NLLJAf6sV0ZW1L9": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "35c52dae1ce873d49dfd27b03da4e00dc372647622e9664948ce8b9bb7e77c5e",
+        "reviewed_at": 1798808843,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 81,
+      "read": 89,
       "write": 0,
       "moderation_write": 0
     },
@@ -230529,14 +230545,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 81,
+      "read_units": 89,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZWs5VVZYaE9WR3N3VDBSamVFMVVVWE5OVkdNMVQwUk5OVTVVUlRGUFZGRTBUbnBGZUU1RGQybFdWMlEyVVRCWmVVOVdZek5XTVVZeFVUQnpkRk5YY0ROVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd1JGSnFTVFZXZW1SWVZWaFdSRk41TVVwaGJtUlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU5VWF6VlBWRVUxVFVSSk1FMXFWWE5OVkdNMVQwUkpOVTlVYXpWTlZHdDNUV3BSZVU1VGQybFdWMlEyVjFSc1VtUnJjRTlhTTBwdFUwaFdZVmxwTVRabFJGSkNXVlZHUTFGWFkybEZhSEJXV2pOd1drOVdSakpUYXpWdVkyMWFTV1JXY0dsTVdIQTBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -230893,7 +230909,7 @@
           },
           "2027-01-01": {
             "conversation.model_no_reply_needed": 3,
-            "nested.model_banter_keep": 2,
+            "nested.model_banter_keep": 3,
             "nested.model_criticism_keep": 3,
             "conversation.model_reply": 3,
             "conversation.ready": 2,
@@ -289483,12 +289499,16 @@
     },
     "updated_at": 1798808739.8166275,
     "keyboard_codes": [
-      "587D1FF132BF",
-      "13273384D5AF"
+      "A815FD7AB3FC",
+      "FD9F1D113246",
+      "E1C1FB89A7C8",
+      "3A1AED48CD1C",
+      "0F25E61CD263",
+      "F8F8B748DAD0"
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 2,
+    "keyboard_waiting": 6,
     "keyboard_decisions_pending": true
   },
   "originals_exclusions": {

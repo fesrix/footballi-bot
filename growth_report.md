@@ -14,14 +14,14 @@
 - **Process one approved large-video retry:** Finished. Details are below or in the step log.
 
 ### Videos
-- Found 1 new website candidates and 0 new Instagram candidates.
-- Published 2 videos.
+- Found 0 new website candidates and 6 new Instagram candidates.
+- Published 0 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
-- Sent 1 Telegram review cards.
-- Telegram review, 8 videos: Waiting for editorial approval.
+- Sent 6 Telegram review cards.
+- Telegram review, 12 videos: Waiting for editorial approval.
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 815 videos: The file did not pass the video quality or format checks.
-- Telegram review, 461 videos: Declined during Telegram review.
+- Telegram review, 463 videos: Declined during Telegram review.
 
 ### Comments
 - Found 1 new comments; reviewed 1.
@@ -43,13 +43,6 @@
 ## Uploads today
 - Regular long videos: 7; Shorts: 0; priority uploads: 0.
 
-## End screens to set in YouTube Studio
-
-In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe** element, then save.
-
-- [Open bRHahYx236Q in Studio](https://studio.youtube.com/video/bRHahYx236Q/editor)
-- [Open g4XC1Y_sYek in Studio](https://studio.youtube.com/video/g4XC1Y_sYek/editor)
-
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
@@ -60,7 +53,6 @@ In the last 20 seconds, add a Video set to **Best for viewer** and a **Subscribe
 - Candidates with an Analytics adjustment: 0
 - main: 347 mature samples, preferred Tehran times: 11:00, 17:00
 - short: 258 mature samples, preferred Tehran times: 12:00, 18:00
-- Published at 16:32 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2027-01-01
