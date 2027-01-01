@@ -154854,7 +154854,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T10:32:01.092989+00:00",
+    "finished_at": "2027-01-01T14:02:25.908246+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -154877,6 +154877,24 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 458,
+        "editorial_approval_missing": 13,
+        "quality_or_format_rejected": 814,
+        "missing_audio": 7
+      }
+    },
+    "queue_size": 3,
+    "daily_uploads": {
+      "main": 0,
+      "short": 0,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -229971,15 +229989,15 @@
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 38,
+      "read": 44,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 5,
-      "reviewed": 5,
+      "discovered": 0,
+      "reviewed": 0,
       "rechecked": 0,
-      "reviewed_no_reply": 5,
+      "reviewed_no_reply": 0,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -229991,14 +230009,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 38,
+      "read_units": 44,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJaTUUxcVl6Sk9SRlV5VFhwQk5VMXFRWE5OVkdNMVRtcFJlVTU2V1RCT1ZGbDZUVVJyZVUxRGQybFdWMlEyWWxod1NsUXlPV3BqYXpCMFUxaFNObVZHVm5kVmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOd2RHVnJiRkJpTWs1NVZGTXhTbVJJY0RSV1dFSlRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJWTlUxVVl6SlBSRVV4VGtSTmVVOUVWWE5OVkdNMVRsUnJlRTU2V1RSTlZGVXdUWHBKTkU1VGQybFdWMlEwV2xWak1XTkVaRFZUTTJ4aFUycEdlbEV6VGxWVWFsSkNXVlZHUTFGWFkybEZhSEJXV2pOb2JGSjZWbmRPTTJ4TVpWWndTMDFZVGtSak1WSlBUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -230373,7 +230391,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999332,
+  "last_successful_run_slot": 999333,
   "footballi_recent_publications": {
     "1086110": 1798799520.3502162,
     "1086108": 1798799520.3502162,
@@ -288440,11 +288458,13 @@
         "generation": 1,
         "sha256": "889a1ffebcda0a7aa4485d4858354fc214302460b423be2159b573b03b0d0e34",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nانتقاد درخشان از احتمال جذب مغانلو توسط تارتار\nhttps://footballi.net/video/1086108/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AC%D8%B0%D8%A8-%D9%85%D8%BA%D8%A7%D9%86%D9%84%D9%88-%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798799350.0\nویدیوی اصلی | 166 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nانتقاد درخشان از احتمال جذب مغانلو توسط تارتار\nhttps://footballi.net/video/1086108/%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AC%D8%B0%D8%A8-%D9%85%D8%BA%D8%A7%D9%86%D9%84%D9%88-%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798799350.0\nویدیوی اصلی | 166 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4943
       }
     },
     "updated_at": 1798759853.2196856,
     "keyboard_codes": [
+      "860B43BBF0F7",
       "106BF30C51D3",
       "6851D5D9E0C4",
       "13273384D5AF",
@@ -288454,7 +288474,7 @@
     ],
     "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 6
+    "keyboard_waiting": 7
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
