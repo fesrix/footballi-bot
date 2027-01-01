@@ -2197,7 +2197,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1074,
+      "attempt_count": 1075,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2268,7 +2268,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 949,
+      "attempt_count": 950,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2323,7 +2323,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 698,
+      "attempt_count": 699,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2369,7 +2369,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 4,
+      "attempt_count": 5,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -155625,14 +155625,14 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T17:02:33.787391+03:30",
-    "new_web_candidates": 1,
+    "finished_at": "2027-01-01T14:01:28.409705+00:00",
+    "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
     "uploads": {
       "main": 0,
-      "short": 6,
+      "short": 0,
       "priority_summaries": 0,
       "priority_editorial": 0,
       "priority_match_day": 0
@@ -155648,31 +155648,17 @@
       "changes": [
         "main",
         "short"
-      ],
-      "title_style": "direct",
-      "selected_factor": 1.0,
-      "published_tehran": "17:02"
+      ]
     },
     "telegram_proposals": {
-      "sent": 1,
+      "sent": 0,
       "trusted_staged": 0,
       "waiting_by_reason": {
-        "telegram_rejected": 463,
-        "editorial_approval_missing": 13,
+        "telegram_rejected": 464,
+        "editorial_approval_missing": 6,
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
-    },
-    "publication_routes": {
-      "telegram_review": 6
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 7,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -231325,7 +231311,7 @@
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T17:00:58.078203+03:30",
+    "fetched_at": "2027-01-01T17:31:05.525049+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
@@ -231356,7 +231342,7 @@
       "discovery_timestamp": 1798810278.8381991,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "telegram_rejected"
     },
     {
       "video_id": 1086139,
@@ -289466,7 +289452,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=Gqwo3SNc9Gg",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=Gqwo3SNc9Gg",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "Gqwo3SNc9Gg"
       },
@@ -289488,7 +289473,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=SOReVnV0ZcY",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=SOReVnV0ZcY",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "SOReVnV0ZcY"
       },
@@ -289510,7 +289494,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=xooE3Dtlcc8",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=xooE3Dtlcc8",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "xooE3Dtlcc8"
       },
@@ -289532,7 +289515,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=XBG7YA-iips",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=XBG7YA-iips",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "XBG7YA-iips"
       },
@@ -289554,7 +289536,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=HgFo9dgVEYs",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=HgFo9dgVEYs",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "HgFo9dgVEYs"
       },
@@ -289576,7 +289557,6 @@
           "route": "telegram_review"
         },
         "result": "منتشر شد: https://www.youtube.com/watch?v=heenHFLVl8s",
-        "notice": "منتشر شد: https://www.youtube.com/watch?v=heenHFLVl8s",
         "upload_reconciliation": "instagram_caption_tag_v1",
         "video_id": "heenHFLVl8s"
       },
@@ -289590,20 +289570,14 @@
         "card": "پیشنهاد انتشار\nحرکات جالب فرزند رافینیا در کمپ تمرینی بارسلونا!\nhttps://footballi.net/video/1086143/%D8%AD%D8%B1%DA%A9%D8%A7%D8%AA-%D8%AC%D8%A7%D9%84%D8%A8-%D9%81%D8%B1%D8%B2%D9%86%D8%AF-%D8%B1%D8%A7%D9%81%DB%8C%D9%86%DB%8C%D8%A7-%D8%AF%D8%B1-%DA%A9%D9%85%D9%BE-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%DB%8C-%D8%A8%D8%A7%D8%B1%D8%B3%D9%84%D9%88%D9%86%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798809282.0\nشورت | 9 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 4996,
         "decided_at": "2027-01-01T14:00:58.593465+00:00",
-        "result": "رد شد.",
-        "notice": "رد شد."
+        "result": "رد شد."
       }
     },
     "updated_at": 1798812058.5934992,
-    "keyboard_codes": [
-      "CD4769E1B7B0"
-    ],
-    "receipts": {
-      "5004": "رد شد."
-    },
+    "keyboard_codes": [],
+    "receipts": {},
     "link_requests": {},
-    "keyboard_waiting": 1,
-    "keyboard_decisions_pending": true
+    "keyboard_waiting": 0
   },
   "originals_exclusions": {
     "footballi:1077661": "excluded_content",
@@ -302818,16 +302792,17 @@
       "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/988862537_3927893164030315_9078477684380770312_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NTAwMjM1MzMyNDE4ODA3MjM5Mjc4OTMxNjA2OTY5ODI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=y9qxjJwm9VUQ7kNvwEkF2li&_nc_oc=AdpDFUp7X0CfGygTj0OzwriaHDbiYqOOngi4Wy0gFsLhXUTJ3oG78AMvphXSeqlReOVGwVU6n5iHCRuzibxUV_xW&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=a1uSJdsTX1tmfQAKKGy1uA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYkistv-4ED-6ZHDtfDyu4qz2S59Bx0SaIMdETmJIDIPA&oe=6B3D8FEE",
       "sha256": "94140734f8ae66d321b7b308024b61d6c5dd785aef3600e9500c9160e435f022",
       "created_at": 1798810318.57147,
-      "checks": 1,
-      "next_check": 1798811548.1475554
+      "checks": 2,
+      "next_check": 1798813313.8283365,
+      "sending": true
     },
     "SOReVnV0ZcY": {
       "source_id": "instagram:Dhpxtm5guSg",
       "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/972858820_1490500349879385_3709630827828304101_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NDk5ODc3NzEwMTE0OTM0NDE0OTA1MDAzNDMyMTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=Mht9eea4D_0Q7kNvwH-kKd5&_nc_oc=Adq_xKZ6Bf3VlJ8o1SqmjF9RkkLMv7DWcH9dUGH9AgSXGJjD-QeC0-qMrzRTgsMwuaofkae84Pq6aybShSgyXMel&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=6AAlhrEvLh2WStXsOOT4gA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZ2DgS7x-ZJUl-EiXL8UWwxxJzonCYYf-I_xYPDSg32QA&oe=6B3D83F9",
       "sha256": "0ff01cf9774795ca878fd966f17faa126533163bfc435b6856793add8dc63808",
       "created_at": 1798810325.3448148,
-      "checks": 0,
-      "next_check": 0
+      "checks": 1,
+      "next_check": 1798813313.8283365
     },
     "xooE3Dtlcc8": {
       "source_id": "instagram:DhpmxE3Ny03",
