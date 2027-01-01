@@ -155596,7 +155596,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "کنایه حمید درخشان به بازیکنان خارجی مصدوم پرسپولیس",
       "priority_summary": false,
@@ -155625,7 +155625,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T16:01:31.493384+00:00",
+    "finished_at": "2027-01-01T19:32:38.832105+03:30",
     "new_web_candidates": 3,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155659,6 +155659,14 @@
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -230912,12 +230920,28 @@
         "reviewed_at": 1798817533,
         "has_replied": false,
         "policy_version": 2
+      },
+      "Ugwzwy-U5caIqxjHrod4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "961760ebd949c1edada984fc40e9a5300cdfb7c2141473ac76deb5cc685a50ae",
+        "reviewed_at": 1798819373,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugx_HdrdYbTeCFJt6VB4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "UNCERTAIN_KEEP",
+        "hash": "4c7cdd9b8699fdebf8f699cb9e31256ddfd4fd6cbf11a027f61e5b7c4a26b936",
+        "reviewed_at": 1798819374,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 134,
+      "read": 142,
       "write": 50,
       "moderation_write": 0
     },
@@ -230937,14 +230961,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 134,
+      "read_units": 142,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZUU1RVdYZE5SRmt4VGtSck1FMXFaM05OVkdNMVQwUkZNRTVxUVhkT2FsVXdUMVJSZVU5RGQybFdWMlExVkd4YWIyUXpVbFZhTTFwclRrVTVlR1JWU25KTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOc1QxWnRhRE5rUmxKdVpHMVJNRlF6UmpGUmJYTjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDA5VVp6VlBSRmw0VG5wcmQwOUVTWE5OVkdNMVQwUkJOVTlFYXpST2FrVXpUMVJCTkUxcGQybFdWMlEwVGxaU2EyRjZhSGhTUmxVd1dqSlNNV0o2WnpCU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pObk1WWkhVbkpQU0VaRlZsUlNibHBJVm5aUFJGSkhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231308,12 +231332,12 @@
             "nested.model_no_reply_needed": 1,
             "conversation.sent": 3,
             "conversation.model_banter_keep": 7,
-            "conversation.model_criticism_keep": 16,
+            "conversation.model_criticism_keep": 17,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
             "conversation.review_unconfirmed": 1,
-            "conversation.model_uncertain_keep": 2,
+            "conversation.model_uncertain_keep": 3,
             "conversation.draft_anchor_mismatch": 2,
             "conversation.insufficient_reply_quality": 2
           }
@@ -231321,7 +231345,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999343,
+  "last_successful_run_slot": 999344,
   "footballi_recent_publications": {
     "1086179": 1798819290.0637674,
     "1086177": 1798819290.0637674,
@@ -303059,17 +303083,7 @@
       }
     }
   },
-  "instagram_cover_pending": {
-    "HgFo9dgVEYs": {
-      "source_id": "instagram:Dhpc8L4Nkhq",
-      "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/981978322_926227597215849_294379907130919667_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDkwNzQxOTkwMzc0MDAxMDkyNjIyNzU5Mzg4MjUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=0IILqylYzpcQ7kNvwHaNadI&_nc_oc=AdpOgX_dms32NeA7YsOGDPwQ_LiCvJOd6XuGDYFO7DwebyKlKSQ1Dw7Y2WFnuZrcsD2nTD8ZGzKrWf34geDOPfNR&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=EPJyxRv0YH6-dhYJw-3imQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaSblO3iC1zgKtAhFWnTV4-h3vVVPzUrq4FUpAKlIPJZA&oe=6B3D7856",
-      "sha256": "772ad2868c788c10e7533e3125b4e07d952a9537bf0522332311eb5b852624d4",
-      "created_at": 1798810345.753941,
-      "checks": 2,
-      "next_check": 1798820552.6612191,
-      "sending": true
-    }
-  },
+  "instagram_cover_pending": {},
   "new_upload_playlists": {},
   "new_upload_playlist_review": [
     "xzPJ1Ldpado"
