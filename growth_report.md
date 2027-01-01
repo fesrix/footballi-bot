@@ -1,9 +1,9 @@
 # Footballi Growth Report
 
 - Analytics window: 2026-10-01 → 2026-12-29
-- Tracked videos: 856
+- Tracked videos: 863
 - Queue size: 4
-- Uploads today: 13
+- Uploads today: 14
 
 ## This run at a glance
 
@@ -15,7 +15,7 @@
 
 ### Videos
 - Found 3 new website candidates and 0 new Instagram candidates.
-- Published 0 videos.
+- Published 1 videos.
 - 4 videos in the publishing queue at the end of the regular pass.
 - Sent 1 Telegram review cards.
 - Telegram review, 7 videos: Waiting for editorial approval.
@@ -24,15 +24,15 @@
 - Telegram review, 469 videos: Declined during Telegram review.
 
 ### Comments
-- Found 4 new comments; reviewed 4.
-- Sent 1 replies, removed 0 comments, and kept 3 without a reply.
+- Found 5 new comments; reviewed 5.
+- Sent 2 replies, removed 0 comments, and kept 3 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 332 | 3478406 | 1503643.0 | 2895 |
+| SHORTS | 339 | 3478406 | 1503643.0 | 2895 |
 | VIDEO | 482 | 461260 | 826416.0 | 809 |
 | SUMMARY | 19 | 44584 | 159604.0 | 85 |
 | POSHTE_KHAT | 14 | 8617 | 19861.0 | 17 |
@@ -41,23 +41,24 @@
 | UNKNOWN | 1 | 3217 | 547.0 | 0 |
 
 ## Uploads today
-- Regular long videos: 7; Shorts: 6; priority uploads: 0.
+- Regular long videos: 7; Shorts: 7; priority uploads: 0.
 
 ## Live match priority
 - Fixture source: ok | Iranian fixtures: 0
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-29 | Revision: 1ff739ce54be9b9a
+- Data through: 2026-12-29 | Revision: 00ed4331a2e7f385
 - Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 347 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 258 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 348 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 262 mature samples, preferred Tehran times: 12:00, 18:00
+- Published at 21:02 Tehran | Title style: direct | Queue factor: 1
 
 ## Smart playlists
 - Mode: auto | Status: invalid_classifications | Tehran date: 2027-01-01
-- Public uploads indexed: 806 | Awaiting classification: 4 | Reviewed against archive decisions: 141 | Ambiguous: 147 | Unverified format: 52 | Full inventory reviewed: yes
-- Memberships still to check or add: 4
+- Public uploads indexed: 809 | Awaiting classification: 8 | Reviewed against archive decisions: 141 | Ambiguous: 147 | Unverified format: 52 | Full inventory reviewed: yes
+- Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
 - Additions this week: 1 archive, 15 new
 - Archive demand check: deferred (HttpError)
@@ -65,7 +66,7 @@
 - [Existing list](https://www.youtube.com/playlist?list=PLEWmUTE9qgTY) مصاحبه‌های فوتبال ایران | Shorts · 7 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLQv9XAlsEx8o) باشگاه تراکتور · 13 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLSBYmn6QjpY0) باشگاه پرسپولیس · 64 related videos
-- [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 13 related videos
+- [Existing list](https://www.youtube.com/playlist?list=PLTXsLYfXedMU) باشگاه سپاهان · 12 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLUEj4mlXDI-o) باشگاه فجر سپاسی · 10 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVFhsEwnUYY4) مصاحبه | باشگاه استقلال · 15 related videos
 - [Existing list](https://www.youtube.com/playlist?list=PLVTpmU9t8LYo) باشگاه ملوان · 13 related videos
