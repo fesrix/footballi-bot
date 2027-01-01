@@ -154966,6 +154966,16 @@
       "changes": [
         "main"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 1,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 459,
+        "editorial_approval_missing": 15,
+        "quality_or_format_rejected": 815,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798722837.84174,
@@ -267610,7 +267620,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607182,
+    "offset": 141607184,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -288655,24 +288665,37 @@
         "message_id": 4938
       },
       "footballi:1086099": {
-        "status": "waiting",
+        "status": "rejected",
         "preview": false,
         "button_id": "6851d5d9e0c43224665d39e20941b2d2",
         "generation": 1,
         "sha256": "ac64e9bcf7f4d06458d8b759fb8790ca8dbac32587112611bdaae005d6196c91",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nفوتبالیست های رباتیک تسلا\nhttps://footballi.net/video/1086099/%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B1%D8%A8%D8%A7%D8%AA%DB%8C%DA%A9-%D8%AA%D8%B3%D9%84%D8%A7\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798797229.0\nشورت | 134 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4940
+        "message_id": 4940,
+        "decided_at": "2027-01-01T12:31:49.715301+00:00",
+        "result": "رد شد.",
+        "notice": "رد شد."
       },
       "footballi:1086094": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "106bf30c51d32009fbc313fbf38be374",
         "generation": 1,
         "sha256": "497513e6a95afc4f68a6f3b49c01c1a3786261b25ab9878613e46d345ae52141",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nنظر حمید درخشان درباره عملکرد استقلال و پرسپولیس در نیم فصل اول لیگ برتر\nhttps://footballi.net/video/1086094/%D9%86%D8%B8%D8%B1-%D8%AD%D9%85%DB%8C%D8%AF-%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%A7%D9%88%D9%84-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798796670.0\nویدیوی اصلی | 196 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 4941
+        "message_id": 4941,
+        "decided_at": "2027-01-01T12:31:49.715455+00:00",
+        "approval": {
+          "sha256": "497513e6a95afc4f68a6f3b49c01c1a3786261b25ab9878613e46d345ae52141",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       },
       "footballi:1086108": {
         "status": "waiting",
@@ -288731,10 +288754,11 @@
         "generation": 1,
         "sha256": "9aa5c097e87ca353d9396b9d61f78de0b83773e858e6ba0f3bc3660aa2f2cda2",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nلحظه مصدومیت تیبو کورتوا در تمرین روز گذشته رئال‌ مادرید\nhttps://footballi.net/video/1086136/%D9%84%D8%AD%D8%B8%D9%87-%D9%85%D8%B5%D8%AF%D9%88%D9%85%DB%8C%D8%AA-%D8%AA%DB%8C%D8%A8%D9%88-%DA%A9%D9%88%D8%B1%D8%AA%D9%88%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798805456.0\nشورت | 21 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nلحظه مصدومیت تیبو کورتوا در تمرین روز گذشته رئال‌ مادرید\nhttps://footballi.net/video/1086136/%D9%84%D8%AD%D8%B8%D9%87-%D9%85%D8%B5%D8%AF%D9%88%D9%85%DB%8C%D8%AA-%D8%AA%DB%8C%D8%A8%D9%88-%DA%A9%D9%88%D8%B1%D8%AA%D9%88%D8%A7-%D8%AF%D8%B1-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798805456.0\nشورت | 21 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 4960
       }
     },
-    "updated_at": 1798804912.275462,
+    "updated_at": 1798806709.7154734,
     "keyboard_codes": [
       "40897383C93B",
       "1BAF4A4E9DFC",
@@ -288745,7 +288769,10 @@
       "6851D5D9E0C4",
       "13273384D5AF"
     ],
-    "receipts": {},
+    "receipts": {
+      "4958": "رد شد.",
+      "4959": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 8,
     "keyboard_decisions_pending": true
