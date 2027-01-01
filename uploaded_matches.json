@@ -155485,7 +155485,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "انتقاد درخشان از احتمال جذب مغانلو توسط تارتار",
       "priority_summary": false,
@@ -155625,7 +155625,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T14:31:28.061728+00:00",
+    "finished_at": "2027-01-01T18:01:59.123643+03:30",
     "new_web_candidates": 2,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155659,6 +155659,14 @@
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -230805,21 +230813,88 @@
         "reviewed_at": 1798812133,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgwL6y2xdrfIMZEVWyx4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "bce186021693fca3292cfea9d8ecc24b76e3de4ba380ef20fa0c02f7c61ac685",
+        "reviewed_at": 1798813930,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxrGz2n-EEVizz6irl4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "c620a70bdf51ac4b72af043c5049aae8436114e1633d6f5629c1e17c31c6df99",
+        "reviewed_at": 1798813931,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgxA5EeuAsqvEGa_T9x4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "BANTER_KEEP",
+        "hash": "bb00fc0c36784f392f2ab611b459953640ebb929a6a1918d234bc6675d4dc239",
+        "reviewed_at": 1798813931,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgwO_vWwdd8ypA3wF6N4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "df97ed34945b8e9daf2991019c996fe8419d4425815795729375b3776a371606",
+        "reviewed_at": 1798813931,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzfH1EfvRrFqGbCYYJ4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "41f0f4fde64f172b7460c2aafc8ae6cfacab92813d50da161a27d4ee5857fca5",
+        "reviewed_at": 1798813932,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgymwjTo48TDgDaehK14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "df97ed34945b8e9daf2991019c996fe8419d4425815795729375b3776a371606",
+        "reviewed_at": 1798813932,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "Ugxij_Jt4a-CEbs5Vg14AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "CRITICISM_KEEP",
+        "hash": "3f543d1beab14abc8aea7af0dbf28fe8e1b07b7af3304d6677fd3952b73a525e",
+        "reviewed_at": 1798813932,
+        "has_replied": false,
+        "policy_version": 2
+      },
+      "UgzFhBxttdcsYZsqm_l4AaABAg": {
+        "status": "replied",
+        "reason": "ENGAGE",
+        "hash": "a67b25b1aed8fed6376d4ccab69e87405b1adea240f2bfff8203d9401a3dcfe8",
+        "reviewed_at": 1798813934,
+        "has_replied": true,
+        "policy_version": 2,
+        "reply_id": "UgzFhBxttdcsYZsqm_l4AaABAg.Af7UWdU1n64Af7XPN1_0-E",
+        "video": "XBG7YA-iips",
+        "reply_basis": "conversation"
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 105,
-      "write": 0,
+      "read": 117,
+      "write": 50,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 1,
-      "reviewed": 1,
+      "discovered": 8,
+      "reviewed": 8,
       "rechecked": 0,
-      "reviewed_no_reply": 1,
-      "replied": 0,
+      "reviewed_no_reply": 7,
+      "replied": 1,
       "deleted": 0,
       "errors": 0,
       "retries": 0,
@@ -230830,14 +230905,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 105,
-      "write_units": 0,
+      "read_units": 117,
+      "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxNlJUSk5WRlV5VG1wUmVFMVVVWE5OVkdNMVQwUkplazFVV1hoT1ZGa3lUa1JGZUU1RGQybFdWMlExVmxWUk5HVkdhRTVOTVZwSVdtMVdVVlV3WkhkV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZsSkVhRFJYUlRCNlZtdGtiVnBXUWxSU00wSlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxcVFUQk9WRmsxVGxSUk1FMUVZM05OVkdNMVQwUkplVTFFVVRGT2Ftc3hUa1JSZDA1NWQybFdWMlF6VEZock1WSlZlRWRrTTJ4T1lqTmFWR013TlZKTlZGSkNXVlZHUTFGWFkybEZhSEJXV2pOamRHVlVWa1pVUlZvelpWVXhkbVJzVG5wVWJFVjRUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231193,15 +231268,15 @@
             "conversation.review_performance_context": 1
           },
           "2027-01-01": {
-            "conversation.model_no_reply_needed": 5,
+            "conversation.model_no_reply_needed": 6,
             "nested.model_banter_keep": 3,
             "nested.model_criticism_keep": 3,
-            "conversation.model_reply": 3,
-            "conversation.ready": 2,
+            "conversation.model_reply": 4,
+            "conversation.ready": 3,
             "nested.model_no_reply_needed": 1,
-            "conversation.sent": 2,
-            "conversation.model_banter_keep": 5,
-            "conversation.model_criticism_keep": 8,
+            "conversation.sent": 3,
+            "conversation.model_banter_keep": 6,
+            "conversation.model_criticism_keep": 13,
             "conversation.model_delete": 4,
             "other.removed": 3,
             "conversation.moderation_unconfirmed": 1,
@@ -231214,7 +231289,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999340,
+  "last_successful_run_slot": 999341,
   "footballi_recent_publications": {
     "1086157": 1798813886.661943,
     "1086156": 1798813886.661943,
@@ -302797,15 +302872,6 @@
     }
   },
   "instagram_cover_pending": {
-    "SOReVnV0ZcY": {
-      "source_id": "instagram:Dhpxtm5guSg",
-      "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/972858820_1490500349879385_3709630827828304101_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NDk5ODc3NzEwMTE0OTM0NDE0OTA1MDAzNDMyMTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=Mht9eea4D_0Q7kNvwH-kKd5&_nc_oc=Adq_xKZ6Bf3VlJ8o1SqmjF9RkkLMv7DWcH9dUGH9AgSXGJjD-QeC0-qMrzRTgsMwuaofkae84Pq6aybShSgyXMel&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=6AAlhrEvLh2WStXsOOT4gA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZ2DgS7x-ZJUl-EiXL8UWwxxJzonCYYf-I_xYPDSg32QA&oe=6B3D83F9",
-      "sha256": "0ff01cf9774795ca878fd966f17faa126533163bfc435b6856793add8dc63808",
-      "created_at": 1798810325.3448148,
-      "checks": 2,
-      "next_check": 1798815112.5044553,
-      "sending": true
-    },
     "xooE3Dtlcc8": {
       "source_id": "instagram:DhpmxE3Ny03",
       "url": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/989471581_1886331545949983_5953738502399506996_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NDk1MDYzNjkyMTY5NTU0MzE4ODYzMzE1NDI2MTY2NTA%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=TUt6EyGhupwQ7kNvwFebGDR&_nc_oc=AdoODvvCAx-6CK4N7dpQAwxabEJnzAnK1HEZ2el3KrguynDK7k5Uua0FqpDtfB8Vbl7SP2ZbvVsYFffh6fh3Z9kA&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=r-qcEWYNDjUTfT0hfvo_fw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYmmDGAILb_EU9sbTPDKYibyLjc9fnZ4076qQGyZvMyvg&oe=6B3D7BF7",
