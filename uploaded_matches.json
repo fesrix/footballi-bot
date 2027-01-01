@@ -155448,7 +155448,7 @@
       "packaging_outcome": null,
       "thumbnail": {
         "source": "instagram_original",
-        "outcome": "pending"
+        "outcome": "accepted"
       },
       "title": "به‌نظر شما این صحبت‌های علیپور، چقدر در قرار گرفتن او در لیست مازاد پرسپولیس نقش داشته است؟",
       "priority_summary": false,
@@ -155625,7 +155625,7 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T14:01:28.409705+00:00",
+    "finished_at": "2027-01-01T17:31:59.761453+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
@@ -155659,6 +155659,14 @@
         "quality_or_format_rejected": 815,
         "missing_audio": 7
       }
+    },
+    "queue_size": 4,
+    "daily_uploads": {
+      "main": 7,
+      "short": 6,
+      "priority_summaries": 0,
+      "priority_editorial": 0,
+      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -230797,20 +230805,28 @@
         "reviewed_at": 1798810367,
         "has_replied": false,
         "policy_version": 2
+      },
+      "UgxRZxpM4OcUbTu0zsF4AaABAg": {
+        "status": "reviewed_no_reply",
+        "reason": "NO_REPLY_NEEDED",
+        "hash": "5be5c677eaca9adb6e7d7f2eddacce6269a1ad471da4010f9883446b1a6a583d",
+        "reviewed_at": 1798812133,
+        "has_replied": false,
+        "policy_version": 2
       }
     },
     "threads": {},
     "quota": {
       "date": "2027-01-01",
-      "read": 97,
+      "read": 105,
       "write": 0,
       "moderation_write": 0
     },
     "last_run": {
-      "discovered": 2,
-      "reviewed": 2,
+      "discovered": 1,
+      "reviewed": 1,
       "rechecked": 0,
-      "reviewed_no_reply": 2,
+      "reviewed_no_reply": 1,
       "replied": 0,
       "deleted": 0,
       "errors": 0,
@@ -230822,14 +230838,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 97,
+      "read_units": 105,
       "write_units": 0,
       "moderation_write_units": 0
     },
-    "scan_phase": 0,
+    "scan_phase": 1,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVU1cVJUTk9hbWQzVGxSWk1VMTZXWE5OVkdNMVQwUkpNazFVWXpKUFJFRXhUbXBWZWs1cGQybFdWMlEyV20xa1NrNXVVa05qVmtKWFpESlJlR0ZyWkZCUFZGSkNXVlZHUTFGWFkybEZhSEJXV2pOd2JWb3dhekprUlVwNFZVWmFNMXBFUm5GU01EZzFUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZVUxNlJUSk5WRlV5VG1wUmVFMVVVWE5OVkdNMVQwUkplazFVV1hoT1ZGa3lUa1JGZUU1RGQybFdWMlExVmxWUk5HVkdhRTVOTVZwSVdtMVdVVlV3WkhkV2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOc1ZsSkVhRFJYUlRCNlZtdGtiVnBXUWxSU00wSlhUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -231185,7 +231201,7 @@
             "conversation.review_performance_context": 1
           },
           "2027-01-01": {
-            "conversation.model_no_reply_needed": 4,
+            "conversation.model_no_reply_needed": 5,
             "nested.model_banter_keep": 3,
             "nested.model_criticism_keep": 3,
             "conversation.model_reply": 3,
@@ -231206,7 +231222,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999339,
+  "last_successful_run_slot": 999340,
   "footballi_recent_publications": {
     "1086143": 1798810278.2607677,
     "1086139": 1798808485.0041595,
@@ -302787,15 +302803,6 @@
     }
   },
   "instagram_cover_pending": {
-    "Gqwo3SNc9Gg": {
-      "source_id": "instagram:DhpyhphA-Go",
-      "url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/988862537_3927893164030315_9078477684380770312_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2NTAwMjM1MzMyNDE4ODA3MjM5Mjc4OTMxNjA2OTY5ODI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=y9qxjJwm9VUQ7kNvwEkF2li&_nc_oc=AdpDFUp7X0CfGygTj0OzwriaHDbiYqOOngi4Wy0gFsLhXUTJ3oG78AMvphXSeqlReOVGwVU6n5iHCRuzibxUV_xW&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=a1uSJdsTX1tmfQAKKGy1uA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYkistv-4ED-6ZHDtfDyu4qz2S59Bx0SaIMdETmJIDIPA&oe=6B3D8FEE",
-      "sha256": "94140734f8ae66d321b7b308024b61d6c5dd785aef3600e9500c9160e435f022",
-      "created_at": 1798810318.57147,
-      "checks": 2,
-      "next_check": 1798813313.8283365,
-      "sending": true
-    },
     "SOReVnV0ZcY": {
       "source_id": "instagram:Dhpxtm5guSg",
       "url": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/972858820_1490500349879385_3709630827828304101_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NDk5ODc3NzEwMTE0OTM0NDE0OTA1MDAzNDMyMTI3MTk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYxMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=Mht9eea4D_0Q7kNvwH-kKd5&_nc_oc=Adq_xKZ6Bf3VlJ8o1SqmjF9RkkLMv7DWcH9dUGH9AgSXGJjD-QeC0-qMrzRTgsMwuaofkae84Pq6aybShSgyXMel&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=6AAlhrEvLh2WStXsOOT4gA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZ2DgS7x-ZJUl-EiXL8UWwxxJzonCYYf-I_xYPDSg32QA&oe=6B3D83F9",
