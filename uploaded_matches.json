@@ -268617,7 +268617,7 @@
   ],
   "telegram_review": {
     "version": 1,
-    "offset": 141607204,
+    "offset": 141607205,
     "items": {
       "telegram:connection": {
         "status": "approved",
@@ -290022,21 +290022,33 @@
         "result": "رد شد."
       },
       "footballi:1086184": {
-        "status": "waiting",
+        "status": "approved",
         "preview": false,
         "button_id": "936811bee8514547af93fc3e970a88bc",
         "generation": 1,
         "sha256": "599b5cc59e38a2154d757f075a76b2b7b2ced442bca3e6425f2b0d1590602d2b",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nآخرین وضعیت ورزشگاه آزادی\nhttps://footballi.net/video/1086184/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF%DB%8C\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798821290.0\nشورت | 29 ثانیه | 1080×1920\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
-        "message_id": 5026
+        "message_id": 5026,
+        "decided_at": "2027-01-01T17:30:59.251758+00:00",
+        "approval": {
+          "sha256": "599b5cc59e38a2154d757f075a76b2b7b2ced442bca3e6425f2b0d1590602d2b",
+          "production_evidence": "An authorized Footballi reviewer confirmed via the private approval card that Footballi produced this exact source video and cleared its visual and audio rights for YouTube. ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+          "visual_rights_confirmed": true,
+          "audio_rights_confirmed": true,
+          "route": "telegram_review"
+        },
+        "result": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است.",
+        "notice": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
       }
     },
-    "updated_at": 1798822871.5026321,
+    "updated_at": 1798824659.2517874,
     "keyboard_codes": [
       "936811BEE851"
     ],
-    "receipts": {},
+    "receipts": {
+      "5028": "تأیید ثبت شد. در انتظار بررسی نهایی فایل است."
+    },
     "link_requests": {},
     "keyboard_waiting": 1,
     "keyboard_decisions_pending": true
