@@ -2197,7 +2197,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1079,
+      "attempt_count": 1080,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2268,7 +2268,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 954,
+      "attempt_count": 955,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2323,7 +2323,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 703,
+      "attempt_count": 704,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2369,7 +2369,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 9,
+      "attempt_count": 10,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -6732,7 +6732,7 @@
     "Ugz_-NosHp-bXis5K6R4AaABAg",
     "UgztF7V6szAur2arx-J4AaABAg"
   ],
-  "max_seen_video_id": 1086179,
+  "max_seen_video_id": 1086180,
   "rejected_urls": [
     "https://footballi.net/video/1075275",
     "https://footballi.net/video/1075211",
@@ -155625,8 +155625,8 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-01T19:32:38.832105+03:30",
-    "new_web_candidates": 3,
+    "finished_at": "2027-01-01T16:31:22.458497+00:00",
+    "new_web_candidates": 1,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
     "media_retries": {},
@@ -155649,24 +155649,6 @@
         "main",
         "short"
       ]
-    },
-    "telegram_proposals": {
-      "sent": 2,
-      "trusted_staged": 0,
-      "waiting_by_reason": {
-        "telegram_rejected": 464,
-        "editorial_approval_missing": 10,
-        "quality_or_format_rejected": 815,
-        "missing_audio": 7
-      }
-    },
-    "queue_size": 4,
-    "daily_uploads": {
-      "main": 7,
-      "short": 6,
-      "priority_summaries": 0,
-      "priority_editorial": 0,
-      "priority_match_day": 0
     }
   },
   "last_short_upload_timestamp": 1798810345.753948,
@@ -231347,6 +231329,7 @@
   },
   "last_successful_run_slot": 999344,
   "footballi_recent_publications": {
+    "1086180": 1798821082.2196496,
     "1086179": 1798819290.0637674,
     "1086177": 1798819290.0637674,
     "1086176": 1798819290.0637674,
@@ -231445,17 +231428,43 @@
     "1085850": 1798671693.4640603,
     "1085847": 1798669908.4430337,
     "1085845": 1798669908.4430337,
-    "1085844": 1798669908.4430337,
-    "1085843": 1798669908.4430337
+    "1085844": 1798669908.4430337
   },
   "live_fixtures": {
     "fixtures": [],
-    "fetched_at": "2027-01-01T19:30:55.846662+03:30",
+    "fetched_at": "2027-01-01T20:01:00.740447+03:30",
     "source_url": "https://footballi.net/live-scores",
     "parser_version": 1
   },
   "priority_migration_version": 1,
   "originals_waiting": [
+    {
+      "video_id": 1086180,
+      "published_at": 1798819991.0,
+      "discovered_at": 1798821082.4583576,
+      "url": "https://footballi.net/video/1086180/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AF%D9%88%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AE%DB%8C%D9%84%DB%8C-%D8%B3%D8%AE%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
+      "title": "درخشان: نیم فصل دوم برای پرسپولیس خیلی سخت خواهد بود",
+      "description": "ویدئو های اختصاصی از اتفاقات لیگ ایران و جهان را در فوتبالی پیگیر باشید | پرسپولیس,ورزشگاه آزادی,حمید درخشان,حواشی,لیگ برتر ایران",
+      "source_editorial_description": "",
+      "source_tags": [
+        "فوتبالی, ویدئو فوتبال, خلاصه بازی, حواشی فوتبال"
+      ],
+      "mp4_url": "https://vod.cdnboks.com/foot/upload/videos/2027/01/01/tus-4bb373ca-3021-4bf8-b177-0609c5e6a9f1.mp4",
+      "alternate_mp4_url": "",
+      "exact_mp4": true,
+      "poster_url": "https://cdn.oddrun.ir/news/1200/images/DFau5lMG2NjikKcDQFT8OcHiNuQpg6dVz2B5DTEu.jpg",
+      "site_views": 0,
+      "source": "footballi_web",
+      "source_url": "https://footballi.net/video/1086180/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AF%D9%88%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AE%DB%8C%D9%84%DB%8C-%D8%B3%D8%AE%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF",
+      "source_published_at": 1798819991.0,
+      "source_first_seen_at": 1798821082.2196496,
+      "rights_status": "internal_authorized",
+      "content_type": "footballi_web_video",
+      "discovery_timestamp": 1798821082.4584732,
+      "attempt_count": 1,
+      "is_short": false,
+      "originals_decision": "editorial_approval_missing"
+    },
     {
       "video_id": 1086177,
       "published_at": 1798818852.0,
@@ -289858,6 +289867,15 @@
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
         "card": "پیشنهاد انتشار\nمحمد مومنی: تاجرنیا مدیریت بسیار قوی در استقلال داشت\nhttps://footballi.net/video/1086176/%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%88%D9%85%D9%86%DB%8C-%D8%AA%D8%A7%D8%AC%D8%B1%D9%86%DB%8C%D8%A7-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D9%82%D9%88%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%A7%D8%B4%D8%AA\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798818079.0\nویدیوی اصلی | 346 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
         "message_id": 5012
+      },
+      "footballi:1086180": {
+        "status": "waiting",
+        "preview": false,
+        "button_id": "32c42047f3de2d78cad6be604f018513",
+        "generation": 1,
+        "sha256": "da7699bc03a713fdcb48511ea318cd697468025ec00a463691320740749e9c75",
+        "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
+        "card": "پیشنهاد انتشار\nدرخشان: نیم فصل دوم برای پرسپولیس خیلی سخت خواهد بود\nhttps://footballi.net/video/1086180/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AF%D9%88%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AE%DB%8C%D9%84%DB%8C-%D8%B3%D8%AE%D8%AA-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF\nمنبع: وب‌سایت فوتبالی\nتاریخ منبع: 1798819991.0\nویدیوی اصلی | 166 ثانیه | 1920×1080\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
       }
     },
     "updated_at": 1798812058.5934992,
