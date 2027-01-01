@@ -155848,6 +155848,16 @@
         "main",
         "short"
       ]
+    },
+    "telegram_proposals": {
+      "sent": 2,
+      "trusted_staged": 0,
+      "waiting_by_reason": {
+        "telegram_rejected": 473,
+        "editorial_approval_missing": 8,
+        "quality_or_format_rejected": 817,
+        "missing_audio": 7
+      }
     }
   },
   "last_short_upload_timestamp": 1798824727.614605,
@@ -231851,7 +231861,9 @@
       "discovery_timestamp": 1798827412.8466747,
       "attempt_count": 1,
       "is_short": false,
-      "originals_decision": "editorial_approval_missing"
+      "originals_decision": "editorial_approval_missing",
+      "telegram_screening": "quality_or_format_rejected",
+      "telegram_screening_version": 3
     },
     {
       "video_id": 0,
@@ -290576,7 +290588,8 @@
         "generation": 1,
         "sha256": "f8b2b1bfee0143060bf486d3bdfdcee45eface2b23db38f2cc24a095ba022f36",
         "evidence": "⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.",
-        "card": "پیشنهاد انتشار\nسعید مراغه چیان، پیشکسوت استقلال\nhttps://www.instagram.com/p/DhqCGDDtOny/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798814607.0\nشورت | 117 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی."
+        "card": "پیشنهاد انتشار\nسعید مراغه چیان، پیشکسوت استقلال\nhttps://www.instagram.com/p/DhqCGDDtOny/\nمنبع: Instagram رسمی فوتبالی\nتاریخ منبع: 1798814607.0\nشورت | 117 ثانیه | 720×1280\nدلیل پیشنهاد: ⚠️ هوش مصنوعی احتمال بازنشر یا محتوای شخص ثالث را گزارش کرد.\nبا تأیید، تولید فوتبالی و حق انتشار تصویر و صدای همین ویدیو در یوتیوب را گواهی می‌کنی.",
+        "message_id": 5045
       }
     },
     "updated_at": 1798827358.2875896,
@@ -303877,7 +303890,7 @@
       "status": "covered_by_card"
     },
     "instagram:DhqCGDDtOny": {
-      "status": "pending"
+      "status": "covered_by_card"
     }
   }
 }
