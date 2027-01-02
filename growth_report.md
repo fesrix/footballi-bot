@@ -22,7 +22,6 @@
 - Telegram review, 7 videos: Missing audio.
 - Telegram review, 818 videos: The file did not pass the video quality or format checks.
 - Telegram review, 477 videos: Declined during Telegram review.
-- Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
 - Found 0 new comments; reviewed 0.
