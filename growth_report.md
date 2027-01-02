@@ -25,8 +25,8 @@
 - Retry, 1 events: The source download did not finish. The video stayed queued for retry.
 
 ### Comments
-- Found 8 new comments; reviewed 8.
-- Sent 0 replies, removed 0 comments, and kept 8 without a reply.
+- Found 1 new comments; reviewed 1.
+- Sent 1 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
