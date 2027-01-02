@@ -24,16 +24,16 @@
 - Telegram review, 477 videos: Declined during Telegram review.
 
 ### Comments
-- Found 1 new comments; reviewed 1.
-- Sent 0 replies, removed 0 comments, and kept 1 without a reply.
+- Found 0 new comments; reviewed 0.
+- Sent 0 replies, removed 0 comments, and kept 0 without a reply.
 - 0 still in the queue; 0 queued for AI retry in this run; 0 processing errors.
 
 ## Performance by category
 
 | Category | Videos | Views | Watch minutes | Subscribers gained |
 |---|---:|---:|---:|---:|
-| SHORTS | 340 | 3478406 | 1503643.0 | 2895 |
-| VIDEO | 482 | 461260 | 826416.0 | 809 |
+| SHORTS | 340 | 3478207 | 1503620.0 | 2895 |
+| VIDEO | 482 | 461252 | 826388.0 | 809 |
 | SUMMARY | 19 | 44584 | 159604.0 | 85 |
 | POSHTE_KHAT | 14 | 8617 | 19861.0 | 17 |
 | FOOTBALL_BARTAR | 3 | 4982 | 4190.0 | 5 |
@@ -48,14 +48,14 @@
 - Match-day candidates: 0 | Priority approved: 0
 
 ## Publishing decisions from Analytics
-- Data through: 2026-12-29 | Revision: e66840e16049344f
-- Updated profiles: main
+- Data through: 2026-12-29 | Revision: 5d17855c2444c641
+- Updated profiles: main, short
 - Candidates with an Analytics adjustment: 0
-- main: 351 mature samples, preferred Tehran times: 11:00, 17:00
-- short: 262 mature samples, preferred Tehran times: 12:00, 18:00
+- main: 353 mature samples, preferred Tehran times: 11:00, 17:00
+- short: 265 mature samples, preferred Tehran times: 12:00, 18:00
 
 ## Smart playlists
-- Mode: auto | Status: invalid_classifications | Tehran date: 2027-01-02
+- Mode: auto | Status: ready | Tehran date: 2027-01-02
 - Public uploads indexed: 810 | Awaiting classification: 1 | Reviewed against archive decisions: 141 | Ambiguous: 155 | Unverified format: 52 | Full inventory reviewed: yes
 - Memberships still to check or add: 0
 - Additions today: 0 (0 archive, 0 new)
