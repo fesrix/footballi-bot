@@ -2201,7 +2201,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797435090.244288,
-      "attempt_count": 1132,
+      "attempt_count": 1133,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "source_website_title": "بیاتلو: ضعیف ترین روزمان از نظر موقعیت سازی بود",
@@ -2272,7 +2272,7 @@
       "rights_status": "internal_authorized",
       "content_type": "instagram_reel",
       "discovery_timestamp": 1797605796.0749454,
-      "attempt_count": 1007,
+      "attempt_count": 1008,
       "is_short": true,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2327,7 +2327,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1797946824.0775898,
-      "attempt_count": 756,
+      "attempt_count": 757,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "ai_score": 6,
@@ -2373,7 +2373,7 @@
       "rights_status": "internal_authorized",
       "content_type": "footballi_web_video",
       "discovery_timestamp": 1798801321.4676948,
-      "attempt_count": 62,
+      "attempt_count": 63,
       "is_short": false,
       "originals_decision": "awaiting_file_and_ai",
       "verified_is_short": false,
@@ -2382,8 +2382,8 @@
       "ai_score": 6,
       "category": "VIDEO",
       "learning_factor": 1,
-      "download_failures": 9,
-      "next_media_attempt": 1798909667.2799504
+      "download_failures": 10,
+      "next_media_attempt": 1798918628.6701267
     }
   ],
   "organized_playlist_vids": [
@@ -158577,11 +158577,13 @@
   },
   "rights_migration_version": 1,
   "last_run": {
-    "finished_at": "2027-01-02T20:36:38.198932+03:30",
+    "finished_at": "2027-01-02T21:07:10.789943+03:30",
     "new_web_candidates": 0,
     "new_instagram_candidates": 0,
     "rejected_by_reason": {},
-    "media_retries": {},
+    "media_retries": {
+      "download_failed": 1
+    },
     "uploads": {
       "main": 0,
       "short": 0,
@@ -234810,7 +234812,7 @@
     "threads": {},
     "quota": {
       "date": "2027-01-02",
-      "read": 128,
+      "read": 134,
       "write": 50,
       "moderation_write": 0
     },
@@ -234830,14 +234832,14 @@
       "replies_remaining": 0,
       "deferred": [],
       "reply_threads_remaining": 0,
-      "read_units": 128,
+      "read_units": 134,
       "write_units": 50,
       "moderation_write_units": 0
     },
-    "scan_phase": 1,
+    "scan_phase": 2,
     "reply_policy_version": 2,
     "reply_recheck_started_at": 1795904300.7051988,
-    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJuZDAxRVl6Qk9ha0YzVDBSbk0wOUVVWE5OVkdNMVQwUkJkMDU2VVRKTlJFRTBUMFJqTkU1RGQybFdWMlF6VTFkbk1GSkVXbGhSTUZZMlZtdGtURlJWWXpGU2FsSkNXVlZHUTFGWFkybEZhSEJXV2pOa1NtRkVVa1ZPYkdSRVVsaHdWMUl3ZEU1U2VsWkhUa1ZHYUZGVlNrSmFkMUFBV0FF",
+    "archive_token": "c3R1ZGlvLS1DZ2dJZ0FRVkY3ZlJPREtFQVFvQ0tBRVNma05yUVhkTVJFVXpUMVJqTkUxRVkzZE5hbFY1VG5wak1FMTZTWE5OVkdNMVRucG5kMDU2UVhsT1ZFa3pUbnBSZWsxcGQybFdWMlF6VG14SmVWRnNPVXhPTUVwWFUyeEdTRTFITUhwUmFsSkNXVlZHUTFGWFkybEZhSEJXV2pOak1sVnFTa05ZTUhNelVXeGFTMVZWWTNkaVZFNURUa1ZHYUZGVlNrSmFkMUFBV0FF",
     "ai_counts": {
       "comments": {
         "version": 6,
@@ -235226,7 +235228,7 @@
       }
     }
   },
-  "last_successful_run_slot": 999394,
+  "last_successful_run_slot": 999395,
   "footballi_recent_publications": {
     "1086247": 1798842684.7843864,
     "1086246": 1798842684.7843864,
